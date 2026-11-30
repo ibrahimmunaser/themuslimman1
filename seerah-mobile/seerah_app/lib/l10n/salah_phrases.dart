@@ -1702,7 +1702,16 @@ const _hijriOther = {
   ],
 };
 
-const _ah = {'ar': 'هـ', 'ur': 'ھ', 'fa': 'ه‍.ق', 'ru': 'г. х.', 'zh': '回历'};
+const _ah = {
+  'ar': 'هـ',
+  'ur': 'ھ',
+  'fa': 'ه‍.ق',
+  'ru': 'г. х.',
+  'zh': '回历',
+  // Indonesian writes the Hijri year as 1448 H, not the English "AH".
+  'id': 'H',
+  'ms': 'H',
+};
 
 const _ampm = {
   'ar': ['ص', 'م'],

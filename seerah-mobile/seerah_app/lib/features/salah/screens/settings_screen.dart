@@ -164,7 +164,9 @@ class _SettingsScreenState extends State<SettingsScreen> with RouteAware {
           physics: const AlwaysScrollableScrollPhysics(
             parent: ClampingScrollPhysics(),
           ),
-          padding: const EdgeInsets.all(16),
+          // Extra room under the last card so a tall translated block can
+          // sit fully above the tab bar instead of ending underneath it.
+          padding: const EdgeInsets.fromLTRB(16, 16, 16, 32),
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.stretch,
             children: [
@@ -499,49 +501,65 @@ class _SettingsScreenState extends State<SettingsScreen> with RouteAware {
               ],
               _SectionHeader('Display'),
               Card(
-                child: ListTile(
-                  title: const Text('Hijri Date Adjustment'),
-                  subtitle: const Text(
-                    'Adjust the displayed Hijri date to match your local '
-                    'moon-sighting authority.',
-                  ),
-                  trailing: Row(
-                    mainAxisSize: MainAxisSize.min,
+                child: Padding(
+                  padding: const EdgeInsets.fromLTRB(16, 14, 8, 6),
+                  child: Column(
+                    crossAxisAlignment: CrossAxisAlignment.stretch,
                     children: [
-                      IconButton(
-                        icon: const Icon(Icons.remove_circle_outline),
-                        onPressed: settings.hijriAdjustmentDays <= -2
-                            ? null
-                            : () => controller.updateSettings(
-                                settings.copyWith(
-                                  hijriAdjustmentDays:
-                                      settings.hijriAdjustmentDays - 1,
-                                ),
-                              ),
-                      ),
-                      SizedBox(
-                        width: 44,
-                        child: Text(
-                          settings.hijriAdjustmentDays > 0
-                              ? '+${settings.hijriAdjustmentDays}'
-                              : '${settings.hijriAdjustmentDays}',
-                          textAlign: TextAlign.center,
-                          style: const TextStyle(
-                            fontSize: 16,
-                            fontWeight: FontWeight.w600,
-                          ),
+                      const Text(
+                        'Hijri Date Adjustment',
+                        style: TextStyle(
+                          fontSize: 16,
+                          fontWeight: FontWeight.w500,
                         ),
                       ),
-                      IconButton(
-                        icon: const Icon(Icons.add_circle_outline),
-                        onPressed: settings.hijriAdjustmentDays >= 2
-                            ? null
-                            : () => controller.updateSettings(
-                                settings.copyWith(
-                                  hijriAdjustmentDays:
-                                      settings.hijriAdjustmentDays + 1,
+                      const SizedBox(height: 4),
+                      const Text(
+                        'Adjust the displayed Hijri date to match your local '
+                        'moon-sighting authority.',
+                      ),
+                      Align(
+                        alignment: AlignmentDirectional.centerEnd,
+                        child: Row(
+                          mainAxisSize: MainAxisSize.min,
+                          children: [
+                            IconButton(
+                              icon: const Icon(Icons.remove_circle_outline),
+                              onPressed: settings.hijriAdjustmentDays <= -2
+                                  ? null
+                                  : () => controller.updateSettings(
+                                      settings.copyWith(
+                                        hijriAdjustmentDays:
+                                            settings.hijriAdjustmentDays - 1,
+                                      ),
+                                    ),
+                            ),
+                            SizedBox(
+                              width: 44,
+                              child: Text(
+                                settings.hijriAdjustmentDays > 0
+                                    ? '+${settings.hijriAdjustmentDays}'
+                                    : '${settings.hijriAdjustmentDays}',
+                                textAlign: TextAlign.center,
+                                style: const TextStyle(
+                                  fontSize: 16,
+                                  fontWeight: FontWeight.w600,
                                 ),
                               ),
+                            ),
+                            IconButton(
+                              icon: const Icon(Icons.add_circle_outline),
+                              onPressed: settings.hijriAdjustmentDays >= 2
+                                  ? null
+                                  : () => controller.updateSettings(
+                                      settings.copyWith(
+                                        hijriAdjustmentDays:
+                                            settings.hijriAdjustmentDays + 1,
+                                      ),
+                                    ),
+                            ),
+                          ],
+                        ),
                       ),
                     ],
                   ),
