@@ -29,7 +29,6 @@
     <style name="NormalTheme" parent="@android:style/Theme.Black.NoTitleBar">
         <item name="android:windowBackground">?android:colorBackground</item>
     </style>
-
     <!-- Dedicated themes for GuardBlockActivity (App Guard feature, merged
          from the standalone "Allah Is Calling" app). Always deep green —
          never inherit the OS dark-mode black window that made the block

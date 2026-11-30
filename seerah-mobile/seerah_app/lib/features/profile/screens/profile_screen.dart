@@ -14,8 +14,10 @@ import '../../../core/constants/app_constants.dart';
 import '../../../core/error_reporter.dart';
 import '../../../core/network/cookie_helper.dart' as cookies;
 import '../../../core/providers/auth_provider.dart';
+import '../../../core/providers/iap_provider.dart';
 import '../../../core/providers/profiles_provider.dart';
 import '../../../core/theme/app_colors.dart';
+import '../../tour/app_tour.dart';
 import '../../../core/utils/system_insets.dart';
 import '../../../core/utils/webview_nav_policy.dart';
 import '../../../core/widgets/adaptive_icons.dart';
@@ -89,6 +91,13 @@ class ProfileScreen extends ConsumerWidget {
             const ClipRRect(
               borderRadius: BorderRadius.all(Radius.circular(14)),
               child: AppThemeSwitcherRow(),
+            ).animate(delay: 10.ms).fadeIn(duration: 350.ms),
+
+            const SizedBox(height: 10),
+
+            const ClipRRect(
+              borderRadius: BorderRadius.all(Radius.circular(14)),
+              child: AppTourReplayTile(),
             ).animate(delay: 10.ms).fadeIn(duration: 350.ms),
 
             const SizedBox(height: 20),
@@ -195,6 +204,19 @@ class ProfileScreen extends ConsumerWidget {
                 // Manual replay of the one-time marketing intro — it no longer
                 // auto-shows on launch (see app_router.dart), so this is now
                 // its only standalone full-screen entry point.
+                _SettingsDatum(
+                  icon: Icons.restore_rounded,
+                  label: t(lang, 'restorePurchases'),
+                  color: AppColors.gold,
+                  onTap: () {
+                    ref.read(authProvider.notifier).ensureSession().then((
+                      ready,
+                    ) {
+                      if (!ready || !ref.read(authProvider).isLoggedIn) return;
+                      ref.read(iapProvider.notifier).restorePurchases();
+                    });
+                  },
+                ),
                 _SettingsDatum(
                   icon: Icons.auto_awesome_outlined,
                   label: t(lang, 'welcomeTour'),

@@ -6,9 +6,10 @@ import android.content.Intent
 import android.provider.Settings
 
 /**
- * Fires at the exact moment a prayer enters, scheduled alongside the
- * ordinary call-style notification (see `LocalNotificationService`,
- * Android branch, and `IncomingCallScheduling`).
+ * Fires at the exact moment a prayer enters, or a du'a reminder with the
+ * full-screen takeover on comes due — scheduled alongside the ordinary
+ * call-style notification (see `LocalNotificationService`, Android branch,
+ * and `IncomingCallScheduling`).
  *
  * The notification's own `fullScreenIntent` only auto-presents while the
  * device is locked/screen-off — while unlocked and in another app, Android
@@ -17,18 +18,21 @@ import android.provider.Settings
  * permission App Guard uses), it force-launches the app directly, the same
  * way [AppGuardForegroundService]'s guard.GuardBlockActivity does.
  *
- * Always records the pending prayer in [IncomingCallPrefs] regardless of
- * that permission, so Dart presents the call screen the instant the app is
- * next foregrounded — by this direct launch, or by the user tapping the
- * ordinary notification a moment later.
+ * Always records the pending call in [IncomingCallPrefs] regardless of that
+ * permission, so Dart presents the right screen (the prayer call screen, or
+ * the du'a card) the instant the app is next foregrounded — by this direct
+ * launch, or by the user tapping the ordinary notification a moment later.
  */
 class IncomingCallAlarmReceiver : BroadcastReceiver() {
     override fun onReceive(context: Context, intent: Intent) {
-        val prayer = intent.getStringExtra(IncomingCallScheduling.EXTRA_PRAYER) ?: return
+        val kind = intent.getStringExtra(IncomingCallScheduling.EXTRA_KIND)
+            ?: IncomingCallPrefs.KIND_PRAYER
+        val prayer = intent.getStringExtra(IncomingCallScheduling.EXTRA_PRAYER)
+        val personId = intent.getStringExtra(IncomingCallScheduling.EXTRA_PERSON_ID)
         val id = intent.getIntExtra(IncomingCallScheduling.EXTRA_ALARM_ID, -1)
         if (id != -1) IncomingCallPrefs.removePendingAlarm(context, id)
 
-        IncomingCallPrefs.setPendingPrayer(context, prayer)
+        IncomingCallPrefs.setPendingCall(context, kind, prayer, personId)
 
         if (!Settings.canDrawOverlays(context)) return
 
@@ -42,7 +46,7 @@ class IncomingCallAlarmReceiver : BroadcastReceiver() {
         }
         // Android 15+ can refuse a background activity start even with the
         // overlay permission. That must never crash the receiver: the
-        // pending prayer is already recorded above and the ordinary call
+        // pending call is already recorded above and the ordinary call
         // notification (full-screen intent / heads-up) is the fallback.
         try {
             context.startActivity(launch)

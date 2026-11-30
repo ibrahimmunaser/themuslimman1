@@ -1,3 +1,6 @@
+import 'dart:async';
+
+import 'package:cached_network_image/cached_network_image.dart';
 import 'package:chewie/chewie.dart';
 import 'package:flutter/material.dart' hide Text;
 import 'package:seerah_app/core/widgets/localized_text.dart';
@@ -5,6 +8,8 @@ import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:video_player/video_player.dart';
 import '../../../core/constants/app_constants.dart';
+import '../../../core/data/parts_data.dart';
+import '../../../core/models/part_model.dart';
 import '../../../core/providers/part_provider.dart';
 import '../../../core/providers/progress_provider.dart';
 import '../../../core/theme/app_colors.dart';
@@ -47,6 +52,7 @@ class VideoTab extends ConsumerWidget {
             lang == 'ar' && partNumber != 1 ? assets.audioUrl : null;
         return _VideoPlayer(
           url: url,
+          thumbnailUrl: assets.thumbnailUrl,
           companionAudioUrl: companionAudio,
           partNumber: partNumber,
           lang: lang,
@@ -60,6 +66,7 @@ class VideoTab extends ConsumerWidget {
 
 class _VideoPlayer extends ConsumerStatefulWidget {
   final String url;
+  final String? thumbnailUrl;
   final String? companionAudioUrl;
   final int partNumber;
   final String lang;
@@ -67,6 +74,7 @@ class _VideoPlayer extends ConsumerStatefulWidget {
     required this.url,
     required this.partNumber,
     required this.lang,
+    this.thumbnailUrl,
     this.companionAudioUrl,
   });
 
@@ -101,6 +109,10 @@ class _VideoPlayerState extends ConsumerState<_VideoPlayer> with WidgetsBindingO
   // See _retryWithFreshUrl().
   late String _currentUrl = widget.url;
   late String? _currentAudioUrl = widget.companionAudioUrl;
+  // The file opens on a disclaimer frame. Keep the lesson artwork up until
+  // the first play so that frame is not the poster.
+  var _hasStarted = false;
+  var _playWhenReady = false;
 
   @override
   void initState() {
@@ -136,6 +148,8 @@ class _VideoPlayerState extends ConsumerState<_VideoPlayer> with WidgetsBindingO
         oldWidget.companionAudioUrl != widget.companionAudioUrl) {
       _currentUrl = widget.url;
       _currentAudioUrl = widget.companionAudioUrl;
+      _hasStarted = false;
+      _playWhenReady = false;
       _disposeControllers();
       setState(() { _initializing = true; _error = null; });
       _init();
@@ -289,6 +303,8 @@ class _VideoPlayerState extends ConsumerState<_VideoPlayer> with WidgetsBindingO
         looping: false,
         aspectRatio: 16 / 9,
         allowFullScreen: true,
+        showControlsOnInitialize: true,
+        customControls: const _SeerahVideoControls(),
         showOptions: true,
         playbackSpeeds: const [0.75, 1.0, 1.25, 1.5, 2.0],
         placeholder: Container(color: Colors.black),
@@ -329,7 +345,12 @@ class _VideoPlayerState extends ConsumerState<_VideoPlayer> with WidgetsBindingO
           ),
         ),
       );
-      setState(() => _initializing = false);
+      final startNow = _playWhenReady;
+      setState(() {
+        _initializing = false;
+        if (startNow) _hasStarted = true;
+      });
+      if (startNow) _vpCtrl?.play();
     } catch (e) {
       if (!mounted || gen != _initGen) {
         // Stale attempt failed after being superseded — clean up only what
@@ -358,6 +379,8 @@ class _VideoPlayerState extends ConsumerState<_VideoPlayer> with WidgetsBindingO
   // first so Retry actually has a chance of succeeding.
   Future<void> _retryWithFreshUrl() async {
     _disposeControllers();
+    _hasStarted = false;
+    _playWhenReady = false;
     setState(() { _initializing = true; _error = null; });
     try {
       ref.invalidate(partAssetsProvider(widget.partNumber));
@@ -407,27 +430,333 @@ class _VideoPlayerState extends ConsumerState<_VideoPlayer> with WidgetsBindingO
     super.dispose();
   }
 
+  void _beginPlayback() {
+    if (_vpCtrl == null || _chewieCtrl == null) {
+      setState(() => _playWhenReady = true);
+      return;
+    }
+    setState(() => _hasStarted = true);
+    _vpCtrl!.play();
+  }
+
   @override
   Widget build(BuildContext context) {
-    if (_initializing) {
-      return Center(
-        child: CircularProgressIndicator.adaptive(
-          valueColor: AlwaysStoppedAnimation(AppColors.gold),
-        ),
+    if (_error != null) {
+      return _ErrorState(
+        message: _error!,
+        onRetry: _retryWithFreshUrl,
+        retryLabel: t(widget.lang, 'retry'),
       );
     }
-    if (_error != null || _chewieCtrl == null) {
-      return _ErrorState(message: _error ?? t(widget.lang, 'videoUnavailable'), onRetry: _retryWithFreshUrl, retryLabel: t(widget.lang, 'retry'));
-    }
 
-    return Directionality(
-      textDirection: TextDirection.ltr,
-      child: Container(
-        color: Colors.black,
-        child: Center(
-          child: AspectRatio(
-            aspectRatio: 16 / 9,
-            child: Chewie(controller: _chewieCtrl!),
+    PartModel? part;
+    for (final candidate in PARTS) {
+      if (candidate.partNumber == widget.partNumber) {
+        part = candidate;
+        break;
+      }
+    }
+    final title = part?.localizedTitle(widget.lang);
+
+    return ColoredBox(
+      color: AppColors.background,
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        children: [
+          // Landscape video stays 16:9, directly under the page header,
+          // instead of floating in the middle of a black portrait screen.
+          ColoredBox(
+            color: Colors.black,
+            child: AspectRatio(
+              aspectRatio: 16 / 9,
+              child: Directionality(
+                textDirection: TextDirection.ltr,
+                child: _hasStarted && _chewieCtrl != null
+                    ? Chewie(controller: _chewieCtrl!)
+                    : _LessonArtwork(
+                        url: widget.thumbnailUrl,
+                        busy: _initializing && _playWhenReady,
+                        onPlay: _beginPlayback,
+                      ),
+              ),
+            ),
+          ),
+          if (title != null)
+            Padding(
+              padding: const EdgeInsets.fromLTRB(20, 16, 20, 0),
+              child: Text(
+                title,
+                maxLines: 2,
+                overflow: TextOverflow.ellipsis,
+                style: TextStyle(
+                  color: AppColors.textPrimary,
+                  fontSize: 18,
+                  fontWeight: FontWeight.w700,
+                  height: 1.2,
+                ),
+              ),
+            ),
+          Padding(
+            padding: const EdgeInsets.fromLTRB(20, 12, 20, 0),
+            child: Align(
+              alignment: AlignmentDirectional.centerStart,
+              child: OutlinedButton.icon(
+                style: OutlinedButton.styleFrom(
+                  foregroundColor: AppColors.gold,
+                  side: BorderSide(
+                    color: AppColors.gold.withValues(alpha: 0.45),
+                  ),
+                  visualDensity: VisualDensity.compact,
+                  padding: const EdgeInsets.symmetric(
+                    horizontal: 12,
+                    vertical: 8,
+                  ),
+                  tapTargetSize: MaterialTapTargetSize.shrinkWrap,
+                ),
+                onPressed: () => Navigator.of(context).pop(),
+                icon: const Icon(Icons.grid_view_rounded, size: 18),
+                label: Text(t(widget.lang, 'studyMaterials')),
+              ),
+            ),
+          ),
+        ],
+      ),
+    );
+  }
+}
+
+/// Lesson still before the first play. The video file itself opens on a
+/// disclaimer, so that frame stays hidden until play.
+class _LessonArtwork extends StatelessWidget {
+  final String? url;
+  final bool busy;
+  final VoidCallback onPlay;
+
+  const _LessonArtwork({
+    required this.url,
+    required this.busy,
+    required this.onPlay,
+  });
+
+  @override
+  Widget build(BuildContext context) {
+    final image = url;
+    return Stack(
+      fit: StackFit.expand,
+      children: [
+        if (image != null && image.isNotEmpty)
+          CachedNetworkImage(
+            imageUrl: image,
+            fit: BoxFit.cover,
+            placeholder: (_, _) => const ColoredBox(color: Colors.black),
+            errorWidget: (_, _, _) => const ColoredBox(color: Colors.black),
+          )
+        else
+          const ColoredBox(color: Colors.black),
+        Center(
+          child: busy
+              ? const CircularProgressIndicator(
+                  valueColor: AlwaysStoppedAnimation(Colors.white),
+                )
+              : IconButton(
+                  iconSize: 72,
+                  onPressed: onPlay,
+                  icon: const Icon(
+                    Icons.play_circle_fill,
+                    color: Colors.white,
+                    shadows: [Shadow(blurRadius: 16, color: Colors.black54)],
+                  ),
+                ),
+        ),
+      ],
+    );
+  }
+}
+
+/// Play, progress, and fullscreen stay on screen while the video is paused.
+/// They fade while it plays, and a tap brings them back. Fullscreen rotates
+/// to landscape and keeps the 16:9 frame.
+class _SeerahVideoControls extends StatefulWidget {
+  const _SeerahVideoControls();
+
+  @override
+  State<_SeerahVideoControls> createState() => _SeerahVideoControlsState();
+}
+
+class _SeerahVideoControlsState extends State<_SeerahVideoControls> {
+  ChewieController? _chewie;
+  Timer? _hideTimer;
+  var _visible = true;
+
+  @override
+  void didChangeDependencies() {
+    super.didChangeDependencies();
+    final next = ChewieController.of(context);
+    if (!identical(next, _chewie)) {
+      _chewie?.videoPlayerController.removeListener(_onTick);
+      _chewie = next;
+      next.videoPlayerController.addListener(_onTick);
+    }
+  }
+
+  @override
+  void dispose() {
+    _hideTimer?.cancel();
+    _chewie?.videoPlayerController.removeListener(_onTick);
+    super.dispose();
+  }
+
+  void _onTick() {
+    if (!mounted || _chewie == null) return;
+    final playing = _chewie!.videoPlayerController.value.isPlaying;
+    if (!playing && !_visible) {
+      _hideTimer?.cancel();
+      setState(() => _visible = true);
+      return;
+    }
+    setState(() {});
+  }
+
+  void _scheduleHide() {
+    _hideTimer?.cancel();
+    _hideTimer = Timer(const Duration(seconds: 3), () {
+      if (!mounted || _chewie == null) return;
+      if (_chewie!.videoPlayerController.value.isPlaying) {
+        setState(() => _visible = false);
+      }
+    });
+  }
+
+  void _togglePlay() {
+    final video = _chewie?.videoPlayerController;
+    if (video == null) return;
+    if (video.value.isPlaying) {
+      video.pause();
+      setState(() => _visible = true);
+    } else {
+      video.play();
+      setState(() => _visible = true);
+      _scheduleHide();
+    }
+  }
+
+  String _clock(Duration value) {
+    final total = value.inSeconds;
+    final minutes = (total ~/ 60).toString().padLeft(2, '0');
+    final seconds = (total % 60).toString().padLeft(2, '0');
+    return '$minutes:$seconds';
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final chewie = _chewie;
+    if (chewie == null) return const SizedBox.shrink();
+    final value = chewie.videoPlayerController.value;
+    final show = _visible || !value.isPlaying;
+    final duration = value.duration.inMilliseconds;
+    final position = duration == 0
+        ? 0.0
+        : (value.position.inMilliseconds / duration).clamp(0.0, 1.0);
+
+    return GestureDetector(
+      behavior: HitTestBehavior.opaque,
+      onTap: () {
+        if (value.isPlaying) {
+          setState(() => _visible = !_visible);
+          if (_visible) _scheduleHide();
+        } else {
+          _togglePlay();
+        }
+      },
+      child: AnimatedOpacity(
+        opacity: show ? 1 : 0,
+        duration: const Duration(milliseconds: 180),
+        child: IgnorePointer(
+          ignoring: !show,
+          child: Stack(
+            children: [
+              Center(
+                child: IconButton(
+                  iconSize: 72,
+                  onPressed: _togglePlay,
+                  icon: Icon(
+                    value.isPlaying
+                        ? Icons.pause_circle_filled
+                        : Icons.play_circle_fill,
+                    color: Colors.white,
+                    shadows: const [
+                      Shadow(blurRadius: 16, color: Colors.black54),
+                    ],
+                  ),
+                ),
+              ),
+              Positioned(
+                left: 0,
+                right: 0,
+                bottom: 0,
+                child: DecoratedBox(
+                  decoration: BoxDecoration(
+                    gradient: LinearGradient(
+                      begin: Alignment.topCenter,
+                      end: Alignment.bottomCenter,
+                      colors: [
+                        Colors.transparent,
+                        Colors.black.withValues(alpha: 0.78),
+                      ],
+                    ),
+                  ),
+                  child: Padding(
+                    padding: const EdgeInsets.fromLTRB(8, 28, 4, 0),
+                    child: Row(
+                      children: [
+                        Text(
+                          _clock(value.position),
+                          style: const TextStyle(
+                            color: Colors.white,
+                            fontSize: 12,
+                          ),
+                        ),
+                        Expanded(
+                          child: Slider(
+                            value: position,
+                            activeColor: AppColors.gold,
+                            inactiveColor: Colors.white24,
+                            onChanged: duration == 0
+                                ? null
+                                : (next) {
+                                    chewie.videoPlayerController.seekTo(
+                                      Duration(
+                                        milliseconds: (duration * next).round(),
+                                      ),
+                                    );
+                                  },
+                          ),
+                        ),
+                        Text(
+                          _clock(value.duration),
+                          style: const TextStyle(
+                            color: Colors.white,
+                            fontSize: 12,
+                          ),
+                        ),
+                        IconButton(
+                          tooltip: chewie.isFullScreen
+                              ? 'Exit fullscreen'
+                              : 'Fullscreen',
+                          onPressed: chewie.toggleFullScreen,
+                          icon: Icon(
+                            chewie.isFullScreen
+                                ? Icons.fullscreen_exit
+                                : Icons.fullscreen,
+                            color: Colors.white,
+                          ),
+                        ),
+                      ],
+                    ),
+                  ),
+                ),
+              ),
+            ],
           ),
         ),
       ),

@@ -56,6 +56,21 @@ class AppConstants {
   /// must never bring it back.
   static const String keyMajorUpdateIntroSeen = 'major_update_intro_v1_seen';
 
+  /// One-time flag for a focused, single-screen "what's new" spotlight on
+  /// one specific feature — lighter than [keyMajorUpdateIntroSeen]'s full
+  /// language/theme-picker funnel, meant for calling out something added
+  /// after that funnel was already shown and seen. Shown once to every
+  /// device (new installs and existing devices updating into this build
+  /// alike — see dua_feature_intro_provider.dart), independent of whether
+  /// the big funnel has run. Bump the suffix (`_v2`, `_v3`, ...) to
+  /// announce a new feature later the same way; each version is its own
+  /// key, so bumping it does NOT re-show earlier spotlights. Device-level,
+  /// kept out of [authPrefKeys]: signing out/in must never bring it back.
+  static const String keyDuaFeatureIntroSeen = 'dua_feature_intro_v1_seen';
+
+  /// Set when the one-time spotlight tour is finished or skipped.
+  static const String keyAppTourSeen = 'app_tour_v1_seen';
+
   // All auth-related pref keys — used for selective clear on logout
   static const List<String> authPrefKeys = [
     keyIsLoggedIn,

@@ -34,6 +34,9 @@ class SalahNotificationPayload {
   final String type;
   final SalahPrayer? prayer;
 
+  /// Set for [typeVoluntary]: `duha` or `qiyam`.
+  final String? voluntary;
+
   /// Only for [typeDua]: the [DuaPerson.id] this reminder is for (null =
   /// a general du'a for loved ones).
   final String? duaPersonId;
@@ -42,12 +45,14 @@ class SalahNotificationPayload {
     required this.type,
     this.prayer,
     this.duaPersonId,
+    this.voluntary,
   });
 
   String encode() => jsonEncode({
     'type': type,
     'prayer': prayer?.name,
     if (duaPersonId != null) 'duaPersonId': duaPersonId,
+    if (voluntary != null) 'voluntary': voluntary,
   });
 
   static SalahNotificationPayload? decode(String? raw) {
@@ -61,6 +66,7 @@ class SalahNotificationPayload {
                 ? null
                 : SalahPrayer.fromName(map['prayer'] as String),
         duaPersonId: map['duaPersonId'] as String?,
+        voluntary: map['voluntary'] as String?,
       );
     } catch (_) {
       return null;
@@ -125,6 +131,9 @@ abstract class NotificationScheduler {
     required SalahPrayer prayer,
     required tz.TZDateTime scheduledAt,
     required bool callStyle,
+    bool audible = true,
+    bool vibrate = false,
+    bool playsAthan = false,
   });
 
   /// A gentle follow-up while the prayer window is still open (missed-prayer
@@ -134,6 +143,8 @@ abstract class NotificationScheduler {
     required SalahPrayer prayer,
     required tz.TZDateTime scheduledAt,
     required bool callStyle,
+    bool audible = true,
+    bool vibrate = false,
   });
 
   /// Safety notification fired only if the app never refreshed its schedule
@@ -144,13 +155,16 @@ abstract class NotificationScheduler {
     required tz.TZDateTime scheduledAt,
   });
 
-  /// Opt-in, gentle reminder that a voluntary prayer's window (Duha) or time
-  /// (Qiyam) has begun. A plain, quiet notification: never call-style, no
-  /// Answer/Decline actions, no follow-up, never AlarmKit.
+  /// Reminder that Duha or Qiyam has begun. Uses the same alert choice as
+  /// the row: a normal notification, or a full-screen one when that row
+  /// asks for it. Never AlarmKit.
   Future<void> scheduleVoluntaryReminder({
     required int id,
     required VoluntaryPrayer prayer,
     required tz.TZDateTime scheduledAt,
+    bool callStyle = false,
+    bool audible = true,
+    bool vibrate = false,
   });
 
   /// Opt-in "du'a for loved ones" reminder; tapping it opens the timed du'a
@@ -186,14 +200,19 @@ abstract class NotificationScheduler {
 /// Handles permissions, channels, and scheduling of all local notifications.
 class LocalNotificationService implements NotificationScheduler {
   static const String prayerChannelId = 'salah_reminders';
+  static const String prayerSilentChannelId = 'salah_reminders_silent';
+  static const String prayerVibrateChannelId = 'salah_reminders_vibrate';
+  static const String prayerBeepChannelId = 'salah_reminders_beep_v2';
+  static const String _retiredBeepChannelId = 'salah_reminders_beep';
   static const String prayerChannelName = 'Salah Reminders';
   static const String prayerChannelDescription =
       'Reminders when prayer time enters';
 
-  static const String voluntaryChannelId = 'salah_voluntary';
+  static const String legacyVoluntaryChannelId = 'salah_voluntary';
+  static const String voluntaryChannelId = 'salah_voluntary_v2';
   static const String voluntaryChannelName = 'Duha & Qiyam';
   static const String voluntaryChannelDescription =
-      'Optional gentle reminders for the Duha and Qiyam prayers';
+      'Reminders when Duha or Qiyam begins';
 
   // Android freezes a channel's importance the first time it is created, and
   // the original 'salah_dua' channel was created lazily at *default*
@@ -251,10 +270,11 @@ class LocalNotificationService implements NotificationScheduler {
   Future<void> requestIncomingCallOverlayPermission() =>
       _incomingCallAlarm.requestOverlayPermission();
 
-  /// Consumes a pending prayer recorded by the native direct-launch alarm,
+  /// Consumes a pending call (a prayer, or a du'a reminder with the
+  /// full-screen takeover on) recorded by the native direct-launch alarm,
   /// if the app was just force-foregrounded (or is cold-starting into) one.
   /// Call once at startup and on every app resume.
-  Future<SalahPrayer?> consumePendingIncomingCall() =>
+  Future<PendingIncomingCall?> consumePendingIncomingCall() =>
       _incomingCallAlarm.consumePending();
 
   /// Deterministic ID per prayer occurrence: identical inputs always produce
@@ -348,6 +368,59 @@ class LocalNotificationService implements NotificationScheduler {
           enableVibration: true,
         ),
       );
+      await _androidImpl?.createNotificationChannel(
+        const AndroidNotificationChannel(
+          prayerSilentChannelId,
+          prayerChannelName,
+          description: prayerChannelDescription,
+          importance: Importance.max,
+          playSound: false,
+          enableVibration: false,
+        ),
+      );
+      await _androidImpl?.createNotificationChannel(
+        const AndroidNotificationChannel(
+          prayerVibrateChannelId,
+          prayerChannelName,
+          description: prayerChannelDescription,
+          importance: Importance.max,
+          playSound: false,
+          enableVibration: true,
+        ),
+      );
+      // Beep: sound with no vibration. A channel keeps the settings it was
+      // created with, and the original prayer channel was created with
+      // vibration on, so beep needs its own.
+      // A channel keeps the sound it was created with. The first beep
+      // channel had no sound of its own, so a phone that created it then
+      // stays silent forever. Retire it and use a channel with a real beep.
+      try {
+        await _androidImpl?.deleteNotificationChannel(_retiredBeepChannelId);
+      } catch (_) {}
+      await _androidImpl?.createNotificationChannel(
+        const AndroidNotificationChannel(
+          prayerBeepChannelId,
+          prayerChannelName,
+          description: prayerChannelDescription,
+          importance: Importance.max,
+          playSound: true,
+          enableVibration: false,
+          sound: RawResourceAndroidNotificationSound('seerah_beep'),
+        ),
+      );
+      await _androidImpl?.createNotificationChannel(
+        const AndroidNotificationChannel(
+          voluntaryChannelId,
+          voluntaryChannelName,
+          description: voluntaryChannelDescription,
+          importance: Importance.high,
+          playSound: true,
+          enableVibration: true,
+        ),
+      );
+      try {
+        await _androidImpl?.deleteNotificationChannel(legacyVoluntaryChannelId);
+      } catch (_) {}
       // Du'a reminders: created up front (not lazily on first schedule) so
       // the importance is guaranteed heads-up rather than whatever the first
       // scheduled notification happened to request.
@@ -465,11 +538,20 @@ class LocalNotificationService implements NotificationScheduler {
 
   NotificationDetails _prayerDetails({
     required bool callStyle,
+    bool audible = true,
+    bool vibrate = false,
     bool withActions = true,
   }) {
+    // A channel keeps the sound and vibration it was created with, so beep,
+    // vibrate, and silent each have their own. On the full screen the
+    // adhan plays from the screen itself, so its notification stays quiet.
+    final beep = audible && !callStyle;
+    final channelId = beep
+        ? prayerBeepChannelId
+        : (vibrate ? prayerVibrateChannelId : prayerSilentChannelId);
     return NotificationDetails(
       android: AndroidNotificationDetails(
-        prayerChannelId,
+        channelId,
         prayerChannelName,
         channelDescription: prayerChannelDescription,
         importance: Importance.max,
@@ -482,7 +564,15 @@ class LocalNotificationService implements NotificationScheduler {
         // screen / as heads-up where the user has allowed it.
         fullScreenIntent: callStyle,
         visibility: NotificationVisibility.public,
-        audioAttributesUsage: AudioAttributesUsage.notificationRingtone,
+        playSound: audible,
+        sound: beep
+            ? const RawResourceAndroidNotificationSound('seerah_beep')
+            : null,
+        enableVibration: vibrate,
+        ticker: 'Prayer time',
+        audioAttributesUsage: callStyle
+            ? AudioAttributesUsage.notificationRingtone
+            : AudioAttributesUsage.notification,
         actions:
             withActions
                 ? [
@@ -502,7 +592,7 @@ class LocalNotificationService implements NotificationScheduler {
       ),
       iOS: DarwinNotificationDetails(
         presentAlert: true,
-        presentSound: true,
+        presentSound: audible,
         presentBanner: true,
         categoryIdentifier: withActions ? darwinSalahCategory : null,
         // Time-sensitive delivery. Requires the Time Sensitive Notifications
@@ -522,6 +612,9 @@ class LocalNotificationService implements NotificationScheduler {
     required SalahPrayer prayer,
     required tz.TZDateTime scheduledAt,
     required bool callStyle,
+    bool audible = true,
+    bool vibrate = false,
+    bool playsAthan = false,
   }) async {
     final title =
         (!kIsWeb && Platform.isIOS)
@@ -533,7 +626,11 @@ class LocalNotificationService implements NotificationScheduler {
         title: title,
         body: translateSalah(salahLang, AppStrings.prayerEnteredBody(prayer.displayName)),
         scheduledAt: scheduledAt,
-        details: _prayerDetails(callStyle: callStyle),
+        details: _prayerDetails(
+          callStyle: callStyle,
+          audible: audible,
+          vibrate: vibrate,
+        ),
         payload:
             SalahNotificationPayload(
               type: SalahNotificationPayload.typePrayer,
@@ -576,7 +673,9 @@ class LocalNotificationService implements NotificationScheduler {
       // banner (device unlocked and in another app). Skipped when the user
       // has turned the full-screen call UI off — there would be nothing for
       // it to force open to.
-      if (callStyle) {
+      // Full screen opens the call. Adhan on its own brings the app
+      // forward only to play the recording, with no call screen.
+      if (callStyle || playsAthan) {
         await _incomingCallAlarm.schedule(
           id: id,
           prayer: prayer,
@@ -601,14 +700,19 @@ class LocalNotificationService implements NotificationScheduler {
     required SalahPrayer prayer,
     required tz.TZDateTime scheduledAt,
     required bool callStyle,
+    bool audible = true,
+    bool vibrate = false,
   }) async {
     await _zonedSchedule(
       id: id,
       title: translateSalah(salahLang, AppStrings.followUpTitle),
       body: translateSalah(salahLang, AppStrings.followUpBody(prayer.displayName)),
       scheduledAt: scheduledAt,
-      // Follow-ups are gentler: never full-screen, standard category.
-      details: _prayerDetails(callStyle: false),
+      details: _prayerDetails(
+        callStyle: callStyle,
+        audible: audible,
+        vibrate: vibrate,
+      ),
       payload:
           SalahNotificationPayload(
             type: SalahNotificationPayload.typeSnooze,
@@ -641,6 +745,9 @@ class LocalNotificationService implements NotificationScheduler {
     required int id,
     required VoluntaryPrayer prayer,
     required tz.TZDateTime scheduledAt,
+    bool callStyle = false,
+    bool audible = true,
+    bool vibrate = false,
   }) async {
     final isDuha = prayer == VoluntaryPrayer.duha;
     await _zonedSchedule(
@@ -654,11 +761,17 @@ class LocalNotificationService implements NotificationScheduler {
         isDuha ? AppStrings.duhaReminderBody : AppStrings.qiyamReminderBody,
       ),
       scheduledAt: scheduledAt,
-      details: _voluntaryDetails(),
-      payload:
-          const SalahNotificationPayload(
-            type: SalahNotificationPayload.typeVoluntary,
-          ).encode(),
+      details: callStyle || !audible
+          ? _prayerDetails(
+              callStyle: callStyle,
+              audible: audible,
+              vibrate: vibrate,
+            )
+          : _voluntaryDetails(),
+      payload: SalahNotificationPayload(
+        type: SalahNotificationPayload.typeVoluntary,
+        voluntary: prayer.name,
+      ).encode(),
     );
   }
 
@@ -683,6 +796,21 @@ class LocalNotificationService implements NotificationScheduler {
             duaPersonId: personId,
           ).encode(),
     );
+    // Direct-launch alarm (Android only; see IncomingCallAlarmService):
+    // force-foregrounds the app at this same moment when overlay permission
+    // is granted, so the du'a card takes over automatically even while the
+    // notification above would only show as a tappable heads-up banner
+    // (device unlocked and in another app). Skipped when the user has the
+    // full-screen takeover off — there would be nothing for it to force
+    // open to. Awaited for the same reordering-safety reason as the prayer
+    // alarm above (see schedulePrayerReminder).
+    if (fullScreen) {
+      await _incomingCallAlarm.scheduleDua(
+        id: id,
+        personId: personId,
+        triggerAt: scheduledAt,
+      );
+    }
   }
 
   /// Presentation for du'a reminders: its own channel (so it can be
@@ -725,26 +853,26 @@ class LocalNotificationService implements NotificationScheduler {
     );
   }
 
-  /// Quiet presentation for voluntary-prayer reminders: its own channel so
-  /// the user can silence it independently in system settings, default
-  /// importance (no ringtone, no heads-up takeover), and — on iOS — an
-  /// ordinary (not time-sensitive) interruption level.
+  /// Heads-up banner for Duha and Qiyam. The row still decides sound,
+  /// vibration, and the call screen. This channel only makes the
+  /// notification appear at the top.
   NotificationDetails _voluntaryDetails() {
     return const NotificationDetails(
       android: AndroidNotificationDetails(
         voluntaryChannelId,
         voluntaryChannelName,
         channelDescription: voluntaryChannelDescription,
-        importance: Importance.defaultImportance,
-        priority: Priority.defaultPriority,
+        importance: Importance.high,
+        priority: Priority.high,
         category: AndroidNotificationCategory.reminder,
         visibility: NotificationVisibility.public,
+        ticker: 'Prayer time',
       ),
       iOS: DarwinNotificationDetails(
         presentAlert: true,
         presentSound: true,
         presentBanner: true,
-        interruptionLevel: InterruptionLevel.active,
+        interruptionLevel: InterruptionLevel.timeSensitive,
       ),
     );
   }
@@ -859,6 +987,49 @@ class LocalNotificationService implements NotificationScheduler {
       id: testNotificationId,
       prayer: prayer,
       triggerAt: DateTime.now().add(delay),
+    );
+  }
+
+  /// Debug-only: schedules a full-screen du'a reminder (both the ordinary
+  /// notification and the direct-launch alarm) a few seconds from now, so
+  /// the "unlocked and backgrounded" force-launch path can be exercised for
+  /// du'a reminders without waiting for a real du'a window. Exercises the
+  /// exact same production code path as a real du'a reminder with the
+  /// full-screen takeover on — see [scheduleDuaReminder].
+  Future<void> scheduleDebugDuaIncomingCall({
+    String? personId,
+    Duration delay = const Duration(seconds: 10),
+  }) {
+    final scheduledAt = tz.TZDateTime.from(DateTime.now().add(delay), tz.local);
+    return scheduleDuaReminder(
+      id: testNotificationId,
+      scheduledAt: scheduledAt,
+      title: translateSalah(salahLang, "Du'a for your loved ones"),
+      body: translateSalah(
+        salahLang,
+        "Take a moment to make du'a for the people you love.",
+      ),
+      personId: personId,
+      fullScreen: true,
+    );
+  }
+
+  /// Posts one notification immediately, so a symbol can be tried from
+  /// Settings without waiting for a prayer. Beep carries the beep sound.
+  /// Silent and adhan-only stay quiet here: adhan plays from the app.
+  Future<void> showAlertSample({
+    required bool audible,
+    required String title,
+    required String body,
+  }) async {
+    await _plugin.show(
+      testNotificationId,
+      translateSalah(salahLang, title),
+      translateSalah(salahLang, body),
+      _prayerDetails(callStyle: false, audible: audible, withActions: false),
+      payload: const SalahNotificationPayload(
+        type: SalahNotificationPayload.typeTest,
+      ).encode(),
     );
   }
 

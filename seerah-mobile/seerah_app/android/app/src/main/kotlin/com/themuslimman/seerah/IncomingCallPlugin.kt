@@ -39,10 +39,19 @@ class IncomingCallPlugin : FlutterPlugin, MethodCallHandler {
                 "schedule" -> {
                     val id = call.argument<Int>("id")
                         ?: return result.error("bad_args", "id is required", null)
-                    val prayer = call.argument<String>("prayer") ?: "Prayer"
+                    val kind = call.argument<String>("kind") ?: IncomingCallPrefs.KIND_PRAYER
+                    val prayer = call.argument<String>("prayer")
+                    val personId = call.argument<String>("personId")
                     val triggerAtMillis = (call.argument<Any>("triggerAtMillis") as? Number)?.toLong()
                         ?: return result.error("bad_args", "triggerAtMillis is required", null)
-                    IncomingCallScheduling.schedule(appContext, id, prayer, triggerAtMillis)
+                    IncomingCallScheduling.schedule(
+                        appContext,
+                        id,
+                        kind,
+                        prayer,
+                        personId,
+                        triggerAtMillis,
+                    )
                     result.success(null)
                 }
                 "cancel" -> {
@@ -55,7 +64,18 @@ class IncomingCallPlugin : FlutterPlugin, MethodCallHandler {
                     IncomingCallScheduling.cancelAll(appContext)
                     result.success(null)
                 }
-                "consumePending" -> result.success(IncomingCallPrefs.consumePendingPrayer(appContext))
+                "consumePending" -> {
+                    val pending = IncomingCallPrefs.consumePendingCall(appContext)
+                    result.success(
+                        pending?.let {
+                            mapOf(
+                                "kind" to it.kind,
+                                "prayer" to it.prayer,
+                                "personId" to it.personId,
+                            )
+                        },
+                    )
+                }
                 "hasOverlayPermission" -> result.success(Settings.canDrawOverlays(appContext))
                 "requestOverlayPermission" -> {
                     val intent = Intent(

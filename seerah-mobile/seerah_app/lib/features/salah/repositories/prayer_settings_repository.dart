@@ -87,6 +87,25 @@ class PrayerSettingsRepository {
     }
   }
 
+  /// People saved before each one had their own du'a choice take the
+  /// choice that used to apply to the whole list.
+  Future<void> givePeopleTheirOwnDuaMode(DuaDisplayMode shared) async {
+    final raw = _prefs.getString(_duaPeopleKey);
+    if (raw == null) return;
+    final list = jsonDecode(raw) as List<dynamic>;
+    var changed = false;
+    final people = <DuaPerson>[];
+    for (final item in list) {
+      final map = Map<String, dynamic>.from(item as Map);
+      if (map['displayMode'] == null) {
+        map['displayMode'] = shared.name;
+        changed = true;
+      }
+      people.add(DuaPerson.fromJson(map));
+    }
+    if (changed) await saveDuaPeople(people);
+  }
+
   Future<void> saveDuaPeople(List<DuaPerson> people) async {
     await _prefs.setString(
       _duaPeopleKey,

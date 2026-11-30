@@ -50,7 +50,7 @@ class _WelcomeScreenState extends ConsumerState<WelcomeScreen> {
       // Guests must create an account after purchase so access syncs across
       // Android, iOS, and web — mirrors landing/pricing screens.
       if (ref.read(authProvider).isAnonymous) {
-        context.go('/signup');
+        unawaited(_offerWebsiteAccess());
       } else {
         _snack(t(ref.read(courseLangProvider), 'welcomeRestoreSuccess'));
         context.go('/dashboard');
@@ -81,6 +81,39 @@ class _WelcomeScreenState extends ConsumerState<WelcomeScreen> {
     ScaffoldMessenger.of(context).showSnackBar(
       SnackBar(content: Text(msg), behavior: SnackBarBehavior.floating),
     );
+  }
+
+  Future<void> _offerWebsiteAccess() async {
+    final lang = ref.read(courseLangProvider);
+    final choice = await showDialog<String>(
+      context: context,
+      builder: (ctx) => AlertDialog(
+        backgroundColor: AppColors.surface,
+        title: Text(t(lang, 'websiteAccessPrompt')),
+        actions: [
+          TextButton(
+            onPressed: () => Navigator.pop(ctx, 'later'),
+            child: Text(t(lang, 'notNow')),
+          ),
+          TextButton(
+            onPressed: () => Navigator.pop(ctx, 'signin'),
+            child: Text(t(lang, 'signIn')),
+          ),
+          TextButton(
+            onPressed: () => Navigator.pop(ctx, 'signup'),
+            child: Text(t(lang, 'createAccount')),
+          ),
+        ],
+      ),
+    );
+    if (!mounted) return;
+    if (choice == 'signup') {
+      context.go('/signup');
+    } else if (choice == 'signin') {
+      context.go('/login?from=${Uri.encodeQueryComponent('/course')}');
+    } else {
+      context.go('/dashboard');
+    }
   }
 
   Future<void> _restore() async {

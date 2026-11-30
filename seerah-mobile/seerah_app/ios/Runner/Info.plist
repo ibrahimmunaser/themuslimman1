@@ -76,7 +76,6 @@
 		<false/>
 		<key>UIStatusBarHidden</key>
 		<true/>
-
 		<!-- ── Salah features (merged from "Allah Is Calling") ──────────── -->
 		<!-- Only when-in-use location is requested; the app never asks for
 		     Always/background location. The Always key below is required by

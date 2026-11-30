@@ -268,6 +268,24 @@ class PrayerTimeService {
     return null;
   }
 
+  /// The prayer that most recently began before [before].
+  MapEntry<SalahPrayer, DateTime>? previousPrayer(
+    PrayerSettings settings, {
+    required DateTime before,
+  }) {
+    MapEntry<SalahPrayer, DateTime>? best;
+    for (final day in calculateRange(
+      settings,
+      from: before.subtract(const Duration(days: 1)),
+      days: 2,
+    )) {
+      final earlier = day.previousBefore(before);
+      if (earlier == null) continue;
+      if (best == null || earlier.value.isAfter(best.value)) best = earlier;
+    }
+    return best;
+  }
+
   // ------------------------------------------------------- voluntary prayers
 
   /// Duha begins once the sun is a spear's length above the horizon

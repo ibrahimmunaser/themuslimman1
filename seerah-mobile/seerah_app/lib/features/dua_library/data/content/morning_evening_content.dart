@@ -1,0 +1,419 @@
+/// "Morning & Evening" — one of the 4 priority areas for the first content
+/// pass (Daily Life subset, Morning & Evening, After Salah, For Loved
+/// Ones).
+///
+/// [allahummaBikaAsbahna] is this category's quality bar — the same
+/// treatment as the "After Salah" flagship entry: every one of the 15 app
+/// languages was fetched from a cited, vetted source rather than
+/// machine-translated —
+///   - ar, en, es, fa, id, tr, ur, zh, hi, ru, sw, de, bn: HadeethEnc.com's
+///     official API (hadith id 5490, https://hadeethenc.com/en/browse/hadith/5490),
+///     the IslamHouse-network encyclopedia of translated, scholar-reviewed
+///     hadith. That hadith records both the morning and evening wordings
+///     together; this entry carries only the morning wording.
+///   - fr: fr.assabile.com's "Invocations du matin" page, citing Jami'
+///     at-Tirmidhi 3391.
+///   - ms: isubqo.com's "Doa Pagi" page, also citing Jami' at-Tirmidhi 3391.
+///
+/// The other 6 entries below have verified Arabic + English +
+/// transliteration + source (cross-checked against HadeethEnc / sunnah.com),
+/// but the other 13 languages are NOT yet in [DuaEntry.verifiedLanguages] —
+/// they intentionally fall back to English with a "translation pending"
+/// badge rather than guessing. Running the same HadeethEnc-API pipeline for
+/// these is the direct next step, same as for "After Salah".
+library;
+
+import '../../models/dua_library_models.dart';
+
+/// Morning wording. Hadith: Abu Dawud, At-Tirmidhi (3391), An-Nasa'i
+/// al-Kubra, Ibn Majah (narrated by Abu Hurayrah) — graded Hasan.
+final allahummaBikaAsbahna = DuaEntry(
+  id: 'morning_evening_allahumma_bika_asbahna',
+  title: 'O Allah, by You we reach the morning',
+  arabic:
+      'اللَّهُمَّ بِكَ أَصْبَحْنَا، وَبِكَ أَمْسَيْنَا، وَبِكَ نَحْيَا، وَبِكَ '
+      'نَمُوتُ، وَإِلَيْكَ النُّشُورُ',
+  source: 'Abu Dawud / Jami\u2019 at-Tirmidhi 3391 / An-Nasa\u2019i al-Kubra / '
+      'Ibn Majah (narrated by Abu Hurayrah)',
+  sourceType: DuaSourceType.authenticHadith,
+  repetitions: 1,
+  subcategoryIds: ['morning_adhkar'],
+  verifiedLanguages: {
+    'ar', 'en', 'es', 'fa', 'id', 'tr', 'ur', 'zh', 'hi', 'ru', 'sw', 'de',
+    'bn', 'fr', 'ms',
+  },
+  texts: {
+    'ar': const DuaLanguageText(
+      translation:
+          'اللَّهُمَّ بِكَ أَصْبَحْنَا، وَبِكَ أَمْسَيْنَا، وَبِكَ نَحْيَا، '
+          'وَبِكَ نَمُوتُ، وَإِلَيْكَ النُّشُورُ',
+    ),
+    'en': const DuaLanguageText(
+      translation:
+          'O Allah, by You we have reached the morning, and by You we '
+          'have reached the evening; by You we live, and by You we die, '
+          'and to You is the Resurrection.',
+      transliteration:
+          'Allahumma bika asbahna, wa bika amsayna, wa bika nahya, wa '
+          'bika namutu, wa ilayka an-nushur.',
+    ),
+    'es': const DuaLanguageText(
+      translation:
+          '\u00a1Oh Al-lah, por Ti hemos amanecido y por Ti hemos '
+          'anochecido; por Ti vivimos y por Ti morimos; y a Ti seremos '
+          'congregados!',
+      transliteration:
+          'Al-lahumma bika asbahna wa bika amsaina; wa bika nahi\u00e1 wa '
+          'bika nam\u00fat, wa ilaika an-nush\u00far.',
+    ),
+    'fa': const DuaLanguageText(
+      translation:
+          '\u0628\u0627\u0631\u0627\u0644\u0647\u0627\u060c \u0628\u0627 '
+          '[\u06cc\u0627\u0631\u06cc \u0648 \u062d\u0648\u0644 \u0648 '
+          '\u0642\u0648\u0647 \u0648 \u0646\u0639\u0645\u062a \u062a\u0648] '
+          '\u0634\u0628 \u0631\u0627 \u0628\u0647 \u0635\u0628\u062d '
+          '\u0631\u0633\u0627\u0646\u062f\u06cc\u0645 \u0648 \u0628\u0627 '
+          '\u062a\u0648 \u0635\u0628\u062d \u0631\u0627 \u0628\u0647 '
+          '\u0634\u0628 \u0631\u0633\u0627\u0646\u062f\u06cc\u0645 \u0648 '
+          '\u0628\u0627 [\u0646\u0627\u0645] \u062a\u0648 \u0632\u0646\u062f\u06af\u06cc '
+          '\u0645\u06cc\u200c\u06a9\u0646\u06cc\u0645 \u0648 \u0628\u0627 '
+          '[\u0646\u0627\u0645] \u062a\u0648 \u0645\u06cc\u200c\u0645\u06cc\u0631\u06cc\u0645 '
+          '\u0648 \u0631\u0633\u062a\u0627\u062e\u06cc\u0632 [\u0645\u0627] '
+          '\u0628\u0647 \u0633\u0648\u06cc \u062a\u0648\u0633\u062a.',
+    ),
+    'id': const DuaLanguageText(
+      translation:
+          'Ya Allah! Dengan pertolongan dan rahmat-Mu kami memasuki pagi '
+          'hari, dengan pertolongan dan rahmat-Mu kami memasuki sore '
+          'hari, dengan pertolongan dan rahmat-Mu kami hidup, dengan '
+          'pertolongan dan rahmat-Mu kami mati, dan hanya kepada-Mu '
+          'kebangkitan semua makhluk.',
+      transliteration:
+          'All\u0101humma bika a\u1e63ba\u1e25n\u0101, wa bika amsain\u0101, wa bika '
+          'na\u1e25y\u0101, wa bika nam\u016btu, wa ilaikan-nusy\u016br.',
+    ),
+    'tr': const DuaLanguageText(
+      translation:
+          'Allah\u0131m! Senin l\u00fctfunla sabaha ula\u015ft\u0131k, senin '
+          'l\u00fctfunla ak\u015fama erdik. Sen isteyince diriliriz, sen '
+          'isteyince \u00f6l\u00fcr\u00fcz. Yeniden diriltip huzurunda '
+          'toplayacak olan da Sensin.',
+      transliteration:
+          'Allahumme bike asbahn\u00e2 ve bike emseyn\u00e2 ve bike nahy\u00e2 ve '
+          'bike nem\u00fbt ve ileyke\u2019n\u2013nu\u015f\u00fbr.',
+    ),
+    'ur': const DuaLanguageText(
+      translation:
+          '\u0627\u06d2 \u0627\u0644\u0644\u06c1! \u062a\u06cc\u0631\u06cc '
+          '\u062d\u0641\u0627\u0638\u062a \u0645\u06cc\u06ba \u06c1\u0645 '
+          '\u0646\u06d2 \u0635\u0628\u062d \u06a9\u06cc \u0627\u0648\u0631 '
+          '\u062a\u06cc\u0631\u06cc \u062d\u0641\u0627\u0638\u062a \u0645\u06cc\u06ba '
+          '\u06c1\u06cc \u0634\u0627\u0645 \u06a9\u06cc \u0627\u0648\u0631 '
+          '\u062a\u06cc\u0631\u06d2 \u06c1\u06cc \u0646\u0627\u0645 \u067e\u0631 '
+          '\u06c1\u0645 \u0632\u0646\u062f\u06c1 \u06c1\u0648\u062a\u06d2 \u0627\u0648\u0631 '
+          '\u062a\u06cc\u0631\u06d2 \u06c1\u06cc \u0646\u0627\u0645 \u067e\u0631 '
+          '\u06c1\u0645 \u0645\u0631\u062a\u06d2 \u06c1\u06cc\u06ba \u0627\u0648\u0631 '
+          '\u062a\u06cc\u0631\u06cc \u06c1\u06cc \u0637\u0631\u0641 '
+          '\u0627\u0679\u06be \u06a9\u0631 \u062c\u0627\u0646\u0627 \u06c1\u06d2\u06d4',
+    ),
+    'zh': const DuaLanguageText(
+      translation:
+          '\u5b89\u62c9\u554a\uff01\u51ed\u501f\u4f60\uff0c\u6211\u4eec\u8fce\u6765\u6e05'
+          '\u6668\uff1b\u51ed\u501f\u4f60\uff0c\u6211\u4eec\u8fdb\u5165\u591c\u665a\uff1b'
+          '\u51ed\u501f\u4f60\uff0c\u6211\u4eec\u751f\u5b58\uff1b\u51ed\u501f\u4f60\uff0c'
+          '\u6211\u4eec\u6b7b\u4ea1\uff1b\u590d\u6d3b\u5f52\u4e8e\u4f60\u3002',
+    ),
+    'hi': const DuaLanguageText(
+      translation:
+          '\u0910 \u0905\u0932\u094d\u0932\u093e\u0939! \u0939\u092e\u0928\u0947 '
+          '\u0924\u0947\u0930\u0947 (\u0905\u0928\u0941\u0917\u094d\u0930\u0939 '
+          '\u0915\u0947) \u0938\u093e\u0925 \u0938\u0941\u092c\u0939 \u0915\u0940 '
+          '\u0914\u0930 \u0924\u0947\u0930\u0947 \u0939\u0940 (\u0905\u0928\u0941\u0917\u094d\u0930\u0939 '
+          '\u0915\u0947) \u0938\u093e\u0925 \u0936\u093e\u092e \u0915\u0940 \u0914\u0930 '
+          '\u0939\u092e \u0924\u0947\u0930\u0947 \u0939\u0940 (\u0928\u093e\u092e) '
+          '\u0938\u0947 \u091c\u0940\u0924\u0947 \u0939\u0948\u0902 \u0914\u0930 '
+          '\u0924\u0947\u0930\u0947 \u0939\u0940 (\u0928\u093e\u092e) \u0938\u0947 '
+          '\u092e\u0930\u0924\u0947 \u0939\u0948\u0902, \u0914\u0930 \u0939\u0947\u0902 '
+          '\u0924\u0947\u0930\u0940 \u0939\u0940 \u0913\u0930 \u0909\u0920\u0915\u0930 '
+          '\u091c\u093e\u0928\u093e \u0939\u0948\u0964',
+    ),
+    'ru': const DuaLanguageText(
+      translation:
+          '\u041e \u0410\u043b\u043b\u0430\u0445, \u0431\u043b\u0430\u0433\u043e\u0434\u0430\u0440\u044f '
+          '\u0442\u0435\u0431\u0435 \u043c\u044b \u0434\u043e\u0436\u0438\u043b\u0438 \u0434\u043e '
+          '\u0443\u0442\u0440\u0430, \u0438 \u0431\u043b\u0430\u0433\u043e\u0434\u0430\u0440\u044f '
+          '\u0442\u0435\u0431\u0435 \u043c\u044b \u0434\u043e\u0436\u0438\u043b\u0438 \u0434\u043e '
+          '\u0432\u0435\u0447\u0435\u0440\u0430, \u0431\u043b\u0430\u0433\u043e\u0434\u0430\u0440\u044f '
+          '\u0442\u0435\u0431\u0435 \u043c\u044b \u0436\u0438\u0432\u0451\u043c, \u0438 '
+          '\u0442\u044b \u043b\u0438\u0448\u0430\u0435\u0448\u044c \u043d\u0430\u0441 '
+          '\u0436\u0438\u0437\u043d\u0438, \u0438 \u043a \u0442\u0435\u0431\u0435 \u2014 '
+          '\u0432\u043e\u0441\u043a\u0440\u0435\u0448\u0435\u043d\u0438\u0435.',
+    ),
+    'sw': const DuaLanguageText(
+      translation:
+          'Ewe Mwenyezi Mungu, kwako tumeamka, na kwako tunashinda, na '
+          'kwako tunakuwa hai, na kwako tutakufa, na kwako tutafufuliwa.',
+    ),
+    'de': const DuaLanguageText(
+      translation:
+          'O Allah, durch Dich traten wir in den Morgen, durch Dich '
+          'traten wir in den Abend, durch Dich leben wir, durch Dich '
+          'sterben wir und zu Dir ist die Auferstehung.',
+    ),
+    'bn': const DuaLanguageText(
+      translation:
+          '\u09b9\u09c7 \u0986\u09b2\u09cd\u09b2\u09be\u09b9! \u0986\u09aa\u09a8\u09be\u09b0 '
+          '\u0985\u09a8\u09c1\u0997\u09cd\u09b0\u09b9\u09c7 \u0986\u09ae\u09b0\u09be '
+          '\u09ad\u09cb\u09b0\u09c7 \u0989\u09aa\u09a8\u09c0\u09a4 \u0987, '
+          '\u09b8\u09a8\u09cd\u09a7\u09cd\u09af\u09be\u09df \u0989\u09aa\u09a8\u09c0\u09a4 '
+          '\u0987 \u0986\u09b0 \u09ac\u09be\u0981\u099a\u09bf \u0993 '
+          '\u09ae\u09b0\u09bf\u0964 \u0986\u09b0 \u0986\u09aa\u09a8\u09be\u09b0 '
+          '\u09a6\u09bf\u0995\u09c7\u0987 \u0986\u09ae\u09be\u09a6\u09c7\u09b0 '
+          '\u09aa\u09cd\u09b0\u09a4\u09cd\u09af\u09be\u09ac\u09b0\u09cd\u09a4\u09a8\u09cd\u0964',
+    ),
+    'fr': const DuaLanguageText(
+      translation:
+          '\u00d4 Allah ! C\u2019est par Toi que nous nous retrouvons au matin '
+          'et c\u2019est par Toi que nous nous retrouvons au soir. C\u2019est '
+          'par Toi que nous vivons et c\u2019est par Toi que nous mourons et '
+          'c\u2019est vers Toi que se fera la R\u00e9surrection.',
+      transliteration:
+          'All\u0101humma bika a\u1e63ba\u1e25n\u0101 wa bika amsayn\u0101, wa bika '
+          'na\u1e25y\u0101 wa bika nam\u016bt, wa ilayka n-nush\u016br.',
+    ),
+    'ms': const DuaLanguageText(
+      translation:
+          'Ya Allah, dengan-Mu kami berada di waktu pagi, dan dengan-Mu '
+          'kami berada di waktu petang, dengan-Mu kami hidup dan '
+          'dengan-Mu kami mati dan kepada-Mu tempat kembali.',
+      transliteration:
+          'Allahumma bika asbahna wa bika amsayna, wa bika nahya wa bika '
+          'namutu, wa ilaykan-nushur.',
+    ),
+  },
+);
+
+/// Evening wording of the same hadith (HadeethEnc 5490).
+final allahummaBikaAmsayna = DuaEntry(
+  id: 'morning_evening_allahumma_bika_amsayna',
+  title: 'By You we reach the evening',
+  arabic:
+      'بِكَ أَمْسَيْنَا، وَبِكَ أَصْبَحْنَا، وَبِكَ نَحْيَا، وَبِكَ نَمُوتُ، '
+      'وَإِلَيْكَ الْمَصِيرُ',
+  source: 'Abu Dawud / Jami\u2019 at-Tirmidhi 3391 / An-Nasa\u2019i al-Kubra / '
+      'Ibn Majah (narrated by Abu Hurayrah)',
+  sourceType: DuaSourceType.authenticHadith,
+  repetitions: 1,
+  subcategoryIds: ['evening_adhkar'],
+  verifiedLanguages: {'ar', 'en'},
+  texts: {
+    'ar': const DuaLanguageText(
+      translation:
+          'بِكَ أَمْسَيْنَا، وَبِكَ أَصْبَحْنَا، وَبِكَ نَحْيَا، وَبِكَ '
+          'نَمُوتُ، وَإِلَيْكَ الْمَصِيرُ',
+    ),
+    'en': const DuaLanguageText(
+      translation:
+          'By You we have reached the evening, and by You we have '
+          'reached the morning; by You we live, and by You we die, and '
+          'to You is the final destination.',
+      transliteration:
+          'Bika amsayna, wa bika asbahna, wa bika nahya, wa bika namutu, '
+          'wa ilayka-l-masir.',
+    ),
+  },
+);
+
+/// Morning wording of Sahih Muslim 2723 (HadeethEnc 3008), narrated by
+/// Abdullah ibn Mas'ud.
+final asbahnaWaAsbahaMulkuLillah = DuaEntry(
+  id: 'morning_evening_asbahna_mulku_lillah',
+  title: 'We have reached the morning, and dominion belongs to Allah',
+  arabic:
+      'أَصْبَحْنَا وَأَصْبَحَ الْمُلْكُ لِلَّهِ، وَالْحَمْدُ لِلَّهِ، لَا '
+      'إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ '
+      'الْحَمْدُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ، رَبِّ أَسْأَلُكَ خَيْرَ '
+      'هَذَا الْيَوْمِ وَخَيْرَ مَا بَعْدَهُ وَأَعُوذُ بِكَ مِنْ شَرِّ هَذَا '
+      'الْيَوْمِ وَشَرِّ مَا بَعْدَهُ، رَبِّ أَعُوذُ بِكَ مِنَ الْكَسَلِ '
+      'وَسُوءِ الْكِبَرِ، رَبِّ أَعُوذُ بِكَ مِنْ عَذَابٍ فِي النَّارِ '
+      'وَعَذَابٍ فِي الْقَبْرِ',
+  source: 'Sahih Muslim 2723 (narrated by Abdullah ibn Mas\u2019ud)',
+  sourceType: DuaSourceType.authenticHadith,
+  repetitions: 1,
+  subcategoryIds: ['morning_adhkar'],
+  verifiedLanguages: {'ar', 'en'},
+  texts: {
+    'ar': const DuaLanguageText(
+      translation: 'أَصْبَحْنَا وَأَصْبَحَ الْمُلْكُ لِلَّهِ، وَالْحَمْدُ لِلَّهِ...',
+    ),
+    'en': const DuaLanguageText(
+      translation:
+          'We have reached the morning and with it all dominion belongs '
+          'to Allah, and all praise is for Allah. There is no god but '
+          'Allah, alone, without partner. His is the dominion and His '
+          'is the praise, and He has power over all things. My Lord, I '
+          'ask You for the good of this day and the good of what comes '
+          'after it, and I seek refuge in You from the evil of this day '
+          'and the evil of what comes after it. My Lord, I seek refuge '
+          'in You from laziness and the evil of old age. My Lord, I '
+          'seek refuge in You from the torment of the Fire and the '
+          'torment of the grave.',
+      transliteration:
+          'Asbahna wa asbaha al-mulku lillah, wal-hamdu lillah, la ilaha '
+          'illallahu wahdahu la sharika lah, lahu-l-mulku wa lahu-l-hamdu '
+          'wa huwa \u2019ala kulli shay\u2019in qadir. Rabbi as\u2019aluka khayra '
+          'hadha-l-yawmi wa khayra ma ba\u2019dahu, wa a\u2019udhu bika min '
+          'sharri hadha-l-yawmi wa sharri ma ba\u2019dahu. Rabbi a\u2019udhu '
+          'bika min al-kasali wa su\u2019i-l-kibar. Rabbi a\u2019udhu bika min '
+          '\u2019adhabin fi-n-nari wa \u2019adhabin fi-l-qabr.',
+    ),
+  },
+);
+
+/// Evening wording of the same hadith.
+final amsaynaWaAmsaMulkuLillah = DuaEntry(
+  id: 'morning_evening_amsayna_mulku_lillah',
+  title: 'We have reached the evening, and dominion belongs to Allah',
+  arabic:
+      'أَمْسَيْنَا وَأَمْسَى الْمُلْكُ لِلَّهِ، وَالْحَمْدُ لِلَّهِ، لَا '
+      'إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ '
+      'الْحَمْدُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ، رَبِّ أَسْأَلُكَ خَيْرَ '
+      'هَذِهِ اللَّيْلَةِ وَخَيْرَ مَا بَعْدَهَا وَأَعُوذُ بِكَ مِنْ شَرِّ '
+      'هَذِهِ اللَّيْلَةِ وَشَرِّ مَا بَعْدَهَا، رَبِّ أَعُوذُ بِكَ مِنَ '
+      'الْكَسَلِ وَسُوءِ الْكِبَرِ، رَبِّ أَعُوذُ بِكَ مِنْ عَذَابٍ فِي '
+      'النَّارِ وَعَذَابٍ فِي الْقَبْرِ',
+  source: 'Sahih Muslim 2723 (narrated by Abdullah ibn Mas\u2019ud)',
+  sourceType: DuaSourceType.authenticHadith,
+  repetitions: 1,
+  subcategoryIds: ['evening_adhkar'],
+  verifiedLanguages: {'ar', 'en'},
+  texts: {
+    'ar': const DuaLanguageText(
+      translation: 'أَمْسَيْنَا وَأَمْسَى الْمُلْكُ لِلَّهِ، وَالْحَمْدُ لِلَّهِ...',
+    ),
+    'en': const DuaLanguageText(
+      translation:
+          'We have reached the evening and with it all dominion belongs '
+          'to Allah, and all praise is for Allah. There is no god but '
+          'Allah, alone, without partner. His is the dominion and His '
+          'is the praise, and He has power over all things. My Lord, I '
+          'ask You for the good of this night and the good of what '
+          'comes after it, and I seek refuge in You from the evil of '
+          'this night and the evil of what comes after it. My Lord, I '
+          'seek refuge in You from laziness and the evil of old age. My '
+          'Lord, I seek refuge in You from the torment of the Fire and '
+          'the torment of the grave.',
+      transliteration:
+          'Amsayna wa amsa al-mulku lillah, wal-hamdu lillah, la ilaha '
+          'illallahu wahdahu la sharika lah, lahu-l-mulku wa lahu-l-hamdu '
+          'wa huwa \u2019ala kulli shay\u2019in qadir. Rabbi as\u2019aluka khayra '
+          'hadhihi-l-laylati wa khayra ma ba\u2019daha, wa a\u2019udhu bika min '
+          'sharri hadhihi-l-laylati wa sharri ma ba\u2019daha. Rabbi a\u2019udhu '
+          'bika min al-kasali wa su\u2019i-l-kibar. Rabbi a\u2019udhu bika min '
+          '\u2019adhabin fi-n-nari wa \u2019adhabin fi-l-qabr.',
+    ),
+  },
+);
+
+/// Sayyid al-Istighfar — recited once by day and once by night.
+final sayyidAlIstighfarMorningEvening = DuaEntry(
+  id: 'morning_evening_sayyid_al_istighfar',
+  title: 'The master supplication for seeking forgiveness',
+  arabic:
+      'اللَّهُمَّ أَنْتَ رَبِّي لاَ إِلَهَ إِلَّا أَنْتَ، خَلَقْتَنِي وَأَنَا '
+      'عَبْدُكَ، وَأَنَا عَلَى عَهْدِكَ وَوَعْدِكَ مَا اسْتَطَعْتُ، أَعُوذُ '
+      'بِكَ مِنْ شَرِّ مَا صَنَعْتُ، أَبُوءُ لَكَ بِنِعْمَتِكَ عَلَيَّ، '
+      'وَأَبُوءُ لَكَ بِذَنْبِي فَاغْفِرْ لِي، فَإِنَّهُ لاَ يَغْفِرُ '
+      'الذُّنُوبَ إِلَّا أَنْتَ',
+  source: 'Sahih al-Bukhari 6306 (narrated by Shaddad ibn Aws)',
+  sourceType: DuaSourceType.authenticHadith,
+  repetitions: 1,
+  subcategoryIds: ['morning_adhkar', 'evening_adhkar'],
+  verifiedLanguages: {'ar', 'en'},
+  texts: {
+    'ar': const DuaLanguageText(
+      translation: 'اللَّهُمَّ أَنْتَ رَبِّي لاَ إِلَهَ إِلَّا أَنْتَ...',
+    ),
+    'en': const DuaLanguageText(
+      translation:
+          'O Allah, You are my Lord. You created me, and I am Your '
+          'slave. I will remain faithful to Your covenant and promise '
+          'as much as possible. I seek refuge with You from the evil of '
+          'what I have done. I acknowledge Your favor upon me, and I '
+          'admit my sin. So forgive me, for none can forgive sins but '
+          'You.',
+      transliteration:
+          'Allahumma anta Rabbi la ilaha illa anta, khalaqtani wa ana '
+          '\u2019abduka, wa ana \u2019ala \u2019ahdika wa wa\u2019dika mastata\u2019tu, '
+          'a\u2019udhu bika min sharri ma sana\u2019tu, abu\u2019u laka '
+          'bini\u2019matika \u2019alayya, wa abu\u2019u laka bidhanbi, faghfir li, '
+          'fa innahu la yaghfiru-dh-dhunuba illa anta.',
+    ),
+  },
+);
+
+/// Al-Ikhlas, al-Falaq, and an-Nas, three times each, morning and
+/// evening.
+final threeQulsMorningEvening = DuaEntry(
+  id: 'morning_evening_three_quls',
+  title: 'Al-Ikhlas, al-Falaq, and an-Nas, three times',
+  arabic: 'سورة الإخلاص، سورة الفلق، سورة الناس — ثَلَاثَ مَرَّاتٍ',
+  source: 'Sunan Abi Dawud / Jami\u2019 at-Tirmidhi / Sunan an-Nasa\u2019i '
+      '(narrated by Abdullah ibn Khubayb)',
+  sourceType: DuaSourceType.quran,
+  repetitions: 3,
+  subcategoryIds: ['morning_adhkar', 'evening_adhkar'],
+  verifiedLanguages: {'ar', 'en'},
+  texts: {
+    'ar': const DuaLanguageText(translation: 'سورة الإخلاص، الفلق، الناس — ثلاث مرات'),
+    'en': const DuaLanguageText(
+      translation:
+          'Recite Surat al-Ikhlas ("Say, He is Allah, the One") together '
+          'with al-Mu\u2019awwidhatan (Surat al-Falaq and Surat an-Nas), '
+          'three times each, in the morning and in the evening — they '
+          'will suffice you against everything.',
+    ),
+  },
+);
+
+/// The protective Bismillah formula, three times in the morning, three
+/// times in the evening.
+final bismillahProtectionMorningEvening = DuaEntry(
+  id: 'morning_evening_bismillah_protection',
+  title: 'In the name of Allah, nothing can cause harm',
+  arabic:
+      'بِسْمِ اللَّهِ الَّذِي لَا يَضُرُّ مَعَ اسْمِهِ شَيْءٌ، فِي '
+      'الْأَرْضِ، وَلَا فِي السَّمَاءِ، وَهُوَ السَّمِيعُ الْعَلِيمُ',
+  source: 'Sunan Abi Dawud / Jami\u2019 at-Tirmidhi / Sunan an-Nasa\u2019i '
+      'al-Kubra / Ibn Majah (narrated by Uthman ibn Affan)',
+  sourceType: DuaSourceType.authenticHadith,
+  repetitions: 3,
+  subcategoryIds: ['morning_adhkar', 'evening_adhkar'],
+  verifiedLanguages: {'ar', 'en'},
+  texts: {
+    'ar': const DuaLanguageText(
+      translation:
+          'بِسْمِ اللَّهِ الَّذِي لَا يَضُرُّ مَعَ اسْمِهِ شَيْءٌ، فِي '
+          'الْأَرْضِ، وَلَا فِي السَّمَاءِ، وَهُوَ السَّمِيعُ الْعَلِيمُ',
+    ),
+    'en': const DuaLanguageText(
+      translation:
+          'In the name of Allah, with Whose name nothing in the earth '
+          'or the heaven can cause harm, and He is the All-Hearing, the '
+          'All-Knowing.',
+      transliteration:
+          'Bismillahi-lladhi la yadurru ma\u2019a ismihi shay\u2019un fi-l-ardi '
+          'wa la fi-s-sama\u2019i wa huwa-s-Sami\u2019u-l-\u2019Alim.',
+    ),
+  },
+);
+
+final kMorningEveningEntries = <DuaEntry>[
+  allahummaBikaAsbahna,
+  allahummaBikaAmsayna,
+  asbahnaWaAsbahaMulkuLillah,
+  amsaynaWaAmsaMulkuLillah,
+  sayyidAlIstighfarMorningEvening,
+  threeQulsMorningEvening,
+  bismillahProtectionMorningEvening,
+];

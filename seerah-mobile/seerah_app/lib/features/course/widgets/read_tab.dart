@@ -1,3 +1,5 @@
+import 'dart:convert';
+
 import 'package:flutter/material.dart' hide Text;
 import 'package:seerah_app/core/widgets/localized_text.dart';
 import 'package:flutter_markdown_plus/flutter_markdown_plus.dart';
@@ -7,6 +9,7 @@ import '../../../core/providers/part_provider.dart';
 import '../../../core/providers/progress_provider.dart';
 import '../../../core/theme/app_colors.dart';
 import '../../../l10n/app_strings.dart';
+import '../data/revised_key_facts.dart';
 
 class ReadTab extends ConsumerStatefulWidget {
   final int partNumber;
@@ -98,8 +101,8 @@ class _ReadTabState extends ConsumerState<ReadTab> {
     h3: TextStyle(
       color: AppColors.textPrimary,
       fontSize: 16,
-      fontWeight: FontWeight.w600,
-      height: 1.4,
+      fontWeight: FontWeight.w700,
+      height: 1.35,
     ),
     h4: TextStyle(
       color: AppColors.textSecondary,
@@ -149,19 +152,19 @@ class _ReadTabState extends ConsumerState<ReadTab> {
       fontSize: 15,
     ),
     listBulletPadding: const EdgeInsets.only(right: 8),
-    listIndent: 20,
+    listIndent: 12,
     // Horizontal rule
     horizontalRuleDecoration: BoxDecoration(
       border: Border(
         bottom: BorderSide(color: AppColors.border, width: 1),
       ),
     ),
-    // Spacing
-    pPadding: const EdgeInsets.only(bottom: 8),
-    h1Padding: const EdgeInsets.only(bottom: 12, top: 8),
-    h2Padding: const EdgeInsets.only(bottom: 8, top: 16),
-    h3Padding: const EdgeInsets.only(bottom: 6, top: 12),
-    blockSpacing: 12,
+    // Spacing — tight enough that a long lesson still reads as one page.
+    pPadding: const EdgeInsets.only(bottom: 4),
+    h1Padding: const EdgeInsets.only(bottom: 6, top: 2),
+    h2Padding: const EdgeInsets.only(bottom: 4, top: 14),
+    h3Padding: const EdgeInsets.only(bottom: 2, top: 10),
+    blockSpacing: 4,
   );
 
   @override
@@ -245,7 +248,7 @@ class _ReadTabState extends ConsumerState<ReadTab> {
               // Key Facts: plain newline-separated sentences → individual fact cards
               if (_activeSection == 1) {
                 return _KeyFactsList(
-                  text: text,
+                  text: _prepareFacts(widget.partNumber, lang, text),
                   controller: _scrollController,
                   onLaidOut: () {
                     WidgetsBinding.instance.addPostFrameCallback((_) {
@@ -255,13 +258,195 @@ class _ReadTabState extends ConsumerState<ReadTab> {
                 );
               }
 
-              return Markdown(
+              return _LessonNotes(
+                text: _prepareLesson(lang, text),
+                lang: lang,
                 controller: _scrollController,
-                data: text,
-                padding: const EdgeInsets.fromLTRB(20, 20, 20, 40),
-                styleSheet: _markdownStyleSheet,
               );
             },
+          ),
+        ),
+      ],
+    );
+  }
+}
+
+/// Known meaning errors in the Indonesian lesson text, corrected on screen
+/// until the published pack is replaced.
+String _prepareLesson(String lang, String text) {
+  var next = text;
+  if (lang == 'id') {
+    next = next
+        .replaceAll(
+          'khitan Nabi SAW',
+          'Nabi menyendiri untuk beribadah',
+        )
+        .replaceAll('muncullah bidadari', 'datanglah Malaikat Jibril')
+        .replaceAll('melihat bidadari', 'melihat Malaikat Jibril')
+        .replaceAll('## AKU AKU AKU.', '## III.')
+        .replaceAll('Pecahnya wahyu ini', 'Jeda wahyu ini');
+  }
+  return _labelsAsHeadings(next);
+}
+
+/// A bullet that is only a label, with indented bullets under it, becomes a
+/// bold subheading and short paragraphs. Nested lists were squeezing the text.
+String _labelsAsHeadings(String source) {
+  final lines = source.split('\n');
+  final out = <String>[];
+  var i = 0;
+  final labelLine = RegExp(r'^[-*]\s+(.+?)\s*:?\s*$');
+  final nested = RegExp(r'^\s{2,}[-*]\s+');
+  while (i < lines.length) {
+    final match = labelLine.firstMatch(lines[i]);
+    final hasNested = match != null &&
+        i + 1 < lines.length &&
+        nested.hasMatch(lines[i + 1]);
+    if (match != null && hasNested) {
+      final title = match.group(1)!.replaceFirst(RegExp(r'\s*:-?\s*$'), '').trim();
+      out.add('');
+      out.add('### $title');
+      out.add('');
+      i++;
+      while (i < lines.length && nested.hasMatch(lines[i])) {
+        out.add(lines[i].replaceFirst(nested, '').trim());
+        out.add('');
+        i++;
+      }
+      continue;
+    }
+    out.add(lines[i]);
+    i++;
+  }
+  return out.join('\n');
+}
+
+class _LessonSection {
+  final String? title;
+  final String markdown;
+  const _LessonSection(this.title, this.markdown);
+}
+
+List<_LessonSection> _splitSections(String markdown) {
+  final sections = <_LessonSection>[];
+  final buffer = StringBuffer();
+  String? title;
+  void flush() {
+    final body = buffer.toString().trim();
+    if (body.isNotEmpty) sections.add(_LessonSection(title, buffer.toString()));
+    buffer.clear();
+  }
+
+  for (final line in markdown.split('\n')) {
+    final heading = RegExp(r'^##\s+(.+)$').firstMatch(line);
+    if (heading != null) {
+      flush();
+      title = heading.group(1)!.trim();
+    }
+    buffer.writeln(line);
+  }
+  flush();
+  return sections;
+}
+
+class _LessonNotes extends StatefulWidget {
+  final String text;
+  final String lang;
+  final ScrollController controller;
+  const _LessonNotes({
+    required this.text,
+    required this.lang,
+    required this.controller,
+  });
+
+  @override
+  State<_LessonNotes> createState() => _LessonNotesState();
+}
+
+class _LessonNotesState extends State<_LessonNotes> {
+  late List<_LessonSection> _sections = _splitSections(widget.text);
+  late List<GlobalKey> _keys = List.generate(_sections.length, (_) => GlobalKey());
+
+  @override
+  void didUpdateWidget(covariant _LessonNotes oldWidget) {
+    super.didUpdateWidget(oldWidget);
+    if (oldWidget.text != widget.text) {
+      _sections = _splitSections(widget.text);
+      _keys = List.generate(_sections.length, (_) => GlobalKey());
+    }
+  }
+
+  void _revealSection(int index) {
+    final target = _keys[index].currentContext;
+    if (target == null) return;
+    Scrollable.ensureVisible(
+      target,
+      duration: const Duration(milliseconds: 280),
+      curve: Curves.easeOut,
+      alignment: 0.02,
+    );
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final jumps = <int>[
+      for (var i = 0; i < _sections.length; i++)
+        if (_sections[i].title != null) i,
+    ];
+    return Column(
+      children: [
+        if (jumps.length > 1)
+          Align(
+            alignment: AlignmentDirectional.centerStart,
+            child: PopupMenuButton<int>(
+              onSelected: _revealSection,
+              itemBuilder: (context) => [
+                for (final index in jumps)
+                  PopupMenuItem(
+                    value: index,
+                    child: Text(_sections[index].title!),
+                  ),
+              ],
+              child: Padding(
+                padding: const EdgeInsets.fromLTRB(16, 8, 16, 0),
+                child: Row(
+                  mainAxisSize: MainAxisSize.min,
+                  children: [
+                    Icon(Icons.format_list_bulleted, size: 18, color: AppColors.gold),
+                    const SizedBox(width: 6),
+                    Text(
+                      t(widget.lang, 'jumpToSection'),
+                      style: TextStyle(
+                        color: AppColors.gold,
+                        fontSize: 13,
+                        fontWeight: FontWeight.w600,
+                      ),
+                    ),
+                  ],
+                ),
+              ),
+            ),
+          ),
+        Expanded(
+          // A list only mounts the section on screen, so a later heading
+          // has no position to scroll to. Laying the notes out in one column
+          // keeps every heading reachable.
+          child: SingleChildScrollView(
+            controller: widget.controller,
+            padding: const EdgeInsets.fromLTRB(16, 8, 16, 32),
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.stretch,
+              children: [
+                for (var index = 0; index < _sections.length; index++)
+                  KeyedSubtree(
+                    key: _keys[index],
+                    child: MarkdownBody(
+                      data: _sections[index].markdown,
+                      styleSheet: _ReadTabState._markdownStyleSheet,
+                    ),
+                  ),
+              ],
+            ),
           ),
         ),
       ],
@@ -319,7 +504,46 @@ class _ErrorView extends StatelessWidget {
   }
 }
 
+Map<int, String>? _revisedFactsEn;
+
+/// English Key Facts were revised in the course source. Until the server
+/// returns that same text, the phone uses the bundled revision.
+String _prepareFacts(int partNumber, String lang, String text) {
+  if (lang != 'en') return text;
+  _revisedFactsEn ??= (jsonDecode(revisedKeyFactsJson) as Map<String, dynamic>)
+      .map((key, value) => MapEntry(int.parse(key), value as String));
+  final revised = _revisedFactsEn![partNumber];
+  if (revised == null) return text;
+  if (text.trim() == revised.trim()) return text;
+  return revised;
+}
+
+Widget _factLine(String fact) {
+  final style = TextStyle(
+    color: AppColors.textPrimary,
+    fontSize: 14,
+    height: 1.5,
+  );
+  final split = fact.indexOf(': ');
+  if (split <= 0 || split > 48) {
+    return Text(fact, style: style);
+  }
+  return Text.rich(
+    TextSpan(
+      style: style,
+      children: [
+        TextSpan(
+          text: '${fact.substring(0, split)}:',
+          style: const TextStyle(fontWeight: FontWeight.w700),
+        ),
+        TextSpan(text: fact.substring(split + 1)),
+      ],
+    ),
+  );
+}
+
 /// Renders newline-separated plain-text facts as numbered cards.
+/// A short label before the first colon is shown in bold.
 class _KeyFactsList extends StatelessWidget {
   final String text;
   final ScrollController controller;
@@ -342,13 +566,13 @@ class _KeyFactsList extends StatelessWidget {
 
     return ListView.builder(
       controller: controller,
-      padding: const EdgeInsets.fromLTRB(16, 16, 16, 40),
+      padding: const EdgeInsets.fromLTRB(16, 10, 16, 32),
       itemCount: facts.length,
       itemBuilder: (ctx, i) {
         return Padding(
-          padding: const EdgeInsets.only(bottom: 10),
+          padding: const EdgeInsets.only(bottom: 8),
           child: Container(
-            padding: const EdgeInsets.fromLTRB(14, 14, 16, 14),
+            padding: const EdgeInsets.fromLTRB(12, 10, 14, 10),
             decoration: BoxDecoration(
               color: AppColors.card,
               borderRadius: BorderRadius.circular(12),
@@ -379,16 +603,7 @@ class _KeyFactsList extends StatelessWidget {
                   ),
                 ),
                 // Fact text
-                Expanded(
-                  child: Text(
-                    facts[i],
-                    style: TextStyle(
-                      color: AppColors.textPrimary,
-                      fontSize: 14,
-                      height: 1.6,
-                    ),
-                  ),
-                ),
+                Expanded(child: _factLine(facts[i])),
               ],
             ),
           ),

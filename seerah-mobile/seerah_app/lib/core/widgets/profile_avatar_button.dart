@@ -30,7 +30,8 @@ class ProfileAvatarButton extends ConsumerWidget {
             if (auth.isLoggedIn && !auth.isAnonymous) {
               context.go('/account');
             } else {
-              context.push('/login');
+              final from = GoRouterState.of(context).uri.path;
+              context.go('/login?from=${Uri.encodeQueryComponent(from)}');
             }
           },
           radius: 24,

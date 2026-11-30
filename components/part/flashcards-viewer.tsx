@@ -9,6 +9,7 @@ import { ChevronLeft, ChevronRight, RotateCcw, Shuffle } from "lucide-react";
 import type { FlashcardSet, FlashcardLevel, Flashcard } from "@/lib/types";
 import { trackFlashcardsReviewed } from "@/app/actions/progress";
 import { trackEvent } from "@/lib/analytics";
+import { PillDropdown } from "@/components/ui/pill-dropdown";
 
 interface FlashcardsViewerProps {
   flashcards: FlashcardSet;
@@ -16,9 +17,16 @@ interface FlashcardsViewerProps {
   previewMode?: boolean;
   isRtl?: boolean;
   lang?: CourseLang;
+  /**
+   * When provided, the level is controlled by a parent — e.g. the main mode
+   * button's own dropdown — and this viewer's built-in level selector is
+   * hidden. Omit to keep this viewer fully self-contained (used standalone
+   * outside the lesson mode strip).
+   */
+  level?: FlashcardLevel;
 }
 
-const LEVELS: { id: FlashcardLevel; label: string; labelAr: string; labelFr: string }[] = [
+export const LEVELS: { id: FlashcardLevel; label: string; labelAr: string; labelFr: string }[] = [
   { id: "easy",   label: "Easy",   labelAr: "سهل",   labelFr: "Facile" },
   { id: "medium", label: "Medium", labelAr: "متوسط", labelFr: "Moyen" },
   { id: "full",   label: "Full",   labelAr: "كامل",  labelFr: "Complet" },
@@ -159,12 +167,14 @@ function FlipCard({
   );
 }
 
-export function FlashcardsViewer({ flashcards, partNumber, previewMode, isRtl, lang: langProp }: FlashcardsViewerProps) {
+export function FlashcardsViewer({ flashcards, partNumber, previewMode, isRtl, lang: langProp, level: controlledLevel }: FlashcardsViewerProps) {
   const lang: CourseLang = langProp ?? (isRtl ? "ar" : "en");
   const rtl = isRtlLang(lang);
-  const [level, setLevel] = useState<FlashcardLevel>("easy");
+  const isControlled = controlledLevel !== undefined;
+  const [internalLevel, setInternalLevel] = useState<FlashcardLevel>(controlledLevel ?? "easy");
+  const level = isControlled ? controlledLevel : internalLevel;
   const [index, setIndex] = useState(0);
-  const [deck, setDeck] = useState<Flashcard[]>(flashcards.easy);
+  const [deck, setDeck] = useState<Flashcard[]>(flashcards[level]);
   const [shuffled, setShuffled] = useState(false);
   const trackedRef = useRef(false);
 
@@ -194,7 +204,7 @@ export function FlashcardsViewer({ flashcards, partNumber, previewMode, isRtl, l
   }, [partNumber, previewMode]);
 
   const switchLevel = useCallback((newLevel: FlashcardLevel) => {
-    setLevel(newLevel);
+    setInternalLevel(newLevel);
     setIndex(0);
     setShuffled(false);
     setDeck(flashcards[newLevel]);
@@ -202,6 +212,22 @@ export function FlashcardsViewer({ flashcards, partNumber, previewMode, isRtl, l
       trackEvent("flashcard_level_switched", { part_number: partNumber, level: newLevel }, { allowDuplicates: true });
     }
   }, [flashcards, previewMode, partNumber]);
+
+  // Controlled mode: a parent (the mode button's own dropdown) drives the
+  // level. React to changes it makes, but skip the reset on first mount —
+  // the deck state above was already initialised to the right level.
+  const isFirstLevelSync = useRef(true);
+  useEffect(() => {
+    if (!isControlled) return;
+    if (isFirstLevelSync.current) { isFirstLevelSync.current = false; return; }
+    setIndex(0);
+    setShuffled(false);
+    setDeck(flashcards[controlledLevel]);
+    if (!previewMode && partNumber) {
+      trackEvent("flashcard_level_switched", { part_number: partNumber, level: controlledLevel }, { allowDuplicates: true });
+    }
+  // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [controlledLevel]);
 
   const handleShuffle = () => {
     markReviewed();
@@ -239,34 +265,25 @@ export function FlashcardsViewer({ flashcards, partNumber, previewMode, isRtl, l
 
   return (
     <div className="flex flex-col gap-8">
-      {/* Level selector + controls */}
+      {/* Level selector + controls — the selector is hidden when a parent
+          (the mode button's own dropdown) controls the level directly. */}
       <div className="flex flex-wrap items-center gap-3 justify-between rounded-xl border border-border bg-surface-raised/30 p-1.5">
-        <div className="flex gap-1.5 overflow-x-auto scrollbar-hide">
-          {LEVELS.map((l) => {
-            const count = flashcards.counts[l.id];
-            return (
-              <button
-                key={l.id}
-                onClick={() => switchLevel(l.id)}
-                className={clsx(
-                  "flex items-center gap-1.5 px-3 rounded-lg text-xs font-medium",
-                  "transition-all duration-150 active:scale-95 flex-shrink-0 whitespace-nowrap min-h-[44px]",
-                  level === l.id
-                    ? "bg-gold/12 text-gold ring-1 ring-gold/20"
-                    : "bg-surface-raised/50 text-text-muted/75 hover:text-text-secondary hover:bg-surface-raised"
-                )}
-              >
-                {loc(lang, l.label, l.labelAr, l.labelFr)}
-                <span className={clsx(
-                  "text-[10px] font-bold px-1.5 py-0.5 rounded-full",
-                  level === l.id ? "bg-gold/20 text-gold" : "bg-surface text-text-muted"
-                )}>
-                  {count}
-                </span>
-              </button>
-            );
-          })}
-        </div>
+        {isControlled ? (
+          <span className="pl-2 text-xs font-medium text-text-muted/75">
+            {loc(lang, LEVELS.find((l) => l.id === level)?.label ?? "", LEVELS.find((l) => l.id === level)?.labelAr ?? "", LEVELS.find((l) => l.id === level)?.labelFr ?? "")}
+          </span>
+        ) : (
+          <PillDropdown
+            options={LEVELS.map((l) => ({
+              id: l.id,
+              label: loc(lang, l.label, l.labelAr, l.labelFr),
+              badge: flashcards.counts[l.id],
+            }))}
+            activeId={level}
+            onChange={(id) => switchLevel(id as FlashcardLevel)}
+            ariaLabel={loc(lang, "Flashcard level", "مستوى البطاقات", "Niveau des cartes")}
+          />
+        )}
 
         <div className="flex gap-2 pr-0.5">
           {shuffled ? (

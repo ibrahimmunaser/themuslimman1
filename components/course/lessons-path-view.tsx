@@ -170,10 +170,10 @@ export function LessonsPathView({
         {assets.map((a, i) => (
           <span
             key={a.key}
-            className={a.done ? "text-green-400" : a.partial ? "text-amber-400" : "text-zinc-600"}
+            className={a.done ? "text-success" : a.partial ? "text-gold" : "text-text-muted/70"}
           >
             {a.label}
-            {i < assets.length - 1 ? <span className="ms-3 text-zinc-700">·</span> : null}
+            {i < assets.length - 1 ? <span className="ms-3 text-text-muted/40">·</span> : null}
           </span>
         ))}
       </div>
@@ -183,10 +183,10 @@ export function LessonsPathView({
   return (
     <div className="min-h-screen bg-ink">
       {/* Header */}
-      <div className="border-b border-zinc-800 bg-zinc-900/50">
+      <div className="border-b border-border bg-surface">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
-          <h1 className="text-2xl sm:text-3xl font-bold text-white">{t(lang, "lessonsHeader")}</h1>
-          <p className="text-zinc-400 text-sm mt-1">
+          <h1 className="text-2xl sm:text-3xl font-bold text-text">{t(lang, "lessonsHeader")}</h1>
+          <p className="text-text-secondary text-sm mt-1">
             {t(lang, "lessonsSubheader")}
           </p>
         </div>
@@ -212,19 +212,19 @@ export function LessonsPathView({
               >
                 <summary className="cursor-pointer list-none rounded-xl">
                   <div
-                    className="bg-zinc-900/50 rounded-xl p-5 transition-colors border"
+                    className="bg-surface rounded-xl p-5 transition-colors border"
                     style={{ borderColor: `${era.color}40` }}
                   >
                     <div className="flex items-center justify-between gap-4">
                       <div className="flex items-center gap-4 flex-1 min-w-0">
                         <div
                           className={`w-12 h-12 rounded-lg flex items-center justify-center flex-shrink-0 ${
-                            allCompleted ? "bg-green-500/10 border border-green-500/20" : ""
+                            allCompleted ? "bg-success/10 border border-success/25" : ""
                           }`}
                           style={!allCompleted ? { backgroundColor: `${era.color}18`, border: `1px solid ${era.color}40` } : {}}
                         >
                           {allCompleted
-                            ? <CheckCircle2 className="w-6 h-6 text-green-400" />
+                            ? <CheckCircle2 className="w-6 h-6 text-success" />
                             : <BookOpen className="w-6 h-6" style={{ color: era.color }} />
                           }
                         </div>
@@ -235,31 +235,31 @@ export function LessonsPathView({
                               {era.label}
                             </h3>
                             {allCompleted && (
-                              <span className="px-2 py-0.5 bg-green-500/10 border border-green-500/20 text-green-400 text-xs font-medium rounded">{t(lang, "completedStat")}</span>
+                              <span className="px-2 py-0.5 bg-success/10 border border-success/25 text-success text-xs font-medium rounded">{t(lang, "completedStat")}</span>
                             )}
                             {inProgress && !allCompleted && (
-                              <span className="px-2 py-0.5 bg-amber-500/10 border border-amber-500/20 text-amber-400 text-xs font-medium rounded">{t(lang, "inProgress")}</span>
+                              <span className="px-2 py-0.5 bg-gold/10 border border-gold/30 text-gold text-xs font-medium rounded">{t(lang, "inProgress")}</span>
                             )}
-                            <span className="text-xs text-zinc-500">{tf(lang, "nParts", { n: era.totalCount, part: loc(lang, era.totalCount === 1 ? "part" : "parts", "جزء", era.totalCount === 1 ? "partie" : "parties") })}</span>
+                            <span className="text-xs text-text-muted">{tf(lang, "nParts", { n: era.totalCount, part: loc(lang, era.totalCount === 1 ? "part" : "parts", "جزء", era.totalCount === 1 ? "partie" : "parties") })}</span>
                           </div>
-                          <p className="text-sm text-zinc-400 mb-3">{era.description}</p>
+                          <p className="text-sm text-text-secondary mb-3">{era.description}</p>
                           <div className="flex items-center gap-3">
-                            <div className="flex-1 h-1.5 bg-zinc-800 rounded-full overflow-hidden max-w-[180px]">
+                            <div className="flex-1 h-1.5 bg-surface-raised rounded-full overflow-hidden max-w-[180px]">
                               <div
-                                className={`h-full rounded-full transition-all duration-300 ${allCompleted ? "bg-green-500" : "bg-amber-500"}`}
+                                className={`h-full rounded-full transition-all duration-300 ${allCompleted ? "bg-success" : "bg-gold"}`}
                                 style={{ width: `${eraPercent}%` }}
                               />
                             </div>
-                            <span className="text-xs text-zinc-500">{era.completedCount}/{era.totalCount}</span>
+                            <span className="text-xs text-text-muted">{era.completedCount}/{era.totalCount}</span>
                           </div>
                         </div>
                       </div>
 
                       <div className="flex items-center gap-2 flex-shrink-0 ms-2">
-                        <div className={`text-sm font-bold tabular-nums ${allCompleted ? "text-green-400" : inProgress ? "text-amber-400" : "text-zinc-600"}`}>
+                        <div className={`text-sm font-bold tabular-nums ${allCompleted ? "text-success" : inProgress ? "text-gold" : "text-text-muted"}`}>
                           {eraPercent}%
                         </div>
-                        <ChevronDown className="w-5 h-5 text-zinc-500 group-open:rotate-180 transition-transform flex-shrink-0" />
+                        <ChevronDown className="w-5 h-5 text-text-muted group-open:rotate-180 transition-transform flex-shrink-0" />
                       </div>
                     </div>
                   </div>
@@ -279,38 +279,38 @@ export function LessonsPathView({
                       const cardInner = (
                         <div className="flex items-center gap-4">
                           <div className={`w-10 h-10 rounded-lg flex items-center justify-center flex-shrink-0 ${
-                            isLocked ? "bg-zinc-800 border border-zinc-700"
-                            : isMastered ? "bg-yellow-500/15 border border-yellow-500/30"
-                            : isCompleted ? "bg-green-500/10 border border-green-500/20"
-                            : isInProgress ? "bg-amber-500/10 border border-amber-500/20"
-                            : "bg-zinc-800 border border-zinc-700"
+                            isLocked ? "bg-surface-raised border border-border"
+                            : isMastered ? "bg-gold/15 border border-gold/30"
+                            : isCompleted ? "bg-success/10 border border-success/25"
+                            : isInProgress ? "bg-gold/10 border border-gold/30"
+                            : "bg-surface-raised border border-border"
                           }`}>
-                            {isLocked ? <Lock className="w-5 h-5 text-zinc-600" />
-                            : isMastered ? <span className="text-base">✦</span>
-                            : isCompleted ? <CheckCircle2 className="w-5 h-5 text-green-400" />
-                            : <Play className={`w-5 h-5 ${isInProgress ? "text-amber-500" : "text-zinc-500"}`} />}
+                            {isLocked ? <Lock className="w-5 h-5 text-text-muted" />
+                            : isMastered ? <span className="text-base text-gold">✦</span>
+                            : isCompleted ? <CheckCircle2 className="w-5 h-5 text-success" />
+                            : <Play className={`w-5 h-5 ${isInProgress ? "text-gold" : "text-text-muted"}`} />}
                           </div>
 
                           <div className="flex-1 min-w-0">
                             <div className="flex items-center gap-2 mb-1 flex-wrap">
-                              <span className={`text-xs font-medium ${isLocked ? "text-zinc-600" : "text-amber-500"}`}>
+                              <span className={`text-xs font-medium ${isLocked ? "text-text-muted" : "text-gold"}`}>
                                 {tf(lang, "partN", { n: part.partNumber })}
                               </span>
                               {isLocked && (
-                                <span className="px-2 py-0.5 bg-zinc-800 border border-zinc-700 text-zinc-600 text-xs font-medium rounded">{t(lang, "locked")}</span>
+                                <span className="px-2 py-0.5 bg-surface-raised border border-border text-text-muted text-xs font-medium rounded">{t(lang, "locked")}</span>
                               )}
                               {!isLocked && isCompleted && (
-                                <span className="px-2 py-0.5 bg-green-500/10 border border-green-500/20 text-green-400 text-xs font-medium rounded">{t(lang, "completedStat")}</span>
+                                <span className="px-2 py-0.5 bg-success/10 border border-success/25 text-success text-xs font-medium rounded">{t(lang, "completedStat")}</span>
                               )}
                               {!isLocked && isInProgress && (
-                                <span className="px-2 py-0.5 bg-amber-500/10 border border-amber-500/20 text-amber-400 text-xs font-medium rounded">{t(lang, "inProgress")}</span>
+                                <span className="px-2 py-0.5 bg-gold/10 border border-gold/30 text-gold text-xs font-medium rounded">{t(lang, "inProgress")}</span>
                               )}
                             </div>
-                            <p className={`font-medium mb-0.5 truncate ${isLocked ? "text-zinc-600" : "text-white group-hover:text-amber-400"}`}>
+                            <p className={`font-medium mb-0.5 truncate ${isLocked ? "text-text-muted" : "text-text group-hover:text-gold"}`}>
                               {part.title}
                             </p>
                             {part.subtitle && (
-                              <p className="text-sm text-zinc-500 truncate mb-1">{part.subtitle}</p>
+                              <p className="text-sm text-text-muted truncate mb-1">{part.subtitle}</p>
                             )}
                             {!isLocked && <AssetBadges partNumber={part.partNumber} />}
                           </div>
@@ -318,8 +318,8 @@ export function LessonsPathView({
                           {isLocked
                             ? <div className="w-5 h-5 flex-shrink-0" />
                             : isRtl
-                            ? <ChevronLeft className="w-5 h-5 text-zinc-600 group-hover:text-amber-500 transition-colors flex-shrink-0" />
-                            : <ChevronRight className="w-5 h-5 text-zinc-600 group-hover:text-amber-500 transition-colors flex-shrink-0" />
+                            ? <ChevronLeft className="w-5 h-5 text-text-muted group-hover:text-gold transition-colors flex-shrink-0" />
+                            : <ChevronRight className="w-5 h-5 text-text-muted group-hover:text-gold transition-colors flex-shrink-0" />
                           }
                         </div>
                       );
@@ -331,13 +331,13 @@ export function LessonsPathView({
                             e.preventDefault();
                             openUnlock({ partNumber: part.partNumber, title: part.title });
                           }}
-                          className="block p-4 rounded-xl border bg-zinc-900/30 border-zinc-800/50 opacity-60 hover:opacity-80 hover:border-amber-500/20 transition-all"
+                          className="block p-4 rounded-xl border bg-surface/50 border-border/60 opacity-60 hover:opacity-80 hover:border-gold/30 transition-all"
                         >
                           {cardInner}
                         </Link>
                       ) : (
                         <Link key={part.id} href={guestPreviewHref ?? `/seerah/part-${part.partNumber}`}
-                          className="group block p-4 rounded-xl border transition-all bg-zinc-900/50 border-zinc-800 hover:border-amber-500/30 hover:bg-zinc-900"
+                          className="group block p-4 rounded-xl border transition-all bg-surface border-border hover:border-gold/40 hover:bg-surface-raised"
                         >
                           {cardInner}
                         </Link>

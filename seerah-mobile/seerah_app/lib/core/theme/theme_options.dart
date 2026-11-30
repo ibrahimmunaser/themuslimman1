@@ -26,9 +26,9 @@ class AppThemeOption {
   });
 }
 
-/// All 8 themes, in the order they're offered on the Account screen.
-/// Black & Gold is the original/default look; the other 7 are the palette
-/// the user specified (page background / cards‑nav / accent / main text).
+/// Themes offered on the Account screen, in order.
+/// Black & Gold is the original look. Each theme is four colors: page
+/// background, cards and navigation, accent, and main text.
 const kAppThemeOptions = <AppThemeOption>[
   AppThemeOption(
     id: 'blackGold',
@@ -141,6 +141,30 @@ const kAppThemeOptions = <AppThemeOption>[
     cardNav: Color(0xFFE8E5D3),
     accent: Color(0xFF626B35),
     mainText: Color(0xFF303422),
+  ),
+  AppThemeOption(
+    id: 'lavenderMist',
+    labelKey: 'themeLavenderMist',
+    background: Color(0xFFF6F2FB),
+    cardNav: Color(0xFFE8DEF4),
+    accent: Color(0xFF7545A0),
+    mainText: Color(0xFF2A1C38),
+  ),
+  AppThemeOption(
+    id: 'petalPink',
+    labelKey: 'themePetalPink',
+    background: Color(0xFFFFF0F6),
+    cardNav: Color(0xFFF6D6E6),
+    accent: Color(0xFFAD2666),
+    mainText: Color(0xFF3A1526),
+  ),
+  AppThemeOption(
+    id: 'peachBloom',
+    labelKey: 'themePeachBloom',
+    background: Color(0xFFFFF1E8),
+    cardNav: Color(0xFFF6D9CC),
+    accent: Color(0xFFA54158),
+    mainText: Color(0xFF3A221C),
   ),
 ];
 

@@ -10,12 +10,30 @@ import '../state/app_controller.dart';
 import '../utils/formatting.dart';
 import 'dua_card_screen.dart';
 
-/// Set up "Du'a for loved ones": the righteous-child reminder.
-///
-/// Turn it on, pick when during the day, how long the du'a card stays up,
-/// and who to make du'a for. The list never leaves the device.
+/// "Du'a for loved ones": make dua now, the people, and the next reminder.
+/// Vibration, schedules, full screen, and duration live in settings. Each
+/// person carries their own choice of suggested du'a or their own words.
+void _openDuaCard(BuildContext context, AppController controller) {
+  final settings = controller.settings;
+  Navigator.of(context, rootNavigator: true).push(
+    MaterialPageRoute(
+      fullscreenDialog: true,
+      builder: (_) => DuaCardScreen(
+        people: controller.duaPeople,
+        seconds: settings.duaCardSeconds,
+          vibrationEnabled: settings.duaVibrationEnabled,
+          ameenEnabled: settings.duaAmeenEnabled,
+      ),
+    ),
+  );
+}
+
 class DuaRemindersScreen extends StatelessWidget {
   const DuaRemindersScreen({super.key});
+
+  void _openCard(BuildContext context, AppController controller) {
+    _openDuaCard(context, controller);
+  }
 
   @override
   Widget build(BuildContext context) {
@@ -23,221 +41,82 @@ class DuaRemindersScreen extends StatelessWidget {
     final settings = controller.settings;
     final people = controller.duaPeople;
     final enabled = settings.duaReminderEnabled;
-    final notificationsOn = settings.notificationsEnabled;
-    final nextDua =
-        controller.scheduledReminders
-            .where((r) => r.kind == ReminderKind.dua)
-            .fold<ScheduledReminder?>(
-              null,
-              (best, r) =>
-                  best == null || r.scheduledAtMillis < best.scheduledAtMillis
-                      ? r
-                      : best,
-            );
+    final nextDua = controller.scheduledReminders
+        .where((r) => r.kind == ReminderKind.dua)
+        .fold<ScheduledReminder?>(
+          null,
+          (best, r) =>
+              best == null || r.scheduledAtMillis < best.scheduledAtMillis
+              ? r
+              : best,
+        );
 
     return Scaffold(
-      appBar: AppBar(title: const Text('Du\'a for loved ones')),
-      body: ListView(
-        padding: const EdgeInsets.all(16),
-        children: [
-          _IntroCard(),
-          const SizedBox(height: 16),
-          Card(
-            child: Column(
-              children: [
-                SwitchListTile(
-                  title: const Text('Remind me to make du\'a'),
-                  subtitle: Text(
-                    !notificationsOn
-                        ? 'Turn on prayer reminders in Settings first.'
-                        : !settings.hasLocation
-                        ? 'Set your location first — the reminders follow the '
-                            'prayer times.'
-                        : 'A gentle notification. Tap it to open a quiet '
-                            'moment to make du\'a.',
-                  ),
-                  value: notificationsOn && enabled,
-                  onChanged:
-                      notificationsOn
-                          ? (v) => controller.updateSettings(
-                            settings.copyWith(duaReminderEnabled: v),
-                          )
-                          : null,
-                ),
-                if (!controller.notificationsPermitted) ...[
-                  const Divider(height: 1),
-                  ListTile(
-                    leading: const Icon(
-                      Icons.notifications_off_outlined,
-                      color: Colors.orange,
-                    ),
-                    title: const Text('Notifications are not permitted'),
-                    subtitle: const Text('Tap to request permission'),
-                    onTap: controller.requestNotificationPermission,
-                  ),
-                ],
-                if (enabled && notificationsOn) ...[
-                  const Divider(height: 1),
-                  SwitchListTile(
-                    title: const Text('Open the card automatically'),
-                    subtitle: Text(
-                      settings.duaFullScreenEnabled
-                          ? 'Opens full screen on its own, like the prayer '
-                              'call screen, even while the phone is locked.'
-                          : 'Off: a plain notification at the top of the '
-                              'screen — tap it to open the card.',
-                    ),
-                    value: settings.duaFullScreenEnabled,
-                    onChanged:
-                        (v) => controller.updateSettings(
-                          settings.copyWith(duaFullScreenEnabled: v),
-                        ),
-                  ),
-                ],
-              ],
+      appBar: AppBar(
+        title: const Text('Du\'a for loved ones'),
+        actions: [
+          IconButton(
+            tooltip: 'Settings',
+            icon: const Icon(Icons.settings_outlined),
+            onPressed: () => Navigator.of(context).push(
+              MaterialPageRoute(builder: (_) => const _DuaSettingsScreen()),
             ),
           ),
-          if (enabled && notificationsOn) ...[
-            const SizedBox(height: 16),
-            const _SectionHeader('When'),
-            Card(
-              child: Padding(
-                padding: const EdgeInsets.fromLTRB(16, 12, 16, 12),
-                child: Column(
-                  crossAxisAlignment: CrossAxisAlignment.start,
-                  children: [
-                    Text(
-                      'Pick one or more. You get one reminder for each, every '
-                      'day.',
-                      style: TextStyle(
-                        fontSize: 13,
-                        color: AppColors.textSecondary,
-                      ),
-                    ),
-                    const SizedBox(height: 10),
-                    for (final w in DuaWindow.values)
-                      CheckboxListTile(
-                        contentPadding: EdgeInsets.zero,
-                        dense: true,
-                        activeColor: AppColors.gold,
-                        checkColor: AppColors.onGold,
-                        title: Text(w.label),
-                        subtitle: Text(w.description),
-                        value: settings.duaWindows.contains(w),
-                        onChanged: (checked) {
-                          final next = [...settings.duaWindows];
-                          if (checked == true) {
-                            if (!next.contains(w)) next.add(w);
-                          } else {
-                            next.remove(w);
-                          }
-                          controller.updateSettings(
-                            settings.copyWith(duaWindows: next),
-                          );
-                        },
-                      ),
-                    if (settings.duaWindows.isEmpty) ...[
-                      const SizedBox(height: 4),
-                      Text(
-                        'No reminder will be sent until you pick at least '
-                        'one time above.',
-                        style: TextStyle(
-                          fontSize: 12.5,
-                          color: AppColors.textMuted,
-                        ),
-                      ),
-                    ],
-                    const Divider(height: 20),
-                    Row(
-                      mainAxisAlignment: MainAxisAlignment.spaceBetween,
-                      children: [
-                        const Text(
-                          'Next reminder',
-                          style: TextStyle(fontWeight: FontWeight.w600),
-                        ),
-                        Text(
-                          nextDua == null
-                              ? 'None scheduled'
-                              : formatDateTime(nextDua.scheduledAt.toLocal()),
-                          style: const TextStyle(fontWeight: FontWeight.w600),
-                        ),
-                      ],
-                    ),
-                  ],
-                ),
-              ),
-            ),
-            const SizedBox(height: 16),
-            const _SectionHeader('How long the card stays up'),
-            Card(
-              child: Padding(
-                padding: const EdgeInsets.all(16),
-                child: SizedBox(
-                  width: double.infinity,
-                  child: SegmentedButton<int>(
-                    showSelectedIcon: false,
-                    segments: const [
-                      ButtonSegment(value: 30, label: Text('30 seconds')),
-                      ButtonSegment(value: 60, label: Text('1 minute')),
-                    ],
-                    selected: {settings.duaCardSeconds},
-                    onSelectionChanged:
-                        (s) => controller.updateSettings(
-                          settings.copyWith(duaCardSeconds: s.first),
-                        ),
-                  ),
-                ),
-              ),
-            ),
-          ],
+        ],
+      ),
+      body: ListView(
+        padding: const EdgeInsets.fromLTRB(16, 8, 16, 24),
+        children: [
+          const _HadithCard(),
           const SizedBox(height: 16),
-          const _SectionHeader('Who to make du\'a for'),
+          FilledButton.icon(
+            style: FilledButton.styleFrom(
+              backgroundColor: AppColors.gold,
+              foregroundColor: Colors.black,
+              minimumSize: const Size.fromHeight(52),
+            ),
+            icon: const Icon(Icons.favorite, color: Colors.black),
+            label: const Text(
+              'Make dua now',
+              style: TextStyle(
+                color: Colors.black,
+                fontWeight: FontWeight.w700,
+                fontSize: 16,
+              ),
+            ),
+            onPressed: () => _openCard(context, controller),
+          ),
+          const SizedBox(height: 16),
+          const _SectionHeader('Your loved ones'),
           Card(
             child: Column(
               children: [
-                if (people.isEmpty)
-                  Padding(
-                    padding: const EdgeInsets.all(16),
-                    child: Text(
-                      'Add your parents, family or friends — living or '
-                      'passed away. The reminder will name them.',
-                      style: TextStyle(
-                        fontSize: 13,
-                        color: AppColors.textSecondary,
-                      ),
-                    ),
-                  ),
                 for (var i = 0; i < people.length; i++) ...[
                   if (i > 0) const Divider(height: 1),
                   ListTile(
                     leading: Icon(
-                      people[i].deceased
-                          ? Icons.favorite_border
-                          : Icons.person_outline,
+                      Icons.person_outline,
                       color: AppColors.gold,
                     ),
-                    title: Text(people[i].displayName),
-                    subtitle: Text(
-                      [
-                        people[i].relation.label,
-                        if (people[i].deceased) 'Passed away',
-                      ].join(' • '),
-                    ),
+                    title: Text(_personTitle(people[i])),
+                    subtitle: Text(_personSubtitle(people[i])),
                     onTap: () => _editPerson(context, controller, people, i),
                     trailing: IconButton(
                       tooltip: 'Remove',
                       icon: const Icon(Icons.delete_outline),
-                      onPressed:
-                          () => controller.setDuaPeople([
-                            for (var j = 0; j < people.length; j++)
-                              if (j != i) people[j],
-                          ]),
+                      onPressed: () => controller.setDuaPeople([
+                        for (var j = 0; j < people.length; j++)
+                          if (j != i) people[j],
+                      ]),
                     ),
                   ),
                 ],
-                const Divider(height: 1),
+                if (people.isNotEmpty) const Divider(height: 1),
                 ListTile(
-                  leading: Icon(Icons.add_circle_outline, color: AppColors.gold),
+                  leading: Icon(
+                    Icons.add_circle_outline,
+                    color: AppColors.gold,
+                  ),
                   title: const Text('Add someone'),
                   onTap: () => _editPerson(context, controller, people, null),
                 ),
@@ -245,35 +124,32 @@ class DuaRemindersScreen extends StatelessWidget {
             ),
           ),
           Padding(
-            padding: const EdgeInsets.fromLTRB(4, 10, 4, 0),
+            padding: const EdgeInsets.fromLTRB(4, 8, 4, 0),
             child: Text(
-              'Du\'as of forgiveness are for Muslim loved ones. For anyone '
-              'else, ask Allah for guidance. Your list stays on this phone.',
+              'Your list stays on this phone.',
               style: TextStyle(fontSize: 12, color: AppColors.textMuted),
             ),
           ),
           const SizedBox(height: 16),
-          OutlinedButton.icon(
-            icon: const Icon(Icons.play_circle_outline),
-            label: const Text('Preview the card'),
-            style: OutlinedButton.styleFrom(
-              foregroundColor: AppColors.gold,
-              side: BorderSide(color: AppColors.gold),
-              padding: const EdgeInsets.symmetric(vertical: 14),
-            ),
-            onPressed:
-                () => Navigator.of(context).push(
-                  MaterialPageRoute(
-                    fullscreenDialog: true,
-                    builder:
-                        (_) => DuaCardScreen(
-                          people: people,
-                          seconds: settings.duaCardSeconds,
-                        ),
-                  ),
+          const _SectionHeader('Reminders'),
+          Card(
+            child: ListTile(
+              title: const Text('Next reminder'),
+              subtitle: Text(
+                !enabled
+                    ? 'Off'
+                    : nextDua == null
+                    ? 'None scheduled'
+                    : formatDateTime(nextDua.scheduledAt.toLocal()),
+              ),
+              trailing: TextButton(
+                onPressed: () => Navigator.of(context).push(
+                  MaterialPageRoute(builder: (_) => const _DuaSettingsScreen()),
                 ),
+                child: const Text('Edit'),
+              ),
+            ),
           ),
-          const SizedBox(height: 24),
         ],
       ),
     );
@@ -287,7 +163,8 @@ class DuaRemindersScreen extends StatelessWidget {
   ) async {
     final result = await showDialog<DuaPerson>(
       context: context,
-      builder: (_) => _PersonDialog(existing: index == null ? null : people[index]),
+      builder: (_) =>
+          _PersonDialog(existing: index == null ? null : people[index]),
     );
     if (result == null) return;
     final next = [...people];
@@ -300,41 +177,533 @@ class DuaRemindersScreen extends StatelessWidget {
   }
 }
 
-class _IntroCard extends StatelessWidget {
+bool _hasPersonalName(DuaPerson person) {
+  if (person.relation.isParent) return false;
+  final name = person.name.trim();
+  return name.isNotEmpty && name != person.relation.label;
+}
+
+String _personTitle(DuaPerson person) {
+  if (_hasPersonalName(person)) return person.name.trim();
+  return translateSalah(salahLang, person.relation.label);
+}
+
+String _personSubtitle(DuaPerson person) {
+  final status = translateSalah(
+    salahLang,
+    person.deceased ? 'Passed away' : 'Living',
+  );
+  final words = translateSalah(salahLang, person.displayMode.label);
+  if (!_hasPersonalName(person)) return '$status • $words';
+  return '${translateSalah(salahLang, person.relation.label)} • $status • $words';
+}
+
+String _duaTimeLabel(DuaTime time) {
+  if (time.isClock) {
+    final clock = DateTime(2020, 1, 1, time.minuteOfDay ~/ 60, time.minuteOfDay % 60);
+    return '${translateSalah(salahLang, formatTime(clock))} · ${translateSalah(salahLang, 'Daily')}';
+  }
+  if (time.anchor == DuaAnchor.lastThird) {
+    return translateSalah(salahLang, time.anchor.label);
+  }
+  return translateSalah(
+    salahLang,
+    '${time.leadMinutes} min before ${time.anchor.label}',
+  );
+}
+
+/// The time dialog's hour field does not take focus on its own, so the
+/// number pad would stay closed until a second tap. Focus that field once
+/// the dialog has laid out.
+class _OpenHourKeypad extends StatefulWidget {
+  const _OpenHourKeypad({required this.child});
+  final Widget child;
+
+  @override
+  State<_OpenHourKeypad> createState() => _OpenHourKeypadState();
+}
+
+class _OpenHourKeypadState extends State<_OpenHourKeypad> {
+  var _retried = false;
+
+  @override
+  void initState() {
+    super.initState();
+    WidgetsBinding.instance.addPostFrameCallback((_) => _focusHour());
+  }
+
+  void _focusHour() {
+    if (!mounted) return;
+    var found = false;
+    void visit(Element element) {
+      if (found) return;
+      if (element.widget is EditableText) {
+        found = true;
+        (element.widget as EditableText).focusNode.requestFocus();
+        return;
+      }
+      element.visitChildren(visit);
+    }
+
+    context.visitChildElements(visit);
+    if (!found && !_retried) {
+      _retried = true;
+      Future<void>.delayed(const Duration(milliseconds: 250), _focusHour);
+    }
+  }
+
+  @override
+  Widget build(BuildContext context) => widget.child;
+}
+
+class _DuaSettingsScreen extends StatelessWidget {
+  const _DuaSettingsScreen();
+
+  @override
+  Widget build(BuildContext context) {
+    final controller = context.watch<AppController>();
+    final settings = controller.settings;
+    final notificationsOn = settings.notificationsEnabled;
+    return Scaffold(
+      appBar: AppBar(title: const Text('Settings')),
+      body: ListView(
+        padding: const EdgeInsets.fromLTRB(16, 8, 16, 24),
+        children: [
+          const _SectionHeader('Reminders'),
+          Card(
+            child: Column(
+              children: [
+                SwitchListTile(
+                  title: const Text('Enable reminders'),
+                  subtitle: Text(
+                    !notificationsOn
+                        ? 'Turn on prayer reminders in Settings first.'
+                        : !settings.hasLocation
+                        ? 'Set your location first — the reminders follow the prayer times.'
+                        : 'A gentle notification. Tap it to open a quiet moment to make du\'a.',
+                    style: _hint,
+                  ),
+                  value: notificationsOn && settings.duaReminderEnabled,
+                  onChanged: notificationsOn
+                      ? (v) => controller.updateSettings(
+                          settings.copyWith(duaReminderEnabled: v),
+                        )
+                      : null,
+                ),
+                for (var i = 0; i < settings.duaTimes.length; i++) ...[
+                  const Divider(height: 1),
+                  ListTile(
+                    dense: true,
+                    title: Text(_duaTimeLabel(settings.duaTimes[i])),
+                    trailing: IconButton(
+                      icon: const Icon(Icons.delete_outline),
+                      tooltip: 'Remove',
+                      onPressed: () => _removeTime(controller, i),
+                    ),
+                    onTap: () => _editTime(context, controller, i),
+                  ),
+                ],
+                const Divider(height: 1),
+                ListTile(
+                  leading: Icon(Icons.add_circle_outline, color: AppColors.gold),
+                  title: const Text('Add reminder'),
+                  onTap: () => _addTime(context, controller),
+                ),
+                const Divider(height: 1),
+                SwitchListTile(
+                  title: const Text('Open full screen'),
+                  subtitle: Text(
+                    'Opens full screen on its own, like the prayer call screen.',
+                    style: _hint,
+                  ),
+                  value: settings.duaFullScreenEnabled,
+                  onChanged: (v) => controller.updateSettings(
+                    settings.copyWith(duaFullScreenEnabled: v),
+                  ),
+                ),
+              ],
+            ),
+          ),
+          const SizedBox(height: 16),
+          const _SectionHeader('Dua experience'),
+          Card(
+            child: Column(
+              children: [
+                ListTile(
+                  title: const Text('Dua duration'),
+                  subtitle: Padding(
+                    padding: const EdgeInsets.only(top: 8),
+                    child: SegmentedButton<int>(
+                      showSelectedIcon: false,
+                      style: _goldSegmentStyle,
+                      segments: const [
+                        ButtonSegment(value: 30, label: Text('30 seconds')),
+                        ButtonSegment(value: 60, label: Text('1 minute')),
+                      ],
+                      selected: {settings.duaCardSeconds},
+                      onSelectionChanged: (s) => controller.updateSettings(
+                        settings.copyWith(duaCardSeconds: s.first),
+                      ),
+                    ),
+                  ),
+                ),
+                const Divider(height: 1),
+                SwitchListTile(
+                  title: const Text('Vibration'),
+                  subtitle: Text(
+                    'A gentle pulse when your dua opens.',
+                    style: _hint,
+                  ),
+                  value: settings.duaVibrationEnabled,
+                  onChanged: (v) => controller.updateSettings(
+                    settings.copyWith(duaVibrationEnabled: v),
+                  ),
+                ),
+                const Divider(height: 1),
+                SwitchListTile(
+                  title: const Text('Ameen button'),
+                  subtitle: Text(
+                    'Off, the du\'a stays until the time is finished.',
+                    style: _hint,
+                  ),
+                  value: settings.duaAmeenEnabled,
+                  onChanged: (v) => controller.updateSettings(
+                    settings.copyWith(duaAmeenEnabled: v),
+                  ),
+                ),
+              ],
+            ),
+          ),
+        ],
+      ),
+    );
+  }
+
+  /// Hour and minute fields first, with the number pad already open.
+  /// The dialog's own button still opens the clock dial.
+  ///
+  /// Indonesian (and the other 24-hour app languages) keep hours 00–23 even
+  /// when the phone itself is set to a 12-hour clock. Otherwise the fields
+  /// look like 21.01 and then reject 20 as invalid.
+  Future<TimeOfDay?> _pickClock(BuildContext context, TimeOfDay initial) {
+    final localeFormat = MaterialLocalizations.of(context).timeOfDayFormat(
+      alwaysUse24HourFormat: false,
+    );
+    final localeUses24 = hourFormat(of: localeFormat) != HourFormat.h;
+    final use24 =
+        localeUses24 || MediaQuery.alwaysUse24HourFormatOf(context);
+    return showTimePicker(
+      context: context,
+      initialTime: initial,
+      initialEntryMode: TimePickerEntryMode.input,
+      builder: (context, child) => MediaQuery(
+        data: MediaQuery.of(context).copyWith(alwaysUse24HourFormat: use24),
+        child: _OpenHourKeypad(child: child!),
+      ),
+    );
+  }
+
+  Future<void> _addTime(BuildContext context, AppController controller) async {
+    final kind = await showModalBottomSheet<String>(
+      context: context,
+      builder: (sheet) => SafeArea(
+        child: Column(
+          mainAxisSize: MainAxisSize.min,
+          children: [
+            ListTile(
+              title: const Text('Before a prayer'),
+              onTap: () => Navigator.pop(sheet, 'before'),
+            ),
+            ListTile(
+              title: const Text('At a set time'),
+              onTap: () => Navigator.pop(sheet, 'clock'),
+            ),
+          ],
+        ),
+      ),
+    );
+    if (kind == null || !context.mounted) return;
+    final times = [...controller.settings.duaTimes];
+    if (kind == 'clock') {
+      final picked = await _pickClock(
+        context,
+        const TimeOfDay(hour: 21, minute: 0),
+      );
+      if (picked == null) return;
+      times.add(DuaTime.clock(picked.hour * 60 + picked.minute));
+    } else {
+      final next = nextFreeBeforeTime(times) ?? const DuaTime.before();
+      times.add(next);
+    }
+    await controller.updateSettings(
+      controller.settings.copyWith(duaTimes: uniqueDuaTimes(times)),
+    );
+  }
+
+  Future<void> _removeTime(AppController controller, int index) async {
+    final times = [...controller.settings.duaTimes]..removeAt(index);
+    await controller.updateSettings(
+      controller.settings.copyWith(duaTimes: uniqueDuaTimes(times)),
+    );
+  }
+
+  Future<void> _editTime(
+    BuildContext context,
+    AppController controller,
+    int index,
+  ) async {
+    final current = controller.settings.duaTimes[index];
+    if (current.isClock) {
+      final picked = await _pickClock(
+        context,
+        TimeOfDay(
+          hour: current.minuteOfDay ~/ 60,
+          minute: current.minuteOfDay % 60,
+        ),
+      );
+      if (picked == null) return;
+      final times = [...controller.settings.duaTimes];
+      times[index] = DuaTime.clock(picked.hour * 60 + picked.minute);
+      await controller.updateSettings(
+        controller.settings.copyWith(duaTimes: uniqueDuaTimes(times)),
+      );
+      return;
+    }
+    var minutes = current.leadMinutes;
+    var anchor = current.anchor;
+    final saved = await showDialog<bool>(
+      context: context,
+      builder: (dialog) => StatefulBuilder(
+        builder: (context, setLocal) => AlertDialog(
+          title: const Text('Before a prayer'),
+          content: Column(
+            mainAxisSize: MainAxisSize.min,
+            children: [
+              DropdownButton<int>(
+                isExpanded: true,
+                value: minutes,
+                items: [
+                  for (final n in kDuaLeadMinutes)
+                    DropdownMenuItem(value: n, child: Text('$n min')),
+                ],
+                onChanged: anchor == DuaAnchor.lastThird
+                    ? null
+                    : (v) => setLocal(() => minutes = v ?? minutes),
+              ),
+              DropdownButton<DuaAnchor>(
+                isExpanded: true,
+                value: anchor,
+                items: [
+                  for (final a in DuaAnchor.values)
+                    DropdownMenuItem(value: a, child: Text(a.label)),
+                ],
+                onChanged: (v) => setLocal(() => anchor = v ?? anchor),
+              ),
+            ],
+          ),
+          actions: [
+            TextButton(
+              onPressed: () => Navigator.pop(dialog, false),
+              child: const Text('Remove'),
+            ),
+            FilledButton(
+              onPressed: () => Navigator.pop(dialog, true),
+              child: const Text('Save'),
+            ),
+          ],
+        ),
+      ),
+    );
+    final times = [...controller.settings.duaTimes];
+    if (saved == null) return;
+    if (saved) {
+      times[index] = DuaTime.before(minutes: minutes, anchor: anchor);
+    } else {
+      times.removeAt(index);
+    }
+    await controller.updateSettings(
+      controller.settings.copyWith(duaTimes: uniqueDuaTimes(times)),
+    );
+  }
+}
+
+TextStyle get _hint => TextStyle(fontSize: 12, color: AppColors.textMuted);
+
+final _goldSegmentStyle = ButtonStyle(
+  foregroundColor: WidgetStateProperty.resolveWith((states) {
+    if (states.contains(WidgetState.selected)) return Colors.black;
+    return AppColors.textSecondary;
+  }),
+  backgroundColor: WidgetStateProperty.resolveWith((states) {
+    if (states.contains(WidgetState.selected)) return AppColors.gold;
+    return Colors.transparent;
+  }),
+);
+
+class _HadithEntry {
+  const _HadithEntry({
+    required this.title,
+    required this.text,
+    required this.source,
+  });
+  final String title;
+  final String text;
+  final String source;
+}
+
+// Shortened summaries, not verbatim quotations of the Prophet's ﷺ words
+// (the two hadith entries) or line-for-line Qur'an translations (the two
+// du'a entries) — each names its exact reference so it can be checked.
+const _hadithEntries = [
+  _HadithEntry(
+    title: 'An angel makes dua for you',
+    text:
+        'When you make dua for a fellow Muslim in their absence, an angel '
+        'says, "Ameen, and may you receive the same."',
+    source: 'Sahih Muslim 2733',
+  ),
+  _HadithEntry(
+    title: 'A righteous child\'s dua',
+    text:
+        'When a person dies, their deeds end except for three: ongoing '
+        'charity, beneficial knowledge, and a righteous child who prays '
+        'for them.',
+    source: 'Sahih Muslim 1631',
+  ),
+  _HadithEntry(
+    title: 'A dua for your parents and believers',
+    text:
+        'Our Lord, forgive me, my parents, and the believers on the Day '
+        'of Reckoning.',
+    source: 'Qur\'an 14:41',
+  ),
+  _HadithEntry(
+    title: 'A dua for those who came before us',
+    text:
+        'Our Lord, forgive us and our fellow believers who preceded us '
+        'in faith.',
+    source: 'Qur\'an 59:10',
+  ),
+];
+
+/// Compact, swipeable card: one hadith at a time, with small page-indicator
+/// dots below. Doesn't rotate on its own — only a swipe changes the page.
+class _HadithCard extends StatefulWidget {
+  const _HadithCard();
+
+  @override
+  State<_HadithCard> createState() => _HadithCardState();
+}
+
+class _HadithCardState extends State<_HadithCard> {
+  final _pageController = PageController();
+  int _page = 0;
+
+  @override
+  void dispose() {
+    _pageController.dispose();
+    super.dispose();
+  }
+
   @override
   Widget build(BuildContext context) {
     return Container(
-      padding: const EdgeInsets.all(16),
+      padding: const EdgeInsets.fromLTRB(16, 12, 16, 10),
       decoration: BoxDecoration(
         color: AppColors.gold.withValues(alpha: 0.06),
         borderRadius: BorderRadius.circular(12),
         border: Border.all(color: AppColors.gold.withValues(alpha: 0.35)),
       ),
       child: Column(
-        crossAxisAlignment: CrossAxisAlignment.start,
+        crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
-          Text(
-            'A righteous child who prays for them',
-            style: TextStyle(
-              fontSize: 16,
-              fontWeight: FontWeight.w700,
-              color: AppColors.gold,
-            ),
+          // A hidden copy of every hadith reserves the height of the
+          // tallest one (correct at any text size or language), while the
+          // PageView on top is the only thing that actually paints and
+          // handles the swipe.
+          Stack(
+            children: [
+              for (final e in _hadithEntries)
+                Visibility(
+                  visible: false,
+                  maintainState: true,
+                  maintainAnimation: true,
+                  maintainSize: true,
+                  child: _HadithContent(e),
+                ),
+              Positioned.fill(
+                child: PageView.builder(
+                  controller: _pageController,
+                  itemCount: _hadithEntries.length,
+                  onPageChanged: (i) => setState(() => _page = i),
+                  itemBuilder: (context, i) =>
+                      _HadithContent(_hadithEntries[i]),
+                ),
+              ),
+            ],
           ),
-          const SizedBox(height: 6),
-          Text(
-            'When a person dies, their deeds end except three: ongoing '
-            'charity, beneficial knowledge, and a righteous child who makes '
-            'du\'a for them. (Sahih Muslim)\n\nIt is easy to forget the '
-            'people we love. Get a gentle reminder to make du\'a for them.',
-            style: TextStyle(
-              fontSize: 13.5,
-              height: 1.45,
-              color: AppColors.textSecondary,
-            ),
+          const SizedBox(height: 8),
+          Row(
+            mainAxisAlignment: MainAxisAlignment.center,
+            children: [
+              for (var i = 0; i < _hadithEntries.length; i++)
+                AnimatedContainer(
+                  duration: const Duration(milliseconds: 200),
+                  margin: const EdgeInsets.symmetric(horizontal: 3),
+                  width: i == _page ? 7 : 6,
+                  height: i == _page ? 7 : 6,
+                  decoration: BoxDecoration(
+                    shape: BoxShape.circle,
+                    color: i == _page
+                        ? AppColors.gold
+                        : AppColors.gold.withValues(alpha: 0.3),
+                  ),
+                ),
+            ],
           ),
         ],
       ),
+    );
+  }
+}
+
+class _HadithContent extends StatelessWidget {
+  const _HadithContent(this.entry);
+  final _HadithEntry entry;
+
+  @override
+  Widget build(BuildContext context) {
+    return Column(
+      mainAxisSize: MainAxisSize.min,
+      crossAxisAlignment: CrossAxisAlignment.start,
+      children: [
+        Text(
+          entry.title,
+          style: TextStyle(
+            fontSize: 15,
+            fontWeight: FontWeight.w700,
+            color: AppColors.gold,
+          ),
+        ),
+        const SizedBox(height: 4),
+        Text(
+          entry.text,
+          // Sub-pixel rounding at the wrap boundary can otherwise clip the
+          // last letter of a line (e.g. "and" reading as "an"); visible
+          // lets that sliver paint instead of being cut off.
+          overflow: TextOverflow.visible,
+          style: TextStyle(
+            fontSize: 13,
+            height: 1.4,
+            color: AppColors.textSecondary,
+          ),
+        ),
+        const SizedBox(height: 4),
+        Text(
+          entry.source,
+          style: TextStyle(fontSize: 11.5, color: AppColors.textMuted),
+        ),
+      ],
     );
   }
 }
@@ -374,15 +743,20 @@ class _PersonDialogState extends State<_PersonDialog> {
   late DuaRelation _relation;
   late bool _isFemale;
   late bool _deceased;
+  late DuaDisplayMode _displayMode;
 
   @override
   void initState() {
     super.initState();
     final e = widget.existing;
-    _name = TextEditingController(text: e?.name ?? '');
+    final stored = e?.name.trim() ?? '';
+    _name = TextEditingController(
+      text: e != null && stored == e.relation.label ? '' : stored,
+    );
     _relation = e?.relation ?? DuaRelation.mother;
     _isFemale = e?.isFemale ?? (_relation.isFemale ?? false);
     _deceased = e?.deceased ?? false;
+    _displayMode = e?.displayMode ?? DuaDisplayMode.suggested;
   }
 
   @override
@@ -392,7 +766,7 @@ class _PersonDialogState extends State<_PersonDialog> {
   }
 
   void _save() {
-    final typed = _name.text.trim();
+    final typed = _relation.isParent ? '' : _name.text.trim();
     Navigator.of(context).pop(
       DuaPerson(
         id:
@@ -402,47 +776,84 @@ class _PersonDialogState extends State<_PersonDialog> {
         relation: _relation,
         isFemale: _isFemale,
         deceased: _deceased,
+        displayMode: _displayMode,
       ),
     );
   }
 
   @override
   Widget build(BuildContext context) {
-    return AlertDialog(
-      title: Text(widget.existing == null ? 'Add someone' : 'Edit'),
-      content: SingleChildScrollView(
+    return Dialog(
+      insetPadding: const EdgeInsets.symmetric(horizontal: 24, vertical: 24),
+      child: Padding(
+        padding: const EdgeInsets.fromLTRB(20, 16, 20, 8),
         child: Column(
           mainAxisSize: MainAxisSize.min,
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
-            TextField(
-              controller: _name,
-              textCapitalization: TextCapitalization.words,
-              decoration: InputDecoration(
-                labelText: translateSalah(salahLang, 'Name'),
-                hintText: translateSalah(salahLang, _relation.label),
-              ),
+            Text(
+              widget.existing == null ? 'Add someone' : 'Edit',
+              style: Theme.of(context).textTheme.titleLarge,
             ),
-            const SizedBox(height: 16),
+            const SizedBox(height: 12),
+            Flexible(
+              fit: FlexFit.loose,
+              child: SingleChildScrollView(
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+            if (!_relation.isParent) ...[
+              TextField(
+                controller: _name,
+                textCapitalization: TextCapitalization.words,
+                decoration: InputDecoration(
+                  isDense: true,
+                  labelText: translateSalah(salahLang, 'Name'),
+                  hintText: translateSalah(salahLang, _relation.label),
+                ),
+              ),
+              const SizedBox(height: 16),
+            ],
             Text(
               'Relationship',
               style: TextStyle(fontSize: 12, color: AppColors.textSecondary),
             ),
             const SizedBox(height: 8),
             Wrap(
-              spacing: 8,
-              runSpacing: 4,
+              spacing: 6,
+              runSpacing: 2,
               children: [
                 for (final r in DuaRelation.values)
                   ChoiceChip(
-                    label: Text(r.label),
+                    visualDensity: VisualDensity.compact,
+                    materialTapTargetSize: MaterialTapTargetSize.shrinkWrap,
+                    labelPadding: const EdgeInsets.symmetric(horizontal: 4),
+                    // The theme's chipTheme.labelStyle is a flat color
+                    // applied to both selected and unselected chips alike
+                    // (Flutter's ChipThemeData has no per-state text
+                    // style), which reads fine unselected but leaves
+                    // low-contrast text on a selected (solid accent-
+                    // colored) chip in every one of the 8 color themes.
+                    // Overriding per-chip here, same pattern as the
+                    // reference screen's FilterChips, fixes that for all
+                    // of them: a color guaranteed to contrast with
+                    // [AppColors.gold] when selected.
+                    label: Text(
+                      r.label,
+                      style: TextStyle(
+                        fontSize: 13,
+                        color: _relation == r
+                            ? AppColors.onGold
+                            : AppColors.textSecondary,
+                      ),
+                    ),
                     selected: _relation == r,
-                    onSelected:
-                        (_) => setState(() {
-                          _relation = r;
-                          final implied = r.isFemale;
-                          if (implied != null) _isFemale = implied;
-                        }),
+                    selectedColor: AppColors.gold,
+                    onSelected: (_) => setState(() {
+                      _relation = r;
+                      final implied = r.isFemale;
+                      if (implied != null) _isFemale = implied;
+                    }),
                   ),
               ],
             ),
@@ -458,23 +869,68 @@ class _PersonDialogState extends State<_PersonDialog> {
                 onSelectionChanged: (s) => setState(() => _isFemale = s.first),
               ),
             ],
+            const SizedBox(height: 12),
+            Text(
+              'Du\'as of forgiveness are for Muslim loved ones. For anyone '
+              'else, ask Allah for guidance.',
+              style: TextStyle(fontSize: 12, color: AppColors.textMuted),
+            ),
             const SizedBox(height: 8),
-            SwitchListTile(
-              contentPadding: EdgeInsets.zero,
-              title: const Text('Passed away'),
-              value: _deceased,
-              onChanged: (v) => setState(() => _deceased = v),
+            SegmentedButton<bool>(
+              showSelectedIcon: false,
+              style: _goldSegmentStyle,
+              segments: const [
+                ButtonSegment(value: false, label: Text('Living')),
+                ButtonSegment(value: true, label: Text('Passed away')),
+              ],
+              selected: {_deceased},
+              onSelectionChanged: (s) => setState(() => _deceased = s.first),
+            ),
+            const SizedBox(height: 12),
+            Text(
+              'Du\'a',
+              style: TextStyle(fontSize: 12, color: AppColors.textSecondary),
+            ),
+            const SizedBox(height: 6),
+            SegmentedButton<DuaDisplayMode>(
+              showSelectedIcon: false,
+              style: _goldSegmentStyle,
+              segments: [
+                for (final mode in DuaDisplayMode.values)
+                  ButtonSegment(
+                    value: mode,
+                    label: Text(
+                      mode == DuaDisplayMode.suggested
+                          ? 'Suggested'
+                          : 'Own words',
+                    ),
+                  ),
+              ],
+              selected: {_displayMode},
+              onSelectionChanged: (s) =>
+                  setState(() => _displayMode = s.first),
+            ),
+                  ],
+                ),
+              ),
+            ),
+            const SizedBox(height: 4),
+            Align(
+              alignment: AlignmentDirectional.centerEnd,
+              child: Row(
+                mainAxisSize: MainAxisSize.min,
+                children: [
+                  TextButton(
+                    onPressed: () => Navigator.of(context).pop(),
+                    child: const Text('Cancel'),
+                  ),
+                  FilledButton(onPressed: _save, child: const Text('Save')),
+                ],
+              ),
             ),
           ],
         ),
       ),
-      actions: [
-        TextButton(
-          onPressed: () => Navigator.of(context).pop(),
-          child: const Text('Cancel'),
-        ),
-        FilledButton(onPressed: _save, child: const Text('Save')),
-      ],
     );
   }
 }

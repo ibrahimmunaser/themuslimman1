@@ -28,6 +28,10 @@ class AthanPlayer {
   /// call screen, which still rings via vibration.
   Future<void> play({AthanSound? sound}) async {
     if (_disposed) return;
+    // A prayer entering can ask twice, a couple of seconds apart: the
+    // foreground watch and the alarm that brings the app forward. The
+    // recording already playing is the one the user should hear.
+    if (_player?.state == PlayerState.playing) return;
     try {
       final player = _player ??= AudioPlayer();
       // AthanSound.assetPath is "assets/audio/…" (matches pubspec); the

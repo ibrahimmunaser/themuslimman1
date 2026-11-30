@@ -12,6 +12,7 @@ import { Navbar } from "@/components/landing/navbar";
 import { Footer } from "@/components/landing/footer";
 import { Part1FullPreview } from "@/components/landing/part1-full-preview";
 import { WatchPreviewButton } from "@/components/landing/watch-preview-button";
+import { StoreBadges } from "@/components/landing/store-badges";
 import { HomepageTracker } from "@/components/landing/homepage-tracker";
 import { getCurrentUser } from "@/lib/auth";
 import { FREE_PART_NUMBER, hasActiveCourseAccess } from "@/lib/access";
@@ -123,6 +124,15 @@ export default async function LandingPage() {
                   {siteT(lang, "heroPreviewCaption")}
                 </p>
               </FadeUp>
+
+              <FadeUp delay={0.3}>
+                <p className="text-xs font-bold text-gradient-gold uppercase tracking-wide text-center mt-8 mb-3">
+                  {siteT(lang, "footMobileApp")}
+                </p>
+                <div className="flex justify-center">
+                  <StoreBadges lang={lang} />
+                </div>
+              </FadeUp>
             </div>
         </div>
       </section>
@@ -185,7 +195,7 @@ export default async function LandingPage() {
       {/* ============================================================
           3. CURRICULUM — existing lesson titles
       ============================================================ */}
-      <section className="py-12 border-t border-gold/15">
+      <section className="py-12 border-t border-gold/40">
         <div className="max-w-3xl mx-auto px-4 sm:px-6">
           <div className="text-center mb-6">
             <h2 className="text-2xl sm:text-3xl font-bold mb-2">{siteT(lang, "curriculumTitle")}</h2>
@@ -195,12 +205,12 @@ export default async function LandingPage() {
             {eras.map((era) => {
               const eraParts = parts.filter((part) => part.era === era.id);
               return (
-                <details key={era.id} className="group rounded-xl border border-gold/20 bg-surface overflow-hidden">
+                <details key={era.id} className="group rounded-xl border border-gold/50 bg-surface overflow-hidden">
                   <summary className="flex cursor-pointer list-none items-center justify-between gap-4 px-5 py-4 font-semibold text-text hover:bg-surface-raised">
                     <span>{era.label}</span>
                     <span className="text-xs font-medium text-text-muted">{eraParts.length}</span>
                   </summary>
-                  <ol className="border-t border-gold/15 px-5 py-3 space-y-1.5">
+                  <ol className="border-t border-gold/40 px-5 py-3 space-y-1.5">
                     {eraParts.map((part) => (
                       <li key={part.id} className="flex items-baseline justify-between gap-3 text-sm">
                         <span className="text-text-secondary">
@@ -261,7 +271,7 @@ export default async function LandingPage() {
       {/* ============================================================
           6. FAQ
       ============================================================ */}
-      <section id="faq" className="py-12 border-t border-gold/15">
+      <section id="faq" className="py-12 border-t border-gold/40">
         <div className="max-w-2xl mx-auto px-4 sm:px-6">
           <h2 className="text-2xl sm:text-3xl font-bold mb-6 text-center">{siteT(lang, "faqTitle")}</h2>
 
@@ -296,7 +306,7 @@ export default async function LandingPage() {
             ].map((item) => (
               <details
                 key={item.q}
-                className="group rounded-xl border border-gold/20 bg-surface overflow-hidden"
+                className="group rounded-xl border border-gold/50 bg-surface overflow-hidden"
                 open={item.open}
               >
                 <summary className="flex items-center justify-between gap-4 px-5 py-4 cursor-pointer list-none font-semibold text-text hover:bg-surface-raised transition-colors">
@@ -306,7 +316,7 @@ export default async function LandingPage() {
                     aria-hidden
                   />
                 </summary>
-                <div className="px-5 pb-5 pt-1 text-sm text-text-secondary leading-relaxed border-t border-gold/15">
+                <div className="px-5 pb-5 pt-1 text-sm text-text-secondary leading-relaxed border-t border-gold/40">
                   {item.a === "SUBSCRIPTION_PRICE" ? (
                     <>
                       {siteT(lang, "yesShort")} — <span dir="ltr">{formatPrice(countryPrice.monthlyAmountCents)}</span>

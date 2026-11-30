@@ -8,6 +8,7 @@ import '../../../core/providers/auth_provider.dart';
 import '../../../core/providers/iap_provider.dart';
 import '../../../core/theme/app_colors.dart';
 import '../../../core/widgets/adaptive_icons.dart';
+import '../../../core/widgets/guest_website_access_sheet.dart';
 import '../../../core/widgets/legal_web_screen.dart';
 import '../../../core/widgets/subscription_legal_text.dart';
 import '../../../core/utils/refund_copy.dart';
@@ -265,47 +266,30 @@ class _PricingScreenState extends ConsumerState<PricingScreen> {
                   ),
                 ),
                 const SizedBox(height: 28),
-                FilledButton(
-                  onPressed: () {
-                    Navigator.of(context).pop();
-                    context.go('/dashboard');
-                  },
-                  style: FilledButton.styleFrom(
-                    backgroundColor: AppColors.gold,
-                    foregroundColor: Colors.black,
-                    minimumSize: const Size.fromHeight(50),
-                    shape: RoundedRectangleBorder(
-                      borderRadius: BorderRadius.circular(14),
-                    ),
-                  ),
-                  child: Text(
-                    t(lang, 'startLearning'),
-                    style: const TextStyle(
-                      fontSize: 16,
-                      fontWeight: FontWeight.w700,
-                    ),
-                  ),
-                ),
-                if (isAnonymous) ...[
-                  const SizedBox(height: 10),
-                  // Optional, clearly skippable — see doc comment above.
-                  // Purely for cross-device sync; tapping "Start Learning"
-                  // above already grants full access to what was just
-                  // bought with zero extra steps.
-                  TextButton(
+                if (isAnonymous)
+                  GuestWebsiteAccessActions(lang: lang)
+                else
+                  FilledButton(
                     onPressed: () {
                       Navigator.of(context).pop();
-                      context.go('/signup');
+                      context.go('/dashboard');
                     },
+                    style: FilledButton.styleFrom(
+                      backgroundColor: AppColors.gold,
+                      foregroundColor: AppColors.onGold,
+                      minimumSize: const Size.fromHeight(50),
+                      shape: RoundedRectangleBorder(
+                        borderRadius: BorderRadius.circular(14),
+                      ),
+                    ),
                     child: Text(
-                      t(lang, 'createAccountSyncDevices'),
-                      style: TextStyle(
-                        color: AppColors.textMuted,
-                        fontSize: 13,
+                      t(lang, 'startLearning'),
+                      style: const TextStyle(
+                        fontSize: 16,
+                        fontWeight: FontWeight.w700,
                       ),
                     ),
                   ),
-                ],
               ],
             ),
           ),
@@ -701,35 +685,28 @@ class _PricingScreenState extends ConsumerState<PricingScreen> {
 
           const SizedBox(height: 16),
 
-          Center(
-            child: TextButton.icon(
-              onPressed: busy
-                  ? null
-                  : () async {
-                      final ready = await ref
-                          .read(authProvider.notifier)
-                          .ensureSession();
-                      if (!ready || !ref.read(authProvider).isLoggedIn) {
-                        _snack(
-                          ref.read(authProvider).error ??
-                              t(lang, 'couldNotRestore'),
-                        );
-                        return;
-                      }
-                      await ref.read(iapProvider.notifier).restorePurchases();
-                    },
-              icon: Icon(
-                Icons.restore_rounded,
-                size: 17,
-                color: AppColors.textMuted,
-              ),
-              label: Text(
-                t(lang, 'restorePurchases'),
-                style: TextStyle(
-                  color: AppColors.textMuted,
-                  fontSize: 13,
-                ),
-              ),
+          OutlinedButton.icon(
+            onPressed: busy
+                ? null
+                : () async {
+                    final ready = await ref
+                        .read(authProvider.notifier)
+                        .ensureSession();
+                    if (!ready || !ref.read(authProvider).isLoggedIn) {
+                      _snack(
+                        ref.read(authProvider).error ??
+                            t(lang, 'couldNotRestore'),
+                      );
+                      return;
+                    }
+                    await ref.read(iapProvider.notifier).restorePurchases();
+                  },
+            icon: Icon(Icons.restore_rounded, color: AppColors.gold),
+            label: Text(t(lang, 'restorePurchases')),
+            style: OutlinedButton.styleFrom(
+              foregroundColor: AppColors.gold,
+              side: BorderSide(color: AppColors.gold),
+              minimumSize: const Size.fromHeight(48),
             ),
           ),
 

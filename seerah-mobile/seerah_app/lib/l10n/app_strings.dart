@@ -26,7 +26,11 @@ const Map<String, Map<String, String>> _kStrings = {
     'ar': 'تابع الجزء {n}: {title}',
     'fr': 'Continuer la partie {n} : {title}',
   },
-  'nextPrayer': {'en': 'Next prayer', 'ar': 'الصلاة التالية', 'fr': 'Prochaine prière'},
+  'nextPrayer': {
+    'en': 'Next prayer',
+    'ar': 'الصلاة التالية',
+    'fr': 'Prochaine prière',
+  },
   'prayerTimesUnavailable': {
     'en': 'Set your location to see prayer times',
     'ar': 'حدد موقعك لعرض أوقات الصلاة',
@@ -42,20 +46,295 @@ const Map<String, Map<String, String>> _kStrings = {
   'back': {'en': 'Back', 'ar': 'رجوع', 'fr': 'Retour'},
   'language': {'en': 'Language', 'ar': 'اللغة', 'fr': 'Langue'},
   'appearance': {'en': 'Appearance', 'ar': 'المظهر', 'fr': 'Apparence'},
-  'themeBlackGold': {'en': 'Black & Gold', 'ar': 'أسود وذهبي', 'fr': 'Noir et or', 'id': 'Hitam & Emas', 'ms': 'Hitam & Emas', 'zh': '黑金', 'ru': 'Чёрный и золотой', 'sw': 'Nyeusi na Dhahabu', 'es': 'Negro y Dorado', 'de': 'Schwarz & Gold', 'tr': 'Siyah ve Altın', 'hi': 'काला और सुनहरा', 'ur': 'کالا اور سنہرا', 'bn': 'কালো ও সোনালি', 'fa': 'مشکی و طلایی'},
-  'themeEmeraldNight': {'en': 'Emerald Night', 'ar': 'ليل زمردي', 'fr': 'Nuit émeraude', 'id': 'Malam Zamrud', 'ms': 'Malam Zamrud', 'zh': '翡翠之夜', 'ru': 'Изумрудная ночь', 'sw': 'Usiku wa Zumaridi', 'es': 'Noche Esmeralda', 'de': 'Smaragdnacht', 'tr': 'Zümrüt Gece', 'hi': 'पन्ना रात्रि', 'ur': 'زمردی رات', 'bn': 'পান্না রাত', 'fa': 'شب زمردی'},
-  'themeMidnightBlue': {'en': 'Midnight Blue', 'ar': 'أزرق منتصف الليل', 'fr': 'Bleu de minuit', 'id': 'Biru Tengah Malam', 'ms': 'Biru Tengah Malam', 'zh': '午夜蓝', 'ru': 'Полуночный синий', 'sw': 'Bluu ya Usiku wa Manane', 'es': 'Azul Medianoche', 'de': 'Mitternachtsblau', 'tr': 'Gece Yarısı Mavisi', 'hi': 'मध्यरात्रि नीला', 'ur': 'نصف شب نیلا', 'bn': 'মধ্যরাতের নীল', 'fa': 'آبی نیمه\u200cشب'},
-  'themeRoyalPlum': {'en': 'Royal Plum', 'ar': 'بنفسجي ملكي', 'fr': 'Prune royale', 'id': 'Ungu Kerajaan', 'ms': 'Ungu Diraja', 'zh': '皇家紫', 'ru': 'Королевская слива', 'sw': 'Zambarau ya Kifalme', 'es': 'Ciruela Real', 'de': 'Königspflaume', 'tr': 'Kraliyet Eriği', 'hi': 'शाही बेर', 'ur': 'شاہی آلوبخارا', 'bn': 'রাজকীয় বরই', 'fa': 'آلوی سلطنتی'},
-  'themeWarmMocha': {'en': 'Warm Mocha', 'ar': 'موكا دافئ', 'fr': 'Moka chaleureux', 'id': 'Moka Hangat', 'ms': 'Moka Hangat', 'zh': '暖摩卡', 'ru': 'Тёплая мокка', 'sw': 'Moka ya Joto', 'es': 'Moca Cálido', 'de': 'Warmer Mocha', 'tr': 'Sıcak Mokka', 'hi': 'गर्म मोका', 'ur': 'گرم موکا', 'bn': 'উষ্ণ মোকা', 'fa': 'موکای گرم'},
-  'themeIvoryForest': {'en': 'Ivory & Forest', 'ar': 'عاجي وغابي', 'fr': 'Ivoire et forêt', 'id': 'Gading & Hutan', 'ms': 'Gading & Hutan', 'zh': '象牙与森林', 'ru': 'Слоновая кость и лес', 'sw': 'Pembe na Msitu', 'es': 'Marfil y Bosque', 'de': 'Elfenbein & Wald', 'tr': 'Fildişi ve Orman', 'hi': 'हाथीदांत और वन', 'ur': 'ہاتھی دانت اور جنگل', 'bn': 'হাতির দাঁত ও বন', 'fa': 'عاجی و جنگلی'},
-  'themeSoftSage': {'en': 'Soft Sage', 'ar': 'أخضر مريمية هادئ', 'fr': 'Sauge douce', 'id': 'Sage Lembut', 'ms': 'Sage Lembut', 'zh': '柔和鼠尾草', 'ru': 'Нежный шалфей', 'sw': 'Kijani Laini cha Sage', 'es': 'Salvia Suave', 'de': 'Sanftes Salbeigrün', 'tr': 'Yumuşak Adaçayı', 'hi': 'मुलायम सेज', 'ur': 'نرم سیج', 'bn': 'নরম সেজ', 'fa': 'مریم\u200cگلی ملایم'},
-  'themeSandTerracotta': {'en': 'Sand & Terracotta', 'ar': 'رملي وطيني', 'fr': 'Sable et terre cuite', 'id': 'Pasir & Terakota', 'ms': 'Pasir & Terakota', 'zh': '沙色与赤陶', 'ru': 'Песочный и терракотовый', 'sw': 'Mchanga na Terakota', 'es': 'Arena y Terracota', 'de': 'Sand & Terrakotta', 'tr': 'Kum ve Terrakota', 'hi': 'रेत और टेराकोटा', 'ur': 'ریت اور ٹیراکوٹا', 'bn': 'বালি ও টেরাকোটা', 'fa': 'شنی و سفالی'},
-  'themeObsidianSilver': {'en': 'Obsidian & Silver', 'ar': 'سبج وفضي', 'fr': 'Obsidienne et argent', 'id': 'Obsidian & Perak', 'ms': 'Obsidian & Perak', 'zh': '黑曜石与银', 'ru': 'Обсидиан и серебро', 'sw': 'Obsidiani na Fedha', 'es': 'Obsidiana y Plata', 'de': 'Obsidian & Silber', 'tr': 'Obsidyen ve Gümüş', 'hi': 'ऑब्सीडियन और चांदी', 'ur': 'اوبسیڈین اور چاندی', 'bn': 'অবসিডিয়ান ও রুপা', 'fa': 'ابسیدین و نقره\u200cای'},
-  'themeOceanTeal': {'en': 'Ocean Teal', 'ar': 'أزرق محيطي', 'fr': 'Bleu océan', 'id': 'Teal Samudra', 'ms': 'Teal Lautan', 'zh': '海洋青', 'ru': 'Океанический бирюзовый', 'sw': 'Rangi ya Bahari ya Teal', 'es': 'Turquesa Oceánico', 'de': 'Ozean-Türkis', 'tr': 'Okyanus Camgöbeği', 'hi': 'महासागर टील', 'ur': 'سمندری فیروزی', 'bn': 'সমুদ্র টিল', 'fa': 'فیروزه\u200cای اقیانوسی'},
-  'themeBurgundyRose': {'en': 'Burgundy & Rose', 'ar': 'عنابي ووردي', 'fr': 'Bordeaux et rose', 'id': 'Burgundi & Mawar', 'ms': 'Burgundi & Mawar', 'zh': '酒红与玫瑰', 'ru': 'Бордовый и розовый', 'sw': 'Zambarau Nyekundu na Waridi', 'es': 'Borgoña y Rosa', 'de': 'Burgund & Rosé', 'tr': 'Bordo ve Gül', 'hi': 'बरगंडी और गुलाब', 'ur': 'برگنڈی اور گلابی', 'bn': 'বার্গান্ডি ও গোলাপ', 'fa': 'زرشکی و رز'},
-  'themePearlSapphire': {'en': 'Pearl & Sapphire', 'ar': 'لؤلؤي وياقوتي', 'fr': 'Perle et saphir', 'id': 'Mutiara & Safir', 'ms': 'Mutiara & Nilam', 'zh': '珍珠与蓝宝石', 'ru': 'Жемчуг и сапфир', 'sw': 'Lulu na Yakuti', 'es': 'Perla y Zafiro', 'de': 'Perle & Saphir', 'tr': 'İnci ve Safir', 'hi': 'मोती और नीलम', 'ur': 'موتی اور نیلم', 'bn': 'মুক্তা ও নীলকান্তমণি', 'fa': 'مروارید و یاقوت کبود'},
-  'themeBlushRosewood': {'en': 'Blush & Rosewood', 'ar': 'وردي وخشب الورد', 'fr': 'Rose poudré et bois de rose', 'id': 'Merah Muda & Kayu Mawar', 'ms': 'Merah Jambu & Kayu Mawar', 'zh': '腮红与玫瑰木', 'ru': 'Румянец и розовое дерево', 'sw': 'Waridi Hafifu na Mti wa Waridi', 'es': 'Rubor y Palo de Rosa', 'de': 'Blush & Rosenholz', 'tr': 'Allık ve Gül Ağacı', 'hi': 'ब्लश और रोज़वुड', 'ur': 'بلش اور روزووڈ', 'bn': 'ব্লাশ ও রোজউড', 'fa': 'صورتی ملایم و چوب گل سرخ'},
-  'themeOliveLinen': {'en': 'Olive & Linen', 'ar': 'زيتوني وكتاني', 'fr': 'Olive et lin', 'id': 'Zaitun & Linen', 'ms': 'Zaitun & Linen', 'zh': '橄榄与亚麻', 'ru': 'Оливковый и льняной', 'sw': 'Zaituni na Kitani', 'es': 'Oliva y Lino', 'de': 'Olive & Leinen', 'tr': 'Zeytin ve Keten', 'hi': 'जैतून और लिनन', 'ur': 'زیتونی اور کتان', 'bn': 'জলপাই ও লিনেন', 'fa': 'زیتونی و کتانی'},
+  'themeBlackGold': {
+    'en': 'Black & Gold',
+    'ar': 'أسود وذهبي',
+    'fr': 'Noir et or',
+    'id': 'Hitam & Emas',
+    'ms': 'Hitam & Emas',
+    'zh': '黑金',
+    'ru': 'Чёрный и золотой',
+    'sw': 'Nyeusi na Dhahabu',
+    'es': 'Negro y Dorado',
+    'de': 'Schwarz & Gold',
+    'tr': 'Siyah ve Altın',
+    'hi': 'काला और सुनहरा',
+    'ur': 'کالا اور سنہرا',
+    'bn': 'কালো ও সোনালি',
+    'fa': 'مشکی و طلایی',
+  },
+  'themeEmeraldNight': {
+    'en': 'Emerald Night',
+    'ar': 'ليل زمردي',
+    'fr': 'Nuit émeraude',
+    'id': 'Malam Zamrud',
+    'ms': 'Malam Zamrud',
+    'zh': '翡翠之夜',
+    'ru': 'Изумрудная ночь',
+    'sw': 'Usiku wa Zumaridi',
+    'es': 'Noche Esmeralda',
+    'de': 'Smaragdnacht',
+    'tr': 'Zümrüt Gece',
+    'hi': 'पन्ना रात्रि',
+    'ur': 'زمردی رات',
+    'bn': 'পান্না রাত',
+    'fa': 'شب زمردی',
+  },
+  'themeMidnightBlue': {
+    'en': 'Midnight Blue',
+    'ar': 'أزرق منتصف الليل',
+    'fr': 'Bleu de minuit',
+    'id': 'Biru Tengah Malam',
+    'ms': 'Biru Tengah Malam',
+    'zh': '午夜蓝',
+    'ru': 'Полуночный синий',
+    'sw': 'Bluu ya Usiku wa Manane',
+    'es': 'Azul Medianoche',
+    'de': 'Mitternachtsblau',
+    'tr': 'Gece Yarısı Mavisi',
+    'hi': 'मध्यरात्रि नीला',
+    'ur': 'نصف شب نیلا',
+    'bn': 'মধ্যরাতের নীল',
+    'fa': 'آبی نیمه\u200cشب',
+  },
+  'themeRoyalPlum': {
+    'en': 'Royal Plum',
+    'ar': 'بنفسجي ملكي',
+    'fr': 'Prune royale',
+    'id': 'Ungu Kerajaan',
+    'ms': 'Ungu Diraja',
+    'zh': '皇家紫',
+    'ru': 'Королевская слива',
+    'sw': 'Zambarau ya Kifalme',
+    'es': 'Ciruela Real',
+    'de': 'Königspflaume',
+    'tr': 'Kraliyet Eriği',
+    'hi': 'शाही बेर',
+    'ur': 'شاہی آلوبخارا',
+    'bn': 'রাজকীয় বরই',
+    'fa': 'آلوی سلطنتی',
+  },
+  'themeWarmMocha': {
+    'en': 'Warm Mocha',
+    'ar': 'موكا دافئ',
+    'fr': 'Moka chaleureux',
+    'id': 'Moka Hangat',
+    'ms': 'Moka Hangat',
+    'zh': '暖摩卡',
+    'ru': 'Тёплая мокка',
+    'sw': 'Moka ya Joto',
+    'es': 'Moca Cálido',
+    'de': 'Warmer Mocha',
+    'tr': 'Sıcak Mokka',
+    'hi': 'गर्म मोका',
+    'ur': 'گرم موکا',
+    'bn': 'উষ্ণ মোকা',
+    'fa': 'موکای گرم',
+  },
+  'themeIvoryForest': {
+    'en': 'Ivory & Forest',
+    'ar': 'عاجي وغابي',
+    'fr': 'Ivoire et forêt',
+    'id': 'Gading & Hutan',
+    'ms': 'Gading & Hutan',
+    'zh': '象牙与森林',
+    'ru': 'Слоновая кость и лес',
+    'sw': 'Pembe na Msitu',
+    'es': 'Marfil y Bosque',
+    'de': 'Elfenbein & Wald',
+    'tr': 'Fildişi ve Orman',
+    'hi': 'हाथीदांत और वन',
+    'ur': 'ہاتھی دانت اور جنگل',
+    'bn': 'হাতির দাঁত ও বন',
+    'fa': 'عاجی و جنگلی',
+  },
+  'themeSoftSage': {
+    'en': 'Soft Sage',
+    'ar': 'أخضر مريمية هادئ',
+    'fr': 'Sauge douce',
+    'id': 'Sage Lembut',
+    'ms': 'Sage Lembut',
+    'zh': '柔和鼠尾草',
+    'ru': 'Нежный шалфей',
+    'sw': 'Kijani Laini cha Sage',
+    'es': 'Salvia Suave',
+    'de': 'Sanftes Salbeigrün',
+    'tr': 'Yumuşak Adaçayı',
+    'hi': 'मुलायम सेज',
+    'ur': 'نرم سیج',
+    'bn': 'নরম সেজ',
+    'fa': 'مریم\u200cگلی ملایم',
+  },
+  'themeSandTerracotta': {
+    'en': 'Sand & Terracotta',
+    'ar': 'رملي وطيني',
+    'fr': 'Sable et terre cuite',
+    'id': 'Pasir & Terakota',
+    'ms': 'Pasir & Terakota',
+    'zh': '沙色与赤陶',
+    'ru': 'Песочный и терракотовый',
+    'sw': 'Mchanga na Terakota',
+    'es': 'Arena y Terracota',
+    'de': 'Sand & Terrakotta',
+    'tr': 'Kum ve Terrakota',
+    'hi': 'रेत और टेराकोटा',
+    'ur': 'ریت اور ٹیراکوٹا',
+    'bn': 'বালি ও টেরাকোটা',
+    'fa': 'شنی و سفالی',
+  },
+  'themeObsidianSilver': {
+    'en': 'Obsidian & Silver',
+    'ar': 'سبج وفضي',
+    'fr': 'Obsidienne et argent',
+    'id': 'Obsidian & Perak',
+    'ms': 'Obsidian & Perak',
+    'zh': '黑曜石与银',
+    'ru': 'Обсидиан и серебро',
+    'sw': 'Obsidiani na Fedha',
+    'es': 'Obsidiana y Plata',
+    'de': 'Obsidian & Silber',
+    'tr': 'Obsidyen ve Gümüş',
+    'hi': 'ऑब्सीडियन और चांदी',
+    'ur': 'اوبسیڈین اور چاندی',
+    'bn': 'অবসিডিয়ান ও রুপা',
+    'fa': 'ابسیدین و نقره\u200cای',
+  },
+  'themeOceanTeal': {
+    'en': 'Ocean Teal',
+    'ar': 'أزرق محيطي',
+    'fr': 'Bleu océan',
+    'id': 'Teal Samudra',
+    'ms': 'Teal Lautan',
+    'zh': '海洋青',
+    'ru': 'Океанический бирюзовый',
+    'sw': 'Rangi ya Bahari ya Teal',
+    'es': 'Turquesa Oceánico',
+    'de': 'Ozean-Türkis',
+    'tr': 'Okyanus Camgöbeği',
+    'hi': 'महासागर टील',
+    'ur': 'سمندری فیروزی',
+    'bn': 'সমুদ্র টিল',
+    'fa': 'فیروزه\u200cای اقیانوسی',
+  },
+  'themeBurgundyRose': {
+    'en': 'Burgundy & Rose',
+    'ar': 'عنابي ووردي',
+    'fr': 'Bordeaux et rose',
+    'id': 'Burgundi & Mawar',
+    'ms': 'Burgundi & Mawar',
+    'zh': '酒红与玫瑰',
+    'ru': 'Бордовый и розовый',
+    'sw': 'Zambarau Nyekundu na Waridi',
+    'es': 'Borgoña y Rosa',
+    'de': 'Burgund & Rosé',
+    'tr': 'Bordo ve Gül',
+    'hi': 'बरगंडी और गुलाब',
+    'ur': 'برگنڈی اور گلابی',
+    'bn': 'বার্গান্ডি ও গোলাপ',
+    'fa': 'زرشکی و رز',
+  },
+  'themePearlSapphire': {
+    'en': 'Pearl & Sapphire',
+    'ar': 'لؤلؤي وياقوتي',
+    'fr': 'Perle et saphir',
+    'id': 'Mutiara & Safir',
+    'ms': 'Mutiara & Nilam',
+    'zh': '珍珠与蓝宝石',
+    'ru': 'Жемчуг и сапфир',
+    'sw': 'Lulu na Yakuti',
+    'es': 'Perla y Zafiro',
+    'de': 'Perle & Saphir',
+    'tr': 'İnci ve Safir',
+    'hi': 'मोती और नीलम',
+    'ur': 'موتی اور نیلم',
+    'bn': 'মুক্তা ও নীলকান্তমণি',
+    'fa': 'مروارید و یاقوت کبود',
+  },
+  'themeBlushRosewood': {
+    'en': 'Blush & Rosewood',
+    'ar': 'وردي وخشب الورد',
+    'fr': 'Rose poudré et bois de rose',
+    'id': 'Merah Muda & Kayu Mawar',
+    'ms': 'Merah Jambu & Kayu Mawar',
+    'zh': '腮红与玫瑰木',
+    'ru': 'Румянец и розовое дерево',
+    'sw': 'Waridi Hafifu na Mti wa Waridi',
+    'es': 'Rubor y Palo de Rosa',
+    'de': 'Blush & Rosenholz',
+    'tr': 'Allık ve Gül Ağacı',
+    'hi': 'ब्लश और रोज़वुड',
+    'ur': 'بلش اور روزووڈ',
+    'bn': 'ব্লাশ ও রোজউড',
+    'fa': 'صورتی ملایم و چوب گل سرخ',
+  },
+  'themeOliveLinen': {
+    'en': 'Olive & Linen',
+    'ar': 'زيتوني وكتاني',
+    'fr': 'Olive et lin',
+    'id': 'Zaitun & Linen',
+    'ms': 'Zaitun & Linen',
+    'zh': '橄榄与亚麻',
+    'ru': 'Оливковый и льняной',
+    'sw': 'Zaituni na Kitani',
+    'es': 'Oliva y Lino',
+    'de': 'Olive & Leinen',
+    'tr': 'Zeytin ve Keten',
+    'hi': 'जैतून और लिनन',
+    'ur': 'زیتونی اور کتان',
+    'bn': 'জলপাই ও লিনেন',
+    'fa': 'زیتونی و کتانی',
+  },
+  'themeLavenderMist': {
+    'en': 'Lavender Mist',
+    'ar': 'ضباب الخزامى',
+    'fr': 'Brume de lavande',
+    'id': 'Kabut Lavender',
+    'ms': 'Kabus Lavender',
+    'zh': '薰衣草薄雾',
+    'ru': 'Лавандовый туман',
+    'sw': 'Ukungu wa Lavender',
+    'es': 'Niebla de Lavanda',
+    'de': 'Lavendelnebel',
+    'tr': 'Lavanta Sisi',
+    'hi': 'लैवेंडर धुंध',
+    'ur': 'لیونڈر دھند',
+    'bn': 'ল্যাভেন্ডার কুয়াশা',
+    'fa': 'مه اسطوخودوس',
+  },
+  'themePetalPink': {
+    'en': 'Petal Pink',
+    'ar': 'وردي البتلات',
+    'fr': 'Rose pétale',
+    'id': 'Merah Muda Kelopak',
+    'ms': 'Merah Jambu Kelopak',
+    'zh': '花瓣粉',
+    'ru': 'Розовый лепесток',
+    'sw': 'Waridi wa Petali',
+    'es': 'Rosa Pétalo',
+    'de': 'Blütenrosa',
+    'tr': 'Taç Yaprak Pembesi',
+    'hi': 'पंखुड़ी गुलाबी',
+    'ur': 'پنکھڑی گلابی',
+    'bn': 'পাপড়ি গোলাপি',
+    'fa': 'صورتی گلبرگ',
+  },
+  'themePeachBloom': {
+    'en': 'Peach Bloom',
+    'ar': 'خوخي مزهر',
+    'fr': 'Pêche en fleur',
+    'id': 'Mekar Persik',
+    'ms': 'Mekar Pic',
+    'zh': '蜜桃绽放',
+    'ru': 'Персиковое цветение',
+    'sw': 'Peachi Inayochanua',
+    'es': 'Flor de Durazno',
+    'de': 'Pfirsichblüte',
+    'tr': 'Şeftali Çiçeği',
+    'hi': 'आड़ू खिलना',
+    'ur': 'آڑو کا پھول',
+    'bn': 'পীচ ফুল',
+    'fa': 'شکوفه هلو',
+  },
   'cancel': {'en': 'Cancel', 'ar': 'إلغاء', 'fr': 'Annuler'},
   'save': {'en': 'Save', 'ar': 'حفظ', 'fr': 'Enregistrer'},
   'done': {'en': 'Done', 'ar': 'تم', 'fr': 'Terminé'},
@@ -776,13 +1055,36 @@ const Map<String, Map<String, String>> _kStrings = {
     'ar': 'سجّل الدخول إلى السيرة',
     'fr': 'Sign in to Seerah',
   },
-  'signInOnlyIfAccess': {
+  'signInLinkPurchase': {
     'en':
-        'Sign in only if you already have access on another device. Purchasing does not require an account.',
+        'Sign in or create a free account to link your Seerah purchase and access the course on the app and website.',
     'ar':
-        'سجّل الدخول فقط إذا كان لديك وصول بالفعل على جهاز آخر. الشراء لا يتطلب حسابًا.',
+        'سجّل الدخول أو أنشئ حسابًا مجانيًا لربط شراء السيرة والوصول إلى الدورة في التطبيق وعلى الموقع.',
     'fr':
-        'Sign in only if you already have access on another device. Purchasing does not require an account.',
+        'Connectez-vous ou créez un compte gratuit pour lier votre achat Seerah et accéder au cours dans l\'application et sur le site.',
+    'id':
+        'Masuk atau buat akun gratis untuk menautkan pembelian Seerah Anda dan mengakses kursus di aplikasi dan situs web.',
+    'ms':
+        'Log masuk atau cipta akaun percuma untuk menghubungkan pembelian Seerah anda dan mengakses kursus di aplikasi dan laman web.',
+    'zh': '登录或创建免费账户，以关联您的 Seerah 购买，并在应用和网站上访问课程。',
+    'ru':
+        'Войдите или создайте бесплатную учётную запись, чтобы привязать покупку Seerah и открыть курс в приложении и на сайте.',
+    'sw':
+        'Ingia au unda akaunti ya bure ili kuunganisha ununuzi wako wa Seerah na kufikia kozi kwenye programu na tovuti.',
+    'es':
+        'Inicia sesión o crea una cuenta gratuita para vincular tu compra de Seerah y acceder al curso en la aplicación y en el sitio web.',
+    'de':
+        'Melde dich an oder erstelle ein kostenloses Konto, um deinen Seerah-Kauf zu verknüpfen und den Kurs in der App und auf der Website zu öffnen.',
+    'tr':
+        'Giriş yapın veya ücretsiz bir hesap oluşturun; Seerah satın alımınızı bağlayın ve kursa uygulamada ve web sitesinde erişin.',
+    'hi':
+        'साइन इन करें या एक मुफ़्त खाता बनाएँ, ताकि अपनी Seerah खरीदारी जोड़ सकें और ऐप व वेबसाइट पर कोर्स खोल सकें।',
+    'ur':
+        'سائن ان کریں یا مفت اکاؤنٹ بنائیں تاکہ اپنی سیرۃ کی خریداری منسلک کریں اور کورس ایپ اور ویب سائٹ پر کھول سکیں۔',
+    'bn':
+        'সাইন ইন করুন বা একটি বিনামূল্যের অ্যাকাউন্ট তৈরি করুন, যাতে আপনার সিরাহ কেনাকাটা যুক্ত হয় এবং অ্যাপ ও ওয়েবসাইটে কোর্স খুলতে পারেন।',
+    'fa':
+        'وارد شوید یا یک حساب رایگان بسازید تا خرید سیره را پیوند دهید و به دوره در برنامه و وب‌سایت دسترسی داشته باشید.',
   },
   'email': {'en': 'Email', 'ar': 'البريد الإلكتروني', 'fr': 'Email'},
   'password': {'en': 'Password', 'ar': 'كلمة المرور', 'fr': 'Password'},
@@ -804,15 +1106,51 @@ const Map<String, Map<String, String>> _kStrings = {
   'purchaseOnThisDevice': {
     'en': 'Purchase on this device',
     'ar': 'الشراء على هذا الجهاز',
-    'fr': 'Purchase on this device',
+    'fr': 'Achat sur cet appareil',
+    'id': 'Pembelian di perangkat ini',
+    'ms': 'Pembelian pada peranti ini',
+    'zh': '此设备上的购买',
+    'ru': 'Покупка на этом устройстве',
+    'sw': 'Ununuzi kwenye kifaa hiki',
+    'es': 'Compra en este dispositivo',
+    'de': 'Kauf auf diesem Gerät',
+    'tr': 'Bu cihazdaki satın alım',
+    'hi': 'इस डिवाइस पर खरीदारी',
+    'ur': 'اس ڈیوائس پر خریداری',
+    'bn': 'এই ডিভাইসে কেনাকাটা',
+    'fa': 'خرید روی این دستگاه',
   },
   'guestHasAccessWarning': {
     'en':
-        'This guest session already has course access. Signing into a different account will leave that purchase on the guest.\n\nCreate an account instead to keep your purchase, or cancel.',
+        'This device already has course access. Create a free account to keep it on this purchase, or sign in and we will link the verified purchase to that account for the app and the website.',
     'ar':
-        'تحتوي جلسة الضيف هذه على وصول للدورة بالفعل. تسجيل الدخول بحساب مختلف سيترك هذا الشراء مع الضيف.\n\nأنشئ حسابًا بدلًا من ذلك للحفاظ على شرائك، أو ألغِ العملية.',
+        'هذا الجهاز يملك وصولًا للدورة بالفعل. أنشئ حسابًا مجانيًا للإبقاء عليه مع هذا الشراء، أو سجّل الدخول وسنربط الشراء الموثّق بذلك الحساب للتطبيق والموقع.',
     'fr':
-        'This guest session already has course access. Signing into a different account will leave that purchase on the guest.\n\nCreate an account instead to keep your purchase, or cancel.',
+        'Cet appareil a déjà accès au cours. Créez un compte gratuit pour le conserver avec cet achat, ou connectez-vous et nous lierons l\'achat vérifié à ce compte pour l\'application et le site.',
+    'id':
+        'Perangkat ini sudah memiliki akses kursus. Buat akun gratis untuk menyimpannya pada pembelian ini, atau masuk dan kami akan menautkan pembelian yang terverifikasi ke akun itu untuk aplikasi dan situs web.',
+    'ms':
+        'Peranti ini sudah mempunyai akses kursus. Cipta akaun percuma untuk mengekalkannya pada pembelian ini, atau log masuk dan kami akan menghubungkan pembelian yang disahkan ke akaun itu untuk aplikasi dan laman web.',
+    'zh':
+        '此设备已拥有课程访问权限。创建免费账户以保留在此次购买上，或登录，我们会把已验证的购买关联到该账户，以便在应用和网站上使用。',
+    'ru':
+        'На этом устройстве уже есть доступ к курсу. Создайте бесплатную учётную запись, чтобы сохранить его за этой покупкой, или войдите — мы привяжем проверенную покупку к этой учётной записи для приложения и сайта.',
+    'sw':
+        'Kifaa hiki tayari kina ufikiaji wa kozi. Unda akaunti ya bure ili kuiweka kwenye ununuzi huu, au ingia nasi tutaunganisha ununuzi uliothibitishwa kwenye akaunti hiyo kwa programu na tovuti.',
+    'es':
+        'Este dispositivo ya tiene acceso al curso. Crea una cuenta gratuita para conservarlo con esta compra, o inicia sesión y vincularemos la compra verificada a esa cuenta para la aplicación y el sitio web.',
+    'de':
+        'Dieses Gerät hat bereits Kurszugang. Erstelle ein kostenloses Konto, um ihn bei diesem Kauf zu behalten, oder melde dich an — wir verknüpfen den geprüften Kauf mit diesem Konto für die App und die Website.',
+    'tr':
+        'Bu cihazda kurs erişimi zaten var. Bu satın alımda kalması için ücretsiz hesap oluşturun veya giriş yapın; doğrulanmış satın alımı uygulama ve web sitesi için o hesaba bağlarız.',
+    'hi':
+        'इस डिवाइस पर कोर्स की पहुँच पहले से है। इसे इस खरीदारी पर रखने के लिए मुफ़्त खाता बनाएँ, या साइन इन करें और हम सत्यापित खरीदारी को उस खाते से ऐप और वेबसाइट के लिए जोड़ देंगे।',
+    'ur':
+        'اس ڈیوائس پر کورس تک رسائی پہلے سے ہے۔ اسے اس خریداری پر رکھنے کے لیے مفت اکاؤنٹ بنائیں، یا سائن ان کریں اور ہم تصدیق شدہ خریداری کو اس اکاؤنٹ سے ایپ اور ویب سائٹ کے لیے جوڑ دیں گے۔',
+    'bn':
+        'এই ডিভাইসে ইতিমধ্যে কোর্সের অ্যাক্সেস আছে। এই কেনাকাটায় রাখতে একটি বিনামূল্যের অ্যাকাউন্ট তৈরি করুন, অথবা সাইন ইন করুন এবং আমরা যাচাই করা কেনাকাটাটি অ্যাপ ও ওয়েবসাইটের জন্য সেই অ্যাকাউন্টে যুক্ত করব।',
+    'fa':
+        'این دستگاه از قبل به دوره دسترسی دارد. یک حساب رایگان بسازید تا روی همین خرید بماند، یا وارد شوید تا خرید تأییدشده را برای برنامه و وب‌سایت به آن حساب پیوند دهیم.',
   },
   'createAccount': {
     'en': 'Create Account',
@@ -824,10 +1162,56 @@ const Map<String, Map<String, String>> _kStrings = {
     'ar': 'إنشاء حساب للمزامنة عبر الأجهزة (اختياري)',
     'fr': 'Créer un compte pour synchroniser entre appareils (facultatif)',
   },
-  'wantToPurchaseNoAccount': {
-    'en': 'Want to purchase? No account needed — view plans',
-    'ar': 'تريد الشراء؟ لا حاجة لحساب — عرض الخطط',
-    'fr': 'Want to purchase? No account needed — view plans',
+  'viewPlansNoAccount': {
+    'en': 'View plans — no account needed',
+    'ar': 'عرض الخطط — لا حاجة لحساب',
+    'fr': 'Voir les formules — aucun compte requis',
+    'id': 'Lihat paket — akun tidak diperlukan',
+    'ms': 'Lihat pelan — akaun tidak diperlukan',
+    'zh': '查看方案 — 无需账户',
+    'ru': 'Смотреть тарифы — аккаунт не нужен',
+    'sw': 'Tazama mipango — akaunti haihitajiki',
+    'es': 'Ver planes — no se necesita cuenta',
+    'de': 'Tarife ansehen — kein Konto nötig',
+    'tr': 'Planları gör — hesap gerekmez',
+    'hi': 'प्लान देखें — खाते की ज़रूरत नहीं',
+    'ur': 'منصوبے دیکھیں — اکاؤنٹ کی ضرورت نہیں',
+    'bn': 'প্ল্যান দেখুন — অ্যাকাউন্ট লাগবে না',
+    'fa': 'مشاهدهٔ طرح‌ها — حساب لازم نیست',
+  },
+  'websiteAccessPrompt': {
+    'en': 'Access your course on the website too.',
+    'ar': 'استخدم دورتك على الموقع أيضًا.',
+    'fr': 'Accédez aussi à votre cours sur le site.',
+    'id': 'Akses kursus Anda di situs web juga.',
+    'ms': 'Akses kursus anda di laman web juga.',
+    'zh': '也可以在网站上访问您的课程。',
+    'ru': 'Откройте курс и на сайте.',
+    'sw': 'Fikia kozi yako kwenye tovuti pia.',
+    'es': 'Accede también a tu curso en el sitio web.',
+    'de': 'Öffne deinen Kurs auch auf der Website.',
+    'tr': 'Kursuna web sitesinden de eriş.',
+    'hi': 'अपना कोर्स वेबसाइट पर भी खोलें।',
+    'ur': 'اپنا کورس ویب سائٹ پر بھی کھولیں۔',
+    'bn': 'ওয়েবসাইটেও আপনার কোর্স খুলুন।',
+    'fa': 'دوره را در وب‌سایت هم ببینید.',
+  },
+  'notNow': {
+    'en': 'Not now',
+    'ar': 'ليس الآن',
+    'fr': 'Pas maintenant',
+    'id': 'Nanti saja',
+    'ms': 'Bukan sekarang',
+    'zh': '暂时不要',
+    'ru': 'Не сейчас',
+    'sw': 'Sio sasa',
+    'es': 'Ahora no',
+    'de': 'Nicht jetzt',
+    'tr': 'Şimdi değil',
+    'hi': 'अभी नहीं',
+    'ur': 'ابھی نہیں',
+    'bn': 'এখন নয়',
+    'fa': 'حالا نه',
   },
   'createYourAccount': {
     'en': 'Create Your Account',
@@ -938,6 +1322,39 @@ const Map<String, Map<String, String>> _kStrings = {
     'ar': 'نسيت كلمة المرور',
     'fr': 'Forgot Password',
   },
+  'forgotPasswordPrompt': {
+    'en': "Enter your email and we'll send you a reset link",
+    'ar': 'أدخل بريدك الإلكتروني وسنرسل لك رابط إعادة التعيين',
+    'fr': 'Entrez votre e-mail et nous vous enverrons un lien',
+  },
+  'sendResetLink': {
+    'en': 'Send Reset Link',
+    'ar': 'إرسال رابط إعادة التعيين',
+    'fr': 'Envoyer le lien',
+  },
+  'resetLinkSent': {
+    'en':
+        "If an account exists with this email, you'll receive a link to reset your password.",
+    'ar':
+        'إذا كان هناك حساب بهذا البريد، ستصلك رسالة فيها رابط لإعادة تعيين كلمة المرور.',
+    'fr':
+        'Si un compte existe avec cet e-mail, vous recevrez un lien pour réinitialiser votre mot de passe.',
+  },
+  'resetLinkHint': {
+    'en': 'Check your spam folder, and make sure the email is correct.',
+    'ar': 'تحقق من مجلد الرسائل غير المرغوب فيها، وتأكد من صحة البريد.',
+    'fr': 'Vérifiez les indésirables et que l\'e-mail est correct.',
+  },
+  'backToSignIn': {
+    'en': 'Back to Sign In',
+    'ar': 'العودة لتسجيل الدخول',
+    'fr': 'Retour à la connexion',
+  },
+  'resetEmailFailed': {
+    'en': 'Could not send the reset email. Please try again.',
+    'ar': 'تعذر إرسال رسالة إعادة التعيين. حاول مرة أخرى.',
+    'fr': 'Impossible d\'envoyer l\'e-mail. Veuillez réessayer.',
+  },
 
   // ── Dashboard ────────────────────────────────────────────────────────────
   'profile': {'en': 'Profile', 'ar': 'الملف الشخصي', 'fr': 'Profil'},
@@ -955,12 +1372,15 @@ const Map<String, Map<String, String>> _kStrings = {
   'dashboardFreeIntro': {
     'en': 'Part 15, The First Revelation, is free — begin the Seerah today.',
     'ar': 'الجزء ١٥، الوحي الأول، مجاني — ابدأ السيرة النبوية اليوم.',
-    'fr': 'La partie 15, la Première Révélation, est gratuite — commencez la Sîra dès aujourd\'hui.',
+    'fr':
+        'La partie 15, la Première Révélation, est gratuite — commencez la Sîra dès aujourd\'hui.',
   },
   'freePartStartDescription': {
-    'en': 'Begin with the First Revelation — the night in Cave Hira — then follow the Seerah as one connected story.',
+    'en':
+        'Begin with the First Revelation — the night in Cave Hira — then follow the Seerah as one connected story.',
     'ar': 'ابدأ بالوحي الأول في غار حراء، ثم تابع السيرة النبوية كقصة متكاملة.',
-    'fr': 'Commencez par la Première Révélation, la nuit dans la grotte de Hira, puis suivez la Sîra comme un récit continu.',
+    'fr':
+        'Commencez par la Première Révélation, la nuit dans la grotte de Hira, puis suivez la Sîra comme un récit continu.',
   },
   'fullAccess': {'en': 'Full Access', 'ar': 'وصول كامل', 'fr': 'Full Access'},
   'eras': {'en': 'Eras', 'ar': 'العصور', 'fr': 'Eras'},
@@ -983,7 +1403,11 @@ const Map<String, Map<String, String>> _kStrings = {
     'zh': '参考资料',
     'sw': 'Marejeleo',
   },
-  'freeSample': {'en': 'Free sample', 'ar': 'عينة مجانية', 'fr': 'Échantillon gratuit'},
+  'freeSample': {
+    'en': 'Free sample',
+    'ar': 'عينة مجانية',
+    'fr': 'Échantillon gratuit',
+  },
   'continueLearningTitle': {
     'en': 'Continue Learning',
     'ar': 'استمر في التعلم',
@@ -1125,7 +1549,7 @@ const Map<String, Map<String, String>> _kStrings = {
     'fr': 'Not available',
   },
   'studyMaterials': {
-    'en': 'Study Materials',
+    'en': 'Study materials',
     'ar': 'المواد التعليمية',
     'fr': 'Study Materials',
   },
@@ -1148,7 +1572,24 @@ const Map<String, Map<String, String>> _kStrings = {
     'ar': 'ملاحظات الدراسة',
     'fr': 'Study notes',
   },
-  'slides': {'en': 'Slides', 'ar': 'الشرائح', 'fr': 'Slides'},
+  'slides': {'en': 'Slides', 'ar': 'الشرائح', 'fr': 'Diapositives'},
+  'visuals': {
+    'en': 'Visuals',
+    'ar': 'المرئيات',
+    'fr': 'Visuels',
+    'id': 'Visual',
+    'ms': 'Visual',
+    'zh': '图示',
+    'ru': 'Наглядно',
+    'sw': 'Picha',
+    'es': 'Visuales',
+    'de': 'Grafiken',
+    'tr': 'Görseller',
+    'hi': 'दृश्य',
+    'ur': 'بصری',
+    'bn': 'ভিজ্যুয়াল',
+    'fa': 'تصویرها',
+  },
   'visualPresentation': {
     'en': 'Visual presentation',
     'ar': 'عرض مرئي',
@@ -1164,7 +1605,23 @@ const Map<String, Map<String, String>> _kStrings = {
     'ar': 'ملخص مرئي',
     'fr': 'Visual summary',
   },
-  'mindmap': {'en': 'Mindmap', 'ar': 'الخريطة الذهنية', 'fr': 'Mindmap'},
+  'mindmap': {
+    'en': 'Mind Map',
+    'ar': 'الخريطة الذهنية',
+    'fr': 'Carte mentale',
+    'id': 'Peta Pikiran',
+    'ms': 'Peta Minda',
+    'zh': '思维导图',
+    'ru': 'Карта идей',
+    'sw': 'Ramani ya Mawazo',
+    'es': 'Mapa mental',
+    'de': 'Mindmap',
+    'tr': 'Zihin Haritası',
+    'hi': 'माइंड मैप',
+    'ur': 'ذہنی نقشہ',
+    'bn': 'মাইন্ড ম্যাপ',
+    'fa': 'نقشهٔ ذهنی',
+  },
   'visualOverviewConcepts': {
     'en': 'Visual overview of key concepts',
     'ar': 'نظرة مرئية على المفاهيم الأساسية',
@@ -1277,7 +1734,8 @@ const Map<String, Map<String, String>> _kStrings = {
   'faqIsSubscriptionAPlain': {
     'en':
         'Your choice — pay monthly (cancel anytime), or pay once for lifetime access with no subscription at all.',
-    'ar': 'الخيار لك — ادفع شهريًا (ألغِ في أي وقت)، أو ادفع مرة واحدة للحصول على وصول مدى الحياة بلا أي اشتراك.',
+    'ar':
+        'الخيار لك — ادفع شهريًا (ألغِ في أي وقت)، أو ادفع مرة واحدة للحصول على وصول مدى الحياة بلا أي اشتراك.',
     'fr':
         'À vous de choisir — payez mensuellement (annulez à tout moment), ou payez une seule fois pour un accès à vie sans aucun abonnement.',
   },
@@ -1310,7 +1768,29 @@ const Map<String, Map<String, String>> _kStrings = {
   },
 
   // ── Read tab ─────────────────────────────────────────────────────────────
-  'briefing': {'en': 'Briefing', 'ar': 'الموجز', 'fr': 'Briefing'},
+  'briefing': {
+    'en': 'Briefing',
+    'ar': 'الموجز',
+    'fr': 'Notes',
+    'id': 'Catatan',
+  },
+  'jumpToSection': {
+    'en': 'Jump to section',
+    'ar': 'انتقل إلى قسم',
+    'fr': 'Aller à la section',
+    'id': 'Lompat ke bagian',
+    'ms': 'Lompat ke bahagian',
+    'zh': '跳到章节',
+    'ru': 'Перейти к разделу',
+    'sw': 'Ruka hadi sehemu',
+    'es': 'Ir a la sección',
+    'de': 'Zum Abschnitt',
+    'tr': 'Bölüme git',
+    'hi': 'अनुभाग पर जाएँ',
+    'ur': 'حصے پر جائیں',
+    'bn': 'অংশে যান',
+    'fa': 'برو به بخش',
+  },
   'studyGuide': {
     'en': 'Study Guide',
     'ar': 'دليل الدراسة',
@@ -2078,11 +2558,7 @@ const Map<String, Map<String, String>> _kStrings = {
     'ar': 'تم تحديث كلمة المرور بنجاح.',
     'fr': 'Mot de passe mis à jour avec succès.',
   },
-  'saving': {
-    'en': 'Saving…',
-    'ar': 'جارٍ الحفظ…',
-    'fr': 'Enregistrement…',
-  },
+  'saving': {'en': 'Saving…', 'ar': 'جارٍ الحفظ…', 'fr': 'Enregistrement…'},
   'couldNotUpdatePassword': {
     'en': 'Could not update password. Please try again.',
     'ar': 'تعذّر تحديث كلمة المرور. يرجى المحاولة مرة أخرى.',
@@ -2129,9 +2605,11 @@ const Map<String, Map<String, String>> _kStrings = {
     'fr': "Facturé via l'App Store — voir Réglages pour le montant exact.",
   },
   'billedViaPlayStore': {
-    'en': 'Billed through Google Play — see your subscriptions for the exact amount.',
+    'en':
+        'Billed through Google Play — see your subscriptions for the exact amount.',
     'ar': 'تتم الفوترة عبر Google Play — راجع اشتراكاتك لمعرفة المبلغ بالضبط.',
-    'fr': 'Facturé via Google Play — voir vos abonnements pour le montant exact.',
+    'fr':
+        'Facturé via Google Play — voir vos abonnements pour le montant exact.',
   },
   'accountSettings': {
     'en': 'Account settings',
@@ -2271,21 +2749,35 @@ const Map<String, Map<String, String>> _kStrings = {
     'fa': 'چگونه به دوره خود دسترسی پیدا کنم؟',
   },
   'faqAAccess': {
-    'en': 'After purchasing, you can access your course from the Dashboard or My Courses page. Simply click on the course card to start learning.',
-    'ar': 'بعد الشراء، يمكنك الوصول إلى دورتك من لوحة التحكم. فقط انقر على بطاقة الدورة لبدء التعلم.',
-    'fr': "Après l'achat, vous pouvez accéder à votre cours depuis le Tableau de bord. Cliquez simplement sur la carte du cours pour commencer.",
-    'id': 'Setelah membeli, Anda dapat mengakses kursus dari halaman Dasbor atau Kursus Saya. Cukup klik kartu kursus untuk mulai belajar.',
-    'ms': 'Selepas pembelian, anda boleh mengakses kursus daripada halaman Papan Pemuka atau Kursus Saya. Cuma klik kad kursus untuk mula belajar.',
+    'en':
+        'After purchasing, you can access your course from the Dashboard or My Courses page. Simply click on the course card to start learning.',
+    'ar':
+        'بعد الشراء، يمكنك الوصول إلى دورتك من لوحة التحكم. فقط انقر على بطاقة الدورة لبدء التعلم.',
+    'fr':
+        "Après l'achat, vous pouvez accéder à votre cours depuis le Tableau de bord. Cliquez simplement sur la carte du cours pour commencer.",
+    'id':
+        'Setelah membeli, Anda dapat mengakses kursus dari halaman Dasbor atau Kursus Saya. Cukup klik kartu kursus untuk mulai belajar.',
+    'ms':
+        'Selepas pembelian, anda boleh mengakses kursus daripada halaman Papan Pemuka atau Kursus Saya. Cuma klik kad kursus untuk mula belajar.',
     'zh': '购买后，您可以在「控制面板」或「我的课程」页面访问课程。只需点击课程卡片即可开始学习。',
-    'ru': 'После покупки вы можете открыть курс на странице «Личный кабинет» или «Мои курсы». Просто нажмите на карточку курса, чтобы начать обучение.',
-    'sw': 'Baada ya kununua, unaweza kufikia kozi yako kutoka ukurasa wa Dashibodi au Kozi Zangu. Bonyeza kadi ya kozi ili uanze kujifunza.',
-    'es': 'Después de comprar, puedes acceder a tu curso desde el Panel o la página Mis Cursos. Simplemente haz clic en la tarjeta del curso para comenzar a aprender.',
-    'de': 'Nach dem Kauf finden Sie Ihren Kurs im Dashboard oder auf der Seite „Meine Kurse“. Klicken Sie einfach auf die Kurskarte, um mit dem Lernen zu beginnen.',
-    'tr': 'Satın aldıktan sonra kursunuza Kontrol Paneli veya Kurslarım sayfasından erişebilirsiniz. Öğrenmeye başlamak için kurs kartına tıklamanız yeterlidir.',
-    'hi': 'खरीदने के बाद, आप अपना कोर्स डैशबोर्ड या "मेरे कोर्स" पेज से देख सकते हैं। सीखना शुरू करने के लिए बस कोर्स कार्ड पर क्लिक करें।',
-    'ur': 'خریداری کے بعد، آپ اپنے کورس تک ڈیش بورڈ یا "میرے کورسز" صفحے سے رسائی حاصل کر سکتے ہیں۔ سیکھنا شروع کرنے کے لیے بس کورس کارڈ پر کلک کریں۔',
-    'bn': 'কেনার পর, আপনি ড্যাশবোর্ড বা "আমার কোর্স" পেজ থেকে আপনার কোর্সে প্রবেশ করতে পারবেন। শেখা শুরু করতে কেবল কোর্স কার্ডে ক্লিক করুন।',
-    'fa': 'پس از خرید، می‌توانید از طریق داشبورد یا صفحه «دوره‌های من» به دوره خود دسترسی داشته باشید. برای شروع یادگیری فقط کافی است روی کارت دوره کلیک کنید.',
+    'ru':
+        'После покупки вы можете открыть курс на странице «Личный кабинет» или «Мои курсы». Просто нажмите на карточку курса, чтобы начать обучение.',
+    'sw':
+        'Baada ya kununua, unaweza kufikia kozi yako kutoka ukurasa wa Dashibodi au Kozi Zangu. Bonyeza kadi ya kozi ili uanze kujifunza.',
+    'es':
+        'Después de comprar, puedes acceder a tu curso desde el Panel o la página Mis Cursos. Simplemente haz clic en la tarjeta del curso para comenzar a aprender.',
+    'de':
+        'Nach dem Kauf finden Sie Ihren Kurs im Dashboard oder auf der Seite „Meine Kurse“. Klicken Sie einfach auf die Kurskarte, um mit dem Lernen zu beginnen.',
+    'tr':
+        'Satın aldıktan sonra kursunuza Kontrol Paneli veya Kurslarım sayfasından erişebilirsiniz. Öğrenmeye başlamak için kurs kartına tıklamanız yeterlidir.',
+    'hi':
+        'खरीदने के बाद, आप अपना कोर्स डैशबोर्ड या "मेरे कोर्स" पेज से देख सकते हैं। सीखना शुरू करने के लिए बस कोर्स कार्ड पर क्लिक करें।',
+    'ur':
+        'خریداری کے بعد، آپ اپنے کورس تک ڈیش بورڈ یا "میرے کورسز" صفحے سے رسائی حاصل کر سکتے ہیں۔ سیکھنا شروع کرنے کے لیے بس کورس کارڈ پر کلک کریں۔',
+    'bn':
+        'কেনার পর, আপনি ড্যাশবোর্ড বা "আমার কোর্স" পেজ থেকে আপনার কোর্সে প্রবেশ করতে পারবেন। শেখা শুরু করতে কেবল কোর্স কার্ডে ক্লিক করুন।',
+    'fa':
+        'پس از خرید، می‌توانید از طریق داشبورد یا صفحه «دوره‌های من» به دوره خود دسترسی داشته باشید. برای شروع یادگیری فقط کافی است روی کارت دوره کلیک کنید.',
   },
   'faqQIncludes': {
     'en': 'What does Complete Seerah Early Access include?',
@@ -2305,21 +2797,36 @@ const Map<String, Map<String, String>> _kStrings = {
     'fa': 'دسترسی زودهنگام Complete Seerah شامل چه موارد است؟',
   },
   'faqAIncludes': {
-    'en': 'You get the full 100-part Seerah journey: video lessons, briefings, quizzes, flashcards, mind maps, visual resources, study guides, reports, and guided progress tracking. Full access from day one.',
-    'ar': 'تحصل على رحلة السيرة النبوية الكاملة في ١٠٠ جزء: دروس فيديو، ملخصات، اختبارات، بطاقات تعليمية، خرائط ذهنية، موارد مرئية، أدلة دراسية، تقارير، وتتبع التقدم. وصول كامل منذ اليوم الأول.',
-    'fr': "Vous obtenez le parcours complet de la Sîra en 100 parties : leçons vidéo, briefings, quiz, flashcards, cartes mentales, ressources visuelles, guides d'étude, rapports et suivi de progression. Accès complet dès le premier jour.",
-    'id': 'Anda mendapatkan perjalanan Seerah lengkap 100 bagian: pelajaran video, ringkasan, kuis, kartu hafalan, peta pikiran, sumber visual, panduan belajar, laporan, dan pelacakan progres terpandu. Akses penuh sejak hari pertama.',
-    'ms': 'Anda akan mendapat perjalanan Seerah penuh 100 bahagian: pelajaran video, ringkasan, kuiz, kad imbas, peta minda, sumber visual, panduan belajar, laporan, dan penjejakan kemajuan berpandu. Akses penuh sejak hari pertama.',
-    'zh': '您将获得完整的 100 部分 Seerah 学习之旅：视频课程、简报、测验、记忆卡、思维导图、视觉资源、学习指南、报告以及引导式进度跟踪。从第一天起即可完整访问。',
-    'ru': 'Вы получаете полное путешествие по Сире из 100 частей: видеоуроки, краткие обзоры, тесты, карточки, интеллект-карты, визуальные материалы, учебные пособия, отчёты и управляемое отслеживание прогресса. Полный доступ с первого дня.',
-    'sw': 'Unapata safari kamili ya Seerah yenye sehemu 100: masomo ya video, muhtasari, maswali, kadi za kukariri, ramani za mawazo, rasilimali za kuona, miongozo ya kujifunza, ripoti, na ufuatiliaji wa maendeleo ulioongozwa. Ufikiaji kamili tangu siku ya kwanza.',
-    'es': 'Obtienes el recorrido completo de la Seerah en 100 partes: videolecciones, resúmenes, cuestionarios, tarjetas de memoria, mapas mentales, recursos visuales, guías de estudio, informes y seguimiento guiado del progreso. Acceso completo desde el primer día.',
-    'de': 'Sie erhalten die vollständige 100-teilige Sira-Reise: Videolektionen, Kurzfassungen, Quiz, Lernkarten, Mindmaps, visuelle Materialien, Studienleitfäden, Berichte und geführte Fortschrittsverfolgung. Voller Zugang von Tag eins an.',
-    'tr': 'Tam 100 bölümlük Siyer yolculuğunu alırsınız: video dersler, özetler, sınavlar, bilgi kartları, zihin haritaları, görsel kaynaklar, çalışma kılavuzları, raporlar ve yönlendirilmiş ilerleme takibi. İlk günden tam erişim.',
-    'hi': 'आपको पूरे 100-भाग वाले सीरा सफ़र का अनुभव मिलता है: वीडियो पाठ, सार, क्विज़, फ़्लैशकार्ड, माइंड मैप, विज़ुअल संसाधन, स्टडी गाइड, रिपोर्ट, और निर्देशित प्रगति ट्रैकिंग। पहले दिन से पूरी एक्सेस।',
-    'ur': 'آپ کو مکمل 100 حصوں والے سیرت کے سفر تک رسائی ملتی ہے: ویڈیو اسباق، خلاصے، کوئز، فلیش کارڈز، ذہنی نقشے، بصری وسائل، اسٹڈی گائیڈز، رپورٹس، اور رہنما پیش رفت ٹریکنگ۔ پہلے دن سے مکمل رسائی۔',
-    'bn': 'আপনি সম্পূর্ণ 100-পর্বের সিরাহ যাত্রা পাবেন: ভিডিও পাঠ, সারাংশ, কুইজ, ফ্ল্যাশকার্ড, মাইন্ড ম্যাপ, ভিজ্যুয়াল রিসোর্স, স্টাডি গাইড, রিপোর্ট এবং গাইডেড অগ্রগতি ট্র্যাকিং। প্রথম দিন থেকেই পূর্ণ অ্যাক্সেস।',
-    'fa': 'شما سفر کامل 100 بخشی سیره را دریافت می‌کنید: درس‌های ویدیویی، خلاصه‌ها، کوئیزها، فلش‌کارت‌ها، نقشه‌های ذهنی، منابع تصویری، راهنماهای مطالعه، گزارش‌ها و پیگیری هدایت‌شده پیشرفت. دسترسی کامل از روز اول.',
+    'en':
+        'You get the full 100-part Seerah journey: video lessons, briefings, quizzes, flashcards, mind maps, visual resources, study guides, reports, and guided progress tracking. Full access from day one.',
+    'ar':
+        'تحصل على رحلة السيرة النبوية الكاملة في ١٠٠ جزء: دروس فيديو، ملخصات، اختبارات، بطاقات تعليمية، خرائط ذهنية، موارد مرئية، أدلة دراسية، تقارير، وتتبع التقدم. وصول كامل منذ اليوم الأول.',
+    'fr':
+        "Vous obtenez le parcours complet de la Sîra en 100 parties : leçons vidéo, briefings, quiz, flashcards, cartes mentales, ressources visuelles, guides d'étude, rapports et suivi de progression. Accès complet dès le premier jour.",
+    'id':
+        'Anda mendapatkan perjalanan Seerah lengkap 100 bagian: pelajaran video, ringkasan, kuis, kartu hafalan, peta pikiran, sumber visual, panduan belajar, laporan, dan pelacakan progres terpandu. Akses penuh sejak hari pertama.',
+    'ms':
+        'Anda akan mendapat perjalanan Seerah penuh 100 bahagian: pelajaran video, ringkasan, kuiz, kad imbas, peta minda, sumber visual, panduan belajar, laporan, dan penjejakan kemajuan berpandu. Akses penuh sejak hari pertama.',
+    'zh':
+        '您将获得完整的 100 部分 Seerah 学习之旅：视频课程、简报、测验、记忆卡、思维导图、视觉资源、学习指南、报告以及引导式进度跟踪。从第一天起即可完整访问。',
+    'ru':
+        'Вы получаете полное путешествие по Сире из 100 частей: видеоуроки, краткие обзоры, тесты, карточки, интеллект-карты, визуальные материалы, учебные пособия, отчёты и управляемое отслеживание прогресса. Полный доступ с первого дня.',
+    'sw':
+        'Unapata safari kamili ya Seerah yenye sehemu 100: masomo ya video, muhtasari, maswali, kadi za kukariri, ramani za mawazo, rasilimali za kuona, miongozo ya kujifunza, ripoti, na ufuatiliaji wa maendeleo ulioongozwa. Ufikiaji kamili tangu siku ya kwanza.',
+    'es':
+        'Obtienes el recorrido completo de la Seerah en 100 partes: videolecciones, resúmenes, cuestionarios, tarjetas de memoria, mapas mentales, recursos visuales, guías de estudio, informes y seguimiento guiado del progreso. Acceso completo desde el primer día.',
+    'de':
+        'Sie erhalten die vollständige 100-teilige Sira-Reise: Videolektionen, Kurzfassungen, Quiz, Lernkarten, Mindmaps, visuelle Materialien, Studienleitfäden, Berichte und geführte Fortschrittsverfolgung. Voller Zugang von Tag eins an.',
+    'tr':
+        'Tam 100 bölümlük Siyer yolculuğunu alırsınız: video dersler, özetler, sınavlar, bilgi kartları, zihin haritaları, görsel kaynaklar, çalışma kılavuzları, raporlar ve yönlendirilmiş ilerleme takibi. İlk günden tam erişim.',
+    'hi':
+        'आपको पूरे 100-भाग वाले सीरा सफ़र का अनुभव मिलता है: वीडियो पाठ, सार, क्विज़, फ़्लैशकार्ड, माइंड मैप, विज़ुअल संसाधन, स्टडी गाइड, रिपोर्ट, और निर्देशित प्रगति ट्रैकिंग। पहले दिन से पूरी एक्सेस।',
+    'ur':
+        'آپ کو مکمل 100 حصوں والے سیرت کے سفر تک رسائی ملتی ہے: ویڈیو اسباق، خلاصے، کوئز، فلیش کارڈز، ذہنی نقشے، بصری وسائل، اسٹڈی گائیڈز، رپورٹس، اور رہنما پیش رفت ٹریکنگ۔ پہلے دن سے مکمل رسائی۔',
+    'bn':
+        'আপনি সম্পূর্ণ 100-পর্বের সিরাহ যাত্রা পাবেন: ভিডিও পাঠ, সারাংশ, কুইজ, ফ্ল্যাশকার্ড, মাইন্ড ম্যাপ, ভিজ্যুয়াল রিসোর্স, স্টাডি গাইড, রিপোর্ট এবং গাইডেড অগ্রগতি ট্র্যাকিং। প্রথম দিন থেকেই পূর্ণ অ্যাক্সেস।',
+    'fa':
+        'شما سفر کامل 100 بخشی سیره را دریافت می‌کنید: درس‌های ویدیویی، خلاصه‌ها، کوئیزها، فلش‌کارت‌ها، نقشه‌های ذهنی، منابع تصویری، راهنماهای مطالعه، گزارش‌ها و پیگیری هدایت‌شده پیشرفت. دسترسی کامل از روز اول.',
   },
   'faqQStructure': {
     'en': 'How are lessons structured?',
@@ -2339,21 +2846,35 @@ const Map<String, Map<String, String>> _kStrings = {
     'fa': 'ساختار درس‌ها چگونه است؟',
   },
   'faqAStructure': {
-    'en': 'Each part includes a video lesson, briefing, study guide, flashcards, quiz, mind map, slides, infographics, and reports — everything you need to learn, review, and retain each part.',
-    'ar': 'كل جزء يشمل: درس فيديو، ملخص، دليل دراسي، بطاقات تعليمية، اختبار، خريطة ذهنية، شرائح، رسوم معلوماتية، وتقارير — كل ما تحتاجه للتعلم والمراجعة والاحتفاظ.',
-    'fr': "Chaque partie comprend une leçon vidéo, un briefing, un guide d'étude, des flashcards, un quiz, une carte mentale, des diapositives, des infographies et des rapports — tout ce qu'il faut pour apprendre, réviser et mémoriser.",
-    'id': 'Setiap bagian mencakup pelajaran video, ringkasan, panduan belajar, kartu hafalan, kuis, peta pikiran, slide, infografis, dan laporan — semua yang Anda butuhkan untuk mempelajari, meninjau, dan mengingat setiap bagian.',
-    'ms': 'Setiap bahagian merangkumi pelajaran video, ringkasan, panduan belajar, kad imbas, kuiz, peta minda, slaid, infografik, dan laporan — segala yang anda perlukan untuk belajar, mengulang kaji, dan mengingati setiap bahagian.',
+    'en':
+        'Each part includes a video lesson, briefing, study guide, flashcards, quiz, mind map, slides, infographics, and reports — everything you need to learn, review, and retain each part.',
+    'ar':
+        'كل جزء يشمل: درس فيديو، ملخص، دليل دراسي، بطاقات تعليمية، اختبار، خريطة ذهنية، شرائح، رسوم معلوماتية، وتقارير — كل ما تحتاجه للتعلم والمراجعة والاحتفاظ.',
+    'fr':
+        "Chaque partie comprend une leçon vidéo, un briefing, un guide d'étude, des flashcards, un quiz, une carte mentale, des diapositives, des infographies et des rapports — tout ce qu'il faut pour apprendre, réviser et mémoriser.",
+    'id':
+        'Setiap bagian mencakup pelajaran video, ringkasan, panduan belajar, kartu hafalan, kuis, peta pikiran, slide, infografis, dan laporan — semua yang Anda butuhkan untuk mempelajari, meninjau, dan mengingat setiap bagian.',
+    'ms':
+        'Setiap bahagian merangkumi pelajaran video, ringkasan, panduan belajar, kad imbas, kuiz, peta minda, slaid, infografik, dan laporan — segala yang anda perlukan untuk belajar, mengulang kaji, dan mengingati setiap bahagian.',
     'zh': '每个部分都包含视频课程、简报、学习指南、记忆卡、测验、思维导图、幻灯片、信息图和报告——学习、复习并牢记每个部分所需的一切。',
-    'ru': 'Каждая часть включает видеоурок, краткий обзор, учебное пособие, карточки, тест, интеллект-карту, слайды, инфографику и отчёты — всё необходимое, чтобы изучить, повторить и запомнить материал.',
-    'sw': 'Kila sehemu ina somo la video, muhtasari, mwongozo wa kujifunza, kadi za kukariri, maswali, ramani ya mawazo, slaidi, michoro ya taarifa, na ripoti — kila unachohitaji kujifunza, kupitia, na kukumbuka kila sehemu.',
-    'es': 'Cada parte incluye una videolección, un resumen, una guía de estudio, tarjetas de memoria, un cuestionario, un mapa mental, diapositivas, infografías e informes: todo lo que necesitas para aprender, repasar y retener cada parte.',
-    'de': 'Jeder Teil enthält eine Videolektion, eine Kurzfassung, einen Studienleitfaden, Lernkarten, ein Quiz, eine Mindmap, Folien, Infografiken und Berichte — alles, was Sie brauchen, um jeden Teil zu lernen, zu wiederholen und zu behalten.',
-    'tr': 'Her bölüm; bir video ders, özet, çalışma kılavuzu, bilgi kartları, sınav, zihin haritası, slaytlar, infografikler ve raporlar içerir — her bölümü öğrenmek, tekrar etmek ve akılda tutmak için gereken her şey.',
-    'hi': 'हर भाग में एक वीडियो पाठ, सार, स्टडी गाइड, फ़्लैशकार्ड, क्विज़, माइंड मैप, स्लाइड, इन्फोग्राफिक और रिपोर्ट शामिल हैं — हर भाग को सीखने, दोहराने और याद रखने के लिए ज़रूरी हर चीज़।',
-    'ur': 'ہر حصے میں ایک ویڈیو سبق، خلاصہ، اسٹڈی گائیڈ، فلیش کارڈز، کوئز، ذہنی نقشہ، سلائیڈز، انفوگرافکس اور رپورٹس شامل ہیں — ہر حصے کو سیکھنے، دہرانے اور یاد رکھنے کے لیے درکار ہر چیز۔',
-    'bn': 'প্রতিটি পর্বে রয়েছে একটি ভিডিও পাঠ, সারাংশ, স্টাডি গাইড, ফ্ল্যাশকার্ড, কুইজ, মাইন্ড ম্যাপ, স্লাইড, ইনফোগ্রাফিক এবং রিপোর্ট — প্রতিটি পর্ব শেখা, পুনরালোচনা এবং মনে রাখার জন্য প্রয়োজনীয় সবকিছু।',
-    'fa': 'هر بخش شامل یک درس ویدیویی، خلاصه، راهنمای مطالعه، فلش‌کارت، کوئیز، نقشه ذهنی، اسلاید، اینفوگرافیک و گزارش است — هر آنچه برای یادگیری، مرور و به‌خاطرسپاری هر بخش نیاز دارید.',
+    'ru':
+        'Каждая часть включает видеоурок, краткий обзор, учебное пособие, карточки, тест, интеллект-карту, слайды, инфографику и отчёты — всё необходимое, чтобы изучить, повторить и запомнить материал.',
+    'sw':
+        'Kila sehemu ina somo la video, muhtasari, mwongozo wa kujifunza, kadi za kukariri, maswali, ramani ya mawazo, slaidi, michoro ya taarifa, na ripoti — kila unachohitaji kujifunza, kupitia, na kukumbuka kila sehemu.',
+    'es':
+        'Cada parte incluye una videolección, un resumen, una guía de estudio, tarjetas de memoria, un cuestionario, un mapa mental, diapositivas, infografías e informes: todo lo que necesitas para aprender, repasar y retener cada parte.',
+    'de':
+        'Jeder Teil enthält eine Videolektion, eine Kurzfassung, einen Studienleitfaden, Lernkarten, ein Quiz, eine Mindmap, Folien, Infografiken und Berichte — alles, was Sie brauchen, um jeden Teil zu lernen, zu wiederholen und zu behalten.',
+    'tr':
+        'Her bölüm; bir video ders, özet, çalışma kılavuzu, bilgi kartları, sınav, zihin haritası, slaytlar, infografikler ve raporlar içerir — her bölümü öğrenmek, tekrar etmek ve akılda tutmak için gereken her şey.',
+    'hi':
+        'हर भाग में एक वीडियो पाठ, सार, स्टडी गाइड, फ़्लैशकार्ड, क्विज़, माइंड मैप, स्लाइड, इन्फोग्राफिक और रिपोर्ट शामिल हैं — हर भाग को सीखने, दोहराने और याद रखने के लिए ज़रूरी हर चीज़।',
+    'ur':
+        'ہر حصے میں ایک ویڈیو سبق، خلاصہ، اسٹڈی گائیڈ، فلیش کارڈز، کوئز، ذہنی نقشہ، سلائیڈز، انفوگرافکس اور رپورٹس شامل ہیں — ہر حصے کو سیکھنے، دہرانے اور یاد رکھنے کے لیے درکار ہر چیز۔',
+    'bn':
+        'প্রতিটি পর্বে রয়েছে একটি ভিডিও পাঠ, সারাংশ, স্টাডি গাইড, ফ্ল্যাশকার্ড, কুইজ, মাইন্ড ম্যাপ, স্লাইড, ইনফোগ্রাফিক এবং রিপোর্ট — প্রতিটি পর্ব শেখা, পুনরালোচনা এবং মনে রাখার জন্য প্রয়োজনীয় সবকিছু।',
+    'fa':
+        'هر بخش شامل یک درس ویدیویی، خلاصه، راهنمای مطالعه، فلش‌کارت، کوئیز، نقشه ذهنی، اسلاید، اینفوگرافیک و گزارش است — هر آنچه برای یادگیری، مرور و به‌خاطرسپاری هر بخش نیاز دارید.',
   },
   // Payment-options Q&A is reworded for the app (no live price embedded —
   // the website's version substitutes a live Stripe price here, which this
@@ -2366,9 +2887,12 @@ const Map<String, Map<String, String>> _kStrings = {
     'fr': 'Quelles options de paiement sont disponibles ?',
   },
   'faqAPayment': {
-    'en': 'You can view current pricing and manage your plan anytime from Billing & Subscription in your Account.',
-    'ar': 'يمكنك عرض الأسعار الحالية وإدارة خطتك في أي وقت من خلال "الفواتير والاشتراك" في حسابك.',
-    'fr': 'Vous pouvez consulter les tarifs actuels et gérer votre forfait à tout moment depuis « Facturation et abonnement » dans votre compte.',
+    'en':
+        'You can view current pricing and manage your plan anytime from Billing & Subscription in your Account.',
+    'ar':
+        'يمكنك عرض الأسعار الحالية وإدارة خطتك في أي وقت من خلال "الفواتير والاشتراك" في حسابك.',
+    'fr':
+        'Vous pouvez consulter les tarifs actuels et gérer votre forfait à tout moment depuis « Facturation et abonnement » dans votre compte.',
   },
   'faqQRefund': {
     'en': "What's your refund policy?",
@@ -2388,21 +2912,35 @@ const Map<String, Map<String, String>> _kStrings = {
     'fa': 'سیاست بازگشت وجه شما چیست؟',
   },
   'faqARefund': {
-    'en': "We offer a 7-Day Clarity Guarantee. If the course isn't what you expected, email us within 7 days for a full refund.",
-    'ar': 'نقدم ضمان الوضوح لمدة ٧ أيام. إذا لم تكن الدورة كما توقعت، راسلنا خلال ٧ أيام لاسترداد كامل المبلغ.',
-    'fr': "Nous offrons une garantie de clarté de 7 jours. Si le cours n'est pas ce que vous attendiez, écrivez-nous dans les 7 jours pour un remboursement intégral.",
-    'id': 'Kami menawarkan Jaminan Kejelasan 7 Hari. Jika kursus ini tidak sesuai dengan harapan Anda, kirimkan email kepada kami dalam waktu 7 hari untuk mendapatkan pengembalian dana penuh.',
-    'ms': 'Kami menawarkan Jaminan Kejelasan 7 Hari. Jika kursus ini tidak seperti yang anda jangkakan, e-mel kami dalam tempoh 7 hari untuk bayaran balik penuh.',
+    'en':
+        "We offer a 7-Day Clarity Guarantee. If the course isn't what you expected, email us within 7 days for a full refund.",
+    'ar':
+        'نقدم ضمان الوضوح لمدة ٧ أيام. إذا لم تكن الدورة كما توقعت، راسلنا خلال ٧ أيام لاسترداد كامل المبلغ.',
+    'fr':
+        "Nous offrons une garantie de clarté de 7 jours. Si le cours n'est pas ce que vous attendiez, écrivez-nous dans les 7 jours pour un remboursement intégral.",
+    'id':
+        'Kami menawarkan Jaminan Kejelasan 7 Hari. Jika kursus ini tidak sesuai dengan harapan Anda, kirimkan email kepada kami dalam waktu 7 hari untuk mendapatkan pengembalian dana penuh.',
+    'ms':
+        'Kami menawarkan Jaminan Kejelasan 7 Hari. Jika kursus ini tidak seperti yang anda jangkakan, e-mel kami dalam tempoh 7 hari untuk bayaran balik penuh.',
     'zh': '我们提供 7 天满意保证。如果课程未达到您的预期，请在 7 天内发邮件联系我们，即可获得全额退款。',
-    'ru': 'Мы предоставляем 7-дневную гарантию удовлетворённости. Если курс не оправдал ваших ожиданий, напишите нам на email в течение 7 дней — мы вернём деньги в полном объёме.',
-    'sw': 'Tunatoa Dhamana ya Uwazi ya Siku 7. Ikiwa kozi hii si kama ulivyotarajia, tutumie barua pepe ndani ya siku 7 ili upate kurejeshewa pesa kikamilifu.',
-    'es': 'Ofrecemos una Garantía de Claridad de 7 días. Si el curso no es lo que esperabas, escríbenos por correo electrónico dentro de los 7 días para obtener un reembolso completo.',
-    'de': 'Wir bieten eine 7-tägige Klarheits-Garantie. Entspricht der Kurs nicht Ihren Erwartungen, schreiben Sie uns innerhalb von 7 Tagen für eine vollständige Rückerstattung.',
-    'tr': '7 Günlük Netlik Garantisi sunuyoruz. Kurs beklediğiniz gibi değilse, tam iade için 7 gün içinde bize e-posta gönderin.',
-    'hi': 'हम 7-दिन की स्पष्टता गारंटी देते हैं। यदि कोर्स आपकी उम्मीदों पर खरा नहीं उतरता, तो पूरे रिफ़ंड के लिए 7 दिनों के भीतर हमें ईमेल करें।',
-    'ur': 'ہم 7 دن کی وضاحت کی ضمانت دیتے ہیں۔ اگر کورس آپ کی توقع کے مطابق نہ ہو تو مکمل رقم کی واپسی کے لیے 7 دن کے اندر ہمیں ای میل کریں۔',
-    'bn': 'আমরা 7 দিনের স্বচ্ছতা গ্যারান্টি দিই। কোর্সটি যদি আপনার প্রত্যাশার মতো না হয়, তাহলে সম্পূর্ণ রিফান্ডের জন্য 7 দিনের মধ্যে আমাদের ইমেইল করুন।',
-    'fa': 'ما ضمانت شفافیت 7 روزه ارائه می‌دهیم. اگر دوره مطابق انتظار شما نبود، برای بازگشت کامل وجه ظرف 7 روز به ما ایمیل بزنید.',
+    'ru':
+        'Мы предоставляем 7-дневную гарантию удовлетворённости. Если курс не оправдал ваших ожиданий, напишите нам на email в течение 7 дней — мы вернём деньги в полном объёме.',
+    'sw':
+        'Tunatoa Dhamana ya Uwazi ya Siku 7. Ikiwa kozi hii si kama ulivyotarajia, tutumie barua pepe ndani ya siku 7 ili upate kurejeshewa pesa kikamilifu.',
+    'es':
+        'Ofrecemos una Garantía de Claridad de 7 días. Si el curso no es lo que esperabas, escríbenos por correo electrónico dentro de los 7 días para obtener un reembolso completo.',
+    'de':
+        'Wir bieten eine 7-tägige Klarheits-Garantie. Entspricht der Kurs nicht Ihren Erwartungen, schreiben Sie uns innerhalb von 7 Tagen für eine vollständige Rückerstattung.',
+    'tr':
+        '7 Günlük Netlik Garantisi sunuyoruz. Kurs beklediğiniz gibi değilse, tam iade için 7 gün içinde bize e-posta gönderin.',
+    'hi':
+        'हम 7-दिन की स्पष्टता गारंटी देते हैं। यदि कोर्स आपकी उम्मीदों पर खरा नहीं उतरता, तो पूरे रिफ़ंड के लिए 7 दिनों के भीतर हमें ईमेल करें।',
+    'ur':
+        'ہم 7 دن کی وضاحت کی ضمانت دیتے ہیں۔ اگر کورس آپ کی توقع کے مطابق نہ ہو تو مکمل رقم کی واپسی کے لیے 7 دن کے اندر ہمیں ای میل کریں۔',
+    'bn':
+        'আমরা 7 দিনের স্বচ্ছতা গ্যারান্টি দিই। কোর্সটি যদি আপনার প্রত্যাশার মতো না হয়, তাহলে সম্পূর্ণ রিফান্ডের জন্য 7 দিনের মধ্যে আমাদের ইমেইল করুন।',
+    'fa':
+        'ما ضمانت شفافیت 7 روزه ارائه می‌دهیم. اگر دوره مطابق انتظار شما نبود، برای بازگشت کامل وجه ظرف 7 روز به ما ایمیل بزنید.',
   },
   'faqQOrder': {
     'en': 'Can I access parts in any order?',
@@ -2422,21 +2960,36 @@ const Map<String, Map<String, String>> _kStrings = {
     'fa': 'آیا می‌توانم بخش‌ها را به هر ترتیبی مشاهده کنم؟',
   },
   'faqAOrder': {
-    'en': 'Yes — all 100 parts are immediately accessible once your plan is active. You can jump to any lesson at any time. The parts are numbered to help you follow the Seerah chronologically, but there are no locks or requirements between lessons.',
-    'ar': 'نعم — جميع الـ ١٠٠ جزء متاحة فور تفعيل خطتك. يمكنك الانتقال إلى أي درس في أي وقت. الأجزاء مرقّمة لمساعدتك على متابعة السيرة بشكل تسلسلي.',
-    'fr': "Oui — les 100 parties sont immédiatement accessibles une fois votre plan actif. Vous pouvez aller à n'importe quelle leçon à tout moment. Les parties sont numérotées pour suivre la Sîra chronologiquement, mais il n'y a pas de verrous entre les leçons.",
-    'id': 'Ya — semua 100 bagian dapat langsung diakses begitu paket Anda aktif. Anda dapat melompat ke pelajaran mana pun kapan saja. Bagian-bagian diberi nomor untuk membantu Anda mengikuti Seerah secara kronologis, tetapi tidak ada kunci atau persyaratan antar pelajaran.',
-    'ms': 'Ya — kesemua 100 bahagian boleh diakses serta-merta sebaik sahaja pelan anda aktif. Anda boleh melompat ke mana-mana pelajaran pada bila-bila masa. Bahagian-bahagian diberi nombor untuk membantu anda mengikuti Seerah secara kronologi, tetapi tiada kunci atau syarat antara pelajaran.',
-    'zh': '是的——只要您的套餐生效，全部 100 个部分即可立即访问。您可以随时跳转到任意一节课。各部分均按编号排列，便于您按时间顺序学习 Seerah，但各课程之间没有锁定或先修要求。',
-    'ru': 'Да — все 100 частей становятся доступны сразу после активации вашего тарифа. Вы можете перейти к любому уроку в любой момент. Части пронумерованы, чтобы вам было удобнее следить за Сирой в хронологическом порядке, но между уроками нет блокировок или обязательных условий.',
-    'sw': 'Ndiyo — sehemu zote 100 zinapatikana mara tu mpango wako unapoamilishwa. Unaweza kuruka kwenda somo lolote wakati wowote. Sehemu zimepangwa kwa namba ili kukusaidia kufuatilia Seerah kwa mpangilio wa matukio, lakini hakuna vifungo au masharti kati ya masomo.',
-    'es': 'Sí: las 100 partes están disponibles de inmediato en cuanto tu plan esté activo. Puedes pasar a cualquier lección en cualquier momento. Las partes están numeradas para ayudarte a seguir la Seerah en orden cronológico, pero no hay bloqueos ni requisitos entre lecciones.',
-    'de': 'Ja — sobald Ihr Plan aktiv ist, sind alle 100 Teile sofort zugänglich. Sie können jederzeit zu jeder Lektion springen. Die Teile sind nummeriert, damit Sie die Sira chronologisch verfolgen können, es gibt jedoch keine Sperren oder Voraussetzungen zwischen den Lektionen.',
-    'tr': "Evet — planınız etkinleştirildiğinde tüm 100 bölüme hemen erişebilirsiniz. İstediğiniz zaman herhangi bir derse geçebilirsiniz. Bölümler, Siyer'i kronolojik olarak takip etmenize yardımcı olmak için numaralandırılmıştır, ancak dersler arasında kilit veya ön koşul yoktur.",
-    'hi': 'हाँ — आपका प्लान सक्रिय होते ही सभी 100 भाग तुरंत उपलब्ध हो जाते हैं। आप किसी भी समय किसी भी पाठ पर जा सकते हैं। भागों को क्रमांकित किया गया है ताकि आप सीरा को कालानुक्रमिक रूप से समझ सकें, लेकिन पाठों के बीच कोई लॉक या शर्त नहीं है।',
-    'ur': 'جی ہاں — آپ کا پلان فعال ہوتے ہی تمام 100 حصے فوری طور پر دستیاب ہو جاتے ہیں۔ آپ کسی بھی وقت کسی بھی سبق پر جا سکتے ہیں۔ حصوں کو نمبر دیے گئے ہیں تاکہ آپ سیرت کو ترتیب وار سمجھ سکیں، لیکن اسباق کے درمیان کوئی لاک یا شرط نہیں ہے۔',
-    'bn': 'হ্যাঁ — আপনার প্ল্যান সক্রিয় হওয়ার সাথে সাথেই সব 100টি পর্ব সঙ্গে সঙ্গে উপলব্ধ হয়ে যায়। আপনি যেকোনো সময় যেকোনো পাঠে যেতে পারেন। পর্বগুলো ক্রমানুসারে সাজানো হয়েছে যাতে আপনি সিরাহ কালানুক্রমিকভাবে অনুসরণ করতে পারেন, কিন্তু পাঠের মধ্যে কোনো লক বা শর্ত নেই।',
-    'fa': 'بله — به‌محض فعال شدن طرح شما، همه 100 بخش فوراً در دسترس قرار می‌گیرند. می‌توانید در هر زمان به هر درسی بروید. بخش‌ها شماره‌گذاری شده‌اند تا بتوانید سیره را به ترتیب زمانی دنبال کنید، اما هیچ قفل یا پیش‌نیازی بین درس‌ها وجود ندارد.',
+    'en':
+        'Yes — all 100 parts are immediately accessible once your plan is active. You can jump to any lesson at any time. The parts are numbered to help you follow the Seerah chronologically, but there are no locks or requirements between lessons.',
+    'ar':
+        'نعم — جميع الـ ١٠٠ جزء متاحة فور تفعيل خطتك. يمكنك الانتقال إلى أي درس في أي وقت. الأجزاء مرقّمة لمساعدتك على متابعة السيرة بشكل تسلسلي.',
+    'fr':
+        "Oui — les 100 parties sont immédiatement accessibles une fois votre plan actif. Vous pouvez aller à n'importe quelle leçon à tout moment. Les parties sont numérotées pour suivre la Sîra chronologiquement, mais il n'y a pas de verrous entre les leçons.",
+    'id':
+        'Ya — semua 100 bagian dapat langsung diakses begitu paket Anda aktif. Anda dapat melompat ke pelajaran mana pun kapan saja. Bagian-bagian diberi nomor untuk membantu Anda mengikuti Seerah secara kronologis, tetapi tidak ada kunci atau persyaratan antar pelajaran.',
+    'ms':
+        'Ya — kesemua 100 bahagian boleh diakses serta-merta sebaik sahaja pelan anda aktif. Anda boleh melompat ke mana-mana pelajaran pada bila-bila masa. Bahagian-bahagian diberi nombor untuk membantu anda mengikuti Seerah secara kronologi, tetapi tiada kunci atau syarat antara pelajaran.',
+    'zh':
+        '是的——只要您的套餐生效，全部 100 个部分即可立即访问。您可以随时跳转到任意一节课。各部分均按编号排列，便于您按时间顺序学习 Seerah，但各课程之间没有锁定或先修要求。',
+    'ru':
+        'Да — все 100 частей становятся доступны сразу после активации вашего тарифа. Вы можете перейти к любому уроку в любой момент. Части пронумерованы, чтобы вам было удобнее следить за Сирой в хронологическом порядке, но между уроками нет блокировок или обязательных условий.',
+    'sw':
+        'Ndiyo — sehemu zote 100 zinapatikana mara tu mpango wako unapoamilishwa. Unaweza kuruka kwenda somo lolote wakati wowote. Sehemu zimepangwa kwa namba ili kukusaidia kufuatilia Seerah kwa mpangilio wa matukio, lakini hakuna vifungo au masharti kati ya masomo.',
+    'es':
+        'Sí: las 100 partes están disponibles de inmediato en cuanto tu plan esté activo. Puedes pasar a cualquier lección en cualquier momento. Las partes están numeradas para ayudarte a seguir la Seerah en orden cronológico, pero no hay bloqueos ni requisitos entre lecciones.',
+    'de':
+        'Ja — sobald Ihr Plan aktiv ist, sind alle 100 Teile sofort zugänglich. Sie können jederzeit zu jeder Lektion springen. Die Teile sind nummeriert, damit Sie die Sira chronologisch verfolgen können, es gibt jedoch keine Sperren oder Voraussetzungen zwischen den Lektionen.',
+    'tr':
+        "Evet — planınız etkinleştirildiğinde tüm 100 bölüme hemen erişebilirsiniz. İstediğiniz zaman herhangi bir derse geçebilirsiniz. Bölümler, Siyer'i kronolojik olarak takip etmenize yardımcı olmak için numaralandırılmıştır, ancak dersler arasında kilit veya ön koşul yoktur.",
+    'hi':
+        'हाँ — आपका प्लान सक्रिय होते ही सभी 100 भाग तुरंत उपलब्ध हो जाते हैं। आप किसी भी समय किसी भी पाठ पर जा सकते हैं। भागों को क्रमांकित किया गया है ताकि आप सीरा को कालानुक्रमिक रूप से समझ सकें, लेकिन पाठों के बीच कोई लॉक या शर्त नहीं है।',
+    'ur':
+        'جی ہاں — آپ کا پلان فعال ہوتے ہی تمام 100 حصے فوری طور پر دستیاب ہو جاتے ہیں۔ آپ کسی بھی وقت کسی بھی سبق پر جا سکتے ہیں۔ حصوں کو نمبر دیے گئے ہیں تاکہ آپ سیرت کو ترتیب وار سمجھ سکیں، لیکن اسباق کے درمیان کوئی لاک یا شرط نہیں ہے۔',
+    'bn':
+        'হ্যাঁ — আপনার প্ল্যান সক্রিয় হওয়ার সাথে সাথেই সব 100টি পর্ব সঙ্গে সঙ্গে উপলব্ধ হয়ে যায়। আপনি যেকোনো সময় যেকোনো পাঠে যেতে পারেন। পর্বগুলো ক্রমানুসারে সাজানো হয়েছে যাতে আপনি সিরাহ কালানুক্রমিকভাবে অনুসরণ করতে পারেন, কিন্তু পাঠের মধ্যে কোনো লক বা শর্ত নেই।',
+    'fa':
+        'بله — به‌محض فعال شدن طرح شما، همه 100 بخش فوراً در دسترس قرار می‌گیرند. می‌توانید در هر زمان به هر درسی بروید. بخش‌ها شماره‌گذاری شده‌اند تا بتوانید سیره را به ترتیب زمانی دنبال کنید، اما هیچ قفل یا پیش‌نیازی بین درس‌ها وجود ندارد.',
   },
   'faqQCertHow': {
     'en': 'How do I earn a certificate?',
@@ -2456,21 +3009,35 @@ const Map<String, Map<String, String>> _kStrings = {
     'fa': 'چگونه گواهینامه دریافت کنم؟',
   },
   'faqACertHow': {
-    'en': 'Complete all required lessons in your plan. Complete users must also pass all quizzes with at least 70%. Your certificate will then be available in the Certificate section.',
-    'ar': 'أكمل جميع الدروس المطلوبة في خطتك. يجب أيضاً اجتياز جميع الاختبارات بنسبة ٧٠٪ على الأقل. بعدها ستكون شهادتك متاحة في قسم الشهادات.',
-    'fr': 'Complétez toutes les leçons requises de votre plan. Les utilisateurs avec accès complet doivent aussi réussir tous les quiz avec au moins 70 %. Votre certificat sera ensuite disponible dans la section Certificat.',
-    'id': 'Selesaikan semua pelajaran wajib dalam paket Anda. Pengguna Complete juga harus lulus semua kuis dengan nilai minimal 70%. Sertifikat Anda akan tersedia di bagian Sertifikat.',
-    'ms': 'Selesaikan semua pelajaran wajib dalam pelan anda. Pengguna Complete juga perlu lulus semua kuiz dengan sekurang-kurangnya 70%. Sijil anda kemudian akan tersedia di bahagian Sijil.',
+    'en':
+        'Complete all required lessons in your plan. Complete users must also pass all quizzes with at least 70%. Your certificate will then be available in the Certificate section.',
+    'ar':
+        'أكمل جميع الدروس المطلوبة في خطتك. يجب أيضاً اجتياز جميع الاختبارات بنسبة ٧٠٪ على الأقل. بعدها ستكون شهادتك متاحة في قسم الشهادات.',
+    'fr':
+        'Complétez toutes les leçons requises de votre plan. Les utilisateurs avec accès complet doivent aussi réussir tous les quiz avec au moins 70 %. Votre certificat sera ensuite disponible dans la section Certificat.',
+    'id':
+        'Selesaikan semua pelajaran wajib dalam paket Anda. Pengguna Complete juga harus lulus semua kuis dengan nilai minimal 70%. Sertifikat Anda akan tersedia di bagian Sertifikat.',
+    'ms':
+        'Selesaikan semua pelajaran wajib dalam pelan anda. Pengguna Complete juga perlu lulus semua kuiz dengan sekurang-kurangnya 70%. Sijil anda kemudian akan tersedia di bahagian Sijil.',
     'zh': '完成您所在方案中的所有必修课程。Complete 用户还须在所有测验中取得至少 70% 的成绩，之后即可在「证书」板块领取证书。',
-    'ru': 'Пройдите все обязательные уроки в вашем тарифе. Пользователям тарифа Complete также нужно сдать все тесты минимум на 70%. После этого сертификат появится в разделе «Сертификат».',
-    'sw': 'Kamilisha masomo yote yanayohitajika katika mpango wako. Watumiaji wa Complete lazima pia wafaulu maswali yote kwa angalau 70%. Cheti chako kitapatikana kwenye sehemu ya Cheti.',
-    'es': 'Completa todas las lecciones obligatorias de tu plan. Los usuarios del plan Complete también deben aprobar todos los cuestionarios con al menos un 70%. Tu certificado estará disponible en la sección Certificado.',
-    'de': 'Schließen Sie alle erforderlichen Lektionen Ihres Plans ab. Nutzer des Complete-Plans müssen außerdem alle Quizze mit mindestens 70 % bestehen. Ihr Zertifikat ist anschließend im Bereich „Zertifikat“ verfügbar.',
-    'tr': 'Planınızdaki tüm gerekli dersleri tamamlayın. Complete plan kullanıcılarının ayrıca tüm sınavları en az %70 ile geçmesi gerekir. Bunun ardından sertifikanız Sertifika bölümünde kullanıma hazır olacaktır.',
-    'hi': 'अपने प्लान के सभी आवश्यक पाठ पूरे करें। Complete प्लान वाले उपयोगकर्ताओं को सभी क्विज़ में कम से कम 70% अंक लाना भी ज़रूरी है। इसके बाद आपका प्रमाणपत्र "प्रमाणपत्र" सेक्शन में उपलब्ध होगा।',
-    'ur': 'اپنے پلان کے تمام ضروری اسباق مکمل کریں۔ Complete پلان والے صارفین کو تمام کوئز میں کم از کم 70% حاصل کرنا بھی ضروری ہے۔ اس کے بعد آپ کا سرٹیفکیٹ "سرٹیفکیٹ" سیکشن میں دستیاب ہوگا۔',
-    'bn': 'আপনার প্ল্যানের সকল আবশ্যক পাঠ সম্পন্ন করুন। Complete প্ল্যানের ব্যবহারকারীদের সকল কুইজে কমপক্ষে ৭০% নম্বর পেতে হবে। এরপর আপনার সার্টিফিকেট "সার্টিফিকেট" সেকশনে উপলব্ধ হবে।',
-    'fa': 'تمام درس‌های لازم در طرح خود را تکمیل کنید. کاربران طرح Complete باید همچنین در تمام کوئیزها حداقل ۷۰٪ کسب کنند. سپس گواهینامه شما در بخش «گواهینامه» در دسترس خواهد بود.',
+    'ru':
+        'Пройдите все обязательные уроки в вашем тарифе. Пользователям тарифа Complete также нужно сдать все тесты минимум на 70%. После этого сертификат появится в разделе «Сертификат».',
+    'sw':
+        'Kamilisha masomo yote yanayohitajika katika mpango wako. Watumiaji wa Complete lazima pia wafaulu maswali yote kwa angalau 70%. Cheti chako kitapatikana kwenye sehemu ya Cheti.',
+    'es':
+        'Completa todas las lecciones obligatorias de tu plan. Los usuarios del plan Complete también deben aprobar todos los cuestionarios con al menos un 70%. Tu certificado estará disponible en la sección Certificado.',
+    'de':
+        'Schließen Sie alle erforderlichen Lektionen Ihres Plans ab. Nutzer des Complete-Plans müssen außerdem alle Quizze mit mindestens 70 % bestehen. Ihr Zertifikat ist anschließend im Bereich „Zertifikat“ verfügbar.',
+    'tr':
+        'Planınızdaki tüm gerekli dersleri tamamlayın. Complete plan kullanıcılarının ayrıca tüm sınavları en az %70 ile geçmesi gerekir. Bunun ardından sertifikanız Sertifika bölümünde kullanıma hazır olacaktır.',
+    'hi':
+        'अपने प्लान के सभी आवश्यक पाठ पूरे करें। Complete प्लान वाले उपयोगकर्ताओं को सभी क्विज़ में कम से कम 70% अंक लाना भी ज़रूरी है। इसके बाद आपका प्रमाणपत्र "प्रमाणपत्र" सेक्शन में उपलब्ध होगा।',
+    'ur':
+        'اپنے پلان کے تمام ضروری اسباق مکمل کریں۔ Complete پلان والے صارفین کو تمام کوئز میں کم از کم 70% حاصل کرنا بھی ضروری ہے۔ اس کے بعد آپ کا سرٹیفکیٹ "سرٹیفکیٹ" سیکشن میں دستیاب ہوگا۔',
+    'bn':
+        'আপনার প্ল্যানের সকল আবশ্যক পাঠ সম্পন্ন করুন। Complete প্ল্যানের ব্যবহারকারীদের সকল কুইজে কমপক্ষে ৭০% নম্বর পেতে হবে। এরপর আপনার সার্টিফিকেট "সার্টিফিকেট" সেকশনে উপলব্ধ হবে।',
+    'fa':
+        'تمام درس‌های لازم در طرح خود را تکمیل کنید. کاربران طرح Complete باید همچنین در تمام کوئیزها حداقل ۷۰٪ کسب کنند. سپس گواهینامه شما در بخش «گواهینامه» در دسترس خواهد بود.',
   },
   'faqQCertOfficial': {
     'en': 'Is the certificate official?',
@@ -2490,21 +3057,35 @@ const Map<String, Map<String, String>> _kStrings = {
     'fa': 'آیا این گواهینامه رسمی است؟',
   },
   'faqACertOfficial': {
-    'en': "Yes, it's an official certificate of completion from The Muslim Man showing you've completed Complete Seerah.",
-    'ar': 'نعم، هي شهادة إتمام رسمية من The Muslim Man تُثبت أنك أكملت دورة السيرة النبوية الكاملة.',
-    'fr': "Oui, c'est un certificat officiel de réussite de The Muslim Man attestant que vous avez terminé Complete Seerah.",
-    'id': 'Ya, ini adalah sertifikat penyelesaian resmi dari The Muslim Man yang menunjukkan Anda telah menyelesaikan Complete Seerah.',
-    'ms': 'Ya, ini ialah sijil penamatan rasmi daripada The Muslim Man yang menunjukkan anda telah menamatkan Complete Seerah.',
+    'en':
+        "Yes, it's an official certificate of completion from The Muslim Man showing you've completed Complete Seerah.",
+    'ar':
+        'نعم، هي شهادة إتمام رسمية من The Muslim Man تُثبت أنك أكملت دورة السيرة النبوية الكاملة.',
+    'fr':
+        "Oui, c'est un certificat officiel de réussite de The Muslim Man attestant que vous avez terminé Complete Seerah.",
+    'id':
+        'Ya, ini adalah sertifikat penyelesaian resmi dari The Muslim Man yang menunjukkan Anda telah menyelesaikan Complete Seerah.',
+    'ms':
+        'Ya, ini ialah sijil penamatan rasmi daripada The Muslim Man yang menunjukkan anda telah menamatkan Complete Seerah.',
     'zh': '是的，这是由 The Muslim Man 颁发的正式结业证书，证明您已完成 Complete Seerah 课程。',
-    'ru': 'Да, это официальный сертификат о завершении курса от The Muslim Man, подтверждающий, что вы прошли Complete Seerah.',
-    'sw': 'Ndiyo, ni cheti rasmi cha kuhitimu kutoka The Muslim Man kinachoonyesha umekamilisha Complete Seerah.',
-    'es': 'Sí, es un certificado oficial de finalización emitido por The Muslim Man que demuestra que has completado Complete Seerah.',
-    'de': 'Ja, es handelt sich um ein offizielles Abschlusszertifikat von The Muslim Man, das bestätigt, dass Sie Complete Seerah abgeschlossen haben.',
-    'tr': "Evet, bu The Muslim Man tarafından verilen, Complete Seerah'ı tamamladığınızı gösteren resmî bir tamamlama sertifikasıdır.",
-    'hi': 'हाँ, यह The Muslim Man द्वारा जारी एक आधिकारिक पूर्णता प्रमाणपत्र है, जो दर्शाता है कि आपने Complete Seerah पूरा कर लिया है।',
-    'ur': 'جی ہاں، یہ The Muslim Man کی طرف سے جاری ایک باضابطہ تکمیلی سرٹیفکیٹ ہے، جو ظاہر کرتا ہے کہ آپ نے Complete Seerah مکمل کر لیا ہے۔',
-    'bn': 'হ্যাঁ, এটি The Muslim Man থেকে প্রদত্ত একটি অফিসিয়াল সমাপ্তি সার্টিফিকেট, যা প্রমাণ করে আপনি Complete Seerah সম্পন্ন করেছেন।',
-    'fa': 'بله، این یک گواهینامه رسمی اتمام دوره از طرف The Muslim Man است که نشان می‌دهد شما Complete Seerah را به پایان رسانده‌اید.',
+    'ru':
+        'Да, это официальный сертификат о завершении курса от The Muslim Man, подтверждающий, что вы прошли Complete Seerah.',
+    'sw':
+        'Ndiyo, ni cheti rasmi cha kuhitimu kutoka The Muslim Man kinachoonyesha umekamilisha Complete Seerah.',
+    'es':
+        'Sí, es un certificado oficial de finalización emitido por The Muslim Man que demuestra que has completado Complete Seerah.',
+    'de':
+        'Ja, es handelt sich um ein offizielles Abschlusszertifikat von The Muslim Man, das bestätigt, dass Sie Complete Seerah abgeschlossen haben.',
+    'tr':
+        "Evet, bu The Muslim Man tarafından verilen, Complete Seerah'ı tamamladığınızı gösteren resmî bir tamamlama sertifikasıdır.",
+    'hi':
+        'हाँ, यह The Muslim Man द्वारा जारी एक आधिकारिक पूर्णता प्रमाणपत्र है, जो दर्शाता है कि आपने Complete Seerah पूरा कर लिया है।',
+    'ur':
+        'جی ہاں، یہ The Muslim Man کی طرف سے جاری ایک باضابطہ تکمیلی سرٹیفکیٹ ہے، جو ظاہر کرتا ہے کہ آپ نے Complete Seerah مکمل کر لیا ہے۔',
+    'bn':
+        'হ্যাঁ, এটি The Muslim Man থেকে প্রদত্ত একটি অফিসিয়াল সমাপ্তি সার্টিফিকেট, যা প্রমাণ করে আপনি Complete Seerah সম্পন্ন করেছেন।',
+    'fa':
+        'بله، این یک گواهینامه رسمی اتمام دوره از طرف The Muslim Man است که نشان می‌دهد شما Complete Seerah را به پایان رسانده‌اید.',
   },
 
   // ── Contact Us (native screen — see contact_us_screen.dart) ────────────
@@ -2513,9 +3094,11 @@ const Map<String, Map<String, String>> _kStrings = {
   'contactUsSubtitle': {
     'en': "Questions, refund requests, or anything else — we're here to help.",
     'ar': 'أسئلة، طلبات استرداد، أو أي أمر — نحن هنا للمساعدة.',
-    'fr': 'Questions, remboursements ou autre — nous sommes là pour vous aider.',
+    'fr':
+        'Questions, remboursements ou autre — nous sommes là pour vous aider.',
     'id': 'Pertanyaan, permintaan refund, atau hal lain — kami siap membantu.',
-    'ms': 'Soalan, permintaan bayaran balik, atau apa-apa — kami sedia membantu.',
+    'ms':
+        'Soalan, permintaan bayaran balik, atau apa-apa — kami sedia membantu.',
     'zh': '问题、退款申请或其他事宜 — 我们随时协助。',
     'ru': 'Вопросы, возвраты или другое — мы на связи.',
     'sw': 'Maswali, maombi ya rudisho, au chochote — tuko hapa kusaidia.',
@@ -2674,7 +3257,8 @@ const Map<String, Map<String, String>> _kStrings = {
   'couldNotOpenEmailApp': {
     'en': 'Could not open an email app. Please email us at {email}.',
     'ar': 'تعذّر فتح تطبيق البريد الإلكتروني. راسلنا على {email}.',
-    'fr': "Impossible d'ouvrir une application d'e-mail. Écrivez-nous à {email}.",
+    'fr':
+        "Impossible d'ouvrir une application d'e-mail. Écrivez-nous à {email}.",
   },
   'couldNotOpenPlayStore': {
     'en':
@@ -3108,6 +3692,340 @@ const Map<String, Map<String, String>> _kStrings = {
     'en': 'The Muslim Man',
     'ar': 'ذا مسلم مان',
     'fr': 'The Muslim Man',
+  },
+
+  // ── Dua & Dhikr library (ordinary UI chrome, not sacred text — see
+  //    dua_taxonomy_strings.dart for the browsable section/category/
+  //    subcategory labels) ───────────────────────────────────────────────
+  'duaTabTitle': {
+    'en': 'Dua',
+    'ar': 'الدعاء',
+    'fr': 'Invocation',
+    'id': 'Doa',
+    'ms': 'Doa',
+    'zh': '祈祷',
+    'ru': 'Дуа',
+    'sw': 'Dua',
+    'es': 'Súplica',
+    'de': 'Bittgebet',
+    'tr': 'Dua',
+    'hi': 'दुआ',
+    'ur': 'دعا',
+    'bn': 'দোয়া',
+    'fa': 'دعا',
+  },
+  'searchDuas': {
+    'en': 'Search du\u2019as',
+    'ar': 'البحث في الأدعية',
+    'fr': 'Rechercher des invocations',
+    'id': 'Cari doa',
+    'ms': 'Cari doa',
+    'zh': '搜索祈祷词',
+    'ru': 'Поиск дуа',
+    'sw': 'Tafuta dua',
+    'es': 'Buscar súplicas',
+    'de': 'Bittgebete suchen',
+    'tr': 'Dua ara',
+    'hi': 'दुआ खोजें',
+    'ur': 'دعائیں تلاش کریں',
+    'bn': 'দোয়া খুঁজুন',
+    'fa': 'جستجوی دعا',
+  },
+  'favorites': {
+    'en': 'Favorites',
+    'ar': 'المفضلة',
+    'fr': 'Favoris',
+    'id': 'Favorit',
+    'ms': 'Kegemaran',
+    'zh': '收藏',
+    'ru': 'Избранное',
+    'sw': 'Vipendwa',
+    'es': 'Favoritos',
+    'de': 'Favoriten',
+    'tr': 'Favoriler',
+    'hi': 'पसंदीदा',
+    'ur': 'پسندیدہ',
+    'bn': 'প্রিয়',
+    'fa': 'موردعلاقه\u200cها',
+  },
+  'forLovedOnes': {
+    'en': 'For Loved Ones',
+    'ar': 'لأحبائك',
+    'fr': 'Pour les proches',
+    'id': 'Untuk Orang Tercinta',
+    'ms': 'Untuk Orang Tersayang',
+    'zh': '为所爱之人',
+    'ru': 'Для близких',
+    'sw': 'Kwa Wapendwa',
+    'es': 'Para los Seres Queridos',
+    'de': 'Für geliebte Menschen',
+    'tr': 'Sevdikleriniz İçin',
+    'hi': 'प्रियजनों के लिए',
+    'ur': 'عزیزوں کے لیے',
+    'bn': 'প্রিয়জনদের জন্য',
+    'fa': 'برای عزیزان',
+  },
+  'forLovedOnesSubtitle': {
+    'en': 'Make dua for the people you love.',
+    'ar': 'ادعُ لمن تحب.',
+    'fr': 'Faites des invocations pour ceux que vous aimez.',
+    'id': 'Berdoalah untuk orang yang Anda cintai.',
+    'ms': 'Berdoalah untuk orang yang anda sayangi.',
+    'zh': '为你所爱的人祈祷。',
+    'ru': 'Делайте дуа за тех, кого любите.',
+    'sw': 'Ombea dua watu unaowapenda.',
+    'es': 'Haz dua por las personas que amas.',
+    'de': 'Bete für die Menschen, die du liebst.',
+    'tr': 'Sevdikleriniz için dua edin.',
+    'hi': 'जिनसे आप प्यार करते हैं उनके लिए दुआ करें।',
+    'ur': 'جن سے آپ محبت کرتے ہیں ان کے لیے دعا کریں۔',
+    'bn': 'যাদের আপনি ভালোবাসেন তাদের জন্য দোয়া করুন।',
+    'fa': 'برای کسانی که دوستشان دارید دعا کنید.',
+  },
+  'duasAndDhikr': {
+    'en': 'Duas & Dhikr',
+    'ar': 'الأدعية والأذكار',
+    'fr': 'Invocations et Dhikr',
+    'id': 'Doa & Dzikir',
+    'ms': 'Doa & Zikir',
+    'zh': '祈祷词与记念',
+    'ru': 'Дуа и зикр',
+    'sw': 'Dua na Dhikri',
+    'es': 'Súplicas y Dhikr',
+    'de': 'Bittgebete & Dhikr',
+    'tr': 'Dualar ve Zikirler',
+    'hi': 'दुआएं और ज़िक्र',
+    'ur': 'دعائیں اور اذکار',
+    'bn': 'দোয়া ও জিকির',
+    'fa': 'دعاها و اذکار',
+  },
+  'duasAndDhikrSubtitle': {
+    'en': 'Browse by situation \u2014 daily life, prayer, and more',
+    'ar': 'استعرض حسب الموقف \u2014 الحياة اليومية والصلاة وأكثر',
+    'fr': 'Parcourir par situation \u2014 vie quotidienne, prière, et plus',
+    'id':
+        'Jelajahi berdasarkan situasi \u2014 kehidupan sehari-hari, salat, dan lainnya',
+    'ms':
+        'Jelajah mengikut situasi \u2014 kehidupan seharian, solat, dan lain-lain',
+    'zh': '按情境浏览 \u2014 日常生活、礼拜等',
+    'ru': 'Просмотр по ситуации \u2014 повседневная жизнь, молитва и другое',
+    'sw': 'Vinjari kwa Hali \u2014 maisha ya kila siku, swala, na zaidi',
+    'es': 'Explorar por situación \u2014 vida diaria, oración, y más',
+    'de': 'Nach Situation durchsuchen \u2014 Alltag, Gebet und mehr',
+    'tr': 'Duruma göre gözat \u2014 günlük hayat, namaz ve daha fazlası',
+    'hi': 'स्थिति के अनुसार ब्राउज़ करें \u2014 दैनिक जीवन, नमाज़, और अधिक',
+    'ur': 'صورتحال کے مطابق براؤز کریں \u2014 روزمرہ زندگی، نماز، اور مزید',
+    'bn': 'পরিস্থিতি অনুযায়ী ব্রাউজ করুন \u2014 দৈনন্দিন জীবন, নামাজ, ও আরও',
+    'fa': 'مرور بر اساس موقعیت \u2014 زندگی روزمره، نماز و موارد دیگر',
+  },
+  'nCategories': {
+    'en': '{n} categories',
+    'ar': '{n} فئات',
+    'fr': '{n} catégories',
+    'id': '{n} kategori',
+    'ms': '{n} kategori',
+    'zh': '{n} 个类别',
+    'ru': '{n} категорий',
+    'sw': 'Kategoria {n}',
+    'es': '{n} categorías',
+    'de': '{n} Kategorien',
+    'tr': '{n} kategori',
+    'hi': '{n} श्रेणियां',
+    'ur': '{n} زمرے',
+    'bn': '{n} বিভাগ',
+    'fa': '{n} دسته',
+  },
+  'nTopics': {
+    'en': '{n} topics',
+    'ar': '{n} مواضيع',
+    'fr': '{n} sujets',
+    'id': '{n} topik',
+    'ms': '{n} topik',
+    'zh': '{n} 个主题',
+    'ru': '{n} тем',
+    'sw': 'Mada {n}',
+    'es': '{n} temas',
+    'de': '{n} Themen',
+    'tr': '{n} konu',
+    'hi': '{n} विषय',
+    'ur': '{n} موضوعات',
+    'bn': '{n} বিষয়',
+    'fa': '{n} موضوع',
+  },
+  'duaComingSoon': {
+    'en':
+        'Content for this is coming soon \u2014 we\u2019re working through '
+        'the full collection category by category, verifying each '
+        'du\u2019a\u2019s wording and source first.',
+    'ar':
+        'المحتوى الخاص بهذا قادم قريبًا \u2014 نعمل على إتمام المجموعة الكاملة فئة '
+        'تلو الأخرى، مع التحقق من صياغة كل دعاء ومصدره أولًا.',
+    'fr':
+        'Le contenu pour cela arrive bientôt \u2014 nous parcourons la '
+        'collection complète catégorie par catégorie, en vérifiant d\u2019abord '
+        'le texte et la source de chaque invocation.',
+    'id':
+        'Konten untuk ini akan segera tersedia \u2014 kami sedang menyelesaikan '
+        'koleksi lengkap kategori demi kategori, memverifikasi kata-kata dan '
+        'sumber setiap doa terlebih dahulu.',
+    'ms':
+        'Kandungan untuk ini akan tersedia tidak lama lagi \u2014 kami sedang '
+        'menyiapkan koleksi lengkap kategori demi kategori, mengesahkan kata-kata '
+        'dan sumber setiap doa dahulu.',
+    'zh': '此处内容即将上线 \u2014 我们正逐类完善完整的祈祷词合集，并先核实每条祈祷词的措辞与出处。',
+    'ru':
+        'Контент для этого скоро появится \u2014 мы проходим всю коллекцию '
+        'категория за категорией, предварительно проверяя формулировку и '
+        'источник каждой дуа.',
+    'sw':
+        'Maudhui ya hii yanakuja hivi karibuni \u2014 tunapitia mkusanyiko '
+        'mzima kategoria kwa kategoria, tukithibitisha maneno na chanzo cha '
+        'kila dua kwanza.',
+    'es':
+        'El contenido para esto llegará pronto \u2014 estamos completando la '
+        'colección completa categoría por categoría, verificando primero la '
+        'redacción y la fuente de cada súplica.',
+    'de':
+        'Inhalte dafür folgen in Kürze \u2014 wir arbeiten die gesamte '
+        'Sammlung Kategorie für Kategorie durch und prüfen zuerst Wortlaut '
+        'und Quelle jedes Bittgebets.',
+    'tr':
+        'Bunun içeriği yakında geliyor \u2014 tüm koleksiyonu kategori kategori '
+        'tamamlıyoruz ve önce her duanın ifadesini ve kaynağını doğruluyoruz.',
+    'hi':
+        'इसके लिए सामग्री जल्द आ रही है \u2014 हम पूरे संग्रह को श्रेणी दर श्रेणी '
+        'पूरा कर रहे हैं, पहले प्रत्येक दुआ के शब्दों और स्रोत को सत्यापित कर रहे हैं।',
+    'ur':
+        'اس کے لیے مواد جلد آ رہا ہے \u2014 ہم پوری مجموعے کو زمرہ بہ زمرہ '
+        'مکمل کر رہے ہیں، پہلے ہر دعا کے الفاظ اور ماخذ کی تصدیق کر رہے ہیں۔',
+    'bn':
+        'এর জন্য বিষয়বস্তু শীঘ্রই আসছে \u2014 আমরা পুরো সংকলনটি বিভাগ ধরে '
+        'বিভাগ সম্পন্ন করছি, প্রথমে প্রতিটি দোয়ার শব্দ ও উৎস যাচাই করছি।',
+    'fa':
+        'محتوای این بخش به\u200cزودی اضافه می\u200cشود \u2014 ما کل مجموعه را دسته '
+        'به دسته تکمیل می\u200cکنیم و ابتدا الفاظ و منبع هر دعا را تأیید می\u200cکنیم.',
+  },
+  'duaTranslationPending': {
+    'en':
+        'Showing English \u2014 this translation hasn\u2019t been through '
+        'our verified-source pipeline yet for your language.',
+    'ar':
+        'يتم عرض الإنجليزية \u2014 لم تخضع هذه الترجمة بعد لعملية التحقق من '
+        'المصدر لغتك.',
+    'fr':
+        'Affichage en anglais \u2014 cette traduction n\u2019est pas encore '
+        'passée par notre processus de vérification des sources pour votre '
+        'langue.',
+    'id':
+        'Menampilkan Bahasa Inggris \u2014 terjemahan ini belum melalui '
+        'proses verifikasi sumber kami untuk bahasa Anda.',
+    'ms':
+        'Memaparkan Bahasa Inggeris \u2014 terjemahan ini belum melalui '
+        'proses pengesahan sumber kami untuk bahasa anda.',
+    'zh': '目前显示英文 \u2014 该翻译尚未针对您的语言通过我们的来源核实流程。',
+    'ru':
+        'Отображается на английском \u2014 этот перевод ещё не прошёл нашу '
+        'проверку источников для вашего языка.',
+    'sw':
+        'Inaonyesha Kiingereza \u2014 tafsiri hii bado haijapitia mchakato '
+        'wetu wa kuthibitisha chanzo kwa lugha yako.',
+    'es':
+        'Mostrando inglés \u2014 esta traducción aún no ha pasado por '
+        'nuestro proceso de verificación de fuentes para tu idioma.',
+    'de':
+        'Englisch wird angezeigt \u2014 diese Übersetzung hat unseren '
+        'Quellenprüfungsprozess für deine Sprache noch nicht durchlaufen.',
+    'tr':
+        'İngilizce gösteriliyor \u2014 bu çeviri, diliniz için henüz '
+        'kaynak doğrulama sürecimizden geçmedi.',
+    'hi':
+        'अंग्रेज़ी दिखाई जा रही है \u2014 यह अनुवाद आपकी भाषा के लिए हमारी '
+        'सत्यापित-स्रोत प्रक्रिया से अभी नहीं गुज़रा है।',
+    'ur':
+        'انگریزی دکھائی جا رہی ہے \u2014 یہ ترجمہ آپ کی زبان کے لیے ابھی '
+        'ہمارے مصدقہ ذرائع کے عمل سے نہیں گزرا۔',
+    'bn':
+        'ইংরেজি দেখানো হচ্ছে \u2014 আপনার ভাষার জন্য এই অনুবাদটি এখনও আমাদের '
+        'যাচাইকৃত-উৎস প্রক্রিয়ার মধ্য দিয়ে যায়নি।',
+    'fa':
+        'نسخه انگلیسی نمایش داده می\u200cشود \u2014 این ترجمه هنوز برای '
+        'زبان شما از فرآیند تأیید منبع ما عبور نکرده است.',
+  },
+  'markAsRead': {
+    'en': 'Mark as read',
+    'ar': 'تعليم كمقروء',
+  },
+  'tapToCount': {
+    'en': 'Tap to count',
+    'ar': 'اضغط للعد',
+  },
+  'duaRepeatTimes': {
+    'en': 'Repeat {n}\u00d7',
+    'ar': 'يُكرَّر {n} مرات',
+    'fr': 'Répéter {n} fois',
+    'id': 'Ulangi {n}×',
+    'ms': 'Ulang {n}×',
+    'zh': '重复 {n} 次',
+    'ru': 'Повторить {n}×',
+    'sw': 'Rudia {n}×',
+    'es': 'Repetir {n}×',
+    'de': '{n}× wiederholen',
+    'tr': '{n} kez tekrarla',
+    'hi': '{n} बार दोहराएं',
+    'ur': '{n} بار دہرائیں',
+    'bn': '{n} বার পুনরাবৃত্তি করুন',
+    'fa': '{n} بار تکرار کنید',
+  },
+  'duaSourceQuran': {
+    'en': 'Qur\u2019an',
+    'ar': 'القرآن',
+    'fr': 'Coran',
+    'id': 'Al-Qur\u2019an',
+    'ms': 'Al-Quran',
+    'zh': '古兰经',
+    'ru': 'Коран',
+    'sw': 'Qur\u2019an',
+    'es': 'Corán',
+    'de': 'Koran',
+    'tr': 'Kur\u2019an',
+    'hi': 'क़ुरआन',
+    'ur': 'قرآن',
+    'bn': 'কুরআন',
+    'fa': 'قرآن',
+  },
+  'duaSourceAuthenticHadith': {
+    'en': 'Authentic hadith',
+    'ar': 'حديث صحيح',
+    'fr': 'Hadith authentique',
+    'id': 'Hadis sahih',
+    'ms': 'Hadis sahih',
+    'zh': '可靠的圣训',
+    'ru': 'Достоверный хадис',
+    'sw': 'Hadithi Sahihi',
+    'es': 'Hadiz auténtico',
+    'de': 'Authentischer Hadith',
+    'tr': 'Sahih hadis',
+    'hi': 'प्रमाणिक हदीस',
+    'ur': 'صحیح حدیث',
+    'bn': 'সহীহ হাদীস',
+    'fa': 'حدیث معتبر',
+  },
+  'duaSourceGeneralSuggested': {
+    'en': 'General / suggested wording',
+    'ar': 'صياغة عامة / مقترحة',
+    'fr': 'Formulation générale / suggérée',
+    'id': 'Kata-kata umum / usulan',
+    'ms': 'Kata-kata umum / cadangan',
+    'zh': '一般/建议措辞',
+    'ru': 'Общая / предлагаемая формулировка',
+    'sw': 'Maneno ya Jumla / Yaliyopendekezwa',
+    'es': 'Redacción general / sugerida',
+    'de': 'Allgemeiner / vorgeschlagener Wortlaut',
+    'tr': 'Genel / önerilen ifade',
+    'hi': 'सामान्य / सुझाए गए शब्द',
+    'ur': 'عمومی / تجویز کردہ الفاظ',
+    'bn': 'সাধারণ / প্রস্তাবিত শব্দ',
+    'fa': 'عبارت کلی / پیشنهادی',
   },
 };
 

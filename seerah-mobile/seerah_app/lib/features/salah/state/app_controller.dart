@@ -87,6 +87,15 @@ class AppController extends ChangeNotifier with WidgetsBindingObserver {
   /// fires while the app is already visible.
   void Function(SalahPrayer prayer)? onPendingIncomingCall;
 
+  /// Set by the app shell: called when a native direct-launch alarm
+  /// (Android; see IncomingCallAlarmService) force-foregrounded the app for
+  /// a du'a reminder with the full-screen takeover on, before the user
+  /// tapped anything — e.g. the app was killed or backgrounded in another
+  /// app when the reminder came due. [personId] is null for the general
+  /// "loved ones" du'a. Checked at startup and on every resume, same as
+  /// [onPendingIncomingCall].
+  void Function(String? personId)? onPendingIncomingDua;
+
   PrayerSettings _settings = const PrayerSettings();
   PrayerDayTimes? _today;
   ScheduledReminder? _nextReminder;
@@ -217,7 +226,12 @@ class AppController extends ChangeNotifier with WidgetsBindingObserver {
     WidgetsBinding.instance.addObserver(this);
     TimezoneService.ensureInitialized();
 
-    _settings = repository.loadSettings();
+    final loaded = repository.loadSettings();
+    _settings = loaded.migrateAlerts();
+    if (!loaded.alertsMigrated) {
+      await repository.saveSettings(_settings);
+    }
+    await repository.givePeopleTheirOwnDuaMode(_settings.duaDisplayMode);
 
     var handledNotificationOpen = false;
     notificationService.onNotificationTap = (payload, actionId) {
@@ -324,14 +338,20 @@ class AppController extends ChangeNotifier with WidgetsBindingObserver {
     unawaited(_checkPendingIncomingCall());
   }
 
-  /// Checks for a prayer recorded by the native direct-launch alarm and, if
-  /// found, hands it to [onPendingIncomingCall]. No-op (and cheap) on every
-  /// platform/build where nothing is pending. Called at startup and on
-  /// every app resume — see [_onAppResumed].
+  /// Checks for a call recorded by the native direct-launch alarm — a
+  /// prayer, or a du'a reminder with the full-screen takeover on — and, if
+  /// found, hands it to [onPendingIncomingCall] / [onPendingIncomingDua]. A
+  /// no-op (and cheap) on every platform/build where nothing is pending.
+  /// Called at startup and on every app resume — see [_onAppResumed].
   Future<void> _checkPendingIncomingCall() async {
     try {
-      final prayer = await notificationService.consumePendingIncomingCall();
-      if (prayer != null) onPendingIncomingCall?.call(prayer);
+      final pending = await notificationService.consumePendingIncomingCall();
+      if (pending == null) return;
+      if (pending.isDua) {
+        onPendingIncomingDua?.call(pending.personId);
+      } else if (pending.prayer != null) {
+        onPendingIncomingCall?.call(pending.prayer!);
+      }
     } catch (e) {
       debugPrint('_checkPendingIncomingCall failed: $e');
     }
@@ -654,6 +674,9 @@ class AppController extends ChangeNotifier with WidgetsBindingObserver {
 
   Future<void> updateSettings(PrayerSettings updated) async {
     _settings = updated;
+    // Paint the new choice before the reminder reschedule, which can take
+    // a moment. The reschedule notifies again when it finishes.
+    notifyListeners();
     await repository.saveSettings(_settings);
     await recalculateAndReschedule();
   }
@@ -679,9 +702,24 @@ class AppController extends ChangeNotifier with WidgetsBindingObserver {
 
   // ------------------------------------------------------------ notifications
 
+  /// Requests notification permission from a clear user action (the
+  /// "Notifications are not permitted" settings row).
+  ///
+  /// [initialize] already calls [NotificationScheduler.requestPermissions]
+  /// once at app launch, so by the time this row is visible and tappable,
+  /// the OS has very likely already shown its one-time system prompt and
+  /// the user already dismissed/denied it. On Android in particular, the
+  /// OS then silently refuses to show the prompt again — the plugin call
+  /// just returns false with no UI at all, which looks like the button
+  /// does nothing. To guarantee the tap always does *something* visible,
+  /// fall back to opening the app's OS settings page when permission is
+  /// still missing after asking again.
   Future<void> requestNotificationPermission() async {
     _notificationsPermitted = await notificationService.requestPermissions();
     notifyListeners();
+    if (!_notificationsPermitted) {
+      await locationService.openAppSettings();
+    }
   }
 
   /// Requests AlarmKit authorization from a clear user action. Does not
@@ -1049,7 +1087,7 @@ class AppController extends ChangeNotifier with WidgetsBindingObserver {
   bool get shouldShowCallScreenOverlayBanner =>
       !kIsWeb &&
       Platform.isAndroid &&
-      _settings.callScreenEnabled &&
+      _settings.hasFullScreenAlert &&
       !_reliableCallScreenPermission;
 
   /// Whether the one-time "Display over other apps" onboarding dialog

@@ -31,6 +31,9 @@ class _FakeScheduler implements NotificationScheduler {
     required SalahPrayer prayer,
     required tz.TZDateTime scheduledAt,
     required bool callStyle,
+    bool audible = true,
+    bool vibrate = false,
+    bool playsAthan = false,
   }) async {
     primaries.add(id);
     return const PrimaryReminderOutcome.notification();
@@ -42,6 +45,8 @@ class _FakeScheduler implements NotificationScheduler {
     required SalahPrayer prayer,
     required tz.TZDateTime scheduledAt,
     required bool callStyle,
+    bool audible = true,
+    bool vibrate = false,
   }) async {}
 
   @override
@@ -55,6 +60,9 @@ class _FakeScheduler implements NotificationScheduler {
     required int id,
     required VoluntaryPrayer prayer,
     required tz.TZDateTime scheduledAt,
+    bool callStyle = false,
+    bool audible = true,
+    bool vibrate = false,
   }) async {}
 
   @override
@@ -143,14 +151,16 @@ void main() {
     );
     final settings = _nyc.copyWith(
       duaReminderEnabled: true,
-      duaWindows: [DuaWindow.morning, DuaWindow.beforeMaghrib],
+      duaAnchor: DuaAnchor.dhuhr,
+      duaLeadMinutes: 40,
+      duaCustomMinuteOfDay: 21 * 60,
     );
     final scheduled = await service.rescheduleAll(settings);
     final persisted =
         scheduled.where((r) => r.kind == ReminderKind.dua).toList();
 
-    // 2 windows x ~7 days (today's 40-min-before-Dhuhr window may already
-    // be past).
+    // Before Dhuhr, plus 9:00 PM, across ~7 days. Today's Dhuhr offset
+    // may already be past.
     expect(fake.dua.length, inInclusiveRange(12, 14));
     expect(persisted.length, fake.dua.length);
 
@@ -206,7 +216,7 @@ void main() {
     final named = fake.dua.map((d) => d.personId).toSet();
     expect(named, {'mom', 'dad'});
     for (final d in fake.dua) {
-      final name = d.personId == 'mom' ? 'Mama' : 'Baba';
+      final name = d.personId == 'mom' ? 'Mother' : 'Father';
       expect(d.body, contains(name));
     }
   });
@@ -260,13 +270,17 @@ void main() {
   test('settings: JSON round-trip, defaults, bad values are repaired', () {
     final s = _nyc.copyWith(
       duaReminderEnabled: true,
-      duaWindows: [DuaWindow.lastThird, DuaWindow.morning],
+      duaAnchor: DuaAnchor.dhuhr,
+      duaLeadMinutes: 30,
+      duaCustomMinuteOfDay: 21 * 60,
       duaFullScreenEnabled: true,
       duaCardSeconds: 60,
     );
     final back = PrayerSettings.fromJson(s.toJson());
     expect(back.duaReminderEnabled, isTrue);
-    expect(back.duaWindows, [DuaWindow.lastThird, DuaWindow.morning]);
+    expect(back.duaAnchor, DuaAnchor.dhuhr);
+    expect(back.duaLeadMinutes, 30);
+    expect(back.duaCustomMinuteOfDay, 21 * 60);
     expect(back.duaFullScreenEnabled, isTrue);
     expect(back.duaCardSeconds, 60);
 
@@ -278,7 +292,8 @@ void main() {
       ..remove('duaCardSeconds');
     final old = PrayerSettings.fromJson(legacy);
     expect(old.duaReminderEnabled, isFalse);
-    expect(old.duaWindows, [DuaWindow.beforeMaghrib]);
+    expect(old.duaAnchor, DuaAnchor.maghrib);
+    expect(old.duaLeadMinutes, 40);
     expect(old.duaFullScreenEnabled, isFalse);
     expect(old.duaCardSeconds, 30);
 
@@ -287,8 +302,32 @@ void main() {
       ..['duaWindows'] = ['nonsense']
       ..['duaCardSeconds'] = 45;
     final fixed = PrayerSettings.fromJson(junk);
-    expect(fixed.duaWindows, [DuaWindow.beforeMaghrib]);
+    expect(fixed.duaAnchor, DuaAnchor.maghrib);
     expect(fixed.duaCardSeconds, 30);
+  });
+
+  test('du\'a display mode: defaults to suggested, persists, repairs junk', () {
+    expect(const PrayerSettings().duaDisplayMode, DuaDisplayMode.suggested);
+
+    final own = _nyc.copyWith(duaDisplayMode: DuaDisplayMode.ownWords);
+    expect(
+      PrayerSettings.fromJson(own.toJson()).duaDisplayMode,
+      DuaDisplayMode.ownWords,
+    );
+
+    // Legacy JSON without the key, and unknown values: suggested.
+    final legacy = Map<String, dynamic>.from(_nyc.toJson())
+      ..remove('duaDisplayMode');
+    expect(
+      PrayerSettings.fromJson(legacy).duaDisplayMode,
+      DuaDisplayMode.suggested,
+    );
+    final junk = Map<String, dynamic>.from(_nyc.toJson())
+      ..['duaDisplayMode'] = 'nonsense';
+    expect(
+      PrayerSettings.fromJson(junk).duaDisplayMode,
+      DuaDisplayMode.suggested,
+    );
   });
 
   test('people persist, and the payload carries the person id', () async {
@@ -300,6 +339,14 @@ void main() {
     expect(back.map((p) => p.id), ['mom', 'dad']);
     expect(back[1].deceased, isTrue);
     expect(back[0].relation, DuaRelation.mother);
+    expect(back[0].displayMode, DuaDisplayMode.suggested);
+    await repo.saveDuaPeople([
+      _mom.copyWith(displayMode: DuaDisplayMode.ownWords),
+      _dad,
+    ]);
+    final chosen = repo.loadDuaPeople();
+    expect(chosen[0].displayMode, DuaDisplayMode.ownWords);
+    expect(chosen[1].displayMode, DuaDisplayMode.suggested);
 
     final payload = SalahNotificationPayload(
       type: SalahNotificationPayload.typeDua,
@@ -339,23 +386,38 @@ void main() {
     );
     final friendTexts = duaTextsFor(livingFriend);
     expect(friendTexts.length, 1);
-    expect(friendTexts.first.arabic, contains('الْهُدَى'));
+    // Composed wording (not a hadith/Qur'an citation) — no Arabic attached,
+    // and the relation noun is woven into the English translation.
+    expect(friendTexts.first.arabic, isEmpty);
+    expect(friendTexts.first.translation, contains('my friend'));
+    expect(friendTexts.first.translation, contains('him'));
 
     expect(duaTextsFor(null), isNotEmpty);
   });
 
   test('du\'a rotates through 4 distinct options per day, gender-matched', () {
-    final livingMother = _mom.copyWith(deceased: false);
-    final seenLiving = <String>{};
+    // Every named relation (mother, father, friend, etc.) now gets a fixed,
+    // composed wording (see the dedicated tests below) rather than the
+    // day-rotated hadith list, so rotation for a *living* person is only
+    // exercised by DuaRelation.other here — the one relation with no
+    // natural "my ___" noun to build a composed du'a from.
+    final livingOther = const DuaPerson(
+      id: 'someone',
+      name: 'Someone',
+      relation: DuaRelation.other,
+      isFemale: false,
+      deceased: false,
+    );
+    final seenLivingOther = <String>{};
     for (var day = 0; day < 4; day++) {
-      final texts = duaTextsFor(livingMother, dayIndex: day);
-      // Parent, so the Qur'an 17:24 du'a is always appended.
-      expect(texts.length, 2);
-      expect(texts.last.source, contains('17:24'));
-      seenLiving.add(texts.first.translation);
-      expect(texts.first.translation, contains('her'));
+      final texts = duaTextsFor(livingOther, dayIndex: day);
+      // Not a parent, so no Qur'an 17:24 du'a is appended.
+      expect(texts.length, 1);
+      seenLivingOther.add(texts.first.translation);
     }
-    expect(seenLiving.length, 4); // all 4 days gave a distinct wording
+    expect(seenLivingOther.length, 4); // all 4 days gave a distinct wording
+    // Gender-matched male wording (one representative day).
+    expect(duaTextsFor(livingOther, dayIndex: 1).first.translation, contains('him'));
 
     final deceasedMother = _mom.copyWith(deceased: true);
     final seenDeceased = <String>{};
@@ -366,22 +428,184 @@ void main() {
     }
     expect(seenDeceased.length, 4);
 
-    // A living father (not a parent-flagged du'a text difference) gets "him".
-    final livingFather = const DuaPerson(
-      id: 'dad',
-      name: 'Dad',
-      relation: DuaRelation.father,
-      isFemale: false,
-      deceased: false,
-    );
-    expect(duaTextsFor(livingFather, dayIndex: 1).first.translation, contains('him'));
-
     // Rotation wraps around: day 0 and day 4 give the same wording.
     expect(
-      duaTextsFor(livingMother, dayIndex: 0).first.translation,
-      duaTextsFor(livingMother, dayIndex: 4).first.translation,
+      duaTextsFor(livingOther, dayIndex: 0).first.translation,
+      duaTextsFor(livingOther, dayIndex: 4).first.translation,
     );
   });
+
+  test(
+    'living mother gets a fixed composed du\'a, sized to the card duration',
+    () {
+      final livingMother = _mom.copyWith(deceased: false);
+
+      // Not day-rotated: every day gives the same wording for a given
+      // duration.
+      final seconds30 = <String>{
+        for (var day = 0; day < 4; day++)
+          duaTextsFor(livingMother, dayIndex: day, seconds: 30).first.translation,
+      };
+      expect(seconds30.length, 1);
+
+      final seconds60 = <String>{
+        for (var day = 0; day < 4; day++)
+          duaTextsFor(livingMother, dayIndex: day, seconds: 60).first.translation,
+      };
+      expect(seconds60.length, 1);
+
+      final text30 = duaTextsFor(livingMother, seconds: 30).first;
+      final text60 = duaTextsFor(livingMother, seconds: 60).first;
+
+      // Composed wording, not a hadith/Qur'an citation — no Arabic or
+      // source attached.
+      expect(text30.arabic, isEmpty);
+      expect(text30.transliteration, isEmpty);
+      expect(text30.source, isEmpty);
+
+      // 60-second wording is distinct and roughly double the length.
+      expect(text60.translation, isNot(equals(text30.translation)));
+      expect(
+        text60.translation.length,
+        greaterThan(text30.translation.length * 1.5),
+      );
+
+      // Parent, so the Qur'an 17:24 du'a is still appended after it.
+      final texts = duaTextsFor(livingMother, seconds: 30);
+      expect(texts.length, 2);
+      expect(texts.last.source, contains('17:24'));
+    },
+  );
+
+  test(
+    'every named living relation gets a fixed, gender-matched composed '
+    'du\'a sized to the card duration',
+    () {
+      // Covers every relation the composed template applies to — every
+      // named relationship except DuaRelation.other, which has no natural
+      // "my ___" noun and keeps the old day-rotated hadith list instead.
+      final cases = <DuaPerson>[
+        const DuaPerson(
+          id: 'dad',
+          name: 'Dad',
+          relation: DuaRelation.father,
+          isFemale: false,
+          deceased: false,
+        ),
+        const DuaPerson(
+          id: 'grandma',
+          name: 'Grandma',
+          relation: DuaRelation.grandmother,
+          isFemale: true,
+          deceased: false,
+        ),
+        const DuaPerson(
+          id: 'grandpa',
+          name: 'Grandpa',
+          relation: DuaRelation.grandfather,
+          isFemale: false,
+          deceased: false,
+        ),
+        const DuaPerson(
+          id: 'sis',
+          name: 'Sis',
+          relation: DuaRelation.sister,
+          isFemale: true,
+          deceased: false,
+        ),
+        const DuaPerson(
+          id: 'bro',
+          name: 'Bro',
+          relation: DuaRelation.brother,
+          isFemale: false,
+          deceased: false,
+        ),
+        const DuaPerson(
+          id: 'auntie',
+          name: 'Auntie',
+          relation: DuaRelation.aunt,
+          isFemale: true,
+          deceased: false,
+        ),
+        const DuaPerson(
+          id: 'unc',
+          name: 'Unc',
+          relation: DuaRelation.uncle,
+          isFemale: false,
+          deceased: false,
+        ),
+        const DuaPerson(
+          id: 'niece',
+          name: 'Niece',
+          relation: DuaRelation.niece,
+          isFemale: true,
+          deceased: false,
+        ),
+        const DuaPerson(
+          id: 'nephew',
+          name: 'Nephew',
+          relation: DuaRelation.nephew,
+          isFemale: false,
+          deceased: false,
+        ),
+        const DuaPerson(
+          id: 'cousinF',
+          name: 'Cousin',
+          relation: DuaRelation.cousin,
+          isFemale: true,
+          deceased: false,
+        ),
+        const DuaPerson(
+          id: 'cousinM',
+          name: 'Cousin',
+          relation: DuaRelation.cousin,
+          isFemale: false,
+          deceased: false,
+        ),
+      ];
+
+      for (final person in cases) {
+        final text30 = duaTextsFor(person, seconds: 30).first;
+        final text60 = duaTextsFor(person, seconds: 60).first;
+
+        // Composed wording — no Arabic/transliteration/source.
+        expect(text30.arabic, isEmpty);
+        expect(text30.source, isEmpty);
+
+        // The relation noun appears naturally in the English wording, and
+        // pronouns match the person's gender.
+        expect(
+          text30.translation,
+          contains('my ${person.relation.label.toLowerCase()}'),
+        );
+        expect(
+          text30.translation,
+          contains(person.isFemale == true ? 'her' : 'him'),
+        );
+
+        // 60-second wording is distinct and noticeably longer, same as the
+        // mother case above.
+        expect(text60.translation, isNot(equals(text30.translation)));
+        expect(
+          text60.translation.length,
+          greaterThan(text30.translation.length * 1.5),
+        );
+
+        // Not day-rotated: every day gives the same wording for a given
+        // duration.
+        final seenByDay = <String>{
+          for (var day = 0; day < 4; day++)
+            duaTextsFor(person, dayIndex: day, seconds: 30).first.translation,
+        };
+        expect(seenByDay.length, 1);
+      }
+
+      // Parents get the Qur'an 17:24 du'a appended; non-parent relations
+      // (e.g. a sibling) don't.
+      expect(duaTextsFor(cases[0], seconds: 30).length, 2); // father
+      expect(duaTextsFor(cases[3], seconds: 30).length, 1); // sister
+    },
+  );
 
   test('ids and budget: no collision, du\'a evicted before voluntary', () {
     final at = DateTime.utc(2026, 1, 15, 12, 30);

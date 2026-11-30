@@ -2,6 +2,7 @@ import 'dart:convert';
 
 import 'package:shared_preferences/shared_preferences.dart';
 
+import '../models/prayer_alert_mode.dart';
 import '../models/salah_prayer.dart';
 import '../models/scheduled_reminder.dart';
 import '../repositories/prayer_settings_repository.dart';
@@ -182,7 +183,12 @@ Future<void> performDecline({
     try {
       final map = jsonDecode(rawSettings) as Map<String, dynamic>;
       snoozeMinutes = (map['snoozeMinutes'] as num?)?.toInt() ?? 10;
-      callScreenEnabled = map['callScreenEnabled'] as bool? ?? true;
+      final alerts = map['prayerAlerts'];
+      final saved = alerts is Map ? alerts[prayer.name] : null;
+      final mode = PrayerAlertMode.fromName(saved as String?);
+      callScreenEnabled = mode != null
+          ? mode.usesFullScreen
+          : map['callScreenEnabled'] as bool? ?? true;
       timezone = map['timezone'] as String?;
     } catch (_) {}
   }

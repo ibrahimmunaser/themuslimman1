@@ -89,7 +89,9 @@ class AppColors {
   ///  - border = cards/nav blended 12% toward main text (a touch lighter
   ///    than the card on a dark theme; a touch darker on a light one)
   ///  - accent dark/light = accent blended 25% toward background/text
-  ///  - on-accent text = black if the accent is light, white if it's dark
+  ///  - on-accent text = the theme background when the accent is light and
+  ///    the background is darker (burgundy on the pink button), otherwise
+  ///    black on a light accent or white on a dark accent
   ///  - isDark = estimated from the page background's own brightness
   static void applyTheme(AppThemeOption theme) {
     background = theme.background;
@@ -102,7 +104,7 @@ class AppColors {
     goldDark = Color.lerp(theme.accent, theme.background, 0.25)!;
     goldLight = Color.lerp(theme.accent, theme.mainText, 0.25)!;
     goldFaded = theme.accent.withValues(alpha: 0.2);
-    onGold = theme.accent.computeLuminance() > 0.5 ? Colors.black : Colors.white;
+    onGold = _onAccent(theme.accent, theme.background);
 
     textPrimary = theme.mainText;
     textSecondary = Color.lerp(theme.mainText, theme.background, 0.3)!;
@@ -110,4 +112,16 @@ class AppColors {
 
     isDark = ThemeData.estimateBrightnessForColor(theme.background) == Brightness.dark;
   }
+}
+
+/// Label color for a solid accent button. A light accent such as the
+/// Burgundy & Rose pink uses the darker theme background so the words stay
+/// readable. A dark accent keeps white.
+Color _onAccent(Color accent, Color background) {
+  final accentLum = accent.computeLuminance();
+  if (accentLum > 0.35) {
+    if (background.computeLuminance() + 0.12 < accentLum) return background;
+    return Colors.black;
+  }
+  return Colors.white;
 }

@@ -54,6 +54,9 @@ class _QuranItem {
 }
 
 class _FullQuranScreenState extends State<FullQuranScreen> {
+  /// Exact words the user types to unselect every selected verse.
+  static const _clearAllPhrase =
+      'clear all selected verses from whole quran';
   /// Verses per rendered paragraph block. Small enough that each list item
   /// lays out quickly, large enough to read as continuous text.
   static const int _chunkSize = 15;
@@ -86,6 +89,13 @@ class _FullQuranScreenState extends State<FullQuranScreen> {
   /// One long-press recognizer per verse ("surah:verse"), reused across
   /// rebuilds and disposed with the screen.
   final Map<String, LongPressGestureRecognizer> _verseRecognizers = {};
+
+  /// Verses already counted today, as "surah:verse". Tapping the gold
+  /// verse marker adds to this set. Scrolling does not.
+  final Set<String> _countedToday = {};
+  int _versesToday = 0;
+  int _dailyGoal = 10;
+  bool _goalCelebrated = false;
 
   @override
   void initState() {
@@ -121,6 +131,19 @@ class _FullQuranScreenState extends State<FullQuranScreen> {
       _currentVerse = saved.$2;
       _initialIndex = _indexFor(_currentSurah, _currentVerse);
     }
+    _dailyGoal = await QuranProgressService.instance.getDailyGoal();
+    final today = await QuranProgressService.instance.statsFor(
+      QuranStatsPeriod.today,
+    );
+    _versesToday = today.versesRead;
+    _goalCelebrated = _versesToday >= _dailyGoal;
+    _countedToday
+      ..clear()
+      ..addAll(
+        await QuranProgressService.instance.selectedVerses(
+          QuranSelectionSurface.full,
+        ),
+      );
   }
 
   List<_QuranItem> _buildItems(List<SurahMeta> metas) {
@@ -218,6 +241,11 @@ class _FullQuranScreenState extends State<FullQuranScreen> {
                           return ListTile(
                             dense: true,
                             selected: isCurrent,
+                            // This sheet is light, but ListTile takes its
+                            // default text colour from the dark app theme —
+                            // near-white, i.e. invisible here. Use the same
+                            // dark colour as the Arabic name on the right.
+                            textColor: AppColors.surface,
                             selectedTileColor: AppColors.gold.withValues(
                               alpha: 0.12,
                             ),
@@ -294,6 +322,144 @@ class _FullQuranScreenState extends State<FullQuranScreen> {
         duration: const Duration(milliseconds: 1500),
       )..onLongPress = () => _showVersePopup(content, verse.numberInSurah),
     );
+  }
+
+  /// Tap counts the verse. Tap the check again and it comes back off.
+  Future<void> _toggleVerse(SurahContent content, QuranVerse verse) async {
+    final key = '${content.meta.number}:${verse.numberInSurah}';
+    if (_countedToday.contains(key)) {
+      await _uncountVerse(content, verse);
+    } else {
+      await _countVerse(content, verse);
+    }
+  }
+
+  Future<void> _uncountVerse(SurahContent content, QuranVerse verse) async {
+    final key = '${content.meta.number}:${verse.numberInSurah}';
+    if (!_countedToday.contains(key)) return;
+    setState(() => _countedToday.remove(key));
+    final removed = await QuranProgressService.instance.deselectVerse(
+      surface: QuranSelectionSurface.full,
+      surah: content.meta.number,
+      verse: verse.numberInSurah,
+    );
+    if (!mounted) return;
+    if (!removed) setState(() => _countedToday.add(key));
+  }
+
+  bool _chapterHasSelections(int surah) =>
+      _countedToday.any((key) => key.startsWith('$surah:'));
+
+  Future<void> _confirmClearChapter(SurahMeta meta) async {
+    final confirmed = await showDialog<bool>(
+      context: context,
+      builder: (dialogContext) => AlertDialog(
+        title: Text(qc(context, 'clearChapter')),
+        content: Text(qc(context, 'clearChapterBody')),
+        actions: [
+          TextButton(
+            onPressed: () => Navigator.pop(dialogContext, false),
+            child: Text(qc(context, 'cancel')),
+          ),
+          FilledButton(
+            onPressed: () => Navigator.pop(dialogContext, true),
+            child: Text(qc(context, 'clearChapter')),
+          ),
+        ],
+      ),
+    );
+    if (confirmed != true || !mounted) return;
+    await _clearChapter(meta.number);
+  }
+
+  Future<void> _clearChapter(int surah) async {
+    final keys = [
+      for (final key in _countedToday)
+        if (key.startsWith('$surah:')) key,
+    ];
+    if (keys.isEmpty) return;
+    await QuranProgressService.instance.clearSelection(
+      surface: QuranSelectionSurface.full,
+      surah: surah,
+    );
+    if (!mounted) return;
+    setState(() {
+      _countedToday.removeWhere((key) => key.startsWith('$surah:'));
+    });
+  }
+
+  bool _phraseMatches(String value) {
+    String norm(String raw) => raw
+        .trim()
+        .toLowerCase()
+        .replaceAll('versus', 'verses')
+        .replaceAll(RegExp(r'''[.!?,'"]+$'''), '')
+        .replaceAll(RegExp(r'\s+'), ' ');
+    return norm(value) == _clearAllPhrase;
+  }
+
+  Future<void> _confirmClearAll() async {
+    final confirmed = await showDialog<bool>(
+      context: context,
+      builder: (dialogContext) => _ClearAllDialog(
+        phrase: _clearAllPhrase,
+        matches: _phraseMatches,
+      ),
+    );
+    if (confirmed == true && mounted) await _clearAll();
+  }
+
+  Future<void> _clearAll() async {
+    await QuranProgressService.instance.clearSelection(
+      surface: QuranSelectionSurface.full,
+    );
+    if (!mounted) return;
+    setState(() => _countedToday.clear());
+  }
+
+  /// Tapping the gold verse marker counts that verse, the same way tapping
+  /// the verse number does in the up-and-down chapter view.
+  Future<void> _countVerse(SurahContent content, QuranVerse verse) async {
+    final key = '${content.meta.number}:${verse.numberInSurah}';
+    if (_countedToday.contains(key)) return;
+    setState(() => _countedToday.add(key));
+    unawaited(
+      QuranProgressService.instance.selectVerse(
+        surface: QuranSelectionSurface.full,
+        surah: content.meta.number,
+        verse: verse.numberInSurah,
+      ),
+    );
+
+    final position = QuranPosition(
+      surah: content.meta.number,
+      verse: verse.numberInSurah,
+      surahName: surahTitle(content.meta, quranLang(context)),
+    );
+    unawaited(QuranProgressService.instance.setLastRead(position));
+    unawaited(QuranProgressService.instance.addRecent(position));
+
+    final counted = await QuranProgressService.instance.recordVerseRead(
+      surah: content.meta.number,
+      verse: verse.numberInSurah,
+      arabicText: verse.arabic,
+      page: verse.page,
+    );
+    if (!mounted) return;
+    if (counted) {
+      _versesToday += 1;
+      if (_versesToday >= _dailyGoal && !_goalCelebrated) {
+        _goalCelebrated = true;
+        ScaffoldMessenger.of(context).showSnackBar(
+          SnackBar(content: Text(qc(context, 'goalReached'))),
+        );
+      }
+    }
+    if (verse.numberInSurah == content.meta.verseCount) {
+      unawaited(
+        QuranProgressService.instance.markSurahFinished(content.meta.number),
+      );
+    }
   }
 
   void _showVersePopup(SurahContent content, int verseNumber) {
@@ -380,9 +546,15 @@ class _FullQuranScreenState extends State<FullQuranScreen> {
         actions: [
           IconButton(
             icon: const Icon(Icons.text_fields),
-            tooltip: 'Quran Font',
+            tooltip: qc(context, 'fontTitle'),
             onPressed: () => showQuranFontPicker(context),
           ),
+          if (_countedToday.isNotEmpty)
+            IconButton(
+              icon: const Icon(Icons.deselect),
+              tooltip: qc(context, 'clearAllTitle'),
+              onPressed: _confirmClearAll,
+            ),
           IconButton(
             icon: const Icon(Icons.format_list_numbered),
             tooltip: qc(context, 'jumpToSurah'),
@@ -460,6 +632,11 @@ class _FullQuranScreenState extends State<FullQuranScreen> {
                     fontSize: 13,
                   ),
                 ),
+                if (_chapterHasSelections(meta.number))
+                  TextButton(
+                    onPressed: () => _confirmClearChapter(meta),
+                    child: Text(qc(context, 'clearChapter')),
+                  ),
               ],
             ),
           ),
@@ -544,12 +721,16 @@ class _FullQuranScreenState extends State<FullQuranScreen> {
                   text: _verseText(item.surah, verse),
                   recognizer: _recognizerFor(content, verse),
                 ),
-                TextSpan(
-                  text: ' \uFD3F${_arabicNumber(verse.numberInSurah)}\uFD3E ',
-                  recognizer: _recognizerFor(content, verse),
-                  style: TextStyle(
-                    color: AppColors.gold,
-                    fontWeight: FontWeight.w600,
+                WidgetSpan(
+                  alignment: PlaceholderAlignment.middle,
+                  child: _VerseMarker(
+                    number: _arabicNumber(verse.numberInSurah),
+                    counted: _countedToday.contains(
+                      '${item.surah}:${verse.numberInSurah}',
+                    ),
+                    onTap: () => _toggleVerse(content, verse),
+                    onLongPress: () =>
+                        _showVersePopup(content, verse.numberInSurah),
                   ),
                 ),
               ],
@@ -566,6 +747,146 @@ class _FullQuranScreenState extends State<FullQuranScreen> {
             ),
           ),
         ),
+      ),
+    );
+  }
+}
+
+/// Asks the user to type [phrase] before every selected verse is cleared.
+///
+/// The field owns its controller and drops focus before the route closes.
+/// Closing the keyboard in the same turn as the route used to leave an
+/// inherited widget with dependents still attached.
+class _ClearAllDialog extends StatefulWidget {
+  final String phrase;
+  final bool Function(String value) matches;
+
+  const _ClearAllDialog({required this.phrase, required this.matches});
+
+  @override
+  State<_ClearAllDialog> createState() => _ClearAllDialogState();
+}
+
+class _ClearAllDialogState extends State<_ClearAllDialog> {
+  final TextEditingController _controller = TextEditingController();
+  bool _closing = false;
+
+  @override
+  void dispose() {
+    _controller.dispose();
+    super.dispose();
+  }
+
+  void _close(bool result) {
+    if (_closing) return;
+    _closing = true;
+    FocusManager.instance.primaryFocus?.unfocus();
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      if (mounted) Navigator.pop(context, result);
+    });
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final matches = widget.matches(_controller.text);
+    return AlertDialog(
+      title: Text(qc(context, 'clearAllTitle')),
+      content: Column(
+        mainAxisSize: MainAxisSize.min,
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        children: [
+          Text(qc(context, 'clearAllBody')),
+          const SizedBox(height: 12),
+          DecoratedBox(
+            decoration: BoxDecoration(
+              color: const Color(0xFF000000),
+              borderRadius: BorderRadius.circular(10),
+            ),
+            child: Padding(
+              padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 10),
+              child: Text.rich(
+                TextSpan(
+                  text: widget.phrase,
+                  style: const TextStyle(
+                    color: Color(0xFFFFFFFF),
+                    fontWeight: FontWeight.w700,
+                    fontSize: 16,
+                    height: 1.4,
+                  ),
+                ),
+                textAlign: TextAlign.center,
+              ),
+            ),
+          ),
+          const SizedBox(height: 12),
+          TextField(
+            controller: _controller,
+            autofocus: true,
+            minLines: 2,
+            maxLines: 3,
+            onChanged: (_) {
+              if (_closing || !mounted) return;
+              setState(() {});
+            },
+            decoration: InputDecoration(hintText: widget.phrase),
+          ),
+        ],
+      ),
+      actions: [
+        TextButton(
+          onPressed: () => _close(false),
+          child: Text(qc(context, 'cancel')),
+        ),
+        FilledButton(
+          onPressed: matches ? () => _close(true) : null,
+          child: Text(qc(context, 'clearAllAction')),
+        ),
+      ],
+    );
+  }
+}
+
+/// Gold verse number inside the flowing text. Tap it to count the verse.
+/// Tap the check to take it back off. Hold it to open the verse card.
+class _VerseMarker extends StatelessWidget {
+  final String number;
+  final bool counted;
+  final VoidCallback onTap;
+  final VoidCallback onLongPress;
+
+  const _VerseMarker({
+    required this.number,
+    required this.counted,
+    required this.onTap,
+    required this.onLongPress,
+  });
+
+  @override
+  Widget build(BuildContext context) {
+    return GestureDetector(
+      onTap: onTap,
+      onLongPress: onLongPress,
+      child: Padding(
+        padding: const EdgeInsets.symmetric(horizontal: 3),
+        child: counted
+            ? Container(
+                width: 22,
+                height: 22,
+                alignment: Alignment.center,
+                decoration: BoxDecoration(
+                  shape: BoxShape.circle,
+                  color: AppColors.gold,
+                ),
+                child: Icon(Icons.check, size: 14, color: AppColors.onGold),
+              )
+            : Text(
+                '\uFD3F$number\uFD3E',
+                style: TextStyle(
+                  color: AppColors.gold,
+                  fontWeight: FontWeight.w700,
+                  fontSize: 16,
+                ),
+              ),
       ),
     );
   }

@@ -3,10 +3,12 @@ import 'package:seerah_app/core/widgets/localized_text.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 import '../../../core/providers/auth_provider.dart';
+import '../../../core/providers/iap_provider.dart';
 import '../../../core/providers/part_provider.dart';
 import '../../../core/theme/app_colors.dart';
 import '../../../core/widgets/ui_kit.dart';
 import '../../../l10n/app_strings.dart';
+import '../../tour/app_tour.dart';
 import 'profile_screen.dart';
 
 /// Account tab. Signed-in users (guest or real) see all settings; a visitor
@@ -36,6 +38,11 @@ class AccountScreen extends ConsumerWidget {
               borderRadius: BorderRadius.all(Radius.circular(14)),
               child: AppThemeSwitcherRow(),
             ),
+            const SizedBox(height: 10),
+            const ClipRRect(
+              borderRadius: BorderRadius.all(Radius.circular(14)),
+              child: AppTourReplayTile(),
+            ),
             const SizedBox(height: 24),
             SizedBox(
               height: 52,
@@ -44,8 +51,28 @@ class AccountScreen extends ConsumerWidget {
                   backgroundColor: AppColors.gold,
                   foregroundColor: Colors.black,
                 ),
-                onPressed: () => context.push('/login'),
+                onPressed: () {
+                  final from = GoRouterState.of(context).uri.path;
+                  context.go('/login?from=${Uri.encodeQueryComponent(from)}');
+                },
                 child: Text(t(lang, 'signIn')),
+              ),
+            ),
+            const SizedBox(height: 12),
+            OutlinedButton.icon(
+              onPressed: () async {
+                final ready = await ref
+                    .read(authProvider.notifier)
+                    .ensureSession();
+                if (!ready || !ref.read(authProvider).isLoggedIn) return;
+                await ref.read(iapProvider.notifier).restorePurchases();
+              },
+              icon: Icon(Icons.restore_rounded, color: AppColors.gold),
+              label: Text(t(lang, 'restorePurchases')),
+              style: OutlinedButton.styleFrom(
+                foregroundColor: AppColors.gold,
+                side: BorderSide(color: AppColors.gold),
+                minimumSize: const Size.fromHeight(52),
               ),
             ),
             const SizedBox(height: 24),

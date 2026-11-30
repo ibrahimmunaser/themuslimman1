@@ -7,8 +7,9 @@ import android.content.Intent
 
 /**
  * Exact-alarm scheduling for [IncomingCallAlarmReceiver] — fires at the
- * same moment as the ordinary prayer notification, but (when "Display over
- * other apps" is granted) force-launches the app directly instead of
+ * same moment as the ordinary call-style notification (a prayer entering,
+ * or a du'a reminder with the full-screen takeover on), but (when "Display
+ * over other apps" is granted) force-launches the app directly instead of
  * relying on Android's full-screen intent, which the OS only auto-presents
  * while the device is locked.
  *
@@ -16,7 +17,9 @@ import android.content.Intent
  * App Guard ids (which share the same deterministic `id`) so none collide.
  */
 object IncomingCallScheduling {
+    const val EXTRA_KIND = "kind"
     const val EXTRA_PRAYER = "prayer"
+    const val EXTRA_PERSON_ID = "person_id"
     const val EXTRA_ALARM_ID = "alarm_id"
 
     private const val ID_OFFSET = 200_000
@@ -31,9 +34,18 @@ object IncomingCallScheduling {
         )
     }
 
-    fun schedule(context: Context, id: Int, prayer: String, triggerAtMillis: Long) {
+    fun schedule(
+        context: Context,
+        id: Int,
+        kind: String,
+        prayer: String?,
+        personId: String?,
+        triggerAtMillis: Long,
+    ) {
         val intent = Intent(context, IncomingCallAlarmReceiver::class.java).apply {
-            putExtra(EXTRA_PRAYER, prayer)
+            putExtra(EXTRA_KIND, kind)
+            if (prayer != null) putExtra(EXTRA_PRAYER, prayer)
+            if (personId != null) putExtra(EXTRA_PERSON_ID, personId)
             putExtra(EXTRA_ALARM_ID, id)
         }
         val pendingIntent = PendingIntent.getBroadcast(
@@ -56,7 +68,7 @@ object IncomingCallScheduling {
         }
         IncomingCallPrefs.upsertPendingAlarm(
             context,
-            IncomingCallPrefs.PendingAlarm(id, triggerAtMillis, prayer),
+            IncomingCallPrefs.PendingAlarm(id, triggerAtMillis, kind, prayer, personId),
         )
     }
 

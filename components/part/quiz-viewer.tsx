@@ -91,7 +91,7 @@ function QuestionCard({
     <div className="flex flex-col gap-6">
       {/* Progress */}
       <div className="flex items-center justify-between">
-        <span className="text-sm font-semibold text-amber-400">
+        <span className="text-sm font-semibold text-gold">
           {loc(resolvedLang, `Question ${index + 1} of ${total}`, `السؤال ${index + 1} من ${total}`, `Question ${index + 1} sur ${total}`)}
         </span>
         <div className="flex gap-1.5">
@@ -100,9 +100,9 @@ function QuestionCard({
               key={i}
               className={clsx(
                 "h-1.5 rounded-full transition-all",
-                i < index ? "bg-amber-500/30 w-3" :
-                i === index ? "bg-amber-500 w-6" :
-                "bg-zinc-800 w-3"
+                i < index ? "bg-gold/30 w-3" :
+                i === index ? "bg-gold w-6" :
+                "bg-surface-raised w-3"
               )}
             />
           ))}
@@ -110,8 +110,8 @@ function QuestionCard({
       </div>
 
       {/* Question */}
-      <div className="p-6 rounded-xl bg-gradient-to-br from-zinc-900/80 to-zinc-950/60 border border-zinc-800">
-        <p className="text-lg font-semibold text-white leading-relaxed">
+      <div className="p-6 rounded-xl bg-gradient-to-br from-surface-raised to-surface border border-border">
+        <p className="text-lg font-semibold text-text leading-relaxed">
           {question.question}
         </p>
       </div>
@@ -130,30 +130,30 @@ function QuestionCard({
               className={clsx(
                 "group relative overflow-hidden flex items-center gap-4 w-full text-start px-5 py-4 rounded-xl border transition-all text-base font-medium",
                 !answered && clsx(
-                  "hover:border-amber-500/40 hover:bg-amber-500/5 cursor-pointer",
+                  "hover:border-gold/40 hover:bg-gold/5 cursor-pointer",
                   rtl ? "hover:-translate-x-1" : "hover:translate-x-1"
                 ),
                 answered && "cursor-default",
-                state === "unanswered" && "border-zinc-800 bg-zinc-900/50 text-zinc-300",
-                state === "correct" && "border-emerald-500/50 bg-emerald-500/10 text-emerald-300 shadow-lg shadow-emerald-500/10",
-                state === "wrong" && "border-red-500/50 bg-red-500/10 text-red-300",
+                state === "unanswered" && "border-border bg-surface-raised/60 text-text-secondary",
+                state === "correct" && "border-success/50 bg-success/10 text-success shadow-lg shadow-success/10",
+                state === "wrong" && "border-error/50 bg-error/10 text-error",
               )}
             >
               {!answered && (
-                <div className="absolute inset-0 bg-gradient-to-r from-amber-500/0 via-amber-500/5 to-amber-500/0 opacity-0 group-hover:opacity-100 transition-opacity" />
+                <div className="absolute inset-0 bg-gradient-to-r from-gold/0 via-gold/5 to-gold/0 opacity-0 group-hover:opacity-100 transition-opacity" />
               )}
               
               <span className={clsx(
                 "relative flex-shrink-0 w-8 h-8 rounded-lg border flex items-center justify-center text-sm font-bold transition-all",
-                state === "unanswered" && "border-zinc-700 text-zinc-500 bg-zinc-900/50 group-hover:border-amber-500/40 group-hover:text-amber-400 group-hover:bg-amber-500/5",
-                state === "correct" && "border-emerald-500/60 text-emerald-400 bg-emerald-500/10 scale-110",
-                state === "wrong" && "border-red-500/60 text-red-400 bg-red-500/10",
+                state === "unanswered" && "border-border text-text-muted bg-surface-raised/60 group-hover:border-gold/40 group-hover:text-gold group-hover:bg-gold/5",
+                state === "correct" && "border-success/60 text-success bg-success/10 scale-110",
+                state === "wrong" && "border-error/60 text-error bg-error/10",
               )}>
                 {String.fromCharCode(65 + i)}
               </span>
               <span className="relative flex-1 leading-snug">{option}</span>
-              {state === "correct" && <CheckCircle2 className="relative w-5 h-5 flex-shrink-0 text-emerald-400" />}
-              {state === "wrong" && <XCircle className="relative w-5 h-5 flex-shrink-0 text-red-400" />}
+              {state === "correct" && <CheckCircle2 className="relative w-5 h-5 flex-shrink-0 text-success" />}
+              {state === "wrong" && <XCircle className="relative w-5 h-5 flex-shrink-0 text-error" />}
             </button>
           );
         })}
@@ -164,8 +164,8 @@ function QuestionCard({
         <div className={clsx(
           "rounded-xl border px-5 py-4 text-base leading-relaxed",
           feedback.correct
-            ? "border-emerald-500/30 bg-gradient-to-br from-emerald-500/10 to-emerald-500/5 text-emerald-200"
-            : "border-red-500/30 bg-gradient-to-br from-red-500/10 to-red-500/5 text-red-200"
+            ? "border-success/30 bg-gradient-to-br from-success/10 to-success/5 text-success"
+            : "border-error/30 bg-gradient-to-br from-error/10 to-error/5 text-error"
         )}>
           <p className="font-semibold mb-2 text-lg">
             {loc(
@@ -175,12 +175,12 @@ function QuestionCard({
               feedback.correct ? "✓ Correct !" : `✗ Bonne réponse : ${feedback.correctAnswer}`,
             )}
           </p>
-          <p className="text-zinc-300">{feedback.explanation}</p>
+          <p className="text-text-secondary">{feedback.explanation}</p>
           {/* Tags are English-only topic labels — hide on Arabic to avoid mixed-language chips */}
           {resolvedLang !== "ar" && question.tags.length > 0 && (
             <div className="flex flex-wrap gap-2 mt-4">
               {question.tags.map((tag) => (
-                <span key={tag} className="text-xs px-3 py-1 rounded-lg bg-zinc-800/50 border border-zinc-700 text-zinc-400">
+                <span key={tag} className="text-xs px-3 py-1 rounded-lg bg-surface-raised/60 border border-border text-text-muted">
                   #{tag}
                 </span>
               ))}
@@ -251,11 +251,11 @@ function ScoreScreen({
   }, []);
 
   const grade =
-    pct === 100 ? { label: "Perfect Score!", labelAr: "الدرجة الكاملة!", labelFr: "Score parfait !", color: "text-amber-400", bg: "from-amber-500/20 to-amber-600/10" } :
-    pct >= 80   ? { label: "Excellent!", labelAr: "ممتاز!", labelFr: "Excellent !", color: "text-emerald-400", bg: "from-emerald-500/20 to-emerald-600/10" } :
-    pct >= 60   ? { label: "Good Job!", labelAr: "عمل جيد!", labelFr: "Bien joué !", color: "text-blue-400", bg: "from-blue-500/20 to-blue-600/10" } :
-    pct >= 40   ? { label: "Keep Practicing", labelAr: "تابع التدريب", labelFr: "Continuez à vous entraîner", color: "text-amber-400", bg: "from-amber-500/20 to-amber-600/10" } :
-                  { label: "Study More", labelAr: "زد من المراجعة", labelFr: "Révisez davantage", color: "text-red-400", bg: "from-red-500/20 to-red-600/10" };
+    pct === 100 ? { label: "Perfect Score!", labelAr: "الدرجة الكاملة!", labelFr: "Score parfait !", color: "text-gold", bg: "from-gold/20 to-gold/10" } :
+    pct >= 80   ? { label: "Excellent!", labelAr: "ممتاز!", labelFr: "Excellent !", color: "text-success", bg: "from-success/20 to-success/10" } :
+    pct >= 60   ? { label: "Good Job!", labelAr: "عمل جيد!", labelFr: "Bien joué !", color: "text-gold", bg: "from-gold/15 to-gold/5" } :
+    pct >= 40   ? { label: "Keep Practicing", labelAr: "تابع التدريب", labelFr: "Continuez à vous entraîner", color: "text-gold", bg: "from-gold/15 to-gold/5" } :
+                  { label: "Study More", labelAr: "زد من المراجعة", labelFr: "Révisez davantage", color: "text-error", bg: "from-error/20 to-error/10" };
 
   return (
     <div className="flex flex-col items-center gap-8 py-6">
@@ -264,14 +264,14 @@ function ScoreScreen({
           initial={{ opacity: 0, y: prefersReduced ? 0 : -12 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.4, ease: [0, 0, 0.2, 1] }}
-          className="w-full max-w-md px-4 py-3.5 rounded-xl bg-gradient-to-r from-gold/8 to-green-500/5 border border-gold/25 flex items-center gap-3"
+          className="w-full max-w-md px-4 py-3.5 rounded-xl bg-gradient-to-r from-gold/8 to-success/5 border border-gold/25 flex items-center gap-3"
         >
           <CheckCircle2 className="w-5 h-5 text-gold flex-shrink-0" />
           <div className="min-w-0">
             <p className="text-sm font-semibold text-gold leading-snug">
               {loc(resolvedLang, pct === 100 ? "Perfect score!" : "Quiz passed", pct === 100 ? "الدرجة الكاملة!" : "تم اجتياز الاختبار", pct === 100 ? "Score parfait !" : "Quiz réussi")}
             </p>
-            <p className="text-xs text-zinc-400 mt-0.5">
+            <p className="text-xs text-text-muted mt-0.5">
               {loc(resolvedLang, "Your understanding of this lesson has been confirmed. Keep going.", "تم تأكيد فهمك لهذا الدرس. واصل التقدّم.", "Votre compréhension de cette leçon a été confirmée. Continuez.")}
             </p>
           </div>
@@ -282,16 +282,16 @@ function ScoreScreen({
         initial={{ opacity: 0, scale: prefersReduced ? 1 : 0.9, y: prefersReduced ? 0 : 16 }}
         animate={{ opacity: 1, scale: 1, y: 0 }}
         transition={{ duration: prefersReduced ? 0 : 0.55, ease: [0, 0, 0.2, 1], delay: 0.1 }}
-        className={`w-full max-w-md p-8 rounded-2xl bg-gradient-to-br ${grade.bg} border border-zinc-800 shadow-2xl`}
+        className={`w-full max-w-md p-8 rounded-2xl bg-gradient-to-br ${grade.bg} border border-border shadow-2xl`}
       >
         <div className="flex flex-col items-center gap-4">
           <motion.div
             initial={{ rotate: prefersReduced ? 0 : -15, scale: prefersReduced ? 1 : 0.5 }}
             animate={{ rotate: 0, scale: 1 }}
             transition={{ duration: prefersReduced ? 0 : 0.5, delay: 0.25, type: "spring", stiffness: 200, damping: 16 }}
-            className="w-24 h-24 rounded-2xl bg-gradient-to-br from-amber-500/20 to-amber-600/10 border-2 border-amber-500/30 flex items-center justify-center shadow-lg shadow-amber-500/20"
+            className="w-24 h-24 rounded-2xl bg-gradient-to-br from-gold/20 to-gold/10 border-2 border-gold/30 flex items-center justify-center shadow-lg shadow-gold/20"
           >
-            <Trophy className="w-12 h-12 text-amber-400" />
+            <Trophy className="w-12 h-12 text-gold" />
           </motion.div>
           <motion.div
             initial={{ opacity: 0, y: prefersReduced ? 0 : 10 }}
@@ -301,15 +301,15 @@ function ScoreScreen({
           >
             <p className={clsx("text-5xl font-bold tabular-nums mb-2", grade.color)}>{pct}%</p>
             <p className={clsx("text-lg font-semibold mb-1", grade.color)}>{loc(resolvedLang, grade.label, grade.labelAr, grade.labelFr)}</p>
-            <p className="text-base text-zinc-400">
+            <p className="text-base text-text-muted">
               {loc(resolvedLang, `${score} out of ${total} correct`, `${score} من ${total} إجابة صحيحة`, `${score} sur ${total} correctes`)}
             </p>
           </motion.div>
           <AnimatedProgressBar
             percent={pct}
             height={6}
-            fillClassName={passed ? "bg-gradient-to-r from-emerald-500 to-emerald-400" : "bg-gradient-to-r from-amber-500 to-amber-400"}
-            trackClassName="bg-zinc-800"
+            fillClassName={passed ? "bg-gradient-to-r from-success to-success" : "bg-gradient-to-r from-gold to-gold-light"}
+            trackClassName="bg-surface-raised"
             className="w-full"
             delay={0.5}
           />
@@ -317,7 +317,7 @@ function ScoreScreen({
       </motion.div>
 
       <div className="w-full flex flex-col gap-3">
-        <h3 className="text-sm font-semibold text-zinc-400 uppercase tracking-wider">
+        <h3 className="text-sm font-semibold text-text-muted uppercase tracking-wider">
           {loc(resolvedLang, "Question Review", "مراجعة الأسئلة", "Revue des questions")}
         </h3>
         {results.map((r, i) => (
@@ -329,30 +329,30 @@ function ScoreScreen({
             className={clsx(
               "group relative overflow-hidden flex items-start gap-4 px-5 py-4 rounded-xl border transition-all",
               r.correct
-                ? "border-emerald-500/30 bg-gradient-to-br from-emerald-500/8 to-emerald-500/4 hover:border-emerald-500/40"
-                : "border-red-500/30 bg-gradient-to-br from-red-500/8 to-red-500/4 hover:border-red-500/40"
+                ? "border-success/30 bg-gradient-to-br from-success/8 to-success/4 hover:border-success/40"
+                : "border-error/30 bg-gradient-to-br from-error/8 to-error/4 hover:border-error/40"
             )}
           >
             <div className={clsx(
               "absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity",
-              r.correct ? "bg-emerald-500/5" : "bg-red-500/5"
+              r.correct ? "bg-success/5" : "bg-error/5"
             )} />
             
             {r.correct
-              ? <CheckCircle2 className="relative w-5 h-5 text-emerald-400 flex-shrink-0 mt-0.5" />
-              : <XCircle className="relative w-5 h-5 text-red-400 flex-shrink-0 mt-0.5" />}
+              ? <CheckCircle2 className="relative w-5 h-5 text-success flex-shrink-0 mt-0.5" />
+              : <XCircle className="relative w-5 h-5 text-error flex-shrink-0 mt-0.5" />}
               <div className="relative flex-1 min-w-0">
-              <p className="text-base text-white leading-relaxed font-medium mb-2">{r.question.question}</p>
+              <p className="text-base text-text leading-relaxed font-medium mb-2">{r.question.question}</p>
               {!r.correct && (
                 <div className="flex flex-col gap-1 text-sm">
-                  <p className="text-red-300">
+                  <p className="text-error">
                     {loc(resolvedLang, "Your answer: ", "إجابتك: ", "Votre réponse : ")}<span className="font-semibold">{r.chosen}</span>
                   </p>
-                  <p className="text-emerald-300">
+                  <p className="text-success">
                     {loc(resolvedLang, "Correct answer: ", "الإجابة الصحيحة: ", "Bonne réponse : ")}<span className="font-semibold">{r.correctAnswer}</span>
                   </p>
                   {r.explanation && (
-                    <p className="text-zinc-400 mt-1 italic">{r.explanation}</p>
+                    <p className="text-text-muted mt-1 italic">{r.explanation}</p>
                   )}
                 </div>
               )}
@@ -368,7 +368,7 @@ function ScoreScreen({
         initial={{ opacity: 0, y: prefersReduced ? 0 : 12 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.35, delay: 0.5 + results.length * 0.05 }}
-        className="flex items-center gap-2 px-6 py-3.5 rounded-xl bg-gradient-to-r from-amber-500 to-amber-600 border border-amber-400/30 text-black text-base font-bold hover:from-amber-400 hover:to-amber-500 transition-all shadow-lg shadow-amber-500/20"
+        className="flex items-center gap-2 px-6 py-3.5 rounded-xl bg-gradient-to-r from-gold to-gold-light border border-gold/40 text-on-gold text-base font-bold hover:brightness-105 transition-all shadow-lg shadow-gold/20"
       >
         <RotateCcw className="w-5 h-5" />
         {loc(resolvedLang, "Retake Quiz", "أعد الاختبار", "Repasser le quiz")}
@@ -528,7 +528,7 @@ export function QuizViewer({ quiz, partNumber, previewMode, initialBestScore, dr
               onClick={handleNext}
               whileHover={{ scale: 1.04 }}
               whileTap={{ scale: 0.97 }}
-              className="flex items-center gap-2 px-6 py-3.5 rounded-xl bg-gradient-to-r from-amber-500 to-amber-600 border border-amber-400/30 text-black text-base font-bold hover:from-amber-400 hover:to-amber-500 transition-all shadow-lg shadow-amber-500/20"
+              className="flex items-center gap-2 px-6 py-3.5 rounded-xl bg-gradient-to-r from-gold to-gold-light border border-gold/40 text-on-gold text-base font-bold hover:brightness-105 transition-all shadow-lg shadow-gold/20"
             >
               {loc(
                 lang,

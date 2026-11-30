@@ -3,11 +3,13 @@ import 'package:seerah_app/core/widgets/localized_text.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 import '../providers/auth_provider.dart';
+import '../providers/dua_feature_intro_provider.dart';
 import '../providers/onboarding_provider.dart';
 import '../providers/part_provider.dart';
 import '../../l10n/app_strings.dart';
 import '../../features/auth/screens/login_screen.dart';
 import '../../features/auth/screens/signup_screen.dart';
+import '../../features/onboarding/screens/dua_feature_intro_screen.dart';
 import '../../features/onboarding/screens/intro_screen.dart';
 import '../../features/shell/app_shell.dart';
 import '../../features/home/screens/landing_screen.dart';
@@ -27,6 +29,7 @@ import '../../features/certificate/screens/certificate_screen.dart';
 import '../../features/profiles/screens/profiles_screen.dart';
 import '../../features/salah/salah_section.dart';
 import '../../features/salah/quran_section.dart';
+import '../../features/dua_library/screens/dua_library_home_screen.dart';
 import '../../features/salah/navigation.dart'
     show rootNavigatorKey, salahNavigatorKey, quranNavigatorKey;
 import '../data/parts_data.dart';
@@ -59,8 +62,29 @@ final routerProvider = Provider<GoRouter>((ref) {
       // itself calls markOnboardingIntroSeen() + context.go() to leave,
       // which flips the provider and makes this check fall through on the
       // very next navigation with no extra listener wiring needed.
+      //
+      // A device still going through this funnel sees the Du'a feature as
+      // one of IntroScreen's own carousel pages (right before "The Seerah,
+      // Part by Part") rather than as the separate /whats-new/dua screen —
+      // IntroScreen's _finish() marks BOTH flags seen together, so the
+      // dua check below never fires for that device afterward either.
       if (ref.read(onboardingPendingProvider) && loc != '/intro') {
         return '/intro';
+      }
+
+      // One-time single-feature "what's new" spotlight — see
+      // dua_feature_intro_provider.dart. Only reached by a device that has
+      // ALREADY completed the funnel above before this update shipped
+      // (onboardingPendingProvider already false) — i.e. an existing user
+      // who already has the app, for whom this standalone screen is the
+      // first and only thing introducing the new feature. A brand-new
+      // install never hits this: it sees the same content folded into the
+      // funnel instead (see IntroScreen), and _finish() there clears this
+      // flag too so this check falls through once that funnel is done.
+      if (ref.read(duaFeatureIntroPendingProvider) &&
+          !ref.read(onboardingPendingProvider) &&
+          loc != '/whats-new/dua') {
+        return '/whats-new/dua';
       }
 
       final authState = ref.read(authProvider);
@@ -128,22 +152,14 @@ final routerProvider = Provider<GoRouter>((ref) {
       return null;
     },
     routes: [
+      GoRoute(path: '/', builder: (ctx, state) => const _SplashScreen()),
+      GoRoute(path: '/welcome', builder: (ctx, state) => const WelcomeScreen()),
+      GoRoute(path: '/intro', builder: (ctx, state) => const IntroScreen()),
       GoRoute(
-        path: '/',
-        builder: (ctx, state) => const _SplashScreen(),
+        path: '/whats-new/dua',
+        builder: (ctx, state) => const DuaFeatureIntroScreen(),
       ),
-      GoRoute(
-        path: '/welcome',
-        builder: (ctx, state) => const WelcomeScreen(),
-      ),
-      GoRoute(
-        path: '/intro',
-        builder: (ctx, state) => const IntroScreen(),
-      ),
-      GoRoute(
-        path: '/landing',
-        builder: (ctx, state) => const LandingScreen(),
-      ),
+      GoRoute(path: '/landing', builder: (ctx, state) => const LandingScreen()),
 
       // ── Shell with bottom nav ──────────────────────────────────────────────
       ShellRoute(
@@ -203,6 +219,14 @@ final routerProvider = Provider<GoRouter>((ref) {
             path: '/salah',
             builder: (ctx, state) => const SalahSection(),
           ),
+          // The Dua Library's own bottom-nav tab — favorites, search, "For
+          // loved ones" reminders, and the Duas & Dhikr browser all live
+          // under this one hub (see DuaLibraryHomeScreen). Sits right
+          // before Seerah in the tab order (see AppShell).
+          GoRoute(
+            path: '/dua',
+            builder: (ctx, state) => const DuaLibraryHomeScreen(),
+          ),
           // A part's overview (Watch/Listen/Read/Slides/etc. menu) is reached
           // from the Seerah tab (hub tiles, continue-learning card, welcome
           // intro's "Watch the first Revelation" CTA) and should keep the
@@ -234,10 +258,7 @@ final routerProvider = Provider<GoRouter>((ref) {
       ),
 
       // ── Full-screen routes (outside shell) ────────────────────────────────
-      GoRoute(
-        path: '/profile',
-        builder: (ctx, state) => const ProfileScreen(),
-      ),
+      GoRoute(path: '/profile', builder: (ctx, state) => const ProfileScreen()),
       GoRoute(
         path: '/profiles',
         builder: (ctx, state) => const ProfilesScreen(),
@@ -336,9 +357,7 @@ class _SplashScreen extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return const Scaffold(
-      body: Center(child: CircularProgressIndicator()),
-    );
+    return const Scaffold(body: Center(child: CircularProgressIndicator()));
   }
 }
 
@@ -358,7 +377,10 @@ class _NotFoundScreen extends ConsumerWidget {
           children: [
             const Icon(Icons.error_outline, size: 48, color: Colors.grey),
             const SizedBox(height: 16),
-            Text(t(lang, 'pageNotFound'), style: Theme.of(context).textTheme.titleLarge),
+            Text(
+              t(lang, 'pageNotFound'),
+              style: Theme.of(context).textTheme.titleLarge,
+            ),
             const SizedBox(height: 8),
             TextButton(
               onPressed: () => context.go('/dashboard'),

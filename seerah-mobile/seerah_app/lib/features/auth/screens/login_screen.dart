@@ -3,19 +3,17 @@ import 'package:flutter/material.dart' hide Text;
 import 'package:seerah_app/core/widgets/localized_text.dart';
 import 'package:flutter_animate/flutter_animate.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:dio/dio.dart';
 import 'package:go_router/go_router.dart';
-import 'package:webview_flutter/webview_flutter.dart';
-import '../../../core/constants/app_constants.dart';
+import '../../../core/network/api_client.dart';
 import '../../../core/providers/auth_provider.dart';
 import '../../../core/providers/iap_provider.dart';
 import '../../../core/providers/part_provider.dart';
 import '../../../core/providers/progress_provider.dart';
 import '../../../core/theme/app_colors.dart';
-import '../../../core/utils/webview_nav_policy.dart';
 import '../../../core/widgets/adaptive_icons.dart';
 import '../../../core/widgets/app_logo.dart';
 import '../../../core/widgets/ui_kit.dart';
-import '../../../core/widgets/webview_error_overlay.dart';
 import '../../../l10n/app_strings.dart';
 import '../widgets/auth_field.dart';
 
@@ -48,9 +46,14 @@ class _LoginScreenState extends ConsumerState<LoginScreen> {
   }
 
   void _openForgotPassword(BuildContext context) {
-    Navigator.of(
-      context,
-    ).push(MaterialPageRoute(builder: (_) => _ForgotPasswordScreen()));
+    final typed = _emailCtrl.text.trim();
+    Navigator.of(context).push(
+      MaterialPageRoute(
+        builder: (_) => _ForgotPasswordScreen(
+          initialEmail: typed.contains('@') ? typed : '',
+        ),
+      ),
+    );
   }
 
   Future<void> _submit() async {
@@ -78,6 +81,10 @@ class _LoginScreenState extends ConsumerState<LoginScreen> {
               onPressed: () => Navigator.pop(ctx, 'signup'),
               child: Text(t(lang, 'createAccount')),
             ),
+            TextButton(
+              onPressed: () => Navigator.pop(ctx, 'signin'),
+              child: Text(t(lang, 'signIn')),
+            ),
           ],
         ),
       );
@@ -86,8 +93,7 @@ class _LoginScreenState extends ConsumerState<LoginScreen> {
         context.go('/signup');
         return;
       }
-      setState(() => _loading = false);
-      return;
+      if (choice != 'signin') return;
     }
 
     setState(() {
@@ -146,54 +152,76 @@ class _LoginScreenState extends ConsumerState<LoginScreen> {
           // own bottomNavigationBar and strips that padding back out of the
           // body's MediaQuery — adding bottomSystemInset() here on top of
           // that would double the gap. Plain SafeArea defaults handle it.
-          child: SingleChildScrollView(
-            padding: const EdgeInsets.fromLTRB(24, 0, 24, 24),
-            child: Form(
-              key: _formKey,
-              child: Column(
-                crossAxisAlignment: CrossAxisAlignment.stretch,
-                children: [
-                  const SizedBox(height: 8),
-                  // This screen has no AppBar (full-bleed gradient background),
-                  // so without an explicit back affordance a user who pushed
-                  // here from Welcome/Landing had no way back except the OS
-                  // swipe-back gesture — easy to miss, and Android has no
-                  // equivalent gesture at all on some devices/OS versions.
-                  Row(
-                    children: [
-                      IconButton(
-                        icon: const BackIcon(size: 20),
-                        tooltip: t(lang, 'back'),
-                        onPressed: () => context.canPop()
-                            ? context.pop()
-                            : context.go('/landing'),
-                      ),
-                    ],
-                  ),
-                  const SizedBox(height: 40),
-                  // Logo / Brand
-                  Column(
-                    children: [
-                      const AppLogo(size: 48),
-                      const SizedBox(height: 20),
-                      Text(
-                        t(lang, 'signInToSeerah'),
-                        style: Theme.of(context).textTheme.displayMedium,
-                        textAlign: TextAlign.center,
-                      ),
-                      const SizedBox(height: 6),
-                      Text(
-                        t(lang, 'signInOnlyIfAccess'),
-                        style: Theme.of(context).textTheme.bodyMedium,
-                        textAlign: TextAlign.center,
-                      ),
-                    ],
-                  ).animate().fadeIn(duration: 400.ms).slideY(begin: -0.2, end: 0),
-
-                  const SizedBox(height: 48),
-
-                  // Fields
-                  AuthField(
+          child: LayoutBuilder(
+            builder: (context, constraints) {
+              // One tree for both the resting page and the open keyboard.
+              // Swapping a Spacer for a scroll view (or dropping the Spacer
+              // when the keyboard inset arrives) rebuilt the email and
+              // password fields, which dropped focus and closed the keyboard
+              // on the same tap that opened it.
+              final available = constraints.maxHeight;
+              final minHeight = !available.isFinite || available < 12
+                  ? 0.0
+                  : available - 12;
+              return SingleChildScrollView(
+                padding: const EdgeInsets.fromLTRB(24, 0, 24, 12),
+                child: ConstrainedBox(
+                  constraints: BoxConstraints(minHeight: minHeight),
+                  child: Form(
+                key: _formKey,
+                child: Column(
+                  mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                  crossAxisAlignment: CrossAxisAlignment.stretch,
+                  children: [
+                    Column(
+                      crossAxisAlignment: CrossAxisAlignment.stretch,
+                      children: [
+                    // This screen has no AppBar (full-bleed gradient
+                    // background), so without an explicit back affordance a
+                    // user who opened this from Welcome/Landing had no way
+                    // back except the OS swipe-back gesture.
+                    Row(
+                      children: [
+                        IconButton(
+                          icon: const BackIcon(size: 20),
+                          tooltip: t(lang, 'back'),
+                          onPressed: () {
+                            final from = GoRouterState.of(
+                              context,
+                            ).uri.queryParameters['from'];
+                            if (from != null &&
+                                from.startsWith('/') &&
+                                !from.startsWith('//')) {
+                              context.go(from);
+                            } else if (context.canPop()) {
+                              context.pop();
+                            } else {
+                              context.go('/landing');
+                            }
+                          },
+                        ),
+                      ],
+                    ),
+                    const SizedBox(height: 8),
+                    Column(
+                      children: [
+                        const AppLogo(size: 48),
+                        const SizedBox(height: 16),
+                        Text(
+                          t(lang, 'signInToSeerah'),
+                          style: Theme.of(context).textTheme.displayMedium,
+                          textAlign: TextAlign.center,
+                        ),
+                        const SizedBox(height: 6),
+                        Text(
+                          t(lang, 'signInLinkPurchase'),
+                          style: Theme.of(context).textTheme.bodyMedium,
+                          textAlign: TextAlign.center,
+                        ),
+                      ],
+                    ).animate().fadeIn(duration: 400.ms).slideY(begin: -0.2, end: 0),
+                    const SizedBox(height: 16),
+                    AuthField(
                     label: t(lang, 'email'),
                     controller: _emailCtrl,
                     keyboardType: TextInputType.emailAddress,
@@ -242,11 +270,18 @@ class _LoginScreenState extends ConsumerState<LoginScreen> {
                       ),
                     ),
                   ],
-
-                  const SizedBox(height: 24),
-
+                  ],
+                    ),
+                    Column(
+                      crossAxisAlignment: CrossAxisAlignment.stretch,
+                      children: [
                   ElevatedButton(
                     onPressed: _loading ? null : _submit,
+                    style: ElevatedButton.styleFrom(
+                      backgroundColor: AppColors.gold,
+                      foregroundColor: AppColors.onGold,
+                      minimumSize: const Size.fromHeight(52),
+                    ),
                     child: _loading
                         ? const SizedBox(
                             height: 20,
@@ -265,14 +300,14 @@ class _LoginScreenState extends ConsumerState<LoginScreen> {
                   OutlinedButton(
                     style: OutlinedButton.styleFrom(
                       foregroundColor: AppColors.gold,
-                      side: BorderSide(color: AppColors.gold),
-                      minimumSize: const Size.fromHeight(50),
+                      side: BorderSide(color: AppColors.gold, width: 1.4),
+                      minimumSize: const Size.fromHeight(52),
                     ),
                     onPressed: () => context.go('/signup'),
                     child: Text(t(lang, 'createAccount')),
                   ),
 
-                  const SizedBox(height: 24),
+                  const SizedBox(height: 4),
                   // Apple Guideline 5.1.1(v): do not funnel new users into
                   // registration before purchase. Sign-up is optional and later.
                   // push, not go — consistent with every other "View Plans" /
@@ -280,15 +315,20 @@ class _LoginScreenState extends ConsumerState<LoginScreen> {
                   // back stack, so bouncing between Login and Landing a few
                   // times left no way back to wherever the user started.
                   TextButton(
-                    onPressed: () => context.push('/landing'),
+                    onPressed: () => context.go('/pricing'),
                     child: Text(
-                      t(lang, 'wantToPurchaseNoAccount'),
+                      t(lang, 'viewPlansNoAccount'),
                       textAlign: TextAlign.center,
                     ),
                   ),
-                ].animate(interval: 60.ms).fadeIn(duration: 300.ms).slideY(begin: 0.1, end: 0),
+                      ],
+                    ),
+                    ],
+                  ),
+                ),
               ),
-            ),
+            );
+            },
           ),
         ),
       ),
@@ -297,148 +337,188 @@ class _LoginScreenState extends ConsumerState<LoginScreen> {
 }
 
 class _ForgotPasswordScreen extends ConsumerStatefulWidget {
+  final String initialEmail;
+  const _ForgotPasswordScreen({this.initialEmail = ''});
+
   @override
-  ConsumerState<_ForgotPasswordScreen> createState() => _ForgotPasswordScreenState();
+  ConsumerState<_ForgotPasswordScreen> createState() =>
+      _ForgotPasswordScreenState();
 }
 
 class _ForgotPasswordScreenState extends ConsumerState<_ForgotPasswordScreen> {
-  late final WebViewController _ctrl;
-  bool _loading = true;
-  bool _hasError = false;
-  Timer? _loadTimeout;
-
-  // Without this, a hung connection (dead server, captive Wi-Fi portal, a
-  // stalled TLS handshake) that never fires onPageFinished/onWebResourceError
-  // left the user staring at an infinite spinner with no way to recover.
-  void _armLoadTimeout() {
-    _loadTimeout?.cancel();
-    _loadTimeout = Timer(const Duration(seconds: 20), () {
-      if (mounted && _loading) {
-        setState(() {
-          _loading = false;
-          _hasError = true;
-        });
-      }
-    });
-  }
+  final _formKey = GlobalKey<FormState>();
+  late final TextEditingController _emailCtrl;
+  bool _loading = false;
+  bool _sent = false;
+  String? _error;
 
   @override
   void initState() {
     super.initState();
-    _ctrl = WebViewController()
-      ..setJavaScriptMode(JavaScriptMode.unrestricted)
-      ..setBackgroundColor(AppColors.background)
-      ..setNavigationDelegate(
-        NavigationDelegate(
-          onNavigationRequest: (request) {
-            if (shouldBlockInAppPurchaseNavigation(request.url)) {
-              return NavigationDecision.prevent;
-            }
-            return NavigationDecision.navigate;
-          },
-          onPageStarted: (_) {
-            if (mounted) {
-              setState(() {
-                _loading = true;
-                _hasError = false;
-              });
-            }
-            _armLoadTimeout();
-          },
-          onPageFinished: (_) async {
-            _loadTimeout?.cancel();
-            if (mounted) setState(() => _loading = false);
-            await _ctrl.runJavaScript('''
-            (function() {
-              var s = document.createElement('style');
-              s.textContent = '[aria-controls="mobile-drawer"] { display: none !important; } aside { display: none !important; } main { margin-left: 0 !important; width: 100% !important; }';
-              document.head.appendChild(s);
-            })();
-          ''');
-          },
-          onWebResourceError: (error) {
-            if (error.isForMainFrame ?? true) {
-              _loadTimeout?.cancel();
-              if (mounted) {
-                setState(() {
-                  _loading = false;
-                  _hasError = true;
-                });
-              }
-            }
-          },
-        ),
-      )
-      ..loadRequest(Uri.parse('${AppConstants.baseUrl}/forgot-password'));
-    _armLoadTimeout();
+    _emailCtrl = TextEditingController(text: widget.initialEmail);
   }
 
   @override
   void dispose() {
-    _loadTimeout?.cancel();
+    _emailCtrl.dispose();
     super.dispose();
   }
 
-  void _retry() {
+  Future<void> _submit() async {
+    if (!_formKey.currentState!.validate()) return;
     setState(() {
-      _hasError = false;
       _loading = true;
+      _error = null;
     });
-    _ctrl.reload();
-    _armLoadTimeout();
-  }
-
-  // See legal_web_screen.dart's identical helper — same rationale: a plain
-  // AppBar back button / bare pop() bypasses the WebView's in-page history,
-  // which Android's hardware back button and edge-swipe gesture both expect
-  // to step through first (e.g. from the "check your email" confirmation
-  // step back to the forgot-password form).
-  Future<void> _handleBack(BuildContext context) async {
-    if (await _ctrl.canGoBack()) {
-      await _ctrl.goBack();
-    } else if (context.mounted) {
-      Navigator.of(context).pop();
+    final lang = ref.read(courseLangProvider);
+    try {
+      await ApiClient.instance.dio.post(
+        '/api/auth/request-password-reset',
+        data: {'email': _emailCtrl.text.trim()},
+      );
+      if (!mounted) return;
+      setState(() {
+        _loading = false;
+        _sent = true;
+      });
+    } on DioException catch (error) {
+      if (!mounted) return;
+      final data = error.response?.data;
+      final serverMessage = data is Map ? data['error'] : null;
+      setState(() {
+        _loading = false;
+        _error = serverMessage is String && serverMessage.isNotEmpty
+            ? serverMessage
+            : t(lang, 'resetEmailFailed');
+      });
+    } catch (_) {
+      if (!mounted) return;
+      setState(() {
+        _loading = false;
+        _error = t(lang, 'resetEmailFailed');
+      });
     }
   }
 
   @override
   Widget build(BuildContext context) {
     final lang = ref.watch(courseLangProvider);
-    return PopScope(
-      canPop: false,
-      onPopInvokedWithResult: (didPop, _) async {
-        if (didPop) return;
-        await _handleBack(context);
-      },
-      child: Scaffold(
-        backgroundColor: AppColors.background,
-        appBar: AppBar(
-          backgroundColor: AppColors.surface,
-          leading: IconButton(
-            icon: const BackIcon(size: 20),
-            tooltip: t(lang, 'back'),
-            onPressed: () => _handleBack(context),
-          ),
-          title: Text(
-            t(lang, 'forgotPasswordTitle'),
-            style: const TextStyle(fontSize: 15, fontWeight: FontWeight.w600),
-          ),
-          bottom: PreferredSize(
-            preferredSize: const Size.fromHeight(1),
-            child: Container(height: 1, color: AppColors.border),
+    return Scaffold(
+      body: AppGradientBackground(
+        child: SafeArea(
+          child: LayoutBuilder(
+            builder: (context, constraints) {
+              final available = constraints.maxHeight;
+              final minHeight = !available.isFinite || available < 12
+                  ? 0.0
+                  : available - 12;
+              return SingleChildScrollView(
+                padding: const EdgeInsets.fromLTRB(24, 0, 24, 12),
+                child: ConstrainedBox(
+                  constraints: BoxConstraints(minHeight: minHeight),
+                  child: Form(
+                    key: _formKey,
+                    child: Column(
+                      crossAxisAlignment: CrossAxisAlignment.stretch,
+                      children: [
+                        Row(
+                          children: [
+                            IconButton(
+                              icon: const BackIcon(size: 20),
+                              tooltip: t(lang, 'back'),
+                              onPressed: () => Navigator.of(context).pop(),
+                            ),
+                          ],
+                        ),
+                        const SizedBox(height: 24),
+                        const AppLogo(size: 48),
+                        const SizedBox(height: 16),
+                        Text(
+                          _sent
+                              ? t(lang, 'checkYourEmail')
+                              : t(lang, 'forgotPasswordTitle'),
+                          style: Theme.of(context).textTheme.displayMedium,
+                          textAlign: TextAlign.center,
+                        ),
+                        const SizedBox(height: 8),
+                        Text(
+                          _sent
+                              ? t(lang, 'resetLinkSent')
+                              : t(lang, 'forgotPasswordPrompt'),
+                          style: Theme.of(context).textTheme.bodyMedium,
+                          textAlign: TextAlign.center,
+                        ),
+                        const SizedBox(height: 28),
+                        if (_sent) ...[
+                          Text(
+                            t(lang, 'resetLinkHint'),
+                            style: Theme.of(context).textTheme.bodyMedium,
+                            textAlign: TextAlign.center,
+                          ),
+                          const SizedBox(height: 28),
+                          OutlinedButton(
+                            style: OutlinedButton.styleFrom(
+                              foregroundColor: AppColors.gold,
+                              side: BorderSide(
+                                color: AppColors.gold,
+                                width: 1.4,
+                              ),
+                              minimumSize: const Size.fromHeight(52),
+                            ),
+                            onPressed: () => Navigator.of(context).pop(),
+                            child: Text(t(lang, 'backToSignIn')),
+                          ),
+                        ] else ...[
+                          AuthField(
+                            label: t(lang, 'email'),
+                            controller: _emailCtrl,
+                            keyboardType: TextInputType.emailAddress,
+                            textInputAction: TextInputAction.done,
+                            onFieldSubmitted: (_) => _submit(),
+                            validator: (v) => (v == null || !v.contains('@'))
+                                ? t(lang, 'enterValidEmail')
+                                : null,
+                          ),
+                          if (_error != null) ...[
+                            const SizedBox(height: 16),
+                            Text(
+                              _error!,
+                              style: const TextStyle(
+                                color: AppColors.error,
+                                fontSize: 13,
+                              ),
+                            ),
+                          ],
+                          const SizedBox(height: 20),
+                          ElevatedButton(
+                            onPressed: _loading ? null : _submit,
+                            style: ElevatedButton.styleFrom(
+                              backgroundColor: AppColors.gold,
+                              foregroundColor: AppColors.onGold,
+                              minimumSize: const Size.fromHeight(52),
+                            ),
+                            child: _loading
+                                ? const SizedBox(
+                                    height: 20,
+                                    width: 20,
+                                    child: CircularProgressIndicator.adaptive(
+                                      strokeWidth: 2,
+                                      valueColor: AlwaysStoppedAnimation<Color>(
+                                        Colors.black,
+                                      ),
+                                    ),
+                                  )
+                                : Text(t(lang, 'sendResetLink')),
+                          ),
+                        ],
+                      ],
+                    ),
+                  ),
+                ),
+              );
+            },
           ),
         ),
-        body: _hasError
-            ? WebViewErrorOverlay(onRetry: _retry)
-            : Stack(
-                children: [
-                  WebViewWidget(controller: _ctrl),
-                  if (_loading)
-                    Center(
-                      child: CircularProgressIndicator(color: AppColors.gold),
-                    ),
-                ],
-              ),
       ),
     );
   }

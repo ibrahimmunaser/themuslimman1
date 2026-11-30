@@ -7,6 +7,7 @@ import 'package:seerah_app/core/app_log.dart';
 import 'package:seerah_app/l10n/salah_phrases.dart';
 
 import '../models/dua.dart';
+import '../models/prayer_alert_mode.dart';
 import '../models/prayer_day_times.dart';
 import '../models/prayer_settings.dart';
 import '../models/salah_prayer.dart';
@@ -323,6 +324,9 @@ class PrayerSchedulerService {
       final nextPrayerTime = i + 1 < allPrayers.length
           ? allPrayers[i + 1].$2
           : null;
+      if (settings.alertFor(prayer.name) == PrayerAlertMode.silent) {
+        continue;
+      }
       final followUpAt = prayerTime.add(followUpDelay);
       if (nextPrayerTime == null ||
           !followUpAt.isAfter(current) ||
@@ -438,11 +442,15 @@ class PrayerSchedulerService {
     final outcomes = await Future.wait(
       primaries.map((r) async {
         try {
+          final mode = settings.alertFor(r.prayer.name);
           return await notificationScheduler.schedulePrayerReminder(
             id: r.notificationId,
             prayer: r.prayer,
             scheduledAt: tz.TZDateTime.from(r.scheduledAt, location),
-            callStyle: settings.callScreenEnabled,
+            callStyle: mode.usesFullScreen,
+            audible: mode.audibleNotification,
+            vibrate: mode.vibrates,
+            playsAthan: mode.playsAthanOnly,
           );
         } catch (e) {
           // Defensive: NotificationScheduler implementations are
@@ -497,7 +505,9 @@ class PrayerSchedulerService {
           id: r.notificationId,
           prayer: r.prayer,
           scheduledAt: tz.TZDateTime.from(r.scheduledAt, location),
-          callStyle: true,
+          callStyle: settings.alertFor(r.prayer.name).usesFullScreen,
+          audible: settings.alertFor(r.prayer.name).audibleNotification,
+          vibrate: settings.alertFor(r.prayer.name).vibrates,
         ),
       ),
     );
@@ -512,6 +522,13 @@ class PrayerSchedulerService {
             id: r.notificationId,
             prayer: r.voluntary!,
             scheduledAt: tz.TZDateTime.from(r.scheduledAt, location),
+            callStyle: settings
+                .alertFor(r.voluntary!.name)
+                .usesFullScreen,
+            audible: settings
+                .alertFor(r.voluntary!.name)
+                .audibleNotification,
+            vibrate: settings.alertFor(r.voluntary!.name).vibrates,
           );
           return true;
         } catch (e) {
@@ -626,7 +643,10 @@ class PrayerSchedulerService {
       'dua_requested': dua.length,
       'dua_scheduled': persistedDua.length,
       'dua_full_screen': settings.duaFullScreenEnabled,
-      'dua_windows': settings.duaWindows.map((w) => w.name).join(','),
+      'dua_times': settings.duaTimes.length,
+      'dua_anchor': settings.duaAnchor.name,
+      'dua_lead_minutes': settings.duaLeadMinutes,
+      'dua_custom_minute': settings.duaCustomMinuteOfDay,
       'next_dua_minutes_from_now': nextDua?.difference(now()).inMinutes,
       'pending_cap': policy.maxPending,
     });
@@ -657,9 +677,6 @@ class PrayerSchedulerService {
     required tz.Location location,
     required Set<int> usedIds,
   }) {
-    if (!settings.duhaReminderEnabled && !settings.qiyamReminderEnabled) {
-      return const [];
-    }
     final horizon = current.add(Duration(days: policy.voluntaryDays));
     final out = <ScheduledReminder>[];
 
@@ -683,13 +700,11 @@ class PrayerSchedulerService {
       );
     }
 
-    if (settings.duhaReminderEnabled) {
-      for (final day in days) {
-        final duha = prayerTimeService.duhaFor(settings, day);
-        if (duha != null) add(VoluntaryPrayer.duha, duha.start);
-      }
+    for (final day in days) {
+      final duha = prayerTimeService.duhaFor(settings, day);
+      if (duha != null) add(VoluntaryPrayer.duha, duha.start);
     }
-    if (settings.qiyamReminderEnabled) {
+    {
       // Start one night early: last night's final third may still be ahead
       // (e.g. it is 00:30 now and the last third begins at 01:10).
       final firstDay = DateTime(current.year, current.month, current.day - 1);
@@ -705,8 +720,8 @@ class PrayerSchedulerService {
     return out;
   }
 
-  /// Builds the upcoming du'a-for-loved-ones reminders: one per selected
-  /// [DuaWindow] per day, for [SchedulingPolicy.duaDays] days (and at most
+  /// Builds the upcoming du'a-for-loved-ones reminders: the minutes-before
+  /// prayer, and a set time of day when one is chosen, for [SchedulingPolicy.duaDays] days (and at most
   /// [SchedulingPolicy.maxDuaReminders] in total on capped platforms,
   /// earliest first).
   ///
@@ -721,13 +736,11 @@ class PrayerSchedulerService {
     required tz.Location location,
     required Set<int> usedIds,
   }) {
-    if (!settings.duaReminderEnabled || settings.duaWindows.isEmpty) {
+    if (!settings.duaReminderEnabled || settings.duaTimes.isEmpty) {
       return const [];
     }
     final people = repository.loadDuaPeople();
     final horizon = current.add(Duration(days: policy.duaDays));
-    final windows = [...settings.duaWindows]
-      ..sort((a, b) => a.index.compareTo(b.index));
     final out = <({ScheduledReminder reminder, String? personId})>[];
 
     void add(DateTime at, DateTime dayDate, int windowIndex) {
@@ -757,45 +770,57 @@ class PrayerSchedulerService {
       ));
     }
 
-    DateTime before(PrayerDayTimes day, SalahPrayer prayer) =>
-        day.timeFor(prayer).subtract(const Duration(minutes: 40));
+    SalahPrayer? anchorPrayer(DuaAnchor anchor) => switch (anchor) {
+      DuaAnchor.fajr => SalahPrayer.fajr,
+      DuaAnchor.dhuhr => SalahPrayer.dhuhr,
+      DuaAnchor.asr => SalahPrayer.asr,
+      DuaAnchor.maghrib => SalahPrayer.maghrib,
+      DuaAnchor.isha => SalahPrayer.isha,
+      DuaAnchor.lastThird => null,
+    };
 
-    for (var w = 0; w < windows.length; w++) {
-      final window = windows[w];
-      switch (window) {
-        case DuaWindow.morning:
-          for (final day in days) {
-            add(before(day, SalahPrayer.dhuhr), day.date, w);
-          }
-        case DuaWindow.afternoon:
-          for (final day in days) {
-            add(before(day, SalahPrayer.asr), day.date, w);
-          }
-        case DuaWindow.beforeMaghrib:
-          for (final day in days) {
-            add(before(day, SalahPrayer.maghrib), day.date, w);
-          }
-        case DuaWindow.evening:
-          for (final day in days) {
-            add(before(day, SalahPrayer.isha), day.date, w);
-          }
-        case DuaWindow.lastThird:
-          // Start one night early: last night's final third may still be
-          // ahead (e.g. it is 00:30 now and the last third begins 01:10).
-          final firstDay = DateTime(
-            current.year,
-            current.month,
-            current.day - 1,
+    for (var slot = 0; slot < settings.duaTimes.length; slot++) {
+      final choice = settings.duaTimes[slot];
+      if (choice.isClock) {
+        for (final day in days) {
+          final clock = day.timeFor(SalahPrayer.dhuhr);
+          add(
+            DateTime(
+              clock.year,
+              clock.month,
+              clock.day,
+              choice.minuteOfDay ~/ 60,
+              choice.minuteOfDay % 60,
+            ),
+            day.date,
+            slot,
           );
-          for (var i = 0; i <= policy.duaDays; i++) {
-            final date = DateTime(
-              firstDay.year,
-              firstDay.month,
-              firstDay.day + i,
-            );
-            final night = prayerTimeService.qiyamForNight(settings, date);
-            if (night != null) add(night.start, date, w);
-          }
+        }
+        continue;
+      }
+      if (choice.anchor.isLastThird) {
+        // Start one night early: last night's final third may still be
+        // ahead (e.g. it is 00:30 now and the last third begins 01:10).
+        final firstDay = DateTime(
+          current.year,
+          current.month,
+          current.day - 1,
+        );
+        for (var i = 0; i <= policy.duaDays; i++) {
+          final date = DateTime(
+            firstDay.year,
+            firstDay.month,
+            firstDay.day + i,
+          );
+          final night = prayerTimeService.qiyamForNight(settings, date);
+          if (night != null) add(night.start, date, slot);
+        }
+        continue;
+      }
+      final prayer = anchorPrayer(choice.anchor)!;
+      final lead = Duration(minutes: choice.leadMinutes);
+      for (final day in days) {
+        add(day.timeFor(prayer).subtract(lead), day.date, slot);
       }
     }
 

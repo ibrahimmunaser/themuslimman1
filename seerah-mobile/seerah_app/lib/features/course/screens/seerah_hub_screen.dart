@@ -80,51 +80,61 @@ class SeerahHubScreen extends ConsumerWidget {
       body: AppGradientBackground(
         child: SafeArea(
           bottom: false,
-          child: SingleChildScrollView(
-            padding: const EdgeInsets.fromLTRB(16, 8, 16, 16),
-            child: Column(
-              crossAxisAlignment: CrossAxisAlignment.start,
-              children: [
-                if (showWelcomeIntro) ...[
-                  const SeerahWelcomeIntro(),
-                  const SizedBox(height: 28),
-                ],
-                if (showFreeSample) ...[
-                  Text(
-                    t(lang, 'freeSample'),
-                    style: TextStyle(
-                      color: AppColors.gold,
-                      fontSize: 13,
-                      fontWeight: FontWeight.w700,
-                    ),
-                  ),
-                  const SizedBox(height: 10),
-                  ContinueLearningCard(
-                    hasAccess: hasAccess,
-                    progressAsync: progressAsync,
-                    lang: lang,
-                  ),
-                  const SizedBox(height: 18),
-                ],
-                // Lessons/Resources/References/Progress (and the facts
-                // section below) are course navigation — meaningless without
-                // an account, and would otherwise sit right under the
-                // welcome intro's own "Already have access? Sign in" link as
-                // if they were already unlocked. Signed-in accounts (with or
-                // without purchased access) still see them as before.
-                if (!showWelcomeIntro) ...[
-                  for (var i = 0; i < items.length; i++) ...[
-                    if (i > 0) const SizedBox(height: 12),
-                    SizedBox(
-                      height: 76,
-                      child: _HubTile(item: items[i], highlight: i == 0),
-                    ),
+          child: LayoutBuilder(
+            builder: (context, constraints) {
+              final textScale = MediaQuery.textScalerOf(context).scale(1);
+              // A typical phone holds the headline, the three points, and
+              // the buttons. A short screen or large text scrolls instead
+              // of clipping.
+              final tight = constraints.maxHeight < 640 || textScale > 1.25;
+              if (showWelcomeIntro) {
+                final intro = SeerahWelcomeIntro(fillHeight: !tight);
+                if (tight) {
+                  return SingleChildScrollView(
+                    padding: const EdgeInsets.fromLTRB(16, 4, 16, 12),
+                    child: intro,
+                  );
+                }
+                return Padding(
+                  padding: const EdgeInsets.fromLTRB(16, 4, 16, 4),
+                  child: intro,
+                );
+              }
+              return SingleChildScrollView(
+                padding: const EdgeInsets.fromLTRB(16, 8, 16, 16),
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    if (showFreeSample) ...[
+                      Text(
+                        t(lang, 'freeSample'),
+                        style: TextStyle(
+                          color: AppColors.gold,
+                          fontSize: 13,
+                          fontWeight: FontWeight.w700,
+                        ),
+                      ),
+                      const SizedBox(height: 10),
+                      ContinueLearningCard(
+                        hasAccess: hasAccess,
+                        progressAsync: progressAsync,
+                        lang: lang,
+                      ),
+                      const SizedBox(height: 18),
+                    ],
+                    for (var i = 0; i < items.length; i++) ...[
+                      if (i > 0) const SizedBox(height: 12),
+                      SizedBox(
+                        height: 76,
+                        child: _HubTile(item: items[i], highlight: i == 0),
+                      ),
+                    ],
+                    const SizedBox(height: 20),
+                    ProphetFactsSection(lang: lang),
                   ],
-                  const SizedBox(height: 20),
-                  ProphetFactsSection(lang: lang),
-                ],
-              ],
-            ),
+                ),
+              );
+            },
           ),
         ),
       ),

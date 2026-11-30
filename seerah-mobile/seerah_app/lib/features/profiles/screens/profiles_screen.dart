@@ -303,6 +303,7 @@ class _ProfilesScreenState extends ConsumerState<ProfilesScreen> {
   void _showEditSheet(BuildContext context, WidgetRef ref, ProfileModel profile, ProfilesState state, String lang) {
     showModalBottomSheet(
       context: context,
+      isScrollControlled: true,
       backgroundColor: AppColors.card,
       shape: const RoundedRectangleBorder(
         borderRadius: BorderRadius.vertical(top: Radius.circular(20))),
@@ -488,15 +489,13 @@ class _ProfileEditSheetState extends ConsumerState<_ProfileEditSheet> {
   Widget build(BuildContext context) {
     final lang = widget.lang;
     final canDelete = !widget.profile.isDefault && widget.state.profiles.length > 1;
+    final keyboard = MediaQuery.viewInsetsOf(context).bottom;
     return Padding(
-      // Audit H10 fix: MediaQuery.paddingOf(context).bottom alone can report
-      // 0 on some Android devices even while the 3-button nav bar still
-      // overlaps this sheet — bottomSystemInset() is the shared helper with
-      // the fallback for exactly that case (viewInsets.bottom for the
-      // keyboard is unaffected and kept as-is).
+      // The keyboard covers the nav bar, so only one of those insets is
+      // applied. Adding both inside a short sheet pushed the name field
+      // into the yellow overflow stripe.
       padding: EdgeInsets.only(
-        bottom: MediaQuery.of(context).viewInsets.bottom +
-            bottomSystemInset(context),
+        bottom: keyboard > 0 ? keyboard : bottomSystemInset(context),
         left: 20, right: 20, top: 20,
       ),
       child: Column(

@@ -8,33 +8,63 @@ import org.json.JSONObject
 /**
  * SharedPreferences store backing [IncomingCallAlarmReceiver] /
  * [IncomingCallScheduling] / [IncomingCallBootReceiver]: the one pending
- * direct-launch prayer (consumed by Dart the moment the app is
- * foregrounded) and the full set of alarms currently scheduled — id,
- * trigger time and prayer, not just the bare id — so a reboot can re-arm
- * them via [IncomingCallBootReceiver] exactly like [IncomingCallScheduling]
- * did originally (mirrors `app_guard`'s `GuardPrefs.PendingWindow`).
+ * direct-launch call (consumed by Dart the moment the app is foregrounded)
+ * and the full set of alarms currently scheduled — id, trigger time and
+ * what to show, not just the bare id — so a reboot can re-arm them via
+ * [IncomingCallBootReceiver] exactly like [IncomingCallScheduling] did
+ * originally (mirrors `app_guard`'s `GuardPrefs.PendingWindow`).
+ *
+ * Covers two kinds of direct launch, both force-foregrounding the app the
+ * same way: a prayer entering ([KIND_PRAYER], [PendingAlarm.prayer] set)
+ * and a du'a reminder's automatic full-screen takeover ([KIND_DUA],
+ * [PendingAlarm.personId] set — null means the general "loved ones" du'a).
  */
 object IncomingCallPrefs {
+    const val KIND_PRAYER = "prayer"
+    const val KIND_DUA = "dua"
+
     private const val PREFS_NAME = "incoming_call_prefs"
-    private const val KEY_PENDING_PRAYER = "pending_prayer"
+    private const val KEY_PENDING_CALL = "pending_call"
     private const val KEY_SCHEDULED = "scheduled_alarms"
 
     /** One scheduled-but-not-yet-fired direct-launch alarm. */
-    data class PendingAlarm(val id: Int, val triggerAtMillis: Long, val prayer: String)
+    data class PendingAlarm(
+        val id: Int,
+        val triggerAtMillis: Long,
+        val kind: String,
+        val prayer: String?,
+        val personId: String?,
+    )
+
+    /** One direct-launched call waiting for Dart to consume and present. */
+    data class PendingCall(val kind: String, val prayer: String?, val personId: String?)
 
     private fun prefs(context: Context): SharedPreferences =
         context.getSharedPreferences(PREFS_NAME, Context.MODE_PRIVATE)
 
-    fun setPendingPrayer(context: Context, prayer: String) {
-        prefs(context).edit().putString(KEY_PENDING_PRAYER, prayer).apply()
+    fun setPendingCall(context: Context, kind: String, prayer: String?, personId: String?) {
+        val obj = JSONObject()
+        obj.put("kind", kind)
+        if (prayer != null) obj.put("prayer", prayer)
+        if (personId != null) obj.put("personId", personId)
+        prefs(context).edit().putString(KEY_PENDING_CALL, obj.toString()).apply()
     }
 
-    /** Reads and clears the pending prayer, if any. */
-    fun consumePendingPrayer(context: Context): String? {
+    /** Reads and clears the pending call, if any. */
+    fun consumePendingCall(context: Context): PendingCall? {
         val p = prefs(context)
-        val value = p.getString(KEY_PENDING_PRAYER, null)
-        if (value != null) p.edit().remove(KEY_PENDING_PRAYER).apply()
-        return value
+        val raw = p.getString(KEY_PENDING_CALL, null) ?: return null
+        p.edit().remove(KEY_PENDING_CALL).apply()
+        return try {
+            val obj = JSONObject(raw)
+            PendingCall(
+                kind = obj.optString("kind", KIND_PRAYER),
+                prayer = if (obj.has("prayer")) obj.getString("prayer") else null,
+                personId = if (obj.has("personId")) obj.getString("personId") else null,
+            )
+        } catch (_: Exception) {
+            null
+        }
     }
 
     fun pendingAlarms(context: Context): List<PendingAlarm> {
@@ -43,7 +73,13 @@ object IncomingCallPrefs {
             val array = JSONArray(raw)
             (0 until array.length()).map { i ->
                 val obj = array.getJSONObject(i)
-                PendingAlarm(obj.getInt("id"), obj.getLong("trigger"), obj.getString("prayer"))
+                PendingAlarm(
+                    id = obj.getInt("id"),
+                    triggerAtMillis = obj.getLong("trigger"),
+                    kind = obj.optString("kind", KIND_PRAYER),
+                    prayer = if (obj.has("prayer")) obj.getString("prayer") else null,
+                    personId = if (obj.has("personId")) obj.getString("personId") else null,
+                )
             }
         } catch (_: Exception) {
             emptyList()
@@ -69,7 +105,9 @@ object IncomingCallPrefs {
             val obj = JSONObject()
             obj.put("id", a.id)
             obj.put("trigger", a.triggerAtMillis)
-            obj.put("prayer", a.prayer)
+            obj.put("kind", a.kind)
+            if (a.prayer != null) obj.put("prayer", a.prayer)
+            if (a.personId != null) obj.put("personId", a.personId)
             array.put(obj)
         }
         prefs(context).edit().putString(KEY_SCHEDULED, array.toString()).apply()

@@ -23,4 +23,14 @@ class PrayerDayTimes {
     }
     return null;
   }
+
+  /// The latest prayer of this day strictly before [instant], or null.
+  MapEntry<SalahPrayer, DateTime>? previousBefore(DateTime instant) {
+    MapEntry<SalahPrayer, DateTime>? best;
+    for (final entry in orderedEntries) {
+      if (!entry.value.isBefore(instant)) break;
+      best = entry;
+    }
+    return best;
+  }
 }

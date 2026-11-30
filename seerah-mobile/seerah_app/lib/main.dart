@@ -18,6 +18,7 @@ import 'core/error_reporter.dart';
 import 'core/network/api_client.dart';
 import 'core/providers/app_theme_provider.dart';
 import 'core/providers/auth_provider.dart';
+import 'core/providers/dua_feature_intro_provider.dart';
 import 'core/providers/iap_provider.dart';
 import 'core/providers/onboarding_provider.dart';
 import 'core/providers/part_provider.dart';
@@ -109,6 +110,7 @@ Future<void> _runApp() async {
   bool hasSeenWelcome = true;
   bool needsOnboarding = false;
   bool onboardingIsNewInstall = true;
+  bool needsDuaFeatureIntro = false;
   try {
     // Every step is individually guarded: a failure in one (e.g. secure
     // storage on a quirky device) is recorded and replaced by a safe
@@ -144,12 +146,22 @@ Future<void> _runApp() async {
         loadOnboardingStartupInfo,
         (needsOnboarding: false, isNewInstall: true),
       ),
+      // Same reasoning as the onboarding guard above, for the separate
+      // single-feature "what's new" spotlight — see
+      // dua_feature_intro_provider.dart.
+      ErrorReporter.guard<bool>(
+        'dua_feature_intro',
+        loadDuaFeatureIntroPending,
+        false,
+      ),
     ]);
-    hasSeenWelcome = results[results.length - 2] as bool;
+    hasSeenWelcome = results[results.length - 3] as bool;
     final onboardingInfo =
-        results.last as ({bool needsOnboarding, bool isNewInstall});
+        results[results.length - 2]
+            as ({bool needsOnboarding, bool isNewInstall});
     needsOnboarding = onboardingInfo.needsOnboarding;
     onboardingIsNewInstall = onboardingInfo.isNewInstall;
+    needsDuaFeatureIntro = results.last as bool;
 
     // AppTheme.dark's appBarTheme.systemOverlayStyle only takes effect once
     // a screen with an AppBar builds — any screen with no AppBar (e.g. a
@@ -189,6 +201,9 @@ Future<void> _runApp() async {
         onboardingPendingProvider.overrideWith((ref) => needsOnboarding),
         onboardingIsNewInstallProvider.overrideWith(
           (ref) => onboardingIsNewInstall,
+        ),
+        duaFeatureIntroPendingProvider.overrideWith(
+          (ref) => needsDuaFeatureIntro,
         ),
       ],
       child: const SeerahApp(),

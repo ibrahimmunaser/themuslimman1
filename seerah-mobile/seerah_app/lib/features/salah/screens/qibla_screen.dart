@@ -10,6 +10,9 @@ import '../state/app_controller.dart';
 import '../utils/app_strings.dart';
 import '../widgets/place_text.dart';
 import '../../../core/theme/app_colors.dart';
+import '../../../l10n/course_langs.dart';
+import '../../../l10n/salah_phrases.dart';
+import '../../../l10n/salah_phrases_extra.dart';
 
 /// Web screen-capture builds (`--dart-define=CAPTURE_DEMO=true`) have no
 /// magnetometer, so they simulate a phone being turned until it faces Qibla.
@@ -110,14 +113,13 @@ class _QiblaScreenState extends State<QiblaScreen> {
 
     return Scaffold(
       appBar: AppBar(title: const Text(AppStrings.qiblaTitle)),
-      body:
-          !settings.hasLocation
-              ? _NoLocationView()
-              : _buildCompass(
-                settings.latitude!,
-                settings.longitude!,
-                settings.locationLabel,
-              ),
+      body: !settings.hasLocation
+          ? _NoLocationView()
+          : _buildCompass(
+              settings.latitude!,
+              settings.longitude!,
+              settings.locationLabel,
+            ),
     );
   }
 
@@ -155,8 +157,7 @@ class _QiblaScreenState extends State<QiblaScreen> {
         }
         _wasAligned = aligned;
 
-        return ListView(
-          padding: const EdgeInsets.all(24),
+        return _FitScreen(
           children: [
             if (locationLabel != null && locationLabel.isNotEmpty)
               Center(
@@ -210,6 +211,39 @@ class _QiblaScreenState extends State<QiblaScreen> {
   }
 }
 
+/// Shrinks the compass page just enough to stay on a short phone.
+/// Scale never goes above 1, so a tall phone keeps the full-size dial.
+class _FitScreen extends StatelessWidget {
+  final List<Widget> children;
+
+  const _FitScreen({required this.children});
+
+  @override
+  Widget build(BuildContext context) {
+    return LayoutBuilder(
+      builder: (context, constraints) {
+        return Align(
+          alignment: Alignment.topCenter,
+          child: FittedBox(
+            fit: BoxFit.scaleDown,
+            alignment: Alignment.topCenter,
+            child: SizedBox(
+              width: constraints.maxWidth.clamp(0.0, 480.0),
+              child: Padding(
+                padding: const EdgeInsets.fromLTRB(24, 16, 24, 24),
+                child: Column(
+                  mainAxisSize: MainAxisSize.min,
+                  children: children,
+                ),
+              ),
+            ),
+          ),
+        );
+      },
+    );
+  }
+}
+
 class _NoLocationView extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
@@ -219,11 +253,7 @@ class _NoLocationView extends StatelessWidget {
         child: Column(
           mainAxisSize: MainAxisSize.min,
           children: [
-            Icon(
-              Icons.location_off_outlined,
-              size: 48,
-              color: AppColors.gold,
-            ),
+            Icon(Icons.location_off_outlined, size: 48, color: AppColors.gold),
             const SizedBox(height: 16),
             const Text(
               AppStrings.qiblaNeedsLocation,
@@ -255,15 +285,10 @@ class _NoCompassView extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return ListView(
-      padding: const EdgeInsets.all(24),
+    return _FitScreen(
       children: [
         const SizedBox(height: 24),
-        Icon(
-          Icons.explore_off_outlined,
-          size: 48,
-          color: AppColors.gold,
-        ),
+        Icon(Icons.explore_off_outlined, size: 48, color: AppColors.gold),
         const SizedBox(height: 16),
         const Text(
           AppStrings.qiblaNoCompass,
@@ -383,7 +408,15 @@ class _CompassDial extends StatelessWidget {
             angle: -headingRad,
             child: CustomPaint(
               size: const Size(size, size),
-              painter: _DialPainter(),
+              painter: _DialPainter(
+                cardinals: [
+                  compassWord(salahLang, 'N'),
+                  compassWord(salahLang, 'E'),
+                  compassWord(salahLang, 'S'),
+                  compassWord(salahLang, 'W'),
+                ],
+                rtl: isRtlCourseLang(salahLang),
+              ),
             ),
           ),
           // Qibla arrow (rotates relative to heading).
@@ -416,19 +449,22 @@ class _CompassDial extends StatelessWidget {
 }
 
 class _DialPainter extends CustomPainter {
+  final List<String> cardinals;
+  final bool rtl;
+
+  const _DialPainter({required this.cardinals, required this.rtl});
+
   @override
   void paint(Canvas canvas, Size size) {
     final center = Offset(size.width / 2, size.height / 2);
     final radius = size.width / 2;
 
-    final tickPaint =
-        Paint()
-          ..color = AppColors.surface.withValues(alpha: 0.35)
-          ..strokeWidth = 1.5;
-    final majorTickPaint =
-        Paint()
-          ..color = AppColors.surface
-          ..strokeWidth = 2.5;
+    final tickPaint = Paint()
+      ..color = AppColors.surface.withValues(alpha: 0.35)
+      ..strokeWidth = 1.5;
+    final majorTickPaint = Paint()
+      ..color = AppColors.surface
+      ..strokeWidth = 2.5;
 
     for (var deg = 0; deg < 360; deg += 15) {
       final isMajor = deg % 90 == 0;
@@ -444,8 +480,10 @@ class _DialPainter extends CustomPainter {
       canvas.drawLine(inner, outer, isMajor ? majorTickPaint : tickPaint);
     }
 
-    const cardinals = {'N': 0, 'E': 90, 'S': 180, 'W': 270};
-    cardinals.forEach((label, deg) {
+    const degrees = [0, 90, 180, 270];
+    for (var i = 0; i < cardinals.length; i++) {
+      final label = cardinals[i];
+      final deg = degrees[i];
       final rad = deg * math.pi / 180.0;
       final pos = Offset(
         center.dx + (radius - 44) * math.sin(rad),
@@ -455,12 +493,12 @@ class _DialPainter extends CustomPainter {
         text: TextSpan(
           text: label,
           style: TextStyle(
-            color: label == 'N' ? AppColors.gold : AppColors.surface,
-            fontSize: 18,
+            color: i == 0 ? AppColors.gold : AppColors.surface,
+            fontSize: label.length > 1 ? 15 : 18,
             fontWeight: FontWeight.w700,
           ),
         ),
-        textDirection: TextDirection.ltr,
+        textDirection: rtl ? TextDirection.rtl : TextDirection.ltr,
       )..layout();
       canvas.save();
       canvas.translate(pos.dx - painter.width / 2, pos.dy - painter.height / 2);
@@ -468,9 +506,10 @@ class _DialPainter extends CustomPainter {
       // around the letter's own center.
       painter.paint(canvas, Offset.zero);
       canvas.restore();
-    });
+    }
   }
 
   @override
-  bool shouldRepaint(covariant CustomPainter oldDelegate) => false;
+  bool shouldRepaint(covariant _DialPainter oldDelegate) =>
+      oldDelegate.rtl != rtl || oldDelegate.cardinals.join() != cardinals.join();
 }

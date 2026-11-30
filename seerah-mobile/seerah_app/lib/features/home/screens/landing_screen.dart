@@ -10,6 +10,7 @@ import '../../../core/providers/iap_provider.dart';
 import '../../../core/providers/part_provider.dart';
 import '../../../core/theme/app_colors.dart';
 import '../../../core/widgets/adaptive_icons.dart';
+import '../../../core/widgets/guest_website_access_sheet.dart';
 import '../../../core/widgets/legal_web_screen.dart';
 import '../../../core/widgets/subscription_legal_text.dart';
 import '../../../core/widgets/ui_kit.dart';
@@ -277,47 +278,30 @@ class _LandingScreenState extends ConsumerState<LandingScreen> {
                   ),
                 ),
                 const SizedBox(height: 28),
-                FilledButton(
-                  onPressed: () {
-                    Navigator.of(context).pop();
-                    context.go('/dashboard');
-                  },
-                  style: FilledButton.styleFrom(
-                    backgroundColor: AppColors.gold,
-                    foregroundColor: Colors.black,
-                    minimumSize: const Size.fromHeight(50),
-                    shape: RoundedRectangleBorder(
-                      borderRadius: BorderRadius.circular(14),
-                    ),
-                  ),
-                  child: Text(
-                    t(lang, 'startLearning'),
-                    style: const TextStyle(
-                      fontSize: 16,
-                      fontWeight: FontWeight.w700,
-                    ),
-                  ),
-                ),
-                if (isAnonymous) ...[
-                  const SizedBox(height: 10),
-                  // Optional, clearly skippable — see doc comment above.
-                  // Purely for cross-device sync; tapping "Start Learning"
-                  // above already grants full access to what was just
-                  // bought with zero extra steps.
-                  TextButton(
+                if (isAnonymous)
+                  GuestWebsiteAccessActions(lang: lang)
+                else
+                  FilledButton(
                     onPressed: () {
                       Navigator.of(context).pop();
-                      context.go('/signup');
+                      context.go('/dashboard');
                     },
+                    style: FilledButton.styleFrom(
+                      backgroundColor: AppColors.gold,
+                      foregroundColor: AppColors.onGold,
+                      minimumSize: const Size.fromHeight(50),
+                      shape: RoundedRectangleBorder(
+                        borderRadius: BorderRadius.circular(14),
+                      ),
+                    ),
                     child: Text(
-                      t(lang, 'createAccountSyncDevices'),
-                      style: TextStyle(
-                        color: AppColors.textMuted,
-                        fontSize: 13,
+                      t(lang, 'startLearning'),
+                      style: const TextStyle(
+                        fontSize: 16,
+                        fontWeight: FontWeight.w700,
                       ),
                     ),
                   ),
-                ],
               ],
             ),
           ),
@@ -685,43 +669,43 @@ class _LandingScreenState extends ConsumerState<LandingScreen> {
                         alignment: WrapAlignment.center,
                         crossAxisAlignment: WrapCrossAlignment.center,
                         children: [
-                          TextButton(
-                            onPressed: busy
-                                ? null
-                                : () async {
-                                    // A device-linked guest session works fine
-                                    // for restore too — no registration needed.
-                                    final ready = await ref
-                                        .read(authProvider.notifier)
-                                        .ensureSession();
-                                    if (!ready ||
-                                        !ref.read(authProvider).isLoggedIn ||
-                                        !mounted) {
-                                      return;
-                                    }
-                                    ref
-                                        .read(iapProvider.notifier)
-                                        .restorePurchases();
-                                  },
-                            style: TextButton.styleFrom(
-                              foregroundColor: AppColors.gold,
-                            ),
-                            child: Text(
-                              t(lang, 'restorePurchases'),
-                              style: const TextStyle(
-                                fontSize: 13,
-                                fontWeight: FontWeight.w600,
+                          SizedBox(
+                            width: double.infinity,
+                            child: OutlinedButton.icon(
+                              onPressed: busy
+                                  ? null
+                                  : () async {
+                                      final ready = await ref
+                                          .read(authProvider.notifier)
+                                          .ensureSession();
+                                      if (!ready ||
+                                          !ref.read(authProvider).isLoggedIn ||
+                                          !mounted) {
+                                        return;
+                                      }
+                                      ref
+                                          .read(iapProvider.notifier)
+                                          .restorePurchases();
+                                    },
+                              icon: Icon(
+                                Icons.restore_rounded,
+                                color: AppColors.gold,
+                              ),
+                              label: Text(t(lang, 'restorePurchases')),
+                              style: OutlinedButton.styleFrom(
+                                foregroundColor: AppColors.gold,
+                                side: BorderSide(color: AppColors.gold),
+                                minimumSize: const Size.fromHeight(48),
                               ),
                             ),
                           ),
-                          Container(
-                            width: 1,
-                            height: 14,
-                            margin: const EdgeInsets.symmetric(horizontal: 2),
-                            color: AppColors.border,
-                          ),
                           TextButton(
-                            onPressed: () => context.push('/login'),
+                            // go, not push. This page sits on top of the
+                            // tab shell. Pushing /login (a page inside that
+                            // same shell) tries to add the shell a second
+                            // time and the navigator crashes on the
+                            // duplicate page key.
+                            onPressed: () => context.go('/login'),
                             style: TextButton.styleFrom(
                               foregroundColor: AppColors.textMuted,
                             ),

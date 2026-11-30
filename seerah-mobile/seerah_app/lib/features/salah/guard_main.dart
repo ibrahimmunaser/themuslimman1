@@ -217,8 +217,14 @@ class _GuardShieldScreenState extends State<GuardShieldScreen> {
       final raw = prefs.getString(PrayerSettingsRepository.settingsKey);
       if (raw == null) return (true, AthanSound.wikimediaCc0); // default
       final json = jsonDecode(raw) as Map<String, dynamic>;
+      final alerts = json['prayerAlerts'];
+      final playsAthan = alerts is Map
+          ? alerts.values.any(
+              (value) => value == 'athan' || value == 'fullScreenAthan',
+            )
+          : json['athanEnabled'] as bool? ?? true;
       return (
-        json['athanEnabled'] as bool? ?? true,
+        playsAthan,
         AthanSound.fromName(json['athanSound'] as String?),
       );
     } catch (_) {
@@ -294,6 +300,11 @@ class _GuardShieldScreenState extends State<GuardShieldScreen> {
                   : '$_blockedAppLabel will stay closed until you '
                       'answer or decline.',
           palette: theme,
+          dawn: _prayer == SalahPrayer.fajr,
+          night: _prayer == SalahPrayer.isha,
+          dusk: _prayer == SalahPrayer.maghrib,
+          afternoon: _prayer == SalahPrayer.asr,
+          noon: _prayer == SalahPrayer.dhuhr,
           onAnswer: _loading ? () {} : _answer,
           onDecline: _loading ? () {} : _decline,
         ),

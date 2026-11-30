@@ -44,6 +44,163 @@ enum DuaWindow {
   }
 }
 
+/// The prayer a du'a reminder sits before, or the last third of the night.
+enum DuaAnchor {
+  fajr('Fajr'),
+  dhuhr('Dhuhr'),
+  asr('Asr'),
+  maghrib('Maghrib'),
+  isha('Isha'),
+  lastThird('Last third of the night');
+
+  final String label;
+
+  const DuaAnchor(this.label);
+
+  bool get isLastThird => this == DuaAnchor.lastThird;
+
+  static DuaAnchor fromName(String? name) {
+    for (final a in DuaAnchor.values) {
+      if (a.name == name) return a;
+    }
+    return DuaAnchor.maghrib;
+  }
+
+  /// Older builds stored a [DuaWindow] instead of an anchor plus minutes.
+  static DuaAnchor fromLegacyWindow(DuaWindow window) => switch (window) {
+    DuaWindow.morning => DuaAnchor.dhuhr,
+    DuaWindow.afternoon => DuaAnchor.asr,
+    DuaWindow.beforeMaghrib => DuaAnchor.maghrib,
+    DuaWindow.evening => DuaAnchor.isha,
+    DuaWindow.lastThird => DuaAnchor.lastThird,
+  };
+}
+
+/// Choices for "how many minutes before" the prayer.
+const kDuaLeadMinutes = <int>[10, 15, 20, 30, 40, 45, 60];
+
+int snapDuaLeadMinutes(int minutes) =>
+    kDuaLeadMinutes.contains(minutes) ? minutes : 40;
+
+/// One daily du'a reminder: either a number of minutes before a prayer,
+/// or a clock time. A person can keep as many of these as they want.
+class DuaTime {
+  final bool isClock;
+  final int leadMinutes;
+  final DuaAnchor anchor;
+
+  /// Minute of the day, 0–1439, when [isClock] is true.
+  final int minuteOfDay;
+
+  const DuaTime.before({int minutes = 40, this.anchor = DuaAnchor.maghrib})
+    : isClock = false,
+      leadMinutes = minutes,
+      minuteOfDay = 0;
+
+  const DuaTime.clock(this.minuteOfDay)
+    : isClock = true,
+      leadMinutes = 40,
+      anchor = DuaAnchor.maghrib;
+
+  /// Same reminder: the same clock minute, or the same minutes before the
+  /// same prayer. The last third of the night ignores the minute count.
+  bool sameAs(DuaTime other) {
+    if (isClock != other.isClock) return false;
+    if (isClock) return minuteOfDay == other.minuteOfDay;
+    if (anchor == DuaAnchor.lastThird || other.anchor == DuaAnchor.lastThird) {
+      return anchor == other.anchor;
+    }
+    return anchor == other.anchor && leadMinutes == other.leadMinutes;
+  }
+
+  DuaTime copyWith({int? minutes, DuaAnchor? anchor, int? minuteOfDay}) {
+    if (isClock) return DuaTime.clock(minuteOfDay ?? this.minuteOfDay);
+    return DuaTime.before(
+      minutes: minutes ?? leadMinutes,
+      anchor: anchor ?? this.anchor,
+    );
+  }
+
+  Map<String, dynamic> toJson() => isClock
+      ? {'kind': 'clock', 'minuteOfDay': minuteOfDay}
+      : {'kind': 'before', 'minutes': leadMinutes, 'anchor': anchor.name};
+
+  static DuaTime? fromJson(Object? raw) {
+    if (raw is! Map) return null;
+    final kind = raw['kind'];
+    if (kind == 'clock') {
+      final minute = (raw['minuteOfDay'] as num?)?.toInt();
+      if (minute == null || minute < 0 || minute > 1439) return null;
+      return DuaTime.clock(minute);
+    }
+    if (kind == 'before') {
+      return DuaTime.before(
+        minutes: snapDuaLeadMinutes((raw['minutes'] as num?)?.toInt() ?? 40),
+        anchor: DuaAnchor.fromName(raw['anchor'] as String?),
+      );
+    }
+    return null;
+  }
+}
+
+/// Drops a later row that matches an earlier one.
+List<DuaTime> uniqueDuaTimes(List<DuaTime> times) {
+  final kept = <DuaTime>[];
+  for (final time in times) {
+    if (kept.any((existing) => existing.sameAs(time))) continue;
+    kept.add(time);
+  }
+  return kept;
+}
+
+/// A before-prayer row that is not already in [times]. Prefers a prayer
+/// they do not have yet. Null when every combination is taken.
+DuaTime? nextFreeBeforeTime(List<DuaTime> times) {
+  final usedAnchors = <DuaAnchor>{
+    for (final time in times)
+      if (!time.isClock) time.anchor,
+  };
+  for (final anchor in DuaAnchor.values) {
+    if (usedAnchors.contains(anchor)) continue;
+    final candidate = DuaTime.before(minutes: 30, anchor: anchor);
+    if (!times.any((time) => time.sameAs(candidate))) return candidate;
+  }
+  for (final minutes in kDuaLeadMinutes) {
+    for (final anchor in DuaAnchor.values) {
+      final candidate = DuaTime.before(minutes: minutes, anchor: anchor);
+      if (!times.any((time) => time.sameAs(candidate))) return candidate;
+    }
+  }
+  return null;
+}
+
+/// What the du'a card shows under the loved one's name.
+enum DuaDisplayMode {
+  /// The suggested du'as (Arabic, transliteration, translation, source).
+  /// The default.
+  suggested('Suggested duas', 'Shows the suggested duas on the card.'),
+
+  /// Hides the suggested du'as: just the loved one's name and the
+  /// reminder, so the user can make du'a in their own words.
+  ownWords(
+    'My own words',
+    'Shows only their name, so you can make du\'a in your own words.',
+  );
+
+  final String label;
+  final String description;
+
+  const DuaDisplayMode(this.label, this.description);
+
+  /// Unknown / missing values fall back to [suggested].
+  static DuaDisplayMode fromName(String? name) {
+    for (final m in DuaDisplayMode.values) {
+      if (m.name == name) return m;
+    }
+    return DuaDisplayMode.suggested;
+  }
+}
+
 /// How the person is related to the user. Only used for labels and to pick
 /// sensible default wording (he / she).
 enum DuaRelation {
@@ -57,6 +214,11 @@ enum DuaRelation {
   husband('Husband', isFemale: false),
   daughter('Daughter', isFemale: true),
   son('Son', isFemale: false),
+  aunt('Aunt', isFemale: true),
+  uncle('Uncle', isFemale: false),
+  niece('Niece', isFemale: true),
+  nephew('Nephew', isFemale: false),
+  cousin('Cousin', isFemale: null),
   friend('Friend', isFemale: null),
   other('Someone else', isFemale: null);
 
@@ -89,16 +251,23 @@ class DuaPerson {
   /// protection for the living).
   final bool deceased;
 
+  /// Suggested du'as, or only their name so the user prays in their own
+  /// words. Chosen for this person, not for the whole list.
+  final DuaDisplayMode displayMode;
+
   const DuaPerson({
     required this.id,
     required this.name,
     required this.relation,
     required this.isFemale,
     required this.deceased,
+    this.displayMode = DuaDisplayMode.suggested,
   });
 
-  /// What to call them in a notification or on the card.
+  /// What to call them in a notification or on the card. A mother or father
+  /// is called by that relation. Nobody addresses them by a given name.
   String get displayName {
+    if (relation.isParent) return relation.label;
     final n = name.trim();
     return n.isEmpty ? relation.label : n;
   }
@@ -108,6 +277,7 @@ class DuaPerson {
     DuaRelation? relation,
     bool? isFemale,
     bool? deceased,
+    DuaDisplayMode? displayMode,
   }) {
     return DuaPerson(
       id: id,
@@ -115,6 +285,7 @@ class DuaPerson {
       relation: relation ?? this.relation,
       isFemale: isFemale ?? this.isFemale,
       deceased: deceased ?? this.deceased,
+      displayMode: displayMode ?? this.displayMode,
     );
   }
 
@@ -124,6 +295,7 @@ class DuaPerson {
     'relation': relation.name,
     'isFemale': isFemale,
     'deceased': deceased,
+    'displayMode': displayMode.name,
   };
 
   factory DuaPerson.fromJson(Map<String, dynamic> json) {
@@ -134,6 +306,7 @@ class DuaPerson {
       relation: relation,
       isFemale: json['isFemale'] as bool? ?? relation.isFemale ?? false,
       deceased: json['deceased'] as bool? ?? false,
+      displayMode: DuaDisplayMode.fromName(json['displayMode'] as String?),
     );
   }
 }
@@ -317,6 +490,52 @@ DuaText _personalizedForgiveness(DuaRelation relation, bool she) {
             'her.',
         source: 'Sahih Muslim 963a',
       );
+    case DuaRelation.aunt:
+      return const DuaText(
+        arabic: 'اللَّهُمَّ اغْفِرْ لِعَمَّتِي وَارْحَمْهَا',
+        transliteration: 'Allāhumma ighfir li-ʿammatī wa-rḥamhā.',
+        translation: 'O Allah, forgive my aunt and have mercy on her.',
+        source: 'Sahih Muslim 963a',
+      );
+    case DuaRelation.uncle:
+      return const DuaText(
+        arabic: 'اللَّهُمَّ اغْفِرْ لِعَمِّي وَارْحَمْهُ',
+        transliteration: 'Allāhumma ighfir li-ʿammī wa-rḥamhu.',
+        translation: 'O Allah, forgive my uncle and have mercy on him.',
+        source: 'Sahih Muslim 963a',
+      );
+    // Arabic distinguishes a brother's vs. a sister's child (and a
+    // paternal vs. maternal cousin) with different words; "ابن/بنت أخي"
+    // (brother's child) is used here as the common default. Should be
+    // reviewed by a scholar before release, same as the rest of this file.
+    case DuaRelation.niece:
+      return const DuaText(
+        arabic: 'اللَّهُمَّ اغْفِرْ لِابْنَةِ أَخِي وَارْحَمْهَا',
+        transliteration: 'Allāhumma ighfir li-ibnati akhī wa-rḥamhā.',
+        translation: 'O Allah, forgive my niece and have mercy on her.',
+        source: 'Sahih Muslim 963a',
+      );
+    case DuaRelation.nephew:
+      return const DuaText(
+        arabic: 'اللَّهُمَّ اغْفِرْ لِابْنِ أَخِي وَارْحَمْهُ',
+        transliteration: 'Allāhumma ighfir li-ibni akhī wa-rḥamhu.',
+        translation: 'O Allah, forgive my nephew and have mercy on him.',
+        source: 'Sahih Muslim 963a',
+      );
+    case DuaRelation.cousin:
+      return she
+          ? const DuaText(
+              arabic: 'اللَّهُمَّ اغْفِرْ لِابْنَةِ عَمِّي وَارْحَمْهَا',
+              transliteration: 'Allāhumma ighfir li-ibnati ʿammī wa-rḥamhā.',
+              translation: 'O Allah, forgive my cousin and have mercy on her.',
+              source: 'Sahih Muslim 963a',
+            )
+          : const DuaText(
+              arabic: 'اللَّهُمَّ اغْفِرْ لِابْنِ عَمِّي وَارْحَمْهُ',
+              transliteration: 'Allāhumma ighfir li-ibni ʿammī wa-rḥamhu.',
+              translation: 'O Allah, forgive my cousin and have mercy on him.',
+              source: 'Sahih Muslim 963a',
+            );
     case DuaRelation.friend:
       return she
           ? const DuaText(
@@ -408,16 +627,90 @@ List<DuaText> _deceasedDuas(DuaRelation relation, bool she) => [
   ),
 ];
 
+/// A personal, composed (not a hadith/Qur'an citation) du'a for a living
+/// loved one — English only, no Arabic/transliteration/source — matched to
+/// [relationNoun] (e.g. "mother", "uncle", "cousin") and [she] (gendered
+/// pronouns). Two lengths so there's something to read through the full
+/// card: a ~35-40 second wording for the 30-second card, roughly doubled
+/// for the 60-second one. [seconds] is the user's chosen card duration (30
+/// or 60); anything 60 or above gets the longer version.
+DuaText _composedLivingDua({
+  required String relationNoun,
+  required bool she,
+  required int seconds,
+}) {
+  final subject = she ? 'she' : 'he';
+  final object = she ? 'her' : 'him';
+  final possessive = she ? 'her' : 'his';
+
+  if (seconds >= 60) {
+    return DuaText(
+      arabic: '',
+      transliteration: '',
+      translation:
+          "O Allah, bless my $relationNoun with good health, a long life "
+          "filled with goodness, and peace in $possessive heart. Forgive "
+          "$possessive sins, ease $possessive worries, and reward $object "
+          "for every sacrifice $subject has made for me. Grant $object "
+          "comfort in every stage of life and ease in every difficulty "
+          "$subject faces.\n\n"
+          "O Allah, protect $object from illness, sadness, and hardship. "
+          "Fill $possessive days with happiness, strengthen $possessive "
+          "faith, and grant $object everything that is good for $object "
+          "in this life and the next. Keep $object safe from every harm, "
+          "surround $object with sincere love, and let $possessive heart "
+          "always feel at rest.\n\n"
+          "O Allah, accept every good deed I do as a gift to $object, "
+          "lighten $possessive burdens, raise $possessive rank, and "
+          "answer the du'as $subject has made for me.\n\n"
+          "Help me always be patient, kind, and grateful to $object, "
+          "even when I fall short. Allow me to bring joy to $possessive "
+          "heart, be a comfort to $possessive eyes, and never a cause of "
+          "$possessive sorrow. Grant us both the highest level of "
+          "Jannah, together. Ameen. \u{1F90D}",
+      source: '',
+    );
+  }
+  return DuaText(
+    arabic: '',
+    transliteration: '',
+    translation:
+        "O Allah, bless my $relationNoun with good health, a long life "
+        "filled with goodness, and peace in $possessive heart. Forgive "
+        "$possessive sins, ease $possessive worries, and reward $object "
+        "for every sacrifice $subject has made for me.\n\n"
+        "O Allah, protect $object from illness, sadness, and hardship. "
+        "Fill $possessive days with happiness, strengthen $possessive "
+        "faith, and grant $object everything that is good for $object in "
+        "this life and the next.\n\n"
+        "Help me always be patient, kind, and grateful to $object. Allow "
+        "me to bring joy to $possessive heart, and grant us both the "
+        "highest level of Jannah. Ameen. \u{1F90D}",
+    source: '',
+  );
+}
+
 /// The du'a(s) shown for [person] (or a general one when null).
 ///
-/// - Deceased / living: one du'a picked from a 4-option list matched to the
-///   person's status and gender (see [_deceasedDuas] / [_livingDuas]).
-///   [dayIndex] selects which — pass a day counter to rotate day to day, or
-///   leave the default to always get the first (original) wording.
+/// - Living, with a named relation (mother, father, sibling, grandparent,
+///   aunt/uncle, cousin, niece/nephew, friend, spouse, child, ...):
+///   the personal, composed wording from [_composedLivingDua], matched to
+///   the relation and gender, chosen by [seconds] rather than rotated by
+///   day.
+/// - Living, [DuaRelation.other] ("Someone else" — no relation name to
+///   build a natural "my ___" phrase from) and everyone deceased: one
+///   du'a picked from a 4-option list matched to the person's status and
+///   gender (see [_deceasedDuas] / [_livingDuas]). [dayIndex] selects
+///   which — pass a day counter to rotate day to day, or leave the
+///   default to always get the first (original) wording.
 /// - Parents (living or deceased): additionally the Qur'anic du'a of 17:24.
 ///
 /// These wordings should be reviewed by a scholar before release.
-List<DuaText> duaTextsFor(DuaPerson? person, {int dayIndex = 0}) {
+List<DuaText> duaTextsFor(
+  DuaPerson? person, {
+  int dayIndex = 0,
+  int seconds = 30,
+}) {
   if (person == null) {
     return const [
       DuaText(
@@ -435,11 +728,20 @@ List<DuaText> duaTextsFor(DuaPerson? person, {int dayIndex = 0}) {
 
   final out = <DuaText>[];
   final she = person.isFemale;
-  final list =
-      person.deceased
-          ? _deceasedDuas(person.relation, she)
-          : _livingDuas(she);
-  out.add(list[dayIndex.abs() % list.length]);
+  if (!person.deceased && person.relation != DuaRelation.other) {
+    out.add(
+      _composedLivingDua(
+        relationNoun: person.relation.label.toLowerCase(),
+        she: she,
+        seconds: seconds,
+      ),
+    );
+  } else {
+    final list = person.deceased
+        ? _deceasedDuas(person.relation, she)
+        : _livingDuas(she);
+    out.add(list[dayIndex.abs() % list.length]);
+  }
 
   if (person.relation.isParent) {
     out.add(

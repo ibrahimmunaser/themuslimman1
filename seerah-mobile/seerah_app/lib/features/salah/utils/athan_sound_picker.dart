@@ -1,7 +1,11 @@
 import 'package:audioplayers/audioplayers.dart';
-import 'package:flutter/material.dart';
-import 'package:provider/provider.dart';
+import 'package:flutter/material.dart' hide Text;
+import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:provider/provider.dart' hide Consumer;
+import 'package:seerah_app/core/widgets/localized_text.dart';
 
+import '../../../core/providers/part_provider.dart';
+import '../../../l10n/salah_phrases.dart';
 import '../models/prayer_settings.dart';
 import '../state/app_controller.dart';
 
@@ -70,47 +74,51 @@ class _AthanSoundSheetState extends State<_AthanSoundSheet> {
 
   @override
   Widget build(BuildContext context) {
-    return SafeArea(
-      child: Column(
-        mainAxisSize: MainAxisSize.min,
-        children: [
-          const Padding(
-            padding: EdgeInsets.only(bottom: 8, top: 4),
-            child: Text(
-              'Athan sound',
-              style: TextStyle(fontSize: 16, fontWeight: FontWeight.w700),
-            ),
-          ),
-          RadioGroup<AthanSound>(
-            groupValue: widget.current,
-            onChanged: (value) => Navigator.of(context).pop(value),
-            child: Column(
-              mainAxisSize: MainAxisSize.min,
-              children: [
-                for (final v in AthanSound.values)
-                  RadioListTile<AthanSound>(
-                    value: v,
-                    title: Text(v.displayName),
-                    subtitle: Text(
-                      v.attribution,
-                      style: const TextStyle(fontSize: 11),
-                    ),
-                    secondary: IconButton(
-                      tooltip: _playing == v ? 'Stop preview' : 'Preview',
-                      icon: Icon(
-                        _playing == v
-                            ? Icons.stop_circle_outlined
-                            : Icons.play_circle_outline,
+    return Consumer(
+      builder: (context, ref, _) {
+        final lang = ref.watch(courseLangProvider);
+        return SafeArea(
+          child: Column(
+            mainAxisSize: MainAxisSize.min,
+            children: [
+              const Padding(
+                padding: EdgeInsets.only(bottom: 8, top: 4),
+                child: Text(
+                  'Adhan sound',
+                  style: TextStyle(fontSize: 16, fontWeight: FontWeight.w700),
+                ),
+              ),
+              RadioGroup<AthanSound>(
+                groupValue: widget.current,
+                onChanged: (value) => Navigator.of(context).pop(value),
+                child: Column(
+                  mainAxisSize: MainAxisSize.min,
+                  children: [
+                    for (final v in AthanSound.values)
+                      RadioListTile<AthanSound>(
+                        value: v,
+                        title: Text(v.displayName),
+                        secondary: IconButton(
+                          tooltip: translateSalah(
+                            lang,
+                            _playing == v ? 'Stop preview' : 'Preview',
+                          ),
+                          icon: Icon(
+                            _playing == v
+                                ? Icons.stop_circle_outlined
+                                : Icons.play_circle_outline,
+                          ),
+                          onPressed: () => _togglePreview(v),
+                        ),
                       ),
-                      onPressed: () => _togglePreview(v),
-                    ),
-                  ),
-              ],
-            ),
+                  ],
+                ),
+              ),
+              const SizedBox(height: 8),
+            ],
           ),
-          const SizedBox(height: 8),
-        ],
-      ),
+        );
+      },
     );
   }
 }

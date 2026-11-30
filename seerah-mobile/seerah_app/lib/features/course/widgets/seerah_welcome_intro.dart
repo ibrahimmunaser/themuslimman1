@@ -18,11 +18,17 @@ import '../../../l10n/app_strings.dart';
 /// already live elsewhere — this screen's own AppBar, and Account/Profile)
 /// so nothing is duplicated.
 class SeerahWelcomeIntro extends ConsumerWidget {
-  const SeerahWelcomeIntro({super.key});
+  const SeerahWelcomeIntro({super.key, this.fillHeight = false});
+
+  /// When true, the column locks to the height it is given and the spare
+  /// room is shared so the actions sit just above the tab bar. Short
+  /// screens leave this false and scroll instead.
+  final bool fillHeight;
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {
     final lang = ref.watch(courseLangProvider);
+    final fill = fillHeight;
 
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
@@ -46,7 +52,7 @@ class SeerahWelcomeIntro extends ConsumerWidget {
             ),
           ),
         ),
-        const SizedBox(height: 18),
+        SizedBox(height: fill ? 14 : 10),
         Text(
           t(lang, 'welcomeTagline'),
           textAlign: TextAlign.center,
@@ -58,7 +64,7 @@ class SeerahWelcomeIntro extends ConsumerWidget {
             letterSpacing: -0.5,
           ),
         ),
-        const SizedBox(height: 12),
+        SizedBox(height: fill ? 10 : 8),
         Text(
           t(lang, 'welcomeSubtext'),
           textAlign: TextAlign.center,
@@ -68,28 +74,28 @@ class SeerahWelcomeIntro extends ConsumerWidget {
             height: 1.55,
           ),
         ),
-        const SizedBox(height: 24),
+        if (fill) const Spacer(flex: 2) else const SizedBox(height: 12),
         _FeatureRow(
           icon: Icons.play_circle_outline_rounded,
           color: const Color(0xFF5A90B0),
           label: t(lang, 'featureWatchListenRead'),
           detail: t(lang, 'featureWatchListenReadDetail'),
         ),
-        const SizedBox(height: 10),
+        SizedBox(height: fill ? 10 : 8),
         _FeatureRow(
           icon: Icons.style_outlined,
           color: const Color(0xFF6AAE50),
           label: t(lang, 'featurePracticeReview'),
           detail: t(lang, 'featurePracticeReviewDetail'),
         ),
-        const SizedBox(height: 10),
+        SizedBox(height: fill ? 10 : 8),
         _FeatureRow(
           icon: Icons.insights_outlined,
           color: const Color(0xFFB08040),
           label: t(lang, 'featureTrackProgress'),
           detail: t(lang, 'featureTrackProgressDetail'),
         ),
-        const SizedBox(height: 22),
+        if (fill) const Spacer(flex: 3) else const SizedBox(height: 14),
         ElevatedButton(
           onPressed: () {
             HapticFeedback.mediumImpact();
@@ -138,7 +144,11 @@ class SeerahWelcomeIntro extends ConsumerWidget {
           child: TextButton(
             onPressed: () {
               HapticFeedback.selectionClick();
-              context.push('/login');
+              // /login is a shell route. push() stacks a second copy of the
+              // tab shell and crashes (duplicate Navigator GlobalKey).
+              // go() switches the current shell page instead.
+              final from = GoRouterState.of(context).uri.path;
+              context.go('/login?from=${Uri.encodeQueryComponent(from)}');
             },
             style: TextButton.styleFrom(
               minimumSize: const Size(48, 44),
@@ -150,7 +160,6 @@ class SeerahWelcomeIntro extends ConsumerWidget {
             ),
           ),
         ),
-        const Divider(height: 28, color: Colors.white12),
       ],
     );
   }

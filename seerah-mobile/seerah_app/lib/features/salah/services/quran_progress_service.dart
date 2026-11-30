@@ -6,6 +6,10 @@ import 'package:shared_preferences/shared_preferences.dart';
 /// Statistics period for the hub dashboard.
 enum QuranStatsPeriod { today, week, allTime }
 
+/// Where a verse mark lives. The full mushaf and the up-and-down chapter
+/// each keep their own marks, so clearing one leaves the other alone.
+enum QuranSelectionSurface { full, scroll }
+
 class QuranStats {
   final int versesRead;
   final int hasanat;
@@ -63,6 +67,9 @@ class QuranProgressService {
   static const _keyGoal = 'quran_daily_goal';
   static const _keyDaily = 'quran_daily_records';
   static const _keyReadToday = 'quran_read_today';
+  static const _keySelectedFull = 'quran_selected_full';
+  static const _keySelectedScroll = 'quran_selected_scroll';
+  static const _keySelectionMigrated = 'quran_selection_migrated';
   static const _keyPages = 'quran_pages';
   static const _keySurahsDone = 'quran_surahs_done';
   static const _keyLastRead = 'quran_last_read';
@@ -135,6 +142,9 @@ class QuranProgressService {
 
   // ---------------------------------------------------- Read verse dedupe
 
+  /// "surah:verse" keys already counted today. Empty after midnight.
+  Future<Set<String>> versesCountedToday() => _readToday();
+
   /// Set of "surah:verse" keys already counted today.
   Future<Set<String>> _readToday() async {
     final raw = (await _p).getString(_keyReadToday);
@@ -200,6 +210,93 @@ class QuranProgressService {
     records[_todayKey] = today;
     await _saveDailyRecords(records);
     return true;
+  }
+
+  // ------------------------------------------------------- Verse marks
+  //
+  // Hasanat, today's verse total, the week, and all-time stay once a
+  // verse is counted. These sets only remember which marks are showing.
+
+  String _selectionKey(QuranSelectionSurface surface) =>
+      surface == QuranSelectionSurface.full
+          ? _keySelectedFull
+          : _keySelectedScroll;
+
+  Future<void> _migrateSelectionsIfNeeded() async {
+    final prefs = await _p;
+    if (prefs.getBool(_keySelectionMigrated) == true) return;
+    if (prefs.getStringList(_keySelectedFull) == null) {
+      await prefs.setStringList(
+        _keySelectedFull,
+        (await _readToday()).toList(),
+      );
+    }
+    await prefs.setBool(_keySelectionMigrated, true);
+  }
+
+  Future<Set<String>> _loadSelection(QuranSelectionSurface surface) async {
+    await _migrateSelectionsIfNeeded();
+    return ((await _p).getStringList(_selectionKey(surface)) ?? []).toSet();
+  }
+
+  Future<void> _saveSelection(
+    QuranSelectionSurface surface,
+    Set<String> keys,
+  ) async {
+    await (await _p).setStringList(_selectionKey(surface), keys.toList());
+  }
+
+  /// Marks currently showing on [surface]. "surah:verse" keys.
+  Future<Set<String>> selectedVerses(QuranSelectionSurface surface) {
+    return _synchronized(() => _loadSelection(surface));
+  }
+
+  /// Shows the mark for one verse. Does not change hasanat.
+  Future<void> selectVerse({
+    required QuranSelectionSurface surface,
+    required int surah,
+    required int verse,
+  }) {
+    return _synchronized(() async {
+      final keys = await _loadSelection(surface);
+      keys.add('$surah:$verse');
+      await _saveSelection(surface, keys);
+    });
+  }
+
+  /// Hides one verse mark. Hasanat for today, this week, and all time stay.
+  Future<bool> deselectVerse({
+    required QuranSelectionSurface surface,
+    required int surah,
+    required int verse,
+  }) {
+    return _synchronized(() async {
+      final keys = await _loadSelection(surface);
+      final removed = keys.remove('$surah:$verse');
+      if (removed) await _saveSelection(surface, keys);
+      return removed;
+    });
+  }
+
+  /// Hides marks on [surface]. [surah] limits it to one chapter.
+  /// Returns how many marks were removed. Hasanat is left as it is.
+  Future<int> clearSelection({
+    required QuranSelectionSurface surface,
+    int? surah,
+  }) {
+    return _synchronized(() async {
+      final keys = await _loadSelection(surface);
+      final removing = surah == null
+          ? keys.toList()
+          : [
+              for (final key in keys)
+                if (key.startsWith('$surah:')) key,
+            ];
+      if (removing.isEmpty) return 0;
+      keys.removeAll(removing);
+      await _saveSelection(surface, keys);
+      return removing.length;
+    });
   }
 
   Future<void> addReadingSession(Duration duration) {

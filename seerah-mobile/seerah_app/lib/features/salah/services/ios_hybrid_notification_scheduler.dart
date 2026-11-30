@@ -82,8 +82,14 @@ class IosHybridNotificationScheduler implements NotificationScheduler {
     required SalahPrayer prayer,
     required tz.TZDateTime scheduledAt,
     required bool callStyle,
+    bool audible = true,
+    bool vibrate = false,
+    bool playsAthan = false,
   }) async {
-    if (await _useAlarmKit) {
+    // AlarmKit always sounds. Use it for a full-screen athan. Silent,
+    // beep, vibrate, and athan-only stay on a local notification so they
+    // keep the sound and vibration that choice asked for.
+    if (await _useAlarmKit && callStyle && audible) {
       final result = await alarmKit.schedulePrayerAlarm(
         prayer: prayer,
         scheduledAt: scheduledAt.toUtc(),
@@ -104,6 +110,9 @@ class IosHybridNotificationScheduler implements NotificationScheduler {
         prayer: prayer,
         scheduledAt: scheduledAt,
         callStyle: callStyle,
+        audible: audible,
+        vibrate: vibrate,
+        playsAthan: playsAthan,
       );
     }
     _alarmIdsByNotificationId.remove(id);
@@ -112,6 +121,9 @@ class IosHybridNotificationScheduler implements NotificationScheduler {
       prayer: prayer,
       scheduledAt: scheduledAt,
       callStyle: callStyle,
+      audible: audible,
+      vibrate: vibrate,
+      playsAthan: playsAthan,
     );
   }
 
@@ -121,12 +133,16 @@ class IosHybridNotificationScheduler implements NotificationScheduler {
     required SalahPrayer prayer,
     required tz.TZDateTime scheduledAt,
     required bool callStyle,
+    bool audible = true,
+    bool vibrate = false,
   }) {
     return notifications.scheduleFollowUpReminder(
       id: id,
       prayer: prayer,
       scheduledAt: scheduledAt,
       callStyle: callStyle,
+      audible: audible,
+      vibrate: vibrate,
     );
   }
 
@@ -146,12 +162,18 @@ class IosHybridNotificationScheduler implements NotificationScheduler {
     required int id,
     required VoluntaryPrayer prayer,
     required tz.TZDateTime scheduledAt,
+    bool callStyle = false,
+    bool audible = true,
+    bool vibrate = false,
   }) {
-    // Always a plain local notification — voluntary prayers never use AlarmKit.
+    // Voluntary prayers stay on local notifications, never AlarmKit.
     return notifications.scheduleVoluntaryReminder(
       id: id,
       prayer: prayer,
       scheduledAt: scheduledAt,
+      callStyle: callStyle,
+      audible: audible,
+      vibrate: vibrate,
     );
   }
 

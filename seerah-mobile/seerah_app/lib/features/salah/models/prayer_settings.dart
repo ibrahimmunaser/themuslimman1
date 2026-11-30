@@ -1,5 +1,9 @@
 import 'dua.dart';
+import 'prayer_alert_mode.dart';
 import 'salah_prayer.dart';
+
+/// copyWith sentinel: leave [PrayerSettings.duaCustomMinuteOfDay] unchanged.
+const _keep = Object();
 
 /// Supported calculation methods (app-level, mapped to adhan_dart in the
 /// prayer time service).
@@ -51,27 +55,23 @@ enum HighLatitudeRuleOption {
 /// Arabic typeface used for Quran verse text (Full Quran reader + Surah
 /// reader + verse popups). Purely cosmetic — never affects verse content.
 enum QuranFontOption {
-  amiriQuran(
-    'Amiri Quran',
-    'Traditional Uthmani mushaf calligraphy',
-  ),
-  scheherazadeNew(
-    'Scheherazade New',
-    'Classic Naskh style, very readable',
-  ),
-  lateef(
-    'Lateef',
-    'Simpler, more modern Naskh',
-  ),
-  notoNaskhArabic(
-    'Noto Naskh Arabic',
-    'Clean, widely used for Quran apps',
-  );
+  amiriQuran('Amiri Quran', 'Traditional Uthmani mushaf calligraphy'),
+  scheherazadeNew('Scheherazade New', 'Classic Naskh style, very readable'),
+  lateef('Lateef', 'Simpler, more modern Naskh'),
+  notoNaskhArabic('Noto Naskh Arabic', 'Clean, widely used for Quran apps');
 
   final String displayName;
   final String description;
 
   const QuranFontOption(this.displayName, this.description);
+
+  /// Quran-string key for [description]. Font names stay as printed.
+  String get descriptionKey => switch (this) {
+    QuranFontOption.amiriQuran => 'fontAmiri',
+    QuranFontOption.scheherazadeNew => 'fontScheherazade',
+    QuranFontOption.lateef => 'fontLateef',
+    QuranFontOption.notoNaskhArabic => 'fontNoto',
+  };
 }
 
 /// Athan (call to prayer) recording played on the full-screen prayer call
@@ -80,20 +80,16 @@ enum QuranFontOption {
 /// offline.
 enum AthanSound {
   wikimediaCc0(
-    'Beautiful Adhan',
+    'Adhan 1',
     'assets/audio/athan.mp3',
     'Public domain (CC0), via Wikimedia Commons',
   ),
   aaqibAzeez(
-    'Aaqib Azeez',
+    'Adhan 2',
     'assets/audio/athan_aaqib_azeez.mp3',
     'Aaqib Azeez — CC BY-SA 4.0, via Wikimedia Commons',
   ),
-  adhan3(
-    'Adhan 3',
-    'assets/audio/athan_3.mp3',
-    'Bundled recording',
-  );
+  adhan3('Adhan 3', 'assets/audio/athan_3.mp3', 'Bundled recording');
 
   final String displayName;
   final String assetPath;
@@ -158,6 +154,11 @@ class PrayerSettings {
   /// available as actions on that notification.
   final bool callScreenEnabled;
 
+  /// When true, Answer and Decline stay locked until three long
+  /// vibrations have finished. Off by default. Only matters while a
+  /// full-screen reminder is showing.
+  final bool pauseBeforeDismissing;
+
   /// Whether the Athan (call to prayer) audio plays on the full-screen
   /// "incoming call" presentation. On by default; only effective while
   /// [callScreenEnabled] is also on — there is no call screen to play it
@@ -178,11 +179,15 @@ class PrayerSettings {
   final bool qiyamReminderEnabled;
 
   /// Opt-in "du'a for loved ones" reminders (the righteous-child reminder).
-  /// Off by default. A plain notification at each selected [duaWindows]
-  /// time; tapping it opens a calm timed card (never the call screen) that
-  /// stays up for [duaCardSeconds]. Only effective while
-  /// [notificationsEnabled] is on.
+  /// Off by default. Each entry in [duaTimes] fires once a day. Tapping a
+  /// reminder opens a calm timed card that stays up for [duaCardSeconds].
+  /// Only effective while [notificationsEnabled] is on.
   final bool duaReminderEnabled;
+
+  /// Every daily du'a time the person has added. Empty means no reminder.
+  final List<DuaTime> duaTimes;
+
+  /// Kept so older saved settings still load.
   final List<DuaWindow> duaWindows;
 
   /// Whether the du'a reminder opens automatically as a full-screen card
@@ -194,6 +199,28 @@ class PrayerSettings {
 
   /// How long the du'a card stays up: 30 or 60 seconds.
   final int duaCardSeconds;
+
+  /// What the du'a card shows: the suggested du'as (default) or just the
+  /// loved one's name, to make du'a in one's own words. Display only —
+  /// never affects scheduling, timing or rotation.
+  final DuaDisplayMode duaDisplayMode;
+
+  /// Whether the phone gently vibrates, in time with the pulsing heart, for
+  /// the first few seconds the du'a card is open. On by default.
+  final bool duaVibrationEnabled;
+
+  /// Whether the du'a card shows the Ameen button. Off, the card stays
+  /// until each person's time is finished.
+  final bool duaAmeenEnabled;
+
+  /// Per-prayer alert chosen from the row symbol. This is the only choice
+  /// that decides how a prayer alerts. Duha and Qiyam use the same six
+  /// modes as the five prayers.
+  final Map<String, PrayerAlertMode> prayerAlerts;
+
+  /// Set once the old Full-screen / Athan / Duha / Qiyam switches have been
+  /// copied into [prayerAlerts]. After that those switches are not read.
+  final bool alertsMigrated;
 
   /// Snooze duration in minutes.
   final int snoozeMinutes;
@@ -219,14 +246,21 @@ class PrayerSettings {
     this.manualAdjustments = const {},
     this.notificationsEnabled = true,
     this.callScreenEnabled = true,
+    this.pauseBeforeDismissing = false,
     this.athanEnabled = true,
     this.athanSound = AthanSound.wikimediaCc0,
     this.duhaReminderEnabled = false,
     this.qiyamReminderEnabled = false,
     this.duaReminderEnabled = false,
+    this.duaTimes = const [DuaTime.before()],
     this.duaWindows = const [DuaWindow.beforeMaghrib],
     this.duaFullScreenEnabled = false,
     this.duaCardSeconds = 30,
+    this.duaDisplayMode = DuaDisplayMode.suggested,
+    this.duaVibrationEnabled = true,
+    this.duaAmeenEnabled = true,
+    this.prayerAlerts = const {},
+    this.alertsMigrated = false,
     this.snoozeMinutes = 10,
     this.hijriAdjustmentDays = 0,
     this.quranFont = QuranFontOption.notoNaskhArabic,
@@ -234,7 +268,136 @@ class PrayerSettings {
 
   bool get hasLocation => latitude != null && longitude != null;
 
+  DuaTime? get _firstBefore {
+    for (final time in duaTimes) {
+      if (!time.isClock) return time;
+    }
+    return null;
+  }
+
+  /// Minutes on the first "before a prayer" row. Tests and older callers
+  /// still read this; the full list is [duaTimes].
+  int get duaLeadMinutes => _firstBefore?.leadMinutes ?? 40;
+
+  DuaAnchor get duaAnchor => _firstBefore?.anchor ?? DuaAnchor.maghrib;
+
+  bool get duaBeforeEnabled => _firstBefore != null;
+
+  int? get duaCustomMinuteOfDay {
+    for (final time in duaTimes) {
+      if (time.isClock) return time.minuteOfDay;
+    }
+    return null;
+  }
+
   int adjustmentFor(SalahPrayer prayer) => manualAdjustments[prayer] ?? 0;
+
+  static const alertKeys = [
+    'fajr',
+    'dhuhr',
+    'asr',
+    'maghrib',
+    'isha',
+    'duha',
+    'qiyam',
+  ];
+
+  /// True when any row, including Duha or Qiyam, is a full-screen choice.
+  bool get hasFullScreenAlert =>
+      alertKeys.any((key) => alertFor(key).usesFullScreen);
+
+  /// Alert for one of the five prayers, or for `duha` / `qiyam`.
+  ///
+  /// A saved row wins. A missing key still follows the old switches so a
+  /// settings object that has not been through [migrateAlerts] — including
+  /// tests — keeps the previous behavior. The app migrates on launch.
+  PrayerAlertMode alertFor(String key) {
+    final chosen = prayerAlerts[key];
+    if (chosen != null) return chosen;
+    return _legacyAlert(key);
+  }
+
+  PrayerAlertMode _legacyAlert(String key) {
+    if (!notificationsEnabled) return PrayerAlertMode.silent;
+    if (key == 'duha') {
+      return duhaReminderEnabled
+          ? PrayerAlertMode.beep
+          : PrayerAlertMode.silent;
+    }
+    if (key == 'qiyam') {
+      return qiyamReminderEnabled
+          ? PrayerAlertMode.beep
+          : PrayerAlertMode.silent;
+    }
+    if (callScreenEnabled && athanEnabled) {
+      return PrayerAlertMode.fullScreenAthan;
+    }
+    if (callScreenEnabled) return PrayerAlertMode.fullScreenVibrate;
+    return PrayerAlertMode.beep;
+  }
+
+  /// Copies the old switches into [prayerAlerts] once. A row the person
+  /// already tapped is left as they set it. Afterwards the switches are
+  /// not consulted, and reminders are allowed again so a later row change
+  /// can schedule. Prayers that were off stay Silent.
+  PrayerSettings migrateAlerts() {
+    if (alertsMigrated) return this;
+    final next = Map<String, PrayerAlertMode>.from(prayerAlerts);
+    for (final key in alertKeys) {
+      next.putIfAbsent(key, () => _legacyAlert(key));
+    }
+    return copyWith(
+      prayerAlerts: next,
+      alertsMigrated: true,
+      notificationsEnabled: true,
+    );
+  }
+
+  PrayerSettings withCycledAlert(String key) {
+    final next = Map<String, PrayerAlertMode>.from(prayerAlerts);
+    next[key] = alertFor(key).next;
+    return copyWith(prayerAlerts: next);
+  }
+
+  List<DuaTime> _nextDuaTimes({
+    required List<DuaTime>? replacement,
+    required int? leadMinutes,
+    required DuaAnchor? anchor,
+    required bool? beforeEnabled,
+    required Object? customMinute,
+  }) {
+    if (replacement != null) return uniqueDuaTimes(replacement);
+    final touchesBefore =
+        leadMinutes != null || anchor != null || beforeEnabled != null;
+    final touchesClock = !identical(customMinute, _keep);
+    if (!touchesBefore && !touchesClock) return duaTimes;
+
+    final next = [...duaTimes];
+    if (beforeEnabled == false) {
+      next.removeWhere((time) => !time.isClock);
+    } else if (touchesBefore) {
+      final index = next.indexWhere((time) => !time.isClock);
+      final current = index < 0 ? const DuaTime.before() : next[index];
+      final updated = current.copyWith(minutes: leadMinutes, anchor: anchor);
+      if (index < 0) {
+        next.insert(0, updated);
+      } else {
+        next[index] = updated;
+      }
+    }
+    if (touchesClock) {
+      final minute = customMinute as int?;
+      final index = next.indexWhere((time) => time.isClock);
+      if (minute == null) {
+        if (index >= 0) next.removeAt(index);
+      } else if (index < 0) {
+        next.add(DuaTime.clock(minute));
+      } else {
+        next[index] = DuaTime.clock(minute);
+      }
+    }
+    return next;
+  }
 
   PrayerSettings copyWith({
     double? latitude,
@@ -250,14 +413,25 @@ class PrayerSettings {
     Map<SalahPrayer, int>? manualAdjustments,
     bool? notificationsEnabled,
     bool? callScreenEnabled,
+    bool? pauseBeforeDismissing,
     bool? athanEnabled,
     AthanSound? athanSound,
     bool? duhaReminderEnabled,
     bool? qiyamReminderEnabled,
     bool? duaReminderEnabled,
+    List<DuaTime>? duaTimes,
+    int? duaLeadMinutes,
+    DuaAnchor? duaAnchor,
+    bool? duaBeforeEnabled,
+    Object? duaCustomMinuteOfDay = _keep,
     List<DuaWindow>? duaWindows,
     bool? duaFullScreenEnabled,
     int? duaCardSeconds,
+    DuaDisplayMode? duaDisplayMode,
+    bool? duaVibrationEnabled,
+    bool? duaAmeenEnabled,
+    Map<String, PrayerAlertMode>? prayerAlerts,
+    bool? alertsMigrated,
     int? snoozeMinutes,
     int? hijriAdjustmentDays,
     QuranFontOption? quranFont,
@@ -276,14 +450,28 @@ class PrayerSettings {
       manualAdjustments: manualAdjustments ?? this.manualAdjustments,
       notificationsEnabled: notificationsEnabled ?? this.notificationsEnabled,
       callScreenEnabled: callScreenEnabled ?? this.callScreenEnabled,
+      pauseBeforeDismissing:
+          pauseBeforeDismissing ?? this.pauseBeforeDismissing,
       athanEnabled: athanEnabled ?? this.athanEnabled,
       athanSound: athanSound ?? this.athanSound,
       duhaReminderEnabled: duhaReminderEnabled ?? this.duhaReminderEnabled,
       qiyamReminderEnabled: qiyamReminderEnabled ?? this.qiyamReminderEnabled,
       duaReminderEnabled: duaReminderEnabled ?? this.duaReminderEnabled,
+      duaTimes: _nextDuaTimes(
+        replacement: duaTimes,
+        leadMinutes: duaLeadMinutes,
+        anchor: duaAnchor,
+        beforeEnabled: duaBeforeEnabled,
+        customMinute: duaCustomMinuteOfDay,
+      ),
       duaWindows: duaWindows ?? this.duaWindows,
       duaFullScreenEnabled: duaFullScreenEnabled ?? this.duaFullScreenEnabled,
       duaCardSeconds: duaCardSeconds ?? this.duaCardSeconds,
+      duaDisplayMode: duaDisplayMode ?? this.duaDisplayMode,
+      duaVibrationEnabled: duaVibrationEnabled ?? this.duaVibrationEnabled,
+      duaAmeenEnabled: duaAmeenEnabled ?? this.duaAmeenEnabled,
+      prayerAlerts: prayerAlerts ?? this.prayerAlerts,
+      alertsMigrated: alertsMigrated ?? this.alertsMigrated,
       snoozeMinutes: snoozeMinutes ?? this.snoozeMinutes,
       hijriAdjustmentDays: hijriAdjustmentDays ?? this.hijriAdjustmentDays,
       quranFont: quranFont ?? this.quranFont,
@@ -307,14 +495,23 @@ class PrayerSettings {
       ),
       'notificationsEnabled': notificationsEnabled,
       'callScreenEnabled': callScreenEnabled,
+      'pauseBeforeDismissing': pauseBeforeDismissing,
       'athanEnabled': athanEnabled,
       'athanSound': athanSound.name,
       'duhaReminderEnabled': duhaReminderEnabled,
       'qiyamReminderEnabled': qiyamReminderEnabled,
       'duaReminderEnabled': duaReminderEnabled,
+      'duaTimes': duaTimes.map((time) => time.toJson()).toList(),
+      'duaLeadMinutes': duaLeadMinutes,
+      'duaAnchor': duaAnchor.name,
+      'duaBeforeEnabled': duaBeforeEnabled,
+      'duaCustomMinuteOfDay': duaCustomMinuteOfDay,
       'duaWindows': duaWindows.map((w) => w.name).toList(),
       'duaFullScreenEnabled': duaFullScreenEnabled,
       'duaCardSeconds': duaCardSeconds,
+      'duaDisplayMode': duaDisplayMode.name,
+      'duaVibrationEnabled': duaVibrationEnabled,
+      'duaAmeenEnabled': duaAmeenEnabled,
       'snoozeMinutes': snoozeMinutes,
       'hijriAdjustmentDays': hijriAdjustmentDays,
       'quranFont': quranFont.name,
@@ -372,11 +569,44 @@ class PrayerSettings {
       // Note: a legacy 'reminderStyle' key may exist in stored settings from
       // older builds; it is intentionally ignored.
       callScreenEnabled: json['callScreenEnabled'] as bool? ?? true,
+      pauseBeforeDismissing: json['pauseBeforeDismissing'] as bool? ?? false,
       athanEnabled: json['athanEnabled'] as bool? ?? true,
       athanSound: AthanSound.fromName(json['athanSound'] as String?),
       duhaReminderEnabled: json['duhaReminderEnabled'] as bool? ?? false,
       qiyamReminderEnabled: json['qiyamReminderEnabled'] as bool? ?? false,
       duaReminderEnabled: json['duaReminderEnabled'] as bool? ?? false,
+      duaTimes: () {
+        final raw = json['duaTimes'];
+        if (raw is List) {
+          return uniqueDuaTimes([
+            for (final entry in raw)
+              if (DuaTime.fromJson(entry) != null) DuaTime.fromJson(entry)!,
+          ]);
+        }
+        final anchor = json['duaAnchor'] is String
+            ? DuaAnchor.fromName(json['duaAnchor'] as String)
+            : DuaAnchor.fromLegacyWindow(() {
+                final parsed = <DuaWindow>[
+                  for (final n in (json['duaWindows'] as List?) ?? const [])
+                    if (DuaWindow.fromName(n as String?) != null)
+                      DuaWindow.fromName(n)!,
+                ];
+                return parsed.isEmpty ? DuaWindow.beforeMaghrib : parsed.first;
+              }());
+        final custom = (json['duaCustomMinuteOfDay'] as num?)?.toInt();
+        final before = json['duaBeforeEnabled'] as bool? ?? true;
+        return [
+          if (before)
+            DuaTime.before(
+              minutes: snapDuaLeadMinutes(
+                (json['duaLeadMinutes'] as num?)?.toInt() ?? 40,
+              ),
+              anchor: anchor,
+            ),
+          if (custom != null && custom >= 0 && custom <= 1439)
+            DuaTime.clock(custom),
+        ];
+      }(),
       duaWindows: () {
         final parsed = <DuaWindow>[
           for (final n in (json['duaWindows'] as List?) ?? const [])
@@ -386,8 +616,23 @@ class PrayerSettings {
         return parsed.isEmpty ? const [DuaWindow.beforeMaghrib] : parsed;
       }(),
       duaFullScreenEnabled: json['duaFullScreenEnabled'] as bool? ?? false,
-      duaCardSeconds:
-          (json['duaCardSeconds'] as num?)?.toInt() == 60 ? 60 : 30,
+      duaCardSeconds: (json['duaCardSeconds'] as num?)?.toInt() == 60 ? 60 : 30,
+      duaDisplayMode: DuaDisplayMode.fromName(
+        json['duaDisplayMode'] as String?,
+      ),
+      duaVibrationEnabled: json['duaVibrationEnabled'] as bool? ?? true,
+      duaAmeenEnabled: json['duaAmeenEnabled'] as bool? ?? true,
+      prayerAlerts: () {
+        final raw = json['prayerAlerts'];
+        if (raw is! Map) return const <String, PrayerAlertMode>{};
+        final out = <String, PrayerAlertMode>{};
+        for (final entry in raw.entries) {
+          final mode = PrayerAlertMode.fromName(entry.value as String?);
+          if (mode != null) out[entry.key.toString()] = mode;
+        }
+        return out;
+      }(),
+      alertsMigrated: json['alertsMigrated'] as bool? ?? false,
       snoozeMinutes: (json['snoozeMinutes'] as num?)?.toInt() ?? 10,
       hijriAdjustmentDays: ((json['hijriAdjustmentDays'] as num?)?.toInt() ?? 0)
           .clamp(-2, 2),

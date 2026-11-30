@@ -21,7 +21,9 @@ class IncomingCallBootReceiver : BroadcastReceiver() {
                 IncomingCallScheduling.schedule(
                     context,
                     alarm.id,
+                    alarm.kind,
                     alarm.prayer,
+                    alarm.personId,
                     alarm.triggerAtMillis,
                 )
             } else {

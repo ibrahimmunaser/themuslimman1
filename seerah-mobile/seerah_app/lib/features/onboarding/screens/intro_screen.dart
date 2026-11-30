@@ -5,6 +5,7 @@ import 'package:flutter_animate/flutter_animate.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 
+import '../../../core/providers/dua_feature_intro_provider.dart';
 import '../../../core/providers/onboarding_provider.dart';
 import '../../../core/providers/part_provider.dart';
 import '../../../core/providers/app_theme_provider.dart';
@@ -20,8 +21,15 @@ import '../../../l10n/app_strings.dart';
 /// [CourseLangNotifier.setLang], which is the single source of truth every
 /// `Text` in the app already watches (see localized_text.dart), so the
 /// rest of this funnel AND the app itself switch language right away, not
-/// just a label on this one screen. Then four feature pages (Salah/Adhan,
-/// Quran, Seerah, 15 languages) and a forced theme-pick page.
+/// just a label on this one screen. Then five feature pages (Salah/Adhan,
+/// Quran, Du'a reminders, Seerah, 15 languages) and a forced theme-pick
+/// page.
+///
+/// The Du'a-reminders page is the same feature spotlighted standalone at
+/// `/whats-new/dua` for devices that already have the app (see
+/// app_router.dart + dua_feature_intro_provider.dart) — a brand-new install
+/// going through this funnel sees it folded in right here instead, so
+/// [_finish] below marks that flag seen too once this funnel completes.
 ///
 /// Fresh installs get "Welcome" framing on the feature pages; a device
 /// updating into this build gets the same pages with "What's new" framing
@@ -41,7 +49,7 @@ class _IntroScreenState extends ConsumerState<IntroScreen> {
   final _controller = PageController();
   int _page = 0;
 
-  static const _pageCount = 6; // 1 language + 4 feature pages + 1 theme page
+  static const _pageCount = 7; // 1 language + 5 feature pages + 1 theme page
 
   @override
   void dispose() {
@@ -72,6 +80,12 @@ class _IntroScreenState extends ConsumerState<IntroScreen> {
 
   Future<void> _finish() async {
     await markOnboardingIntroSeen(ref);
+    // This funnel's own Du'a-reminders page (above) already covers the
+    // standalone /whats-new/dua spotlight's content, so clear that flag
+    // here too — otherwise a brand-new install would land on this screen's
+    // '/salah' target just to immediately get redirected right back out to
+    // /whats-new/dua for a feature it was just shown.
+    await markDuaFeatureIntroSeen(ref);
     if (!mounted) return;
     context.go('/salah');
   }
@@ -137,6 +151,18 @@ class _IntroScreenState extends ConsumerState<IntroScreen> {
                       description:
                           'Read the Quran in Arabic with translation and '
                           'audio recitation, right inside the app.',
+                    ),
+                    _FeaturePage(
+                      icon: Icons.favorite_rounded,
+                      iconColor: const Color(0xFFD97A8B),
+                      isNew: !isNewInstall,
+                      title: "Du'a for Your Loved Ones",
+                      description:
+                          'Add the people you love — parents, siblings, '
+                          'children, and more — and get a gentle reminder '
+                          "to make du'a for them. When it's time, "
+                          "suggested du'as appear in your language, or "
+                          "you can make du'a in your own words instead.",
                     ),
                     _FeaturePage(
                       icon: Icons.auto_stories_outlined,

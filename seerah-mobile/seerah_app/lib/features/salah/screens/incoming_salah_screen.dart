@@ -8,6 +8,7 @@ import 'package:flutter/services.dart';
 import 'package:provider/provider.dart';
 import 'package:vibration/vibration.dart';
 
+import '../models/prayer_alert_mode.dart';
 import '../models/salah_prayer.dart';
 import '../services/athan_player.dart';
 import '../state/app_controller.dart';
@@ -58,12 +59,29 @@ class IncomingSalahScreen extends StatefulWidget {
   /// there throws ProviderNotFoundException.
   final AppController? controller;
 
+  /// `duha` or `qiyam` when this screen is for a voluntary prayer. Answer
+  /// and Decline only close the screen. They do not record one of the
+  /// five prayers.
+  final String? voluntaryKey;
+
+  /// Settings preview: Answer and Decline only close the screen. They do
+  /// not record a prayer or schedule a snooze. The five-second wait still
+  /// runs, the same as a real call.
+  final bool preview;
+
+  /// When set, this screen uses this alert instead of the prayer's saved
+  /// symbol. Settings uses it to try one full-screen symbol on its own.
+  final PrayerAlertMode? forcedMode;
+
   const IncomingSalahScreen({
     super.key,
     required this.prayer,
     this.scheduledAt,
     this.alarmId,
     this.controller,
+    this.voluntaryKey,
+    this.preview = false,
+    this.forcedMode,
   });
 
   @override
@@ -74,9 +92,28 @@ class _IncomingSalahScreenState extends State<IncomingSalahScreen>
     with WidgetsBindingObserver {
   Timer? _hapticTimer;
 
+  /// How long Answer and Decline stay locked after the full call screen
+  /// opens, and the length of one vibration during that wait.
+  static const _unlockAfter = Duration(seconds: 5);
+  static const _pausePulse = Duration(milliseconds: 1000);
+
   /// Set once all alerting (vibration, haptics, ringing animation) has been
   /// stopped. Guards every async/timer callback so nothing continues after.
   bool _alertingStopped = false;
+
+  /// True once Answer and Decline may be used. Stays false for the first
+  /// five seconds of every full call screen.
+  bool _dismissReady = false;
+
+  /// How many of the five seconds have finished. Only meaningful while
+  /// [_pauseActive].
+  int _pauseDone = 0;
+  bool _pauseActive = true;
+
+  /// True after any hardware vibration was started, so stopping the screen
+  /// can cancel it — including a pause pulse that began before the ringing
+  /// pattern.
+  bool _usedHardwareVibrator = false;
 
   /// Set once the user has chosen Answer or Decline, so a second tap (or a
   /// tap racing the pop) can never trigger a duplicate action.
@@ -103,8 +140,16 @@ class _IncomingSalahScreenState extends State<IncomingSalahScreen>
       DeviceOrientation.portraitDown,
     ]);
 
-    _startRinging();
-    if (_controller?.settings.athanEnabled ?? false) {
+    final mode =
+        widget.forcedMode ??
+        _controller?.settings.alertFor(
+          widget.voluntaryKey ?? widget.prayer.name,
+        );
+    // A missing mode must not become a vibration. Full screen + silent
+    // stays quiet. Full screen with the adhan vibrates too.
+    final vibrate = mode?.vibrates ?? false;
+    unawaited(_runDismissPause(thenRing: vibrate, pulse: vibrate));
+    if (mode?.playsAthan ?? false) {
       unawaited(_athan.play(sound: _controller?.settings.athanSound));
     }
   }
@@ -130,6 +175,7 @@ class _IncomingSalahScreenState extends State<IncomingSalahScreen>
     if (!mounted || _alertingStopped) return;
     if (patternSupported) {
       _usingVibrator = true;
+      _usedHardwareVibrator = true;
       // Double buzz, pause, repeat — the cadence of a ringing phone.
       Vibration.vibrate(pattern: [0, 650, 350, 650, 1400], repeat: 0);
     } else {
@@ -143,6 +189,51 @@ class _IncomingSalahScreenState extends State<IncomingSalahScreen>
       const Duration(milliseconds: 2600),
       (_) => _buzz(),
     );
+  }
+
+  /// Holds Answer and Decline for five seconds, counted one second at a
+  /// time. A vibrate alert buzzes once each second; a silent one only
+  /// waits. Ringing starts when the buttons unlock, so the repeating
+  /// pattern doesn't cancel these pulses.
+  Future<void> _runDismissPause({
+    required bool thenRing,
+    required bool pulse,
+  }) async {
+    final steps = _unlockAfter.inSeconds;
+    for (var i = 1; i <= steps; i++) {
+      if (!mounted || _alertingStopped) return;
+      if (pulse) unawaited(_shortPulse());
+      await Future.delayed(Duration(milliseconds: _unlockAfter.inMilliseconds ~/ steps));
+      if (!mounted || _alertingStopped) return;
+      final last = i == steps;
+      setState(() {
+        _pauseDone = i;
+        if (last) {
+          _dismissReady = true;
+          _pauseActive = false;
+        }
+      });
+    }
+    if (!mounted || _alertingStopped || !thenRing) return;
+    _startRinging();
+  }
+
+  /// One long vibration during the five-second wait. Android uses the
+  /// vibrator; everywhere else falls back to a haptic pulse. A silent
+  /// alert never calls this.
+  Future<void> _shortPulse() async {
+    if (!kIsWeb && Platform.isAndroid) {
+      try {
+        if (await Vibration.hasVibrator()) {
+          if (!mounted || _alertingStopped) return;
+          _usedHardwareVibrator = true;
+          Vibration.vibrate(duration: _pausePulse.inMilliseconds);
+          return;
+        }
+      } catch (_) {}
+    }
+    if (!mounted || _alertingStopped) return;
+    HapticFeedback.heavyImpact();
   }
 
   /// Two short pulses, like a gentle ring vibration. Subtle on purpose.
@@ -165,8 +256,9 @@ class _IncomingSalahScreenState extends State<IncomingSalahScreen>
     _alertingStopped = true;
     _hapticTimer?.cancel();
     _hapticTimer = null;
-    if (_usingVibrator) {
+    if (_usingVibrator || _usedHardwareVibrator) {
       _usingVibrator = false;
+      _usedHardwareVibrator = false;
       Vibration.cancel();
     }
     unawaited(_athan.stop());
@@ -197,7 +289,7 @@ class _IncomingSalahScreenState extends State<IncomingSalahScreen>
   }
 
   Future<void> _answer() async {
-    if (_actionChosen) return;
+    if (_actionChosen || !_dismissReady) return;
     _actionChosen = true;
     _stopAlerting();
     // Restore chrome *before* popping so Settings never paints one frame
@@ -210,18 +302,21 @@ class _IncomingSalahScreenState extends State<IncomingSalahScreen>
   }
 
   /// Decline: dismisses the screen and schedules the configured snooze.
+  /// No-op until the dismiss pause (when enabled) has finished.
   Future<void> _decline() async {
-    if (_actionChosen) return;
+    if (_actionChosen || !_dismissReady) return;
     _actionChosen = true;
     _stopAlerting();
     restoreAppSystemUi();
     final controller = _controller;
     final messenger = ScaffoldMessenger.of(context);
     final minutes = controller?.settings.snoozeMinutes;
-    await controller?.snooze(widget.prayer);
+    if (widget.voluntaryKey == null && !widget.preview) {
+      await controller?.snooze(widget.prayer);
+    }
     if (!mounted) return;
     Navigator.of(context).pop(IncomingSalahResult.declined);
-    if (minutes != null) {
+    if (widget.voluntaryKey == null && !widget.preview && minutes != null) {
       messenger.showSnackBar(
         SnackBar(content: Text(AppStrings.snoozeConfirmation(minutes))),
       );
@@ -231,15 +326,35 @@ class _IncomingSalahScreenState extends State<IncomingSalahScreen>
   @override
   Widget build(BuildContext context) {
     final theme = AppTheme.forPrayer(widget.prayer);
-    return Scaffold(
-      backgroundColor: theme.gradientBottom,
-      body: PrayerCallScene(
-        prayerLabel: widget.prayer.displayName,
-        supportingLine: AppStrings.incomingSupportingLine(widget.prayer),
-        palette: theme,
-        ringing: !_alertingStopped,
-        onAnswer: _answer,
-        onDecline: _decline,
+    // While the pause is running, neither button nor the back gesture
+    // can leave the screen. Both unlock when the third vibration ends.
+    return PopScope(
+      canPop: _dismissReady,
+      child: Scaffold(
+        backgroundColor: theme.gradientBottom,
+        body: PrayerCallScene(
+          prayerLabel: widget.voluntaryKey == 'duha'
+              ? 'Duha'
+              : widget.voluntaryKey == 'qiyam'
+              ? 'Qiyam'
+              : widget.prayer.displayName,
+          supportingLine: AppStrings.incomingSupportingLine(widget.prayer),
+          palette: theme,
+          ringing: !_alertingStopped,
+          declineEnabled: _dismissReady,
+          showDismissPause: _pauseActive,
+          dawn:
+              widget.voluntaryKey == null &&
+              widget.prayer == SalahPrayer.fajr,
+          // Isha, and the night prayer that shares its sky.
+          night: widget.prayer == SalahPrayer.isha,
+          dusk: widget.prayer == SalahPrayer.maghrib,
+          afternoon: widget.prayer == SalahPrayer.asr,
+          noon: widget.prayer == SalahPrayer.dhuhr,
+          dismissPauseDone: _pauseDone,
+          onAnswer: _answer,
+          onDecline: _decline,
+        ),
       ),
     );
   }

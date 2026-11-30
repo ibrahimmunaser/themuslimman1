@@ -24,6 +24,9 @@ class _FakeScheduler implements NotificationScheduler {
     required SalahPrayer prayer,
     required tz.TZDateTime scheduledAt,
     required bool callStyle,
+    bool audible = true,
+    bool vibrate = false,
+    bool playsAthan = false,
   }) async {
     primaries.add(id);
     return const PrimaryReminderOutcome.notification();
@@ -35,6 +38,8 @@ class _FakeScheduler implements NotificationScheduler {
     required SalahPrayer prayer,
     required tz.TZDateTime scheduledAt,
     required bool callStyle,
+    bool audible = true,
+    bool vibrate = false,
   }) async {
     followUps.add(id);
   }
@@ -50,6 +55,9 @@ class _FakeScheduler implements NotificationScheduler {
     required int id,
     required VoluntaryPrayer prayer,
     required tz.TZDateTime scheduledAt,
+    bool callStyle = false,
+    bool audible = true,
+    bool vibrate = false,
   }) async {
     voluntary.add((id: id, prayer: prayer, at: scheduledAt));
   }
@@ -99,11 +107,11 @@ void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
   TimezoneService.ensureInitialized();
 
-  test('off by default: nothing voluntary is scheduled', () async {
+  test('every prayer gets a notification, even when the symbol is silent', () async {
     final (service, fake) = await _build(const SchedulingPolicy.android());
     final scheduled = await service.rescheduleAll(_nyc);
-    expect(fake.voluntary, isEmpty);
-    expect(scheduled.where((r) => r.kind == ReminderKind.voluntary), isEmpty);
+    expect(fake.voluntary, isNotEmpty);
+    expect(scheduled.where((r) => r.kind == ReminderKind.voluntary), isNotEmpty);
     expect(fake.primaries, isNotEmpty);
   });
 
@@ -150,12 +158,15 @@ void main() {
     }
   });
 
-  test('only Qiyam on: no Duha is scheduled', () async {
+  test('Duha and Qiyam are both notified', () async {
     final (service, fake) = await _build(const SchedulingPolicy.android());
     await service.rescheduleAll(_nyc.copyWith(qiyamReminderEnabled: true));
-    expect(fake.voluntary, isNotEmpty);
     expect(
-      fake.voluntary.every((v) => v.prayer == VoluntaryPrayer.qiyam),
+      fake.voluntary.any((v) => v.prayer == VoluntaryPrayer.duha),
+      isTrue,
+    );
+    expect(
+      fake.voluntary.any((v) => v.prayer == VoluntaryPrayer.qiyam),
       isTrue,
     );
   });

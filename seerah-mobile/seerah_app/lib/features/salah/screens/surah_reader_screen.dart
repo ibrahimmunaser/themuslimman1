@@ -75,8 +75,12 @@ class _SurahReaderScreenState extends State<SurahReaderScreen> {
   /// instead of glued to verse 1.
   String? _bismillah;
 
-  /// Verses counted as read during this visit (numberInSurah).
+  /// Up-and-down marks for this chapter (numberInSurah).
   final Set<int> _readThisSession = {};
+
+  /// Verses already sent for hasanat during this visit, so swipe mode
+  /// does not ask again and does not turn on an up-and-down mark.
+  final Set<int> _hasanatRequested = {};
 
   /// "$surah:$verse:$lang" keys already handed to [_prefetchUpcomingTafsir],
   /// so repeated rebuilds of the same verse (e.g. scroll-mode's
@@ -117,7 +121,12 @@ class _SurahReaderScreenState extends State<SurahReaderScreen> {
     _future = future;
     _loadedContent = null;
     future.then((content) {
-      if (mounted) setState(() => _loadedContent = content);
+      if (!mounted) return;
+      setState(() => _loadedContent = content);
+      if (_swipeMode && content.verses.isNotEmpty) {
+        final index = _currentPage.clamp(0, content.verses.length - 1);
+        unawaited(_onVerseSeen(content, content.verses[index]));
+      }
     });
   }
 
@@ -176,8 +185,17 @@ class _SurahReaderScreenState extends State<SurahReaderScreen> {
     _goalCelebrated = _readToday >= _dailyGoal;
     final bookmarks = await _progress.getBookmarks();
     final favorites = await _progress.getFavorites();
+    final selected = await _progress.selectedVerses(QuranSelectionSurface.scroll);
+    final selectedHere = <int>[
+      for (final key in selected)
+        if (key.startsWith('$_surahNumber:'))
+          int.tryParse(key.split(':').last) ?? -1,
+    ].where((verse) => verse > 0);
     if (!mounted) return;
     setState(() {
+      _readThisSession
+        ..clear()
+        ..addAll(selectedHere);
       _bookmarked
         ..clear()
         ..addAll(
@@ -223,8 +241,8 @@ class _SurahReaderScreenState extends State<SurahReaderScreen> {
     }
   }
 
-  /// Verse-by-verse (swipe) mode: each verse is counted automatically as
-  /// it comes into view, same as always.
+  /// Verse-by-verse mode: landing on a verse counts its hasanat.
+  /// The mark buttons on the other two pages are left alone.
   Future<void> _onVerseSeen(SurahContent content, QuranVerse verse) async {
     _prefetchUpcomingTafsir(content, verse);
     await _recordVerseRead(content, verse);
@@ -234,13 +252,27 @@ class _SurahReaderScreenState extends State<SurahReaderScreen> {
   /// goal, surah-finished). In scroll mode this only runs when the reader
   /// taps the verse number; in swipe mode it runs automatically for the
   /// verse currently shown (see [_onVerseSeen]).
-  Future<void> _recordVerseRead(SurahContent content, QuranVerse verse) async {
+  Future<void> _recordVerseRead(
+    SurahContent content,
+    QuranVerse verse, {
+    bool rememberScrollMark = false,
+  }) async {
     // Called un-awaited from audio-sequence callbacks that can resolve after
     // the reader was closed; setState on an unmounted State throws
     // "Null check operator used on a null value" (Sentry SEERAH-MOBILE-4).
     if (!mounted) return;
-    if (_readThisSession.contains(verse.numberInSurah)) return;
-    setState(() => _readThisSession.add(verse.numberInSurah));
+    if (rememberScrollMark &&
+        !_readThisSession.contains(verse.numberInSurah)) {
+      setState(() => _readThisSession.add(verse.numberInSurah));
+      unawaited(
+        _progress.selectVerse(
+          surface: QuranSelectionSurface.scroll,
+          surah: _surahNumber,
+          verse: verse.numberInSurah,
+        ),
+      );
+    }
+    if (!_hasanatRequested.add(verse.numberInSurah)) return;
 
     final position = QuranPosition(
       surah: _surahNumber,
@@ -423,6 +455,12 @@ class _SurahReaderScreenState extends State<SurahReaderScreen> {
                 tooltip: 'Quran Font',
                 onPressed: () => showQuranFontPicker(context),
               ),
+              if (!_swipeMode && _readThisSession.isNotEmpty)
+                IconButton(
+                  icon: const Icon(Icons.deselect),
+                  tooltip: qc(context, 'clearChapter'),
+                  onPressed: _confirmClearScroll,
+                ),
               IconButton(
                 icon: Icon(
                   _swipeMode ? Icons.view_agenda_outlined : Icons.swipe,
@@ -641,7 +679,12 @@ class _SurahReaderScreenState extends State<SurahReaderScreen> {
   }
 
   void _goToPage(int page) {
+    final content = _loadedContent;
+    setState(() => _currentPage = page);
     _pageController?.jumpToPage(page);
+    if (content != null && page >= 0 && page < content.verses.length) {
+      unawaited(_onVerseSeen(content, content.verses[page]));
+    }
   }
 
   /// Switches verse-by-verse mode to another surah. [page] is clamped to
@@ -654,8 +697,50 @@ class _SurahReaderScreenState extends State<SurahReaderScreen> {
       _pageController = null;
       _currentPage = page;
       _readThisSession.clear();
+      _hasanatRequested.clear();
     });
     _loadState();
+  }
+
+  /// Hides one up-and-down mark. The hasanat already earned stays.
+  Future<void> _deselectScrollVerse(QuranVerse verse) async {
+    setState(() => _readThisSession.remove(verse.numberInSurah));
+    final removed = await _progress.deselectVerse(
+      surface: QuranSelectionSurface.scroll,
+      surah: _surahNumber,
+      verse: verse.numberInSurah,
+    );
+    if (!mounted) return;
+    if (!removed) {
+      setState(() => _readThisSession.add(verse.numberInSurah));
+    }
+  }
+
+  Future<void> _confirmClearScroll() async {
+    final confirmed = await showDialog<bool>(
+      context: context,
+      builder: (dialogContext) => AlertDialog(
+        title: Text(qc(context, 'clearChapter')),
+        content: Text(qc(context, 'clearChapterBody')),
+        actions: [
+          TextButton(
+            onPressed: () => Navigator.pop(dialogContext, false),
+            child: Text(qc(context, 'cancel')),
+          ),
+          FilledButton(
+            onPressed: () => Navigator.pop(dialogContext, true),
+            child: Text(qc(context, 'clearChapter')),
+          ),
+        ],
+      ),
+    );
+    if (confirmed != true || !mounted) return;
+    await _progress.clearSelection(
+      surface: QuranSelectionSurface.scroll,
+      surah: _surahNumber,
+    );
+    if (!mounted) return;
+    setState(() => _readThisSession.clear());
   }
 
   /// Confetti celebration for finishing a surah, then on to the next one.
@@ -717,33 +802,43 @@ class _SurahReaderScreenState extends State<SurahReaderScreen> {
           crossAxisAlignment: CrossAxisAlignment.stretch,
           children: [
             Row(
+              crossAxisAlignment: CrossAxisAlignment.center,
               children: [
                 tapToCount
                     ? Tooltip(
                       message: qc(context, 'tapNumberToCount'),
                       child: InkWell(
                         borderRadius: BorderRadius.circular(16),
-                        onTap:
-                            counted
-                                ? null
-                                : () => _recordVerseRead(content, verse),
+                        onTap: () {
+                          if (counted) {
+                            _deselectScrollVerse(verse);
+                          } else {
+                            _recordVerseRead(
+                              content,
+                              verse,
+                              rememberScrollMark: true,
+                            );
+                          }
+                        },
                         child: numberBadge,
                       ),
                     )
                     : numberBadge,
-                const Spacer(),
-                Text(
-                  counted
-                      ? qc(context, 'hasanatNote', {'n': hasanat})
-                      : qc(context, 'tapNumberToCount'),
-                  textAlign: TextAlign.right,
-                  style: TextStyle(
-                    fontSize: 11,
-                    color:
-                        counted
-                            ? AppColors.gold
-                            : AppColors.textPrimary.withValues(alpha: 0.45),
-                    fontWeight: FontWeight.w600,
+                const SizedBox(width: 8),
+                Flexible(
+                  child: Text(
+                    counted
+                        ? qc(context, 'hasanatNote', {'n': hasanat})
+                        : qc(context, 'tapNumberToCount'),
+                    textAlign: TextAlign.start,
+                    style: TextStyle(
+                      fontSize: 11,
+                      color:
+                          counted
+                              ? AppColors.gold
+                              : AppColors.textPrimary.withValues(alpha: 0.45),
+                      fontWeight: FontWeight.w600,
+                    ),
                   ),
                 ),
               ],

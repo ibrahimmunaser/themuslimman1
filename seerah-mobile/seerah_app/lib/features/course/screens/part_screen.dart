@@ -17,10 +17,8 @@ import '../widgets/read_tab.dart';
 import '../../../core/utils/system_insets.dart';
 import '../widgets/flashcards_tab.dart';
 import '../widgets/quiz_tab.dart';
-import '../widgets/slides_tab.dart';
 import '../widgets/audio_tab.dart';
-import '../widgets/mindmap_tab.dart';
-import '../widgets/infographics_tab.dart';
+import '../widgets/visuals_tab.dart';
 import '../../../l10n/app_strings.dart';
 
 // ── Part overview screen ──────────────────────────────────────────────────────
@@ -122,14 +120,14 @@ class _PartScreenState extends ConsumerState<PartScreen> {
       case 'slides':
         _open(
           context,
-          title: tv(lang, 'slidesPartN', {'n': partNumber}),
-          child: SlidesTab(partNumber: partNumber, initialDeck: 1),
+          title: t(lang, 'visuals'),
+          child: VisualsTab(partNumber: partNumber, initialIndex: 0),
         );
       case 'infographics':
         _open(
           context,
-          title: tv(lang, 'infographicsPartN', {'n': partNumber}),
-          child: InfographicsTab(partNumber: partNumber),
+          title: t(lang, 'visuals'),
+          child: VisualsTab(partNumber: partNumber, initialIndex: 1),
         );
       case 'audio':
         _openAssetWhenReady(
@@ -147,14 +145,11 @@ class _PartScreenState extends ConsumerState<PartScreen> {
           ),
         );
       case 'mindmap':
-        if (lang == 'en') {
-          _openAssetWhenReady(
-            urlGetter: (a) => a.mindmapUrl,
-            title: tv(lang, 'mindmapPartN', {'n': partNumber}),
-            builder: (url) =>
-                MindmapTab(partNumber: partNumber, mindmapUrl: url),
-          );
-        }
+        _open(
+          context,
+          title: t(lang, 'visuals'),
+          child: VisualsTab(partNumber: partNumber, initialIndex: 2),
+        );
     }
   }
 
@@ -268,7 +263,6 @@ class _PartScreenState extends ConsumerState<PartScreen> {
     }
 
     final assetsAsync = ref.watch(partAssetsProvider(partNumber));
-    final infographicsAsync = ref.watch(infographicsProvider(partNumber));
     final isFreePart = partNumber == AppConstants.kFreePartNumber;
     final isFreeSample = isFreePart && !hasAccess;
 
@@ -279,329 +273,220 @@ class _PartScreenState extends ConsumerState<PartScreen> {
       return assetsAsync.whenOrNull(data: hasUrl) ?? isFreePart;
     }
 
-    bool infographicAvailable() {
-      return infographicsAsync.whenOrNull(data: (s) => s.hasAny) ?? isFreePart;
-    }
-
     final isRtl = currentLang == 'ar';
 
     return Directionality(
       textDirection: isRtl ? TextDirection.rtl : TextDirection.ltr,
       child: Scaffold(
         backgroundColor: AppColors.background,
-        body: CustomScrollView(
-          slivers: [
-            // ── Hero header ──────────────────────────────────────────────────
-            SliverAppBar(
-              expandedHeight: 190,
-              toolbarHeight: 68,
-              pinned: true,
-              backgroundColor: AppColors.background,
-              leading: IconButton(
-                icon: const BackIcon(size: 20),
-                tooltip: t(currentLang, 'back'),
-                onPressed: () => safePop(context),
+        body: Column(
+          children: [
+            Container(
+              decoration: BoxDecoration(
+                gradient: LinearGradient(
+                  begin: Alignment.topLeft,
+                  end: Alignment.bottomRight,
+                  colors: [
+                    AppColors.gold.withValues(alpha: 0.18),
+                    AppColors.background,
+                  ],
+                ),
               ),
-              actions: const [ProfileAvatarButton()],
-              flexibleSpace: FlexibleSpaceBar(
-                collapseMode: CollapseMode.pin,
-                background: Container(
-                  decoration: BoxDecoration(
-                    gradient: LinearGradient(
-                      begin: Alignment.topLeft,
-                      end: Alignment.bottomRight,
-                      colors: [
-                        AppColors.gold.withValues(alpha: 0.18),
-                        AppColors.background,
-                      ],
-                    ),
-                  ),
-                  padding: const EdgeInsets.fromLTRB(20, 0, 20, 20),
+              child: SafeArea(
+                bottom: false,
+                child: Padding(
+                  padding: const EdgeInsets.fromLTRB(8, 0, 8, 8),
                   child: Column(
-                    mainAxisAlignment: MainAxisAlignment.end,
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
-                      // Era + part badge row. Free sample omits "Part 15"
-                      // so guests don't treat the preview as a numbered lesson.
                       Row(
                         children: [
-                          if (!isFreeSample) ...[
-                            Flexible(
-                              child: _Pill(
-                                label: tv(currentLang, 'partN', {
-                                  'n': partNumber,
-                                }),
-                                color: AppColors.gold,
-                              ),
-                            ),
-                            const SizedBox(width: 8),
-                          ],
-                          Flexible(
-                            child: _Pill(
-                              label: _eraName(part.era, currentLang),
-                              color: AppColors.gold,
-                              faint: true,
-                            ),
+                          IconButton(
+                            icon: const BackIcon(size: 20),
+                            tooltip: t(currentLang, 'back'),
+                            onPressed: () => safePop(context),
                           ),
+                          const Spacer(),
+                          const ProfileAvatarButton(),
                         ],
                       ),
-                      const SizedBox(height: 10),
-                      Text(
-                        part.localizedTitle(currentLang),
-                        style: TextStyle(
-                          color: AppColors.textPrimary,
-                          fontSize: 22,
-                          fontWeight: FontWeight.w700,
-                          height: 1.2,
+                      Padding(
+                        padding: const EdgeInsets.fromLTRB(12, 0, 12, 0),
+                        child: Column(
+                          crossAxisAlignment: CrossAxisAlignment.start,
+                          children: [
+                            Row(
+                              children: [
+                                if (!isFreeSample) ...[
+                                  Flexible(
+                                    child: _Pill(
+                                      label: tv(currentLang, 'partN', {
+                                        'n': partNumber,
+                                      }),
+                                      color: AppColors.gold,
+                                    ),
+                                  ),
+                                  const SizedBox(width: 8),
+                                ],
+                                Flexible(
+                                  child: _Pill(
+                                    label: _eraName(part.era, currentLang),
+                                    color: AppColors.gold,
+                                    faint: true,
+                                  ),
+                                ),
+                              ],
+                            ),
+                            const SizedBox(height: 8),
+                            Text(
+                              part.localizedTitle(currentLang),
+                              style: TextStyle(
+                                color: AppColors.textPrimary,
+                                fontSize: 22,
+                                fontWeight: FontWeight.w700,
+                                height: 1.2,
+                              ),
+                              maxLines: 2,
+                              overflow: TextOverflow.ellipsis,
+                            ),
+                            const SizedBox(height: 4),
+                            Text(
+                              part.localizedSubtitle(currentLang),
+                              style: TextStyle(
+                                color: AppColors.textSecondary,
+                                fontSize: 13,
+                              ),
+                              maxLines: 1,
+                              overflow: TextOverflow.ellipsis,
+                            ),
+                          ],
                         ),
-                        maxLines: 2,
-                        overflow: TextOverflow.ellipsis,
-                      ),
-                      const SizedBox(height: 6),
-                      Text(
-                        part.localizedSubtitle(currentLang),
-                        style: TextStyle(
-                          color: AppColors.textSecondary,
-                          fontSize: 13,
-                        ),
-                        maxLines: 1,
-                        overflow: TextOverflow.ellipsis,
                       ),
                     ],
                   ),
                 ),
               ),
             ),
-
-            // ── Body ─────────────────────────────────────────────────────────
-            SliverPadding(
-              padding: const EdgeInsets.fromLTRB(16, 8, 16, 32),
-              sliver: SliverList(
-                delegate: SliverChildListDelegate([
-                  // Section label
-                  _SectionLabel(
-                    text: t(currentLang, 'studyMaterials'),
-                    color: eraColor,
-                  ),
-                  const SizedBox(height: 12),
-
-                  // ── Video — full-width hero ──────────────────────────────
-                  _AssetHero(
-                    icon: Icons.play_circle_fill_rounded,
-                    iconColor: const Color(0xFF5A90B0),
-                    title: t(currentLang, 'watch'),
-                    subtitle: t(currentLang, 'fullVideoLecture'),
-                    description: t(currentLang, 'watchCompleteLesson'),
-                    accentColor: const Color(0xFF5A90B0),
-                    available: assetAvailable((a) => a.videoUrl != null),
-                    onTap: () => _open(
-                      context,
-                      title: tv(currentLang, 'watchPartN', {'n': partNumber}),
-                      child: VideoTab(partNumber: partNumber),
+            Expanded(
+              child: LayoutBuilder(
+                builder: (context, constraints) {
+                  final textScale = MediaQuery.textScalerOf(context).scale(1);
+                  final scroll =
+                      constraints.maxHeight < 280 || textScale > 1.25;
+                  final tiles = <_MenuTileData>[
+                    _MenuTileData(
+                      icon: Icons.play_circle_fill_rounded,
+                      color: const Color(0xFF5A90B0),
+                      title: t(currentLang, 'watch'),
+                      available: assetAvailable((a) => a.videoUrl != null),
+                      onTap: () => _open(
+                        context,
+                        title: tv(currentLang, 'watchPartN', {'n': partNumber}),
+                        child: VideoTab(partNumber: partNumber),
+                      ),
                     ),
-                  ),
-                  const SizedBox(height: 12),
-
-                  // ── Audio + Read — 2 col ─────────────────────────────────
-                  Row(
-                    crossAxisAlignment: CrossAxisAlignment.start,
-                    children: [
-                      Expanded(
-                        child: _AssetCard(
-                          icon: Icons.headphones_rounded,
-                          iconColor: const Color(0xFF9A7AB8),
-                          title: t(currentLang, 'listen'),
-                          subtitle: t(currentLang, 'audioLesson'),
-                          notAvailableLabel: t(currentLang, 'notAvailable'),
-                          available: assetAvailable((a) => a.audioUrl != null),
-                          onTap: () {
-                            final assets = assetsAsync.valueOrNull;
-                            if (assets?.audioUrl != null) {
-                              _open(
-                                context,
-                                title: tv(currentLang, 'listenPartN', {
-                                  'n': partNumber,
-                                }),
-                                child: AudioTab(
-                                  audioUrl: assets!.audioUrl!,
-                                  partNumber: partNumber,
-                                  partTitle: part.localizedTitle(currentLang),
-                                ),
-                              );
-                            } else if (isFreePart) {
-                              _openAssetWhenReady(
-                                urlGetter: (a) => a.audioUrl,
-                                title: tv(currentLang, 'listenPartN', {
-                                  'n': partNumber,
-                                }),
-                                builder: (url) => AudioTab(
-                                  audioUrl: url,
-                                  partNumber: partNumber,
-                                  partTitle: part.localizedTitle(currentLang),
-                                ),
-                              );
-                            }
-                          },
-                        ),
-                      ),
-                      const SizedBox(width: 12),
-                      Expanded(
-                        child: _AssetCard(
-                          icon: Icons.menu_book_rounded,
-                          iconColor: const Color(0xFF4AA87E),
-                          title: t(currentLang, 'read'),
-                          subtitle: t(currentLang, 'studyNotes'),
-                          notAvailableLabel: t(currentLang, 'notAvailable'),
-                          available: true,
-                          onTap: () => _open(
-                            context,
-                            title: tv(currentLang, 'readPartN', {
-                              'n': partNumber,
-                            }),
-                            child: ReadTab(partNumber: partNumber),
-                          ),
-                        ),
-                      ),
-                    ],
-                  ),
-                  const SizedBox(height: 12),
-
-                  // ── Slides + Infographics — 2 col ──────────────────────────
-                  Row(
-                    crossAxisAlignment: CrossAxisAlignment.start,
-                    children: [
-                      Expanded(
-                        child: _AssetCard(
-                          icon: Icons.view_carousel_rounded,
-                          iconColor: const Color(0xFFD4A017),
-                          title: t(currentLang, 'slides'),
-                          subtitle: t(currentLang, 'visualPresentation'),
-                          notAvailableLabel: t(currentLang, 'notAvailable'),
-                          available: true,
-                          onTap: () => _open(
-                            context,
-                            title: tv(currentLang, 'slidesPartN', {
-                              'n': partNumber,
-                            }),
-                            child: SlidesTab(partNumber: partNumber),
-                          ),
-                        ),
-                      ),
-                      const SizedBox(width: 12),
-                      Expanded(
-                        child: _AssetCard(
-                          icon: Icons.auto_awesome_mosaic_outlined,
-                          iconColor: const Color(0xFFB08040),
-                          title: t(currentLang, 'infographics'),
-                          subtitle: t(currentLang, 'visualSummary'),
-                          notAvailableLabel: t(currentLang, 'notAvailable'),
-                          available: infographicAvailable(),
-                          onTap: () => _open(
-                            context,
-                            title: tv(currentLang, 'infographicsPartN', {
-                              'n': partNumber,
-                            }),
-                            child: InfographicsTab(partNumber: partNumber),
-                          ),
-                        ),
-                      ),
-                    ],
-                  ),
-                  if (currentLang == 'en') ...[
-                    const SizedBox(height: 12),
-                    _AssetCard(
-                      icon: Icons.account_tree_rounded,
-                      iconColor: const Color(0xFFC06060),
-                      title: t(currentLang, 'mindmap'),
-                      subtitle: t(currentLang, 'visualOverviewConcepts'),
-                      notAvailableLabel: t(currentLang, 'notAvailable'),
-                      available: assetAvailable((a) => a.mindmapUrl != null),
+                    _MenuTileData(
+                      icon: Icons.headphones_rounded,
+                      color: const Color(0xFF9A7AB8),
+                      title: t(currentLang, 'listen'),
+                      available: assetAvailable((a) => a.audioUrl != null),
                       onTap: () {
                         final assets = assetsAsync.valueOrNull;
-                        if (assets?.mindmapUrl != null) {
+                        if (assets?.audioUrl != null) {
                           _open(
                             context,
-                            title: tv(currentLang, 'mindmapPartN', {
+                            title: tv(currentLang, 'listenPartN', {
                               'n': partNumber,
                             }),
-                            child: MindmapTab(
+                            child: AudioTab(
+                              audioUrl: assets!.audioUrl!,
                               partNumber: partNumber,
-                              mindmapUrl: assets!.mindmapUrl!,
+                              partTitle: part.localizedTitle(currentLang),
                             ),
                           );
                         } else if (isFreePart) {
                           _openAssetWhenReady(
-                            urlGetter: (a) => a.mindmapUrl,
-                            title: tv(currentLang, 'mindmapPartN', {
+                            urlGetter: (a) => a.audioUrl,
+                            title: tv(currentLang, 'listenPartN', {
                               'n': partNumber,
                             }),
-                            builder: (url) => MindmapTab(
+                            builder: (url) => AudioTab(
+                              audioUrl: url,
                               partNumber: partNumber,
-                              mindmapUrl: url,
+                              partTitle: part.localizedTitle(currentLang),
                             ),
                           );
                         }
                       },
                     ),
-                  ],
-                  const SizedBox(height: 20),
-
-                  _SectionLabel(
-                    text: t(currentLang, 'practiceReview'),
-                    color: eraColor,
-                  ),
-                  const SizedBox(height: 12),
-
-                  // ── Flashcards — full width ──────────────────────────────
-                  _AssetHero(
-                    icon: Icons.style_rounded,
-                    iconColor: const Color(0xFF6AAE50),
-                    title: t(currentLang, 'flashcards'),
-                    subtitle: t(currentLang, 'spacedRepetitionCards'),
-                    description: t(currentLang, 'reviewFlipCards'),
-                    accentColor: const Color(0xFF6AAE50),
-                    available: true,
-                    onTap: () => _open(
-                      context,
-                      title: tv(currentLang, 'flashcardsPartN', {
-                        'n': partNumber,
-                      }),
-                      child: FlashcardsTab(partNumber: partNumber),
+                    _MenuTileData(
+                      icon: Icons.menu_book_rounded,
+                      color: const Color(0xFF4AA87E),
+                      title: t(currentLang, 'read'),
+                      available: true,
+                      onTap: () => _open(
+                        context,
+                        title: tv(currentLang, 'readPartN', {'n': partNumber}),
+                        child: ReadTab(partNumber: partNumber),
+                      ),
                     ),
-                  ),
-                  const SizedBox(height: 12),
-
-                  // ── Quiz — full width ────────────────────────────────────
-                  _AssetHero(
-                    icon: Icons.quiz_rounded,
-                    iconColor: const Color(0xFFE8C040),
-                    title: t(currentLang, 'quiz'),
-                    subtitle: t(currentLang, 'testYourKnowledge'),
-                    description: t(currentLang, 'mcqInstantFeedback'),
-                    accentColor: const Color(0xFFE8C040),
-                    available: true,
-                    onTap: () => _open(
-                      context,
-                      title: tv(currentLang, 'quizPartN', {'n': partNumber}),
-                      child: QuizTab(partNumber: partNumber),
+                    _MenuTileData(
+                      icon: Icons.photo_library_outlined,
+                      color: AppColors.gold,
+                      title: t(currentLang, 'visuals'),
+                      available: true,
+                      onTap: () => _open(
+                        context,
+                        title: t(currentLang, 'visuals'),
+                        child: VisualsTab(partNumber: partNumber),
+                      ),
                     ),
-                  ),
-
-                  // ── Continue CTA (Part 1 only, no access) ───────────────
-                  if (isFreePart && !hasAccess) ...[
-                    const SizedBox(height: 28),
-                    _ContinueCTA(
-                      isLoggedIn: authState.isLoggedIn,
-                      lang: currentLang,
+                    _MenuTileData(
+                      icon: Icons.style_rounded,
+                      color: const Color(0xFF6AAE50),
+                      title: t(currentLang, 'flashcards'),
+                      available: true,
+                      onTap: () => _open(
+                        context,
+                        title: tv(currentLang, 'flashcardsPartN', {
+                          'n': partNumber,
+                        }),
+                        child: FlashcardsTab(partNumber: partNumber),
+                      ),
                     ),
-                  ],
-
-                  // ── Up Next card ─────────────────────────────────────────
-                  if (partNumber < PARTS.length && hasAccess) ...[
-                    const SizedBox(height: 24),
-                    _UpNextCard(partNumber: partNumber, lang: currentLang),
-                  ],
-                ]),
+                    _MenuTileData(
+                      icon: Icons.quiz_rounded,
+                      color: const Color(0xFFE8C040),
+                      title: t(currentLang, 'quiz'),
+                      available: true,
+                      onTap: () => _open(
+                        context,
+                        title: tv(currentLang, 'quizPartN', {'n': partNumber}),
+                        child: QuizTab(partNumber: partNumber),
+                      ),
+                    ),
+                  ];
+                  Widget grid({required bool expand}) {
+                    return Column(
+                      children: [
+                        for (var row = 0; row < 3; row++)
+                          expand
+                              ? Expanded(child: _menuRow(tiles, row))
+                              : SizedBox(height: 108, child: _menuRow(tiles, row)),
+                      ],
+                    );
+                  }
+                  if (scroll) {
+                    return SingleChildScrollView(
+                      padding: const EdgeInsets.fromLTRB(16, 8, 16, 12),
+                      child: grid(expand: false),
+                    );
+                  }
+                  return Padding(
+                    padding: const EdgeInsets.fromLTRB(16, 8, 16, 8),
+                    child: grid(expand: true),
+                  );
+                },
               ),
             ),
           ],
@@ -685,6 +570,86 @@ class _AssetViewerScreen extends ConsumerWidget {
 }
 
 // ── UI components ─────────────────────────────────────────────────────────────
+
+class _MenuTileData {
+  final IconData icon;
+  final Color color;
+  final String title;
+  final bool available;
+  final VoidCallback onTap;
+
+  const _MenuTileData({
+    required this.icon,
+    required this.color,
+    required this.title,
+    required this.available,
+    required this.onTap,
+  });
+}
+
+Widget _menuRow(List<_MenuTileData> tiles, int row) {
+  return Padding(
+    padding: const EdgeInsets.only(bottom: 10),
+    child: Row(
+      children: [
+        Expanded(child: _MenuTile(data: tiles[row * 2])),
+        const SizedBox(width: 10),
+        Expanded(child: _MenuTile(data: tiles[row * 2 + 1])),
+      ],
+    ),
+  );
+}
+
+class _MenuTile extends StatelessWidget {
+  final _MenuTileData data;
+  const _MenuTile({required this.data});
+
+  @override
+  Widget build(BuildContext context) {
+    return AnimatedOpacity(
+      duration: const Duration(milliseconds: 200),
+      opacity: data.available ? 1 : 0.45,
+      child: Material(
+        color: AppColors.card,
+        borderRadius: BorderRadius.circular(16),
+        child: InkWell(
+          onTap: data.available ? data.onTap : null,
+          borderRadius: BorderRadius.circular(16),
+          child: Container(
+            decoration: BoxDecoration(
+              borderRadius: BorderRadius.circular(16),
+              border: Border.all(
+                color: AppColors.gold.withValues(alpha: 0.32),
+              ),
+            ),
+            child: Column(
+              mainAxisAlignment: MainAxisAlignment.center,
+              children: [
+                Icon(
+                  data.available ? data.icon : Icons.lock_outline_rounded,
+                  color: data.available ? data.color : AppColors.textMuted,
+                  size: 28,
+                ),
+                const SizedBox(height: 8),
+                Text(
+                  data.title,
+                  textAlign: TextAlign.center,
+                  maxLines: 1,
+                  overflow: TextOverflow.ellipsis,
+                  style: TextStyle(
+                    color: AppColors.textPrimary,
+                    fontSize: 15,
+                    fontWeight: FontWeight.w700,
+                  ),
+                ),
+              ],
+            ),
+          ),
+        ),
+      ),
+    );
+  }
+}
 
 // ── Pill ───────────────────────────────────────────────────────────────────────
 
@@ -1311,7 +1276,9 @@ class _PartNavBar extends StatelessWidget {
       // Android devices even while the 3-button nav bar still overlaps this
       // bar — bottomSystemInset() is the shared helper with the fallback for
       // exactly that case; every other bottom-inset spot in the app uses it.
-      padding: EdgeInsets.fromLTRB(16, 10, 16, bottomSystemInset(context) + 10),
+      // The shell tab bar already sits in the system inset, so this bar
+      // only needs a small gap above those tabs.
+      padding: const EdgeInsets.fromLTRB(16, 10, 16, 10),
       decoration: BoxDecoration(
         color: AppColors.surface,
         border: Border(top: BorderSide(color: AppColors.border)),
@@ -1324,7 +1291,7 @@ class _PartNavBar extends StatelessWidget {
                 onPressed: () => context.pushReplacement(paywall),
                 style: ElevatedButton.styleFrom(
                   backgroundColor: AppColors.gold,
-                  foregroundColor: Colors.black,
+                  foregroundColor: AppColors.onGold,
                   padding: const EdgeInsets.symmetric(vertical: 12),
                   shape: RoundedRectangleBorder(
                     borderRadius: BorderRadius.circular(12),
@@ -1337,14 +1304,14 @@ class _PartNavBar extends StatelessWidget {
                   children: [
                     Text(
                       t(lang, 'getTheFullCourse'),
-                      style: const TextStyle(
+                      style: TextStyle(
                         fontWeight: FontWeight.w700,
                         fontSize: 15,
-                        color: Colors.black,
+                        color: AppColors.onGold,
                       ),
                     ),
                     const SizedBox(width: 6),
-                    const ForwardChevronIcon(size: 14, color: Colors.black),
+                    ForwardChevronIcon(size: 14, color: AppColors.onGold),
                   ],
                 ),
               ),
@@ -1385,7 +1352,7 @@ class _PartNavBar extends StatelessWidget {
                 },
                 style: ElevatedButton.styleFrom(
                   backgroundColor: AppColors.gold,
-                  foregroundColor: Colors.black,
+                  foregroundColor: AppColors.onGold,
                   padding: const EdgeInsets.symmetric(vertical: 12),
                   shape: RoundedRectangleBorder(
                     borderRadius: BorderRadius.circular(12),
@@ -1398,14 +1365,14 @@ class _PartNavBar extends StatelessWidget {
                   children: [
                     Text(
                       tv(lang, 'partN', {'n': partNumber + 1}),
-                      style: const TextStyle(
+                      style: TextStyle(
                         fontWeight: FontWeight.w700,
                         fontSize: 15,
-                        color: Colors.black,
+                        color: AppColors.onGold,
                       ),
                     ),
                     const SizedBox(width: 6),
-                    const ForwardChevronIcon(size: 14, color: Colors.black),
+                    ForwardChevronIcon(size: 14, color: AppColors.onGold),
                   ],
                 ),
               ),

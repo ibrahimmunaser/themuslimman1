@@ -1,11 +1,11 @@
 "use client";
 
-import { useState, useEffect, useCallback, useRef } from "react";
+import { useState, useEffect, useCallback, useRef, useId } from "react";
 import Link from "next/link";
 import { useSearchParams, useRouter } from "next/navigation";
 import { clsx } from "clsx";
 import { ImageLightbox } from "@/components/ui/image-lightbox";
-import { Maximize2 } from "lucide-react";
+import { Maximize2, ChevronDown } from "lucide-react";
 import {
   Video,
   BookOpen,
@@ -27,8 +27,8 @@ import { FactsViewer } from "./facts-viewer";
 import { LazyMindmapViewer } from "./lazy-mindmap-viewer";
 import { SlidesViewer } from "./slides-viewer";
 import { QuizViewer, type QuizDraft } from "./quiz-viewer";
-import { FlashcardsViewer } from "./flashcards-viewer";
-import type { Part } from "@/lib/types";
+import { FlashcardsViewer, LEVELS } from "./flashcards-viewer";
+import type { Part, FlashcardLevel } from "@/lib/types";
 import { courseHasMindmaps, isRtlLang, type CourseLang } from "@/lib/course-lang";
 import { loc, locf } from "@/lib/loc";
 import { t } from "@/lib/ui-strings";
@@ -63,6 +63,13 @@ interface Mode {
   icon: React.FC<{ className?: string }>;
   subTabs: SubTab[];
   primary?: boolean;
+  /**
+   * For modes with a single sub-tab but multiple internal view variants
+   * (Slides → type, Infographic → style, Flashcards → level), this says
+   * which variant catalog the mode button's dropdown should list, instead
+   * of listing sub-tabs (which Read uses).
+   */
+  variantKind?: "slideType" | "infographicStyle" | "flashcardLevel";
 }
 
 /** Label and subtitle for each lesson tab. English, Arabic, and French stay on the mode objects. */
@@ -214,6 +221,7 @@ const MODES: Mode[] = [
     subtitle: "Presentation", subtitleAr: "عرض تقديمي", subtitleFr: "Présentation",
     hint: "Slide decks", icon: Layers, primary: true,
     subTabs: [{ id: "slides", label: "Slides", labelAr: "الشرائح", labelFr: "Diapositives", icon: Layers }],
+    variantKind: "slideType",
   },
   {
     id: "infographic", label: "Infographic", labelAr: "إنفوجرافيك", labelFr: "Infographie",
@@ -221,6 +229,7 @@ const MODES: Mode[] = [
     subtitle: "Visual Summary", subtitleAr: "ملخص مرئي", subtitleFr: "Résumé visuel",
     hint: "Visual summary", icon: ImageIcon,
     subTabs: [{ id: "infographic", label: "Infographic", labelAr: "إنفوجرافيك", labelFr: "Infographie", icon: ImageIcon }],
+    variantKind: "infographicStyle",
   },
   {
     id: "mindmap", label: "Mindmap", labelAr: "الخريطة الذهنية", labelFr: "Carte mentale",
@@ -235,6 +244,7 @@ const MODES: Mode[] = [
     subtitle: "Memory Review", subtitleAr: "مراجعة الحفظ", subtitleFr: "Révision mémoire",
     hint: "Memory cards", icon: Layers2,
     subTabs: [{ id: "flashcards", label: "Flashcards", labelAr: "البطاقات التعليمية", labelFr: "Cartes", icon: Layers2 }],
+    variantKind: "flashcardLevel",
   },
   {
     id: "quiz", label: "Quiz", labelAr: "الاختبار", labelFr: "Quiz",
@@ -286,6 +296,69 @@ function getModeSubTabs(mode: Mode, part: Part): SubTab[] {
   return mode.subTabs.filter((t) => subTabHasContent(t.id, part));
 }
 
+// ─── Variant catalogs (internal view options for single-subtab modes) ────────
+// These power the mode button's own dropdown for Slides / Infographic /
+// Flashcards, the same way subTabs power it for Read.
+
+const INFOGRAPHIC_STYLES = [
+  { id: "concise"   as const, label: "Concise",    labelAr: "مختصر", labelFr: "Concis" },
+  { id: "standard"  as const, label: "Standard",   labelAr: "قياسي", labelFr: "Standard" },
+  { id: "bentoGrid" as const, label: "Bento Grid", labelAr: "شبكي",  labelFr: "Grille Bento" },
+];
+
+function getAvailableInfographicStyles(part: Part) {
+  const inf = part.assets.infographics;
+  return INFOGRAPHIC_STYLES.filter((s) => inf?.[s.id]);
+}
+
+function getAvailableSlideTypes(part: Part) {
+  const slides = part.assets.slides;
+  return SLIDE_TYPES.filter((t) => (slides?.[t.key]?.length ?? 0) > 0);
+}
+
+/** Generic entry for a mode button's dropdown — either a sub-tab (Read) or a variant (Slides/Infographic/Flashcards). */
+interface ModeMenuItem { id: string; label: string; icon?: React.FC<{ className?: string }>; }
+
+function getModeMenuItems(mode: Mode, part: Part, lang: CourseLang): ModeMenuItem[] {
+  const subTabs = getModeSubTabs(mode, part);
+  if (subTabs.length > 1) {
+    return subTabs.map((tab) => ({ id: tab.id, label: subTabLabel(tab, lang), icon: tab.icon }));
+  }
+  switch (mode.variantKind) {
+    case "slideType": {
+      const avail = getAvailableSlideTypes(part);
+      return avail.length > 1 ? avail.map((t) => ({ id: t.key, label: loc(lang, t.label, t.labelAr, t.labelFr) })) : [];
+    }
+    case "infographicStyle": {
+      const avail = getAvailableInfographicStyles(part);
+      return avail.length > 1 ? avail.map((s) => ({ id: s.id, label: loc(lang, s.label, s.labelAr, s.labelFr) })) : [];
+    }
+    case "flashcardLevel": {
+      if (!part.assets.flashcards) return [];
+      return LEVELS.map((l) => ({ id: l.id, label: loc(lang, l.label, l.labelAr, l.labelFr) }));
+    }
+    default:
+      return [];
+  }
+}
+
+/** Which menu item (sub-tab id or variant id) should show as selected in a mode button's own dropdown. */
+function getActiveMenuItemId(
+  mode: Mode,
+  currentSubTab: SubTabId | undefined,
+  slideType: "presented" | "detailed" | "facts",
+  infographicStyle: "concise" | "standard" | "bentoGrid",
+  flashcardLevel: FlashcardLevel,
+): string | undefined {
+  if (mode.subTabs.length > 1) return currentSubTab;
+  switch (mode.variantKind) {
+    case "slideType": return slideType;
+    case "infographicStyle": return infographicStyle;
+    case "flashcardLevel": return flashcardLevel;
+    default: return undefined;
+  }
+}
+
 // ─── Content panels ───────────────────────────────────────────────────────────
 
 function EmptyContent({
@@ -333,18 +406,14 @@ function infographicWebp(url: string, suffix: "-medium" | "-large" | ""): string
     : url.replace(/\.png(\?|$)/i, `${suffix}.webp$1`);
 }
 
-export function InfographicPanel({ part, previewMode, lang = "en" }: { part: Part; previewMode?: boolean; lang?: CourseLang }) {
-  const [style, setStyle] = useState<"concise" | "standard" | "bentoGrid">("standard");
+export function InfographicPanel({ part, previewMode, lang = "en", style: controlledStyle }: { part: Part; previewMode?: boolean; lang?: CourseLang; style?: "concise" | "standard" | "bentoGrid" }) {
   const [lightboxOpen, setLightboxOpen] = useState(false);
   const [loaded, setLoaded] = useState(false);
   const [useFallback, setUseFallback] = useState(false);
   const [hasTrackedView, setHasTrackedView] = useState(false);
   const inf = part.assets.infographics;
-  const styles = [
-    { id: "concise"   as const, label: "Concise",    labelAr: "مختصر", labelFr: "Concis" },
-    { id: "standard"  as const, label: "Standard",   labelAr: "قياسي", labelFr: "Standard" },
-    { id: "bentoGrid" as const, label: "Bento Grid", labelAr: "شبكي",  labelFr: "Grille Bento" },
-  ].filter((s) => inf?.[s.id]);
+  const styles = getAvailableInfographicStyles(part);
+  const style = controlledStyle ?? "standard";
   // French (and Arabic) ship one infographic. "standard" is the English default,
   // so fall back to whichever style actually has a file.
   const activeStyle = styles.some((s) => s.id === style) ? style : (styles[0]?.id ?? "concise");
@@ -369,36 +438,19 @@ export function InfographicPanel({ part, previewMode, lang = "en" }: { part: Par
     return () => clearTimeout(timer);
   }, [loaded, hasTrackedView, previewMode, part.partNumber]);
 
-  // Reset loading state when style changes
-  const handleStyleChange = (id: "concise" | "standard" | "bentoGrid") => {
-    setStyle(id);
+  // Reset loading state whenever the parent switches styles (via the mode
+  // button's own dropdown) — skip the very first render since loaded/useFallback
+  // already start false.
+  const isFirstStyleSync = useRef(true);
+  useEffect(() => {
+    if (isFirstStyleSync.current) { isFirstStyleSync.current = false; return; }
     setLoaded(false);
     setUseFallback(false);
-  };
+  // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [activeStyle]);
 
   return (
     <div className="space-y-3">
-      {/* Style selector row — only when multiple styles available */}
-      {styles.length > 1 && (
-        <div className="flex gap-1.5 overflow-x-auto scrollbar-hide rounded-xl border border-border bg-surface-raised/30 p-1.5">
-          {styles.map((s) => (
-            <button
-              key={s.id}
-              onClick={() => handleStyleChange(s.id)}
-              className={clsx(
-                "px-3 rounded-lg text-xs font-medium transition-all duration-150 active:scale-95",
-                "flex-shrink-0 whitespace-nowrap min-h-[44px]",
-                activeStyle === s.id
-                  ? "bg-gold/12 text-gold ring-1 ring-gold/20"
-                  : "bg-surface-raised/50 text-text-muted/75 hover:text-text-secondary hover:bg-surface-raised"
-              )}
-            >
-              {loc(lang, s.label, s.labelAr, s.labelFr)}
-            </button>
-          ))}
-        </div>
-      )}
-
       {currentSrc ? (
         <>
           {/* Image container — warm elevation, embedded fullscreen */}
@@ -481,36 +533,18 @@ const SLIDE_TYPES = [
   { key: "facts"     as const, label: "Facts",     labelAr: "الحقائق",   labelFr: "Faits" },
 ];
 
-export function SlidesPanel({ part, previewMode, lang = "en", isRtl }: { part: Part; previewMode?: boolean; lang?: CourseLang; isRtl?: boolean }) {
+export function SlidesPanel({ part, previewMode, lang = "en", isRtl, type: controlledType }: { part: Part; previewMode?: boolean; lang?: CourseLang; isRtl?: boolean; type?: "presented" | "detailed" | "facts" }) {
   const slides = part.assets.slides;
-  const available = SLIDE_TYPES.filter((t) => (slides?.[t.key]?.length ?? 0) > 0);
-  const [type, setType] = useState<"presented" | "detailed" | "facts">(available[0]?.key ?? "presented");
+  const available = getAvailableSlideTypes(part);
+  const type = available.some((t) => t.key === controlledType) ? controlledType! : (available[0]?.key ?? "presented");
   // Track which slide types have been visited — keep them mounted to preserve loaded images
-  const [rendered, setRendered] = useState<Set<string>>(() => new Set([available[0]?.key ?? "presented"]));
-
-  const handleTypeChange = (key: "presented" | "detailed" | "facts") => {
-    setType(key);
-    setRendered((prev) => new Set([...prev, key]));
-  };
+  const [rendered, setRendered] = useState<Set<string>>(() => new Set([type]));
+  useEffect(() => {
+    setRendered((prev) => (prev.has(type) ? prev : new Set([...prev, type])));
+  }, [type]);
 
   return (
     <div>
-      {available.length > 1 && (
-        <div className="flex gap-1.5 overflow-x-auto scrollbar-hide rounded-xl border border-border bg-surface-raised/30 p-1.5 mb-4">
-          {available.map((t) => (
-            <button
-              key={t.key} onClick={() => handleTypeChange(t.key)}
-              className={clsx(
-                "px-3 rounded-lg text-xs font-medium transition-all duration-150 active:scale-95",
-                "flex-shrink-0 whitespace-nowrap min-h-[44px]",
-                type === t.key
-                  ? "bg-gold/12 text-gold ring-1 ring-gold/20"
-                  : "bg-surface-raised/50 text-text-muted/75 hover:text-text-secondary hover:bg-surface-raised"
-              )}
-            >{loc(lang, t.label, t.labelAr, t.labelFr)}</button>
-          ))}
-        </div>
-      )}
       {/* Render each visited slide type once and keep it mounted — switching back is instant */}
       {[...rendered].map((key) => {
         const typeInfo = SLIDE_TYPES.find((t) => t.key === key);
@@ -544,7 +578,7 @@ export function SlidesPanel({ part, previewMode, lang = "en", isRtl }: { part: P
 
 import { fetchPartAssets, type PartAssets as PartAssetUrls } from "@/lib/part-asset-cache";
 
-function SubTabContent({ id, part, previewMode, assetUrls, onSwitchMode, videoCompleted, initialVideoPercent, initialQuizBestScore, quizDraft, onQuizDraftChange, learnerProfileId, lang = "en", isRtl }: {
+function SubTabContent({ id, part, previewMode, assetUrls, onSwitchMode, videoCompleted, initialVideoPercent, initialQuizBestScore, quizDraft, onQuizDraftChange, learnerProfileId, lang = "en", isRtl, slideType, infographicStyle, flashcardLevel }: {
   id: SubTabId;
   part: Part;
   previewMode?: boolean;
@@ -558,6 +592,10 @@ function SubTabContent({ id, part, previewMode, assetUrls, onSwitchMode, videoCo
   learnerProfileId?: string;
   lang?: CourseLang;
   isRtl?: boolean;
+  /** Variants selected via the mode button's own dropdown (Slides/Infographic/Flashcards). */
+  slideType?: "presented" | "detailed" | "facts";
+  infographicStyle?: "concise" | "standard" | "bentoGrid";
+  flashcardLevel?: FlashcardLevel;
 }) {
   const wrap = (child: React.ReactNode) => (
     <div className="rounded-xl bg-surface/60 p-4 sm:p-6">{child}</div>
@@ -621,7 +659,7 @@ function SubTabContent({ id, part, previewMode, assetUrls, onSwitchMode, videoCo
     case "facts":
       return wrap(<div dir={isRtl ? "rtl" : undefined}>{part.assets.statementOfFactsText ? <FactsViewer content={part.assets.statementOfFactsText} partNumber={part.partNumber} previewMode={previewMode} isRtl={isRtl} lang={lang} /> : <EmptyContent label="Facts" labelAr="الحقائق" labelFr="Faits" lang={lang} />}</div>);
     case "flashcards":
-      return wrap(<div dir={isRtl ? "rtl" : undefined}>{part.assets.flashcards ? <FlashcardsViewer flashcards={part.assets.flashcards} partNumber={part.partNumber} previewMode={previewMode} isRtl={isRtl} lang={lang} /> : <EmptyContent label="Flashcards" labelAr="البطاقات التعليمية" labelFr="Cartes" lang={lang} />}</div>);
+      return wrap(<div dir={isRtl ? "rtl" : undefined}>{part.assets.flashcards ? <FlashcardsViewer flashcards={part.assets.flashcards} partNumber={part.partNumber} previewMode={previewMode} isRtl={isRtl} lang={lang} level={flashcardLevel} /> : <EmptyContent label="Flashcards" labelAr="البطاقات التعليمية" labelFr="Cartes" lang={lang} />}</div>);
     case "quiz":
       return wrap(<div dir={isRtl ? "rtl" : undefined}>{part.assets.quiz
         ? <QuizViewer
@@ -636,9 +674,9 @@ function SubTabContent({ id, part, previewMode, assetUrls, onSwitchMode, videoCo
             lang={lang}
           />
         : <EmptyContent label="Quiz" labelAr="الاختبار" labelFr="Quiz" lang={lang} />}</div>);
-    case "slides":      return <SlidesPanel part={part} previewMode={previewMode} lang={lang} isRtl={isRtl} />;
+    case "slides":      return <SlidesPanel part={part} previewMode={previewMode} lang={lang} isRtl={isRtl} type={slideType} />;
     case "mindmap":     return <LazyMindmapViewer partNumber={part.partNumber} title={locf(lang, "Part {n} — Mindmap", "الجزء {n} — الخريطة الذهنية", "Partie {n} — Carte mentale", { n: part.partNumber })} previewMode={previewMode} mindmapUrl={assetUrls.mindmapUrl} />;
-    case "infographic": return <InfographicPanel part={part} previewMode={previewMode} lang={lang} />;
+    case "infographic": return <InfographicPanel part={part} previewMode={previewMode} lang={lang} style={infographicStyle} />;
   }
 }
 
@@ -679,87 +717,176 @@ function TimelineButton({
 
 // ─── Mode button ──────────────────────────────────────────────────────────────
 
+/**
+ * A mode tab (Watch / Read / Slides / ...). When the mode has more than one
+ * entry to offer — sub-tabs for Read (Briefing / Study Guide / Facts), or an
+ * internal variant for Slides / Infographic / Flashcards (type / style /
+ * level) — clicking it doesn't switch immediately. It opens a small dropdown
+ * of those entries right under the button, and picking one switches to that
+ * mode (+ sub-tab or variant) together. Modes with a single entry switch
+ * immediately on click, as before.
+ */
 function ModeButton({
   mode,
   isActive,
   isAvailable,
   isLocked,
-  onClick,
+  menuItems,
+  activeItemId,
+  onSelect,
   lang = "en",
 }: {
   mode: Mode;
   isActive: boolean;
   isAvailable: boolean;
   isLocked: boolean;
-  onClick: () => void;
+  menuItems: ModeMenuItem[];
+  activeItemId?: string;
+  onSelect: (itemId?: string) => void;
   lang?: CourseLang;
 }) {
   const Icon = mode.icon;
   const isPrimary = !!mode.primary;
   const isDisabled = !isAvailable && !isLocked;
+  const hasSubMenu = isAvailable && menuItems.length > 1;
+
+  const [open, setOpen] = useState(false);
+  const rootRef = useRef<HTMLDivElement>(null);
+  const listId = useId();
+
+  useEffect(() => {
+    if (!open) return;
+    function onPointer(event: MouseEvent) {
+      if (!rootRef.current?.contains(event.target as Node)) setOpen(false);
+    }
+    function onKey(event: KeyboardEvent) {
+      if (event.key === "Escape") setOpen(false);
+    }
+    document.addEventListener("mousedown", onPointer);
+    document.addEventListener("keydown", onKey);
+    return () => {
+      document.removeEventListener("mousedown", onPointer);
+      document.removeEventListener("keydown", onKey);
+    };
+  }, [open]);
+
+  function handleClick() {
+    if (isDisabled) return;
+    if (hasSubMenu) {
+      setOpen((v) => !v);
+      return;
+    }
+    onSelect();
+  }
+
+  function selectItem(itemId: string) {
+    setOpen(false);
+    onSelect(itemId);
+  }
 
   return (
-    <button
-      onClick={onClick}
-      disabled={isDisabled}
-      aria-disabled={isDisabled ? "true" : undefined}
-      aria-pressed={isActive}
-      className={clsx(
-        "relative flex flex-col items-center justify-center flex-1 lg:flex-none lg:max-w-[150px] 2xl:max-w-[160px] rounded-xl border",
-        "transition-all duration-200 active:scale-[0.96]",
-        "min-h-[52px] sm:min-h-[56px]",
-        isPrimary
-          ? "px-1.5 sm:px-4 py-2.5 sm:py-3 gap-0.5"
-          : "px-1 sm:px-3 py-2 sm:py-2.5 gap-0.5",
-        // Active — softer gold so media stays dominant
-        isActive
-          ? "border-gold/30 bg-gold/8 text-gold shadow-sm shadow-gold/10"
-          : isDisabled
-          ? "border-gold/10 bg-surface/20 text-text-muted/25 cursor-not-allowed pointer-events-none"
-          : isAvailable
-          ? isPrimary
-            // Primary inactive — clearer, more prominent
-            ? "border-gold/25 bg-surface-raised/70 text-text-secondary hover:border-gold/40 hover:bg-surface-high hover:text-text cursor-pointer"
-            // Secondary inactive — brighter than before, still quieter than primary
-            : "border-gold/20 bg-surface-raised/50 text-text-secondary/75 hover:border-gold/35 hover:bg-surface-raised hover:text-text-secondary cursor-pointer"
-          : "border-gold/15 bg-surface/40 text-text-muted/60 hover:border-gold/25 hover:bg-surface-raised/50 cursor-pointer"
+    <div ref={rootRef} className="relative flex-1 lg:flex-none lg:w-[150px] 2xl:w-[160px]">
+      <button
+        onClick={handleClick}
+        disabled={isDisabled}
+        aria-disabled={isDisabled ? "true" : undefined}
+        aria-pressed={isActive}
+        aria-haspopup={hasSubMenu ? "listbox" : undefined}
+        aria-expanded={hasSubMenu ? open : undefined}
+        aria-controls={hasSubMenu ? listId : undefined}
+        className={clsx(
+          "relative flex flex-col items-center justify-center w-full rounded-xl border",
+          "transition-all duration-200 active:scale-[0.96]",
+          "min-h-[52px] sm:min-h-[56px]",
+          isPrimary
+            ? "px-1.5 sm:px-4 py-2.5 sm:py-3 gap-0.5"
+            : "px-1 sm:px-3 py-2 sm:py-2.5 gap-0.5",
+          // Active — softer gold so media stays dominant
+          isActive
+            ? "border-gold bg-gold/8 text-gold shadow-sm shadow-gold/10"
+            : isDisabled
+            ? "border-gold/25 bg-surface/20 text-text-muted/25 cursor-not-allowed pointer-events-none"
+            : isAvailable
+            ? isPrimary
+              // Primary inactive — clearer, more prominent
+              ? "border-gold/60 bg-surface-raised/70 text-text-secondary hover:border-gold hover:bg-surface-high hover:text-text cursor-pointer"
+              // Secondary inactive — brighter than before, still quieter than primary
+              : "border-gold/50 bg-surface-raised/50 text-text-secondary/75 hover:border-gold/80 hover:bg-surface-raised hover:text-text-secondary cursor-pointer"
+            : "border-gold/35 bg-surface/40 text-text-muted/60 hover:border-gold/60 hover:bg-surface-raised/50 cursor-pointer"
+        )}
+      >
+        {/* Icon */}
+        <Icon className={clsx(
+          "flex-shrink-0 transition-all duration-200",
+          isPrimary ? "w-4 h-4" : "w-3.5 h-3.5",
+          isActive ? "opacity-100" : isDisabled ? "opacity-20" : isPrimary ? "opacity-65" : "opacity-75"
+        )} />
+
+        {/* Label — use shortLabel on narrow screens when available */}
+        <span className={clsx(
+          "flex items-center gap-0.5 truncate leading-none font-semibold",
+          isPrimary ? "text-[11px] sm:text-[13px]" : "text-[10px] sm:text-xs",
+          isActive ? "opacity-100" : isDisabled ? "opacity-25" : "opacity-90"
+        )}>
+          {mode.shortLabel ? (
+            <>
+              <span className="min-[360px]:hidden">{modeShortLabel(mode, lang)}</span>
+              <span className="hidden min-[360px]:inline">{modeLabel(mode, lang)}</span>
+            </>
+          ) : modeLabel(mode, lang)}
+          {hasSubMenu && (
+            <ChevronDown className={clsx("w-3 h-3 flex-shrink-0 transition-transform", open && "rotate-180")} aria-hidden />
+          )}
+        </span>
+
+        {/* Subtitle — primary on mobile, all on desktop */}
+        <span className={clsx(
+          "leading-none truncate",
+          isPrimary ? "text-[10px] sm:text-[11px]" : "hidden sm:block text-[10px]",
+          isActive ? "text-gold/70" : isDisabled ? "opacity-20" : isPrimary ? "text-text-muted/70" : "text-text-muted/75",
+        )}>
+          {modeSubtitle(mode, lang)}
+        </span>
+
+        {/* Active underline accent */}
+        {isActive && (
+          <span className="absolute bottom-0 left-1/2 -translate-x-1/2 w-8 h-[2px] bg-gold/60 rounded-full" />
+        )}
+      </button>
+
+      {/* Sub-tab dropdown — only for modes with more than one content item (e.g. Read) */}
+      {hasSubMenu && open && (
+        <ul
+          id={listId}
+          role="listbox"
+          className="absolute z-[100] top-full mt-1 start-0 min-w-[10rem] rounded-lg border border-gold/40 bg-surface-high py-1 shadow-2xl shadow-black/70"
+        >
+          {menuItems.map((item) => {
+            const ItemIcon = item.icon;
+            const isItemActive = isActive && item.id === activeItemId;
+            return (
+              <li key={item.id} role="presentation">
+                <button
+                  type="button"
+                  role="option"
+                  aria-selected={isItemActive}
+                  onClick={() => selectItem(item.id)}
+                  className={clsx(
+                    "flex w-full items-center gap-2 px-3 py-2 text-start text-xs font-medium transition-colors",
+                    isItemActive
+                      ? "bg-gold/15 text-gold"
+                      : "text-text-secondary hover:bg-gold/10 hover:text-gold-light",
+                  )}
+                >
+                  {ItemIcon && <ItemIcon className="w-3 h-3 flex-shrink-0" />}
+                  <span className="truncate">{item.label}</span>
+                </button>
+              </li>
+            );
+          })}
+        </ul>
       )}
-    >
-      {/* Icon */}
-      <Icon className={clsx(
-        "flex-shrink-0 transition-all duration-200",
-        isPrimary ? "w-4 h-4" : "w-3.5 h-3.5",
-        isActive ? "opacity-100" : isDisabled ? "opacity-20" : isPrimary ? "opacity-65" : "opacity-75"
-      )} />
-
-      {/* Label — use shortLabel on narrow screens when available */}
-      <span className={clsx(
-        "truncate leading-none font-semibold",
-        isPrimary ? "text-[11px] sm:text-[13px]" : "text-[10px] sm:text-xs",
-        isActive ? "opacity-100" : isDisabled ? "opacity-25" : "opacity-90"
-      )}>
-        {mode.shortLabel ? (
-          <>
-            <span className="min-[360px]:hidden">{modeShortLabel(mode, lang)}</span>
-            <span className="hidden min-[360px]:inline">{modeLabel(mode, lang)}</span>
-          </>
-        ) : modeLabel(mode, lang)}
-      </span>
-
-      {/* Subtitle — primary on mobile, all on desktop */}
-      <span className={clsx(
-        "leading-none truncate",
-        isPrimary ? "text-[10px] sm:text-[11px]" : "hidden sm:block text-[10px]",
-        isActive ? "text-gold/70" : isDisabled ? "opacity-20" : isPrimary ? "text-text-muted/70" : "text-text-muted/75",
-      )}>
-        {modeSubtitle(mode, lang)}
-      </span>
-
-      {/* Active underline accent */}
-      {isActive && (
-        <span className="absolute bottom-0 left-1/2 -translate-x-1/2 w-8 h-[2px] bg-gold/60 rounded-full" />
-      )}
-    </button>
+    </div>
   );
 }
 
@@ -866,18 +993,47 @@ export function PartTabs({ part, userPlan: _userPlan, previewMode = false, initi
   // when the user switches away from the Quiz tab. Never stores the "done" state.
   const [quizDraft, setQuizDraft] = useState<QuizDraft | null>(null);
 
-  const handleModeChange = useCallback((modeId: ModeId) => {
+  // Internal view variants for single-subtab modes, selected via that mode
+  // button's own dropdown (same UX as Read's sub-tabs). Initialised from
+  // whichever option actually has content for this part.
+  const [slideType, setSlideType] = useState<"presented" | "detailed" | "facts">(
+    () => getAvailableSlideTypes(part)[0]?.key ?? "presented",
+  );
+  const [infographicStyle, setInfographicStyle] = useState<"concise" | "standard" | "bentoGrid">(
+    () => getAvailableInfographicStyles(part)[0]?.id ?? "standard",
+  );
+  const [flashcardLevel, setFlashcardLevel] = useState<FlashcardLevel>("easy");
+
+  /**
+   * Single handler behind every ModeButton: switches to `modeId`, and when
+   * `itemId` is given, resolves whether it's a sub-tab (Read) or an internal
+   * variant (Slides/Infographic/Flashcards) and applies it accordingly. With
+   * no `itemId` (a single-entry mode, or programmatic switches like
+   * "switch to quiz" links) it falls back to that mode's default sub-tab.
+   */
+  const selectMode = useCallback((modeId: ModeId, itemId?: string) => {
+    const mode = modes.find((m) => m.id === modeId)!;
+    const modeSubTabs = getModeSubTabs(mode, part);
+    const isSubTabItem = itemId !== undefined && modeSubTabs.some((t) => t.id === itemId);
+    const subTabId = (modeSubTabs.length > 1 && isSubTabItem ? itemId : modeSubTabs[0]?.id ?? mode.subTabs[0].id) as SubTabId;
+
     setActiveMode(modeId);
-    const newSubTabs = getModeSubTabs(modes.find((m) => m.id === modeId)!, part);
-    const newSubTabId = newSubTabs[0]?.id ?? modes.find((m) => m.id === modeId)!.subTabs[0].id;
-    setActiveSubTab(newSubTabId as SubTabId);
-    if (modeId === "watch") setVideoMounted(true);
+    setActiveSubTab(subTabId);
+    if (modeId === "watch" || subTabId === "video") setVideoMounted(true);
+
+    if (itemId !== undefined && !isSubTabItem) {
+      if (mode.variantKind === "slideType") setSlideType(itemId as "presented" | "detailed" | "facts");
+      if (mode.variantKind === "infographicStyle") setInfographicStyle(itemId as "concise" | "standard" | "bentoGrid");
+      if (mode.variantKind === "flashcardLevel") setFlashcardLevel(itemId as FlashcardLevel);
+    }
+
     if (!previewMode) {
-      trackEvent(
-        "lesson_tab_viewed",
-        { part_number: part.partNumber, tab: modeId },
-        { allowDuplicates: true },
-      );
+      trackEvent("lesson_tab_viewed", { part_number: part.partNumber, tab: modeId }, { allowDuplicates: true });
+      if (isSubTabItem) {
+        trackEvent("lesson_subtab_viewed", { part_number: part.partNumber, mode: modeId, sub_tab: itemId }, { allowDuplicates: true });
+      } else if (itemId !== undefined) {
+        trackEvent("lesson_variant_selected", { part_number: part.partNumber, mode: modeId, variant: itemId }, { allowDuplicates: true });
+      }
     }
     // Persist in URL without full navigation
     const params = new URLSearchParams(searchParams.toString());
@@ -893,24 +1049,12 @@ export function PartTabs({ part, userPlan: _userPlan, previewMode = false, initi
     const hasWatchMode = availableModes.some((m) => m.id === "watch");
     if (!hasWatchMode) return;
     function onPlayRequest() {
-      handleModeChange("watch");
+      selectMode("watch");
     }
     window.addEventListener("seerah-play-preview", onPlayRequest);
     return () => window.removeEventListener("seerah-play-preview", onPlayRequest);
   // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [previewMode]);
-
-  const handleSubTabChange = (tabId: SubTabId) => {
-    setActiveSubTab(tabId);
-    if (tabId === "video") setVideoMounted(true);
-    if (!previewMode) {
-      trackEvent(
-        "lesson_subtab_viewed",
-        { part_number: part.partNumber, mode: activeMode, sub_tab: tabId },
-        { allowDuplicates: true },
-      );
-    }
-  };
 
   // Fire a single lesson_viewed once per mount — captures the part number,
   // era, and which tab the lesson opened on (deep link vs default "Watch").
@@ -947,6 +1091,8 @@ export function PartTabs({ part, userPlan: _userPlan, previewMode = false, initi
                 <div className="flex gap-1.5">
                   {modes.filter((m) => m.primary).map((mode) => {
                     const available = getModeSubTabs(mode, part).length > 0;
+                    const menuItems = getModeMenuItems(mode, part, initialLang);
+                    const activeItemId = activeMode === mode.id ? getActiveMenuItemId(mode, currentSubTab, slideType, infographicStyle, flashcardLevel) : undefined;
                     return (
                       <ModeButton
                         key={mode.id}
@@ -954,7 +1100,12 @@ export function PartTabs({ part, userPlan: _userPlan, previewMode = false, initi
                         isActive={activeMode === mode.id}
                         isAvailable={available}
                         isLocked={false}
-                        onClick={() => available ? handleModeChange(mode.id) : undefined}
+                        menuItems={menuItems}
+                        activeItemId={activeItemId}
+                        onSelect={(itemId) => {
+                          if (!available) return;
+                          selectMode(mode.id, itemId);
+                        }}
                         lang={initialLang}
                       />
                     );
@@ -967,6 +1118,8 @@ export function PartTabs({ part, userPlan: _userPlan, previewMode = false, initi
                 <div className="flex gap-1">
                   {modes.filter((m) => !m.primary).map((mode) => {
                     const available = getModeSubTabs(mode, part).length > 0;
+                    const menuItems = getModeMenuItems(mode, part, initialLang);
+                    const activeItemId = activeMode === mode.id ? getActiveMenuItemId(mode, currentSubTab, slideType, infographicStyle, flashcardLevel) : undefined;
                     return (
                       <ModeButton
                         key={mode.id}
@@ -974,7 +1127,12 @@ export function PartTabs({ part, userPlan: _userPlan, previewMode = false, initi
                         isActive={activeMode === mode.id}
                         isAvailable={available}
                         isLocked={false}
-                        onClick={() => available ? handleModeChange(mode.id) : undefined}
+                        menuItems={menuItems}
+                        activeItemId={activeItemId}
+                        onSelect={(itemId) => {
+                          if (!available) return;
+                          selectMode(mode.id, itemId);
+                        }}
                         lang={initialLang}
                       />
                     );
@@ -986,6 +1144,8 @@ export function PartTabs({ part, userPlan: _userPlan, previewMode = false, initi
             <div className="hidden sm:flex gap-2 lg:justify-center lg:flex-wrap">
               {modes.map((mode) => {
                 const available = getModeSubTabs(mode, part).length > 0;
+                const menuItems = getModeMenuItems(mode, part, initialLang);
+                const activeItemId = activeMode === mode.id ? getActiveMenuItemId(mode, currentSubTab, slideType, infographicStyle, flashcardLevel) : undefined;
                 return (
                   <ModeButton
                     key={mode.id}
@@ -993,7 +1153,12 @@ export function PartTabs({ part, userPlan: _userPlan, previewMode = false, initi
                     isActive={activeMode === mode.id}
                     isAvailable={available}
                     isLocked={false}
-                    onClick={() => available ? handleModeChange(mode.id) : undefined}
+                    menuItems={menuItems}
+                    activeItemId={activeItemId}
+                    onSelect={(itemId) => {
+                      if (!available) return;
+                      selectMode(mode.id, itemId);
+                    }}
                     lang={initialLang}
                   />
                 );
@@ -1001,33 +1166,6 @@ export function PartTabs({ part, userPlan: _userPlan, previewMode = false, initi
               <TimelineButton partNumber={part.partNumber} era={part.era} previewMode={previewMode} />
             </div>
           </div>
-
-          {/* Sub-tab bar (only when mode has multiple content items) */}
-          {subTabs.length > 1 && (
-            <div className="flex gap-1.5 overflow-x-auto scrollbar-hide rounded-xl border border-gold/20 bg-surface-raised/30 p-1.5">
-              {subTabs.map((tab) => {
-                const Icon = tab.icon;
-                const isActive = currentSubTab === tab.id;
-                return (
-                  <button
-                    key={tab.id}
-                    onClick={() => handleSubTabChange(tab.id)}
-                    className={clsx(
-                      "flex items-center gap-1.5 px-3 rounded-lg text-xs font-medium",
-                      "transition-all duration-150 active:scale-95 flex-shrink-0 whitespace-nowrap",
-                      "min-h-[44px]",
-                      isActive
-                        ? "bg-gold/12 text-gold ring-1 ring-gold/20"
-                        : "bg-surface-raised/50 text-text-muted/75 hover:text-text-secondary hover:bg-surface-raised"
-                    )}
-                  >
-                    <Icon className={clsx("w-3 h-3 transition-opacity", isActive ? "opacity-100" : "opacity-55")} />
-                    {subTabLabel(tab, initialLang)}
-                  </button>
-                );
-              })}
-            </div>
-          )}
 
           {/* Content rendering:
               - Video panel: kept mounted once visited so the player state (seek position,
@@ -1045,7 +1183,7 @@ export function PartTabs({ part, userPlan: _userPlan, previewMode = false, initi
                   part={part}
                   previewMode={previewMode}
                   assetUrls={assetUrls}
-                  onSwitchMode={handleModeChange}
+                  onSwitchMode={(modeId) => selectMode(modeId)}
                   initialVideoPercent={initialVideoPercent}
                   initialQuizBestScore={initialQuizBestScore}
                   quizDraft={quizDraft}
@@ -1064,7 +1202,7 @@ export function PartTabs({ part, userPlan: _userPlan, previewMode = false, initi
                   part={part}
                   previewMode={previewMode}
                   assetUrls={assetUrls}
-                  onSwitchMode={handleModeChange}
+                  onSwitchMode={(modeId) => selectMode(modeId)}
                   initialVideoPercent={initialVideoPercent}
                   initialQuizBestScore={initialQuizBestScore}
                   quizDraft={quizDraft}
@@ -1072,6 +1210,9 @@ export function PartTabs({ part, userPlan: _userPlan, previewMode = false, initi
                   learnerProfileId={learnerProfileId}
                   lang={initialLang}
                   isRtl={isRtlLang(initialLang)}
+                  slideType={slideType}
+                  infographicStyle={infographicStyle}
+                  flashcardLevel={flashcardLevel}
                 />
               </div>
             )}

@@ -21,12 +21,15 @@ import 'package:provider/provider.dart';
 // the app's root library at all).
 // ignore: unused_import
 import 'guard_main.dart';
+import 'models/prayer_alert_mode.dart';
 import 'models/salah_prayer.dart';
 import 'navigation.dart';
 import 'repositories/prayer_settings_repository.dart';
 import 'screens/dua_card_screen.dart';
 import 'screens/home_screen.dart';
 import 'screens/incoming_salah_screen.dart';
+import 'services/athan_player.dart';
+import 'services/beep_player.dart';
 import 'services/geocoding_service.dart';
 import 'services/ios_alarmkit_service.dart';
 import 'services/ios_app_guard_service.dart';
@@ -65,8 +68,9 @@ class SalahBootstrap {
 
     // iOS 26+: primary prayer alerts go through AlarmKit when authorized;
     // Android and older iOS keep the existing local-notification path.
-    final IosAlarmKitService? alarmKitService =
-        (!kIsWeb && Platform.isIOS) ? IosAlarmKitService() : null;
+    final IosAlarmKitService? alarmKitService = (!kIsWeb && Platform.isIOS)
+        ? IosAlarmKitService()
+        : null;
     final NotificationScheduler notificationScheduler = alarmKitService != null
         ? IosHybridNotificationScheduler(
             notifications: notificationService,
@@ -74,8 +78,9 @@ class SalahBootstrap {
           )
         : notificationService;
 
-    final iosAppGuardService =
-        (!kIsWeb && Platform.isIOS) ? IosAppGuardService() : null;
+    final iosAppGuardService = (!kIsWeb && Platform.isIOS)
+        ? IosAppGuardService()
+        : null;
 
     final controller = AppController(
       repository: repository,
@@ -101,6 +106,7 @@ class SalahBootstrap {
     // Re-entrancy guard: the incoming call screen can be requested by two
     // paths at nearly the same moment.
     var incomingScreenOpen = false;
+    final athanOnly = AthanPlayer();
 
     Future<NavigatorState?> waitForNavigator({
       Duration timeout = const Duration(seconds: 8),
@@ -126,12 +132,9 @@ class SalahBootstrap {
       DateTime? scheduledAt,
       String? alarmId,
     }) async {
-      // The user has turned the full-screen call UI off in Settings. The
-      // ordinary notification (with its own Pray Now / Decline actions)
-      // still fired independently of this call chain — see
-      // LocalNotificationService.schedulePrayerReminder — so there is
-      // nothing further to do here.
-      if (!controller.settings.callScreenEnabled) return;
+      // The row chose something other than a full-screen reminder. The
+      // notification for that choice was already scheduled on its own.
+      if (!controller.settings.alertFor(prayer.name).usesFullScreen) return;
       if (incomingScreenOpen) return;
       incomingScreenOpen = true;
       try {
@@ -205,8 +208,9 @@ class SalahBootstrap {
         }
         final id = payload.duaPersonId;
         final people = controller.duaPeople;
-        final matchedIndex =
-            id == null ? -1 : people.indexWhere((p) => p.id == id);
+        final matchedIndex = id == null
+            ? -1
+            : people.indexWhere((p) => p.id == id);
         final startIndex = matchedIndex == -1 ? 0 : matchedIndex;
         AppLog.info('Du\'a card opened', {
           'matched_notification_person': matchedIndex != -1,
@@ -216,12 +220,13 @@ class SalahBootstrap {
         });
         await nav.push<void>(
           MaterialPageRoute(
-            builder:
-                (_) => DuaCardScreen(
-                  people: people,
-                  seconds: controller.settings.duaCardSeconds,
-                  startIndex: startIndex,
-                ),
+            builder: (_) => DuaCardScreen(
+              people: people,
+              seconds: controller.settings.duaCardSeconds,
+              startIndex: startIndex,
+              vibrationEnabled: controller.settings.duaVibrationEnabled,
+              ameenEnabled: controller.settings.duaAmeenEnabled,
+            ),
             fullscreenDialog: true,
           ),
         );
@@ -230,21 +235,58 @@ class SalahBootstrap {
       }
     }
 
+    Future<void> presentVoluntary(String key) async {
+      final mode = controller.settings.alertFor(key);
+      if (mode == PrayerAlertMode.beep) {
+        await BeepPlayer.instance.play();
+        return;
+      }
+      if (mode.playsAthan && !mode.usesFullScreen) {
+        await athanOnly.play(sound: controller.settings.athanSound);
+        return;
+      }
+      if (!mode.usesFullScreen || incomingScreenOpen) return;
+      incomingScreenOpen = true;
+      try {
+        final nav = await waitForNavigator();
+        if (nav == null || !nav.mounted) return;
+        await nav.push<IncomingSalahResult>(
+          MaterialPageRoute(
+            builder: (_) => IncomingSalahScreen(
+              prayer: key == 'qiyam' ? SalahPrayer.isha : SalahPrayer.fajr,
+              voluntaryKey: key,
+              controller: controller,
+            ),
+            fullscreenDialog: true,
+          ),
+        );
+      } finally {
+        incomingScreenOpen = false;
+      }
+    }
+
     controller.onOpenReminder = (payload, actionId) async {
       if (payload.type == SalahNotificationPayload.typeDua) {
         await presentDuaCard(payload);
         return;
       }
-      final prayer = payload.prayer ?? SalahPrayer.dhuhr;
-      // Refresh and Duha/Qiyam reminders just open the app — never the
-      // Answer/Decline call screen.
       if (payload.type == SalahNotificationPayload.typeRefresh ||
-          payload.type == SalahNotificationPayload.typeVoluntary) {
+          payload.type == SalahNotificationPayload.typeTest) {
+        return;
+      }
+      if (payload.type == SalahNotificationPayload.typeVoluntary) {
+        await presentVoluntary(payload.voluntary ?? 'duha');
+        return;
+      }
+      final prayer = payload.prayer ?? SalahPrayer.dhuhr;
+      final mode = controller.settings.alertFor(prayer.name);
+      if (mode.playsAthan && !mode.usesFullScreen) {
+        await athanOnly.play(sound: controller.settings.athanSound);
         return;
       }
       if (actionId == LocalNotificationService.actionPrayNow) {
         if (defaultTargetPlatform == TargetPlatform.iOS &&
-            controller.settings.callScreenEnabled) {
+            controller.settings.alertFor(prayer.name).usesFullScreen) {
           await presentIncomingScreen(prayer);
         } else {
           // Android always answers directly from the notification action;
@@ -256,8 +298,28 @@ class SalahBootstrap {
       await presentIncomingScreen(prayer);
     };
 
-    controller.onPrayerEntered = (prayer) => presentIncomingScreen(prayer);
-    controller.onPendingIncomingCall = (prayer) => presentIncomingScreen(prayer);
+    Future<void> presentForMode(SalahPrayer prayer) async {
+      final mode = controller.settings.alertFor(prayer.name);
+      if (mode.usesFullScreen) {
+        await presentIncomingScreen(prayer);
+      } else if (mode.playsAthan) {
+        await athanOnly.play(sound: controller.settings.athanSound);
+      } else if (mode == PrayerAlertMode.beep) {
+        await BeepPlayer.instance.play();
+      }
+    }
+
+    controller.onPrayerEntered = presentForMode;
+    controller.onPendingIncomingCall = presentForMode;
+    // Android only (see IncomingCallAlarmService): the du'a reminder's
+    // native direct-launch alarm already force-foregrounded the app for
+    // this personId before the user tapped anything.
+    controller.onPendingIncomingDua = (personId) => presentDuaCard(
+      SalahNotificationPayload(
+        type: SalahNotificationPayload.typeDua,
+        duaPersonId: personId,
+      ),
+    );
 
     if (alarmKitService != null) {
       alarmKitService.ensureListening();
@@ -334,9 +396,8 @@ class SalahSection extends StatelessWidget {
             child: Navigator(
               key: salahNavigatorKey,
               observers: [salahRouteObserver],
-              onGenerateRoute: (settings) => MaterialPageRoute(
-                builder: (_) => const HomeScreen(),
-              ),
+              onGenerateRoute: (settings) =>
+                  MaterialPageRoute(builder: (_) => const HomeScreen()),
             ),
           ),
         );

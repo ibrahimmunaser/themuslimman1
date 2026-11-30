@@ -263,17 +263,33 @@ class _FactCard extends StatelessWidget {
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
-                    Text(entry.text,
-                        style: TextStyle(
-                            color: textColor, fontSize: 13, height: 1.45)),
+                    // A fixed-height box (not just maxLines) so a short fact
+                    // takes the same space as a long one — this section
+                    // lives inside a page that's scaled to fit the screen
+                    // with no scrolling, so if one entry's height could
+                    // differ from the next, the whole page would visibly
+                    // resize itself every 15 seconds as entries rotate.
+                    SizedBox(
+                      height: 4 * 13 * 1.45,
+                      child: Text(entry.text,
+                          maxLines: 4,
+                          overflow: TextOverflow.ellipsis,
+                          style: TextStyle(
+                              color: textColor, fontSize: 13, height: 1.45)),
+                    ),
                     if (entry.extra.isNotEmpty) ...[
                       const SizedBox(height: 4),
-                      Text(entry.extra,
-                          style: TextStyle(
-                              color: subColor,
-                              fontSize: 13,
-                              height: 1.45,
-                              fontStyle: FontStyle.italic)),
+                      SizedBox(
+                        height: 2 * 13 * 1.45,
+                        child: Text(entry.extra,
+                            maxLines: 2,
+                            overflow: TextOverflow.ellipsis,
+                            style: TextStyle(
+                                color: subColor,
+                                fontSize: 13,
+                                height: 1.45,
+                                fontStyle: FontStyle.italic)),
+                      ),
                     ],
                     const SizedBox(height: 8),
                     Wrap(

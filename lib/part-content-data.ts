@@ -95,15 +95,12 @@ Despite internal isolation, the Peninsula served as an important crossroads for 
 - Extensive caravan and sea routes tied Arabia to nearby regions and distant markets.
 - The Arabian Peninsula covers roughly one to one and a quarter million square miles.
 `,
-    statementOfFactsText: `In classical Arabic usage, the term “ʿArab” is connected to the deserts and open, barren lands with little water and vegetation.
-The Arabian Peninsula is bounded on the west by the Red Sea and the Sinai region.
-The Arabian Peninsula is bounded on the east by the Arabian Gulf.
-The Arabian Peninsula is bounded on the south by the Arabian Sea (an extension of the Indian Ocean).
-The Arabian Peninsula is bounded on the north by the lands of ash-Shām (greater Syria) and part of Iraq.
-The total area of the Arabian Peninsula is generally estimated at around a million to a million and a quarter square miles.
-Internally, most of the lands of the Arabian Peninsula consist of deserts and sandy regions.
-The Arabian Peninsula was connected by land and sea routes to surrounding regions.
-The coasts and caravan routes of the Arabian Peninsula linked it with nearby lands and distant markets alike.`,
+    statementOfFactsText: `Why the setting matters: Studying the Sīrah of the Prophet Muhammad ﷺ alongside its historical setting helps clarify the call from shirk to tawḥīd.
+The name and the land: In classical Arabic usage, “ʿArab” is connected to the deserts and open, barren lands with little water and vegetation, and most of the Arabian Peninsula consists of deserts and sandy regions.
+Boundaries: The Arabian Peninsula is bounded on the west by the Red Sea and the Sinai region, on the east by the Arabian Gulf, on the south by the Arabian Sea (an extension of the Indian Ocean), and on the north by the lands of ash-Shām (greater Syria) and part of Iraq.
+Area: The total area of the Arabian Peninsula is generally estimated at around a million to a million and a quarter square miles.
+Terrain and autonomy: The Peninsula’s deserts and harsh terrain limited foreign control and supported local autonomy.
+Crossroads: Its position at the crossroads of the old world, with land and sea routes along the coasts and caravan roads, enabled trade, cultural contact, and the movement of religious ideas, tying Arabia to nearby regions and distant markets.`,
     briefingHtml: `<div class="h-4"></div>
 <h2 class="seerah-h2">Lesson Overview</h2>
 <div class="h-4"></div>
@@ -418,78 +415,44 @@ Quṣayy ibn Kilāb’s leadership consolidated the power of the scattered Quray
 - Quraysh, descended from Kinānah, were unified in Makkah by Quṣayy and include Banū Hāshim, the clan of the Prophet Muḥammad ﷺ.
 - ‘Adnani tribes settled widely across eastern, central, and northern Arabia, including Bahrain, al-Yamāmah, the Euphrates corridor, and the Ḥijāz.
 `,
-    statementOfFactsText: `Perishing Arabs include ‘Ād, Thamūd, Ṭasm, Jadīs, and ‘Amālīq.
-Pure Arabs (al-‘Arab al-‘Āribah) are those whose lineage goes back to Ya‘rub ibn Yashjub ibn Qaḥṭān.
-Pure Arabs are known as the Qaḥṭāni Arabs.
-Arabized Arabs (al-‘Arab al-Musta‘ribah) are those whose lineage traces back to Ismā‘īl, the son of Ibrāhīm.
-Arabized Arabs are known as the ‘Adnani Arabs.
-The descendants of Qaḥṭān originally lived in Yemen.
-Among the greatest branches of the descendants of Qaḥṭān were Himyar and Kahlan.
-Notable sub-tribes of Himyar included Zayd al-Jamhūr, Qudā‘ah, and Sakāsik.
-Notable sub-tribes of Kahlan included Ḥamdān, Anmār, Ṭayy’, Madhḥij, Kindah, Lakhm, Juthām, Azd, Aws, Khazraj, and the descendants of Jafna.
-The descendants of Jafna later ruled in the land of ash-Shām.
-According to early historical accounts, many branches of Kahlan left Yemen and spread throughout the Arabian Peninsula.
-Some reports connect part of these movements to the great flood after the bursting of the Ma’rib Dam (Sayl al-‘Arim).
-Under ‘Imrān ibn ‘Amr Muzayqiyā’, the tribe of Azd moved within Yemen and then headed north.
-Tha‘labah ibn ‘Amr left al-Azd and travelled towards the Ḥijāz, settling initially in the area between Tha‘labiyah and Dhī Qār.
-Tha‘labah ibn ‘Amr later settled in Madinah.
-From the descendants of Tha‘labah ibn ‘Amr came Aws and Khazraj, the sons of Ḥārithah ibn Tha‘labah.
-Ḥārithah ibn ‘Amr (Khuza‘ah) travelled through the Ḥijāz until reaching Marr az-Zahrān.
-Khuza‘ah later settled in Makkah after driving out Jurhum.
-‘Imrān ibn ‘Amr and those with him went towards ‘Umān.
-From those who went to ‘Umān came the Azd of that region.
-From their descendants in Tihāmah came those known as Azd Shanū’ah.
-Jafna ibn ‘Amr and his household set out for the land of ash-Shām.
-Jafna ibn ‘Amr settled in ash-Shām and established the rule of Ghassān.
-The name Ghassān was taken from a spring in the Ḥijāz near which they had encamped.
-Among Lakhm and Juthām was Naṣr ibn Rabī‘ah.
-From the descendants of Naṣr ibn Rabī‘ah came the rulers of al-Ḥīrah, known as the Manādhirah.
-They and their related tribes settled around the region between the Arabian Peninsula and Iraq.
-The tribe of Ṭayy’ moved north and took possession of the region around the mountains later known as Ājā and Salmā.
-The mountains Ājā and Salmā came to be known as the mountains of Ṭayy’.
-The tribe of Kindah initially resided in the region of Bahrain.
-Kindah later moved to Ḥaḍramawt and Najd.
-Qudā‘ah moved out of Yemen and settled in the area of al-Samāwah on the borders of Iraq.
-The ‘Adnani Arabs trace their lineage back to Ibrāhīm through his son Ismā‘īl.
-According to well-known reports, Ibrāhīm came from a land in Iraq mentioned as Ur of the Chaldeans.
-According to well-known reports, Ibrāhīm left that land for Ḥarrān.
-According to well-known reports, Ibrāhīm moved on to the land of Palestine.
-According to well-known reports, Ibrāhīm travelled within that region and went to Egypt.
-Jurhum settled around Zamzam.
-Ismā‘īl grew up among Jurhum and learned their Arabic tongue.
-Ismā‘īl married a woman from among Jurhum.
-Hājar passed away in Makkah.
-According to reports from the early genealogists, Ismā‘īl had many descendants who formed tribes.
-These descendants spread in and around Makkah.
-They engaged in trade with Yemen, ash-Shām, and Egypt.
-Two lines remained especially prominent: the descendants of Nabit and the descendants of Qidār.
-From the descendants of Qidār came ‘Adnān and his son Ma‘add.
-Ma‘add, the son of ‘Adnān, had a son named Nizār.
-Nizār was the forefather of Iyād, Anmār, Rabī‘ah, and Muḍar.
-Rabī‘ah gave rise to Asad, ‘Anazah, ‘Abd al-Qays, Bakr ibn Wā’il, Taghlib, and Ḥanīfah.
-Muḍar branched into Qays ‘Aylān ibn Muḍar and the descendants of Ilyās ibn Muḍar.
-From Qays ‘Aylān came Banū Sulaym, Banū Hawāzin, and Banū Ghaṭafān.
-From Banū Ghaṭafān descended ‘Abs, Dhubyān, Ashja‘, and Ghanī ibn A‘ṣur.
-From Ilyās ibn Muḍar came Tamīm ibn Murrah, Hudhayl ibn Mudrikah, Banū Asad ibn Khuzaimah, and the lineages of Kinānah ibn Khuzaimah.
-From Kinānah ibn Khuzaimah came Quraysh, the descendants of Fihr ibn Mālik ibn an-Naḍr ibn Kinānah.
-Quraysh divided into clans including Jumaḥ, Sahm, ‘Adī, Makhzūm, Taym, and Zuhrah.
-Three great houses descended from Quṣayy ibn Kilāb: ‘Abd ad-Dār ibn Quṣayy, Asad ibn ‘Abd al-‘Uzzā ibn Quṣayy, and ‘Abd Manāf ibn Quṣayy.
-From ‘Abd Manāf came ‘Abd Shams, Nawfal, al-Muṭṭalib, and Hāshim.
-From the family of Hāshim came Muḥammad ibn ‘Abdullāh ibn ‘Abd al-Muṭṭalib ibn Hāshim.
-‘Abd al-Qays, with groups from Bakr ibn Wā’il and Tamīm, moved to the region of Bahrain and settled there.
-Banū Ḥanīfah ibn Sa‘b ibn ‘Alī ibn Bakr settled in Hajr, the main town of al-Yamāmah.
-The tribes of Bakr ibn Wā’il lived across al-Yamāmah, Bahrain, Saif Kazīmah, the coastlands, the outer borders of Iraq, Ablah, and Ḥayṭ.
-Most of Taghlib resided along the Euphrates.
-Some of Taghlib lived among Bakr.
-Banū Tamīm lived in the semi-desert region around Basra.
-Banū Sulaym lived near Madinah, in the territory from Wādī al-Qurā to Khaybar, extending eastwards towards al-Ḥarrah.
-Thaqīf was established in Ṭā’if.
-Hawāzin dwelt to the east of Makkah near Awṭās, along the route from Makkah to Basra.
-Banū Asad lived on the land east of Taymā’ and west of Kūfah.
-The tribe of Ṭayy’ resided between Banū Asad and Taymā’, at a distance of several days’ travel from Kūfah.
-Dhubyān inhabited the areas between Taymā’ and Ḥawrān.
-Some branches of Kinānah lived in Tihāmah.
-The clans of Quraysh resided in Makkah and its surrounding area.`,
+    statementOfFactsText: `Perishing Arabs: The perishing Arabs include ‘Ād, Thamūd, Ṭasm, Jadīs, and ‘Amālīq.
+Pure Arabs: The Pure Arabs (al-‘Arab al-‘Āribah), also called the Qaḥṭāni Arabs, are those whose lineage goes back to Ya‘rub ibn Yashjub ibn Qaḥṭān.
+Arabized Arabs: The Arabized Arabs (al-‘Arab al-Musta‘ribah), also called the ‘Adnani Arabs, are those whose lineage traces back to Ismā‘īl, the son of Ibrāhīm.
+Qaḥṭān in Yemen: The descendants of Qaḥṭān originally lived in Yemen, and among their greatest branches were Himyar and Kahlan.
+Himyar: Notable sub-tribes of Himyar included Zayd al-Jamhūr, Qudā‘ah, and Sakāsik.
+Kahlan: Notable sub-tribes of Kahlan included Ḥamdān, Anmār, Ṭayy’, Madhḥij, Kindah, Lakhm, Juthām, Azd, Aws, Khazraj, and the descendants of Jafna.
+Kahlan migrations: According to early historical accounts, many branches of Kahlan left Yemen and spread throughout the Arabian Peninsula, and some reports connect part of these movements to the great flood after the bursting of the Ma’rib Dam (Sayl al-‘Arim).
+Azd toward Madinah: Under ‘Imrān ibn ‘Amr Muzayqiyā’, the tribe of Azd moved within Yemen and then headed north; Tha‘labah ibn ‘Amr left al-Azd, travelled towards the Ḥijāz, settled initially between Tha‘labiyah and Dhī Qār, and later settled in Madinah.
+Aws and Khazraj: From the descendants of Tha‘labah ibn ‘Amr came Aws and Khazraj, the sons of Ḥārithah ibn Tha‘labah.
+Khuza‘ah: Ḥārithah ibn ‘Amr (Khuza‘ah) travelled through the Ḥijāz until reaching Marr az-Zahrān, and Khuza‘ah later settled in Makkah after driving out Jurhum.
+Azd of ‘Umān: ‘Imrān ibn ‘Amr and those with him went towards ‘Umān, and from them came the Azd of that region; from their descendants in Tihāmah came those known as Azd Shanū’ah.
+Ghassān: Jafna ibn ‘Amr and his household settled in ash-Shām and established the rule of Ghassān, a name taken from a spring in the Ḥijāz near which they had encamped; the descendants of Jafna later ruled in ash-Shām.
+Manādhirah: Among Lakhm and Juthām was Naṣr ibn Rabī‘ah, and from his descendants came the rulers of al-Ḥīrah, known as the Manādhirah, who with their related tribes settled around the region between the Arabian Peninsula and Iraq.
+Ṭayy’: The tribe of Ṭayy’ moved north and took possession of the region around the mountains later known as Ājā and Salmā, which came to be known as the mountains of Ṭayy’.
+Kindah: Kindah initially resided in the region of Bahrain and later moved to Ḥaḍramawt and Najd.
+Qudā‘ah: Qudā‘ah moved out of Yemen and settled in the area of al-Samāwah on the borders of Iraq.
+‘Adnani line: The ‘Adnani Arabs trace their lineage back to Ibrāhīm through his son Ismā‘īl and through ‘Adnān; reports advise caution about claims beyond ‘Adnān.
+Ibrāhīm’s journeys: According to well-known reports, Ibrāhīm came from a land in Iraq mentioned as Ur of the Chaldeans, left that land for Ḥarrān, moved on to Palestine, travelled within that region, and went to Egypt.
+Ismā‘īl and Jurhum: Jurhum settled around Zamzam; Ismā‘īl grew up among them, learned their Arabic tongue, and married a woman from among them, and Hājar passed away in Makkah.
+Ismā‘īl’s descendants: According to reports from the early genealogists, Ismā‘īl had many descendants who formed tribes, spread in and around Makkah, and traded with Yemen, ash-Shām, and Egypt; two lines remained especially prominent, the descendants of Nabit and of Qidār, and from Qidār came ‘Adnān and his son Ma‘add.
+Nizār: Ma‘add, the son of ‘Adnān, had a son named Nizār, the forefather of Iyād, Anmār, Rabī‘ah, and Muḍar.
+Rabī‘ah: Rabī‘ah gave rise to Asad, ‘Anazah, ‘Abd al-Qays, Bakr ibn Wā’il, Taghlib, and Ḥanīfah.
+Qays ‘Aylān: Muḍar branched into Qays ‘Aylān ibn Muḍar and the descendants of Ilyās ibn Muḍar; from Qays ‘Aylān came Banū Sulaym, Banū Hawāzin, and Banū Ghaṭafān, and from Banū Ghaṭafān descended ‘Abs, Dhubyān, Ashja‘, and Ghanī ibn A‘ṣur.
+Ilyās ibn Muḍar: From Ilyās ibn Muḍar came Tamīm ibn Murrah, Hudhayl ibn Mudrikah, Banū Asad ibn Khuzaimah, and the lineages of Kinānah ibn Khuzaimah.
+Quraysh: From Kinānah ibn Khuzaimah came Quraysh, the descendants of Fihr ibn Mālik ibn an-Naḍr ibn Kinānah, and Quraysh divided into clans including Jumaḥ, Sahm, ‘Adī, Makhzūm, Taym, and Zuhrah.
+Quṣayy and Hāshim: Three great houses descended from Quṣayy ibn Kilāb: ‘Abd ad-Dār ibn Quṣayy, Asad ibn ‘Abd al-‘Uzzā ibn Quṣayy, and ‘Abd Manāf ibn Quṣayy; from ‘Abd Manāf came ‘Abd Shams, Nawfal, al-Muṭṭalib, and Hāshim, and from the family of Hāshim came Muḥammad ibn ‘Abdullāh ibn ‘Abd al-Muṭṭalib ibn Hāshim.
+Unified by Quṣayy: Quraysh were unified in Makkah by Quṣayy, and Banū Hāshim is the clan of the Prophet Muḥammad ﷺ.
+Bahrain: ‘Abd al-Qays, with groups from Bakr ibn Wā’il and Tamīm, moved to the region of Bahrain and settled there.
+Ḥanīfah: Banū Ḥanīfah ibn Sa‘b ibn ‘Alī ibn Bakr settled in Hajr, the main town of al-Yamāmah.
+Bakr ibn Wā’il: The tribes of Bakr ibn Wā’il lived across al-Yamāmah, Bahrain, Saif Kazīmah, the coastlands, the outer borders of Iraq, Ablah, and Ḥayṭ.
+Taghlib: Most of Taghlib resided along the Euphrates, and some of Taghlib lived among Bakr.
+Tamīm: Banū Tamīm lived in the semi-desert region around Basra.
+Banū Sulaym: Banū Sulaym lived near Madinah, in the territory from Wādī al-Qurā to Khaybar, extending eastwards towards al-Ḥarrah.
+Thaqīf and Hawāzin: Thaqīf was established in Ṭā’if, and Hawāzin dwelt to the east of Makkah near Awṭās, along the route from Makkah to Basra.
+Banū Asad: Banū Asad lived on the land east of Taymā’ and west of Kūfah.
+Ṭayy’ in the north: The tribe of Ṭayy’ resided between Banū Asad and Taymā’, at a distance of several days’ travel from Kūfah.
+Dhubyān: Dhubyān inhabited the areas between Taymā’ and Ḥawrān.
+Kinānah and Quraysh: Some branches of Kinānah lived in Tihāmah, and the clans of Quraysh resided in Makkah and its surrounding area.`,
     briefingHtml: `<div class="h-4"></div>
 <h2 class="seerah-h2">Lesson Purpose</h2>
 <p class="seerah-p">Organize the traditional classifications of Arab tribes, outline key Qaḥṭāni migrations from Yemen, trace the ‘Adnani lineage from Ismā‘īl to Quraysh, and situate the emergence of the Prophet Muḥammad ﷺ within this lineage.</p>
@@ -901,49 +864,22 @@ The civilization of Yemen (Sheba/Saba), evidenced by inscriptions and archaeolog
 - Abraha’s rule is linked to the attempted attack on the Ka‘bah, known as the “incident of the Elephant.”
 - With Persian involvement, Abyssinian rule ended; Yemen then became a Persian province and later entered the Islamic state after Badhan accepted the Prophet’s ﷺ message.
 `,
-    statementOfFactsText: `At the time when Islam appeared, Arabia had two kinds of rulers.
-None of the crowned kings held complete independence.
-Tribal and clan chiefs possessed authority similar to that of kings within their regions.
-Tribal and clan chiefs were largely independent, except for those who showed limited submission to an external monarch.
-Crowned kings were found only in Yemen, al-Hirah, and Ghassan.
-All other rulers in Arabia were tribal leaders without crowns.
-Before 650 B.C., the rulers of Sheba carried the title “Mukarrib of Sheba.”
-The capital of Sheba during this era was Sarwah, also called Khriba, located west of Marib.
-During this period, construction of the Marib Dam began.
-Between 650 B.C. and 115 B.C., the rulers abandoned the title “Mukarrib” and adopted the title “Kings of Sheba.”
-Between 650 B.C. and 115 B.C., the capital shifted from Sarwah to Marib.
-Between 115 B.C. and 300 A.D., the Himyar tribe gained dominance over Sheba.
-The capital moved to Raydan, later called Zafar, near present-day Yarim.
-The Romans conquered Egypt, Syria, and northern Arabia.
-Many of the Qahtani tribes dispersed into various regions of Arabia.
-Roman forces briefly controlled Aden.
-Roman forces used Aden as a strategic base.
-The Abyssinians invaded Yemen around 340 A.D., holding it for several decades.
-Yemen later regained independence after the Abyssinians’ withdrawal.
-A major collapse of the Marib Dam occurred during this time.
-The collapse of the Marib Dam caused the dispersal of the settled peoples of Yemen.
-In 523 A.D., Dhu Nawas, a Himyarite ruler who had adopted Judaism, launched a campaign against the Christians of Najran.
-He attempted to force them to convert.
-He killed a number of them by burning a large trench filled with fire.
-“Cursed were the people of the ditch.” (Quran 85:4)
-In 525 A.D., the Abyssinians sent a large military force to Yemen.
-Their commander Aryat became ruler.
-Aryat was killed by Abraha, one of his own military leaders.
-After reconciling with the Abyssinian king, Abraha assumed control of Yemen.
-Abraha later marched toward Makkah intending to destroy the Ka’bah.
-Islamic sources refer to this event as the incident of the Elephant.
-The incident of the Elephant is mentioned in Surah al-Fil.
-After the Elephant incident, the people of Yemen rose up under Madikarib ibn Saif Dhu Yazin al-Himyari.
-Madikarib ibn Saif Dhu Yazin al-Himyari sought assistance from Persia.
-With Persian military help, the Abyssinians were defeated.
-Independence was restored in Yemen.
-Madikarib ruled briefly.
-Madikarib was assassinated by an Abyssinian servant.
-After his death, the Persian ruler Kisra appointed a Persian governor over Yemen.
-Yemen became a Persian province.
-Persian rule continued until the time of Islam.
-The last Persian governor, Badhan, accepted Islam after receiving the letter of the Prophet Muhammad.
-With Badhan’s conversion, Persian rule in Yemen ended.`,
+    statementOfFactsText: `Two kinds of rulers: At the time Islam appeared, Arabia had crowned kings only in Yemen, al-Hirah, and Ghassan, none of whom held complete independence, and elsewhere tribal and clan chiefs who possessed king-like authority in their regions and were largely independent except where they showed limited submission to an external monarch.
+Mukarrib of Sheba: Before 650 B.C., the rulers of Sheba carried the title “Mukarrib of Sheba,” their capital was Sarwah, also called Khriba, west of Marib, and construction of the Marib Dam began.
+Kings of Sheba: Between 650 B.C. and 115 B.C., the rulers abandoned the title “Mukarrib” for “Kings of Sheba,” and the capital shifted from Sarwah to Marib.
+Himyar over Sheba: Between 115 B.C. and 300 A.D., the Himyar tribe gained dominance over Sheba, and the capital moved to Raydan, later called Zafar, near present-day Yarim.
+Rome: The Romans conquered Egypt, Syria, and northern Arabia, and Roman forces briefly controlled Aden and used it as a strategic base.
+Qahtani dispersal: Many of the Qahtani tribes dispersed into various regions of Arabia.
+First Abyssinian occupation: The Abyssinians invaded Yemen around 340 A.D. and held it for several decades, after which Yemen regained independence following their withdrawal.
+Marib Dam collapse: A major collapse of the Marib Dam occurred during this period and caused the dispersal of the settled peoples of Yemen.
+Yemen’s decline: Yemen’s early prosperity, supported by agriculture and trade, later declined due to shifting routes and internal strife.
+Najran: In 523 A.D., Dhu Nawas, a Himyarite ruler who had adopted Judaism, campaigned against the Christians of Najran, tried to force them to convert, and killed a number of them by burning a large trench filled with fire; the Quran says, “Cursed were the people of the ditch” (85:4).
+Abraha: In 525 A.D., the Abyssinians sent a large force to Yemen; their commander Aryat became ruler and was killed by Abraha, one of his own military leaders, who assumed control after reconciling with the Abyssinian king.
+The Elephant: Abraha later marched toward Makkah intending to destroy the Ka‘bah; Islamic sources call this the incident of the Elephant, mentioned in Surah al-Fil.
+Persian help: After the Elephant incident, the people of Yemen rose under Madikarib ibn Saif Dhu Yazin al-Himyari, who sought Persian assistance; with Persian military help the Abyssinians were defeated and independence was restored.
+Madikarib’s death: Madikarib ruled briefly and was assassinated by an Abyssinian servant.
+A Persian province: After his death, the Persian ruler Kisra appointed a Persian governor over Yemen, which remained a Persian province until the time of Islam.
+Badhan: The last Persian governor, Badhan, accepted Islam after receiving the letter of the Prophet Muhammad ﷺ, and with his conversion Persian rule in Yemen ended.`,
     briefingHtml: `<div class="h-4"></div>
 <h2 class="seerah-h2">Lesson Purpose</h2>
 <ul class="seerah-list">
@@ -1250,57 +1186,21 @@ With Badhan’s conversion, Persian rule in Yemen ended.`,
 - The fall of an-Numan and Hani ibn Masud’s refusal to betray a trust helped trigger the Battle of Dhu Qar.
 - Dhu Qar is often cited as weakening Persian authority shortly before Hirah entered Muslim rule during the early conquests.
 `,
-    statementOfFactsText: `Persian kings such as Cyrus ruled over Iraq and the surrounding regions.
-Alexander the Macedonian defeated the Persian king.
-Alexander the Macedonian brought Persian lands under his control.
-After Alexander, Persian territories were divided and governed by rulers known among later historians as “the Kings of Sects.”
-Tribes from Qahtan settled in parts of Iraq.
-Some of the Adnani Arabs came to share portions of Mesopotamia with them.
-Ardashir established the Sasanian state.
-Ardashir brought the Arabs living near his frontiers under tighter control.
-He pushed the tribe of Qudaa to move toward Syria.
-The people of Hirah and Anbar remained under Persian influence and protection.
-During the time of Ardashir, Juzaima al-Waddah held authority in Hirah.
-Juzaima al-Waddah held authority over many of the Arab tribes of Rabiah and Mudar in the Mesopotamian region.
-The Persians kept their own troops stationed under the authority of the king of Hirah.
-After the death of Juzaima, Amr ibn Adi ibn Nasr al-Lakhmi was appointed over Hirah by the Persian king Sapur ibn Ardashir.
-Amr ibn Adi ibn Nasr al-Lakhmi was the first of the Lakhmid rulers whose line continued to govern Hirah on behalf of the Persians.
-Lakhmid rule remained in place until the time of the Persian king Qabaz ibn Firuz.
-During the reign of Qabaz ibn Firuz there appeared a man named Mazdak.
-Qabaz and many of his followers adopted Mazdak’s teachings.
-They tried to persuade the Lakhmid king in Hirah, al-Mundhir ibn Ma as-Sama, to follow them.
-al-Mundhir ibn Ma as-Sama refused.
-Qabaz removed al-Mundhir ibn Ma as-Sama from power.
-Qabaz appointed Harith ibn Amr ibn Hajar al-Kindi over Hirah.
-Harith ibn Amr ibn Hajar al-Kindi had accepted the Mazdakite doctrine.
-Kisra Anushirwan succeeded Qabaz.
-Kisra Anushirwan had Mazdak killed along with many of his adherents.
-Kisra Anushirwan dismissed Harith from Hirah.
-Kisra Anushirwan restored al-Mundhir to his position.
-Kisra Anushirwan ordered the pursuit of Harith.
-Harith sought refuge among the tribe of Kalb.
-The sons of al-Mundhir ibn Ma as-Sama continued to hold authority over Hirah until rulership passed to an-Numan ibn al-Mundhir.
-Zayd ibn Adi was a man from the people of al-Abbad.
-The king summoned an-Numan to his court.
-Hani ibn Masud was chief of the tribe of Shayban.
-An-Numan went secretly to Hani ibn Masud.
-An-Numan entrusted his wealth and family to Hani ibn Masud.
-An-Numan presented himself before the Persian king.
-The king had an-Numan imprisoned.
-an-Numan died in captivity.
-The Persian ruler appointed Iyas ibn Qabisah at-Tai to govern Hirah.
-He ordered Iyas to demand from Hani ibn Masud that he hand over the trust of an-Numan’s family and property.
-Hani ibn Masud refused.
-The Persian king gathered forces.
-He placed the forces under the command of Iyas ibn Qabisah.
-He marched the forces to a place called Dhu Qar.
-A battle took place at Dhu Qar in which the Arab tribes confronted the Persian army.
-The Arabs defeated the Persians at Dhu Qar.
-After the time of Iyas, a Persian governor was placed directly over Hirah.
-Rulership in Hirah returned to the Lakhmid family with al-Mundhir al-Ma’rur.
-The Arabs of Syria were under Byzantine influence.
-The Muslim army under Khalid ibn al-Walid advanced into Iraq.
-Hirah came under the rule of Islam.`,
+    statementOfFactsText: `Before the Sasanians: Persian kings such as Cyrus ruled over Iraq and the surrounding regions; Alexander the Macedonian defeated the Persian king and brought those lands under his control, and after him the territories were divided among rulers known to later historians as “the Kings of Sects.”
+Arabs in Mesopotamia: Tribes from Qahtan settled in parts of Iraq, and some of the Adnani Arabs came to share portions of Mesopotamia with them.
+Ardashir: Ardashir established the Sasanian state, brought the Arabs near his frontiers under tighter control, and pushed the tribe of Qudaa toward Syria, while the people of Hirah and Anbar remained under Persian influence and protection.
+Hirah as a client kingdom: The Sasanian Empire managed Arab frontier tribes by installing the Lakhmid client kingdom in Hirah, which served both to manage those tribes and as a buffer against Byzantine-influenced Arabs in Syria.
+Juzaima: During Ardashir’s time, Juzaima al-Waddah held authority in Hirah and over many of the Arab tribes of Rabiah and Mudar in Mesopotamia, and the Persians kept their own troops stationed under the authority of the king of Hirah.
+First Lakhmid line: After Juzaima’s death, the Persian king Sapur ibn Ardashir appointed Amr ibn Adi ibn Nasr al-Lakhmi over Hirah; he was the first of the Lakhmid rulers whose line continued to govern Hirah for the Persians until the time of Qabaz ibn Firuz.
+Mazdak: During the reign of Qabaz ibn Firuz, Mazdak appeared; Qabaz and many of his followers adopted Mazdak’s teachings and tried to persuade the Lakhmid king al-Mundhir ibn Ma as-Sama to follow them, but he refused.
+Harith of Kindah: Qabaz removed al-Mundhir and appointed Harith ibn Amr ibn Hajar al-Kindi, who had accepted the Mazdakite doctrine, over Hirah.
+Anushirwan: Kisra Anushirwan succeeded Qabaz, had Mazdak killed along with many of his adherents, dismissed Harith, restored al-Mundhir, and ordered Harith’s pursuit; Harith sought refuge among the tribe of Kalb.
+Until an-Numan: The sons of al-Mundhir ibn Ma as-Sama continued to hold authority over Hirah until rulership passed to an-Numan ibn al-Mundhir.
+an-Numan’s fall: The king summoned an-Numan, who went secretly to Hani ibn Masud, chief of Shayban, entrusted his wealth and family to him, and then presented himself; the king imprisoned him, and an-Numan died in captivity.
+Dhu Qar: The Persian ruler appointed Iyas ibn Qabisah at-Tai over Hirah and ordered him to demand that Hani ibn Masud hand over an-Numan’s family and property; Hani refused, the king gathered forces under Iyas and marched them to Dhu Qar, and the Arab tribes defeated the Persian army there.
+What Dhu Qar is cited for: The fall of an-Numan and Hani ibn Masud’s refusal to betray a trust helped trigger Dhu Qar, which is often cited as weakening Persian authority shortly before Hirah entered Muslim rule.
+After Iyas: After the time of Iyas, a Persian governor was placed directly over Hirah, and rulership later returned to the Lakhmid family with al-Mundhir al-Ma’rur.
+Hirah and Islam: The Arabs of Syria were under Byzantine influence; the Muslim army under Khalid ibn al-Walid advanced into Iraq, and Hirah came under the rule of Islam.`,
     briefingHtml: `<div class="h-4"></div>
 <h2 class="seerah-h2">Lesson Purpose</h2>
 <ul class="seerah-list">
@@ -1564,18 +1464,12 @@ Summarize the political role of Arab client states in Geographical Syria under t
 - Dumat al-Jandal is cited as a significant Ghassanid center in the reports.
 - Ghassanid authority was effectively curtailed after the Battle of Yarmuk (13 AH); reports mention Jabala ibn al-Ayham’s later acceptance of Islam.
 `,
-    statementOfFactsText: `Some branches of Qudaa reached the northern regions bordering Syria and settled there.
-These branches were from the family of Sulaih ibn Halwan.
-Their descendants included the sons of Dujam ibn Sulaih, known as ad-Dujayma.
-According to early historical reports, groups from Qudaa were employed by the Byzantine rulers to guard and defend their frontiers against Arab Bedouin raids and Persian incursions.
-Ziyad ibn al-Habula is mentioned among their leaders.
-Their authority came to an end when they were defeated by the Ghassanids.
-The Ghassanids had aligned themselves with the Byzantines.
-The Ghassanids were granted the position of client rulers over the Arab tribes in Syria.
-Reports state that the Ghassanids made Dumat al-Jandal one of their centers of authority.
-The Ghassanids remained in this role up until the Battle of Yarmuk in the year 13 AH.
-Their last ruler was Jabala ibn al-Ayham.
-Jabala ibn al-Ayham is reported to have accepted Islam during the caliphate of Umar ibn al-Khattab.`,
+    statementOfFactsText: `Sulaih of Qudaa: Some branches of Qudaa from the family of Sulaih ibn Halwan, whose descendants included the sons of Dujam ibn Sulaih, known as ad-Dujayma, reached the northern regions bordering Syria and settled there.
+Byzantine frontier: According to early historical reports, groups from Qudaa were employed by the Byzantine rulers to guard their frontiers against Arab Bedouin raids and Persian incursions, and the Sulaih family initially held this role with local autonomy; Ziyad ibn al-Habula is mentioned among their leaders.
+Ghassanid takeover: Their authority ended when the Ghassanids, who had aligned themselves with the Byzantines, defeated them and were granted the position of client rulers over the Arab tribes in Syria.
+Dumat al-Jandal: Reports state that the Ghassanids made Dumat al-Jandal one of their centers of authority.
+Yarmuk: The Ghassanids remained in this role until the Battle of Yarmuk in the year 13 AH, after which their authority was effectively curtailed.
+Jabala: Their last ruler was Jabala ibn al-Ayham, who is reported to have accepted Islam during the caliphate of Umar ibn al-Khattab.`,
     briefingHtml: `<div class="h-4"></div>
 <h2 class="seerah-h2">Executive Summary</h2>
 <div class="h-4"></div>
@@ -1845,87 +1739,27 @@ In addition to the major offices, other public roles were distributed among the 
 | Banu Makhzum  | Military organization of infantry and cavalry.        |
 | Banu Adi      | External mediation and dealings with outsiders.       |
 `,
-    statementOfFactsText: `According to the early Muslim historians, Ismail held authority in Makkah and bore responsibility for the service of the Sacred Sanctuary throughout his lifetime.
-After Ismail’s death, his sons remained connected to the Haram.
-Reports mention that two of Ismail’s sons, Nabit and Qidar, succeeded him in position and honor.
-Later, their maternal grandfather Mudad ibn Amr al-Jurhumi assumed practical leadership in Makkah.
-Mudad ibn Amr al-Jurhumi transferred rulership to the tribe of Jurhum.
-In the campaigns described by early historians under the name of Bukhtanassar against the Arabs at a place called Dhati Irq, the leadership of the Arabs is described as being among the descendants of Adnan.
-In a later campaign attributed to Bukhtanassar, some narrations state that the Adnanis withdrew southwards toward Yemen, while Maad went northward toward Syria.
-When the threat had subsided, Maad returned to Makkah and found that almost nothing remained of Jurhum except Jursham ibn Jalhamah.
-Jursham ibn Jalhamah married his daughter Muanah to Maad.
-Muanah bore Maad a son named Nizar.
-The tribe of Khuzaa settled near Makkah in the area of Marr az-Zahran.
-The sons of Bakr ibn Abd Manat ibn Kinanah, with the support of Khuzaa, fought Jurhum.
-They defeated Jurhum and drove them out of Makkah.
-Before departing Makkah, Jurhum filled in the well of Zamzam.
-Jurhum leveled the site of Zamzam and buried valuables in it.
-Ibn Ishaq reports that Amr ibn al-Harith ibn Mudad al-Jurhumi buried two golden gazelles together with the Black Stone in the well of Zamzam.
-Ibn Ishaq reports that jewelry and swords were buried in the well of Zamzam.
-After the expulsion of Jurhum, rulership over Makkah passed to Khuzaa.
-The task of leading the pilgrims from Arafat to Muzdalifah, and then from Mina to the stoning at Aqabah, was held by the family of al-Ghawth ibn Murrah from the descendants of Ilyas ibn Mudar, known as Sufah.
-Pilgrims would not begin stoning at Aqabah until a man from Sufah had done so.
-When the pilgrims finished stoning and prepared to leave Mina, men from Sufah would stand at Aqabah and none would pass until they had gone ahead.
-When Sufah died out, this role passed to the family of Sad ibn Zayd Manat from the tribe of Tamim.
-The responsibility of signaling and organizing the Ifadah from Muzdalifah to Mina on the morning of the Day of Sacrifice was held by the family of Adwan.
-The task of declaring the deferment or rearrangement of the sacred months, known as an-nasi, was held by a family from Banu Tamim ibn Adi of Banu Kinanah.
-The Adnanis spread widely into Najd and the outskirts of Bahrain and Iraq.
-Small clans of Quraysh remained on the fringes of Makkah.
-Among these were Halul, Harum, and some families from Kinanah.
-It is reported that Qusai’s father died while Qusai was still young.
-Qusai’s mother married Rabia ibn Haram from Banu Udhra.
-Rabia ibn Haram took Qusai’s mother and Qusai to his homeland near the Syrian frontier.
-When Qusai grew to manhood and learned of his origin and connection to Makkah, he returned to Makkah.
-At that time, Makkah was under the authority of Hulail ibn Hubsha of Khuzaa.
-Hulail gave his daughter Hubba in marriage to Qusai.
-After Hulail’s death, conflict broke out between Khuzaa and Quraysh.
-The conflict ended with Qusai gaining control over Makkah and the custodianship of the Sacred House.
-According to one account, Qusai consulted men from Quraysh and Kinanah about expelling Khuzaa and Banu Bakr from Makkah.
-Those men agreed and supported Qusai.
-Another report states that Hulail instructed that Qusai should assume the custodianship of the Kaabah and rulership of Makkah after him.
-A third narration relates that Hulail gave the right of service to the Kaabah to his daughter Hubba and appointed Abu Ghabshan al-Khuzaai as her deputy.
-After Hulail’s death, Qusai acquired this right from Abu Ghabshan in exchange for a leather bag of wine.
-With the support of Quraysh and Kinanah, Qusai drove Khuzaa completely out of Makkah.
-The privileges of Sufah came to an end.
-Khuzaa and Bakr were expelled from Makkah.
-The judgment was given by Yamur ibn Awf of Banu Bakr.
-Yamur ibn Awf affirmed Qusai’s right to rule Makkah and to hold the custodianship of the Sacred House.
-Yamur ibn Awf cleared Qusai of responsibility for the bloodshed of Khuzaa.
-Yamur ibn Awf imposed blood money upon Khuzaa.
-Qusai brought his close kin of Quraysh to Makkah and settled them around the Haram.
-Qusai assigned specific quarters for each clan.
-Those who already held certain functions connected to the pilgrimage, such as an-Nusaa and the families of Safwan, Adwan, and Murrah ibn Awf, retained the rights they had possessed before Qusai’s rise.
-Qusai established Dar an-Nadwa on the northern side of the Masjid around the Kaabah.
-Dar an-Nadwa was a place where Quraysh would gather to consult on their affairs.
-Qusai chaired the meetings of Dar an-Nadwa.
-Qusai held the Standard (liwa).
-Qusai had authority to raise the war banner and to command the commencement of military campaigns.
-Qusai held the doorkeeping of the Kaabah (sidana/hijaba).
-Qusai was authorized to open and close the door of the Kaabah.
-Qusai was responsible for the service and protection of the Kaabah.
-Qusai provided water for pilgrims (siqaya).
-Qusai had water for pilgrims mixed with dates and raisins.
-Qusai set out the water in basins for pilgrims to drink.
-Qusai organized food for pilgrims in need (rifada).
-Qusai imposed an agreed contribution on Quraysh to be collected yearly in the season of Hajj to fund rifada.
-Reports mention that Qusai entrusted Abd Manaf with the chairmanship of Dar an-Nadwa, the Standard, the doorkeeping of the Kaabah, and the siqaya and rifada.
-After Qusai’s death, the sons of Abd Manaf disputed with the sons of Abd ad-Dar over these offices.
-A pact and reconciliation were reached between the two sides.
-Feeding and providing water to the pilgrims were assigned to the sons of Abd Manaf.
-Dar an-Nadwa, the Standard, and the doorkeeping of the Kaabah remained with the sons of Abd ad-Dar.
-The sons of Abd Manaf drew lots among themselves for siqaya and rifada.
-The charge of siqaya and rifada fell to Hashim ibn Abd Manaf.
-After Hashim’s death, siqaya and rifada passed to his brother al-Muttalib ibn Abd Manaf.
-Siqaya and rifada then passed to Abd al-Muttalib ibn Hashim.
-The sons of Abd al-Muttalib continued in this role until the advent of Islam.
-At the advent of Islam, Abbas ibn Abd al-Muttalib held the office of siqaya and rifada.
-Casting lots for the idols was assigned to Banu Jumah.
-Recording offerings and sacrifices and adjudicating related disputes was assigned to Banu Sahm.
-Consultation (shura) in certain matters was assigned to Banu Asad.
-Supervising blood money and fines was assigned to Banu Taym.
-Carrying the main banner in war was assigned to Banu Umayyah.
-Military organization of infantry and cavalry was assigned to Banu Makhzum.
-External mediation and dealings with outsiders was assigned to Banu Adi.`,
+    statementOfFactsText: `From Ismail to Jurhum: According to the early Muslim historians, Ismail (peace be upon him) held authority in Makkah and the service of the Sacred Sanctuary throughout his lifetime; after his death his sons remained connected to the Haram, and reports mention that Nabit and Qidar succeeded him in position and honor until their maternal grandfather, Mudad ibn Amr al-Jurhumi, assumed practical leadership and transferred rulership to Jurhum.
+Bukhtanassar: In the campaigns early historians describe under the name of Bukhtanassar against the Arabs at Dhati Irq, leadership of the Arabs is described as being among the descendants of Adnan; in a later campaign attributed to him, some narrations state that the Adnanis withdrew southwards toward Yemen while Maad went northward toward Syria.
+Maad and Nizar: When the threat had subsided, Maad returned to Makkah and found that almost nothing remained of Jurhum except Jursham ibn Jalhamah, who married his daughter Muanah to Maad, and she bore him a son named Nizar.
+Khuzaa expels Jurhum: Khuzaa settled near Makkah at Marr az-Zahran; the sons of Bakr ibn Abd Manat ibn Kinanah, with Khuzaa’s support, defeated Jurhum and drove them out, and rulership over Makkah then passed to Khuzaa.
+Zamzam buried: Before departing, Jurhum filled in the well of Zamzam, leveled the site, and buried valuables in it; Ibn Ishaq reports that Amr ibn al-Harith ibn Mudad al-Jurhumi buried two golden gazelles together with the Black Stone, and that jewelry and swords were buried in the well.
+Sufah: Leading the pilgrims from Arafat to Muzdalifah, and from Mina to the stoning at Aqabah, was held by the family of al-Ghawth ibn Murrah from the descendants of Ilyas ibn Mudar, known as Sufah; pilgrims would not begin the stoning until a man from Sufah had done so, and none left Mina past Aqabah until the men of Sufah had gone ahead.
+After Sufah: When Sufah died out, that role passed to the family of Sad ibn Zayd Manat from the tribe of Tamim.
+Adwan and an-nasi: The family of Adwan held the signaling and organizing of the Ifadah from Muzdalifah to Mina on the morning of the Day of Sacrifice, and a family from Banu Tamim ibn Adi of Banu Kinanah held an-nasi, the deferment or rearrangement of the sacred months.
+Quraysh on the fringe: The Adnanis spread widely into Najd and the outskirts of Bahrain and Iraq, while small clans of Quraysh remained on the fringes of Makkah, among them Halul, Harum, and some families from Kinanah.
+Qusai’s return: It is reported that Qusai’s father died while Qusai was still young; his mother married Rabia ibn Haram of Banu Udhra, who took her and Qusai to his homeland near the Syrian frontier, and when Qusai grew to manhood and learned of his connection to Makkah he returned.
+Marriage to Hubba: Makkah was then under Hulail ibn Hubsha of Khuzaa, who gave his daughter Hubba in marriage to Qusai.
+How Qusai gained the House: Accounts differ: one says Qusai consulted men of Quraysh and Kinanah about expelling Khuzaa and Banu Bakr and they supported him; another says Hulail instructed that Qusai should take the custodianship of the Kaabah and rulership after him; a third says Hulail gave the right of service to Hubba, appointed Abu Ghabshan al-Khuzaai as her deputy, and Qusai later acquired that right from Abu Ghabshan for a leather bag of wine.
+Khuzaa driven out: After Hulail’s death, conflict between Khuzaa and Quraysh ended with Qusai gaining control of Makkah and the custodianship of the Sacred House; with the support of Quraysh and Kinanah he drove Khuzaa completely out, the privileges of Sufah came to an end, and Khuzaa and Bakr were expelled.
+Yamur’s judgment: Yamur ibn Awf of Banu Bakr affirmed Qusai’s right to rule Makkah and hold the custodianship, cleared him of responsibility for the bloodshed of Khuzaa, and imposed blood money upon Khuzaa.
+Settling Quraysh: Qusai brought his close kin of Quraysh to Makkah, settled them around the Haram, and assigned each clan its quarter; those who already held pilgrimage functions, such as an-Nusaa and the families of Safwan, Adwan, and Murrah ibn Awf, kept the rights they had before his rise.
+Qusai’s offices: He founded Dar an-Nadwa on the northern side of the Masjid around the Kaabah, where Quraysh gathered for consultation under his chairmanship; he held the Standard (liwa), with authority to raise the war banner and begin campaigns, and the doorkeeping of the Kaabah (sidana/hijaba), opening and closing its door and seeing to its service and protection.
+Siqaya and rifada: Qusai provided pilgrims with water mixed with dates and raisins, set out in basins, and organized food for pilgrims in need (rifada), funded by a yearly contribution he imposed on Quraysh in the Hajj season.
+Entrusted to Abd Manaf: Reports mention that Qusai entrusted Abd Manaf with the chairmanship of Dar an-Nadwa, the Standard, the doorkeeping, and the siqaya and rifada.
+The pact: After Qusai’s death, the sons of Abd Manaf disputed with the sons of Abd ad-Dar; a reconciliation assigned feeding and watering the pilgrims to the sons of Abd Manaf, while Dar an-Nadwa, the Standard, and the doorkeeping remained with the sons of Abd ad-Dar.
+Hashim’s line: The sons of Abd Manaf drew lots for siqaya and rifada, and the charge fell to Hashim ibn Abd Manaf, then to his brother al-Muttalib ibn Abd Manaf, then to Abd al-Muttalib ibn Hashim, whose sons continued in it until Islam, when Abbas ibn Abd al-Muttalib held the office.
+Clan offices: Casting lots for the idols was assigned to Banu Jumah; recording offerings and sacrifices and judging related disputes to Banu Sahm; consultation in certain matters to Banu Asad; blood money and fines to Banu Taym; the main war banner to Banu Umayyah; organizing infantry and cavalry to Banu Makhzum; and dealings with outsiders to Banu Adi.`,
     briefingHtml: `<div class="h-4"></div>
 <h2 class="seerah-h2">Executive Summary</h2>
 <div class="h-4"></div>
@@ -2212,40 +2046,18 @@ Further rules were also invented regarding consumption from such animals:
 - Common practices included supplication to idols, imitation of sacred rites, offerings at stone altars, and allocations of wealth to deities.
 - The consecration of animals (Bahirah, Saibah, Wasilah, Hami) and related rules were condemned in the Quran (5:103; 6:139) as man-made innovations.
 `,
-    statementOfFactsText: `Amr bin Luhai was a chief of Khuzaa.
-He travelled north toward lands under Byzantine influence.
-He saw people there worshipping idols.
-Amr bin Luhai brought back an idol named Hubal.
-He placed Hubal within the Kaabah.
-He called the people to worship Hubal.
-Idol-worship spread among the people of Makkah.
-Idol-worship spread to other parts of the Hijaz.
-Manat was worshipped at al-Mushallal near Qadid on the coast of the Red Sea.
-al-Lat was in Taif.
-al-Uzza was in the valley of Nakhlah.
-At the time of the conquest of Makkah, there were numerous idols placed around the Kaabah.
-The Prophet ordered that the idols around the Kaabah be destroyed and removed.
-They practiced forms of tawaf around some idols.
-Some people prostrated to idols.
-They slaughtered animals for idols.
-They placed the blood and flesh of sacrificed animals at idol shrines.
-They designated shares of their crops, cattle, and other property for their idols.
-They also ascribed some portions to Allah.
-They often diverted what they claimed for Allah to their idols.
-They did not redirect what was assigned to idols back to Allah.
-They made vows and offerings of certain crops and animals to their idols.
-They claimed that some of these were forbidden to all but those they allowed.
-They declared that some animals were not to be used for work or benefit.
-They designated cattle on which, at slaughtering, the Name of Allah was not pronounced.
-They sacrificed on an-Nusub (stone altars).
-They said that what is in the bellies of certain cattle was for males alone and forbidden to females.
-They said that if it was born dead, all had shares in it.
-They introduced categories of animals dedicated to idols: Bahirah, Saibah, Wasilah, and Hami.
-Bahirah was a she-camel whose ear was slit after certain births and then set free, not to be ridden or shorn, and her milk was restricted except for particular guests.
-Saibah was a she-camel or animal let loose for free grazing and not to be used, in fulfillment of a vow to idols.
-Wasilah was an animal set free based on certain birth patterns.
-Hami was a male camel freed from work after a set number of successful matings.
-These practices concerning dedicated animals were first introduced among the Arabs by Amr bin Luhai.`,
+    statementOfFactsText: `Before the idols: As related in early sources, the Arabs of the Hijaz originally followed the monotheism of Ibrahim and Ismail, centered on Allah’s worship and the rites of the Kaabah.
+Hubal: Amr bin Luhai, a chief of Khuzaa, travelled north toward lands under Byzantine influence, saw people worshipping idols, brought back an idol named Hubal, placed it within the Kaabah, and called people to worship it, so that idol-worship spread in Makkah and to other parts of the Hijaz.
+Manat, al-Lat, and al-Uzza: Manat was worshipped at al-Mushallal near Qadid on the Red Sea coast, al-Lat was in Taif, and al-Uzza was in the valley of Nakhlah.
+Idols at the conquest: At the conquest of Makkah, numerous idols stood around the Kaabah, and the Prophet ordered that they be destroyed and removed.
+Rites at the idols: People made tawaf around some idols, some prostrated to them, they slaughtered animals for them, placed the blood and flesh at the shrines, and sacrificed on an-Nusub (stone altars).
+Shares for idols: They designated shares of their crops, cattle, and other property for their idols and also ascribed some portions to Allah, but they often diverted what they claimed for Allah to the idols and did not redirect what was assigned to the idols back to Allah.
+Vows and restrictions: They made vows and offerings of certain crops and animals to their idols, claimed that some were forbidden to all but those they allowed, declared that some animals were not to be used for work or benefit, and designated cattle on which the Name of Allah was not pronounced at slaughter.
+What is in the womb: They said that what is in the bellies of certain cattle was for males alone and forbidden to females, and that if it was born dead, all had shares in it.
+Dedicated animals: Amr bin Luhai first introduced among the Arabs the categories Bahirah, Saibah, Wasilah, and Hami, which the Quran condemns (5:103; 6:139) as man-made innovations.
+Bahirah: Bahirah was a she-camel whose ear was slit after certain births and then set free, not to be ridden or shorn, with her milk restricted except for particular guests.
+Saibah: Saibah was a she-camel or other animal let loose to graze and not to be used, in fulfillment of a vow to idols.
+Wasilah and Hami: Wasilah was an animal set free based on certain birth patterns, and Hami was a male camel freed from work after a set number of successful matings.`,
     briefingHtml: `<div class="h-4"></div>
 <div class="seerah-callout"><span class="seerah-callout-label">Historical Note</span><span class="seerah-callout-body">This lesson describes broad patterns in pre-Islamic Arabia. Practices varied by tribe, region, and period. Study Note: Seerah lessons complement, and do not replace, the Qur’an, <span class="seerah-concept">Sunnah</span>, or the guidance of qualified scholars. Much of this material is drawn from early Muslim historians and seerah works.</span></div>
 <div class="h-4"></div>
@@ -2500,79 +2312,26 @@ The Sabians, whose beliefs included elements of star-veneration, were present in
 - Jewish, Christian, Magian, and Sabian communities were present, shaped by migrations and imperial influence.
 - The overall environment reflected a departure from pure monotheism (**tawhid**), setting the context—per Islamic sources—for the mission of Prophet Muhammad ﷺ.
 `,
-    statementOfFactsText: `Among their practices was the use of azlam – featherless arrows used for divination – which they kept near their idols.
-Some azlam were marked with terms equivalent to “yes” and “no”.
-Some azlam were left blank.
-They used azlam for decisions such as travel and marriage.
-If the arrow indicated “yes” they would proceed.
-If the arrow indicated “no” they would refrain or delay.
-Other sets of arrows were used in matters related to water, blood-money, and similar disputes.
-These arrows had markings such as “from you”, “not from you”, and “attached”.
-In cases where a child’s lineage was disputed, they brought an offering of camels to the idol Hubal.
-They cast these arrows before Hubal in cases of disputed lineage.
-If the arrow indicated “from you”, the child was counted fully among the tribe.
-If the arrow indicated “not from you”, the child was treated as an ally.
-If the arrow indicated “attached”, he remained in his previous status without confirmed lineage or alliance.
-A soothsayer claimed knowledge of unseen events and hidden matters.
-Diviners claimed the ability to infer hidden facts by hints, signs, or patterns to discover stolen goods and lost items.
-Astrologers observed the stars and their apparent movements and positions.
-Astrologers sought to predict events or link occurrences such as rainfall to star risings.
-Certain days and months were considered unlucky.
-Some animals were regarded as bad signs.
-They believed that the soul of a murdered person left the body and wandered until vengeance was taken.
-For augury, if a bird or animal set loose turned to the right, they went ahead with their plan.
-If the bird or animal turned to the left, they would turn back.
-They made tawaf.
-They came for hajj.
-They stood at Arafah.
-They performed sacrifices.
-The Quraysh would stop at Muzdalifah instead of going with the people to Arafah.
-Some of them refrained from eating dried yogurt during ihram.
-Some of them refrained from eating cooked fat during ihram.
-Some of them refrained from entering tents made of camel hair during ihram.
-Some of them refrained from seeking shade except in stone or brick houses during ihram.
-They prevented pilgrims coming from outside Makkah from eating the food they had brought with them for hajj or umrah.
-They required pilgrims from outside Makkah to perform tawaf in garments belonging to Quraysh.
-If a pilgrim could not obtain such garments, men would circumambulate the Kaabah without clothing.
-If a pilgrim could not obtain such garments, women would circumambulate the Kaabah with only a cloth covering part of their bodies.
-If someone performed tawaf in garments they owned, they considered those clothes thereafter forbidden for ordinary use and would not wear them again.
-During ihram, they would not enter their houses through the doors.
-During ihram, they would enter through openings made in the rear walls.
-Judaism, Christianity, Magianism, and Sabianism were present in parts of Arabia.
-After the destruction of their temple and exile under the Babylonian king, some Jews migrated from Palestine into the Hijaz.
-Some of these Jews settled in the northern regions of the Hijaz.
-After the Roman conquest of Jerusalem and the destruction of the temple under the Roman general Titus, more Jews settled in places like Yathrib, Khaybar, and Tayma.
-They built fortresses and villages.
-They lived in organized communities.
-Some Arab tribes entered into alliances with them.
-Some Arab tribes adopted elements of their religion.
-By the time of the Prophet, Jewish tribes such as Banu an-Nadir, Banu Qurayzah, and Banu Qaynuqa were established in the Hijaz.
-The communities of Khaybar were established in the Hijaz by that time.
-Judaism was introduced into Yemen.
-Asad Abi Karb, from the Himyarite rulers, went north toward Yathrib on campaign.
-Asad Abi Karb came into contact with Jewish scholars in Yathrib.
-Asad Abi Karb embraced Judaism.
-Asad Abi Karb returned to Yemen with learned men from Banu Qurayzah to teach their religion.
-Judaism spread among some of the people of Yemen.
-Yusuf Dhu Nuwas, a descendant of Asad Abi Karb, ruled Yemen.
-Yusuf Dhu Nuwas confronted the Christian community of Najran.
-Yusuf Dhu Nuwas demanded that they adopt Judaism.
-He ordered a trench to be dug and filled with fire.
-He cast into it those who held fast to their faith.
-The Abyssinian presence in Yemen was supported by Christian powers.
-They promoted their religion in Yemen.
-They built a grand church in Yemen.
-Early Seerah sources narrate the attempt by the ruler Abraha to march against the Kaabah.
-Reports mention that a Christian ascetic preacher came to Najran.
-A number of the people of Najran accepted Christianity through his teaching and conduct.
-Arab tribes known for adherence to Christianity included Ghassan, Taghlib, and parts of Tayy.
-Some of the Himyarite rulers adhered to Christianity.
-Groups living near the Roman frontiers adhered to Christianity.
-Magianism spread among some Arabs living close to the Persian domains in parts of Iraq, Bahrain, al-Ahsa, and along the Arabian Gulf coast.
-Some people in Yemen during periods of Persian influence adopted Magian beliefs and practices.
-Early Muslim writers mention Sabian groups in the lands of Iraq and Syria.
-Sabian beliefs combined elements of star-veneration and older religious practices.
-Some followers of Sabianism remained in regions near the Magians in Iraq and along the Gulf.`,
+    statementOfFactsText: `The religious setting: Pre-Islamic Arabia was dominated by idol-worship tied to intercession beliefs, divination, and superstition, a departure from pure monotheism (tawhid) that, in Islamic sources, set the context for the mission of Prophet Muhammad ﷺ.
+Azlam: Among their practices was the use of azlam, featherless arrows kept near the idols; some were marked for “yes” and “no” and some left blank, and they used them for decisions such as travel and marriage, proceeding on “yes” and refraining or delaying on “no.”
+Arrows before Hubal: Other arrows, marked “from you,” “not from you,” and “attached,” were used in disputes over water, blood-money, and the like; when a child’s lineage was disputed they brought camels to Hubal and cast them, counting him fully in the tribe on “from you,” treating him as an ally on “not from you,” and leaving him without confirmed lineage or alliance on “attached.”
+Soothsayers and diviners: A soothsayer claimed knowledge of unseen events and hidden matters, and diviners claimed to infer hidden facts from hints, signs, or patterns in order to find stolen goods and lost items.
+Stars and omens: Astrologers watched the stars to predict events or to link occurrences such as rainfall to star risings; certain days, months, and animals were treated as unlucky, and they believed the soul of a murdered person left the body and wandered until vengeance was taken.
+Augury: If a bird or animal set loose turned to the right, they went ahead with the plan; if it turned to the left, they turned back.
+What remained of the Hajj: They still made tawaf, came for hajj, stood at Arafah, and performed sacrifices, but these rites were heavily corrupted by innovations and prohibitions.
+Quraysh at Muzdalifah: The Quraysh would stop at Muzdalifah instead of going with the people to Arafah.
+Ihram restrictions: During ihram, some refrained from dried yogurt, cooked fat, tents of camel hair, and any shade except stone or brick houses, and they would not enter their houses by the doors but through openings made in the rear walls.
+Tawaf clothing: They prevented pilgrims from outside Makkah from eating the food they had brought, and they required them to perform tawaf in garments belonging to Quraysh; if a pilgrim could not obtain such garments, men circumambulated without clothing and women with only a cloth covering part of their bodies.
+Clothes after tawaf: If someone performed tawaf in garments they owned, those clothes were thereafter treated as forbidden for ordinary use.
+Other religions: Judaism, Christianity, Magianism, and Sabianism were present in parts of Arabia, shaped by migrations and imperial influence.
+Jews in the Hijaz: After the destruction of their temple and exile under the Babylonian king, some Jews migrated from Palestine into the Hijaz and settled in its northern regions; after the Roman conquest of Jerusalem and the destruction of the temple under Titus, more settled in Yathrib, Khaybar, and Tayma, where they built fortresses and villages and lived in organized communities.
+Alliances and tribes: Some Arab tribes entered alliances with them and adopted elements of their religion, and by the time of the Prophet, Banu an-Nadir, Banu Qurayzah, Banu Qaynuqa, and the communities of Khaybar were established in the Hijaz.
+Judaism in Yemen: Asad Abi Karb, a Himyarite ruler, went north toward Yathrib, met Jewish scholars there, embraced Judaism, and returned with learned men from Banu Qurayzah to teach it, so that Judaism spread among some of the people of Yemen.
+Dhu Nuwas: Yusuf Dhu Nuwas, a descendant of Asad Abi Karb, ruled Yemen, confronted the Christians of Najran, demanded that they adopt Judaism, and cast those who held to their faith into a trench he had ordered dug and filled with fire.
+Christianity in Yemen: The Abyssinian presence in Yemen was supported by Christian powers, who promoted their religion and built a grand church; early Seerah sources narrate Abraha’s attempt to march against the Kaabah, and reports mention that a Christian ascetic preacher came to Najran, where a number of people accepted Christianity through his teaching and conduct.
+Christian Arabs: Arab tribes known for adherence to Christianity included Ghassan, Taghlib, and parts of Tayy, along with some Himyarite rulers and groups living near the Roman frontiers.
+Magianism: Magianism spread among some Arabs living close to the Persian domains in parts of Iraq, Bahrain, al-Ahsa, and along the Arabian Gulf coast, and some people in Yemen adopted Magian beliefs during periods of Persian influence.
+Sabianism: Early Muslim writers mention Sabian groups in Iraq and Syria whose beliefs combined star-veneration and older religious practices, and some followers remained in regions near the Magians in Iraq and along the Gulf.`,
     briefingHtml: `<div class="h-4"></div>
 <h2 class="seerah-h2">Executive Summary</h2>
 <div class="h-4"></div>
@@ -2821,33 +2580,21 @@ While adultery and fornication existed in many parts of society, some men and wo
 - The four sacred months functioned as recurring truces that enabled trade and pilgrimage despite frequent inter-tribal hostilities.
 - Clear rules for lineage and paternity were later set, including the principle stated by the Prophet Muhammad ﷺ regarding attribution of children and legal consequences for fornication.
 `,
-    statementOfFactsText: `Authority over the marriage contract rested with the woman’s legal guardian.
-In most cases, the guardian’s decision over marriage was decisive.
-The public framework of marriage was in the guardian’s hands.
-In one form, a man would give his daughter in marriage to another man for an agreed dowry, and the union was publicly acknowledged.
-In one practice, a husband would send his wife after her menstruation to cohabit with a man known for strength or lineage; when she became pregnant, he would resume living with her as his wife, and the child would be attributed to him.
-In one practice, a group of less than ten men would have relations with a single woman; if she bore a child, she would summon them and name one as the father, and he was obliged to accept the attribution.
-In one practice, many men would have relations with a woman who placed a flag at her door; if she gave birth, a knowledgeable person would attribute the child to one of them, and he would accept the child.
-Women accompanied men in warfare.
-Female captives were taken as part of the spoils.
-A man could gather several women in marriage without a fixed upper boundary.
-Some tribes allowed a man to marry two sisters at the same time.
-Some tribes allowed a man to marry the former wives of his father after his father’s death or divorce.
-The power to dissolve the marriage bond was largely in the hands of the husband.
-A husband could divorce and take back his wife repeatedly within the norms accepted by his people.
-Adultery and fornication existed in many parts of society.
-Free women generally had more protection from forced indecency than female slaves.
-Female slaves were often exposed to greater abuse and humiliation.
-Some Arabs buried their daughters alive out of fear of poverty or shame.
-Membership in a tribe bound individuals to mutual defense and support.
-The slogan “Support your brother whether he is an oppressor or oppressed” was taken in its literal tribal sense.
-There were long conflicts between Aws and Khazraj.
-There were long conflicts between Abs and Dhubyan.
-There were long conflicts between Bakr and Taghlib.
-The sacred months were Muharram, Rajab, Dhu al-Qadah, and Dhu al-Hijjah.
-Fighting was suspended during the sacred months.
-During the sacred months, trade and pilgrimage could take place.
-In many situations, women were treated as property to be inherited or disposed of.`,
+    statementOfFactsText: `Guardians and marriage: Authority over the marriage contract rested with the woman’s legal guardian, whose decision was in most cases decisive; in the publicly acknowledged form, a man gave his daughter in marriage for an agreed dowry.
+A husband sending his wife: In one practice, a husband would send his wife after her menstruation to cohabit with a man known for strength or lineage, resume living with her once she was pregnant, and have the child attributed to himself.
+Fewer than ten men: In another practice, a group of fewer than ten men would have relations with one woman; if she bore a child she summoned them, named one as the father, and he was obliged to accept.
+The flag: In another practice, many men would have relations with a woman who placed a flag at her door; if she gave birth, a knowledgeable person attributed the child to one of them, and he accepted the child.
+What Islam kept: With the advent of Islam, only the formal, defined form of marriage remained, and clear rules for lineage and paternity were later set, including a principle stated by the Prophet Muhammad ﷺ on the attribution of children and legal consequences for fornication.
+Plural marriage: A man could gather several women in marriage without a fixed upper boundary; some tribes allowed him to marry two sisters at the same time, and some allowed him to marry his father’s former wives after the father’s death or divorce.
+Women as property: In many situations, women were treated as property to be inherited or disposed of.
+Divorce: The power to dissolve the marriage was largely in the husband’s hands, and he could divorce and take his wife back repeatedly within the norms his people accepted.
+Warfare and captives: Women accompanied men in warfare, and female captives were taken as part of the spoils.
+Adultery and slavery: Adultery and fornication existed in many parts of society; free women generally had more protection from forced indecency than female slaves, who were often exposed to greater abuse and humiliation.
+Daughters buried: Some Arabs buried their daughters alive out of fear of poverty or shame.
+A wide range: Women’s experiences ranged widely, from influence in some noble clans to severe vulnerability in other contexts.
+Tribal loyalty: Membership in a tribe bound people to mutual defense and support, and the slogan “Support your brother whether he is an oppressor or oppressed” was taken in its literal tribal sense.
+Long feuds: There were long conflicts between Aws and Khazraj, between Abs and Dhubyan, and between Bakr and Taghlib.
+Sacred months: The sacred months were Muharram, Rajab, Dhu al-Qadah, and Dhu al-Hijjah; fighting was suspended then, and trade and pilgrimage could take place.`,
     briefingHtml: `<div class="h-4"></div>
 <blockquote>Lesson Purpose Outline key social structures and norms in pre-Islamic Arabia. Highlight how tribal organization shaped conflict and cooperation. Survey marriage and lineage practices to understand the context later addressed by Islamic guidance.</blockquote>
 <div class="h-4"></div>
@@ -3076,24 +2823,14 @@ The source concludes that these ethical qualities—combined with Arabia’s cen
 - Some admired practices were intertwined with wine and gambling, which the Qur'an identifies as having harm outweighing benefit.
 - The source describes Islam as refining and directing existing virtues toward justice and guidance.
 `,
-    statementOfFactsText: `Trade was among the main means of securing daily needs.
-Caravan journeys for commerce depended on the safety of routes and on a measure of peaceful coexistence between tribes.
-The safety of routes and peaceful coexistence between tribes were often lacking except during the sacred months.
-During the sacred months, hostilities were commonly suspended.
-During the sacred months, the Arabs held large seasonal markets and gatherings at Ukaz, Dhu al-Majaz, Majannah, and other places.
-Crafts and small industries were limited.
-More developed crafts such as weaving and tanning on a larger scale were found among people of Yemen, Hirah, and the northern frontier regions near Syria.
-Within the peninsula, there was some farming in oases and fertile valleys.
-Within the peninsula, there was extensive stockbreeding among Bedouin tribes.
-Most women were engaged in spinning and similar work inside the household.
-These economic activities were repeatedly disrupted by raids and wars.
-In general, poverty, hunger, and scarcity of clothing and goods were widespread features across much of Arabia, especially among the desert tribes.
-Only a limited class of merchants and chiefs enjoyed relative wealth compared to the majority.
-Associated with hospitality was the custom of drinking wine.
-Wine was often treated as part of welcoming guests and displaying generosity.
-Drinking wine became a source of boasting in their poetry.
-In the Muallaqat (Suspended Odes), poets frequently described wine sessions and their gatherings.
-Shares won from certain forms of gambling were sometimes given in charity and feeding others.`,
+    statementOfFactsText: `Trade and the sacred months: Trade was a main means of securing daily needs, but caravan commerce depended on safe routes and peaceful coexistence, which were often lacking except during the sacred months, when hostilities were commonly suspended and large seasonal markets were held at Ukaz, Dhu al-Majaz, Majannah, and other places.
+Crafts: Crafts and small industries were limited; weaving and tanning on a larger scale were found among the people of Yemen, Hirah, and the northern frontier regions near Syria.
+Farming, herds, and spinning: Within the peninsula there was some farming in oases and fertile valleys and extensive stockbreeding among Bedouin tribes, and most women were engaged in spinning and similar household work.
+Poverty: Raids and wars repeatedly disrupted these activities, and poverty, hunger, and scarcity of clothing and goods were widespread across much of Arabia, especially among the desert tribes, while only a limited class of merchants and chiefs enjoyed relative wealth.
+Admired virtues: Core virtues—hospitality, covenant-keeping, honor, determination, and forbearance—were strongly valued, and the source describes Islam as refining and directing those virtues toward justice and guidance.
+Wine: Hospitality was associated with drinking wine, which was often treated as part of welcoming guests and displaying generosity and became a source of boasting in poetry; in the Muallaqat (Suspended Odes), poets frequently described wine sessions and their gatherings.
+Gambling: Shares won from certain forms of gambling were sometimes given in charity and in feeding others.
+Wine and gambling in the Qur'an: Some admired practices were intertwined with wine and gambling, which the Qur'an identifies as having harm that outweighs their benefit.`,
     briefingHtml: `<div class="h-4"></div>
 <h2 class="seerah-h2">Lesson Purpose</h2>
 <div class="h-4"></div>
@@ -3347,47 +3084,13 @@ This level carries the highest degree of confidence and is relied upon by schola
 
 The preserved lineage of Prophet Muhammad ﷺ reflects a careful scholarly method. The chain to Adnan is a well-established portion, while the ancestries from Adnan to Ibrahim and from Ibrahim to Adam are affirmed in general but presented as transmitted genealogical traditions, without the same level of precision or consensus.
 `,
-    statementOfFactsText: `The scholars of Seerah and genealogy have mentioned three levels of detail.
-The first level traces his ancestry back to Adnan.
-The first level is agreed upon and affirmed by the leading scholars of lineage.
-This is the portion relied upon and transmitted with consistency in the early books.
-It is to this point that the early authorities frequently traced his ancestry.
-The early scholars agree in principle that Adnan is from the descendants of Ismail (Ishmael) son of Ibrahim (Abraham).
-They affirmed that Adnan is from the progeny of Qaidar (Kedar) son of Ismail (Ishmael).
-The early scholars did not agree upon a single, precise and fully authenticated list of all the forefathers between Adnan and Ismail.
-The detailed enumeration between Adnan and Ismail was treated as narrated from earlier writings and reports.
-The chains from Ibrahim back to Adam were taken from earlier transmitted histories.
-The chains from Ibrahim back to Adam do not carry the same degree of precision and agreement as the portion of lineage up to Adnan.
-The detailed naming of every ancestor between Ibrahim and Adam is not treated as an exact, fully authenticated list.
-Muhammad bin Abdullah.
-Abdullah bin Abdul-Muttalib.
-Abdul-Muttalib’s name was Shaiba.
-Abdul-Muttalib bin Hashim.
-Hashim’s name was Amr.
-Hashim bin Abd Manaf.
-Abd Manaf was called al-Mugheera.
-Abd Manaf bin Qusai.
-Qusai was also called Zaid.
-Qusai bin Kilab.
-Kilab bin Murra.
-Murra bin Kab.
-Kab bin Luyy.
-Luyy bin Ghalib.
-Ghalib bin Fihr.
-Fihr was called Quraysh.
-The tribe was named after Fihr.
-Fihr bin Malik.
-Malik bin an-Nadr.
-an-Nadr was called Qais.
-an-Nadr bin Kinanah.
-Kinanah bin Khuzaimah.
-Khuzaimah bin Mudrikah.
-Mudrikah was called Amir.
-Mudrikah bin Ilyas.
-Ilyas bin Mudar.
-Mudar bin Nizar.
-Nizar bin Maad.
-Maad bin Adnan.`,
+    statementOfFactsText: `Three levels: The scholars of Seerah and genealogy distinguish three levels of detail in the ancestry of the Prophet Muhammad ﷺ, and they distinguish what is established from what is transmitted tradition.
+Up to Adnan: The lineage from him back to Adnan is the level agreed upon and affirmed by the leading scholars of lineage, the portion relied upon and transmitted with consistency in the early books.
+Adnan to Ismail: The early scholars agree in principle that Adnan is from the descendants of Ismail (Ishmael) son of Ibrahim (Abraham), and they affirmed that he is from the progeny of Qaidar (Kedar) son of Ismail, but they did not agree on a single, precise, fully authenticated list of every forefather between Adnan and Ismail; that enumeration was treated as narrated from earlier writings and reports.
+Ibrahim to Adam: The chains from Ibrahim back to Adam were taken from earlier transmitted histories and do not carry the same precision and agreement as the lineage up to Adnan; naming every ancestor between Ibrahim and Adam is not treated as an exact, fully authenticated list.
+From Muhammad to Hashim: Muhammad bin Abdullah; Abdullah bin Abdul-Muttalib, whose name was Shaiba; Abdul-Muttalib bin Hashim, whose name was Amr; Hashim bin Abd Manaf, who was called al-Mugheera.
+From Abd Manaf to Fihr: Abd Manaf bin Qusai, who was also called Zaid; Qusai bin Kilab; Kilab bin Murra; Murra bin Kab; Kab bin Luyy; Luyy bin Ghalib; Ghalib bin Fihr, who was called Quraysh, the name the tribe took from him.
+From Fihr to Adnan: Fihr bin Malik; Malik bin an-Nadr, who was called Qais; an-Nadr bin Kinanah; Kinanah bin Khuzaimah; Khuzaimah bin Mudrikah, who was called Amir; Mudrikah bin Ilyas; Ilyas bin Mudar; Mudar bin Nizar; Nizar bin Maad; Maad bin Adnan.`,
     briefingHtml: `<div class="h-4"></div>
 <h2 class="seerah-h2">Overview</h2>
 <div class="h-4"></div>
@@ -3617,67 +3320,26 @@ Abdullah, the son of Abd al-Muttalib and Fatimah bint Amr of the Banu Makhzum cl
 - The episode of Abdullah’s ransom is often linked to the diyah valuation and is cited in Seerah as part of the Prophet’s ﷺ noble ancestry.
 - Reports about specific details in these events vary; the core themes are preserved in Seerah, with Surah Al-Fil referencing the failed attack on the Kaabah.
 `,
-    statementOfFactsText: `The family of the Prophet Muhammad is known as the Hashimite family, named after his grandfather Hashim bin Abd Manaf.
-Hashim held the responsibility of providing food and water to the pilgrims who came to the Sacred House.
-This office came to Hashim when the descendants of Abd Manaf and the descendants of Abd ad-Dar agreed to divide the main honors and duties among themselves.
-Hashim’s given name was Amr.
-Hashim traveled to Syria on trading expeditions.
-During one of these journeys, Hashim passed through Yathrib (later Madinah), where he married Salma bint Amr from Banu Adi bin an-Najjar.
-After marrying Salma bint Amr in Yathrib, Hashim continued on a further journey toward the north.
-According to early Seerah accounts, Hashim died in the region of Gaza in the land of Palestine.
-After Hashim’s death, Salma gave birth in Yathrib to a son whom she named Shaiba.
-Shaiba later became known as Abd al-Muttalib.
-Shaiba grew up in the house of his maternal relatives in Yathrib.
-At first the family of Hashim in Makkah did not know of Shaiba’s birth.
-Reports mention that Hashim had sons including Asad, Abu Saifi, Nadla, and Abd al-Muttalib.
-After the death of Hashim, the office of providing food and water to the pilgrims passed to his brother al-Muttalib bin Abd Manaf.
-When Abd al-Muttalib (Shaiba) reached boyhood in Yathrib, news of him reached his uncle al-Muttalib.
-Al-Muttalib went to Yathrib, recognized his nephew, and took him to Makkah.
-When al-Muttalib entered Makkah with the boy riding behind him, people began calling the boy “the servant of al-Muttalib” (Abd al-Muttalib).
-The name Abd al-Muttalib remained with him.
-Abd al-Muttalib grew up under the care of his uncle al-Muttalib until the latter died.
-Alliances were formed in Makkah in which Banu Hashim and their supporters stood together in the House of Nadwah.
-Abd al-Muttalib lived to witness the rediscovery of Zamzam.
-Abd al-Muttalib lived to witness the incident of the Elephant.
-According to early Seerah accounts, Abd al-Muttalib dug for the well of Zamzam in a specific location near the Kaabah.
-When Abd al-Muttalib dug near the Kaabah, he found water.
-According to early Seerah accounts, items said to have been buried there by Jurhum, including metal objects and valuables, were found when Zamzam was dug.
-The custom of providing Zamzam water to pilgrims became associated with the household of Abd al-Muttalib.
-When Zamzam flowed, some people of Quraysh demanded a share in its control.
-A dispute arose over Zamzam, and the parties agreed to seek judgment from a woman known among the Arabs for giving rulings in such matters.
-Abd al-Muttalib retained the custodianship of Zamzam.
-Some early reports mention that Abd al-Muttalib vowed that if he were granted ten grown sons he would offer one of them as a sacrifice.
-Abraha al-Habashi was the Abyssinian governor in Yemen.
-Abraha built a church in Sana.
-Abraha set out with a force that included at least one large elephant and advanced northwards until he encamped near Makkah.
-The people of Makkah withdrew to the surrounding hills and high places.
-Early Seerah narrations mention that when they tried to drive the main elephant towards the Kaabah, it refused to advance while moving when directed elsewhere.
-Early Seerah narrations state that the army was struck and destroyed so that most of its soldiers perished and the remainder fled in a ruined state.
-Early Seerah narrations state that Abraha did not survive long afterward.
-Quraysh and the people of Makkah returned to their homes after the incident of the Elephant.
-The incident of the Elephant is generally dated to the year later known among the Arabs as the “Year of the Elephant.”
-The incident of the Elephant occurred not long before the birth of the Prophet Muhammad.
-Abd al-Muttalib had sons including al-Harith, Abu Talib, Abdullah, Hamzah, and al-Abbas.
-Abd al-Muttalib had daughters including Safiyyah and Arwa.
-Abdullah, the father of the Prophet Muhammad, was one of the sons of Abd al-Muttalib.
-Abdullah’s mother was Fatimah bint Amr bin Aid bin Imran bin Makhzum, from Banu Makhzum.
-According to early Seerah accounts, Abd al-Muttalib cast lots between his sons using arrows, and the lot fell upon Abdullah.
-According to early Seerah accounts, Abd al-Muttalib took Abdullah toward the Kaabah with the intention of fulfilling his vow, but his family and people objected.
-They agreed to consult a woman known for giving judgments in such matters.
-According to these reports, she instructed them to draw lots between Abdullah and a specified number of camels and to increase the number of camels if the lot continued to fall upon Abdullah.
-The drawing was repeated while the number of camels was increased in stages.
-The lot finally fell on the camels when they had reached one hundred.
-The camels were then slaughtered and Abdullah’s life was spared.
-Seerah writers link the blood-money (diyah) of one hundred camels with the incident of Abdullah.
-Abd al-Muttalib arranged for Abdullah to marry Aminah bint Wahb bin Abd Manaf bin Zuhrah bin Kilab, who was from Banu Zuhrah.
-Abdullah and Aminah were married in Makkah.
-Not long after the marriage, Abdullah traveled on a journey related to trade.
-Some reports mention that Abdullah headed towards the north and passed through Yathrib, where he fell ill and died.
-Other reports mention that Abdullah’s journey was toward Syria and that he died in Yathrib on the way back.
-Abdullah was buried in Yathrib.
-Abdullah passed away while Aminah was pregnant with the Prophet Muhammad, or shortly after she became so.
-Abdullah left behind a few animals and a servant woman named Barakah, known later as Umm Ayman.
-Barakah remained in the household and later cared for the Prophet Muhammad in his early years.`,
+    statementOfFactsText: `The Hashimite family: The family of the Prophet Muhammad ﷺ is known as the Hashimite family, named after his grandfather Hashim bin Abd Manaf, whose given name was Amr and who was known for serving pilgrims and for trade.
+Hashim’s office: Hashim held the responsibility of providing food and water to the pilgrims at the Sacred House, an office that came to him when the descendants of Abd Manaf and the descendants of Abd ad-Dar agreed to divide the main honors and duties.
+Hashim’s marriage and death: Hashim traveled to Syria on trading expeditions; on one journey he passed through Yathrib (later Madinah), married Salma bint Amr from Banu Adi bin an-Najjar, and continued north, and according to early Seerah accounts he died in the region of Gaza in Palestine.
+Shaiba’s birth: After Hashim’s death, Salma gave birth in Yathrib to a son she named Shaiba, later known as Abd al-Muttalib; he grew up with his maternal relatives, and at first the family of Hashim in Makkah did not know of his birth.
+Hashim’s sons: Reports mention that Hashim had sons including Asad, Abu Saifi, Nadla, and Abd al-Muttalib.
+The name Abd al-Muttalib: After Hashim’s death the office of feeding and watering the pilgrims passed to his brother al-Muttalib bin Abd Manaf, who, when Shaiba reached boyhood, went to Yathrib and brought him to Makkah; people who saw the boy riding behind him called him “the servant of al-Muttalib,” and that name remained.
+Raised by his uncle: Abd al-Muttalib grew up under the care of his uncle al-Muttalib until the uncle died.
+Banu Hashim in the Nadwah: Alliances were formed in Makkah in which Banu Hashim and their supporters stood together in the House of Nadwah.
+Rediscovery of Zamzam: Abd al-Muttalib lived to witness the rediscovery of Zamzam; according to early Seerah accounts he dug for it in a specific place near the Kaabah, found water, and items said to have been buried there by Jurhum, including metal objects and valuables, were found.
+Custodianship of Zamzam: Providing Zamzam water to pilgrims became associated with his household; when the well flowed, some of Quraysh demanded a share, the parties agreed to seek judgment from a woman known among the Arabs for giving rulings, and Abd al-Muttalib retained the custodianship.
+Abraha’s march: Abraha al-Habashi, the Abyssinian governor in Yemen, built a church in Sana and advanced north with a force that included at least one large elephant until he encamped near Makkah, while the people of Makkah withdrew to the surrounding hills.
+The army destroyed: Early Seerah narrations mention that the main elephant refused to advance toward the Kaabah though it moved when directed elsewhere, that the army was struck so that most of its soldiers perished and the rest fled in a ruined state, and that Abraha did not survive long afterward.
+Year of the Elephant: Quraysh and the people of Makkah returned home; the incident is generally dated to the year the Arabs later called the “Year of the Elephant,” not long before the birth of the Prophet Muhammad ﷺ, and Surah Al-Fil refers to the failed attack on the Kaabah.
+Abd al-Muttalib’s children: His sons included al-Harith, Abu Talib, Abdullah, Hamzah, and al-Abbas, and his daughters included Safiyyah and Arwa; Abdullah’s mother was Fatimah bint Amr bin Aid bin Imran bin Makhzum, from Banu Makhzum.
+The vow: Some early reports mention that Abd al-Muttalib vowed that if he were granted ten grown sons he would offer one of them as a sacrifice; according to early Seerah accounts he cast lots with arrows, the lot fell on Abdullah, and he took him toward the Kaabah to fulfill the vow until family and people objected.
+One hundred camels: They agreed to consult a woman known for giving judgments; according to these reports she instructed them to draw lots between Abdullah and a specified number of camels, increasing the camels whenever the lot fell on Abdullah, until the lot fell on the camels at one hundred, the camels were slaughtered, and Abdullah’s life was spared.
+The diyah: Seerah writers link the blood-money (diyah) of one hundred camels with the incident of Abdullah.
+Marriage to Aminah: Abd al-Muttalib arranged Abdullah’s marriage to Aminah bint Wahb bin Abd Manaf bin Zuhrah bin Kilab, from Banu Zuhrah, and they were married in Makkah.
+Abdullah’s death: Not long after the marriage, Abdullah traveled on a trading journey; some reports say he headed north, passed through Yathrib, fell ill, and died, while other reports say the journey was toward Syria and he died in Yathrib on the way back, and he was buried there.
+What he left: He passed away while Aminah was pregnant with the Prophet Muhammad ﷺ, or shortly after she became so, and he left a few animals and a servant woman named Barakah, later known as Umm Ayman, who remained in the household and later cared for the Prophet ﷺ in his early years.`,
     briefingHtml: `<div class="h-4"></div>
 <h2 class="seerah-h2">Lesson Overview</h2>
 <div class="h-4"></div>
@@ -4011,103 +3673,32 @@ All his sons died in childhood. All four daughters accepted Islam and migrated. 
 - He married Khadijah bint Khuwaylid at twenty-five; all his children except Ibrahim were from this marriage, and he married no other woman during her lifetime.
 - At about thirty-five, he resolved the dispute over placing the Black Stone during the Kaabah’s rebuilding with a solution that honored all parties.
 `,
-    statementOfFactsText: `Muhammad was born in the quarter of Banu Hashim in Makkah.
-He was born on a Monday in the month of Rabi al-Awwal.
-He was born in the Year of the Elephant.
-According to the historians of Seerah, the Year of the Elephant corresponds approximately to 570–571 CE.
-The precise Gregorian date of his birth is not established by any Islamic textual proof.
-His mother was Aminah bint Wahb.
-His grandfather was Abd al-Muttalib.
-Abd al-Muttalib took the newborn to the Kaabah.
-Abd al-Muttalib gave him the name Muhammad.
-The name Muhammad was rare among the Arabs at that time.
-It was the practice of the Arabs to circumcise male children.
-Seerah reports mention that he was circumcised in his infancy according to the custom of his people.
-The first woman to nurse him after his mother was Thuwaibah, the servant woman of Abu Lahab.
-Thuwaibah had previously nursed Hamzah bin Abd al-Muttalib.
-After that, Thuwaibah also nursed Abu Salamah bin Abd al-Asad.
-Hamzah bin Abd al-Muttalib and Abu Salamah bin Abd al-Asad became his foster-brothers through breastfeeding.
-It was the custom of the Arabs of Quraysh to send their newborns to the desert to be raised by Bedouin wet nurses.
-Muhammad was entrusted to Halimah bint Abi Dhuayb from Banu Sa’d bin Bakr.
-Her husband was al-Harith bin Abd al-Uzza, known as Abu Kabshah, from the same tribe.
-Among his foster-siblings in that household were Abdullah bin al-Harith, Anisah bint al-Harith, and ash-Shayma (Hudhafah or Judhama bint al-Harith).
-Abu Sufyan bin al-Harith bin Abd al-Muttalib was also nursed by Halimah.
-Hamzah bin Abd al-Muttalib was his foster-brother through both Thuwaibah and Halimah.
-Halimah reached Makkah with other women of Banu Sa’d looking for children to nurse.
-When the wet nurses learned that Muhammad was an orphan, most of them declined.
-Halimah took the orphan child.
-He remained with Halimah for about two years, until he was weaned.
-He was brought back to his mother, Aminah, in Makkah.
-He returned with Halimah and remained among Banu Sa’d.
-Halimah returned him to his mother.
-He stayed with his mother Aminah in Makkah until he was about six years old.
-Aminah traveled to visit the grave of her husband Abdullah in Yathrib.
-She traveled with her son Muhammad and the servant woman Umm Ayman.
-She stayed in Yathrib for some days.
-On the way back toward Makkah, Aminah died at a place called Abwa, between Makkah and Madinah.
-Umm Ayman brought him back to Makkah.
-After the death of his mother, his grandfather Abd al-Muttalib took him into his care.
-Abd al-Muttalib had a mat placed for him in the shade of the Kaabah.
-He remained in his grandfather’s care until he was about eight years old.
-Abd al-Muttalib died in Makkah.
-The guardianship of the boy passed to his uncle Abu Talib.
-Abu Talib was the full brother of his father Abdullah.
-When he was about twelve years old, he accompanied his uncle Abu Talib on a trade journey to Syria.
-They reached the area of Busra in the land of Sham.
-A monk living in a cell there is referred to in the Seerah as Bahira.
-These details are reported in Seerah books and are not supported by sahih hadith with full chains.
-When he was in his mid-teens, wars known as al-Fijar broke out between Quraysh with their allies from Banu Kinana and the tribes of Qais Aylan.
-They were called Fijar because fighting occurred in the Sacred Months.
-The wars lasted several years with casualties on both sides.
-According to early Seerah reports, he was present with his uncles in some of these encounters but did not fight.
-He gathered arrows that fell and handed them to his uncles.
-Representatives from Banu Hashim, Banu al-Muttalib, Banu Asad bin Abd al-Uzza, Banu Zuhrah bin Kilab, and Banu Taym bin Murrah gathered in the house of Abdullah bin Judan at-Taymi.
-They agreed to a covenant to stand together to give the right to anyone who had been wronged in Makkah and to resist any oppressor until the right was restored.
-Muhammad attended this pact in his youth.
-A merchant from Yemen (from Zubaid) sold his goods to al-As bin Wail as-Sahmi, who refused to pay him.
-Those who later formed the pact gathered and compelled al-As to pay his due.
-In his youth, he worked as a shepherd.
-He tended sheep for the people of Makkah for a small wage.
-Later, he became involved in trade.
-He was called al-Amin among Quraysh.
-At about the age of twenty-five, he was hired by Khadijah bint Khuwaylid.
-Khadijah engaged in trade and gave her capital to men of Quraysh to trade with on a profit-sharing basis.
-She sent him an offer to trade with her goods to Syria and sent her servant Maysarah with him.
-He traveled as a merchant with her wealth.
-Nafisah bint Munyah spoke to him about marriage and conveyed Khadijah’s desire.
-He agreed and asked his uncles to approach her family.
-His uncles, led by Abu Talib, proposed on his behalf.
-The marriage was concluded, and he married Khadijah.
-The dowry was paid.
-Seerah books mention that the dowry was of livestock and goods.
-Some narrations mention a number of camels.
-Khadijah was about forty years old according to most Seerah reports.
-She was the first woman he married.
-He took no other wife during her lifetime.
-From Khadijah he had all his children except Ibrahim.
-His children from Khadijah were al-Qasim, Zaynab, Ruqayyah, Umm Kulthum, Fatimah, and Abdullah.
-Abdullah was also called at-Tayyib and at-Tahir in some reports.
-All his sons died in childhood.
-All his daughters embraced Islam and migrated with him.
-All his daughters died before him except Fatimah.
-Fatimah died about six months after his death.
-When he was about thirty-five, Quraysh decided to rebuild the Kaabah.
-Before this, the structure was relatively low and roofless.
-A flood that struck Makkah had weakened the walls of the Kaabah.
-Quraysh decided to demolish the damaged structure and rebuild it.
-They agreed that no money used in rebuilding should be from prostitution, usury, or injustice.
-Al-Walid bin al-Mughirah struck the wall and removed some stones.
-The people proceeded with the demolition until they reached the firm foundations.
-They divided the work among the clans of Quraysh, each tribe taking responsibility for one side of the Kaabah.
-A skilled builder from the Romans was brought in to help in the construction.
-They raised the walls higher than before and roofed the structure with wooden beams supported by columns.
-A dispute arose among the leaders of Quraysh over placing the Black Stone in its position in the eastern corner.
-Abu Umayyah bin al-Mughirah suggested that they accept as judge the first person who entered the Sacred Mosque.
-The first to enter was Muhammad.
-He asked for a cloth, placed the Black Stone in the middle of it, and called the chiefs of the clans to hold the edges of the cloth together and lift it.
-When they raised it to the proper height, he took the Stone with his own hands and placed it in its position in the wall.
-Because their lawful funds were not sufficient to rebuild the Kaabah fully upon the original foundations, Quraysh excluded a portion on the northern side known as al-Hijr or al-Hatim from the enclosed building.
-Quraysh raised the door above ground level so that only those whom they allowed could enter.`,
+    statementOfFactsText: `Birth: Muhammad ﷺ was born in the quarter of Banu Hashim in Makkah, on a Monday in Rabi al-Awwal in the Year of the Elephant; according to the historians of Seerah that year corresponds approximately to 570–571 CE, but the precise Gregorian date is not established by any Islamic textual proof.
+Name: His mother was Aminah bint Wahb, and his grandfather Abd al-Muttalib took the newborn to the Kaabah and named him Muhammad, a name rare among the Arabs at that time.
+Circumcision: It was the practice of the Arabs to circumcise male children, and Seerah reports mention that he was circumcised in infancy according to the custom of his people.
+Thuwaibah: The first woman to nurse him after his mother was Thuwaibah, the servant of Abu Lahab, who had previously nursed Hamzah bin Abd al-Muttalib and afterward nursed Abu Salamah bin Abd al-Asad, so both became his foster-brothers.
+Sent to the desert: It was the custom of Quraysh to send newborns to the desert to be raised by Bedouin wet nurses, and he was entrusted to Halimah bint Abi Dhuayb of Banu Sa’d bin Bakr, whose husband was al-Harith bin Abd al-Uzza, known as Abu Kabshah.
+Foster family: Among his foster-siblings in that household were Abdullah bin al-Harith, Anisah bint al-Harith, and ash-Shayma (Hudhafah or Judhama bint al-Harith); Abu Sufyan bin al-Harith bin Abd al-Muttalib was also nursed by Halimah, and Hamzah was his foster-brother through both Thuwaibah and Halimah.
+Why Halimah took him: Halimah came to Makkah with other women of Banu Sa’d looking for children to nurse; when they learned he was an orphan most declined, and Halimah took him. Reports mention blessings in her household, and the opening of the chest is narrated in Sahih Muslim.
+Years with Banu Sa’d: He remained with Halimah about two years, until he was weaned, was brought back to Aminah, then returned with Halimah and stayed among Banu Sa’d until she brought him back to his mother.
+Aminah’s death: He stayed with Aminah in Makkah until about six; she traveled with him and the servant Umm Ayman to visit Abdullah’s grave in Yathrib, stayed some days, and died on the way back at Abwa, between Makkah and Madinah, and Umm Ayman brought him back to Makkah.
+Grandfather, then uncle: Abd al-Muttalib took him into his care and had a mat placed for him in the shade of the Kaabah; he remained there until about eight, when Abd al-Muttalib died in Makkah, and guardianship passed to his uncle Abu Talib, the full brother of Abdullah.
+The journey to Busra: At about twelve he accompanied Abu Talib on a trade journey to Syria, and they reached Busra in the land of Sham, where a monk living in a cell is referred to in the Seerah as Bahira; these details are reported in Seerah books and are not supported by sahih hadith with full chains.
+Harb al-Fijar: In his mid-teens, wars known as al-Fijar broke out between Quraysh and their allies from Banu Kinana and the tribes of Qais Aylan; they were called Fijar because the fighting occurred in the Sacred Months, and they lasted several years with casualties on both sides.
+His part in Fijar: According to early Seerah reports, he was present with his uncles in some of these encounters but did not fight; he gathered arrows that fell and handed them to his uncles.
+The wronged merchant: A merchant from Yemen, from Zubaid, sold his goods to al-As bin Wail as-Sahmi, who refused to pay, and those who later formed the pact gathered and compelled al-As to pay his due.
+The Confederacy of al-Fudul: Representatives of Banu Hashim, Banu al-Muttalib, Banu Asad bin Abd al-Uzza, Banu Zuhrah bin Kilab, and Banu Taym bin Murrah gathered in the house of Abdullah bin Judan at-Taymi and covenanted to stand together so that anyone wronged in Makkah would receive his right and any oppressor would be resisted until it was restored; Muhammad ﷺ attended this pact in his youth and praised the Confederacy of al-Fudul.
+Shepherd and merchant: In his youth he tended sheep for the people of Makkah for a small wage, and later he became involved in trade; Quraysh called him al-Amin, the trustworthy one.
+Khadijah’s caravan: At about twenty-five he was hired by Khadijah bint Khuwaylid, who gave her capital to men of Quraysh to trade on a profit-sharing basis; she sent him with her goods to Syria and sent her servant Maysarah with him.
+The marriage: Nafisah bint Munyah spoke to him about marriage and conveyed Khadijah’s desire; he agreed, and his uncles, led by Abu Talib, proposed on his behalf, and the marriage was concluded.
+The dowry and her age: The dowry was paid; Seerah books mention livestock and goods, and some narrations mention a number of camels. According to most Seerah reports Khadijah was about forty.
+His only wife in her lifetime: She was the first woman he married, and he took no other wife during her lifetime; all his children except Ibrahim were from her.
+Their children: From Khadijah he had al-Qasim, Zaynab, Ruqayyah, Umm Kulthum, Fatimah, and Abdullah, who in some reports was also called at-Tayyib and at-Tahir; all his sons died in childhood.
+His daughters: All his daughters embraced Islam and migrated with him; all of them died before him except Fatimah, who died about six months after his death.
+Rebuilding the Kaabah: At about thirty-five, Quraysh decided to rebuild the Kaabah, which had been relatively low and roofless and whose walls a flood had weakened; they agreed that no money used should come from prostitution, usury, or injustice.
+The work: Al-Walid bin al-Mughirah struck the wall and removed some stones, and the people demolished down to the firm foundations, dividing the work so that each clan took one side; a skilled builder from the Romans helped them raise the walls higher than before and roof the structure with wooden beams on columns.
+al-Hijr: Because their lawful funds were not enough to rebuild the Kaabah fully on its original foundations, Quraysh left out a portion on the northern side known as al-Hijr or al-Hatim, and they raised the door above ground level so that only those they allowed could enter.
+The Black Stone: A dispute arose over placing the Black Stone in the eastern corner; Abu Umayyah bin al-Mughirah suggested that the first person to enter the Sacred Mosque should judge, and the first to enter was Muhammad ﷺ, who placed the Stone on a cloth, had the chiefs of the clans lift it together, and set it in the wall with his own hands.`,
     briefingHtml: `<div class="h-4"></div>
 <h2 class="seerah-h2">Executive Summary</h2>
 <div class="h-4"></div>
@@ -4393,21 +3984,12 @@ The source concludes that these traits were widely known and formed the fundamen
 - Khadijah’s testimony confirms that these virtues were long-standing and publicly known.
 - The source attributes his protection from open obscenities and abominable practices to the direct care of Allah.
 `,
-    statementOfFactsText: `Muhammad did not drink wine.
-Muhammad did not eat meat sacrificed to idols.
-Muhammad did not attend the festivals of idol-worship.
-Quraysh were rebuilding the Kaabah.
-Al-Abbas was Muhammad’s uncle.
-Muhammad carried stones with al-Abbas.
-Al-Abbas said to Muhammad, "Place your waistcloth on your neck to protect you from the stones."
-When Muhammad did so, his private area became uncovered.
-Muhammad fell to the ground with his gaze turned toward the sky.
-When Muhammad regained consciousness he called out, "My waistcloth! My waistcloth!"
-Muhammad immediately covered himself.
-After that, Muhammad’s nakedness was never seen.
-Muhammad’s people gave him the title "al-Amin" – the trustworthy one.
-Muhammad returned from Hira trembling.
-Muhammad’s wife was Khadijah.`,
+    statementOfFactsText: `Before prophethood: The Prophet’s ﷺ integrity, modesty, and truthfulness were established before prophethood and recognized by his community, who gave him the title “al-Amin,” the trustworthy one.
+What he avoided: He did not drink wine, did not eat meat sacrificed to idols, and did not attend the festivals of idol-worship, and he stayed away from idolatry, superstitions, common vices, and their rituals.
+Allah’s care: The source attributes his protection from open obscenities and abominable practices to the direct care of Allah.
+The waistcloth: While Quraysh were rebuilding the Kaabah, he carried stones with his uncle al-Abbas, who told him to place his waistcloth on his neck to protect him from the stones; when he did so his private area became uncovered, he fell to the ground with his gaze toward the sky, and on regaining consciousness he called out, “My waistcloth! My waistcloth!” and covered himself at once.
+After that day: After that incident, his nakedness was never seen.
+Khadijah’s testimony: He returned from Hira trembling, and his wife was Khadijah; her testimony confirms that these virtues were long-standing and publicly known.`,
     briefingHtml: `<div class="h-4"></div>
 <h2 class="seerah-h2">Lesson Purpose</h2>
 <p class="seerah-p">Present the established character and conduct of <span class="seerah-prophet">Prophet Muhammad ﷺ</span> in his youth—before prophethood—as described in the source text.</p>
@@ -4598,31 +4180,16 @@ Among the early chapters revealed were those intended to console and reassure th
 - A pause in revelation brought the Prophet ﷺ grief until the opening verses of Surah al-Muddaththir directed him to arise and warn, marking the start of the public call.
 - Surah al-Duha offered divine reassurance, addressing claims that he had been forsaken.
 `,
-    statementOfFactsText: `He approached the age of forty.
-He would leave Makkah with simple provisions of food and water and head toward the surrounding hills and ravines.
-The Cave of Hira is on Mount al-Nur, outside Makkah.
-According to early seerah accounts, his most frequent retreat was the Cave of Hira on Mount al-Nur, outside Makkah.
-He would spend successive nights in the Cave of Hira.
-He would return to Khadijah to replenish his provisions.
-He especially did this during the month of Ramadan.
-According to the report of Aishah in the two Sahihs, the beginning of revelation came in the form of true dreams.
-According to the report of Aishah in the two Sahihs, he would retreat to the Cave of Hira for a number of nights at a time with his provisions.
-According to the report of Aishah in the two Sahihs, he would return to Khadijah to take more provisions.
-He returned from the cave and came to Khadijah.
-He said, “Cover me, cover me.”
-Khadijah then took him to her cousin Waraqah ibn Nawfal.
-Waraqah ibn Nawfal had embraced the Christian faith.
-Waraqah ibn Nawfal would write from the Gospel in Arabic.
-Shortly thereafter, Waraqah passed away.
-Revelation paused for a period.
-According to Jabir ibn Abdillah in the two Sahihs, while he was walking he heard a voice from the sky.
-He returned to his family saying, “Cover me, cover me.”
-They covered him.
-Jabir clarified that the first part of the Quran revealed was, “Read in the name of your Lord.”
-Jabir clarified that after the pause in revelation, the verses at the beginning of Surah al-Muddaththir were revealed.
-Among the early chapters revealed was Surah al-Duha.
-Jundub ibn Sufyan reported that he once fell ill and did not stand for night prayer for two or three nights.
-A woman from among the idolaters said, “O Muhammad, I think your companion (or: your devil) has forsaken you.”`,
+    statementOfFactsText: `Age of forty: As he approached forty, seclusion became beloved to him. It prepared him for prophethood and turned his heart toward his Lord.
+Cave of Hira: His usual retreat was the Cave of Hira on Mount al-Nur, outside Makkah.
+Retreats in Hira: He stayed for successive nights, especially in Ramadan, returning to Khadijah to replenish his provisions.
+True dreams: The beginning of revelation came as true dreams, as clear as the break of dawn.
+First revelation: In the cave the angel commanded “Read” three times, then recited the opening of Surah al-‘Alaq.
+Khadijah’s support: He returned trembling and said, “Cover me, cover me.” She reassured him and took him to Waraqah.
+Waraqah’s testimony: Waraqah named the visitor the Namus sent to Musa, and said the Prophet’s people would drive him out.
+The pause: Revelation then ceased for a time, and that pause grieved him.
+Public call: After the pause, the opening of Surah al-Muddaththir told him to arise and warn.
+Surah al-Duha: When he was mocked for missing the night prayer, Allah revealed Surah al-Duha to reassure him.`,
     briefingHtml: `<div class="h-4"></div>
 <h2 class="seerah-h2">Lesson Overview</h2>
 <div class="h-4"></div>
@@ -4874,24 +4441,17 @@ These commands collectively marked the start of the Prophet’s ﷺ open call wi
 - Revelation came in multiple established forms; the “ringing bell” form was the most intense upon him.
 - The initial commands emphasized warning, magnifying Allah, purity, shunning idolatry, sincerity, and patient perseverance.
 `,
-    statementOfFactsText: `The first revelation was in the Cave of Ḥirā’.
-Ibn Saʿd narrated from Ibn ʿAbbās that this pause lasted for some days.
-Jābir ibn ʿAbdillāh related that while he was walking, he heard a voice from the sky.
-He raised his head and saw the angel who had come to him in Ḥirā’ seated upon a form between the heaven and the earth.
-He returned to his family and said, “Cover me, cover me,” and they covered him.
-“O you who are wrapped up, arise and warn, and your Lord magnify, and your garments purify, and shun defilement, and do not give seeking more, and be patient for your Lord” is al-Muddaththir 74:1–7.
-ʿĀ’ishah mentioned that when revelation came upon him on a cold day, his forehead would drip with sweat.
-Reports mention that when revelation descended while he was mounted, the animal would be burdened by the weight and lower itself.
-Once, when his thigh was resting upon the thigh of one of his Companions, the Companion felt it nearly crushed due to the weight of revelation.
-At times the Messenger of Allah saw Jibrīl in his created, angelic form, with six hundred wings, covering the horizon.
-“He has been taught by one mighty in power, possessing soundness; he stood upright while he was in the highest horizon. Then he drew near and descended, and was at a distance of two bow-lengths or nearer” is al-Najm 53:5–9.
-The exegetes mention that he saw him in this form twice: once near Ḥirā’, and once at the Lote Tree of the utmost boundary (Sidrat al-Muntahā).
-This form of revelation took place while he was above the earthly realm, in the higher heavens.
-“It is not for any human that Allah should speak to him except by revelation, or from behind a veil, or that He sends a messenger who reveals by His permission what He wills” is al-Shūrā 42:51.
-The Companions sometimes saw Jibrīl in the form of a man, as in the famous ḥadīth of Jibrīl when he came in the form of a man, questioned the Prophet about Islam, īmān, iḥsān, and the signs of the Hour, then departed.
-The Messenger of Allah described a form of revelation that came to him with a sound like the ringing of a bell.
-ʿĀ’ishah described that at the very beginning, before the descent of the Qur’an in Ḥirā’, he would see dreams that came to pass as clearly as the break of dawn.
-The Lote Tree of the utmost boundary is Sidrat al-Muntahā.`,
+    statementOfFactsText: `True dreams: ʿĀ’ishah described that at the very beginning, before the descent of the Qur’an in Ḥirā’, he would see dreams that came to pass as clearly as the break of dawn.
+The pause: The first revelation was in the Cave of Ḥirā’, and Ibn Saʿd narrated from Ibn ʿAbbās that the pause which followed lasted for some days; that pause served to calm fear, heighten desire for revelation, and strengthen certainty in prophethood.
+The angel again: Jābir ibn ʿAbdillāh related that while he was walking he heard a voice from the sky, raised his head, and saw the angel who had come to him in Ḥirā’ seated upon a form between the heaven and the earth; he returned to his family and said, “Cover me, cover me,” and they covered him.
+al-Muddaththir: Revelation resumed with al-Muddaththir 74:1–7, “O you who are wrapped up, arise and warn, and your Lord magnify, and your garments purify, and shun defilement, and do not give seeking more, and be patient for your Lord,” which initiated the public call.
+The opening commands: The lesson presents them as emphasizing warning, magnifying Allah, purity, shunning idolatry, sincerity, and patient perseverance.
+The weight of revelation: ʿĀ’ishah mentioned that when revelation came upon him on a cold day, his forehead would drip with sweat; reports mention that when it descended while he was mounted, the animal would be burdened and lower itself; and once, when his thigh rested on a Companion’s thigh, the Companion felt it nearly crushed.
+Like a bell: The Messenger of Allah described a form of revelation that came with a sound like the ringing of a bell, and the lesson identifies that form as the most intense upon him.
+Jibrīl’s created form: At times he saw Jibrīl in his created, angelic form, with six hundred wings, covering the horizon, as in al-Najm 53:5–9: “He has been taught by one mighty in power, possessing soundness; he stood upright while he was in the highest horizon. Then he drew near and descended, and was at a distance of two bow-lengths or nearer.”
+Seen twice: The exegetes mention that he saw him in this form twice, once near Ḥirā’ and once at the Lote Tree of the utmost boundary (Sidrat al-Muntahā), and this form of revelation took place while he was above the earthly realm, in the higher heavens.
+Three ways: “It is not for any human that Allah should speak to him except by revelation, or from behind a veil, or that He sends a messenger who reveals by His permission what He wills” (al-Shūrā 42:51).
+In the form of a man: The Companions sometimes saw Jibrīl in the form of a man, as in the famous ḥadīth of Jibrīl, when he came as a man, questioned the Prophet ﷺ about Islam, īmān, iḥsān, and the signs of the Hour, then departed.`,
     briefingHtml: `<div class="h-4"></div>
 <h2 class="seerah-h2">Overview</h2>
 <div class="h-4"></div>
@@ -5182,23 +4742,15 @@ During this secret phase, the community’s activities and the nature of the Qur
 
 This foundational stage was crucial, preparing the first generation of Muslims spiritually and morally for the challenges that lay ahead in the public phases of the call.
 `,
-    statementOfFactsText: `The Makkan phase lasted approximately thirteen years.
-The Madinan phase lasted ten full years.
-The stage of the secret call lasted about three years.
-The stage of the public proclamation within Makkah lasted from the beginning of the fourth year of Prophethood until nearly the end of the tenth year.
-The stage of calling to Islam and conveying it beyond Makkah lasted from near the end of the tenth year of Prophethood until the emigration to Madinah.
-Makkah housed the Kaʿbah and its guardians.
-In Makkah were placed the idols venerated by tribes across the Peninsula.
-Custody of these idols and of the Sacred House lay in the hands of Quraysh.
-The Prophet began his call quietly and on an individual basis.
-The first to accept his call was Khadījah bint Khuwaylid.
-Among the earliest to embrace Islam were Zayd ibn Ḥārithah, ʿAlī ibn Abī Ṭālib, and Abū Bakr ʿAbdullāh ibn Abī Quḥāfah.
-According to early sīrah accounts, among those who accepted Islam through Abū Bakr’s call were ʿUthmān ibn ʿAffān al-Umawī, az-Zubayr ibn al-ʿAwwām al-Asadī, ʿAbd al-Raḥmān ibn ʿAwf, Saʿd ibn Abī Waqqāṣ, and Ṭalḥah ibn ʿUbaydillāh at-Tamīmī.
-Among other early Muslims were Bilāl ibn Rabāḥ al-Ḥabashī, Abū ʿUbaydah ʿĀmir ibn al-Jarrāḥ, Abū Salamah ibn ʿAbd al-Asad, al-Arqam ibn Abī al-Arqam, ʿUthmān ibn Maẓʿūn, Qudāmah ibn Maẓʿūn, ʿAbdullāh ibn Maẓʿūn, ʿUbaydah ibn al-Ḥārith ibn al-Muṭṭalib, Saʿīd ibn Zayd al-ʿAdawī, Fāṭimah bint al-Khaṭṭāb, Khabbāb ibn al-Aratt, and ʿAbdullāh ibn Masʿūd al-Hudhalī.
-Reports from the early biographers mention that the number of men and women who embraced Islam in this first period reached a few dozen.
-Ibn Isḥāq and those who followed him mention that people then began entering Islam in greater numbers—men and women.
-During this stage, the Prophet would meet with the new Muslims in private.
-The call had not yet been proclaimed openly during this stage.`,
+    statementOfFactsText: `Two phases: The Makkan phase lasted approximately thirteen years, and the Madinan phase lasted ten full years.
+Three Makkan stages: The Makkan call is often described in three stages: a secret call of about three years; public proclamation within Makkah from the beginning of the fourth year of Prophethood until nearly the end of the tenth; and calling beyond Makkah from near the end of the tenth year until the emigration to Madinah.
+Why Makkah: Makkah housed the Kaʿbah and its guardians; the idols venerated by tribes across the Peninsula were placed there, and custody of those idols and of the Sacred House lay with Quraysh.
+The quiet call: The Prophet ﷺ began his call quietly and individually, meeting the new Muslims in private, and the call had not yet been proclaimed openly; secrecy in those first three years helped protect and strengthen the early community in a hostile environment centered on idolatry.
+The first to believe: The first to accept his call was Khadījah bint Khuwaylid, and among the earliest were Zayd ibn Ḥārithah, ʿAlī ibn Abī Ṭālib, and Abū Bakr ʿAbdullāh ibn Abī Quḥāfah.
+Through Abū Bakr: According to early sīrah accounts, among those who accepted Islam through Abū Bakr’s call were ʿUthmān ibn ʿAffān al-Umawī, az-Zubayr ibn al-ʿAwwām al-Asadī, ʿAbd al-Raḥmān ibn ʿAwf, Saʿd ibn Abī Waqqāṣ, and Ṭalḥah ibn ʿUbaydillāh at-Tamīmī.
+Other early Muslims: Among other early Muslims were Bilāl ibn Rabāḥ al-Ḥabashī, Abū ʿUbaydah ʿĀmir ibn al-Jarrāḥ, Abū Salamah ibn ʿAbd al-Asad, al-Arqam ibn Abī al-Arqam, ʿUthmān ibn Maẓʿūn, Qudāmah ibn Maẓʿūn, ʿAbdullāh ibn Maẓʿūn, ʿUbaydah ibn al-Ḥārith ibn al-Muṭṭalib, Saʿīd ibn Zayd al-ʿAdawī, Fāṭimah bint al-Khaṭṭāb, Khabbāb ibn al-Aratt, and ʿAbdullāh ibn Masʿūd al-Hudhalī.
+How many: Reports from the early biographers mention that the men and women who embraced Islam in this first period reached a few dozen, and Ibn Isḥāq and those who followed him mention that people then began entering Islam in greater numbers, men and women.
+Early revelation: Early revelation generally emphasized pure belief, inner reform, certainty of the Hereafter, and moral clarity.`,
     briefingHtml: `<div class="h-4"></div>
 <h2 class="seerah-h2">Executive Summary</h2>
 <div class="h-4"></div>
@@ -5451,24 +5003,15 @@ After a foundational phase of community-building, a divine command initiated the
 - **Jibrīl**: The angel Gabriel who brought revelation and instructed the Prophet ﷺ.
 - **Quraysh**: The leading tribe of Makkah during the Prophet’s ﷺ mission.
 `,
-    statementOfFactsText: `Some early scholars of tafsir mentioned that prayer was practiced from an early stage of the Islamic call with two units in the early part of the day and two in the later part.
-The Prophet used to perform prayer before the Night Journey (al-Isra’).
-Scholars differed regarding the precise legal status and form of the early prayer before the obligation of the five prescribed prayers.
-No fully explicit, rigorously authentic report fixes all the details of that early prayer.
-Some form of salah was present before the five daily prayers became obligatory on the night of al-Isra’ wa’l-Mi‘raj.
-Reports from the early sirah literature mention that the angel Jibril came to the Messenger of Allah early in the Revelation.
-Reports from the early sirah literature mention that the angel Jibril taught him how to perform wudu.
-Reports from the early sirah literature mention that the angel Jibril taught him how to pray.
-Reports from the early sirah literature state that the Prophet implemented this.
-Reports from the early sirah literature state that the Prophet taught it to the believers around him.
-According to the accounts of Ibn Hisham and others, when the time for prayer arrived the Messenger of Allah and those who believed with him would leave the city.
-According to the accounts of Ibn Hisham and others, they would pray in a valley among the surrounding mountains.
-According to the accounts of Ibn Hisham and others, they did this away from the eyes of Quraysh.
-It is related that Abu Talib once came upon the Messenger of Allah and Ali while they were praying.
-News of Muhammad’s new call began to circulate through Makkah.
-At the beginning, the leading figures of Quraysh did not immediately confront him.
-During roughly three years of discreet work and teaching, a group of believers was formed.
-The chiefs of Quraysh began to observe the Messenger of Allah more closely.`,
+    statementOfFactsText: `Prayer before the five: Some early scholars of tafsir mentioned that prayer was practiced from an early stage of the call, with two units in the early part of the day and two in the later part, and the Prophet ﷺ used to pray before the Night Journey (al-Isra’).
+What is not fixed: Scholars differed on the precise legal status and form of that early prayer, and no fully explicit, rigorously authentic report fixes all its details; some form of salah was present before the five daily prayers became obligatory on the night of al-Isra’ wa’l-Mi‘raj.
+Taught by Jibril: Reports from the early sirah literature mention that the angel Jibril came to the Messenger of Allah early in the Revelation, taught him wudu and how to pray, and that the Prophet ﷺ implemented this and taught it to the believers around him.
+Praying out of sight: According to the accounts of Ibn Hisham and others, when the time for prayer arrived the Messenger of Allah and those who believed with him would leave the city and pray in a valley among the surrounding mountains, away from the eyes of Quraysh.
+Abu Talib sees them: It is related that Abu Talib once came upon the Messenger of Allah and Ali while they were praying.
+Three discreet years: During roughly three years of discreet work and teaching, a group of believers was formed, marked by brotherhood and a unified purpose.
+Quraysh takes notice: News of Muhammad’s new call began to circulate through Makkah; at the beginning the leading figures of Quraysh did not immediately confront him, then the chiefs began to observe him more closely.
+From dismissal to concern: Quraysh moved from initial dismissal to concern as the message spread, challenged idol-worship, and threatened their authority.
+The turn to public call: A divine command then initiated the shift to public proclamation of tawḥīd in Makkah and beyond.`,
     briefingHtml: `<div class="h-4"></div>
 <h2 class="seerah-h2">Lesson Purpose</h2>
 <ul class="seerah-list">
@@ -5666,27 +5209,13 @@ This initial family meeting established Abū Ṭālib’s protective stance, ena
 - The Prophet ﷺ publicly affirmed his established trustworthiness before calling Quraysh to tawḥīd from Mount aṣ-Ṣafā’.
 - The message emphasized personal responsibility; lineage does not guarantee salvation—even for close family.
 `,
-    statementOfFactsText: `The verse “And warn your closest kindred” is in Qur’an 26:214.
-This verse appears in Sūrah ash-Shuʿarā’, a Makkan chapter.
-Sūrah ash-Shuʿarā’ recounts the stories of Mūsā in his struggle with Pharaoh.
-Sūrah ash-Shuʿarā’ recounts the stories of the people of Nūḥ, ʿĀd, Thamūd, Ibrāhīm, Lūṭ, and the Companions of the Thicket.
-According to early sīrah accounts, when the verse “And warn your closest kindred” was revealed, the Messenger of Allah gathered his near relatives from Banū Hāshim.
-Some narrations add that a group from Banū al-Muṭṭalib ibn ʿAbd Manāf was present.
-Reports mention that after they had been gathered and food was served, Abū Lahab spoke, and that sitting did not result in an open, detailed call.
-The Messenger of Allah later called them again.
-He stood upon Mount aṣ-Ṣafā’ in Makkah and called out.
-He called out with the known cry used by the Arabs to draw attention in times of danger.
-The clans of Quraysh came toward him.
-Those who could not attend in person sent someone to listen and report back.
-Ibn ʿAbbās related that when the verse “And warn your closest kindred” was revealed, the Prophet went up on aṣ-Ṣafā’ and called the main clans of Quraysh by name.
-“Perish the hands of Abū Lahab, and perish he…” [Qur’an 111:1]
-In another report, Abū Hurayrah narrated that when the verse “And warn your closest kindred” was revealed, the Messenger of Allah called the people of Quraysh together and addressed them.
-He singled out the people of Banī Kaʿb by name.
-He singled out Fāṭimah bint Muḥammad by name.
-Some narrations state that Abū Ṭālib said he would protect him and stand by him.
-Some narrations state that Abū Ṭālib would not leave the religion of his forefathers.
-Abū Lahab is reported to have urged Abū Ṭālib to restrain the Prophet.
-Abū Ṭālib is said to have insisted that he would continue to protect him so long as he lived.`,
+    statementOfFactsText: `Warn your closest kindred: The verse “And warn your closest kindred” (Qur’an 26:214), in the Makkan Sūrah ash-Shuʿarā’, marks the shift to open preaching in a sequence: warn close kin, then the tribe, then the wider public.
+The first gathering: According to early sīrah accounts, when that verse was revealed the Messenger of Allah gathered his near relatives from Banū Hāshim, and some narrations add a group from Banū al-Muṭṭalib ibn ʿAbd Manāf; reports mention that after food was served Abū Lahab spoke, and that sitting did not result in an open, detailed call.
+On aṣ-Ṣafā’: He later called them again, stood on Mount aṣ-Ṣafā’, and called out with the cry the Arabs used to draw attention in danger; the clans of Quraysh came toward him, and those who could not attend sent someone to listen and report back.
+The clans by name: Ibn ʿAbbās related that when the verse was revealed, the Prophet ﷺ went up on aṣ-Ṣafā’ and called the main clans of Quraysh by name, publicly affirming his established trustworthiness before calling them to tawḥīd.
+Banū Kaʿb and Fāṭimah: In another report, Abū Hurayrah narrated that when the verse was revealed the Messenger of Allah called the people of Quraysh together, addressed them, and singled out the people of Banī Kaʿb and Fāṭimah bint Muḥammad by name; the message emphasized personal responsibility, and lineage does not guarantee salvation even for close family.
+Abū Ṭālib: Some narrations state that Abū Ṭālib said he would protect him and stand by him, and that he would not leave the religion of his forefathers; he is said to have insisted that he would continue to protect him so long as he lived.
+Abū Lahab: Abū Lahab is reported to have urged Abū Ṭālib to restrain the Prophet ﷺ, and he opposed the call from the outset; the Qur’an says, “Perish the hands of Abū Lahab, and perish he” (111:1).`,
     briefingHtml: `<div class="h-4"></div>
 <h2 class="seerah-h2">Lesson Purpose</h2>
 <ul class="seerah-list">
@@ -5941,31 +5470,17 @@ Despite coordinated slander, diplomatic threats, and personal opposition, the ef
 - Sūrat al-Muddaththir (74:18–25) as commentary on al-Walīd’s plotting.
 - The role of Abū Lahab in public heckling and the resilience of the message.
 `,
-    statementOfFactsText: `Qur’an 15:94: “So proclaim openly what you are commanded, and turn away from the polytheists.”
-He raised his call openly in Makkah.
-He began to recite the Qur’an publicly.
-Abū Ṭālib was his uncle.
-The chiefs of Quraysh decided to approach Abū Ṭālib.
-According to early sīrah reports, a group of their leaders went to Abū Ṭālib.
-They said to Abū Ṭālib: “Your nephew speaks against our gods, finds fault with our religion, and criticizes our ways and our forefathers. Restrain him from this, or leave him to us.”
-The season of ḥajj was approaching.
-Delegations from all over Arabia would soon arrive in Makkah.
-The leaders of Quraysh gathered in consultation around al-Walīd ibn al-Mughīrah.
-Al-Walīd ibn al-Mughīrah was one of their elders.
-They wanted a single line of accusation to spread about Muhammad among the pilgrims.
-Reports mention that some of them suggested: “Let us call him a soothsayer (kāhin).”
-Others said: “Then we will say he is mad (majnūn).”
-Some proposed: “Let him be called a poet.”
-Others then said: “Call him a sorcerer (sāḥir).”
-In the end, they settled on this last accusation.
-They agreed to describe his recitation and message as a kind of sorcery that separates a man from his father, his brother, his wife, and his clan.
-Qur’an 74:18–25: “Indeed, he thought and calculated; so may he be destroyed—how he calculated! Then, may he be destroyed again—how he calculated! Then he looked; then he frowned and scowled; then he turned his back and was arrogant, and said, ‘This is nothing but magic handed down; this is nothing but the speech of a human being.’”
-Quraysh went out to the tribes during the pilgrimage season with this agreed line.
-They warned visitors that Muhammad was, in their claim, a sorcerer whose words caused division within families and tribes.
-Abū Lahab was his uncle.
-It is authentically reported that he would go out to the markets and gatherings during the seasons.
-Abū Lahab would follow behind him, saying to the people: “Do not listen to him; he is a liar.”
-Qur’an 75:5: “No! Rather, man desires to persist in sin.”`,
+    statementOfFactsText: `Proclaim openly: Qur’an 15:94 says, “So proclaim openly what you are commanded, and turn away from the polytheists,” and he raised his call openly in Makkah and began to recite the Qur’an publicly, centering it on tawḥīd and the invalidation of idolatry.
+Why they opposed: Quraysh’s opposition is presented as driven by threats to tradition, power, and economic interests, rather than by lack of evidence.
+The approach to Abū Ṭālib: The chiefs of Quraysh decided to approach his uncle Abū Ṭālib, and according to early sīrah reports a group of their leaders said, “Your nephew speaks against our gods, finds fault with our religion, and criticizes our ways and our forefathers. Restrain him from this, or leave him to us.”
+A single accusation: As the ḥajj season approached and delegations from all over Arabia would arrive, the leaders gathered around al-Walīd ibn al-Mughīrah, one of their elders, to settle on one line of accusation to spread among the pilgrims.
+What they considered: Reports mention that some suggested calling him a soothsayer (kāhin), others mad (majnūn), and some a poet, and in the end they settled on sorcerer (sāḥir).
+The charge of sorcery: They agreed to describe his recitation and message as a kind of sorcery that separates a man from his father, his brother, his wife, and his clan.
+“Magic handed down”: Qur’an 74:18–25 describes one who thought and calculated, frowned and scowled, turned his back in arrogance, and said, “This is nothing but magic handed down; this is nothing but the speech of a human being.”
+At the markets: Quraysh went out to the tribes during the pilgrimage season with this agreed line, warning visitors that Muhammad ﷺ was, in their claim, a sorcerer whose words caused division within families and tribes.
+Abū Lahab: It is authentically reported that his uncle Abū Lahab would go out to the markets and gatherings during the seasons and follow behind him, saying, “Do not listen to him; he is a liar.”
+The call continued: Despite that opposition, the proclamation continued and was not silenced.
+Persisting in sin: Qur’an 75:5 says, “No! Rather, man desires to persist in sin.”`,
     briefingHtml: `<div class="h-4"></div>
 <h2 class="seerah-h2">Lesson Overview</h2>
 <div class="h-4"></div>
@@ -6229,25 +5744,14 @@ When previous efforts failed, some chiefs proposed a religious compromise intend
 
 From mockery and propaganda to cultural distractions and a proposed compromise, the strategies of Quraysh did not halt the spread of Islam. The source text attributes their failure to the steadfastness of Prophet Muhammad ﷺ and the believers, and to the support of divine revelation, which answered each allegation and prevented any dilution of the message. The call of Islam continued to spread and take root in the hearts of its followers.
 `,
-    statementOfFactsText: `The chiefs of Quraysh sought to turn people away from Muhammad.
-The chiefs of Quraysh used mockery and ridicule, distortion and false allegations, competing narratives, and proposals of compromise in religion.
-They accused Muhammad of insanity and possession.
-Among the early believers were men and women who had no powerful clan or strong tribal protection.
-The believers were subjected to mockery and derision in Makkah.
-Quraysh spread false claims about the Qur’an and about Muhammad personally.
-They alleged that the Qur’an was fabricated tales.
-They claimed that others assisted Muhammad in producing the Qur’an.
-They asserted that what Muhammad brought was taught to him by a human being.
-They objected that a messenger eats food and walks in the markets.
-Some leading men of Quraysh sought to distract people by offering other narratives and forms of entertainment.
-Reports in the early Seerah mention that an-Nadr ibn al-Harith was one of the nobles of Quraysh.
-According to these accounts, an-Nadr ibn al-Harith traveled to lands where Persian culture prevailed and learned stories of former kings and heroes.
-When he returned to Makkah, he would sit with the people after the Prophet had finished addressing them and narrate lengthy tales of those kings and their battles.
-Some narrations relate that an-Nadr ibn al-Harith used singing and entertainment to draw people away from listening to the recitation of the Qur’an.
-Some chiefs of Quraysh proposed a compromise in matters of worship.
-According to early Seerah accounts, leaders of Quraysh suggested that both sides participate in each other’s worship in turns or establish mutual recognition between their religion and his.
-These reports mention that individuals from prominent clans of Makkah put forward such suggestions.
-Sūrah al-Kāfirūn is 109.`,
+    statementOfFactsText: `How they tried to turn people away: The chiefs of Quraysh sought to turn people away from Muhammad ﷺ by mockery and ridicule, distortion and false allegations, competing narratives, and proposals of compromise, and they accused him of insanity and possession.
+Mockery of the believers: Among the early believers were men and women with no powerful clan or strong tribal protection, and the believers were subjected to mockery and derision in Makkah.
+Claims about the Qur’an: Quraysh spread false claims about the Qur’an and about Muhammad ﷺ personally: that the Qur’an was fabricated tales, that others assisted him in producing it, that what he brought was taught to him by a human being, and they objected that a messenger eats food and walks in the markets.
+an-Nadr’s tales: Reports in the early Seerah mention that an-Nadr ibn al-Harith, one of the nobles of Quraysh, traveled to lands where Persian culture prevailed, learned stories of former kings and heroes, and after the Prophet ﷺ had addressed the people would narrate lengthy tales of those kings and their battles.
+Entertainment: Some narrations relate that an-Nadr used singing and entertainment to draw people away from listening to the Qur’an, and some leading men of Quraysh sought to distract people with other narratives and forms of entertainment.
+A proposed compromise: Some chiefs proposed a compromise in worship; according to early Seerah accounts, leaders suggested that both sides take part in each other’s worship in turns, or that each religion recognize the other, and individuals from prominent clans of Makkah put such suggestions forward.
+Sūrah al-Kāfirūn: That proposal for shared worship was rejected by revelation in Sūrah al-Kāfirūn (109).
+The call was not stopped: According to the sources, these efforts did not stop the call of Islam; revelation answered the allegations, and the believers remained steadfast.`,
     briefingHtml: `<div class="h-4"></div>
 <h2 class="seerah-h2">Lesson Overview</h2>
 <div class="h-4"></div>
@@ -6494,58 +5998,28 @@ Quraysh employed a broad strategy against the early Muslim community—combining
 
 > Note: Accounts of specific incidents and identifications of individuals linked to certain verses are based on early Sīrah reports; details and attributions may vary across narrations.
 `,
-    statementOfFactsText: `At the beginning of the fourth year of the Call, the idolaters of Quraysh intensified their hostility.
-The chiefs of Makkah consulted one another and agreed on a more severe campaign to halt the spread of Islam.
-They resolved to malign the Messenger of Allah and to inflict harm and torture upon his followers, especially those who had no powerful clan to protect them.
-It was easier for them to carry out their plans against the weak and those without family support.
-Protection from his uncle Abū Ṭālib made open assault on the Messenger of Allah more difficult.
-Abū Lahab, the Prophet’s paternal uncle, was among the foremost in hostility.
-Abū Lahab incited his sons to divorce Ruqayyah and Umm Kulthūm, the Prophet’s daughters.
-Abū Lahab gloated when the Prophet’s sons died in childhood and referred to him as “cut off” with no male offspring.
-Abū Lahab followed the Prophet during seasons and gatherings, warning tribes against him and belittling his call.
-His wife, Umm Jamīl bint Ḥarb, placed thorns and harmful materials in pathways the Prophet might take.
-Umm Jamīl bint Ḥarb spread slander and incitement against the Prophet.
-Some neighbors of the Prophet threw filth and impurities in his path or near his dwelling.
-While the Messenger of Allah was prostrating near the Ka‘bah, some leaders of Quraysh were sitting together.
-One of them suggested bringing the entrails of a slaughtered she-camel and placing them on his back while he was in prostration.
-‘Uqbah ibn Abī Mu‘ayṭ brought the filth and placed it on the Prophet’s back while he was in sujūd.
-Those present laughed among themselves until some of them leaned over one another from amusement.
-Fāṭimah, the Prophet’s daughter, came and removed the filth from his back and rebuked them.
-After completing his prayer, the Prophet supplicated against certain named individuals present.
-It was recorded that those named were later killed at Badr.
-Among those who frequently attacked the Prophet with slander and insult were Umayyah ibn Khalaf and ‘Uqbah ibn Abī Mu‘ayṭ.
-‘Uqbah once sat in a gathering of the Prophet and listened to him.
-Ubayy ibn Khalaf reproached ‘Uqbah and demanded that he show enmity to the Prophet.
-‘Uqbah then went to the Prophet and behaved with great disrespect.
-Ubayy ibn Khalaf took old decomposed bones, crushed them, and blew the dust toward the Prophet.
-Abū Jahl tried to prevent the Prophet from praying at the Ka‘bah.
-Abū Jahl threatened to step on the Prophet’s neck while he was in prostration.
-When Abū Jahl advanced intending to do so, he turned back, retreating and shielding himself with his hands.
-Whenever Abū Jahl heard that a man of standing from Quraysh had embraced Islam, he questioned his judgment and threatened his trade and social position.
-If the new Muslim was weak in clan support, Abū Jahl resorted to physical abuse and harsh punishments.
-‘Uthmān ibn ‘Affān was confined and pressured by a relative from Banī Umayyah because of his Islam.
-Mus‘ab ibn ‘Umayr’s mother and family turned against him.
-Mus‘ab ibn ‘Umayr’s mother deprived him of her support and cut off his means.
-Bilāl ibn Rabāḥ was the slave of Umayyah ibn Khalaf.
-Umayyah and his associates took Bilāl out in the blazing heat of Makkah, laid him on the burning sand, and placed heavy stones on his chest.
-They starved and thirsted Bilāl and tied a rope around his neck so that street boys could drag him.
-Abū Bakr purchased Bilāl from Umayyah and set him free.
-Abū Bakr bought and freed other oppressed believers who had no protectors.
-‘Ammār ibn Yāsir and his parents, Yāsir and Sumayyah, were clients of Banī Makhzūm.
-The family of Yāsir were taken out to the desert, exposed to the blazing sun, and tortured repeatedly.
-The Messenger of Allah passed by the family of Yāsir while they were being punished.
-Yāsir died under torture.
-Sumayyah was killed by a spear thrust.
-Under extreme pressure, ‘Ammār uttered some words outwardly displeasing to his tormentors.
-‘Ammār came to the Messenger of Allah greatly distressed.
-Abū Fakīhah, a freedman of Banī ‘Abd al-Dār, was tied by his feet and dragged through the streets of Makkah.
-Khabbāb ibn al-Aratt, a blacksmith, was laid on burning coals so that the fat from his back extinguished them.
-Khabbāb was pressed down with heavy weights so that he could not escape.
-Some believing men of rank were wrapped in coarse skins, confined, or made to wear iron armor and left under the searing sun.
-Some believers were beaten and humiliated in public.
-Believing women including Zunayrah, al-Nahdiyyah and her daughter, and Umm ‘Ubays were beaten and oppressed.
-Before he accepted Islam, ‘Umar ibn al-Khaṭṭāb punished some believing women.
-Abū Bakr used his wealth to purchase and free oppressed believing women.`,
+    statementOfFactsText: `The fourth year: At the beginning of the fourth year of the Call, the idolaters of Quraysh intensified their hostility; the chiefs agreed on a more severe campaign to malign the Messenger of Allah and to harm and torture his followers, especially those with no powerful clan, since it was easier to act against the weak.
+Abū Ṭālib’s protection: Protection from his uncle Abū Ṭālib made open assault on the Messenger of Allah more difficult.
+Abū Lahab: Abū Lahab, the Prophet’s ﷺ paternal uncle, was among the foremost in hostility: he incited his sons to divorce Ruqayyah and Umm Kulthūm, gloated when the Prophet’s ﷺ sons died in childhood and called him “cut off,” and followed him during seasons and gatherings, warning tribes against him and belittling his call.
+Umm Jamīl: His wife, Umm Jamīl bint Ḥarb, placed thorns and harmful materials in pathways the Prophet ﷺ might take, and she spread slander and incitement against him.
+Filth on the path: Some neighbors threw filth and impurities in his path or near his dwelling.
+The entrails: While he was prostrating near the Ka‘bah and some leaders of Quraysh sat together, one suggested bringing the entrails of a slaughtered she-camel; ‘Uqbah ibn Abī Mu‘ayṭ placed them on his back, and those present laughed until some leaned on one another.
+Fāṭimah: Fāṭimah came, removed the filth, and rebuked them; after the prayer the Prophet ﷺ supplicated against certain named individuals who were present, and it was recorded that those named were later killed at Badr.
+‘Uqbah and Ubayy: Among those who frequently attacked him with slander and insult were Umayyah ibn Khalaf and ‘Uqbah ibn Abī Mu‘ayṭ; ‘Uqbah once sat and listened, Ubayy ibn Khalaf reproached him and demanded that he show enmity, and ‘Uqbah then behaved toward the Prophet ﷺ with great disrespect.
+The crushed bones: Ubayy ibn Khalaf took old decomposed bones, crushed them, and blew the dust toward the Prophet ﷺ.
+Abū Jahl at the prayer: Abū Jahl tried to prevent the Prophet ﷺ from praying at the Ka‘bah and threatened to step on his neck while he was in prostration; when Abū Jahl advanced intending to do so, he turned back, retreating and shielding himself with his hands.
+Abū Jahl and new Muslims: Whenever Abū Jahl heard that a man of standing from Quraysh had embraced Islam, he questioned his judgment and threatened his trade and social position; if the new Muslim was weak in clan support, Abū Jahl resorted to physical abuse and harsh punishments.
+‘Uthmān and Mus‘ab: ‘Uthmān ibn ‘Affān was confined and pressured by a relative from Banī Umayyah because of his Islam, and Mus‘ab ibn ‘Umayr’s mother and family turned against him, deprived him of her support, and cut off his means.
+Bilāl: Bilāl ibn Rabāḥ, the slave of Umayyah ibn Khalaf, was taken out in the blazing heat, laid on the burning sand with heavy stones on his chest, starved and thirsted, and tied by the neck so that street boys could drag him; Abū Bakr purchased him from Umayyah and set him free.
+The family of Yāsir: ‘Ammār ibn Yāsir and his parents, Yāsir and Sumayyah, clients of Banī Makhzūm, were taken to the desert, exposed to the sun, and tortured repeatedly; the Messenger of Allah passed by them while they were being punished.
+Yāsir and Sumayyah: Yāsir died under torture, and Sumayyah was killed by a spear thrust.
+‘Ammār under pressure: Under extreme pressure, ‘Ammār uttered some words outwardly displeasing to his tormentors, then came to the Messenger of Allah greatly distressed; the Qur’an offered guidance for believers under coercion, including 16:106.
+Abū Fakīhah: Abū Fakīhah, a freedman of Banī ‘Abd al-Dār, was tied by his feet and dragged through the streets of Makkah.
+Khabbāb: Khabbāb ibn al-Aratt, a blacksmith, was laid on burning coals so that the fat from his back extinguished them, and he was pressed down with heavy weights so that he could not escape.
+Others of rank: Some believing men of rank were wrapped in coarse skins, confined, or made to wear iron armor and left under the searing sun, and some believers were beaten and humiliated in public.
+Believing women: Zunayrah, al-Nahdiyyah and her daughter, and Umm ‘Ubays were beaten and oppressed, and before he accepted Islam ‘Umar ibn al-Khaṭṭāb punished some believing women.
+Abū Bakr’s wealth: Abū Bakr bought and freed other oppressed believers who had no protectors, and he used his wealth to purchase and free oppressed believing women.
+Condemnation and outcome: Qur’anic revelations addressed incidents of harm and condemned key persecutors, including in Sūrat al-Masad, and Sīrah sources portray these trials as strengthening the believers and not stopping the spread of Islam.`,
     briefingHtml: `<div class="h-4"></div>
 <h2 class="seerah-h2">Lesson Purpose</h2>
 <ul class="seerah-list">
@@ -6828,38 +6302,21 @@ The establishment of a safe haven in Abyssinia angered Quraysh, prompting them t
 - The Sūrat al-Najm recitation: what happened and how it affected the emigrants.
 - Scale, purpose, and results of the second migration to Abyssinia.
 `,
-    statementOfFactsText: `In the early period, some of the believers would go to the outskirts and hillocks of Makkah to meet with the Prophet.
-Reports in the early Sīrah mention that in the fourth year of Prophethood a group of Muslims were heading out to a secluded place when some of the polytheists attacked them.
-Sa‘d ibn Abī Waqqāṣ struck one of them, wounding him.
-These reports describe this as the first bloodshed that occurred between Muslims and idolaters in Makkah.
-In what is commonly placed in the fifth year of his mission, he took the house of al-Arqam ibn Abī al-Arqam at the foot of Mount al-Ṣafā as a private meeting place.
-The house of al-Arqam was in Makkah.
-Persecution of the Muslims began in the later part of the fourth year of Prophethood.
-Abyssinia was a land to the west across the sea where there reigned a Christian king known as al-Najāshī (the Negus).
-In the month of Rajab of the fifth year of Prophethood, a first small group of Muslims left Makkah for Abyssinia.
-Early Sīrah accounts mention that they were twelve men and four women.
-Among them were ‘Uthmān ibn ‘Affān and his wife Ruqayyah, the daughter of the Messenger of Allah.
-They traveled until they reached the coast, where they found ships ready to sail to Abyssinia.
-They boarded and departed safely.
-Quraysh sent some men in pursuit after learning of their departure.
-By the time the pursuers reached the shore, the Muslims had already crossed the sea.
-The emigrants arrived in Abyssinia under the protection of al-Najāshī.
-In this period, among the Makkan revelations was Sūrat al-Kahf (Chapter 18).
-In Ramaḍān of the same year, the Messenger of Allah entered the Sacred Mosque while many of the notables of Quraysh were gathered there.
-He recited Sūrat al-Najm (Chapter 53) aloud.
-He prostrated at the concluding verse (53:62).
-Authentic narrations mention that the Muslims who were present prostrated with him.
-Authentic narrations mention that many of the disbelievers who heard the recitation also prostrated.
-According to early reports, word reached the emigrants in Abyssinia that many—or all—of the people of Makkah had bowed with the Prophet.
-Some of the emigrants set out from Abyssinia to return to Makkah based on this news.
-When they were close to Makkah—about an hour’s distance—they learned that Quraysh had not embraced Islam.
-Some of them chose to return again to Abyssinia.
-Others entered Makkah quietly, either under the protection of a nobleman from among Quraysh or secretly.
-Early Sīrah sources describe the subsequent departure as the second migration to Abyssinia.
-Reports mention that their number reached over eighty men, not counting women and children.
-There is a difference in the reports as to whether ‘Ammār ibn Yāsir was among those who migrated at this stage.
-Quraysh tried to monitor and obstruct the departure of Muslims.
-The Messenger of Allah remained in Makkah with those who had not migrated.`,
+    statementOfFactsText: `Meeting outside the city: In the early period, some of the believers would go to the outskirts and hillocks of Makkah to meet with the Prophet ﷺ, and the early strategy emphasized concealment, secure teaching spaces, and measured risk under persecution.
+First bloodshed: Reports in the early Sīrah mention that in the fourth year of Prophethood a group of Muslims heading to a secluded place was attacked by some of the polytheists; Sa‘d ibn Abī Waqqāṣ struck one of them and wounded him, and these reports describe that as the first bloodshed between Muslims and idolaters in Makkah.
+When persecution began: Persecution of the Muslims began in the later part of the fourth year of Prophethood.
+The house of al-Arqam: In what is commonly placed in the fifth year of his mission, he took the house of al-Arqam ibn Abī al-Arqam, at the foot of Mount al-Ṣafā in Makkah, as a private meeting place, a hub for nurturing faith and preparing believers for hardship.
+Abyssinia: Abyssinia, a land to the west across the sea, was ruled by a Christian king known as al-Najāshī (the Negus), and it functioned as a permitted refuge under a just ruler.
+The first group: In Rajab of the fifth year of Prophethood, a first small group of Muslims left Makkah for Abyssinia; early Sīrah accounts mention twelve men and four women, among them ‘Uthmān ibn ‘Affān and his wife Ruqayyah, the daughter of the Messenger of Allah.
+They crossed safely: They reached the coast, found ships ready to sail, and departed safely; Quraysh sent men in pursuit, but by the time the pursuers reached the shore the Muslims had already crossed, and they arrived under the protection of al-Najāshī.
+Sūrat al-Kahf: In this period, among the Makkan revelations was Sūrat al-Kahf (Chapter 18).
+Sūrat al-Najm: In Ramaḍān of the same year, the Messenger of Allah entered the Sacred Mosque while many notables of Quraysh were gathered, recited Sūrat al-Najm (Chapter 53) aloud, and prostrated at the concluding verse (53:62).
+Who prostrated: Authentic narrations mention that the Muslims who were present prostrated with him, and that many of the disbelievers who heard the recitation also prostrated.
+A mistaken report: According to early reports, word reached the emigrants in Abyssinia that many—or all—of the people of Makkah had bowed with the Prophet ﷺ, and some set out to return on that news.
+They learned otherwise: When they were about an hour’s distance from Makkah, they learned that Quraysh had not embraced Islam; some chose to return again to Abyssinia, and others entered Makkah quietly, either under the protection of a nobleman from Quraysh or in secret.
+The second migration: Early Sīrah sources describe the subsequent departure as the second migration to Abyssinia, and reports mention that their number reached over eighty men, not counting women and children.
+‘Ammār: There is a difference in the reports as to whether ‘Ammār ibn Yāsir was among those who migrated at this stage.
+Who stayed: Quraysh tried to monitor and obstruct the departure of Muslims, and the Messenger of Allah remained in Makkah with those who had not migrated.`,
     briefingHtml: `<div class="h-4"></div>
 <h2 class="seerah-h2">Overview</h2>
 <div class="h-4"></div>
@@ -7157,38 +6614,17 @@ The Muslims appointed Ja‘far ibn Abī Ṭālib as their spokesman. He describe
 - **Hijrah to Abyssinia**: The early emigration of Muslims from Makkah to Abyssinia seeking justice and safety under the Negus’s rule.
 - **Abū Ṭālib**: The Prophet’s ﷺ uncle and protector whose support constrained Quraysh’s actions.
 `,
-    statementOfFactsText: `A group of Muslims had found safety in Abyssinia.
-According to early Seerah accounts, Quraysh agreed to send two men as envoys to the Negus (al-Najāshī), the king of Abyssinia, to seek the extradition of the Muslims.
-They chose ‘Amr ibn al-‘Āṣ and ‘Abdullāh ibn Abī Rabī‘ah as envoys.
-They prepared gifts to present to the king and to some of his bishops and courtiers.
-When the envoys arrived in Abyssinia, they presented their gifts.
-The envoys asked that the Muslims be expelled and handed back to them.
-The Negus refused to act merely on the word of the envoys.
-The Negus summoned the Muslim emigrants to his court.
-The Negus asked the Muslims about their religion and why they had come to his land.
-Ja‘far ibn Abī Ṭālib is reported to have spoken on behalf of the Muslims before the Negus.
-The Negus asked them if they had anything from the revelation that their Prophet recited to them.
-Reports mention that Ja‘far recited from Sūrat Maryam.
-Sūrat Maryam contains the story of Zakariyyā, Yaḥyā, Maryam, and ‘Īsā.
-The Negus declared that he would not hand the Muslims over to their enemies.
-The Negus granted the emigrants safety and freedom in his land.
-The Negus returned the gifts to the envoys of Quraysh and refused their request.
-The next day, the envoys approached the king again.
-The Negus summoned the Muslims again and asked them about what they said concerning ‘Īsā ibn Maryam.
-The Negus confirmed his protection of the Muslims.
-The Negus ordered that the Muslims remain in his land in security.
-The Negus refused to accept the gifts brought by ‘Amr and his companion.
-The envoys returned to Makkah without achieving their aim.
-The Muslims lived in Abyssinia in safety for a number of years.
-Many of the Muslims later joined Muhammad in Madinah after the Hijrah.
-News reached Quraysh that their envoys had failed.
-Abū Ṭālib was Muhammad’s uncle.
-Abū Ṭālib held a respected position among Quraysh.
-The chiefs of Quraysh approached Abū Ṭālib repeatedly.
-They insisted that he restrain Muhammad and warned that if he did not, they would confront both of them with open hostility.
-According to early Seerah reports, Abū Ṭālib called Muhammad and spoke to him about the increasing pressure from Quraysh.
-Abū Ṭālib assured Muhammad that he would not surrender him to their enemies.
-Abū Ṭālib composed lines of poetry supporting his nephew.`,
+    statementOfFactsText: `The envoys: A group of Muslims had found safety in Abyssinia, and according to early Seerah accounts Quraysh agreed to send ‘Amr ibn al-‘Āṣ and ‘Abdullāh ibn Abī Rabī‘ah to al-Najāshī to seek their extradition, with gifts for the king and for some of his bishops and courtiers.
+The request: When the envoys arrived they presented the gifts and asked that the Muslims be expelled and handed back to them.
+The Negus hears them: The Negus refused to act merely on the envoys’ word, summoned the Muslim emigrants, and asked them about their religion and why they had come.
+Ja‘far: Ja‘far ibn Abī Ṭālib is reported to have spoken for the Muslims; when the Negus asked whether they had anything from the revelation their Prophet recited, reports mention that Ja‘far recited from Sūrat Maryam, which contains the story of Zakariyyā, Yaḥyā, Maryam, and ‘Īsā, and his explanation and recitation moved the court.
+Protection: The Negus declared that he would not hand the Muslims over to their enemies, granted them safety and freedom in his land, returned the gifts, and refused the request.
+The question about ‘Īsā: The next day the envoys approached the king again; the Negus summoned the Muslims again, asked what they said concerning ‘Īsā ibn Maryam, confirmed his protection, and ordered that they remain in his land in security, refusing the gifts brought by ‘Amr and his companion.
+The envoys fail: The envoys returned to Makkah without achieving their aim, and news of that failure reached Quraysh.
+Years in Abyssinia: The Muslims lived in Abyssinia in safety for a number of years, and many of them later joined Muhammad ﷺ in Madinah after the Hijrah.
+Pressure on Abū Ṭālib: Abū Ṭālib, Muhammad’s uncle, held a respected position among Quraysh; the chiefs approached him repeatedly, insisted that he restrain Muhammad, and warned that if he did not they would confront both of them with open hostility.
+Abū Ṭālib’s assurance: According to early Seerah reports, Abū Ṭālib called Muhammad and spoke to him about the increasing pressure, assured him that he would not surrender him to their enemies, and composed lines of poetry supporting his nephew.
+Steadfastness: The Prophet’s ﷺ steadfast commitment led Abū Ṭālib to reaffirm that protection, frustrating Quraysh’s plans.`,
     briefingHtml: `<div class="h-4"></div>
 <h2 class="seerah-h2">Lesson Purpose</h2>
 <p class="seerah-p">Trace two failed Quraysh campaigns against the early Muslim community: the diplomatic mission to Abyssinia and the intensified pressure in Makkah on the <span class="seerah-prophet">Prophet Muhammad ﷺ</span> and his protector, Abū Ṭālib.</p>
@@ -7480,29 +6916,18 @@ These incidents show the extent of harm planned and attempted against the Prophe
 - Abū Jahl’s plan to strike the Prophet ﷺ with a stone failed; in Seerah accounts, his retreat is attributed to the intervention of the angel Jibrīl.
 - The conversions of Ḥamzah and ‘Umar strengthened the Muslim community. Persistent threats in Makkah formed the backdrop to the eventual migration to Madinah.
 `,
-    statementOfFactsText: `They came to Abū Ṭālib bringing with them a young man from Quraysh, ‘Amārah ibn al-Walīd ibn al-Mughīrah.
-They proposed that Abū Ṭālib take ‘Amārah ibn al-Walīd ibn al-Mughīrah as a son in place of Muhammad.
-Abū Ṭālib rejected this offer.
-Abū Ṭālib refused to surrender Muhammad to them.
-These approaches and discussions with Abū Ṭālib took place in the Makkan phase after the call had become public.
-Many of the chiefs of Quraysh began to discuss openly the idea of killing Muhammad.
-Ḥamzah ibn ‘Abd al-Muṭṭalib embraced Islam.
-‘Umar ibn al-Khaṭṭāb embraced Islam.
-Many attempts to harm Muhammad took place in or near the Sacred Mosque while he was praying or reciting the Qur’an.
-In one incident narrated by Ibn Mas‘ūd in Ṣaḥīḥ al-Bukhārī, the filth of a slaughtered animal was placed on Muhammad’s back while he was in sujūd.
-Fāṭimah removed the filth from his back in that incident.
-In another incident narrated in Ṣaḥīḥ al-Bukhārī, ‘Uqbah ibn Abī Mu‘ayṭ put his garment around Muhammad’s neck while he was praying in the Ḥijr of the Ka‘bah and strangled him severely.
-Abū Bakr seized ‘Uqbah by the shoulder and pushed him away in that incident.
-Ibn Isḥāq relates that Abū Jahl declared he would take a large stone and crush Muhammad’s head when he prostrated in prayer.
-Those present approved of Abū Jahl’s plan and encouraged him.
-On the following day, Abū Jahl waited for Muhammad near the Ka‘bah with a heavy rock in his hand.
-As Muhammad went into sujūd, Abū Jahl advanced with the stone.
-According to authentic narrations, when he drew near he turned back, his face changed, and his hands trembled until the stone fell from them.
-Abū Jahl said he had seen between himself and Muhammad a barrier and a terrifying apparition that prevented him from approaching.
-A narration from ‘Abdullāh ibn ‘Amr ibn al-‘Āṣ relates that some men of Quraysh were sitting in al-Ḥijr near the Ka‘bah.
-Muhammad came and began to circumambulate the House.
-He passed them twice without responding.
-On the third time, he stopped.`,
+    statementOfFactsText: `The exchange: They came to Abū Ṭālib with a young man of Quraysh, ‘Amārah ibn al-Walīd ibn al-Mughīrah, and proposed that Abū Ṭālib take him as a son in place of Muhammad; Abū Ṭālib rejected the offer and refused to surrender Muhammad.
+When this happened: These approaches took place in the Makkan phase after the call had become public.
+Talk of killing: Many of the chiefs of Quraysh began to discuss openly the idea of killing Muhammad ﷺ, and Quraysh escalated from political pressure and ridicule to physical violence and explicit assassination plots.
+Ḥamzah and ‘Umar: Ḥamzah ibn ‘Abd al-Muṭṭalib and ‘Umar ibn al-Khaṭṭāb embraced Islam, and their conversions strengthened the Muslim community.
+Harm at the Mosque: Many attempts to harm Muhammad ﷺ took place in or near the Sacred Mosque while he was praying or reciting the Qur’an.
+Filth in sujūd: In one incident narrated by Ibn Mas‘ūd in Ṣaḥīḥ al-Bukhārī, the filth of a slaughtered animal was placed on his back while he was in sujūd, and Fāṭimah removed it.
+The strangling: In another incident narrated in Ṣaḥīḥ al-Bukhārī, ‘Uqbah ibn Abī Mu‘ayṭ put his garment around Muhammad’s neck while he was praying in the Ḥijr of the Ka‘bah and strangled him severely, and Abū Bakr seized ‘Uqbah by the shoulder and pushed him away.
+Abū Jahl’s plan: Ibn Isḥāq relates that Abū Jahl declared he would take a large stone and crush Muhammad’s head when he prostrated; those present approved and encouraged him, and the next day Abū Jahl waited near the Ka‘bah with a heavy rock.
+The stone falls: As Muhammad went into sujūd, Abū Jahl advanced with the stone; according to authentic narrations, when he drew near he turned back, his face changed, and his hands trembled until the stone fell, and he said he had seen a barrier and a terrifying apparition that prevented him from approaching.
+Jibrīl in the Seerah accounts: In Seerah accounts, that retreat is attributed to the intervention of the angel Jibrīl.
+The third circuit: A narration from ‘Abdullāh ibn ‘Amr ibn al-‘Āṣ relates that some men of Quraysh were sitting in al-Ḥijr near the Ka‘bah; Muhammad came and began to circumambulate, passed them twice without responding, and on the third time he stopped.
+Toward the Hijrah: Persistent threats in Makkah formed the backdrop to the eventual migration to Madinah.`,
     briefingHtml: `<div class="h-4"></div>
 <h2 class="seerah-h2">Overview</h2>
 <div class="h-4"></div>
@@ -7780,49 +7205,18 @@ The title "al-Fārūq" (the one who distinguishes) is linked to ‘Umar’s role
 
 Through the conversions of Ḥamzah and ‘Umar, Allah supported His religion, elevated the spirit of the oppressed believers, and intensified the dismay of the polytheists of Quraysh.
 `,
-    statementOfFactsText: `Early Sīrah accounts place the conversion of Ḥamzah ibn ‘Abd al-Muṭṭalib in Dhū al-Ḥijjah of the sixth year of Prophethood.
-The Messenger of Allah was sitting near al-Ṣafā when Abū Jahl passed by him.
-According to reports, Abū Jahl took a stone and struck the head of the Messenger of Allah, causing it to bleed.
-After striking him, Abū Jahl went and sat with the nobles of Quraysh in their gathering place.
-Ḥamzah returned to Makkah from a hunting trip with his bow hanging over his shoulder.
-A slave-girl of ‘Abdullāh ibn Jud‘ān told Ḥamzah what Abū Jahl had done to his nephew.
-Ḥamzah went to the Sacred Mosque and reached the assembly where Abū Jahl was sitting among the men of Quraysh.
-Ḥamzah stood over Abū Jahl and struck him on the head with his bow.
-Ḥamzah rebuked Abū Jahl for insulting Muḥammad.
-Ḥamzah declared that he was upon the religion of Muḥammad.
-Ḥamzah declared that he affirmed what his nephew affirmed.
-Men of Banū Makhzūm rose to defend Abū Jahl.
-Men from Banū Hāshim stood for Ḥamzah.
-Abū Jahl admitted that he had insulted his nephew.
-Ḥamzah entered Islam.
-Early reports place the Islam of ‘Umar ibn al-Khaṭṭāb in Dhū al-Ḥijjah of the sixth year of Prophethood, shortly after Ḥamzah’s conversion.
-It is authentically reported that the Messenger of Allah supplicated for Islam to be strengthened with ‘Umar ibn al-Khaṭṭāb or with Abū Jahl ibn Hishām.
-One narration relates that ‘Umar once heard the Prophet reciting Sūrat al-Ḥāqqah in prayer.
-‘Umar set out with his sword intending to confront the Prophet.
-On his way he met a man from Quraysh, named in some reports as Nu‘aym ibn ‘Abdullāh.
-The man told ‘Umar that his sister and her husband had already believed in Muḥammad.
-‘Umar went to the house of his sister Fāṭimah bint al-Khaṭṭāb and her husband Sa‘īd ibn Zayd.
-Inside the house was Khabbāb ibn al-Aratt teaching them verses from Sūrat Ṭā Hā.
-When ‘Umar approached, Khabbāb concealed himself and Fāṭimah hid the written pages.
-‘Umar struck his brother-in-law and then his sister, causing her to bleed.
-‘Umar asked to see the pages they had been reading.
-‘Umar washed before touching the written pages.
-‘Umar read from the opening of Sūrat Ṭā Hā.
-‘Umar asked to be taken to Muḥammad.
-‘Umar went to the house of al-Arqam ibn Abī al-Arqam at Ṣafā, where the Prophet and companions were gathered.
-‘Umar approached the house with his sword.
-Ḥamzah was present in the house of al-Arqam when ‘Umar arrived.
-The Messenger of Allah ordered that the door be opened for ‘Umar.
-The Prophet took hold of ‘Umar by his cloak or sword-belt.
-‘Umar declared that he had come to believe in Allah and His Messenger and what had been revealed to him.
-Those present raised the takbīr until their voices were heard outside the house.
-‘Abdullāh ibn ‘Umar narrated that al-‘Āṣ ibn Wā’il al-Sahmī gave ‘Umar his protection.
-Al-‘Āṣ ibn Wā’il al-Sahmī was an ally of Banū ‘Adī in the pre-Islamic period.
-Al-‘Āṣ met people who were heading toward ‘Umar’s house intending harm and told them that none would touch him while he was under his protection, so they turned back.
-Ibn Mas‘ūd said that the Muslims were not able to pray openly at the Ka‘bah until ‘Umar accepted Islam.
-Suhayb ibn Sinān related that only after ‘Umar’s conversion they began to proclaim the call openly, gather around the Prophet openly, and circumambulate the Ka‘bah.
-They went out in two ranks, one led by Ḥamzah and the other by ‘Umar, until they entered the Mosque in broad daylight.
-‘Umar became known as al-Fārūq.`,
+    statementOfFactsText: `Ḥamzah’s conversion: Early Sīrah accounts place the conversion of Ḥamzah ibn ‘Abd al-Muṭṭalib in Dhū al-Ḥijjah of the sixth year of Prophethood.
+Abū Jahl’s assault: According to reports, while the Messenger of Allah ﷺ sat near al-Ṣafā, Abū Jahl struck his head with a stone so that it bled, then sat with the nobles of Quraysh.
+Ḥamzah confronts Abū Jahl: Returning from a hunt, Ḥamzah was told by a slave-girl of ‘Abdullāh ibn Jud‘ān what Abū Jahl had done. In the Sacred Mosque he struck Abū Jahl on the head with his bow, rebuked him for insulting Muḥammad, and declared that he followed Muḥammad’s religion and affirmed what his nephew affirmed.
+Ḥamzah enters Islam: Men of Banū Makhzūm rose to defend Abū Jahl, and men of Banū Hāshim stood for Ḥamzah. Abū Jahl admitted the insult, and Ḥamzah entered Islam. His protective anger developed into firm faith and support for the Prophet ﷺ.
+‘Umar’s conversion: Early reports place the Islam of ‘Umar ibn al-Khaṭṭāb in Dhū al-Ḥijjah of the sixth year of Prophethood, shortly after Ḥamzah’s conversion.
+The supplication: It is authentically reported that the Messenger of Allah ﷺ supplicated for Islam to be strengthened with ‘Umar ibn al-Khaṭṭāb or with Abū Jahl ibn Hishām.
+‘Umar sets out: One narration relates that ‘Umar heard the Prophet ﷺ reciting Sūrat al-Ḥāqqah in prayer and set out with his sword to confront him. A man of Quraysh, named in some reports as Nu‘aym ibn ‘Abdullāh, told him that his sister and her husband had already believed.
+Sūrat Ṭā Hā: At the house of his sister Fāṭimah bint al-Khaṭṭāb and her husband Sa‘īd ibn Zayd, Khabbāb ibn al-Aratt was teaching them Sūrat Ṭā Hā. They hid the pages. ‘Umar struck his brother-in-law and then his sister, so that she bled. He washed before touching the pages, read the opening of Sūrat Ṭā Hā, and asked to be taken to Muḥammad.
+The house of al-Arqam: ‘Umar came with his sword to the house of al-Arqam ibn Abī al-Arqam at Ṣafā, where the Prophet ﷺ and the companions, including Ḥamzah, were gathered. The Prophet ﷺ ordered the door opened and took hold of ‘Umar by his cloak or sword-belt. ‘Umar declared belief in Allah, His Messenger, and what had been revealed, and those present raised the takbīr until it was heard outside.
+Protection for ‘Umar: ‘Abdullāh ibn ‘Umar narrated that al-‘Āṣ ibn Wā’il al-Sahmī, an ally of Banū ‘Adī, gave ‘Umar his protection and turned back people who were heading to ‘Umar’s house to harm him.
+Open worship: Ibn Mas‘ūd said the Muslims were not able to pray openly at the Ka‘bah until ‘Umar accepted Islam. Suhayb ibn Sinān related that afterward they proclaimed the call openly, gathered around the Prophet ﷺ, and circumambulated the Ka‘bah, going out in two ranks led by Ḥamzah and ‘Umar until they entered the Mosque in daylight.
+Al-Fārūq: ‘Umar became known as al-Fārūq. Together the conversions marked a shift toward public practice in Makkah: Allah supported His religion, the spirit of the oppressed believers was elevated, and the dismay of the polytheists of Quraysh intensified.`,
     briefingHtml: `<div class="h-4"></div>
 <h2 class="seerah-h2">Lesson Purpose</h2>
 <ul class="seerah-list">
@@ -8092,33 +7486,13 @@ The clans responded to Abu Talib’s call.
 - Abu Talib, anticipating assassination plots, mobilized Banu Hashim and Banu al-Muttalib to protect the Prophet ﷺ.
 - With Abu Lahab as the exception, the clans’ pact helped deter open attempts on the Prophet’s ﷺ life during the Makkan period.
 `,
-    statementOfFactsText: `Hamzah ibn Abd al Muttalib accepted Islam.
-Umar ibn al Khattab accepted Islam.
-A group of the leading men of Makkah gathered in the enclosure of the Kabah.
-Among them was Utbah ibn Rabiah.
-They agreed to send someone to speak with Muhammad.
-They intended to offer him wealth, status, or leadership if he would leave off criticizing their idols and their way.
-They agreed that Utbah should go to him and present their proposal.
-Utbah went to the Messenger of Allah while he was sitting near the Kabah.
-Utbah offered that if he desired wealth, they would gather for him the greatest riches among Quraysh.
-Utbah offered that if he sought honor, they would make him their chief.
-Utbah offered that if he wanted rule, they would not decide any matter without him.
-The Messenger of Allah recited from the beginning of Surah Fussilat (41 1 5).
-He continued to recite until he reached the verse, “So if they turn away, then say, I have warned you of a thunderbolt like the thunderbolt that struck Ad and Thamud.” (41 13)
-He continued until he reached the sajdah and prostrated.
-After the recitation and prostration, the Messenger of Allah told Utbah that he had heard his reply and that he could now do as he wished.
-Utbah returned to his people.
-Another narration relates that when the Messenger of Allah reached the verse (41 13), Utbah asked him to stop.
-He then hastened back to Quraysh.
-There was an attempt to barter Muhammad for a youth of Quraysh.
-Abu Jahl attempted to crush Muhammad with a stone while he was praying.
-Uqbah ibn Abi Muit tried to strangle Muhammad.
-Before his Islam, Umar intended to kill Muhammad.
-The leaders of shirk began to discuss plans to kill the Messenger of Allah and to coordinate among themselves.
-Abu Talib gathered Bani Hashim and Bani al Muttalib, the descendants of Abd Manaf.
-Abu Talib called them to support and protect Muhammad.
-They agreed to stand with him in protecting Muhammad.
-Abu Lahab refused and sided with the idolaters.`,
+    statementOfFactsText: `From torture to negotiation: After Hamzah ibn Abd al Muttalib and ‘Umar ibn al Khattab accepted Islam, leading men of Makkah, including ‘Utbah ibn Rabi‘ah, gathered at the Kabah and agreed to send ‘Utbah to Muhammad ﷺ.
+‘Utbah’s offers: ‘Utbah offered the greatest riches among Quraysh, chiefship, or a share in every decision, if the Prophet ﷺ would leave off criticizing their idols and their way.
+Surah Fussilat: The Prophet ﷺ recited from the beginning of Surah Fussilat, including the warning of a thunderbolt like the one that struck ‘Ad and Thamud, continued to the sajdah and prostrated, and told ‘Utbah that he had heard the reply and could do as he wished.
+Quraysh reject counsel: Another narration relates that when the recitation reached that warning, ‘Utbah asked him to stop and hastened back. ‘Utbah advised leaving the Prophet ﷺ alone, but Quraysh rejected his counsel and continued their opposition.
+Further assaults: There was an attempt to barter Muhammad ﷺ for a youth of Quraysh. Abu Jahl attempted to crush him with a stone while he was praying. Uqbah ibn Abi Muit tried to strangle him. Before his Islam, ‘Umar had intended to kill him.
+Talk of killing: The leaders of shirk began to discuss plans to kill the Messenger of Allah ﷺ and to coordinate among themselves.
+The protective pact: Abu Talib gathered Bani Hashim and Bani al Muttalib, the descendants of Abd Manaf, and called them to protect Muhammad ﷺ. They agreed, while Abu Lahab refused and sided with the idolaters. With that exception, the pact helped deter open attempts on the Prophet’s ﷺ life during the Makkan period.`,
     briefingHtml: `<div class="h-4"></div>
 <h2 class="seerah-h2">Lesson Overview</h2>
 <div class="h-4"></div>
@@ -8399,33 +7773,15 @@ A reported sign coincided with the public challenge to the boycott.
 - Internal Quraysh dissent—led by five men—publicly challenged the pact and helped bring it to an end.
 - The dissolution coincided with the reported sign of the parchment being eaten except for Allah’s name, yet many in Quraysh still rejected the message.
 `,
-    statementOfFactsText: `Hamzah and Umar converted.
-Banu Hashim and Banu al-Muttalib agreed to stand together in defense of Muhammad.
-Reports mention that Quraysh leaders gathered in Wadi al-Muhassab and agreed upon a pact of boycott against Banu Hashim and Banu al-Muttalib.
-They resolved that no one would trade with Banu Hashim and Banu al-Muttalib, marry into them, or maintain normal social relations with them until they handed Muhammad over.
-The written document outlining these terms was placed inside the Kaabah.
-Abu Talib withdrew with his family and supporters to a narrow valley on the outskirts of Makkah known as the Shiab of Abu Talib.
-The combined clans of Banu Hashim and Banu al-Muttalib remained confined there for a long period, beginning around the seventh year of the Prophet's mission.
-The idolaters would often purchase whatever provisions entered the city so that nothing reached the believers.
-Some sympathetic individuals attempted to bring limited supplies in secret.
-At times the people survived on leaves and dried skins.
-Hakim bin Hizam once tried to bring grain to his aunt Khadijah.
-Abu Jahl attempted to stop him.
-Hakim bin Hizam was allowed to proceed when others intervened.
-At night Abu Talib would have Muhammad lie in his place.
-After others had slept, Abu Talib would move Muhammad to another spot.
-The Prophet continued to pray at the Kaabah during the sacred months.
-The Prophet preached to the tribes that visited Makkah.
-A group of five men formed to end the blockade: Hisham bin Amr, Zuhayr bin Abi Umayyah, Al-Mutim bin Adi, Abu al-Bukhtari, and Zam'ah bin al-Aswad.
-They decided to declare their stance publicly at the Sacred Mosque.
-Zuhayr circled the Kaabah and then addressed the assembly.
-Abu Jahl objected.
-Zam'ah, Abu al-Bukhtari, and others confronted Abu Jahl.
-They denied that the pact had ever been unanimously agreed upon by all clans.
-Abu Talib stated that if the statement about the parchment proved false, he would no longer protect Muhammad, and if it proved true, they should end the boycott.
-Al-Mutim entered the Kaabah and found the parchment eaten away except for the words bearing Allah's name.
-The pact was declared void.
-The families of Banu Hashim and Banu al-Muttalib left the valley and returned to Makkah.`,
+    statementOfFactsText: `The boycott pact: After Hamzah and Umar converted, and Banu Hashim and Banu al-Muttalib agreed to defend Muhammad ﷺ, reports mention that Quraysh leaders gathered in Wadi al-Muhassab and agreed to a boycott: no trade, marriage, or normal social relations until Muhammad ﷺ was handed over.
+The document in the Kaabah: The written terms were placed inside the Kaabah.
+The Shiab of Abu Talib: Abu Talib withdrew with his family and supporters to a narrow valley on the outskirts of Makkah, the Shiab of Abu Talib. The combined clans remained confined there for a long period, beginning around the seventh year of the mission.
+Hardship under siege: The idolaters often bought up provisions entering the city so that nothing reached the believers. Some sympathetic people brought limited supplies in secret. At times the besieged survived on leaves and dried skins.
+Grain for Khadijah: Hakim bin Hizam once tried to bring grain to his aunt Khadijah. Abu Jahl tried to stop him, but others intervened and Hakim was allowed to proceed.
+Nightly protection: At night Abu Talib had Muhammad ﷺ lie in his place, then moved him to another spot after the others had slept.
+The mission continued: During the boycott the Prophet ﷺ still prayed at the Kaabah in the sacred months and preached to tribes that visited Makkah.
+Five men challenge the pact: Hisham bin Amr, Zuhayr bin Abi Umayyah, Al-Mutim bin Adi, Abu al-Bukhtari, and Zam'ah bin al-Aswad resolved to end the blockade and speak publicly at the Sacred Mosque. Zuhayr addressed the assembly. Abu Jahl objected, and Zam'ah, Abu al-Bukhtari, and others confronted him, denying that every clan had agreed to the pact.
+The parchment and the end: Abu Talib said that if the statement about the parchment proved false he would no longer protect Muhammad ﷺ, and if it proved true they should end the boycott. Al-Mutim entered the Kaabah and found the parchment eaten away except for the words bearing Allah's name. The pact was declared void, and the families of Banu Hashim and Banu al-Muttalib left the valley. Many in Quraysh still rejected the message.`,
     briefingHtml: `<div class="h-4"></div>
 <h2 class="seerah-h2">Lesson Overview</h2>
 <div class="h-4"></div>
@@ -8702,30 +8058,12 @@ The negotiation failed. The Prophet ﷺ remained firm upon tawhid, while Quraysh
 - The Prophet ﷺ countered with a single-word principle—tawhid—which they rejected.
 - The source connects the incident to Surah Sad (38:1–7), reflecting the leaders’ objections and resolve.
 `,
-    statementOfFactsText: `Quraysh ended the formal boycott.
-Abu Talib was an elderly man.
-Not long after the boycott ended, Abu Talib was struck by a persistent illness.
-The leaders of Quraysh decided to try one more round of negotiation.
-Their aim was to push Abu Talib to get his nephew to accept some form of compromise and to give up openly condemning their idols.
-According to early seerah reports, a delegation of Quraysh went to visit Abu Talib while he was ill.
-The delegation included Utbah bin Rabiah.
-The delegation included Shaybah bin Rabiah.
-The delegation included Abu Jahl bin Hisham.
-The delegation included Umayyah bin Khalaf.
-The delegation included Abu Sufyan bin Harb.
-The delegation proposed that they would leave Muhammad and his religion alone if he would leave them and their religion alone.
-The delegation proposed that Muhammad stop speaking against their gods and their way.
-Abu Talib sent for his nephew and told him what they had said.
-Abu Talib indicated that these were the leading men of his people.
-Abu Talib indicated that they had come offering a policy of mutual non-interference and coexistence.
-The Messenger of Allah said, “I will guide you to a matter by which you will gain authority over the Arabs and the non-Arabs.”
-In another report, he addressed Abu Talib and said, “O uncle, why do you not call them to a word that is better for them?”
-Abu Talib asked him, “What is this matter to which you invite them?”
-The Prophet replied that it was a single word which, if they accepted it, would grant them leadership over the Arabs and make the non-Arabs submit under their authority.
-Abu Jahl said, “What is this word? By your father, we will give you that and ten times more.”
-The Prophet said, “Say, ‘There is no god but Allah,’ and abandon all that you worship besides Him.”
-When they heard this, they clapped their hands.
-When they heard this, they rejected the proposal.`,
+    statementOfFactsText: `A last negotiation: Not long after Quraysh ended the formal boycott, the elderly Abu Talib fell into a persistent illness. The leaders tried once more to have him press his nephew to compromise and stop openly condemning their idols, seeking a final accommodation during that illness.
+The delegation: According to early seerah reports, those who visited Abu Talib while he was ill included Utbah bin Rabiah, Shaybah bin Rabiah, Abu Jahl bin Hisham, Umayyah bin Khalaf, and Abu Sufyan bin Harb.
+Mutual non-interference: They proposed to leave Muhammad ﷺ and his religion alone if he would leave them, their gods, and their way alone. Abu Talib sent for his nephew, told him they were the leading men of his people, and conveyed their offer of coexistence.
+One word: The Messenger of Allah ﷺ said he would guide them to a matter by which they would gain authority over the Arabs and the non-Arabs. In another report he asked Abu Talib to call them to a word better for them, and said that if they accepted that single word they would lead the Arabs and the non-Arabs would submit under their authority.
+Tawhid rejected: Abu Jahl asked what the word was and swore they would give it and ten times more. The Prophet ﷺ said, “Say, ‘There is no god but Allah,’ and abandon all that you worship besides Him.” They clapped their hands and rejected the proposal.
+Surah Sad: The source connects the incident to Surah Sad (38:1–7), reflecting the leaders’ objections and resolve.`,
     briefingHtml: `<div class="h-4"></div>
 <h2 class="seerah-h2">Lesson Summary</h2>
 <div class="h-4"></div>
@@ -9006,31 +8344,15 @@ After a period of solitude following Khadija’s death, the Prophet ﷺ married 
 - The Prophet ﷺ sought support beyond Makkah, including the journey to Ta’if, reflecting a shift in da‘wah under escalating opposition.
 - The marriage to Sawdah bint Zamah provided needed stability to the Prophet’s household after Khadija’s passing.
 `,
-    statementOfFactsText: `In the tenth year after the beginning of the Prophethood, shortly after the end of the confinement in the valley, Abu Talib fell ill.
-Abu Talib’s illness became severe.
-Reports mention that Abu Talib died in that year.
-Some reports say Abu Talib died in Rajab.
-Other reports say Abu Talib died in Ramadan a few days before the death of Khadija.
-Al-Musayyib related that when Abu Talib was on his deathbed, the Prophet entered and found Abu Jahl and Abdullah bin Abi Umayyah present with him.
-Khadija bint Khuwaylid died in Ramadan of the same year.
-The Prophet was about fifty years old when Khadija died.
-Reports mention that Khadija was around sixty-five years of age.
-A man from Quraysh threw dust or sand on the Prophet’s head on one occasion.
-Abu Bakr set out to leave Makkah.
-Abu Bakr headed in the direction of Abyssinia.
-When he reached a place called Bark al-Ghamad, Abu Bakr met Ibn al-Dughunnah.
-Ibn al-Dughunnah was a leader of the tribe of Qarah.
-Ibn al-Dughunnah brought Abu Bakr back to Makkah.
-Ibn al-Dughunnah announced his protection for Abu Bakr among Quraysh.
-Quraysh accepted this protection on certain conditions.
-Muslim historians refer to the year in which Abu Talib and Khadija died as the Year of Grief.
-After the death of Khadija, the Prophet remained for a time without a wife.
-Sawdah bint Zamah had embraced Islam with her husband, Sakran bin Amr.
-Sawdah and Sakran bin Amr migrated together to Abyssinia.
-On their return from Abyssinia, Sakran bin Amr died.
-The Prophet married Sawdah in the tenth year of the Prophethood after the death of Khadija.
-Sawdah was the first woman he married after Khadija.
-Reports mention that Sawdah gave up her allotted night to Aishah.`,
+    statementOfFactsText: `Abu Talib’s death: In the tenth year of Prophethood, shortly after the confinement in the valley, Abu Talib’s illness became severe. Reports mention that he died that year, some saying in Rajab and others in Ramadan a few days before Khadijah.
+The deathbed: Al-Musayyib related that when Abu Talib was on his deathbed, the Prophet ﷺ entered and found Abu Jahl and Abdullah bin Abi Umayyah with him.
+Forgiveness and guidance: Verses 9:113 and 28:56 address seeking forgiveness for polytheists and clarify that guidance is with Allah, while narrations indicate a specific, limited benefit for Abu Talib through the Prophet’s ﷺ intercession.
+Khadijah’s death: Khadijah bint Khuwaylid died in Ramadan of the same year. The Prophet ﷺ was about fifty. Reports mention that Khadijah was around sixty-five.
+The Year of Grief: Muslim historians call the year in which Abu Talib and Khadijah died the Year of Grief. Their deaths brought deep personal grief and removed key worldly protection in Makkah.
+Hostility after Abu Talib: Quraysh intensified their hostility. On one occasion a man from Quraysh threw dust or sand on the Prophet’s ﷺ head, and pressure on the companions increased.
+Abu Bakr and Ibn al-Dughunnah: Abu Bakr set out from Makkah toward Abyssinia. At Bark al-Ghamad he met Ibn al-Dughunnah, a leader of Qarah, who brought him back and announced his protection among Quraysh. Quraysh accepted that protection on certain conditions.
+Support beyond Makkah: The Prophet ﷺ sought support beyond Makkah, including the journey to Ta’if, as da‘wah shifted under escalating opposition.
+Marriage to Sawdah: After Khadijah the Prophet ﷺ remained for a time without a wife. Sawdah bint Zamah had embraced Islam with her husband Sakran bin Amr, migrated with him to Abyssinia, and returned after Sakran died. The Prophet ﷺ married her in the tenth year, and she was the first woman he married after Khadijah. Reports mention that she later gave up her allotted night to Aishah.`,
     briefingHtml: `<div class="h-4"></div>
 <h2 class="seerah-h2">Lesson Overview</h2>
 <div class="h-4"></div>
@@ -9313,46 +8635,17 @@ The Prophet ﷺ did not forget this act. After Badr, he said that had al-Mutim b
 - The offer from the angel of the mountains highlights support; the Prophet’s ﷺ refusal shows his forbearance and hope for future guidance.
 - Securing jiwar from al-Mutim bin Adi enabled a safe, dignified return to Makkah and showed how protection functioned in Makkan society.
 `,
-    statementOfFactsText: `In Shawwal of the tenth year after the beginning of the revelation, he set out from Makkah toward Taif.
-Taif is about sixty kilometers from Makkah.
-He was accompanied by his freed slave Zayd bin Harithah.
-He approached the nobles of Thaqif and the leading men of the family of Umayr.
-Among those he spoke to were three brothers from the chieftains of Thaqif: Abd Yalil, Masud, and Habib, the sons of Amr bin Umayr.
-He asked them not to spread what had passed between them among the people.
-He remained in Taif for a number of days.
-They drove him out of the town, shouting at him and hurling stones.
-He was wounded in his feet and legs.
-Blood flowed from his feet and legs.
-Zayd bin Harithah tried to shield him with his body.
-Zayd bin Harithah was struck on his head.
-He reached the foot of the surrounding hills.
-He entered one of the nearby orchards.
-He sat in the shade by a wall.
-The orchard belonged to two men from the clan of Rabiah, Utbah and Shaybah.
-Utbah and Shaybah were among the nobles of Quraysh.
-They sent their Christian servant Addas to him with a bunch of grapes.
-Addas said that he was a Christian from Nineveh.
-He then set out on his way back toward Makkah.
-He reached the area of Qarn al-Manazil.
-He found himself at Qarn al-Tha-alib (Qarn al-Manazil).
-He came to Wadi Nakhlah.
-He stayed in Wadi Nakhlah for some nights.
-When he reached the outskirts of Makkah, he halted and sought the protection (jiwar) of some of its notables.
-He sent a man from Khuzaah to al-Akhnas bin Shurayq to ask for his protection.
-Al-Akhnas said that he was an ally of Quraysh.
-Al-Akhnas said that he could not grant protection against them.
-He then sent to Suhayl bin Amr, but he declined.
-He then sent to al-Mutim bin Adi.
-Al-Mutim agreed to grant him protection.
-Al-Mutim ordered his sons and his clan to arm themselves.
-Al-Mutim ordered his sons and his clan to accompany him.
-They entered Makkah carrying their weapons.
-They surrounded the Prophet as he went to the Kaabah.
-He performed two units of prayer at the Kaabah.
-He returned to his house with them guarding him.
-The chiefs of Quraysh asked al-Mutim whether his stance meant that he had entered the religion of Muhammad or that it was only protection.
-Al-Mutim replied that it was protection.
-They said that they accepted his protection for Muhammad, peace and blessings be upon him.`,
+    statementOfFactsText: `The journey to Taif: In Shawwal of the tenth year after the beginning of the revelation, the Prophet ﷺ set out from Makkah to Taif, about sixty kilometers away, with his freed slave Zayd bin Harithah.
+Thaqif’s refusal: He approached the nobles of Thaqif and the leading men of the family of Umayr, among them three brothers, Abd Yalil, Masud, and Habib, the sons of Amr bin Umayr, and asked them not to spread what had passed between them.
+Driven out: After some days they drove him from the town, shouting and throwing stones. His feet and legs were wounded and bled. Zayd bin Harithah tried to shield him and was struck on the head.
+Mercy: He faced severe rejection and violence yet chose mercy over retribution.
+Addas: At the foot of the hills he entered an orchard belonging to Utbah and Shaybah of the clan of Rabiah, nobles of Quraysh, and sat in the shade by a wall. They sent their Christian servant Addas, from Nineveh, with a bunch of grapes.
+Consolation: The encounter with Addas, and the listening jinn, offered consolation and affirmed the message.
+The angel of the mountains: The offer from the angel of the mountains highlights the support available to him, and his refusal shows his forbearance and hope for future guidance.
+The road back: He set out toward Makkah, reached Qarn al-Manazil, also called Qarn al-Tha-alib, then stayed some nights in Wadi Nakhlah.
+Protection refused: At the outskirts of Makkah he sought jiwar. Al-Akhnas bin Shurayq, an ally of Quraysh, said he could not grant protection against them. Suhayl bin Amr also declined.
+Al-Mutim bin Adi: Al-Mutim bin Adi granted protection, armed his sons and clan, and they entered Makkah around the Prophet ﷺ. He prayed two units at the Kaabah and returned home with them guarding him.
+Protection, not Islam: When the chiefs of Quraysh asked whether al-Mutim had entered Muhammad’s religion, he replied that it was only protection, and they accepted it.`,
     briefingHtml: `<div class="h-4"></div>
 <h2 class="seerah-h2">Overview</h2>
 <div class="h-4"></div>
@@ -9615,79 +8908,19 @@ At the same time, the message reached sincere individuals whose acceptance—tho
 - Remember the names and origins of the key individuals who accepted Islam, and what drew them to the message.
 - Understand how individual acceptances helped prepare for the opening that would come from Yathrib.
 `,
-    statementOfFactsText: `In Dhul Qadah of the tenth year of Prophethood, the Messenger of Allah returned to Makkah.
-Among the tribes to whom he presented Islam were Banu Amir bin Sasaah, Muharib bin Khasfah, Fazarah, Ghassan, Murrah, Hanifah, Salim, Abs, Banu Nasr, Banu al-Buka, Kindah, Kalb, al Harith bin Kab, Udhrah, and people from Hadramawt.
-Islam was presented to them repeatedly from around the fourth year of Prophethood through the last pilgrimage season before the Hijrah.
-He visited a clan of Banu Kalb known as Banu Abdullah.
-Banu Abdullah declined his call.
-He went to Banu Hanifah in their dwellings.
-He invited Banu Hanifah to Islam.
-He presented himself to Banu Amir bin Sasaah in their encampment.
-He called Banu Amir bin Sasaah to enter into Islam.
-A man among Banu Amir named Buhayrah bin Firas asked about authority and succession after him.
-Banu Amir bin Sasaah refused.
-When Banu Amir returned home, they mentioned to an elderly man that a young man from Quraysh, from Banu Abd al Muttalib, had asked them for protection.
-They said he claimed to be a Prophet.
-They said he invited them to a new religion.
-Suwayd bin Samit was from Yathrib.
-During a pilgrimage or umrah visit to Makkah, Suwayd met the Messenger of Allah.
-The Prophet recited verses from the Quran to Suwayd.
-Reports state that Suwayd accepted Islam.
-Suwayd returned to Yathrib.
-Suwayd was killed in the battles between Aws and Khazraj in the events of Buath shortly before the Hijrah.
-Iyas bin Muadh was from the tribe of Aws.
-Iyas came to Makkah with a small group seeking an alliance with Quraysh against Khazraj in Yathrib.
-The Messenger of Allah met Iyas’s group.
-He recited Quran to them.
-Abu al Haysar Anas bin Rafi rebuked Iyas.
-Abu al Haysar Anas bin Rafi threw dust in the face of Iyas.
-The delegation left without forming an alliance with Quraysh.
-Reports mention that Iyas later returned to Yathrib.
-Reports mention that Iyas did not live long after that journey.
-Abu Dharr al Ghifari was from the tribe of Ghifar.
-Reports in Sahih al Bukhari relate that Abu Dharr heard about the appearance of the Prophet in Makkah.
-Abu Dharr sent his brother to bring news.
-Abu Dharr travelled to Makkah.
-Abu Dharr stayed in the Sacred Mosque for some days.
-Abu Dharr did not reveal his identity.
-Ali bin Abi Talib saw Abu Dharr.
-Ali bin Abi Talib hosted Abu Dharr.
-Ali bin Abi Talib brought Abu Dharr to the Messenger of Allah.
-The Prophet presented Islam to Abu Dharr.
-Abu Dharr accepted Islam.
-The Prophet advised Abu Dharr to conceal his Islam and return to his people.
-Abu Dharr went to the Haram and called out with the testimony.
-The people of Quraysh beat Abu Dharr.
-Abbas bin Abd al Muttalib protected Abu Dharr.
-Abbas reminded them that the tribe of Abu Dharr controls their trade route to Sham.
-The next day Abu Dharr repeated his proclamation in the Sanctuary.
-Abu Dharr was beaten again.
-Abbas intervened a second time.
-Abu Dharr later returned to his people.
-Tufayl bin Amr ad Dausi was from the tribe of Daws near Yemen.
-Tufayl came to Makkah in the eleventh year of Prophethood.
-The leaders of Quraysh warned Tufayl about the Messenger of Allah.
-The leaders of Quraysh advised Tufayl not to listen to the Messenger of Allah.
-Tufayl placed something in his ears when he went to the Sacred Mosque.
-Tufayl saw the Prophet praying near the Kaabah.
-Tufayl followed the Prophet to his house.
-The Prophet recited Quran to Tufayl.
-Tufayl accepted Islam.
-Tufayl returned to his people.
-Tufayl first called his father to Islam.
-Tufayl’s father accepted Islam.
-Tufayl first called his wife to Islam.
-Tufayl’s wife accepted Islam.
-After the Battle of the Trench, Tufayl came to the Messenger of Allah in Madinah with a group of his people who had accepted Islam.
-Tufayl fought in the battles of the Ridda in the events of al Yamamah.
-Dhumad al Azdi was from Azd Shanua in Yemen.
-Dhumad practiced ruqyah and healing for those afflicted.
-Dhumad arrived in Makkah.
-Dhumad heard people saying that Muhammad was mad.
-Dhumad went to the Messenger of Allah and offered treatment.
-Dhumad asked him to repeat his words, and he repeated them.
-Dhumad pledged his Islam.
-According to the narrations, the people of Dhumad also entered Islam.`,
+    statementOfFactsText: `Tribal outreach: In Dhul Qadah of the tenth year the Messenger of Allah ﷺ was back in Makkah. From about the fourth year of Prophethood through the last pilgrimage season before the Hijrah, he presented Islam to visiting tribes, among them Banu Amir bin Sasaah, Muharib bin Khasfah, Fazarah, Ghassan, Murrah, Hanifah, Salim, Abs, Banu Nasr, Banu al-Buka, Kindah, Kalb, al Harith bin Kab, Udhrah, and people from Hadramawt.
+Why many refused: Many tribes declined because of political calculations, conditions about authority, or entrenched custom.
+Banu Abdullah: A clan of Banu Kalb known as Banu Abdullah declined his call.
+Banu Hanifah: He went to Banu Hanifah in their dwellings and invited them to Islam.
+Banu Amir bin Sasaah: He called them to Islam. Buhayrah bin Firas asked about authority and succession after him, and they refused. At home they told an elderly man that a young man of Quraysh, from Banu Abd al Muttalib, had asked for protection, claimed to be a Prophet, and invited them to a new religion.
+Suwayd bin Samit: Suwayd of Yathrib met the Prophet ﷺ on a pilgrimage or umrah, heard Quran, and reports state that he accepted Islam. He returned to Yathrib and was killed in the Aws–Khazraj fighting of Buath shortly before the Hijrah.
+Iyas bin Muadh: Iyas of Aws came to Makkah with a group seeking an alliance with Quraysh against Khazraj. The Prophet ﷺ recited Quran to them. Abu al Haysar Anas bin Rafi rebuked Iyas and threw dust in his face, and the delegation left without an alliance. Reports mention that Iyas returned to Yathrib and did not live long after that journey.
+Abu Dharr al Ghifari: Reports in Sahih al Bukhari relate that Abu Dharr, of Ghifar, heard of the Prophet ﷺ in Makkah, sent his brother for news, then came himself and stayed unidentified in the Sacred Mosque. Ali bin Abi Talib hosted him and brought him to the Prophet ﷺ, and Abu Dharr accepted Islam.
+Abu Dharr’s proclamation: The Prophet ﷺ advised him to conceal his Islam and return to his people. Abu Dharr instead called out the testimony in the Haram. Quraysh beat him, and Abbas bin Abd al Muttalib protected him, reminding them that Abu Dharr’s tribe controlled their trade route to Sham. Abu Dharr repeated the call the next day, was beaten again, and Abbas intervened again. He later returned to his people.
+Tufayl bin Amr: In the eleventh year, Tufayl of Daws, near Yemen, came to Makkah. Quraysh warned him not to listen to the Messenger of Allah ﷺ, and he put something in his ears at the Sacred Mosque. He still followed the Prophet ﷺ home, heard Quran, and accepted Islam.
+Tufayl’s people: He called his father, who accepted Islam, and he called his wife, who accepted Islam. After the Battle of the Trench he came to the Prophet ﷺ in Madinah with a group of his people who had accepted Islam, and he fought in the Ridda at al Yamamah.
+Dhumad al Azdi: Dhumad of Azd Shanua, who practiced ruqyah for the afflicted, came to Makkah, heard people say Muhammad ﷺ was mad, and offered treatment. He asked to hear the words again, then pledged Islam. According to the narrations, his people also entered Islam.
+Groundwork: These individual acceptances, in places such as Yathrib and Yemen, helped prepare later support from the people of Yathrib.`,
     briefingHtml: `<div class="h-4"></div>
 <h2 class="seerah-h2">Lesson Purpose</h2>
 <ul class="seerah-list">
@@ -9910,22 +9143,11 @@ The men from Yathrib had a context that prepared them to receive the message.
 - Their outreach in Yathrib helped prepare the way for the Hijrah.
 - The Prophet’s ﷺ marriage contract with Aishah occurred in Shawwāl of the eleventh year of Prophethood; consummation was in Shawwāl of the first year after Hijrah, as recorded in authentic narrations.
 `,
-    statementOfFactsText: `During the nights of Hajj, the Messenger of Allah presented Islam.
-He would meet the tribes discreetly with Abu Bakr and Ali.
-He spoke with some clans, including from Banu Dhuhal.
-As the Prophet and his Companions passed near ‘Aqabah in Mina, they heard voices and approached.
-There they encountered six men from Yathrib: As‘ad ibn Zurārah, ‘Awf ibn al-Harith, Rāfi‘ ibn Mālik, Qutbah ibn ‘Āmir, ‘Uqbah ibn ‘Āmir, and Jābir ibn ‘Abdullāh.
-Four of them were from Khazraj, and two from Aws.
-They replied that they were from Khazraj.
-They said that they were allies of the Jews.
-He invited them to sit, and they agreed.
-The Prophet presented to them the call of Islam, explained its meaning, and clarified the responsibilities of accepting it.
-They embraced Islam.
-They said that their people were torn by conflict and division.
-They pledged to return to Yathrib and convey his message.
-During Shawwāl of the same year, the Messenger of Allah concluded the marriage contract with Aishah.
-Narrations from Sahih al-Bukhari affirm that the contract was made when she was six years old.
-The marriage was consummated in Shawwāl of the first year after the Hijrah, when she was nine.`,
+    statementOfFactsText: `Da‘wah in the Hajj nights: During the nights of Hajj the Messenger of Allah ﷺ presented Islam, meeting tribes discreetly with Abu Bakr and Ali, including clans from Banu Dhuhal.
+Six men at ‘Aqabah: Near ‘Aqabah in Mina they met six men from Yathrib: As‘ad ibn Zurārah, ‘Awf ibn al-Harith, Rāfi‘ ibn Mālik, Qutbah ibn ‘Āmir, ‘Uqbah ibn ‘Āmir, and Jābir ibn ‘Abdullāh. The lesson says four were from Khazraj and two from Aws, and also that they replied they were from Khazraj and were allies of the Jews.
+They accept Islam: He invited them to sit, presented Islam, explained it, and clarified the responsibilities of accepting it. They embraced Islam. Jewish expectations about a forthcoming Prophet contributed to their recognition of him.
+A pledge to convey the message: They said their people were torn by conflict, and they pledged to return to Yathrib and convey his message. That outreach helped prepare the way for the Hijrah.
+The contract with Aishah: In Shawwāl of the same year, the eleventh year of Prophethood, the Messenger of Allah ﷺ concluded the marriage contract with Aishah. Narrations in Sahih al-Bukhari affirm that she was six at the contract. The marriage was consummated in Shawwāl of the first year after the Hijrah, when she was nine.`,
     briefingHtml: `<div class="h-4"></div>
 <h2 class="seerah-h2">Overview</h2>
 <div class="h-4"></div>
@@ -10155,26 +9377,14 @@ The Isra and Miraj is not merely a miraculous event but a profound theological s
 - Surah al-Isra frames the journey within a wider message about divine signs, the fate of nations, and the emergence of leadership carried by the final Prophet ﷺ and his ummah.
 - Some narrative details are reported with varying strengths; core elements are established in the Quran and the authentic Sunnah.
 `,
-    statementOfFactsText: `The Night Journey (Isra) was from the Sacred Mosque in Makkah to the Farthest Mosque in Jerusalem.
-The Ascension (Miraj) was through the heavens.
-The exact date of this event is not established with certainty.
-Reports differ on its date, and there is no unanimous agreement among the scholars.
-Many jurists held that it occurred roughly a year to a year and a half before the Hijrah to Madinah.
-According to authentic reports, he was taken by night in body and soul from the Masjid al-Haram in Makkah to Masjid al-Aqsa in Jerusalem.
-According to authentic reports, he rode an animal called Buraq.
-According to authentic reports, he was accompanied by the angel Jibril.
-According to authentic reports, he arrived at the Farthest Mosque, tied Buraq at the gate, entered, and prayed there.
-According to reports, when he returned that night, he found himself in Makkah by morning.
-He informed the people of Quraysh that he had been taken by night from Masjid al-Haram to Masjid al-Aqsa.
-They questioned him about Masjid al-Aqsa.
-Masjid al-Aqsa was a place he had not visited before.
-Narrations mention that he informed them of caravans he had seen on the way.
-Narrations mention that he described the time of their arrival in Makkah.
-From that day, Abu Bakr was known as as-Siddiq.
-The story of the Night Journey appears in the opening verse of Surah al-Isra.
-Quran 17:1 mentions a journey by night from al-Masjid al-Haram to al-Masjid al-Aqsa.
-As for the placement of the Isra and Miraj relative to the pledges of Aqabah, scholars have differed.
-Many held that it was before the first pledge, or between the first and second pledges.`,
+    statementOfFactsText: `Date unsettled: The exact date of the Isra and Miraj is not established with certainty. Reports differ, and the scholars are not unanimous. Many jurists held that it was roughly a year to a year and a half before the Hijrah. As for its place relative to the pledges of Aqabah, many held that it was before the first pledge or between the first and second. The lesson places it in the later Makkan period.
+The Night Journey: The Isra was from the Sacred Mosque in Makkah to the Farthest Mosque in Jerusalem, and the Miraj was through the heavens. According to authentic reports, the Prophet ﷺ was taken by night in body and soul from Masjid al-Haram to Masjid al-Aqsa, riding Buraq and accompanied by Jibril. He tied Buraq at the gate, entered, and prayed there.
+Prayer and ascension: He led previous prophets in prayer at Masjid al-Aqsa, then ascended through the seven heavens and met key prophets.
+The five prayers: The five daily prayers were made obligatory on this journey. They were reduced from fifty on the counsel of Musa and by Allah’s mercy.
+The morning after: According to reports, he was back in Makkah by morning. He told Quraysh he had been taken from Masjid al-Haram to Masjid al-Aqsa, a place he had not visited. They questioned him, and narrations mention that he told them of caravans he had seen and when those caravans would arrive.
+Abu Bakr as-Siddiq: From that day Abu Bakr was known as as-Siddiq. The event tested the people of Makkah, strengthened the believers, especially Abu Bakr, and intensified Quraysh’s rejection.
+Surah al-Isra: The Night Journey appears in the opening of Surah al-Isra. Quran 17:1 mentions a journey by night from al-Masjid al-Haram to al-Masjid al-Aqsa. The surah sets that journey in a wider message about divine signs, the fate of nations, and leadership carried by the final Prophet ﷺ and his ummah.
+What is established: Some narrative details are reported with varying strengths. The core elements are established in the Quran and the authentic Sunnah.`,
     briefingHtml: `<div class="h-4"></div>
 <h2 class="seerah-h2">Summary</h2>
 <div class="h-4"></div>
@@ -10460,55 +9670,14 @@ Musab bin Umair’s year-long mission in Yathrib is reported to have been highly
 - The leadership of Usayd bin Hudayr and Saad bin Muadh greatly accelerated communal acceptance; reports describe rapid uptake within Saad’s clan.
 - By the thirteenth year of Prophethood, Islam had entered most homes among the Ansar, and Yathrib was prepared to support and protect the Prophet ﷺ and his message.
 `,
-    statementOfFactsText: `In the pilgrimage season of the twelfth year of Prophethood, a group of twelve men from Yathrib came to Makkah.
-They met the Messenger of Allah in Makkah.
-In the previous year, six men from the Ansar had accepted Islam and promised to convey his message to their people.
-The new group included five of those original six, with the exception of Jabir bin Abdullah bin Riyab.
-The new group also included seven others.
-Muadh bin al Harith (Ibn Afra) was from Khazraj.
-Dhakwan bin Abd al Qais was from Khazraj.
-Ubadah bin as Samit was from Khazraj.
-Yazid bin Thalabah was from Khazraj.
-Al Abbas bin Ubadah bin Nadhlah was from Khazraj.
-Abu al Haytham bin at Tayyihan was from Aws.
-Uwaym bin Saidah was from Aws.
-The Messenger of Allah took from them a pledge similar to what would later be called the pledge of women.
-They pledged that they would not steal.
-They pledged that they would not commit unlawful sexual intercourse.
-They pledged that they would not kill their children.
-They pledged that they would not bring a slander they had invented between their hands and feet.
-They pledged that they would not disobey him in any matter of what is right.
-After this pledge was taken, they returned to their people in Yathrib.
-After the pledge at Aqabah, the Messenger of Allah sent Musab bin Umair al Abdari to Yathrib.
-Musab bin Umair al Abdari was the first envoy of the Prophet to Yathrib.
-Asad bin Zurarah hosted Musab bin Umair in Madinah.
-Musab bin Umair recited the Quran to people in Yathrib.
-Musab bin Umair explained the prayer to them.
-Musab bin Umair led them in prayer.
-Musab bin Umair and Asad bin Zurarah went to the area of Banu Abd al Ashhal and Banu Zafar.
-They sat by a well.
-Saad bin Muadh and Usayd bin Hudayr were leaders of those clans.
-Usayd bin Hudayr went to them with his spear.
-Saad bin Muadh remained back.
-Musab bin Umair recited to Usayd bin Hudayr from the Quran.
-They instructed Usayd bin Hudayr to wash.
-They instructed Usayd bin Hudayr to purify his garment.
-They instructed Usayd bin Hudayr to pray.
-Usayd bin Hudayr accepted Islam.
-Usayd bin Hudayr returned to Saad bin Muadh.
-Usayd bin Hudayr arranged for Saad bin Muadh to meet Musab bin Umair and Asad bin Zurarah.
-Saad bin Muadh listened as Musab bin Umair recited.
-Saad bin Muadh accepted Islam.
-Saad bin Muadh performed purification.
-Saad bin Muadh prayed.
-Asad bin Zurarah was the maternal cousin of Saad bin Muadh.
-By evening, seerah reports state that the men and women of that group had entered Islam, with the exception of one man known as al Usayrim.
-Al Usayrim accepted Islam on the day of Uhud.
-Al Usayrim went out to fight.
-Al Usayrim was killed in battle before performing a single formal prayer.
-Musab bin Umair remained in Madinah teaching the people.
-In the thirteenth year of Prophethood, as the next pilgrimage season approached, Musab bin Umair returned to Makkah.
-In the thirteenth year of Prophethood, Musab bin Umair met the Messenger of Allah in Makkah.`,
+    statementOfFactsText: `Twelve men from Yathrib: In the pilgrimage season of the twelfth year of Prophethood, twelve men from Yathrib met the Messenger of Allah ﷺ in Makkah. Five of the six who had accepted Islam the year before were among them, Jabir bin Abdullah bin Riyab being the exception, together with seven others.
+The seven named newcomers: From Khazraj were Muadh bin al Harith (Ibn Afra), Dhakwan bin Abd al Qais, Ubadah bin as Samit, Yazid bin Thalabah, and Al Abbas bin Ubadah bin Nadhlah. From Aws were Abu al Haytham bin at Tayyihan and Uwaym bin Saidah.
+The First Aqabah Pledge: The Messenger of Allah ﷺ took from them a pledge like what would later be called the pledge of women. They pledged not to steal, not to commit unlawful sexual intercourse, not to kill their children, not to bring a slander they had invented between their hands and feet, and not to disobey him in any matter of what is right. The pledge laid a moral and monotheistic foundation for the early community in Yathrib, and they returned to their people.
+Musab bin Umair sent: After the pledge, the Prophet ﷺ sent Musab bin Umair al Abdari, his first envoy to Yathrib. Asad bin Zurarah hosted him. Musab recited the Quran, explained the prayer, and led them in prayer, teaching through recitation and calm dialogue.
+Usayd bin Hudayr: Musab and Asad went to the area of Banu Abd al Ashhal and Banu Zafar and sat by a well. Saad bin Muadh and Usayd bin Hudayr led those clans. Usayd came to them with his spear while Saad stayed back. Musab recited Quran to Usayd, and they instructed him to wash, purify his garment, and pray. Usayd accepted Islam.
+Saad bin Muadh: Usayd arranged for Saad to meet Musab and Asad. Saad listened, accepted Islam, purified himself, and prayed. Asad was Saad’s maternal cousin. By evening, seerah reports state that the men and women of that group had entered Islam except one man, al Usayrim.
+Al Usayrim: Al Usayrim accepted Islam on the day of Uhud, went out to fight, and was killed before performing a single formal prayer.
+Musab returns: Musab remained in Madinah teaching until, in the thirteenth year, as the next pilgrimage approached, he returned and met the Messenger of Allah ﷺ in Makkah. By then Islam had entered most homes among the Ansar, and Yathrib was prepared to support and protect the Prophet ﷺ and his message.`,
     briefingHtml: `<div class="h-4"></div>
 <h2 class="seerah-h2">Lesson Overview</h2>
 <div class="h-4"></div>
@@ -10783,51 +9952,16 @@ This event is widely regarded as a decisive transition for the early Muslim comm
 - Twelve representatives were appointed to teach, lead, and help implement the covenant in Madinah.
 - Quraysh learned of the pledge, confronted the pilgrims, and briefly captured Sa‘d bin ‘Ubadah; the event is often noted as a turning point toward an organized, protected community.
 `,
-    statementOfFactsText: `In the thirteenth year of Prophethood, during the pilgrimage season, a group of Muslims from Madinah came with their people to Makkah to perform the rites of Hajj.
-They were more than seventy in number from the Aws and Khazraj who had already embraced Islam.
-They established secret contact with the Messenger of Allah and agreed with him to meet by night, in secrecy, during the days of Tashriq, at the same place as the previous year near the hill of Aqabah.
-Kaab bin Malik al Ansari said in meaning that they set a time for the meeting in the middle of the nights of Tashriq.
-With them on the journey was a respected elder, Abdullah bin Amr bin Haram.
-According to the seerah reports, Abdullah bin Amr bin Haram accepted Islam and attended the meeting at Aqabah that night.
-When about one third of the night had passed, they gathered on the hill near Aqabah.
-They were seventy three men and two women.
-The two women were Nusaybah bint Kab of Banu Najjar and Asma bint Amr of Banu Salamah.
-The Messenger of Allah arrived accompanied by his uncle al Abbas bin Abdul Muttalib.
-At that time al Abbas was not yet a Muslim.
-Al Abbas bin Abdul Muttalib spoke first to the people of Yathrib.
-The two women present gave their pledge verbally, as the Prophet did not take women’s pledges by hand.
-The Messenger of Allah requested that they appoint from among themselves twelve representatives to carry responsibility among their people in Madinah.
-They chose twelve men.
-From the Khazraj, they chose Asad bin Zurarah bin Udas.
-From the Khazraj, they chose Sad bin ar Rabi bin Amr.
-From the Khazraj, they chose Abdullah bin Rawahah bin Thalabah.
-From the Khazraj, they chose Rafi bin Malik bin al Ajlan.
-From the Khazraj, they chose Al Bara bin Marur bin Sakhr.
-From the Khazraj, they chose Abdullah bin Amr bin Haram.
-From the Khazraj, they chose Ubada bin as Samit bin Qais.
-From the Khazraj, they chose Sad bin Ubada bin Dulaym.
-From the Khazraj, they chose al Mundhir bin Amr bin Khunays.
-From the Aws, they chose Usayd bin Hudayr bin Samak.
-From the Aws, they chose Sad bin Khaythamah bin al Harith.
-From the Aws, they chose Rifaa bin Abdul Mundhir bin Zubair.
-They were made responsible over their people concerning this pledge.
-Reports reached Quraysh that Muhammad had met a group from Yathrib at night.
-The Messenger of Allah instructed the Ansar to return to their camps.
-Some of them offered to attack the people of Mina with the sword if he wished.
-In the morning, a group of the chiefs of Quraysh came to the camps of the people of Yathrib.
-The polytheists of Madinah swore by Allah that no such thing had occurred.
-Abdullah bin Ubayy bin Sulul denied that his people had done anything without his knowledge.
-The Muslims from Madinah kept silent and did not reveal the matter.
-The Quraysh delegation returned to Makkah.
-After the pilgrims had left, Quraysh became certain that a pledge had in fact been made.
-Quraysh pursued the caravan of the Ansar.
-They caught only Sad bin Ubadah.
-They seized Sad bin Ubadah and subjected him to beating and rough treatment.
-He was rescued by al Mutim bin Adi and Harith bin Harb bin Umayyah.
-Al Mutim bin Adi and Harith bin Harb bin Umayyah had ties with Sad bin Ubadah through trade.
-They secured his release.
-This was the Second Aqabah Pledge.
-It was known as the Great Aqabah Pledge.`,
+    statementOfFactsText: `A secret meeting: In the thirteenth year of Prophethood, during Hajj, more than seventy Muslims of Aws and Khazraj came to Makkah with their people. They agreed to meet the Messenger of Allah ﷺ by night, in secret, during the days of Tashriq, near the hill of Aqabah, at the place of the previous year. Kaab bin Malik al Ansari said they set the time in the middle of the nights of Tashriq.
+Abdullah bin Amr bin Haram: A respected elder on the journey, he accepted Islam, according to the seerah reports, and attended the meeting that night.
+Who gathered: When about a third of the night had passed, seventy-three men and two women gathered. The women were Nusaybah bint Kab of Banu Najjar and Asma bint Amr of Banu Salamah. They gave their pledge verbally, because the Prophet ﷺ did not take women’s pledges by hand.
+Al Abbas speaks: The Messenger of Allah ﷺ arrived with his uncle al Abbas bin Abdul Muttalib, who was not yet a Muslim and spoke first to the people of Yathrib.
+The terms: The stated terms included obedience, spending, enjoining good, not fearing blame, and protection for the Prophet ﷺ, with Paradise as the promised reward. Ansar leaders stressed the gravity of the losses they might face and affirmed mutual loyalty with him.
+Twelve representatives: He asked them to appoint twelve men responsible for the pledge among their people in Madinah. From Khazraj they chose Asad bin Zurarah bin Udas, Sad bin ar Rabi bin Amr, Abdullah bin Rawahah bin Thalabah, Rafi bin Malik bin al Ajlan, Al Bara bin Marur bin Sakhr, Abdullah bin Amr bin Haram, Ubada bin as Samit bin Qais, Sad bin Ubada bin Dulaym, and al Mundhir bin Amr bin Khunays. From Aws they chose Usayd bin Hudayr bin Samak, Sad bin Khaythamah bin al Harith, and Rifaa bin Abdul Mundhir bin Zubair.
+Quraysh hear of the meeting: Reports reached Quraysh that Muhammad ﷺ had met a group from Yathrib at night. He told the Ansar to return to their camps. Some of them offered to attack the people of Mina with the sword if he wished.
+The morning confrontation: Quraysh chiefs came to the Yathrib camps. The polytheists of Madinah swore that no such meeting had occurred. Abdullah bin Ubayy bin Sulul denied that his people had done anything without his knowledge. The Muslims kept silent, and the delegation went back to Makkah.
+Sad bin Ubadah seized: After the pilgrims left, Quraysh became certain a pledge had been made and pursued the caravan. They caught only Sad bin Ubadah, beat him, and treated him roughly. Al Mutim bin Adi and Harith bin Harb bin Umayyah, who had trade ties with him, secured his release.
+The Great Aqabah Pledge: This was the Second Aqabah Pledge, known as the Great Aqabah Pledge, and it is often noted as a turning point toward an organized, protected community.`,
     briefingHtml: `<div class="h-4"></div>
 <h2 class="seerah-h2">Summary</h2>
 <div class="h-4"></div>
@@ -11109,48 +10243,15 @@ The Prophet ﷺ, along with Abu Bakr and Ali, had prepared to migrate but awaite
 - The Dar al-Nadwah council adopted Abu Jahl’s plan for a coordinated assassination to disperse blood-guilt and block retribution.
 - The Prophet ﷺ, Abu Bakr [R], and Ali ibn Abi Talib [R] remained in Makkah awaiting divine permission before departing.
 `,
-    statementOfFactsText: `After the Second Aqabah Pledge, the Messenger of Allah gave permission for the believers in Makkah to migrate to Madinah.
-According to early seerah reports, the first to migrate to Madinah was Abu Salamah, about a year before the Great Aqabah Pledge.
-When Abu Salamah resolved to leave Makkah, his wife’s family detained her and took hold of their child.
-In the struggle, Umm Salamah’s arm was injured.
-Abu Salamah left for Madinah alone.
-Umm Salamah was kept in Makkah, separated from both husband and child.
-She was later released along with her child to rejoin her husband.
-On the way to Madinah, Uthman bin Talhah, a man from Quraysh, met her and escorted her.
-She reached her husband in the area of Quba, on the outskirts of Madinah.
-Suhayb agreed to give up his wealth in return for being allowed to leave Makkah.
-Umar ibn al Khattab, Ayyash ibn Abi Rabiah, and Hisham ibn al As agreed to meet in the morning at a certain place to leave together for Madinah.
-Umar and Ayyash arrived at the meeting place, but Hisham was prevented from leaving by his people.
-Abu Jahl and his brother Harith went to Madinah and met Ayyash.
-They urged Ayyash to return to Makkah, claiming his mother had vowed not to comb her hair or seek shade until she saw him again.
-Umar warned Ayyash not to go and lent him a strong camel.
-Ayyash decided to return to Makkah.
-Umar advised Ayyash to stay on the camel and be cautious.
-As they traveled back, Abu Jahl complained of his mount and asked to ride behind Ayyash.
-When the camels were made to kneel, Abu Jahl and Harith seized Ayyash, tied him, and took him back to Makkah.
-Ayyash was imprisoned in Makkah and pressured about his faith.
-Those who remained in Makkah were the Messenger of Allah, Abu Bakr, Ali ibn Abi Talib, and a number of believers who were held back or were unable to migrate.
-Reports mention that many of those who had migrated earlier to Abyssinia later joined the Muslims in Madinah.
-Abu Bakr prepared two strong camels and fed them specially for months for the journey.
-The chiefs of Quraysh convened in Dar al Nadwah, their council house in Makkah, shortly before the Hijrah.
-Attendees included Abu Jahl ibn Hisham from Banu Makhzum.
-Attendees included Jubayr ibn Mutim and others from Banu Nawfal.
-Attendees included Abu Sufyan ibn Harb from Banu Abd Shams.
-Attendees included Utbah and Shaybah, the sons of Rabiah, from Banu Abd Shams.
-Attendees included Nadr ibn al Harith from Banu Abd ad Dar.
-Attendees included Abu al Bukhtari ibn Hisham from Banu Asad ibn Abd al Uzza.
-Attendees included Zamah ibn al Aswad from Banu Asad ibn Abd al Uzza.
-Attendees included Hakim ibn Hizam from Banu Asad ibn Abd al Uzza.
-Attendees included Nabih and Munbih, the two sons of Hajjaj, from Banu Sahm.
-Attendees included Umayyah ibn Khalaf from Banu Jumah.
-An unknown elderly man from the region of Najd attended the meeting after asking to sit with them.
-One proposal discussed was to imprison Muhammad in Makkah.
-Another proposal discussed was to expel Muhammad from Makkah.
-Abu Jahl proposed selecting young men from all the main clans of Quraysh to strike Muhammad together with their swords at a single moment.
-According to the seerah, they agreed on Abu Jahl’s plan.
-Madinah occupied a position on the trade routes to the north.
-Quraysh depended heavily on their caravans for their livelihood.
-Muhammad was being welcomed by the tribes of Aws and Khazraj.`,
+    statementOfFactsText: `Permission to migrate: After the Second Aqabah Pledge, the Messenger of Allah ﷺ gave the believers in Makkah permission to migrate to Madinah. The Hijrah demanded real sacrifice and exposed the migrants to danger.
+Abu Salamah: According to early seerah reports, Abu Salamah was the first to migrate to Madinah, about a year before the Great Aqabah Pledge. His wife’s family detained Umm Salamah and their child, and her arm was injured in the struggle, so he left alone. She was later released with the child. Uthman bin Talhah of Quraysh met her on the way, escorted her, and she reached her husband at Quba.
+Suhayb: Suhayb agreed to give up his wealth in return for being allowed to leave Makkah.
+Ayyash recaptured: Umar ibn al Khattab, Ayyash ibn Abi Rabiah, and Hisham ibn al As agreed to leave together, but Hisham’s people prevented him. Abu Jahl and his brother Harith went to Madinah and urged Ayyash to return, claiming his mother had vowed not to comb her hair or seek shade until she saw him. Umar warned him and lent him a strong camel. On the way back Abu Jahl asked to ride behind Ayyash; when the camels knelt, Abu Jahl and Harith seized him, tied him, and imprisoned him in Makkah, pressuring him about his faith.
+Who stayed in Makkah: The Messenger of Allah ﷺ, Abu Bakr, and Ali ibn Abi Talib remained, along with believers who were held back or unable to migrate. They awaited divine permission before departing. Reports mention that many who had earlier migrated to Abyssinia later joined the Muslims in Madinah.
+Abu Bakr’s camels: Abu Bakr prepared two strong camels and fed them specially for months for the journey.
+Dar al Nadwah: Shortly before the Hijrah the chiefs of Quraysh met in Dar al Nadwah. Among them were Abu Jahl ibn Hisham of Banu Makhzum; Jubayr ibn Mutim and others of Banu Nawfal; Abu Sufyan ibn Harb, and Utbah and Shaybah the sons of Rabiah, of Banu Abd Shams; Nadr ibn al Harith of Banu Abd ad Dar; Abu al Bukhtari ibn Hisham, Zamah ibn al Aswad, and Hakim ibn Hizam of Banu Asad ibn Abd al Uzza; Nabih and Munbih, the sons of Hajjaj, of Banu Sahm; and Umayyah ibn Khalaf of Banu Jumah. An unknown elderly man from Najd sat with them after asking to.
+The assassination plan: One proposal was to imprison Muhammad ﷺ in Makkah, and another to expel him. Abu Jahl proposed that young men from all the main clans strike him together with their swords at one moment, so that blood-guilt would be shared and retribution blocked. According to the seerah, they agreed on that plan.
+Why Madinah alarmed Quraysh: Madinah lay on the trade routes to the north, and Quraysh depended on their caravans. Muhammad ﷺ was being welcomed by Aws and Khazraj, which raised religious, military, and economic concerns for Quraysh.`,
     briefingHtml: `<div class="h-4"></div>
 <h2 class="seerah-h2">Overview</h2>
 <div class="h-4"></div>
@@ -11420,87 +10521,22 @@ After three nights, as the initial search calmed, the guide Abdullah ibn Uraiqit
 - Establishing the mosque at Quba and then in Madinah anchored the community’s worship and life.
 - The Hijrah shifted the Muslims from vulnerability in Makkah to a safeguarded community in Madinah.
 `,
-    statementOfFactsText: `At midday the Prophet [pbuh] went, with his face covered, to the house of Abu Bakr [R] at an unusual hour.
-That night the clans of Quraysh surrounded the house of the Prophet [pbuh] and kept watch at his door until dawn.
-Reports mention that the Prophet [pbuh] was inside with Ali ibn Abi Talib [R].
-He told Ali ibn Abi Talib [R] to sleep in his bed and to cover himself with his cloak.
-The Prophet [pbuh] left his house and went to the house of Abu Bakr [R].
-Abu Bakr [R] set out with him, and they headed south, in the opposite direction of the usual road to Madinah.
-They climbed to the cave of Thawr to hide there.
-When the besiegers entered the house at dawn, they found Ali [R] in the Prophet’s bed instead of Muhammad [pbuh].
-The Prophet [pbuh] left his house on the 27th of Safar in the fourteenth year of Prophethood.
-The two companions walked until they reached Mount Thawr, south of Makkah.
-The path to Mount Thawr was difficult and rocky.
-Abu Bakr [R] entered the cave first to check it.
-The Prophet [pbuh] then entered the cave.
-They stayed in the cave for three nights.
-Abdullah, the son of Abu Bakr, would come to them in the evening.
-He spent part of the night with them.
-He informed them of Quraysh’s movements in Makkah.
-He returned before dawn.
-Amir ibn Fuhayrah, their freedman, used to bring a flock of sheep to the area after Abdullah left.
-They could drink fresh milk.
-Abu Bakr [R] arranged with a guide, Abdullah ibn Uraiqit, who had expert knowledge of the routes.
-Abdullah ibn Uraiqit had not embraced Islam yet.
-Abu Bakr [R] hired Abdullah ibn Uraiqit to lead them on a special route after those three nights.
-Quraysh intensified their search.
-Quraysh blocked the main routes.
-Quraysh sent out trackers to follow possible trails.
-Quraysh set a large reward for anyone who could capture the Prophet [pbuh] or Abu Bakr [R].
-The trackers reached the mouth of the cave where the two companions were hiding.
-After three nights in the cave, Abdullah ibn Uraiqit arrived with Abu Bakr’s two camels.
-Abu Bakr [R] brought the camels he had prepared earlier.
-The Prophet [pbuh] chose one of the camels and accepted to ride it on the condition that he would pay its price.
-They took provisions that Asma bint Abi Bakr [R] had tied in her waist-wrapper.
-She tore off a piece of her waist-wrapper to tie the food.
-She became known as “the one of the two waist-wrappers.”
-The Prophet [pbuh], Abu Bakr [R], and Amir ibn Fuhayrah set out with Abdullah ibn Uraiqit guiding them.
-They followed paths rarely used.
-They followed the coastal route rather than the direct caravan road.
-This was in Rabi al Awwal, in the first year after the Hijrah, corresponding to the year 622 of the common era.
-On the road, they passed by scattered settlements and tents.
-Under the intense heat, Abu Bakr [R] found a small shaded place near a rock.
-He met a shepherd and requested some milk.
-He brought milk to the Prophet [pbuh] and cooled it with water.
-Some people went out specifically to search for the Prophet [pbuh] because of the promised reward.
-Among them was Suraqah ibn Malik.
-Information reached Suraqah ibn Malik that a small group had been seen travelling along an unusual route.
-Suraqah ibn Malik followed them.
-Suraqah ibn Malik came close to them.
-Suraqah ibn Malik informed them of Quraysh’s reward and asked for assurance.
-The Prophet [pbuh] gave Suraqah ibn Malik safety and a written guarantee.
-Suraqah ibn Malik was asked to conceal their route from their pursuers.
-Suraqah ibn Malik returned and turned away others who were searching.
-They continued northwards until they reached the area of some tents belonging to Umm Ma’bad al Khuza’iyyah.
-They asked Umm Ma’bad for food and milk.
-It was a time of drought.
-The travellers met az Zubayr ibn al Awwam returning from Syria with a trade caravan.
-Az Zubayr ibn al Awwam gave the Prophet [pbuh] and Abu Bakr [R] two white garments.
-On Monday, the 8th of Rabi al Awwal in the fourteenth year of Prophethood, corresponding to the first year after the Hijrah, the Prophet [pbuh] reached Quba on the outskirts of Madinah.
-Quba was a village inhabited by the tribe of Amr ibn Awf.
-The Prophet [pbuh] stayed in Quba as a guest of Kulthum ibn al Hadm.
-He remained in Quba for four days: Monday, Tuesday, Wednesday, and Thursday.
-During this time, he and the Muslims laid the foundations of the mosque at Quba.
-Ali ibn Abi Talib [R] remained in Makkah for a short period to return the trusts to their owners.
-Ali ibn Abi Talib [R] set out on his migration to join the Prophet [pbuh] in Quba.
-Ali ibn Abi Talib [R] arrived in Quba.
-On Friday morning, the Prophet [pbuh] sent for the clan of Banu an Najjar.
-The clan of Banu an Najjar came to escort him into Madinah.
-He rode on his camel, and Abu Bakr [R] rode with him.
-He stopped in the valley of Banu Salim ibn Awf and led the first Friday prayer there with a group of Muslims.
-The camel knelt in the area belonging to Banu an Najjar, near the place where the Prophet’s mosque would later be built.
-The Prophet [pbuh] dismounted there and said that this would be his place.
-The nearest house belonged to Abu Ayyub al Ansari [R].
-Abu Ayyub al Ansari [R] took the Prophet’s belongings.
-The Prophet [pbuh] stayed in the house of Abu Ayyub al Ansari [R].
-The Prophet [pbuh] remained there until his mosque and living quarters were built.
-After some time, Sawdah bint Zam’ah [R] arrived in Madinah.
-His daughters Fatimah and Umm Kulthum [R] arrived in Madinah.
-Usamah ibn Zayd and Umm Ayman arrived in Madinah.
-The family of Abu Bakr [R] arrived, including his wife and his daughter Aishah [R].
-His daughter Zaynab [R] remained in Makkah with her husband Abul As ibn ar Rabi until after the Battle of Badr.
-When the Prophet [pbuh] arrived in Madinah, the climate of the city affected Abu Bakr [R] and Bilal [R], and they became ill with fever.
-Aishah [R] tended to Abu Bakr [R] and Bilal [R] during their illness.`,
+    statementOfFactsText: `Leaving Makkah: At midday the Prophet ﷺ went, with his face covered, to Abu Bakr’s house at an unusual hour. That night the clans of Quraysh surrounded his house until dawn. Reports mention that he was inside with Ali ibn Abi Talib, whom he told to sleep in his bed under his cloak. He left on the 27th of Safar in the fourteenth year of Prophethood, joined Abu Bakr, and they headed south, away from the usual road to Madinah.
+The cave of Thawr: They climbed the rocky path to Mount Thawr, south of Makkah. Abu Bakr entered the cave first, then the Prophet ﷺ. They stayed three nights. At dawn the besiegers found Ali in the bed. The lesson highlights Allah’s protection at the cave.
+Supplies and news: Abdullah, the son of Abu Bakr, came in the evening with news of Quraysh and returned before dawn. After he left, their freedman Amir ibn Fuhayrah brought sheep so they could drink fresh milk.
+The guide: Abu Bakr hired Abdullah ibn Uraiqit, who knew the routes and had not yet embraced Islam, to lead them by a special route after the three nights.
+The search: Quraysh blocked the main routes, sent trackers, and set a large reward for anyone who captured the Prophet ﷺ or Abu Bakr. The trackers reached the mouth of the cave.
+The departure from the cave: Abdullah ibn Uraiqit then arrived with the two camels Abu Bakr had prepared. The Prophet ﷺ rode one on condition that he pay its price. Asma bint Abi Bakr had tied the provisions in her waist-wrapper and tore a piece from it to bind the food, and she became known as the one of the two waist-wrappers.
+The coastal road: The Prophet ﷺ, Abu Bakr, and Amir ibn Fuhayrah set out with Abdullah ibn Uraiqit on rarely used paths, taking the coastal route rather than the direct caravan road. This was in Rabi al Awwal of the first year after the Hijrah, corresponding to 622.
+On the way: In intense heat Abu Bakr found shade near a rock, obtained milk from a shepherd, and cooled it for the Prophet ﷺ.
+Suraqah ibn Malik: Suraqah, among those drawn by the reward, learned that a small group was travelling an unusual route, followed them, and came close. He told them of Quraysh’s reward and asked for assurance. The Prophet ﷺ gave him safety and a written guarantee and asked him to conceal their route. Suraqah turned other searchers away. Encounters on the route changed the intentions of some pursuers and spread awareness of the message.
+Umm Ma‘bad and az-Zubayr: They reached the tents of Umm Ma‘bad al Khuza‘iyyah in a time of drought and asked for food and milk. They also met az Zubayr ibn al Awwam returning from Syria with a trade caravan, and he gave the Prophet ﷺ and Abu Bakr two white garments.
+Quba: On Monday, the 8th of Rabi al Awwal in the fourteenth year of Prophethood, the first year after the Hijrah, he reached Quba, a village of the tribe of Amr ibn Awf. He stayed four days, Monday through Thursday, as the guest of Kulthum ibn al Hadm, and he and the Muslims laid the foundations of the mosque at Quba.
+Ali joins them: Ali remained in Makkah for a short time to return the trusts to their owners, then migrated and arrived in Quba.
+The first Friday prayer: On Friday morning the Prophet ﷺ sent for Banu an Najjar, who escorted him into Madinah. He rode his camel, with Abu Bakr riding with him, stopped in the valley of Banu Salim ibn Awf, and led the first Friday prayer there.
+Where the camel knelt: The camel knelt in the area of Banu an Najjar, near the place where his mosque would be built. He said that this would be his place. The nearest house was Abu Ayyub al Ansari’s. Abu Ayyub took his belongings, and the Prophet ﷺ stayed there until the mosque and living quarters were built.
+The household arrives: After some time Sawdah bint Zam‘ah arrived, as did his daughters Fatimah and Umm Kulthum, Usamah ibn Zayd, Umm Ayman, and Abu Bakr’s family, including his wife and his daughter Aishah. His daughter Zaynab remained in Makkah with her husband Abul As ibn ar Rabi until after the Battle of Badr.
+Fever in Madinah: The climate made Abu Bakr and Bilal ill with fever, and Aishah tended them. The Hijrah moved the Muslims from vulnerability in Makkah to a safeguarded community in Madinah, and the mosques at Quba and in Madinah anchored their worship and life.`,
     briefingHtml: `<div class="h-4"></div>
 <h2 class="seerah-h2">Lesson Purpose</h2>
 <ul class="seerah-list">
@@ -11802,41 +10838,16 @@ The source context concludes that the Prophet ﷺ fulfilled this trust with comp
 - **Treaty of al-Hudaybiyah**: The truce in 6 AH between the Prophet ﷺ and the leadership of Quraysh, which opened space for wider outreach.
 - **al-Aws and al-Khazraj**: The two main Arab tribes of Madinah whose long-standing rivalry preceded Islam.
 `,
-    statementOfFactsText: `The first phase extended from the Hijrah until the Treaty of al-Hudaybiyah in Dhul-Qaʿdah of the sixth year after Hijrah.
-The second phase extended from the Treaty of al-Hudaybiyah until the conquest of Makkah in Ramaḍān of the eighth year after Hijrah.
-The third phase extended from the conquest of Makkah until the death of the Prophet in Rabīʿ al-Awwal of the eleventh year after Hijrah.
-During the second phase, there was a truce with the major pagan leadership in Arabia.
-During the second phase, the Prophet sent letters and messengers to kings and rulers beyond Arabia.
-During the third phase, delegations came to Madinah from across Arabia.
-In Madinah, the Prophet was faced with three main categories of people: the Muslims, the remaining polytheists from among the people of Madinah, and the Jews.
-The Muslims in Madinah consisted essentially of two groups.
-The first group were the Ansar, the original inhabitants of Madinah from al-Aws and al-Khazraj.
-The Ansar had homes, land, and wealth.
-The second group were the Muhajirun, those who had left their homes and wealth in Makkah.
-Most of the Muhajirun arrived in Madinah with little or no material resources.
-Their numbers increased after the Prophet permitted migration.
-ʿAbdullah ibn Ubayy ibn Salul outwardly professed Islam and joined the Muslim ranks.
-The Jews had settled in the Hijaz generations earlier.
-The Jews in and around Madinah spoke Arabic, dressed like the Arabs, and lived among them.
-There were cases of intermarriage between the Jews and the surrounding Arabs.
-The Jews would refer to the Arabs as “ummi” (unlettered).
-In livelihood the Jews were active in trade, agriculture-related commerce, and lending with interest.
-The Jews had dealings with some of the Arab leaders and landowners.
-Three major Jewish tribes lived in and around Madinah: Banu Qaynuqaʿ, Banu al-Nadir, and Banu Qurayzah.
-Banu Qaynuqaʿ were allied with al-Khazraj.
-Banu al-Nadir and Banu Qurayzah were closer to al-Aws.
-According to early seerah reports, Safiyyah bint Huyayy said that news reached her father Huyayy ibn Akhtab and her uncle Abu Yasir of the arrival of the Messenger at Quba with Banu ʿAmr ibn ʿAwf.
-According to early seerah reports, Huyayy ibn Akhtab and Abu Yasir went out early to look at him and did not return until sunset.
-ʿAbdullah ibn Salam had been a leading rabbi among the Jews of Madinah.
-When the Prophet arrived in Madinah, ʿAbdullah ibn Salam came to him, asked him questions, and accepted Islam.
-ʿAbdullah ibn Salam said to the Prophet that if his people knew of his Islam, they would speak ill of him.
-The Prophet sent for some of the Jewish elders and asked them about ʿAbdullah ibn Salam, and they praised him as their scholar and a man of good standing.
-ʿAbdullah ibn Salam then informed them that he had believed in the Messenger of Allah, and they spoke against him and accused him.
-This was the first direct interaction of the Prophet with a group from among the Jews after his arrival in Madinah.
-After the Hijrah, the Quraysh seized the property left behind by the emigrants.
-After the Hijrah, the Quraysh detained some of the emigrants’ families.
-The Quraysh continued to incite the Arab tribes against the Muslims.
-The Quraysh worked toward isolating Madinah socially and economically.`,
+    statementOfFactsText: `Three phases in Madinah: The first phase ran from the Hijrah until the Treaty of al-Hudaybiyah in Dhul-Qaʿdah of the sixth year after Hijrah. The second ran from that treaty until the conquest of Makkah in Ramaḍān of the eighth year. The third ran from the conquest until the Prophet’s ﷺ death in Rabīʿ al-Awwal of the eleventh year.
+Truce, letters, and delegations: In the second phase there was a truce with the major pagan leadership in Arabia, and the Prophet ﷺ sent letters and messengers to kings and rulers beyond Arabia. In the third phase, delegations came to Madinah from across Arabia.
+Three groups in the city: In Madinah he faced the Muslims, the remaining polytheists among the people of Madinah, and the Jews.
+Ansar and Muhajirun: The Ansar were the original inhabitants from al-Aws and al-Khazraj, with homes, land, and wealth. The Muhajirun had left homes and wealth in Makkah, and most arrived with little or nothing. Their numbers grew after the Prophet ﷺ permitted migration.
+ʿAbdullah ibn Ubayy: ʿAbdullah ibn Ubayy ibn Salul outwardly professed Islam and joined the Muslim ranks.
+The Jews of the Hijaz: They had settled in the Hijaz generations earlier, spoke Arabic, dressed as the Arabs did, and lived among them, with cases of intermarriage. They referred to the Arabs as ummi, unlettered. In livelihood they were active in trade, agriculture-related commerce, and lending with interest, and they had dealings with some Arab leaders and landowners.
+Three Jewish tribes: Banu Qaynuqaʿ, Banu al-Nadir, and Banu Qurayzah lived in and around Madinah. Banu Qaynuqaʿ were allied with al-Khazraj. Banu al-Nadir and Banu Qurayzah were closer to al-Aws.
+Huyayy and Abu Yasir: According to early seerah reports, Safiyyah bint Huyayy said that news of the Messenger’s ﷺ arrival at Quba with Banu ʿAmr ibn ʿAwf reached her father Huyayy ibn Akhtab and her uncle Abu Yasir. They went out early to look at him and did not return until sunset.
+ʿAbdullah ibn Salam: He had been a leading rabbi among the Jews of Madinah. When the Prophet ﷺ arrived, ʿAbdullah ibn Salam came, asked him questions, and accepted Islam. He said that if his people knew, they would speak ill of him. The Prophet ﷺ sent for some Jewish elders, who praised him as their scholar and a man of good standing. When he told them he had believed, they spoke against him and accused him. This was the Prophet’s ﷺ first direct meeting with a group of the Jews after his arrival.
+Quraysh after the Hijrah: Quraysh seized property the emigrants had left behind, detained some of their families, incited Arab tribes against the Muslims, and worked to isolate Madinah socially and economically.`,
     briefingHtml: `<div class="h-4"></div>
 <h2 class="seerah-h2">Lesson Purpose</h2>
 <ul class="seerah-list">
@@ -12074,52 +11085,16 @@ As narrated by Abu Hurayrah [R], this case demonstrates a community-level soluti
 
 The foundational acts of building the mosque, instituting the call to prayer, and forging the pact of brotherhood formed the pillars of the developing society in Madinah. These measures nurtured a community centered on worship, strengthened by a faith-based bond that rose above tribalism, and sustained through cooperation, generosity, and shared responsibility.
 `,
-    statementOfFactsText: `The Messenger of Allah [pbuh] arrived in Madinah.
-He took up temporary residence in the lower floor of the house of Abu Ayyub al-Ansari [R].
-The central mosque was constructed on the place where his camel had knelt and settled.
-The land belonged to two orphan boys from Banu al-Najjar.
-The land was purchased for them.
-The Prophet [pbuh] carried sun-dried bricks and stones along with his Companions during the construction.
-The ground was cleared and levelled.
-Date palms and brush were removed from the site.
-The place was prepared for building.
-The qiblah at that time was toward Bayt al-Maqdis to the north from Madinah.
-The mosque’s walls were made of mud-brick.
-The mosque’s pillars were made from palm trunks.
-The mosque’s roof was made from palm leaves laid across wooden beams.
-The mosque had openings on its sides to serve as doors.
-Near the mosque, simple rooms for the Prophet’s household were built.
-The rooms were built from stones and adobe with palm-leaf roofs.
-Within the mosque, a shaded area was set aside for Muslims who had neither family nor home in Madinah.
-Those Muslims became known as the people of al-Suffah.
-The people of al-Suffah lived close to the mosque.
-The people of al-Suffah learned there.
-The people of al-Suffah worshipped there.
-In this period, the call to prayer (adhan) was legislated.
-A caller was appointed to announce the times of the obligatory prayers.
-The mosque was a place of worship.
-The mosque was a school where the Prophet [pbuh] taught faith and law.
-The mosque was a gathering point where disputes and pre-Islamic tensions were resolved.
-The mosque was the seat of leadership where matters of the community were discussed and decided.
-The Prophet [pbuh] bound the Muhajirun (Emigrants) and the Ansar (Helpers) together with a formal pact of brotherhood.
-He gathered a number of Emigrants and Helpers in the house of Anas ibn Malik [R].
-He paired them, each Muhajir with an Ansari, as brothers in faith.
-At the beginning, the brother in faith could inherit from his brother, in addition to other relatives.
-After that, inheritance returned to being based on kinship.
-The brotherhood did not affect the shares of inheritance.
-The Prophet [pbuh] made Saʿd ibn al-Rabiʿ al-Ansari [R] a brother to ʿAbd al-Rahman ibn ʿAwf [R] from the Muhajirun.
-Saʿd ibn al-Rabiʿ offered to divide his wealth in half with ʿAbd al-Rahman ibn ʿAwf.
-Saʿd ibn al-Rabiʿ said he had two wives.
-Saʿd ibn al-Rabiʿ offered to separate from one of his wives so that ʿAbd al-Rahman ibn ʿAwf could marry her after her waiting period.
-ʿAbd al-Rahman ibn ʿAwf declined to take wealth or house.
-ʿAbd al-Rahman ibn ʿAwf asked to be shown the market.
-ʿAbd al-Rahman ibn ʿAwf went to the marketplace and traded.
-ʿAbd al-Rahman ibn ʿAwf was able to marry.
-The Ansar asked the Prophet [pbuh] to have their date-palm orchards divided between them and the Muhajirun.
-The Prophet [pbuh] did not impose this division.
-It was agreed that the Emigrants would work in the orchards of the Ansar.
-It was agreed that the Emigrants would share in the produce.
-Ownership of the land and trees remained with the Ansar.`,
+    statementOfFactsText: `The mosque site: After arriving in Madinah, the Prophet ﷺ stayed on the lower floor of the house of Abu Ayyub al-Ansari. The central mosque was built where his camel had knelt, on land belonging to two orphan boys of Banu al-Najjar, which was purchased for them.
+How it was built: The Prophet ﷺ carried sun-dried bricks and stones with the Companions. The ground was cleared of date palms and brush and levelled. The qiblah at that time was toward Bayt al-Maqdis, to the north from Madinah. The walls were mud-brick, the pillars palm trunks, and the roof palm leaves on wooden beams, with openings at the sides for doors.
+The household rooms: Near the mosque, simple rooms for his household were built of stones and adobe, with palm-leaf roofs.
+The people of al-Suffah: A shaded area in the mosque was set aside for Muslims who had neither family nor home in Madinah. They lived, learned, and worshipped close to the mosque and became known as the people of al-Suffah.
+The adhan: In this period the call to prayer was legislated, and a caller was appointed to announce the times of the obligatory prayers.
+What the mosque was for: It was a place of worship, a school where the Prophet ﷺ taught faith and law, a place where disputes and pre-Islamic tensions were resolved, and the seat where the community’s affairs were discussed and decided.
+The pact of brotherhood: The Prophet ﷺ bound the Muhajirun and the Ansar in a formal brotherhood, gathering them in the house of Anas ibn Malik and pairing each Muhajir with an Ansari. At the beginning a brother in faith could inherit along with other relatives. Later, inheritance returned to kinship, and the brotherhood did not affect the shares of inheritance. The spiritual and social bond remained.
+Saʿd and ʿAbd al-Rahman: The Prophet ﷺ made Saʿd ibn al-Rabiʿ a brother to ʿAbd al-Rahman ibn ʿAwf. Saʿd offered to divide his wealth in half and, having two wives, to separate from one so that ʿAbd al-Rahman could marry her after her waiting period. ʿAbd al-Rahman declined the wealth and the house, asked to be shown the market, traded, and was able to marry.
+The orchards: The Ansar asked the Prophet ﷺ to divide their date-palm orchards between them and the Muhajirun. He did not impose that division. It was agreed that the Emigrants would work in the orchards and share the produce, while the land and trees remained with the Ansar.
+The pattern of support: The Ansar modeled generous support, and the Muhajirun modeled dignified self-reliance. The orchard arrangement balanced help with personal contribution.`,
     briefingHtml: `<div class="h-4"></div>
 <h2 class="seerah-h2">Overview</h2>
 <div class="h-4"></div>
@@ -12366,20 +11341,16 @@ This view presents the Companions as standard-bearers of Qur’anic principles a
 - Prophetic teachings emphasized social welfare, brotherhood, neighborly rights, integrity, and wide-ranging acts of charity.
 - The Companions modeled these teachings in practice, offering a standard of piety, knowledge, and justice for later generations.
 `,
-    statementOfFactsText: `According to early Seerah accounts, he drew up a written document.
-This is a document from Muhammad, the Messenger of Allah, concerning the Emigrants and the Helpers and those who follow them and strive alongside them.
-They are one community (ummah) to the exclusion of other people.
-The Emigrants of Quraysh remain bound together; they pay blood-money among themselves and ransom their captives in a just and recognized manner.
-Every clan among the Helpers remains upon its former structure; each group pays its blood-money and ransoms its captives in a just and recognized manner.
-The believers shall not leave any one of them burdened by blood-money or ransom without helping him in a fair manner.
-A believer shall not kill another believer on account of a disbeliever, nor shall he support a disbeliever against a believer.
-The least of the believers may grant protection on behalf of all, and their protection is to be respected.
-The believers are allies and supporters of one another, to the exclusion of other people.
-Whoever among the Jews follows the believers and joins their pact shall have help and support; they shall not be wronged, nor shall anyone be aided against them.
-The peace (truce) of the believers is one.
-No separate peace shall be made while the believers are engaged in battle in the path of Allah.
-Any peace must be concluded on the basis of equality and justice between them.
-Whoever deliberately kills a believer without right is subject to retaliation (qiṣāṣ), unless the guardian of the slain is pleased to accept blood-money or to pardon.`,
+    statementOfFactsText: `A written charter: According to early Seerah accounts, the Prophet ﷺ drew up a written document concerning the Emigrants, the Helpers, and those who follow them and strive alongside them.
+One ummah: They are one community to the exclusion of other people, and the believers are allies and supporters of one another to the exclusion of other people.
+Blood-money and ransom: The Emigrants of Quraysh remain bound together, paying blood-money among themselves and ransoming their captives in a just and recognized way. Every Helper clan keeps its former structure and does the same. The believers shall not leave any one of them burdened by blood-money or ransom without helping him fairly.
+Believer and disbeliever: A believer shall not kill another believer on account of a disbeliever, nor support a disbeliever against a believer.
+Protection by the least: The least of the believers may grant protection on behalf of all, and that protection is to be respected.
+Jews who join the pact: Whoever among the Jews follows the believers and joins their pact shall have help and support. They shall not be wronged, nor shall anyone be aided against them.
+One peace: The peace of the believers is one. No separate peace shall be made while they are fighting in the path of Allah. Any peace must be concluded on equality and justice between them.
+Retaliation: Whoever deliberately kills a believer without right is subject to qiṣāṣ, unless the guardian of the slain accepts blood-money or pardon.
+What the charter established: It helped unite diverse groups into one ummah and set collective security, a unified truce, mutual support, the rights of allies, central authority, the rule of law, and universal protection.
+The lived ethic: Prophetic teaching also stressed social welfare, brotherhood, neighborly rights, integrity, and wide-ranging charity, and the Companions modeled piety, knowledge, and justice in practice.`,
     briefingHtml: `<div class="h-4"></div>
 <h2 class="seerah-h2">Overview</h2>
 <div class="h-4"></div>
@@ -12568,36 +11539,14 @@ The pact affirmed key protections for the Jewish signatories within the emerging
 - Madīnah was declared a sanctuary, and disputes were to be referred to Allah and to Muhammad ﷺ.
 - The agreement contributed to the unification of Madīnah’s civic order and informed later regional understandings.
 `,
-    statementOfFactsText: `Those living closest to Madīnah were the Jewish tribes.
-At the outset, the Jewish tribes showed no open resistance or direct hostility.
-The Prophet [pbuh] concluded with the Jewish tribes a written pact.
-The written pact guaranteed protection of life, property, and freedom of religion.
-The pact did not include any intention of expelling them, seizing their wealth or land, or initiating aggression against them.
-This pact was linked to the broader charter that regulated relations among the Muslims themselves.
-The Jews of Banū ʿAwf are one community (ummah) with the believers.
-The Jews have their religion.
-The Muslims have their religion.
-The Jews are responsible for their own expenditure.
-The believers are responsible for their own expenditure.
-The people of this document shall support one another against anyone who fights those who are party to it.
-Relations between the two sides shall be based on righteousness and sincere counsel.
-Sin and treachery are excluded.
-Neither side shall wrong the other.
-Neither side shall support anyone who wrongs the other.
-The wronged party shall be helped.
-The Jews shall bear their share of the costs of war so long as they are fighting alongside the believers.
-Madīnah is a sanctuary (ḥarām) for the people of this document.
-If any dispute or disagreement arises among the parties to this document, its reference is to Allah, the Most High, and to Muhammad [pbuh].
-It is not permitted for those bound by this document to give support or refuge to the enemies of its people.
-It is not permitted for those bound by this document to aid them with wealth or men.
-Each group shall defend its own area of Madīnah in case of external attack.
-This document does not prevent any rightful claim to retaliation (qiṣāṣ).
-This document does not prevent lawful blood-money being taken according to justice.
-After this pact was ratified, Madīnah and its surrounding settlements formed a single political unit.
-Madīnah was its center.
-Muhammad [pbuh] was its leader.
-Effective authority rested in Muslim hands.
-The Prophet [pbuh] then proceeded to conclude similar understandings and agreements with other tribes around his state.`,
+    statementOfFactsText: `A pact with the Jewish tribes: Those living closest to Madīnah were the Jewish tribes. At the outset they showed no open resistance. The Prophet ﷺ concluded a written pact with them that guaranteed life, property, and freedom of religion, and that did not intend expulsion, seizure of wealth or land, or aggression. It was linked to the broader charter regulating relations among the Muslims.
+Religion and expense: The Jews of Banū ʿAwf are one community with the believers. The Jews have their religion and the Muslims have theirs. Each side is responsible for its own expenditure.
+Mutual aid and fair dealing: The people of this document support one another against anyone who fights those who are party to it. Relations are to rest on righteousness and sincere counsel, excluding sin and treachery. Neither side wrongs the other or supports anyone who does, and the wronged party is to be helped.
+War and local defense: The Jews bear their share of the costs of war so long as they fight alongside the believers. Each group defends its own area of Madīnah if there is an external attack.
+A sanctuary, and one judge of disputes: Madīnah is a ḥarām for the people of this document. If a dispute arises among the parties, its reference is to Allah and to Muhammad ﷺ.
+No help to enemies: Those bound by the document may not give support or refuge to the enemies of its people, nor aid them with wealth or men.
+Qiṣāṣ remains: The document does not cancel a rightful claim to retaliation, or lawful blood-money taken according to justice.
+One political unit: After the pact, Madīnah and its surrounding settlements formed a single political unit, with Madīnah as its center, Muhammad ﷺ as its leader, and effective authority in Muslim hands. He then made similar understandings with other tribes around the state.`,
     briefingHtml: `<div class="h-4"></div>
 <h2 class="seerah-h2">Lesson Purpose</h2>
 <ul class="seerah-list">
@@ -12760,39 +11709,13 @@ With permission for defense and facing serious threats, the Prophet ﷺ implemen
      - Monitor and, when necessary, disrupt Quraysh’s commercial activity to weaken their capacity to wage war.
      - Demonstrate that the Muslims were a capable community able to defend themselves and their sanctuary in Madīnah.
 `,
-    statementOfFactsText: `The Prophet left Makkah and settled in Madīnah.
-Quraysh opened communication with ʿAbdullāh ibn Ubayy ibn Salūl.
-ʿAbdullāh ibn Ubayy ibn Salūl was the leading figure among the Madīnan polytheists.
-His people had been preparing to make ʿAbdullāh ibn Ubayy ibn Salūl their chief before the Prophet’s arrival.
-Quraysh wrote to ʿAbdullāh ibn Ubayy warning that if he did not fight Muḥammad or expel him from Madīnah, they would march against his people, kill their fighting men, and seize their women.
-ʿAbdullāh ibn Ubayy initially inclined toward their demands and sought to mobilize some of his people against the Muslims.
-The Prophet summoned ʿAbdullāh ibn Ubayy and advised him.
-The Prophet cautioned his followers not to be drawn into such schemes.
-Those who had been stirred up withdrew.
-Saʿd ibn Muʿādh was one of the Helpers (Anṣār).
-Saʿd ibn Muʿādh intended to perform ʿUmrah and traveled to Makkah.
-Saʿd ibn Muʿādh had ties with Umayyah ibn Khalaf from pre-Islamic days.
-Umayyah ibn Khalaf accompanied Saʿd ibn Muʿādh and offered him protection so he could perform ṭawāf.
-While Saʿd was in the Sacred Mosque, Abū Jahl saw him and threatened him.
-Saʿd replied that if he were prevented from the Sacred House, he would endanger their trade routes and caravans.
-Quraysh sent threatening messages indicating that they would attack the Muslims in their new home.
-Measures of vigilance were put in place in Madīnah.
-A state of alert was maintained in Madīnah.
-Guards were posted near the Prophet’s residence.
-Guards were posted at important positions in Madīnah.
-ʿĀʾishah related that shortly after his arrival in Madīnah, the Prophet said he wished for a Companion to keep watch over him that night.
-The clanking of weapons was heard that night.
-Saʿd ibn Abī Waqqāṣ identified himself to the Prophet that night.
-Saʿd ibn Abī Waqqāṣ said he came to guard the Prophet because he feared harm might come to him.
-The Prophet then slept.
-Guarding of the Prophet continued until Al-Qurʾān 5:67 was revealed.
-After this, he looked out from his dwelling and instructed the people to leave off guarding him.
-Al-Qurʾān 22:39 was revealed in Madīnah after the Hijrah.
-Al-Qurʾān 22:41 was revealed in Madīnah after the Hijrah.
-The Prophet set about concluding non-aggression and cooperation agreements with tribes living near the main commercial routes or between those routes and Madīnah.
-This included a pact with the Jews and neighboring groups, based on mutual defense and good neighborliness.
-The Prophet sent out successive armed detachments and expeditions along the strategic caravan routes.
-These expeditions aimed to monitor and, when appropriate, disrupt Quraysh’s commercial movement.`,
+    statementOfFactsText: `Quraysh pressure Ibn Ubayy: After the Prophet ﷺ settled in Madīnah, Quraysh wrote to ʿAbdullāh ibn Ubayy ibn Salūl, the leading figure among the Madīnan polytheists, whose people had been preparing to make him their chief. They warned that if he did not fight Muḥammad ﷺ or expel him, they would march on his people, kill their fighting men, and seize their women.
+The unrest defused: Ibn Ubayy at first inclined toward their demands and sought to mobilize some of his people. The Prophet ﷺ summoned him, advised him, and cautioned the believers not to be drawn into the scheme. Those who had been stirred up withdrew.
+Saʿd ibn Muʿādh in Makkah: Saʿd, one of the Anṣār, went to perform ʿUmrah. Umayyah ibn Khalaf, a pre-Islamic associate, accompanied him and gave him protection so he could perform ṭawāf. In the Sacred Mosque Abū Jahl threatened him. Saʿd replied that if he were kept from the Sacred House, he would endanger Quraysh’s trade routes and caravans.
+An alert in Madīnah: Quraysh sent messages threatening to attack the Muslims in their new home. Madīnah was put on alert, with guards near the Prophet’s residence and at important positions.
+A night guard: ʿĀʾishah related that shortly after his arrival the Prophet ﷺ said he wished for a Companion to keep watch that night. The clanking of weapons was heard, and Saʿd ibn Abī Waqqāṣ identified himself, saying he had come because he feared harm to the Prophet ﷺ. The Prophet ﷺ then slept. Guarding continued until Al-Qurʾān 5:67 was revealed, after which he told the people to leave off guarding him.
+Permission for defense: Al-Qurʾān 22:39 and 22:41 were revealed in Madīnah after the Hijrah. The lesson presents this as permission for armed defense.
+Pacts and expeditions: He concluded non-aggression and cooperation agreements with tribes near the main commercial routes, or between those routes and Madīnah, including a pact with the Jews and neighboring groups based on mutual defense and good neighborliness. He also sent armed detachments along the caravan routes to monitor Quraysh’s trade and, when appropriate, to disrupt it.`,
     briefingHtml: `<div class="h-4"></div>
 <h2 class="seerah-h2">Lesson Purpose</h2>
 <p class="seerah-p">Understand how escalating threats after the <span class="seerah-concept">Hijrah</span> led to the revealed permission for armed defense, and how <span class="seerah-prophet">the Prophet ﷺ</span> organized the community’s diplomatic and strategic response in early Madīnah.</p>
@@ -12986,61 +11909,17 @@ Together, the early military expeditions, the establishment of treaties, the rev
 - The change of the qiblah in Shaʿbān, 2 A.H., unified the community and marked a clear identity distinction.
 - Collectively, these developments prepared the Muslims in Madīnah for the coming confrontation at Badr.
 `,
-    statementOfFactsText: `Muslims began practical military activity in the form of small patrols and expeditions.
-Their tasks were to observe the routes around Madīnah and those leading toward Makkah.
-Their tasks included becoming familiar with the terrain.
-Their tasks included establishing understandings with tribes near those routes.
-In Ramaḍān of year 1 A.H., the Messenger of Allah [pbuh] sent Ḥamzah ibn ʿAbd al-Muṭṭalib [R] at the head of around thirty Emigrants toward Sīf al-Baḥr.
-The aim of the detachment to Sīf al-Baḥr was to intercept a caravan of Quraysh.
-Sīf al-Baḥr is a coastal area.
-Reports mention that the caravan was led by Abū Jahl ibn Hishām.
-The two parties faced one another and formed up, but fighting did not occur.
-Majdī ibn ʿAmr intervened and calmed the situation.
-Majdī ibn ʿAmr had ties with both sides.
-Reports state that the Prophet [pbuh] gave this detachment a white banner to carry.
-In Shawwāl of year 1 A.H., the Messenger of Allah [pbuh] dispatched ʿUbaydah ibn al-Ḥārith ibn al-Muṭṭalib [R] with a group of around sixty Emigrants toward Baṭn Rābiġ.
-At Baṭn Rābiġ they encountered a caravan of Quraysh in which Abū Sufyān ibn Ḥarb was present.
-Some arrows were shot between the two sides, but there was no close combat.
-On this occasion al-Miqdād ibn ʿAmr and ʿUtbah ibn Ghazwān [R] left Quraysh and joined the Muslims.
-Reports mention that their banner was white and carried by Miṣṭaḥ ibn Uthāthah.
-In Dhū al-Qaʿdah of year 1 A.H., the Prophet [pbuh] sent Saʿd ibn Abī Waqqāṣ [R] with about twenty men and instructed them not to go beyond al-Kharrār.
-After several days of travel they reached al-Kharrār but the Quraysh caravan had already passed.
-Reports state that they carried a white banner, borne by al-Miqdād ibn ʿAmr.
-In Ṣafar of year 2 A.H., the Messenger of Allah [pbuh] went out in person with a small group, mostly Emigrants, toward al-Abwāʾ/Waddān to intercept a Quraysh caravan.
-He appointed Saʿd ibn ʿUbādah [R] over Madīnah in his absence.
-No caravan was encountered during this expedition.
-A non-aggression agreement was concluded with ʿAmr ibn Makshī of Banū Ḍamrah.
-This was the first campaign in which the Messenger of Allah [pbuh] personally led a detachment.
-Reports mention that its banner was white and carried by Ḥamzah ibn ʿAbd al-Muṭṭalib.
-In Rabīʿ al-Awwal of year 2 A.H., the Prophet [pbuh] set out with a group of Companions toward Buwāṭ to intercept a trading caravan of Quraysh.
-Among the caravan were several of their notable men, among them Umayyah ibn Khalaf.
-He appointed Saʿd ibn Muʿādh [R] over Madīnah while he was away.
-When the Muslims reached Buwāṭ, the caravan had already moved on, and they returned without engagement.
-Also in Rabīʿ al-Awwal of year 2 A.H., a small party of idolaters led by Kurz ibn Jābir raided the pastures of Madīnah and drove off some animals belonging to the Muslims.
-The Prophet [pbuh] went out with around seventy men in pursuit and followed them toward Safawān, near Badr, but did not catch them.
-This expedition was later referred to as the First Badr or Badr al-Ūlā.
-During this absence, the Prophet [pbuh] left Zayd ibn Ḥārithah [R] in charge of Madīnah.
-Reports state that the standard for this expedition was white, carried by ʿAlī ibn Abī Ṭālib [R].
-In Jumādā al-Ūlā and Jumādā al-Ākhirah of year 2 A.H., the Prophet [pbuh] set out with about one hundred to two hundred men with a limited number of camels that they rode in turns, moving toward Dhū al-ʿUshayrah in the region of Yanbuʿ.
-The purpose was to intercept a Quraysh caravan traveling to Syria.
-When they reached Dhū al-ʿUshayrah, the caravan had already passed several days earlier.
-This was the same caravan whose return journey from Syria later became the direct cause for the Battle of Badr.
-A non-aggression understanding was concluded with Banū Mudlij and their allies from Banū Ḍamrah.
-The Prophet [pbuh] appointed Abū Salamah ibn ʿAbd al-Asad [R] to oversee Madīnah in his absence.
-In Rajab of year 2 A.H., the Messenger of Allah [pbuh] sent ʿAbdullāh ibn Jaḥsh al-Asadī [R] with a small party of Emigrants toward Nakhlah, a valley between Makkah and Ṭāʾif.
-He gave him a written instruction and told him not to read it until he had traveled for two days.
-After two days of travel, ʿAbdullāh ibn Jaḥsh opened the letter and found the order to proceed to Nakhlah and observe Quraysh, gathering information about their movements.
-He informed his companions of what the Prophet [pbuh] had written, and they agreed to continue.
-At Nakhlah, a caravan of Quraysh passed by carrying goods such as raisins and other merchandise.
-Among those with the caravan were ʿAmr ibn al-Ḥaḍramī and ʿUthmān and Nawfal, the sons of ʿAbdullāh ibn al-Mughīrah.
-Some of the Muslims attacked, ʿAmr ibn al-Ḥaḍramī was struck and killed, two men from the caravan were captured, and one escaped.
-The Muslims took some of the caravan’s goods and returned to Madīnah.
-When they came to the Prophet [pbuh], he did not approve what had been done in the sacred month and held off making any ruling regarding the goods and the captives.
-Quraysh accused the Muslims of violating what was inviolable and shedding blood in a sacred month.
-Later, the two captives were released.
-Compensation was given for the slain man according to what was agreed.
-Rajab was regarded by the Arabs as one of the sacred months during which fighting was customarily avoided.
-In Shaʿbān of 2 A.H., the qiblah was changed from Bayt al-Maqdis (Jerusalem) to al-Masjid al-Ḥarām in Makkah.`,
+    statementOfFactsText: `Early missions: In 1 and 2 A.H. the Muslims began small patrols and expeditions to watch the routes around Madīnah and toward Makkah, learn the terrain, and reach understandings with nearby tribes. The focus was reconnaissance, alliance-building, and deterrence rather than large-scale combat.
+Ḥamzah to Sīf al-Baḥr: In Ramaḍān of 1 A.H. the Prophet ﷺ sent Ḥamzah ibn ʿAbd al-Muṭṭalib with around thirty Emigrants toward the coast at Sīf al-Baḥr to intercept a Quraysh caravan. Reports mention that Abū Jahl led it. The two sides formed up, but Majdī ibn ʿAmr, who had ties with both, calmed them, and there was no fighting. Reports state that the detachment carried a white banner.
+ʿUbaydah to Baṭn Rābiġ: In Shawwāl of 1 A.H. he sent ʿUbaydah ibn al-Ḥārith with around sixty Emigrants toward Baṭn Rābiġ. They met a Quraysh caravan in which Abū Sufyān was present. Arrows were shot, but there was no close combat. Al-Miqdād ibn ʿAmr and ʿUtbah ibn Ghazwān left Quraysh and joined the Muslims. Reports mention a white banner carried by Miṣṭaḥ ibn Uthāthah.
+Saʿd to al-Kharrār: In Dhū al-Qaʿdah of 1 A.H. he sent Saʿd ibn Abī Waqqāṣ with about twenty men and told them not to go beyond al-Kharrār. The caravan had already passed. Reports state that they carried a white banner borne by al-Miqdād ibn ʿAmr.
+Al-Abwāʾ: In Ṣafar of 2 A.H. the Prophet ﷺ himself led a small group, mostly Emigrants, toward al-Abwāʾ, also called Waddān, to intercept a Quraysh caravan. This was the first campaign he led in person. No caravan was found. He left Saʿd ibn ʿUbādah over Madīnah and concluded a non-aggression agreement with ʿAmr ibn Makshī of Banū Ḍamrah. Reports mention a white banner carried by Ḥamzah.
+Buwāṭ: In Rabīʿ al-Awwal of 2 A.H. he set out toward Buwāṭ to intercept a Quraysh caravan that included Umayyah ibn Khalaf, leaving Saʿd ibn Muʿādh over Madīnah. The caravan had already moved on, and they returned without a fight.
+The First Badr: In the same month, Kurz ibn Jābir led a small party of idolaters who raided the pastures of Madīnah and drove off some of the Muslims’ animals. The Prophet ﷺ pursued with around seventy men toward Safawān, near Badr, but did not catch them. This was later called the First Badr, or Badr al-Ūlā. He left Zayd ibn Ḥārithah in charge of Madīnah. Reports state that ʿAlī ibn Abī Ṭālib carried a white standard.
+Dhū al-ʿUshayrah: In Jumādā al-Ūlā and Jumādā al-Ākhirah of 2 A.H. he set out with about one hundred to two hundred men, sharing a limited number of camels by turns, toward Dhū al-ʿUshayrah near Yanbuʿ, to intercept a Quraysh caravan going to Syria. It had passed several days earlier. That same caravan’s return later became the direct cause of the Battle of Badr. A non-aggression understanding was made with Banū Mudlij and their allies from Banū Ḍamrah. Abū Salamah ibn ʿAbd al-Asad oversaw Madīnah. Pacts with Banū Ḍamrah and Banū Mudlij helped secure routes around Madīnah.
+The order to Nakhlah: In Rajab of 2 A.H., a month the Arabs treated as sacred and in which fighting was customarily avoided, he sent ʿAbdullāh ibn Jaḥsh with a small party of Emigrants toward Nakhlah, a valley between Makkah and Ṭāʾif. He gave a written order not to be opened for two days. It told them to go to Nakhlah and observe Quraysh. They agreed to continue.
+Blood in a sacred month: A Quraysh caravan carrying raisins and other goods passed, with ʿAmr ibn al-Ḥaḍramī and ʿUthmān and Nawfal, the sons of ʿAbdullāh ibn al-Mughīrah. Some of the Muslims attacked. ʿAmr was struck and killed, two men were captured, one escaped, and some goods were taken. The Prophet ﷺ did not approve what had been done in the sacred month and withheld a ruling on the goods and the captives. Quraysh accused the Muslims of violating the inviolable. Later the captives were released and compensation was given for the slain man, as agreed.
+Revelation and the qiblah: The Nakhlah incident brought a political and theological crisis, addressed by Al-Qurʾān 2:217. The lesson says revelations in this period sanctioned defensive warfare, set rules of engagement, and promised divine support. In Shaʿbān of 2 A.H. the qiblah was changed from Bayt al-Maqdis to al-Masjid al-Ḥarām, marking a clear identity for the community. These developments prepared the Muslims for Badr.`,
     briefingHtml: `<div class="h-4"></div>
 <h2 class="seerah-h2">Executive Summary</h2>
 <div class="h-4"></div>
@@ -13272,94 +12151,20 @@ The battle opened with individual duels and escalated into a full engagement whe
 - Reports emphasize divine aid at Badr, including beneficial rain, angelic support, the Prophet’s ﷺ supplications, and his symbolic casting of dust—underscoring reliance on Allah.
 - The victory at Badr removed key Quraysh leaders, including Abū Jahl, and marked a turning point for the community’s standing in Arabia.
 `,
-    statementOfFactsText: `During the expedition of Dhū al-‘Ushayrah, a major Quraysh caravan passed safely.
-The Prophet and his Companions were unable to intercept that caravan.
-The caravan returning from Syria was led by Abū Sufyān ibn Ḥarb.
-The Prophet sent Ṭalḥah ibn ‘Ubaydillāh and Sa‘īd ibn Zayd northward to observe the route.
-Ṭalḥah ibn ‘Ubaydillāh and Sa‘īd ibn Zayd remained at al-Ḥawrā’ for some days.
-Abū Sufyān passed by al-Ḥawrā’ with the caravan.
-Ṭalḥah ibn ‘Ubaydillāh and Sa‘īd ibn Zayd returned to Madīnah and informed the Prophet.
-The Prophet called upon the Muslims to go out toward the caravan and made it optional.
-Slightly more than three hundred men set out, including Emigrants and Helpers from Aws and Khazraj.
-They had around seventy camels.
-Two or three men shared each camel.
-The Prophet, ‘Alī ibn Abī Ṭālib, and Murthid ibn Abī Murthid al-Ghanawī shared one mount.
-The Prophet first left Ibn Umm Maktūm in charge of the prayers and affairs of Madīnah.
-The Prophet later appointed Abū Lubābah ibn ‘Abd al-Mundhir in charge of Madīnah.
-The general standard was white.
-The general standard was borne by Muṣ‘ab ibn ‘Umayr al-Qurashī al-‘Abdarī.
-The Emigrants formed one battalion with their standard carried by ‘Alī ibn Abī Ṭālib.
-The Helpers formed another battalion with their standard in the hand of Sa‘d ibn Mu‘ādh.
-Among the commanders of the flanks were al-Zubayr ibn al-‘Awwām and al-Miqdād ibn ‘Amr.
-A rear-guard was assigned.
-The Prophet was the overall commander of the force.
-The Prophet marched along the main road toward Makkah.
-The Prophet then turned left toward the region of Badr.
-When he reached al-Ṣafrā’, he sent out scouts to gather information about the caravan.
-Abū Sufyān altered his route toward the coastal path near the Red Sea.
-Abū Sufyān passed safely beyond the reach of the Muslim detachment.
-Abū Sufyān dispatched Damdām ibn ‘Amr al-Ghifārī to Makkah to seek support.
-The messenger arrived in Makkah warning that Muhammad and his Companions were heading toward the caravan.
-Quraysh mobilized fighters from most of the major clans.
-Quraysh called upon some of their Arab allies.
-Banū ‘Adī held back.
-A large force set out from Makkah including many chiefs and notables.
-Word reached them from Abū Sufyān that he had safely diverted the caravan.
-Many among Quraysh proposed to turn back.
-Abū Jahl ibn Hishām insisted on continuing toward Badr.
-Banū Zuhrah withdrew upon the advice of al-Akhnas ibn Shurayq.
-Others continued with Abū Jahl until approximately one thousand men remained.
-They camped on the higher side of the valley of Badr at al-‘Udwah al-Quswā.
-News of the Quraysh force reached the Prophet.
-The Prophet consulted his Companions.
-Abū Bakr and ‘Umar spoke affirming readiness.
-Al-Miqdād ibn ‘Amr expressed firm support.
-The Prophet sought the opinion of the Helpers regarding fighting outside Madīnah.
-Sa‘d ibn Mu‘ādh spoke reaffirming their pledge to obey.
-Near Badr, the Prophet and Abū Bakr went ahead of the army and gathered information about Quraysh.
-They questioned travelers and water-carriers.
-They estimated the approximate number of the Makkan force from the number of animals being slaughtered per day.
-They confirmed the composition of the Makkan force from the names of their leading men.
-The Prophet informed his Companions that Quraysh had sent forth their best men.
-That night, rain fell.
-The Muslims advanced and camped closer to the wells of Badr.
-Al-Ḥubāb ibn al-Mundhir asked whether the position was chosen by revelation or military judgment.
-The Prophet answered that it was judgment and consultation.
-Al-Ḥubāb suggested moving to the nearest well to the enemy, building a reservoir, and rendering the other wells unusable.
-The Prophet accepted the suggestion.
-The Muslims moved and prepared their position near the water.
-Sa‘d ibn Mu‘ādh proposed building a shelter on an elevated spot for the Prophet.
-A small group from the Helpers was assigned to guard the Prophet at the shelter.
-The shelter was constructed.
-On the night before the battle, many of the Muslims slept.
-At dawn, the Prophet led them in prayer.
-As the sun rose, he arranged their ranks.
-Quraysh drew up their formations opposite the Muslims at al-‘Udwah al-Quswā.
-Reconnaissance by ‘Umayr ibn Wahb al-Jumahī indicated to Quraysh that the Muslims were around three hundred men.
-The Prophet ordered his Companions not to begin fighting until he gave the word.
-The Prophet instructed his Companions to use their arrows carefully.
-The Prophet forbade his Companions from rushing out rashly.
-The first individual to advance against the Muslims’ water-reservoir was al-Aswad ibn ‘Abd al-Asad al-Makhzūmī.
-Ḥamzah ibn ‘Abd al-Muṭṭalib struck down al-Aswad near the basin.
-‘Utbah ibn Rabī‘ah, his brother Shaybah, and his son al-Walīd came forth and called for counterparts to duel.
-Three young men from the Helpers stepped out.
-The Quraysh demanded peers from the same tribe.
-The Prophet sent ‘Ubaydah ibn al-Ḥārith, Ḥamzah, and ‘Alī ibn Abī Ṭālib.
-In the duels, Ḥamzah killed Shaybah.
-In the duels, ‘Alī killed al-Walīd.
-In the duels, ‘Ubaydah and ‘Utbah exchanged severe blows.
-Ḥamzah and ‘Alī helped finish ‘Utbah.
-Ḥamzah and ‘Alī carried ‘Ubaydah, wounded, back to the Muslim lines.
-‘Ubaydah ibn al-Ḥārith later died from his wound on the way back to Madīnah.
-After the duels, the main engagement commenced.
-The Prophet threw dust toward the enemy.
-Many of Quraysh’s leading men were killed.
-Among those who fell were ‘Utbah, Shaybah, and al-Walīd.
-Abū Jahl tried to rally the ranks when the army scattered.
-Mu‘ādh ibn ‘Amr ibn al-Jamūḥ and Mu‘ādh ibn ‘Afrā’ struck down Abū Jahl.
-After the fighting, ‘Abdullāh ibn Mas‘ūd found Abū Jahl still alive and finished him.
-‘Abdullāh ibn Mas‘ūd brought the news to the Prophet.
-The battle ended in a victory for the Muslims on the seventeenth of Ramaḍān in the second year after the Hijrah.`,
+    statementOfFactsText: `Abū Sufyān’s caravan: A major Quraysh caravan had passed safely during the expedition of Dhū al-‘Ushayrah. On its return from Syria, led by Abū Sufyān, the Prophet ﷺ sent Ṭalḥah ibn ‘Ubaydillāh and Sa‘īd ibn Zayd to watch the route. They stayed at al-Ḥawrā’ for some days, saw the caravan pass, and reported back.
+The call to go out: The Prophet ﷺ called the Muslims toward the caravan and made participation optional. Slightly more than three hundred men set out, Emigrants and Helpers from Aws and Khazraj, with around seventy camels shared by two or three men. He, ‘Alī ibn Abī Ṭālib, and Murthid ibn Abī Murthid al-Ghanawī shared one mount.
+Command of the force: He first left Ibn Umm Maktūm in charge of prayer and affairs in Madīnah, then appointed Abū Lubābah ibn ‘Abd al-Mundhir. The Prophet ﷺ was overall commander. Muṣ‘ab ibn ‘Umayr carried the white general standard, ‘Alī the Emigrants’ standard, and Sa‘d ibn Mu‘ādh the Helpers’ standard. Al-Zubayr ibn al-‘Awwām and al-Miqdād ibn ‘Amr were among the flank commanders, and a rear-guard was assigned.
+The caravan escapes: The army marched toward Makkah, then turned toward Badr. At al-Ṣafrā’ the Prophet ﷺ sent scouts. Abū Sufyān shifted to the coastal path and passed beyond reach, then sent Damdām ibn ‘Amr al-Ghifārī to Makkah to warn that Muḥammad ﷺ and his Companions were heading for the caravan.
+Quraysh march anyway: Quraysh mobilized fighters from most major clans and called on some Arab allies. Banū ‘Adī held back. After word came that the caravan was safe, many wanted to turn back, but Abū Jahl insisted on continuing to Badr. Banū Zuhrah withdrew on the advice of al-Akhnas ibn Shurayq. Others continued with Abū Jahl until approximately one thousand men remained, and they camped on the higher side of the valley at al-‘Udwah al-Quswā.
+Consultation: News of that force reached the Prophet ﷺ, and he consulted the Companions. Abū Bakr and ‘Umar spoke of their readiness, and al-Miqdād ibn ‘Amr gave firm support. He asked the Helpers about fighting outside Madīnah, and Sa‘d ibn Mu‘ādh reaffirmed their pledge to obey. He conveyed the divine promise concerning one of the two groups, which encouraged the believers.
+Counting the enemy: Near Badr the Prophet ﷺ and Abū Bakr went ahead, questioned travelers and water-carriers, estimated the Makkan numbers from how many animals were slaughtered each day, and confirmed who their leaders were. He told the Companions that Quraysh had sent their best men.
+The wells: Rain fell that night, and the Muslims camped closer to the wells of Badr. Al-Ḥubāb ibn al-Mundhir asked whether the position was revelation or military judgment. The Prophet ﷺ said it was judgment and consultation, and he accepted al-Ḥubāb’s suggestion to move to the well nearest the enemy, build a reservoir, and make the other wells unusable.
+The shelter: Sa‘d ibn Mu‘ādh proposed a shelter for the Prophet ﷺ on elevated ground. It was built, and a small group of Helpers was assigned to guard him there. Many of the Muslims slept on the night before the battle.
+Before the fighting: At dawn the Prophet ﷺ led the prayer and, as the sun rose, arranged the ranks. Quraysh drew up opposite them at al-‘Udwah al-Quswā. Reconnaissance by ‘Umayr ibn Wahb al-Jumahī indicated to Quraysh that the Muslims were around three hundred. The Prophet ﷺ ordered that no one start fighting until he gave the word, that arrows be used carefully, and that no one rush out rashly.
+The first man and the duels: Al-Aswad ibn ‘Abd al-Asad al-Makhzūmī advanced against the Muslims’ reservoir, and Ḥamzah ibn ‘Abd al-Muṭṭalib struck him down. ‘Utbah ibn Rabī‘ah, his brother Shaybah, and his son al-Walīd called for duels. Three young Helpers stepped forward, but Quraysh demanded peers from their own tribe, so the Prophet ﷺ sent ‘Ubaydah ibn al-Ḥārith, Ḥamzah, and ‘Alī. Ḥamzah killed Shaybah, ‘Alī killed al-Walīd, and ‘Ubaydah and ‘Utbah wounded one another. Ḥamzah and ‘Alī finished ‘Utbah and carried ‘Ubaydah back. ‘Ubaydah later died of his wound on the way to Madīnah.
+The battle: The main engagement then began. The Prophet ﷺ threw dust toward the enemy. Reports emphasize divine aid, including the beneficial rain, angelic support, his supplications, and that casting of dust. Many of Quraysh’s leading men were killed, among them ‘Utbah, Shaybah, and al-Walīd.
+Abū Jahl: When the Makkan ranks scattered, Abū Jahl tried to rally them. Mu‘ādh ibn ‘Amr ibn al-Jamūḥ and Mu‘ādh ibn ‘Afrā’ struck him down. After the fighting, ‘Abdullāh ibn Mas‘ūd found him still alive, finished him, and brought the news to the Prophet ﷺ.
+The victory: The Muslims were victorious on the seventeenth of Ramaḍān in the second year after the Hijrah. The victory removed key Quraysh leaders, including Abū Jahl, and marked a turning point in the community’s standing in Arabia.`,
     briefingHtml: `<div class="h-4"></div>
 <h2 class="seerah-h2">Lesson Purpose</h2>
 <ul class="seerah-list">
@@ -13604,51 +12409,17 @@ Three days after the battle, the Prophet ﷺ performed a final, solemn act.
 - Internal debate among the Companions [R] highlights the moral and strategic complexity of this first major battle.
 - The victory’s outcome and the Prophet’s ﷺ address to the slain recalled Allah’s promise and the consequences that befell the Quraysh leadership.
 `,
-    statementOfFactsText: `The Messenger of Allah [pbuh] instructed his Companions on the day of Badr to avoid killing certain individuals from Banū Hāshim who had come out with the idolaters.
-Among those he named specifically was al-ʿAbbās ibn ʿAbd al-Muṭṭalib.
-He ordered that, if possible, such men be taken captive rather than killed.
-Abū Ḥudhayfah ibn ʿUtbah [R] expressed surprise at this instruction.
-When this reached the Prophet [pbuh], he denounced the idea that anyone should strike the face of the Messenger’s uncle with a sword.
-ʿUmar ibn al-Khaṭṭāb [R] became angry at Abū Ḥudhayfah’s remark and threatened him.
-Abū Ḥudhayfah later regretted what he had said.
-Abū Ḥudhayfah was martyred later in the fighting at al-Yamāmah.
-Among those whose case was singled out at Badr was Abū al-Bukhturī ibn Hishām.
-He had taken part in bringing an end to the boycott that had targeted Banū Hāshim.
-The Prophet [pbuh] mentioned that if Abū al-Bukhturī were encountered alone, he was not to be killed.
-When the fighting broke out at Badr, Abū al-Bukhturī insisted on fighting in defense of his companion.
-When confronted by al-Mujdhir ibn Ziyād al-Balawī [R], he refused to leave the field unless his companion was also spared.
-Al-Mujdhir informed him that the Prophet’s [pbuh] exception did not extend to the other man.
-The fight continued until Abū al-Bukhturī was killed.
-ʿAbd al-Raḥmān ibn ʿAwf [R] and Umayyah ibn Khalaf had been associates in the pre-Islamic period.
-After the fighting, ʿAbd al-Raḥmān encountered Umayyah and his son among those exposed to capture.
-ʿAbd al-Raḥmān escorted them, abandoning some of what he had taken as spoils.
-A group of Muslims gathered around, responding to Bilāl’s call.
-In the melee that followed, Umayyah’s son was struck down.
-ʿAbd al-Raḥmān urged Umayyah to escape, but he too was killed.
-ʿAbd al-Raḥmān later said that he had lost both his captives and his share of spoils.
-Among those who fell by ʿUmar ibn al-Khaṭṭāb’s hand at Badr was his own maternal uncle, al-ʿĀṣ ibn Hishām ibn al-Mughīrah.
-Abū Bakr al-Ṣiddīq [R] saw his son ʿAbd al-Raḥmān on the side of the idolaters that day.
-Abū Bakr al-Ṣiddīq [R] called out to his son and reproached him over wealth that had been lost in Makkah.
-ʿAbd al-Raḥmān answered that it had gone and would not return.
-Later, after ʿAbd al-Raḥmān accepted Islam, he told his father that there were moments at Badr when he could have struck him.
-Abū Bakr replied that if such a moment had come to him, he would not have held back.
-Saʿd ibn Muʿādh [R] was chief of the Aws.
-Saʿd ibn Muʿādh [R] was leader of the guard around the Prophet [pbuh] that day.
-Saʿd ibn Muʿādh [R] was displeased with taking prisoners.
-He said that he would have preferred that the leaders be killed rather than spared.
-Musʿab ibn ʿUmayr al-ʿAbdarī [R] saw his brother Abū ʿAzīz bound in the hands of a Helper from the Anṣār.
-Musʿab said to the Anṣārī that his mother was a wealthy woman.
-Musʿab said to the Anṣārī that he should hold his captive firmly, for she would pay a high ransom for him.
-The Prophet [pbuh] commanded that the bodies of the slain leaders of Quraysh be cast into an abandoned well at Badr.
-Abū Ḥudhayfah ibn ʿUtbah [R] looked upon the body of his father, ʿUtbah ibn Rabīʿah.
-Fourteen believers were martyred at Badr.
-Six were from among the Emigrants and eight from the Helpers.
-Around seventy of the enemy were killed.
-A similar number were taken prisoner.
-Among the slain were many of the leading men of Makkah, including Abū Jahl ibn Hishām.
-On the third day after the battle, the Messenger of Allah [pbuh] came to the edge of the well into which the bodies of some of the Quraysh leaders had been thrown.
-He mentioned them by name and by the names of their fathers.
-He addressed them.`,
+    statementOfFactsText: `Banū Hāshim not to be killed: On the day of Badr the Prophet ﷺ told the Companions to avoid killing certain men of Banū Hāshim who had come out with the idolaters, naming al-ʿAbbās ibn ʿAbd al-Muṭṭalib, and to take such men captive if possible.
+Abū Ḥudhayfah’s objection: Abū Ḥudhayfah ibn ʿUtbah expressed surprise. The Prophet ﷺ denounced the idea that anyone should strike his uncle’s face with a sword. ʿUmar became angry and threatened Abū Ḥudhayfah, who later regretted what he had said. Abū Ḥudhayfah was martyred later at al-Yamāmah.
+Abū al-Bukhturī: Because Abū al-Bukhturī ibn Hishām had helped end the boycott against Banū Hāshim, the Prophet ﷺ said that if he were met alone he was not to be killed. In the fighting Abū al-Bukhturī insisted on defending his companion and refused to leave unless that man was spared too. Al-Mujdhir ibn Ziyād al-Balawī told him the exception did not cover the other man, and the fight continued until Abū al-Bukhturī was killed.
+Umayyah ibn Khalaf: ʿAbd al-Raḥmān ibn ʿAwf, a pre-Islamic associate of Umayyah, found Umayyah and his son exposed to capture and escorted them, leaving some of the spoils he had taken. A group of Muslims gathered at Bilāl’s call. In the struggle Umayyah’s son was struck down, and Umayyah was killed as well, though ʿAbd al-Raḥmān urged him to escape. ʿAbd al-Raḥmān later said he had lost both his captives and his share of the spoils.
+Kin on opposite sides: Among those ʿUmar killed at Badr was his own maternal uncle, al-ʿĀṣ ibn Hishām ibn al-Mughīrah. Abū Bakr saw his son ʿAbd al-Raḥmān with the idolaters and reproached him over wealth lost in Makkah; the son answered that it was gone and would not return. After ʿAbd al-Raḥmān accepted Islam, he told his father there had been moments at Badr when he could have struck him. Abū Bakr replied that if such a moment had come to him, he would not have held back.
+Saʿd ibn Muʿādh on prisoners: Saʿd, chief of the Aws and leader of the guard around the Prophet ﷺ that day, disliked taking prisoners and said he would have preferred the leaders killed rather than spared.
+Muṣʿab and his brother: Muṣʿab ibn ʿUmayr saw his brother Abū ʿAzīz bound by a Helper and told that Anṣārī to hold him firmly, because their mother was wealthy and would pay a high ransom.
+The well of the slain: The Prophet ﷺ commanded that the bodies of the slain leaders of Quraysh be cast into an abandoned well at Badr. Abū Ḥudhayfah looked upon the body of his father, ʿUtbah ibn Rabīʿah.
+The toll: Fourteen believers were martyred, six Emigrants and eight Helpers. Around seventy of the enemy were killed, and a similar number were taken prisoner. Many leading men of Makkah were among the dead, including Abū Jahl ibn Hishām.
+Address at the well: On the third day the Prophet ﷺ came to the well, named some of those leaders and their fathers, and addressed them. The lesson says this recalled Allah’s promise and the consequences that befell the Quraysh leadership.
+Faith above kinship: Badr showed loyalty to faith set above pre-Islamic kinship and old alliances. The Prophet ﷺ joined justice with mercy, ordering restraint in light of coercion or past kindness, while the Companions’ disagreements show the moral and strategic weight of this first major battle.`,
     briefingHtml: `<div class="h-4"></div>
 <h2 class="seerah-h2">Lesson Overview</h2>
 <div class="h-4"></div>
@@ -13940,65 +12711,20 @@ In the same year:
 - The Prophet ﷺ consulted his companions; revelation (Qur’an 8:67–68) guided priorities toward long-term objectives.
 - Sūrat al-Anfāl contextualized Badr, and the same year saw the formal institution of Ramadan fasting, zakat, and Eid al-Fitr.
 `,
-    statementOfFactsText: `The polytheists fled toward Makkah through the valleys and over the hillocks after the defeat at Badr.
-According to early sīrah accounts, the first bearer of bad news to Makkah was Al-Haisaman bin ‘Abdullah Al-Khuza‘i.
-Al-Haisaman bin ‘Abdullah Al-Khuza‘i informed the people of Makkah that many of their notables had been killed.
-Other survivors arrived in Makkah with the same report.
-Abu Lahab had stayed behind from the battle of Badr.
-Abu Rafi‘ was the freed slave of Al-‘Abbas.
-Umm Al-Fadl was the wife of Al-‘Abbas.
-Abu Lahab attacked and beat Abu Rafi‘.
-Umm Al-Fadl struck Abu Lahab on the head with a wooden pole.
-Not long after these events, Abu Lahab fell ill with a disease and died.
-Quraysh agreed to restrain public wailing and open lamentation.
-The Messenger of Allāh sent two heralds—‘Abdullah bin Rawāhah and Zaid bin Hārithah—to convey the news of victory to Madinah.
-Some from among the Jews and the hypocrites spread the rumor in Madinah that the Prophet had been killed.
-Zaid bin Hārithah was riding Al-Qaswā’, the Prophet’s she-camel.
-When the heralds entered Madinah, they informed the Muslims of the victory and described the course of the battle.
-Leaders and many believers went out from Madinah to meet the Prophet on his return from Badr.
-Usāmah bin Zaid related that the news of victory reached them shortly after Ruqaiyah, the daughter of the Prophet and the wife of ‘Uthmān bin ‘Affān, had been buried.
-Ruqaiyah had been gravely ill when the Prophet set out for Badr.
-The Prophet instructed ‘Uthmān to remain in Madinah to care for Ruqaiyah.
-‘Uthmān did not participate in the battle of Badr.
-Before leaving the battlefield, a dispute arose among the Muslims concerning the spoils of war.
-‘Ubadah bin As-Sāmit said that some Muslims pursued the fleeing enemy at Badr.
-‘Ubadah bin As-Sāmit said that some Muslims remained in the camp gathering the spoils at Badr.
-‘Ubadah bin As-Sāmit said that others stayed close to the Messenger of Allāh to guard him at Badr.
-Qur’an 8:1 was revealed in connection with questions about the spoils of war.
-On the way back to Madinah, at a large sandy area, the Prophet distributed the spoils among the fighters who had participated in Badr.
-One-fifth (al-khums) of the spoils was set aside before distribution.
-When the army reached the area of As-Safra’, the Prophet ordered that two captives, An-Nadr bin Al-Hārith and ‘Uqbah bin Abī Mu‘ait, be executed.
-‘Ali bin Abī Tālib carried out the execution of An-Nadr bin Al-Hārith and ‘Uqbah bin Abī Mu‘ait.
-In Makkah, ‘Uqbah had thrown the entrails of an animal on the Prophet’s back while he was prostrating near the Ka‘bah, until Fātimah removed it from him.
-At Ar-Rawhā’, a suburb of Madinah, the returning army was received by the people of the city.
-Usaid bin Hudair was one of the leaders of the Ansār.
-The Prophet accepted Usaid bin Hudair’s excuse for not going out with him.
-The Prophet enjoined the Muslims to treat the captives well.
-Abu ‘Aziz bin ‘Umayr had been captured at Badr.
-Abu ‘Aziz bin ‘Umayr related that the Prophet instructed the Ansār to honor the prisoners of war.
-Abu ‘Aziz bin ‘Umayr related that the Ansār would give the captives bread and would themselves eat dates.
-The Prophet sought counsel from Abu Bakr and ‘Umar regarding what should be done with the captives.
-Abu Bakr suggested that the captives be ransomed.
-‘Umar advised that the captives be executed.
-The Prophet took ransom from the captives according to their means.
-Qur’an 8:67–68 were revealed after the decision to take ransom from the captives.
-Qur’an 47:4 was cited as an earlier ruling regarding prisoners.
-The ransoms taken from the captives varied according to their wealth and status.
-Any prisoner unable to afford a monetary ransom but able to teach was required to teach ten Muslim children how to read and write.
-When the ten children became proficient, that prisoner would be set free.
-Captives who were poor and had no means were released without ransom.
-Zainab, the daughter of the Prophet, sent the ransom for her husband Abul-‘Ās bin Ar-Rabī‘ in the form of a necklace that had belonged to her mother Khadijah.
-The Muslims agreed to release Abul-‘Ās and to return the necklace on the condition that he permit Zainab to migrate to Madinah.
-Abul-‘Ās later permitted Zainab to migrate to Madinah.
-Among the captives taken at Badr was Suhail bin ‘Amr.
-‘Umar suggested that Suhail bin ‘Amr’s front teeth be removed.
-The Prophet refused to remove Suhail bin ‘Amr’s front teeth.
-Sa‘d bin An-Nu‘mān, an Ansāri who had gone to perform ‘Umrah, was detained in Makkah.
-Quraysh later released Sa‘d bin An-Nu‘mān in exchange for the release of a captive from among them, the son of Abu Sufyān.
-Sūrat Al-Anfāl was revealed in connection with the events of Badr.
-In the same year, fasting in the month of Ramadan was made obligatory upon the Muslims.
-In the same year, zakat was organized to support the poor and needy, including destitute Emigrants who had left their wealth behind in Makkah.
-After the month of fasting and after the victory of Badr in Ramadan, the Muslims went out to the Eid prayer in Shawwāl.`,
+    statementOfFactsText: `The news reaches Makkah: The polytheists fled toward Makkah after Badr. According to early sīrah accounts, the first to bring the bad news was Al-Haisaman bin ‘Abdullah Al-Khuza‘i, who reported that many notables had been killed. Other survivors arrived with the same report. Quraysh agreed to restrain public wailing. The defeat brought grief and a thirst for revenge in Makkah, while it unified and energized the Muslims in Madinah.
+Abu Lahab: Abu Lahab had stayed behind from Badr. He attacked and beat Abu Rafi‘, the freed slave of Al-‘Abbas. Umm Al-Fadl, the wife of Al-‘Abbas, struck Abu Lahab on the head with a wooden pole. Not long afterward Abu Lahab fell ill with a disease and died.
+Heralds to Madinah: The Prophet ﷺ sent ‘Abdullah bin Rawāhah and Zaid bin Hārithah to carry news of the victory. Zaid rode Al-Qaswā’, the Prophet’s she-camel. Some of the Jews and the hypocrites had spread a rumor that the Prophet ﷺ had been killed. When the heralds entered, they described the battle, and leaders and many believers went out to meet him on his return.
+Ruqaiyah and ‘Uthmān: Usāmah bin Zaid related that the news arrived shortly after Ruqaiyah, the Prophet’s daughter and the wife of ‘Uthmān bin ‘Affān, had been buried. She had been gravely ill when he set out, and he had told ‘Uthmān to remain and care for her, so ‘Uthmān did not fight at Badr.
+The spoils: Before the army left the field, the Muslims disputed the spoils. ‘Ubadah bin As-Sāmit said that some had pursued the enemy, some had gathered the spoils, and others had stayed to guard the Messenger of Allāh ﷺ. Qur’an 8:1 was revealed about the spoils. On the way back, at a large sandy area, the Prophet ﷺ distributed the spoils among those who had fought at Badr, after setting aside one-fifth, al-khums.
+Two captives executed: At As-Safra’ he ordered that An-Nadr bin Al-Hārith and ‘Uqbah bin Abī Mu‘ait be executed, and ‘Ali bin Abī Tālib carried out both. In Makkah, ‘Uqbah had thrown the entrails of an animal on the Prophet’s back while he was prostrating near the Ka‘bah, until Fātimah removed them.
+Arrival near Madinah: At Ar-Rawhā’, a suburb of Madinah, the people received the army. The Prophet ﷺ accepted the excuse of Usaid bin Hudair, a leader of the Ansār, for not going out with him.
+Captives treated well: He enjoined the Muslims to treat the captives well. Abu ‘Aziz bin ‘Umayr, taken at Badr, related that the Ansār were told to honor the prisoners and that they gave the captives bread while themselves eating dates.
+Counsel on the captives: The Prophet ﷺ consulted Abu Bakr, who suggested ransom, and ‘Umar, who advised execution. He took ransom according to each captive’s means. Qur’an 8:67–68 were revealed after that decision, and Qur’an 47:4 was cited as an earlier ruling on prisoners.
+How the captives were freed: Ransoms varied with wealth and status. A prisoner who could not pay but could teach was required to teach ten Muslim children to read and write, and was freed when they became proficient. Captives who were poor and had no means were released without ransom.
+Zainab’s necklace: Zainab, the Prophet’s daughter, sent as ransom for her husband Abul-‘Ās bin Ar-Rabī‘ a necklace that had belonged to her mother Khadijah. The Muslims released him and returned the necklace on condition that he let Zainab migrate to Madinah, which he later did.
+Suhail bin ‘Amr: He was among the captives. ‘Umar suggested that his front teeth be removed, and the Prophet ﷺ refused.
+An exchange with Quraysh: Sa‘d bin An-Nu‘mān, an Ansāri seized in Makkah while performing ‘Umrah, was later released in exchange for a captive who was the son of Abu Sufyān.
+The same year: Sūrat Al-Anfāl was revealed in connection with Badr. Fasting in Ramadan was made obligatory, zakat was organized for the poor and needy, including destitute Emigrants, and after Ramadan the Muslims went out to the Eid prayer in Shawwāl.`,
     briefingHtml: `<div class="h-4"></div>
 <h2 class="seerah-h2">Lesson Purpose</h2>
 <ul class="seerah-list">
@@ -14334,18 +13060,10 @@ The Expedition of al-Kudr exemplifies proactive defense between Badr and Uhud.
 - Approximately 500 camels were taken; the Prophet ﷺ allocated the prescribed one-fifth share before distributing the remainder.
 - These measures reduced enemy consolidation and supported community security between Badr and Uhud.
 `,
-    statementOfFactsText: `The Battle of Badr was the first major armed encounter between the Muslims and Quraysh.
-Among the military activities undertaken after Badr was the Expedition of al-Kudr.
-Reports reached Madinah that the tribe of Banu Sulaym, along with elements from allied desert tribes, were gathering forces with the intention of attacking the Muslims.
-The Messenger of Allah [pbuh] left Madinah at the head of a group of his Companions and marched toward their positions.
-He advanced until he reached a watering-place known as al-Kudr.
-When the enemy heard of the approach of the Messenger of Allah [pbuh] and his Companions, they fled from the area.
-The enemy left behind their animals.
-The Prophet [pbuh] remained at al-Kudr for several days.
-The livestock they abandoned, numbering around five hundred camels, fell into the hands of the Muslims as spoils.
-The Messenger of Allah [pbuh] set aside the prescribed one-fifth for Allah and His Messenger and distributed the remainder among the fighters.
-Each man received his share from this booty.
-This expedition took place in Shawwal of the second year after Hijrah.`,
+    statementOfFactsText: `Conflict after Badr: Badr was the first major armed encounter between the Muslims and Quraysh. The victory intensified the conflict rather than ending it, and the lesson speaks of four notable hostile fronts around Madinah. Muslim strategy stressed vigilance, initiative against credible threats, and deterrent strength.
+The expedition of al-Kudr: Reports reached Madinah that Banu Sulaym, with elements of allied desert tribes, were gathering to attack the Muslims. The Prophet ﷺ marched with a group of Companions to the watering-place of al-Kudr. When the enemy heard of his approach they fled, leaving their animals. He remained there several days.
+The camels: Around five hundred abandoned camels fell to the Muslims as spoils. He set aside the prescribed one-fifth for Allah and His Messenger and distributed the rest, each fighter receiving a share. The expedition was in Shawwal of the second year after Hijrah.
+What it achieved: The expedition scattered a hostile gathering without a battle and helped secure the frontier near Madinah. Measures of this kind reduced enemy consolidation and supported the community’s security in the period between Badr and Uhud.`,
     briefingHtml: `<div class="h-4"></div>
 <h2 class="seerah-h2">Summary</h2>
 <div class="h-4"></div>
@@ -14550,15 +13268,11 @@ According to the sources, continued provocations—especially the rising antagon
 - Describe the reported actions of the Bani Qainuqa after Badr.
 - Explain the Prophet’s ﷺ twofold strategy: internal consolidation and external vigilance.
 `,
-    statementOfFactsText: `The Messenger of Allah [pbuh] lived in Madinah.
-Several Jewish tribes lived in Madinah.
-Aws and Khazraj were Arab tribes.
-The Arab tribes of Aws and Khazraj lived in Madinah.
-Among the Jewish tribes of Madinah were Bani Qainuqa.
-Bani Qainuqa were allied with part of the Khazraj.
-Bani Qainuqa were known for their trade and craftsmanship.
-Around Madinah were Bedouin tribes.
-Quraysh were in Makkah.`,
+    statementOfFactsText: `The people of Madinah: The Messenger of Allah ﷺ lived in Madinah among the Arab tribes of Aws and Khazraj and several Jewish tribes. Bani Qainuqa were one of those Jewish tribes, allied with part of the Khazraj and known for trade and craftsmanship. Bedouin tribes lived around the city, and Quraysh were in Makkah.
+Badr changes the balance: According to the sources, Badr reshaped the political balance, strengthening the Muslims and intensifying opposition.
+Four fronts: Four fronts emerged after Badr: Quraysh, certain Jewish tribes, the Hypocrites, and the surrounding Bedouins.
+Bani Qainuqa: Their open hostility became a focal point of the tensions after Badr.
+The Prophet’s response: He emphasized internal unity and careful enforcement of covenants in order to protect the community.`,
     briefingHtml: `<div class="h-4"></div>
 <h2 class="seerah-h2">Lesson Overview</h2>
 <div class="h-4"></div>
@@ -14826,50 +13540,15 @@ Strategic observations:
 - Assistance was sought from Banu Nadir; Huyay ibn Akhtab refused entry, while Salam ibn Mishkam hosted and briefed Abu Sufyan.
 - The Muslims’ swift pursuit and the raiders’ discarded sawiq gave the expedition its name and indicated Madinah’s defensive readiness.
 `,
-    statementOfFactsText: `Banu Qaynuqa lived within Madinah in quarters known by their name.
-Banu Qaynuqa were craftsmen working as goldsmiths, armorers, and makers of household tools.
-Banu Qaynuqa possessed large quantities of weapons in their homes.
-Banu Qaynuqa had around seven hundred people.
-Banu Qaynuqa had many fighting men.
-Reports mention that a Muslim woman came to the market of Banu Qaynuqa and sat with a goldsmith from among them.
-He secretly fastened the edge of her garment so that when she stood, part of her body became uncovered.
-A Muslim man who was present killed the goldsmith.
-The Jews then gathered against that Muslim and killed him in retaliation.
-The family of the Muslim called the believers for help.
-Confrontation broke out between the Muslims and Banu Qaynuqa.
-In Shawwal of the second year after the Hijrah, the Messenger of Allah went out with the Muslims.
-Hamzah ibn Abd al-Muttalib carried the standard of the Muslims.
-They besieged the fortresses of Banu Qaynuqa.
-After a siege of about fifteen days, Banu Qaynuqa surrendered.
-They accepted that their matter be decided by the Messenger of Allah.
-Abdullah ibn Ubayy ibn Salul had old alliances with Banu Qaynuqa from the days before Islam.
-Abdullah ibn Ubayy ibn Salul interceded for Banu Qaynuqa and asked that their lives be spared.
-The Prophet accepted that their blood not be shed, and their lives were spared.
-The weapons and property of Banu Qaynuqa were taken under the authority of the Messenger of Allah.
-The prescribed share for Allah and His Messenger was set aside and the rest was distributed among the Muslims.
-Banu Qaynuqa were expelled from Madinah.
-Many of Banu Qaynuqa went to Adhriat in the land of al-Sham.
-Some of Banu Qaynuqa later settled in Khaybar.
-Banu Qaynuqa were the first of the Jewish tribes that had broken the covenant to be removed from Madinah.
-In Dhu l-Hijjah of the second year after the Hijrah, Abu Sufyan set out from Makkah with about two hundred men.
-He took the route through Najd, away from the main caravan road, until he came near Madinah.
-He went by night to the dwellings of Banu Nadir on the outskirts of Madinah.
-He knocked at the door of Huyay ibn Akhtab, but Huyay did not open to him.
-He then went to Salam ibn Mishkam, a leader of Banu Nadir and their treasurer.
-Salam ibn Mishkam received and hosted Abu Sufyan.
-Later that night, Abu Sufyan sent a group of his men towards al-Urayd on the outskirts of Madinah.
-Al-Urayd had date-palm groves and fields belonging to the Muslims.
-They set fire to some of the palm trees at al-Urayd.
-They killed two men from the Ansar.
-They quickly withdrew towards Makkah.
-When news of this reached the Messenger of Allah, he went out in pursuit with a group of the Muhajirun and the Ansar.
-The Quraysh force escaped.
-As they fled, Abu Sufyan and his men threw away some of their provisions.
-Among what they cast aside was a quantity of sawiq.
-The Muslims gathered what had been left behind of the sawiq.
-The Muslims returned to Madinah without having caught the enemy.
-The expedition came to be known as the Sawiq Expedition.
-Banu Nadir was one of the Jewish tribes in the outskirts of Madinah.`,
+    statementOfFactsText: `Banu Qaynuqa in Madinah: They lived in quarters inside Madinah known by their name. They were goldsmiths, armorers, and makers of household tools, kept large quantities of weapons, numbered around seven hundred people, and had many fighting men.
+The market incident: Reports mention that a Muslim woman at their market had the edge of her garment secretly fastened by one of their goldsmiths, so that when she stood, part of her body was uncovered. A Muslim man who was present killed the goldsmith, and the Jews then killed that Muslim. His family called the believers, and fighting broke out. The lesson describes this as the point to which mockery and disturbance had escalated.
+The siege: In Shawwal of the second year after the Hijrah, the Messenger of Allah ﷺ went out with the Muslims, Hamzah ibn Abd al-Muttalib carrying the standard, and besieged the fortresses of Banu Qaynuqa. After about fifteen days they surrendered and accepted that he would decide their case.
+Lives spared: Abdullah ibn Ubayy ibn Salul, who had alliances with them from before Islam, interceded and asked that their lives be spared. The Prophet ﷺ accepted that their blood not be shed.
+Expulsion: Their weapons and property were taken under his authority. The prescribed share for Allah and His Messenger was set aside, and the rest was distributed among the Muslims. Banu Qaynuqa were expelled from Madinah. Many went to Adhriat in al-Sham, and some later settled in Khaybar. They were the first of the Jewish tribes who had broken the covenant to be removed from Madinah.
+Abu Sufyan’s raid: In Dhu l-Hijjah of the second year, Abu Sufyan left Makkah with about two hundred men, took the Najd route away from the main caravan road, and came by night to the dwellings of Banu Nadir on the outskirts of Madinah.
+Who received him: He knocked at the door of Huyay ibn Akhtab, who did not open. Salam ibn Mishkam, a leader of Banu Nadir and their treasurer, received him and hosted him.
+Al-Urayd: Later that night Abu Sufyan sent men to al-Urayd, where the Muslims had date-palms and fields. They burned some of the palms, killed two men of the Ansar, and withdrew quickly toward Makkah.
+The Sawiq Expedition: When the news reached the Prophet ﷺ, he pursued with Muhajirun and Ansar, but the raiders escaped. As they fled they threw away provisions, including a quantity of sawiq, which the Muslims gathered. The Muslims returned without catching them, and the expedition was named the Sawiq Expedition.`,
     briefingHtml: `<div class="h-4"></div>
 <h2 class="seerah-h2">Lesson Overview</h2>
 <div class="h-4"></div>
@@ -15146,36 +13825,12 @@ The mission had immediate and notable effects on the political and social climat
 - Restoration of Order: In the wake of the event, sources note outward adherence to agreements.
 - Strategic Refocus: The removal of this internal threat helped the Prophet ﷺ and the Muslims to refocus on external dangers, including military preparations by the Quraysh in Makkah.
 `,
-    statementOfFactsText: `The Dhi Amr Expedition took place in Muharram–Safar, 3 AH.
-Scouts informed the Messenger of Allah [pbuh] that Banu Thalabah and Banu Muharib were gathering fighters to raid the outskirts of Madinah.
-He set out at the head of about four hundred and fifty horsemen and foot soldiers.
-Uthman bin Affan was entrusted with looking after the affairs of the Muslims in Madinah during his absence.
-On the way, the Muslims captured a man from among those tribes.
-He accepted Islam and then served as a guide for the army.
-When news of the Muslims’ advance reached Banu Thalabah and Banu Muharib, they dispersed into the surrounding mountains.
-The Muslims encamped at a watering place known as Dhi Amr.
-They remained there for some time during the month of Safar, 3 AH.
-Ka'b bin al-Ashraf’s father was from the tribe of Tayy.
-Ka'b bin al-Ashraf’s mother was from Banu Nadir.
-Ka'b bin al-Ashraf was a poet.
-He lived in a fortified residence on the southeast side of Madinah, near the dwellings of Banu Nadir.
-News of the Muslims’ victory at Badr reached Ka'b bin al-Ashraf.
-He traveled to Makkah.
-Ka'b bin al-Ashraf returned to Madinah.
-Muhammad bin Maslamah al-Ansari asked permission to kill Ka'b bin al-Ashraf, and permission was granted.
-Muhammad bin Maslamah asked to be allowed to say something to Ka'b, and permission was granted.
-Muhammad bin Maslamah asked Ka'b to lend them some food.
-Ka'b agreed to lend a camel-load or two and demanded a pledge.
-Ka'b first asked that they mortgage their women to him, and they refused.
-He then asked for their sons as collateral, and they refused.
-They offered to mortgage their weapons, and Ka'b accepted this.
-An appointment was made for them to return at night with their arms.
-Muhammad bin Maslamah prepared a small group from among the Ansar for this mission.
-Reports mention that those who went with him included Abu Na'ila (Salkan bin Salamah), al-Harith bin Aws, Abu Abs bin Jabr, and Abbad bin Bishr.
-Abu Na'ila (Salkan bin Salamah) was a foster brother of Ka'b bin al-Ashraf.
-Ka'b invited them into his fort, then came down to them.
-They struck him with their weapons and killed him.
-The group returned to Madinah in the night and informed the Messenger of Allah [pbuh] that they had carried out the mission.`,
+    statementOfFactsText: `Dhi Amr: In Muharram–Safar, 3 AH, scouts told the Messenger of Allah ﷺ that Banu Thalabah and Banu Muharib were gathering fighters to raid the outskirts of Madinah. He set out with about four hundred and fifty horsemen and foot soldiers and left Uthman bin Affan in charge of the Muslims in Madinah. On the way the Muslims captured a man from those tribes; he accepted Islam and guided the army. When Banu Thalabah and Banu Muharib heard of the advance, they dispersed into the surrounding mountains. The Muslims encamped at the watering place of Dhi Amr and remained there for some time in Safar. The lesson presents this as preemptive deterrence that averted conflict without bloodshed.
+Ka'b bin al-Ashraf: Ka'b was a poet. His father was from Tayy and his mother from Banu Nadir, and he lived in a fortified residence on the southeast side of Madinah, near Banu Nadir. News of the Muslims’ victory at Badr reached him; he traveled to Makkah and then returned to Madinah. The lesson describes escalating incitement and treaty violations by him.
+Sanction to act: Muhammad bin Maslamah al-Ansari asked permission to kill Ka'b bin al-Ashraf, and permission was granted. He also asked to be allowed to say something to Ka'b, and that permission was granted. Reports mention that those who went with him included Abu Na'ila (Salkan bin Salamah), a foster brother of Ka'b, al-Harith bin Aws, Abu Abs bin Jabr, and Abbad bin Bishr.
+The pledge: Muhammad bin Maslamah asked Ka'b to lend them some food. Ka'b agreed to a camel-load or two and demanded a pledge. He first asked them to mortgage their women, then their sons; they refused both. They offered to mortgage their weapons, Ka'b accepted, and they arranged to return at night with their arms.
+Ka'b’s killing: Ka'b invited the group into his fort, then came down to them. They struck him with their weapons and killed him, returned to Madinah that night, and told the Messenger of Allah ﷺ that they had carried out the mission. The lesson reads the outcome as a sanctioned, discreet night operation by selected Ansar, and as a sign that covenant breaches and open plotting would face serious consequences.
+Defense and stability: Taken together, the lesson presents Dhi Amr and the action against Ka'b as coordinated attention to external defense and internal stability.`,
     briefingHtml: `<div class="h-4"></div>
 <h2 class="seerah-h2">Executive Summary</h2>
 <div class="h-4"></div>
@@ -15414,44 +14069,12 @@ The interception of the Najd caravan had immediate and far-reaching consequences
 - **One-fifth (khums)**: The prescribed one-fifth portion set aside from war spoils before distribution.
 - **Hijrah**: The migration of the Prophet Muhammad ﷺ and his companions from Makkah to Madinah, marking the start of the Islamic calendar.
 `,
-    statementOfFactsText: `The patrol took place in Rabi al-Thani of the third year after the Hijrah.
-The Messenger of Allah [pbuh] led the patrol.
-The patrol moved toward Buhran.
-The patrol consisted of about three hundred Muslims.
-Buhran is in the region of al-Furu.
-Al-Furu is between Madinah and Makkah.
-The expedition remained in that region into the beginning of Jumada al-Ula, 3 AH.
-No fighting took place during this expedition.
-No clash occurred with an enemy force during this expedition.
-In winter Quraysh caravans traveled south to Yemen.
-In summer Quraysh caravans went north to Syria and Palestine.
-The Quraysh decided to send a caravan along a more easterly route.
-The caravan’s route crossed Najd.
-The caravan’s route headed toward Iraq.
-Furat bin Hayyan was appointed as the guide for this caravan.
-Safwan bin Umayyah took charge of the caravan.
-News of this plan reached the Muslims in Madinah.
-The Messenger of Allah [pbuh] learned of the caravan’s route and destination.
-The Messenger of Allah [pbuh] placed one hundred mounted fighters under the command of Zayd bin Harithah al-Kalbi.
-The detachment was dispatched along the route through Najd.
-The detachment reached a place called al-Qardah.
-At al-Qardah they came upon the Quraysh caravan.
-The Muslims attacked the caravan.
-Safwan bin Umayyah and those with him fled without engaging in battle.
-The Muslims seized the caravan’s camels.
-The Muslims seized the caravan’s loads.
-The Muslims seized the guide Furat bin Hayyan.
-The Muslims seized two other men.
-The captured goods were valued at around one hundred thousand dirhams in the seerah reports.
-The captured goods consisted of silver and merchandise.
-Zayd bin Harithah returned with his companions and the caravan to Madinah.
-The Messenger of Allah [pbuh] set aside the prescribed one-fifth for Allah and His Messenger.
-The remaining four-fifths were distributed among the fighters.
-Furat bin Hayyan was brought as a prisoner to Madinah.
-Furat bin Hayyan later accepted Islam.
-The Prophet [pbuh] freed Furat bin Hayyan.
-He remained among the Muslims.
-This raid took place in Jumada al-Thani, 3 AH.`,
+    statementOfFactsText: `Buhran: In Rabi al-Thani, 3 AH, the Messenger of Allah ﷺ led about three hundred Muslims toward Buhran, in al-Furu, between Madinah and Makkah. The expedition remained there into the beginning of Jumada al-Ula. No fighting took place, and there was no clash with an enemy force. The lesson calls this a non-combat show of vigilance.
+The eastern caravan: Quraysh caravans went south to Yemen in winter and north to Syria and Palestine in summer. Quraysh decided to send a caravan by a more easterly route across Najd toward Iraq. Furat bin Hayyan was appointed guide, and Safwan bin Umayyah took charge of the caravan. News of the plan, including the route and destination, reached the Muslims in Madinah.
+Al-Qardah: The Messenger of Allah ﷺ placed one hundred mounted fighters under Zayd bin Harithah al-Kalbi and sent them along the Najd route. At al-Qardah they came upon the caravan and attacked it. Safwan bin Umayyah and those with him fled without fighting. The Muslims seized the camels, the loads, the guide Furat bin Hayyan, and two other men. Seerah reports value the captured silver and merchandise at around one hundred thousand dirhams. Zayd returned with his companions and the caravan to Madinah. This raid took place in Jumada al-Thani, 3 AH.
+Spoils: The Messenger of Allah ﷺ set aside the prescribed one-fifth for Allah and His Messenger. The remaining four-fifths were distributed among the fighters.
+Furat bin Hayyan: Furat was brought to Madinah as a prisoner. He later accepted Islam, the Prophet ﷺ freed him, and he remained among the Muslims.
+Pressure on Quraysh: The lesson says that in 3 AH Muslim strategy applied targeted pressure on Quraysh’s trade routes alongside military readiness, and that these developments contributed to Quraysh moving toward open battle and helped set the stage for Uhud.`,
     briefingHtml: `<div class="h-4"></div>
 <h2 class="seerah-h2">Lesson Purpose</h2>
 <p class="seerah-p">Outline key Muslim-led expeditions in 3 AH that targeted Quraysh trade routes, showing how economic pressure and military actions helped set the stage for the Battle of Uhud.</p>
@@ -15697,48 +14320,14 @@ After weighing the arguments and the circumstances, the Prophet Muhammad ﷺ acc
 - The Prophet’s ﷺ dream indicated expected losses, harm to someone from his household, and Madinah as protective “armor,” informing an initial defensive preference.
 - A strong push from many companions—especially those absent at Badr—contributed to the final decision to meet the Quraysh outside the city at Uhud.
 `,
-    statementOfFactsText: `Among those most insistent on preparing for war were Ikrimah bin Abi Jahl, Safwan bin Umayyah, Abu Sufyan bin Harb, and Abdullah bin Abi Rabiah.
-They sent emissaries to allied tribes and sought the help of groups from Kinana, the people of the Tihamah region, and the Ahabish.
-Quraysh’s trade caravans went in the summer to Syria and in the winter to Yemen.
-They decided that the profits of the caravan led by Abu Sufyan which had escaped at Badr would be devoted to equipping a new army.
-They enlisted poets to incite the tribes against the Muslims.
-Abu Azza al Jumahi had previously been captured at Badr and was released without ransom on condition that he would not stand against the Messenger of Allah [pbuh] again.
-Various reports mention that Safwan bin Umayyah urged Abu Azza al Jumahi back into the ranks of Quraysh.
-Abu Sufyan had seen his provisions thrown away in the expedition of As Sawiq.
-There was a successful raid led by Zaid bin Harithah.
-They decided to take some of their women along.
-Reports mention that their army numbered about three thousand fighters.
-Reports mention that around seven hundred wore coats of mail.
-Reports mention that there were two hundred cavalry.
-Reports mention that there were some three thousand camels.
-Reports mention that they were accompanied by about fifteen women.
-The overall command was given to Abu Sufyan bin Harb.
-Khalid bin al Walid led the cavalry.
-Ikrimah bin Abi Jahl assisted Khalid bin al Walid in leading the cavalry.
-The banner was entrusted to the clan of Banu Abd ad Dar.
-Al Abbas bin Abdul Muttalib was still in Makkah.
-When the army set out, Al Abbas bin Abdul Muttalib sent a detailed written report to the Messenger of Allah [pbuh].
-A messenger brought this letter to him while he was at the Mosque of Quba.
-Ubayy bin Kab read the letter to him.
-The Messenger of Allah [pbuh] instructed Ubayy bin Kab to keep its contents confidential.
-The Messenger of Allah [pbuh] returned to Madinah and gathered the Muhajirun and Ansar.
-A group of the Ansar volunteered to guard the Messenger of Allah [pbuh] and kept watch at his door through the night.
-Among those mentioned in this role were Sad bin Muadh, Usaid bin Hudair, and Sad bin Ubadah.
-Armed patrols moved around the entrances and roads leading into Madinah.
-Small reconnaissance detachments were sent out to track the movements of the Makkan army.
-The army of Quraysh advanced along its usual western route toward Madinah.
-They reached the area of al Abwa.
-Some reports mention that Hind bint Utbah, the wife of Abu Sufyan, suggested desecrating the grave of the Prophet’s mother at al Abwa, but the leaders refused.
-They proceeded along Wadi al Aqeeq.
-They turned toward Uhud.
-They encamped at Ainain at the foot of Mount Uhud on Friday, the 6th of Shawwal, in the third year after the Hijrah.
-The Messenger of Allah [pbuh] convened a council of the Muhajirun and Ansar.
-Abdullah bin Ubayy bin Salul was the leader of the Khazraj.
-Abdullah bin Ubayy bin Salul agreed with the view of remaining inside the city.
-A number of companions urged that the Muslims should go out and meet the enemy outside Madinah.
-Hamzah bin Abdul Muttalib was among the most insistent on going out to meet the enemy.
-The Messenger of Allah [pbuh] agreed to the view of going out to meet the army of Quraysh.
-It was decided that the Muslims would march out of Madinah and take up a defensive position near Mount Uhud.`,
+    statementOfFactsText: `Quraysh prepare for war: Among those most insistent on war were Ikrimah bin Abi Jahl, Safwan bin Umayyah, Abu Sufyan bin Harb, and Abdullah bin Abi Rabiah. They sent emissaries to allied tribes and sought help from groups of Kinana, the people of the Tihamah, and the Ahabish. They enlisted poets to incite the tribes against the Muslims, and they decided to take some of their women along. The lesson says funding drew on caravan profits and that the campaign was meant to recover prestige and protect trade after Badr.
+Paying for the army: They decided that the profits of the caravan led by Abu Sufyan which had escaped at Badr would equip the new army. The lesson also notes Abu Sufyan’s provisions thrown away in the expedition of As Sawiq, and a successful raid led by Zaid bin Harithah.
+Abu Azza al Jumahi: He had been captured at Badr and released without ransom on condition that he would not stand against the Messenger of Allah ﷺ again. Various reports mention that Safwan bin Umayyah urged him back into the ranks of Quraysh.
+The Makkan force: Reports mention an army of about three thousand fighters, around seven hundred in coats of mail, two hundred cavalry, some three thousand camels, and about fifteen women. Overall command was given to Abu Sufyan bin Harb. Khalid bin al Walid led the cavalry, assisted by Ikrimah bin Abi Jahl. The banner was entrusted to Banu Abd ad Dar.
+Abbas’s letter: Al Abbas bin Abdul Muttalib was still in Makkah. When the army set out he sent a detailed written report to the Messenger of Allah ﷺ. A messenger brought the letter while he was at the Mosque of Quba, and Ubayy bin Kab read it to him. The Messenger of Allah ﷺ told Ubayy bin Kab to keep its contents confidential.
+Alert in Madinah: The Messenger of Allah ﷺ returned to Madinah and gathered the Muhajirun and Ansar. A group of the Ansar, among them Sad bin Muadh, Usaid bin Hudair, and Sad bin Ubadah, volunteered to guard him and kept watch at his door through the night. Armed patrols covered the entrances and roads into Madinah, and small reconnaissance detachments tracked the Makkan army.
+The Makkan march: Quraysh advanced along their usual western route, reached al Abwa, proceeded along Wadi al Aqeeq, turned toward Uhud, and encamped at Ainain at the foot of Mount Uhud on Friday, the 6th of Shawwal, 3 AH. Some reports mention that Hind bint Utbah, Abu Sufyan’s wife, suggested desecrating the grave of the Prophet’s mother at al Abwa, but the leaders refused.
+The council: The Messenger of Allah ﷺ convened the Muhajirun and Ansar. Abdullah bin Ubayy bin Salul, leader of the Khazraj, agreed with remaining inside the city. A number of companions urged going out to meet the enemy; Hamzah bin Abdul Muttalib was among the most insistent. The Messenger of Allah ﷺ agreed to go out, and it was decided that the Muslims would leave Madinah and take a defensive position near Mount Uhud. The lesson says his dream indicated expected losses, harm to someone from his household, and Madinah as protective armor, informing an initial defensive preference, and that a strong push from many companions—especially those absent at Badr—contributed to the final decision.`,
     briefingHtml: `<div class="h-4"></div>
 <h2 class="seerah-h2">Overview</h2>
 <div class="h-4"></div>
@@ -16067,56 +14656,16 @@ Security arrangements for the night:
 - Recall the scale and timing of Abdullah bin Ubayy’s withdrawal and its immediate impact.
 - Understand the tactical advantages of the final encampment at Uhud and the assigned night security.
 `,
-    statementOfFactsText: `On Friday morning, the Messenger of Allah [pbuh] ascended the pulpit for the congregational prayer.
-After leading the prayer, he returned to his house accompanied by Abu Bakr and Umar.
-He wore two coats of armor, one over the other, and girded his sword.
-The Prophet [pbuh] organized the army into three main battalions.
-The battalion of the Muhajirun was under the command of Musab bin Umair al-Abdari.
-The Ansar of Aws were led by Usaid bin Hudair.
-The Ansar of Khazraj were led by al-Hubab bin al-Mundhir.
-The total number of fighters was about one thousand men.
-Around one hundred of them were in armor.
-About fifty were horsemen.
-He appointed Ibn Umm Maktum to lead the prayers in Madinah during his absence.
-The army moved out of Madinah toward the north.
-The two Saads were at the front of the column in their armor.
-On the al-Wada mountain path he noticed a well-armed group detached from the main body.
-They were Jews, allies of al-Khazraj, who wished to join the fight against the idolaters.
-He asked whether they had embraced Islam and was told they had not.
-He declined their participation.
-When the Prophet [pbuh] reached a place called ash-Shaikhan, he halted and reviewed his forces.
-He examined those in the ranks and sent back those he judged too young or unfit to bear the hardship of battle.
-Among those first turned back were Abdullah bin Umar bin al-Khattab, Usamah bin Zayd, Usaid bin Zahir, Zayd bin Thabit, Zayd bin Arqam, Arabah bin Aws, Amr bin Hazm, Abu Said al-Khudri, Zayd bin Harithah al-Ansari, Sad bin Habba, and al-Bara bin Azib.
-Some of these, such as al-Bara, were later permitted to participate in the fighting.
-He permitted Rafi bin Khadij and Samura bin Jundub to join the army.
-Rafi was known for his skill in archery and was granted permission to remain.
-The Prophet [pbuh] ordered Rafi and Samura to wrestle in front of him.
-Samura threw Rafi and was allowed to remain with the fighters.
-As evening approached, the army halted between Madinah and Uhud.
-They prayed Maghrib and Isha and spent the night there.
-About fifty men were chosen to guard and patrol around the camp through the night.
-Muhammad bin Maslamah al-Ansari was placed in charge of the guards.
-Dhakwan bin Abd Qais was tasked with guarding the Prophet [pbuh] in particular.
-Before dawn, the Messenger of Allah [pbuh] moved the army onward.
-When he reached a place called ash-Shawt, he led them in the dawn prayer.
-By then they were close enough to the Makkan army that each side could see the other.
-Abdullah bin Ubayy turned back with a large group of his followers.
-About one-third of the army, around three hundred men, withdrew from the ranks.
-Two clans, Banu Harithah from Aws and Banu Salamah from Khazraj, were shaken and nearly followed him.
-Abdullah bin Haram, the father of Jabir bin Abdullah, tried to stop the withdrawing group.
-After the withdrawal, the number of fighters with him was about seven hundred men.
-The camp of the idolaters blocked the main approaches to Mount Uhud.
-The Prophet [pbuh] asked who could lead them along a shorter route that did not pass directly by the enemy.
-Abu Khaithamah said that he would guide them.
-He led the Muslim army along a short path that passed through the lava fields of Harrah Bani Harithah and their farms.
-The route left the Makkan army to the west.
-They passed by the field of Marba bin Qaizi, a blind man.
-Marba bin Qaizi threw dirt at their faces.
-Some of the Muslims moved to strike him, but the Prophet [pbuh] forbade them.
-The Messenger of Allah [pbuh] continued along this route until he descended at the lower slopes of Mount Uhud, in the valley.
-He encamped with his army there.
-He placed their backs toward the mountain and their faces toward Madinah.
-The army of the idolaters stood as a barrier between the Muslims and the city.`,
+    statementOfFactsText: `Leaving Madinah: On Friday morning the Messenger of Allah ﷺ led the congregational prayer, then returned home with Abu Bakr and Umar. He wore two coats of armor, one over the other, and girded his sword. He appointed Ibn Umm Maktum to lead the prayers in Madinah. The army, about one thousand men, of whom around one hundred were in armor and about fifty were horsemen, moved north. The two Saads were at the front of the column in their armor.
+Three battalions: The Muhajirun were under Musab bin Umair al-Abdari, the Ansar of Aws under Usaid bin Hudair, and the Ansar of Khazraj under al-Hubab bin al-Mundhir.
+Non-Muslim allies declined: On the al-Wada mountain path he noticed a well-armed group detached from the main body. They were Jews, allies of al-Khazraj, who wished to join the fight against the idolaters. He asked whether they had embraced Islam, was told they had not, and declined their participation.
+Review at ash-Shaikhan: At ash-Shaikhan he halted, reviewed the ranks, and sent back those he judged too young or unfit. Among those first turned back were Abdullah bin Umar bin al-Khattab, Usamah bin Zayd, Usaid bin Zahir, Zayd bin Thabit, Zayd bin Arqam, Arabah bin Aws, Amr bin Hazm, Abu Said al-Khudri, Zayd bin Harithah al-Ansari, Sad bin Habba, and al-Bara bin Azib. Some of these, such as al-Bara, were later permitted to fight.
+Rafi and Samura: He permitted Rafi bin Khadij, known for his archery, and Samura bin Jundub to join. He ordered them to wrestle in front of him. Samura threw Rafi and was allowed to remain.
+The night halt: As evening approached, the army halted between Madinah and Uhud, prayed Maghrib and Isha, and spent the night there. About fifty men guarded and patrolled the camp under Muhammad bin Maslamah al-Ansari. Dhakwan bin Abd Qais was tasked with guarding the Prophet ﷺ in particular.
+Dawn contact: Before dawn the army moved on. At ash-Shawt he led the dawn prayer. By then each side could see the other.
+Abdullah bin Ubayy’s withdrawal: Abdullah bin Ubayy turned back with about one-third of the army, around three hundred men. Banu Harithah from Aws and Banu Salamah from Khazraj were shaken and nearly followed him. Abdullah bin Haram, the father of Jabir bin Abdullah, tried to stop the withdrawing group. About seven hundred fighters remained. The lesson cites Quran 3:122 and 3:167 in connection with these events.
+The approach to Uhud: The idolaters’ camp blocked the main approaches to Mount Uhud. The Prophet ﷺ asked who could lead them by a shorter route that did not pass directly by the enemy, and Abu Khaithamah guided them through the lava fields of Harrah Bani Harithah and their farms, leaving the Makkan army to the west. They passed the field of the blind man Marba bin Qaizi, who threw dirt at their faces. Some Muslims moved to strike him, but the Prophet ﷺ forbade them.
+The position: He continued until the army descended into the valley at the lower slopes of Mount Uhud and encamped with their backs toward the mountain and their faces toward Madinah. The idolaters’ army stood between the Muslims and the city.`,
     briefingHtml: `<div class="h-4"></div>
 <h2 class="seerah-h2">Summary</h2>
 <div class="h-4"></div>
@@ -16418,61 +14967,12 @@ Led by Hind bint Utbah, a group of Qurayshite women actively motivated the Makka
 - Messaging: Addressed Banu Abd ad-Dar’s standard-bearers, urging steadfastness—promising honor and affection for bravery and threatening shame and withdrawal of affection for cowardice or flight.
 - Significance: This participation amounted to a broad mobilisation of their men and women against the Muslims.
 `,
-    statementOfFactsText: `The Messenger of Allah [pbuh] mobilized his army and arranged them in ranks in preparation for battle.
-He selected fifty skilled archers.
-He formed them into a distinct unit.
-He placed them under the command of Abdullah bin Jubair bin an-Numan al-Ansari al-Awsi.
-He stationed them on a small hill on the southern side of the battlefield.
-The hill overlooked the plain and the rear of the Muslim camp.
-That hill later became known as the Mountain of the Archers.
-He clarified that they were to drive the enemy horses away from the Muslims with their arrows.
-He ordered them to remain firmly at their post and to ensure that the Muslims were not attacked from their side, whether the Muslims were victorious or suffered losses.
-He instructed them not to leave their position under any circumstance except by his order.
-He then distributed the remaining forces across the field.
-On the right wing he placed al-Mundhir bin Amr.
-On the left wing he appointed az-Zubair bin al-Awwam.
-Al-Miqdad bin al-Aswad was the assistant on the left wing.
-He charged them with standing firm against the cavalry led by Khalid bin al-Walid.
-At the front, he positioned a picked group of fighters.
-The army of the Prophet [pbuh] was fully deployed on Saturday, 7 Shawwal, 3 A.H.
-The Messenger of Allah [pbuh] forbade the Muslims from initiating the fighting until he gave the order.
-He put on two coats of armour, one over the other.
-He took hold of a sharp sword.
-Ali bin Abi Talib stood up to take it.
-Az-Zubair bin al-Awwam stood up to take it.
-Umar bin al-Khattab stood up to take it.
-The sword was handed to Abu Dujanah.
-Abu Dujanah’s name was Simak bin Kharasha.
-After receiving the sword, Abu Dujanah tied on a red headband.
-Abu Dujanah walked between the ranks.
-The idolaters arrayed their army in ranks.
-Overall command was held by Abu Sufyan Sakhr bin Harb.
-Abu Sufyan stood in the centre.
-The right wing was under the command of Khalid bin al-Walid.
-The left wing was under the command of Ikrimah bin Abi Jahl.
-Safwan bin Umayyah was in charge of the infantry.
-The archers were placed under Abdullah bin Abi Rabiah.
-The standard was carried by men from Banu Abd ad-Dar.
-Bearing the standard was the hereditary responsibility of Banu Abd ad-Dar.
-No one among Quraysh contested Banu Abd ad-Dar’s right to bear the standard in peace or war.
-At Badr, the Quraysh standard-bearer an-Nadr bin al-Harith had been captured.
-Abu Sufyan sent a message specifically to the Helpers of Madinah.
-Abu Amir had previously been a monk.
-Abu Amir had been a leader of the Aws.
-Abu Amir opposed the Messenger [pbuh].
-Abu Amir left Madinah.
-Abu Amir joined Quraysh.
-At Uhud, Abu Amir came forward ahead of the Makkan ranks.
-Abu Amir called out to the Aws by name.
-Abu Amir threw stones at them.
-Abu Amir fought against them alongside the idolaters.
-A group of Qurayshite women stood with the army.
-They were led by Hind bint Utbah.
-Hind bint Utbah was the wife of Abu Sufyan.
-They moved among the ranks.
-They struck their tambourines.
-They recited verses.
-They called out especially to the standard-bearers from Banu Abd ad-Dar.`,
+    statementOfFactsText: `The archers: On Saturday, 7 Shawwal, 3 AH, the Messenger of Allah ﷺ arranged the army in ranks. He selected fifty skilled archers under Abdullah bin Jubair bin an-Numan al-Ansari al-Awsi and stationed them on a small hill on the southern side of the battlefield, overlooking the plain and the rear of the Muslim camp. That hill later became known as the Mountain of the Archers. They were to drive enemy horses away with their arrows and to remain at their post, so the Muslims would not be attacked from that side, whether the Muslims were winning or losing. They were not to leave except by his order.
+The rest of the line: He placed al-Mundhir bin Amr on the right wing and az-Zubair bin al-Awwam on the left, with al-Miqdad bin al-Aswad as assistant on the left. They were charged with standing firm against the cavalry led by Khalid bin al-Walid. A picked group stood at the front. He forbade the Muslims to start the fighting until he gave the order.
+Abu Dujanah and the sword: The Messenger of Allah ﷺ put on two coats of armour, one over the other, and took a sharp sword. Ali bin Abi Talib, az-Zubair bin al-Awwam, and Umar bin al-Khattab each stood to take it. The sword was handed to Abu Dujanah, whose name was Simak bin Kharasha. He tied on a red headband and walked between the ranks.
+Quraysh’s order of battle: Abu Sufyan Sakhr bin Harb held overall command and stood in the centre. Khalid bin al-Walid commanded the right wing, Ikrimah bin Abi Jahl the left, Safwan bin Umayyah the infantry, and Abdullah bin Abi Rabiah the archers. The standard was carried by Banu Abd ad-Dar. Bearing it was their hereditary responsibility, and no one among Quraysh contested that right in peace or war. At Badr their standard-bearer an-Nadr bin al-Harith had been captured. The lesson says Quraysh relied on this conventional command structure and on the symbolism of the standard to sustain cohesion.
+Abu Amir: Abu Sufyan sent a message specifically to the Helpers of Madinah. Abu Amir, previously a monk and a leader of the Aws, had opposed the Messenger ﷺ, left Madinah, and joined Quraysh. At Uhud he came forward ahead of the Makkan ranks, called out to the Aws by name, threw stones at them, and fought them alongside the idolaters. The lesson says these psychological appeals did not succeed against the Muslims’ faith-based unity.
+Quraysh’s women: A group of Qurayshite women, led by Hind bint Utbah, the wife of Abu Sufyan, stood with the army. They moved among the ranks, struck tambourines, recited verses, and called out especially to the standard-bearers of Banu Abd ad-Dar. The lesson says they played an active motivational role, reinforcing honor and revenge.`,
     briefingHtml: `<div class="h-4"></div>
 <h2 class="seerah-h2">Overview</h2>
 <div class="h-4"></div>
@@ -16706,78 +15206,12 @@ Despite the grievous loss of Hamzah, the Muslims maintained control of that part
 - Despite Hamzah’s loss, leading Companions pressed forward and held local initiative at that moment.
 - Hanzalah al-Ghasil’s story exemplifies immediate sacrifice and the report of his being washed by angels.
 `,
-    statementOfFactsText: `The first to advance from the idolaters was the standard-bearer Talha bin Abi Talha al-Abdari.
-The Muslims used to call him “the Ram of the Battalion.”
-He came forward on a camel.
-He called the Muslims to single combat.
-Reports mention that az-Zubair bin al-Awwam stepped forward, leapt onto the camel, pulled him to the ground, and killed him with his sword.
-After Talha’s death, the men of Banu Abd ad-Dar successively took up the banner.
-His brother Uthman took it.
-Hamzah bin Abd al-Muttalib struck him with a blow that killed him.
-Then Abu Sa'd bin Abi Talha raised the standard.
-Sa'd bin Abi Waqqas shot him in the throat with a deadly arrow.
-Reports also mention that Abu Sa'd went out to challenge the Muslims.
-Reports also mention that Ali bin Abi Talib went out to meet him.
-Reports also mention that they exchanged two blows.
-Reports also mention that Ali killed him.
-Musafi' bin Talha then lifted the banner.
-Asim bin Thabit bin Abi al-Aqlah shot him with an arrow and he fell.
-After that, Kilab bin Talha picked it up.
-Az-Zubair killed him.
-Al-Jallas bin Talha carried it.
-Talhah bin Ubaydillah struck him down.
-Another report attributes his death to Asim bin Thabit.
-Artat bin Sharhabil then took the standard.
-Some said Ali killed him.
-Others said Hamzah killed him.
-Shurayh bin Qariz carried it next.
-He was killed by Quzman.
-Then Abu Zayd Amr bin Abd Manaf al-Abdari took the banner.
-He was also killed by Quzman.
-After him, a son of Sharhabil bin Hashim al-Abdari hoisted the standard.
-He was likewise killed by Quzman.
-In all, ten standard-bearers from Banu Abd ad-Dar were killed.
-Their freed slave Sawab took the banner.
-When his hand was cut off he knelt.
-He pressed the banner to his chest and neck so that it would not fall.
-He continued fighting until he was killed.
-After his death the standard fell and lay on the ground.
-No one remained to carry it.
-Abu Dujanah was known by the red headband he wore in battle.
-Az-Zubair said he followed Abu Dujanah.
-Az-Zubair said he saw him tie on his red headband.
-A man from the idolaters faced Abu Dujanah and they exchanged two blows.
-The man’s strike lodged in Abu Dujanah’s leather shield.
-Abu Dujanah struck him with the Prophet’s sword and killed him.
-He then advanced toward a person who was urging the idolaters on and raised the sword over that person.
-A cry was heard, and it turned out to be a woman.
-The woman was Hind bint Utbah.
-Az-Zubair said he saw Abu Dujanah lift the sword over the parting of Hind’s hair, then hold it back.
-Wahshi bin Harb said he was a slave of Jubayr bin Mut'im.
-Jubayr bin Mut'im’s uncle Tu'aymah bin Adi had been killed at Badr.
-Jubayr said to Wahshi that if he killed Hamzah, in return for his uncle, he would be free.
-When Quraysh marched to Uhud, Wahshi went out with the people.
-Wahshi said he was skilled at throwing the spear.
-When the two sides met, Wahshi looked for Hamzah.
-He saw him among the fighters.
-Wahshi hid behind a tree or a rock.
-Then Siba' bin Abd al-Uzza came toward him.
-Hamzah struck him with a blow.
-Wahshi threw his spear at Hamzah.
-It hit him in the lower abdomen and came out from between his legs.
-He moved toward Wahshi but was overcome by his wound and fell.
-Wahshi left him with the spear in him until he died.
-Then Wahshi took his spear.
-Wahshi went back to the camp.
-Wahshi said he did not kill anyone else.
-Wahshi said he only killed him so that he would be set free.
-When he returned to Mecca, Wahshi had been set free.
-Hanzalah al-Ghasil is Hanzalah bin Abi Amir.
-He was newly married.
-He left his wife and went straight out to the battle.
-He reached Abu Sufyan Sakhr bin Harb.
-Abu Sufyan Sakhr bin Harb was the leader of Quraysh.
-Shaddad bin al-Aswad struck Hanzalah and killed him.`,
+    statementOfFactsText: `The Ram of the Battalion: The first idolater to advance was the standard-bearer Talha bin Abi Talha al-Abdari, whom the Muslims called the Ram of the Battalion. He came forward on a camel and called the Muslims to single combat. Reports mention that az-Zubair bin al-Awwam stepped forward, leapt onto the camel, pulled him to the ground, and killed him with his sword.
+The banner of Banu Abd ad-Dar: After Talha’s death, men of Banu Abd ad-Dar took up the banner one after another. His brother Uthman was killed by a blow from Hamzah bin Abd al-Muttalib. Abu Sa'd bin Abi Talha was shot in the throat by Sa'd bin Abi Waqqas; other reports say Abu Sa'd challenged the Muslims, exchanged two blows with Ali bin Abi Talib, and was killed by Ali. Musafi' bin Talha was shot by Asim bin Thabit bin Abi al-Aqlah and fell. Kilab bin Talha was killed by az-Zubair. Al-Jallas bin Talha was struck down by Talhah bin Ubaydillah, though another report attributes his death to Asim bin Thabit. Artat bin Sharhabil was killed, some said by Ali and others by Hamzah. Quzman killed Shurayh bin Qariz, then Abu Zayd Amr bin Abd Manaf al-Abdari, then a son of Sharhabil bin Hashim al-Abdari. In all, ten standard-bearers from Banu Abd ad-Dar were killed.
+Sawab: Their freed slave Sawab took the banner. When his hand was cut off he knelt and pressed the banner to his chest and neck so that it would not fall. He fought until he was killed. The standard then fell and lay on the ground, and no one remained to carry it. The lesson presents this collapse of the banner as the start of the early Muslim advantage.
+Abu Dujanah: Abu Dujanah was known by the red headband he wore in battle. Az-Zubair said he followed him and saw him tie it on. A man from the idolaters faced Abu Dujanah; they exchanged two blows, the man’s strike lodged in Abu Dujanah’s leather shield, and Abu Dujanah killed him with the Prophet’s sword. He then advanced on a person urging the idolaters on and raised the sword, but a cry showed that the person was a woman, Hind bint Utbah. Az-Zubair said he saw Abu Dujanah lift the sword over the parting of Hind’s hair and then hold it back. The lesson presents this as courage and restraint.
+Wahshi and Hamzah: Wahshi bin Harb said he was a slave of Jubayr bin Mut'im. Jubayr’s uncle Tu'aymah bin Adi had been killed at Badr, and Jubayr told Wahshi that if he killed Hamzah in return for that uncle, he would be free. Wahshi went out with Quraysh to Uhud. He said he was skilled with the spear. He looked for Hamzah, saw him among the fighters, and hid behind a tree or a rock. Siba' bin Abd al-Uzza came toward Hamzah, and Hamzah struck him. Wahshi threw his spear; it hit Hamzah in the lower abdomen and came out from between his legs. Hamzah moved toward Wahshi but fell from the wound. Wahshi left him until he died, then took the spear and went back to the camp. Wahshi said he killed no one else and killed Hamzah only so that he would be set free. When he returned to Mecca he had been freed. The lesson says Hamzah’s martyrdom came from this targeted ambush rather than open combat, and that leading Companions still pressed forward and held the local initiative at that moment.
+Hanzalah al-Ghasil: Hanzalah al-Ghasil is Hanzalah bin Abi Amir. He was newly married, left his wife, and went straight out to the battle. He reached Abu Sufyan Sakhr bin Harb, the leader of Quraysh, and Shaddad bin al-Aswad struck and killed him. The lesson presents his story as immediate sacrifice and reports that he was washed by angels.`,
     briefingHtml: `<div class="h-4"></div>
 <div class="seerah-callout"><span class="seerah-callout-label">Historical note</span><span class="seerah-callout-body">This briefing summarizes a portion of a well-known battle as reported in Seerah sources. Specific details, sequences, and attributions can vary across narrations. The account below follows the provided source text and focuses on the early phase of the fighting.</span></div>
 <div class="h-4"></div>
@@ -16978,59 +15412,17 @@ A third group focused on protecting the Messenger of Allah ﷺ, forming a circle
 - **Ansar (Helpers)**: The Medinan supporters who aided the Prophet ﷺ and welcomed the Muslims who migrated from Makkah.
 - **Emigrants (Muhajirun)**: The Muslims who migrated from Makkah to Madinah with the Prophet ﷺ.
 `,
-    statementOfFactsText: `The Messenger of Allah [pbuh] stationed a squad of archers on a hill later known as the Mountain of the Archers.
-The Makkan cavalry was commanded by Khalid bin al-Walid.
-Abu Amir al-Fasiq accompanied the Makkan cavalry.
-The Makkan cavalry repeatedly attacked the left wing of the Muslim army.
-The archers repelled each assault by the Makkan cavalry.
-The idolaters’ standard lay on the ground.
-The Muslims pursued the idolaters and cleared them from their camp.
-The Messenger of Allah [pbuh] gave explicit orders to the archers to remain at their position no matter what happened on the field.
-Abdullah bin Jubair warned the archers to remain at their position.
-Most of the archers abandoned their posts when they saw their brothers gathering spoils.
-Only a small group remained with their commander Abdullah bin Jubair.
-The gap behind the Muslim lines was left under-defended.
-Khalid bin al-Walid led his cavalry around the mountain to the rear of the Muslim army.
-Khalid bin al-Walid moved in order to encircle the Muslim army.
-Khalid bin al-Walid attacked the few archers who remained with Ibn Jubair and overwhelmed them.
-Khalid bin al-Walid then descended on the Muslims’ rear.
-The polytheists launched a counterattack from the front.
-Amrah bint Alqamah al-Harithiyyah lifted the fallen standard.
-The idolaters gathered around the banner.
-The Muslims were caught between two attacking forces.
-The Messenger of Allah [pbuh] was with a small detachment of Companions at the rear.
-The Messenger of Allah [pbuh] was observing the battle and encouraging the fighters.
-Khalid bin al-Walid and those with him appeared near the Messenger of Allah [pbuh].
-The Messenger of Allah [pbuh] called out: “Come to me; I am the Messenger of Allah.”
-The idolaters heard him before many of the Muslims and hastened toward him.
-Some Muslims fled the field.
-Some Muslims fled as far as Madinah.
-Some Muslims fled up the slopes of the mountain.
-Others returned to the fighting but became mixed among the idolaters.
-In the chaos some Muslims could no longer distinguish friend from foe.
-Some Muslims fell to friendly blows.
-Hudhayfah bin al-Yaman saw some Muslims advancing to strike his father, al-Yaman.
-Hudhayfah bin al-Yaman cried out that the man was his father.
-The attackers did not recognize al-Yaman and killed him.
-Hudhayfah bin al-Yaman refused to accept any blood-money for his father.
-Hudhayfah bin al-Yaman asked that the blood-money be given in charity.
-A cry spread through the ranks: “Muhammad has been killed.”
-Some threw down their weapons.
-Others spoke of going to Abdullah bin Ubayy to seek protection from Abu Sufyan if the Messenger of Allah [pbuh] had been killed.
-Anas bin an-Nadr kept fighting until he was killed.
-His body bore many wounds from swords, spears, and arrows.
-He was recognized only by the tip of his finger.
-Thabit bin ad-Dahdah led a group of Helpers in a charge against a squadron from Khalid’s cavalry.
-The Helpers who charged with Thabit bin ad-Dahdah were all slain.
-The Muslims broke parts of the encirclement after it became clear that the Prophet [pbuh] was alive.
-The Muslims regrouped in a more defensible area.
-The Muslims renewed the fighting.
-Among those who shielded the Messenger of Allah [pbuh] were Abu Bakr, Umar bin al-Khattab, and Ali bin Abi Talib.
-These Companions shielded the Messenger of Allah [pbuh] with their bodies and their weapons.
-According to a report from Anas bin Malik, the Messenger of Allah [pbuh] was confined in a narrow space with seven men from the Ansar and two from the Emigrants when the idolaters attacked them.
-Seven Ansar were killed in front of the Messenger of Allah [pbuh].
-Reports mention that the last of those Ansar was Amarah bin Yazid bin as-Sakan.
-Amarah bin Yazid bin as-Sakan continued to fight in front of the Messenger of Allah [pbuh] until his wounds overwhelmed him and he fell.`,
+    statementOfFactsText: `The archers hold: The Messenger of Allah ﷺ had stationed archers on the hill later known as the Mountain of the Archers and ordered them to remain there no matter what happened on the field. The Makkan cavalry, commanded by Khalid bin al-Walid and accompanied by Abu Amir al-Fasiq, repeatedly attacked the Muslim left wing, and the archers repelled each assault. Abdullah bin Jubair warned them to stay at their post.
+The early pursuit: The idolaters’ standard lay on the ground. The Muslims pursued the idolaters and cleared them from their camp. The lesson says this early success was anchored by disciplined positioning, especially the archers holding the mountain pass.
+The archers leave: Most of the archers abandoned their posts when they saw their brothers gathering spoils, despite the explicit order. Only a small group remained with Abdullah bin Jubair, and the gap behind the Muslim lines was left under-defended.
+Khalid’s encirclement: Khalid bin al-Walid led his cavalry around the mountain to the Muslim rear, attacked and overwhelmed the few archers still with Ibn Jubair, and then descended on the Muslims’ rear. The polytheists counterattacked from the front. Amrah bint Alqamah al-Harithiyyah lifted the fallen standard, and the idolaters gathered around it. The Muslims were caught between two attacking forces.
+The call: The Messenger of Allah ﷺ was with a small detachment of Companions at the rear, observing the battle and encouraging the fighters. When Khalid and those with him appeared near him, he called out, “Come to me; I am the Messenger of Allah.” The idolaters heard him before many of the Muslims and hastened toward him.
+Flight and confusion: Some Muslims fled the field, some as far as Madinah, and some up the slopes of the mountain. Others returned to the fighting but became mixed among the idolaters. In the chaos some could no longer tell friend from foe, and some Muslims fell to friendly blows.
+Al-Yaman: Hudhayfah bin al-Yaman saw Muslims advancing to strike his father, al-Yaman, and cried out that the man was his father. They did not recognize al-Yaman and killed him. Hudhayfah refused any blood-money and asked that it be given in charity.
+The cry that he had been killed: A cry spread that Muhammad had been killed. Some threw down their weapons. Others spoke of going to Abdullah bin Ubayy to seek protection from Abu Sufyan if the Messenger of Allah ﷺ had been killed.
+Anas bin an-Nadr and Thabit bin ad-Dahdah: Anas bin an-Nadr kept fighting until he was killed. His body bore many wounds from swords, spears, and arrows, and he was recognized only by the tip of his finger. Thabit bin ad-Dahdah led a group of Helpers in a charge against a squadron of Khalid’s cavalry, and those Helpers were all slain.
+Regrouping: After it became clear that the Prophet ﷺ was alive, the Muslims broke parts of the encirclement, regrouped in a more defensible area, and renewed the fighting. Among those who shielded him with their bodies and weapons were Abu Bakr, Umar bin al-Khattab, and Ali bin Abi Talib.
+Seven Ansar: According to a report from Anas bin Malik, the Messenger of Allah ﷺ was confined in a narrow space with seven men from the Ansar and two from the Emigrants when the idolaters attacked them. Seven Ansar were killed in front of him. Reports mention that the last of those Ansar was Amarah bin Yazid bin as-Sakan, who fought in front of him until his wounds overwhelmed him and he fell.`,
     briefingHtml: `<div class="h-4"></div>
 <blockquote>Historical note: Narrations vary on some details and sequences at Uhud. This is a concise synthesis following well-known reports.</blockquote>
 <div class="h-4"></div>
@@ -17281,126 +15673,22 @@ After killing Musab bin Umair, who resembled the Prophet ﷺ, Ibn Qamiah cried, 
 - Umar bin al-Khattab and a group of Emigrants fought them and drove them back down.
 - In another attempt, the Prophet ﷺ commanded Saad bin Abi Waqqas to drive the attackers away. Though Saad questioned how he could do so alone, he obeyed, shooting arrows and felling three attackers in succession. The family of Saad preserved the arrow he used as a memento.
 `,
-    statementOfFactsText: `At that time, there were none with the Prophet except Talhah bin Ubaydullah and Saad bin Abi Waqqas.
-Utbah bin Abi Waqqas threw stones at the Prophet.
-One stone struck the Prophet’s face.
-The blow injured one of the Prophet’s front teeth.
-The Prophet’s lip was wounded.
-Abdullah bin Shihab az-Zuhri attacked the Prophet.
-Abdullah bin Shihab az-Zuhri split the Prophet’s forehead.
-Abdullah bin Qamiah struck the Prophet hard on his shoulder with his sword.
-The blow did not penetrate the Prophet’s two coats of armor.
-Abdullah bin Qamiah struck the Prophet’s cheek.
-Two rings from the iron helmet entered the Prophet’s face.
-On that day the Prophet’s tooth was broken.
-On that day the Prophet’s head was wounded.
-Saad bin Abi Waqqas and Talhah bin Ubaydullah stood in front of the Prophet.
-Saad bin Abi Waqqas and Talhah bin Ubaydullah shot arrows in his defense.
-The attackers were driven back from the Prophet.
-The Prophet handed his arrows to Saad.
-The Prophet said: "Shoot, Saad; may my father and mother be ransomed for you."
-The Prophet said: "Who will push back their harm from us?"
-Talhah said: "I will."
-The Helpers advanced in front of the Prophet.
-The Helpers were killed one after another in front of the Prophet.
-Talhah’s hand was struck.
-Talhah’s fingers were cut.
-Reports mention that Talhah suffered many wounds on that day.
-Reports mention that Talhah’s index finger and the one next to it were left paralyzed.
-Qays bin Abi Hazim said: "I saw Talhah’s hand paralyzed."
-Saad bin Abi Waqqas said: "I saw the Messenger of Allah on the Day of Uhud with two men beside him, wearing white garments and fighting fiercely in his defense."
-Abu Bakr said he was the first to return to the Prophet when the people had left him for a short time on the Day of Uhud.
-Abu Ubaydah bin al-Jarrah overtook Abu Bakr on the way to the Prophet.
-Two rings of the iron helmet had entered the Prophet’s cheek.
-Abu Ubaydah pulled one ring from the Prophet’s cheek with his teeth.
-One of Abu Ubaydah’s front teeth fell.
-Abu Ubaydah removed the second ring with his teeth.
-Another tooth of Abu Ubaydah fell.
-Talhah had more than ten wounds on his body.
-A circle of Companions formed around the Prophet.
-The Companions shielded the Prophet with their bodies and weapons.
-Among those mentioned are Abu Dujanah, Musab bin Umair, Ali bin Abi Talib, Sahl bin Hanif, Malik bin Sinan, Umm Ammarah Nusaybah bint Kab al-Maziniyyah, Qatadah bin an-Nuuman, Umar bin al-Khattab, Hatib bin Abi Baltaah, and Abu Talhah al-Ansari.
-The Prophet fell into one of the pits that Abu Amir al-Fasiq had dug as traps.
-The Prophet’s knee was scraped.
-Ali took the Prophet by the hand and lifted him out.
-Talhah supported the Prophet until he could stand firmly.
-Nafi bin Jubayr related that he heard an Emigrant say he saw arrows being shot towards the Prophet from every direction.
-That Emigrant said none of the arrows struck the Prophet.
-Abdullah bin Shihab az-Zuhri said: "Guide me to Muhammad; if I do not kill him, there is no good in my life."
-The Prophet was near Abdullah bin Shihab at that time.
-Abdullah bin Shihab did not see the Prophet.
-Safwan later rebuked Abdullah bin Shihab.
-Some of them pledged to try once more to reach the Prophet.
-They did not succeed in reaching the Prophet.
-Abu Talhah al-Ansari shielded the Prophet with his own body.
-Abu Talhah used his chest to block arrows.
-Anas related that on the Day of Uhud Abu Talhah shot so many arrows that he broke two or three bows.
-The Prophet said: "Spread the arrows for Abu Talhah."
-Abu Talhah said: "Do not come too near, lest an arrow from the enemy strike you."
-Abu Dujanah stood in front of the Prophet.
-Abu Dujanah shielded the Prophet from arrows with his back.
-Hatib bin Abi Baltaah pursued Utbah bin Abi Waqqas.
-Hatib bin Abi Baltaah struck Utbah bin Abi Waqqas and split his head.
-Hatib bin Abi Baltaah took Utbah bin Abi Waqqas’s horse and sword.
-Utbah bin Abi Waqqas had injured the Prophet’s tooth.
-Reports mention that Qatadah bin an-Nuuman was struck in the eye so badly that it fell onto his cheek.
-Abdurrahman bin Awf’s mouth was injured.
-Abdurrahman bin Awf’s teeth were broken.
-Abdurrahman bin Awf suffered many wounds, including in his leg.
-Umm Ammarah Nusaybah bint Kab confronted Ibn Qamiah.
-Umm Ammarah received a wound on her shoulder from Ibn Qamiah’s strike.
-Musab bin Umair carried the standard of the Muslims that day.
-Musab bin Umair defended the Prophet from Ibn Qamiah and others.
-Musab’s right hand holding the banner was cut.
-Musab took the banner in his left hand.
-Musab’s left hand was also cut.
-Musab held the banner with the remains of his arms against his chest.
-Ibn Qamiah struck and killed Musab bin Umair.
-Ibn Qamiah shouted: "Muhammad has been killed."
-Many of the idolaters turned to mutilating the dead.
-When Musab was killed, the Prophet gave the banner to Ali bin Abi Talib.
-Kab bin Malik was the first to recognize the Prophet.
-Kab bin Malik called out: "Here is the Messenger of Allah."
-The Prophet signaled to Kab bin Malik with his hand to be quiet.
-The Prophet signaled so that the idolaters would not recognize his exact position.
-Around thirty Muslims gathered around the Prophet.
-The Prophet began a withdrawal towards the higher ground near Mount Uhud.
-Uthman bin Abdullah bin al-Mughirah advanced.
-The Prophet stepped forward to face Uthman bin Abdullah bin al-Mughirah.
-Uthman bin Abdullah bin al-Mughirah’s horse stumbled in a hole.
-Al-Harith bin as-Simmah engaged Uthman bin Abdullah bin al-Mughirah.
-Al-Harith bin as-Simmah struck Uthman bin Abdullah bin al-Mughirah’s leg so that he fell.
-Al-Harith bin as-Simmah finished off Uthman bin Abdullah bin al-Mughirah.
-Abdullah bin Jabir attacked al-Harith bin as-Simmah.
-Abdullah bin Jabir wounded al-Harith bin as-Simmah’s shoulder.
-Al-Harith bin as-Simmah was carried away with serious wounds.
-Abdullah bin Jabir was then killed by Abu Dujanah.
-Abu Dujanah struck off Abdullah bin Jabir’s head.
-Abu Talhah said he was among those who were overtaken by sleep on the Day of Uhud.
-Abu Talhah said his sword fell from his hand several times, and he kept picking it up.
-The Muslims reached the cover of the mountain.
-As the Prophet was moving up toward the hill, Ubayy bin Khalaf came forward.
-The Prophet said: "Leave him."
-The Prophet took a spear from al-Harith bin as-Simmah.
-The Prophet thrust the spear through a gap between Ubayy bin Khalaf’s armor and his neck.
-Ubayy bin Khalaf fell from his horse.
-When Ubayy bin Khalaf later returned to his people, they found only a wound in his neck.
-Ubayy bin Khalaf died on the way back to Makkah.
-During the Prophet’s ascent, a large rock blocked his path.
-Because of his armor and wounds, the Prophet could not climb the rock.
-Talhah knelt and offered his back.
-The Prophet stepped on Talhah and reached the top.
-When the Prophet reached the higher ground that became the headquarters of the Muslims, a group of Quraysh climbed toward them.
-The group included Khalid bin al-Walid and Abu Sufyan.
-Umar bin al-Khattab and some of the Emigrants fought them.
-Umar bin al-Khattab and some of the Emigrants drove them back down.
-The idolaters tried to climb again.
-The Prophet said to Saad: "Drive them away."
-Saad shot at them and struck one of them down.
-Saad struck down a second man.
-Saad struck down a third man.
-Saad kept that arrow in his quiver thereafter.
-Saad’s family preserved that arrow after him.`,
+    statementOfFactsText: `Alone with two defenders: At that time none were with the Prophet ﷺ except Talhah bin Ubaydullah and Saad bin Abi Waqqas. Utbah bin Abi Waqqas threw stones at him; one struck his face, injured a front tooth, and wounded his lip. Abdullah bin Shihab az-Zuhri attacked him and split his forehead. Abdullah bin Qamiah struck him hard on the shoulder with a sword, but the blow did not penetrate his two coats of armor, then struck his cheek so that two rings from the iron helmet entered his face. On that day his tooth was broken and his head was wounded. The lesson says he endured these injuries yet responded with supplication and mercy.
+Talhah and Saad: Saad bin Abi Waqqas and Talhah bin Ubaydullah stood in front of him and shot arrows until the attackers were driven back. The Prophet ﷺ handed his arrows to Saad and said, “Shoot, Saad; may my father and mother be ransomed for you.” He asked, “Who will push back their harm from us?” and Talhah said, “I will.” The Helpers advanced in front of him and were killed one after another. Talhah’s hand was struck and his fingers were cut. Reports mention that he suffered many wounds that day, and that his index finger and the one next to it were left paralyzed. Qays bin Abi Hazim said, “I saw Talhah’s hand paralyzed.” Another report says Talhah had more than ten wounds on his body.
+Two men in white: Saad bin Abi Waqqas said, “I saw the Messenger of Allah on the Day of Uhud with two men beside him, wearing white garments and fighting fiercely in his defense.” The lesson reads reports of this kind as angelic aid.
+The helmet rings: Abu Bakr said he was the first to return to the Prophet ﷺ when the people had left him for a short time. Abu Ubaydah bin al-Jarrah overtook him. Two rings of the iron helmet had entered the Prophet’s cheek. Abu Ubaydah pulled out each ring with his teeth, and a front tooth of his fell with each ring.
+A living shield: A circle of Companions formed around the Prophet ﷺ and shielded him with their bodies and weapons. Among those mentioned are Abu Dujanah, Musab bin Umair, Ali bin Abi Talib, Sahl bin Hanif, Malik bin Sinan, Umm Ammarah Nusaybah bint Kab al-Maziniyyah, Qatadah bin an-Nuuman, Umar bin al-Khattab, Hatib bin Abi Baltaah, and Abu Talhah al-Ansari.
+The pit: The Prophet ﷺ fell into one of the pits that Abu Amir al-Fasiq had dug as traps, and his knee was scraped. Ali took him by the hand and lifted him out, and Talhah supported him until he could stand firmly.
+Arrows and a failed search: Nafi bin Jubayr related that he heard an Emigrant say he saw arrows shot toward the Prophet ﷺ from every direction and that none of them struck him. Abdullah bin Shihab az-Zuhri said, “Guide me to Muhammad; if I do not kill him, there is no good in my life.” The Prophet ﷺ was near him at that time, but Abdullah bin Shihab did not see him, and Safwan later rebuked him. Some of them pledged to try once more to reach the Prophet ﷺ and did not succeed. The lesson reads this as concealment.
+Abu Talhah and Abu Dujanah: Abu Talhah al-Ansari shielded the Prophet ﷺ with his own body and used his chest to block arrows. Anas related that on the Day of Uhud Abu Talhah shot so many arrows that he broke two or three bows. The Prophet ﷺ said, “Spread the arrows for Abu Talhah.” Abu Talhah said, “Do not come too near, lest an arrow from the enemy strike you.” Abu Dujanah stood in front of the Prophet ﷺ and shielded him from arrows with his back.
+Hatib and Utbah: Hatib bin Abi Baltaah pursued Utbah bin Abi Waqqas, who had injured the Prophet’s tooth, struck him and split his head, and took his horse and sword.
+Other wounds: Reports mention that Qatadah bin an-Nuuman was struck in the eye so badly that it fell onto his cheek. Abdurrahman bin Awf’s mouth was injured, his teeth were broken, and he suffered many wounds, including in his leg. Umm Ammarah Nusaybah bint Kab confronted Ibn Qamiah and received a shoulder wound from his strike.
+Musab and the false report: Musab bin Umair carried the Muslims’ standard that day and defended the Prophet ﷺ from Ibn Qamiah and others. His right hand, holding the banner, was cut; he took it in his left hand, and that hand was cut as well. He held the banner with the remains of his arms against his chest until Ibn Qamiah struck and killed him. Ibn Qamiah shouted, “Muhammad has been killed.” Many of the idolaters then turned to mutilating the dead. The Prophet ﷺ gave the banner to Ali bin Abi Talib. The lesson says this false report shifted the battle and lowered enemy pressure.
+Recognition and withdrawal: Kab bin Malik was the first to recognize the Prophet ﷺ and called out, “Here is the Messenger of Allah.” The Prophet ﷺ signaled him with his hand to be quiet so the idolaters would not recognize his exact position. Around thirty Muslims gathered around him, and he began a withdrawal toward the higher ground near Mount Uhud.
+On the way up: Uthman bin Abdullah bin al-Mughirah advanced, and the Prophet ﷺ stepped forward to face him. Uthman’s horse stumbled in a hole. Al-Harith bin as-Simmah struck Uthman’s leg so that he fell, then finished him. Abdullah bin Jabir then attacked al-Harith and wounded his shoulder, and al-Harith was carried away with serious wounds. Abu Dujanah killed Abdullah bin Jabir and struck off his head.
+Drowsiness: Abu Talhah said he was among those overtaken by sleep on the Day of Uhud, and that his sword fell from his hand several times and he kept picking it up. The lesson reads this as a protective drowsiness sent to the believers.
+The rock: The Muslims reached the cover of the mountain. As the Prophet ﷺ moved up toward the hill, Ubayy bin Khalaf came forward. The Prophet ﷺ said, “Leave him,” took a spear from al-Harith bin as-Simmah, and thrust it through a gap between Ubayy’s armor and his neck. Ubayy fell from his horse. When he later returned to his people they found only a wound in his neck, and he died on the way back to Makkah.
+The higher ground: During the ascent a large rock blocked the path. Because of his armor and wounds the Prophet ﷺ could not climb it. Talhah knelt and offered his back, and the Prophet ﷺ stepped on him and reached the top. When he reached the higher ground that became the Muslims’ headquarters, a group of Quraysh, including Khalid bin al-Walid and Abu Sufyan, climbed toward them. Umar bin al-Khattab and some of the Emigrants fought them and drove them back down. The idolaters tried to climb again. The Prophet ﷺ said to Saad, “Drive them away.” Saad shot and struck down one man, then a second, then a third. He kept that arrow in his quiver thereafter, and his family preserved it after him. The lesson says this withdrawal helped repel the final attacks and secure the Prophet’s safety.`,
     briefingHtml: `<div class="h-4"></div>
 <h2 class="seerah-h2">Overview</h2>
 <div class="h-4"></div>
@@ -17697,96 +15985,19 @@ After the idolaters’ departure, the Prophet ﷺ immediately moved to verify th
 - Despite injuries, the Prophet ﷺ maintained leadership—accepting treatment, restoring morale, and leading prayer.
 - The verbal exchange with Abu Sufyan and subsequent tracking indicated Quraysh were withdrawing and pointed to a future rendezvous at Badr.
 `,
-    statementOfFactsText: `That was the last attack the idolaters made directly against the Messenger of Allah [pbuh].
-The idolaters withdrew from his immediate position.
-The idolaters returned to their camp.
-The idolaters began preparing to go back to Makkah.
-Some of them mutilated the bodies of the slain Muslims.
-Some of them cut off ears, noses, and private parts.
-Some of them opened bellies.
-Reports mention that Hind bint Utbah tore out Hamzah’s liver.
-Reports mention that Hind bint Utbah chewed Hamzah’s liver and spat it out.
-Reports mention that Hind bint Utbah made anklets and necklaces from the ears and noses of the Muslims.
-Kaab bin Malik said that he was present at Uhud.
-Kaab bin Malik said that he witnessed the idolaters’ mutilation of the dead.
-Kaab bin Malik said that he saw a well-armed idolater walking among the slain Muslims.
-Kaab bin Malik noticed an armed Muslim lying in wait for the idolater.
-The two men met in single combat.
-The Muslim struck with his sword and cut through the disbeliever’s hip, splitting him in two.
-The Muslim lifted his face covering and said: “I am Abu Dujanah.”
-Some Muslim women came to the battlefield after the fighting had ceased.
-Anas said that he saw Aishah bint Abi Bakr.
-Anas said that he saw Umm Sulaym.
-Aishah bint Abi Bakr and Umm Sulaym had their garments tucked up so that their anklets were visible.
-Aishah bint Abi Bakr and Umm Sulaym carried water-skins on their shoulders.
-Aishah bint Abi Bakr and Umm Sulaym poured water into the mouths of the wounded.
-Aishah bint Abi Bakr and Umm Sulaym went back to refill the skins.
-Aishah bint Abi Bakr and Umm Sulaym returned again to do the same.
-Umar said: “Umm Salit used to carry water-skins for us on the Day of Uhud.”
-Umm Ayman saw some defeated fighters entering Madinah.
-Umm Ayman threw dust at their faces.
-Umm Ayman ran to the battlefield.
-Umm Ayman gave water to the wounded.
-An arrow from Hibban bin al-Arqah struck Umm Ayman.
-Umm Ayman fell.
-Reports mention that the Messenger of Allah [pbuh] handed Saad bin Abi Waqqas an arrow without an iron head.
-Saad bin Abi Waqqas shot.
-The arrow struck that man’s throat.
-When the Messenger of Allah [pbuh] reached the sheltered mountain pass, Ali bin Abi Talib brought him water from al-Mihras.
-Al-Mihras is said to be a hollow rock filled with water or a spring on Mount Uhud.
-The Prophet [pbuh] found the water’s smell unpleasant.
-The Prophet [pbuh] did not drink it.
-The Prophet [pbuh] washed the blood from his face.
-The Prophet [pbuh] poured some of the water over his head.
-Sahl bin Saad said that Fatimah washed the wound of the Messenger of Allah [pbuh].
-Sahl bin Saad said that Ali poured water from a container over the wound.
-When water increased the bleeding, Fatimah took a piece of a straw mat.
-Fatimah burned the piece of straw mat slightly.
-Fatimah pressed the ash onto the wound.
-The bleeding then stopped.
-Muhammad bin Maslamah brought the Prophet [pbuh] fresh water to drink.
-The Prophet [pbuh] drank from it.
-Because of his wounds and their effects, the Messenger of Allah [pbuh] led the prayer sitting.
-The Muslims prayed sitting behind him.
-Abu Sufyan climbed to a high place on the mountain.
-Abu Sufyan called out: “Is Muhammad among you?”
-The Muslims did not answer.
-Abu Sufyan asked: “Is Ibn Abi Quhafah among you?”
-They remained silent.
-Abu Sufyan said: “Is Umar bin al-Khattab among you?”
-They did not reply.
-The Prophet [pbuh] had forbidden them to respond to him.
-Abu Sufyan said: “As for these three, we have spared you from them.”
-Abu Sufyan said: “Come here, Umar.”
-The Messenger of Allah [pbuh] said: “Go to him and see what he wants.”
-Umar went to him.
-Abu Sufyan said: “Have we killed Muhammad?”
-Umar said: “No. And he is listening to your words now.”
-Ibn Ishaq related that when Abu Sufyan and those with him were turning away, he called out: “We will meet again at Badr next year.”
-The Messenger of Allah [pbuh] said to one of his men: “Say to him: ‘Yes, it is an appointment between us and you.’”
-The Messenger of Allah [pbuh] sent Ali bin Abi Talib to follow Quraysh and see what they intended.
-He said to him: “If you see that they have mounted their camels and are leading their horses, then they are heading to Makkah.”
-He said to him: “If they are mounted on their horses and driving the camels in front of them, then they are turning back towards Madinah.”
-Ali said that he went and saw that they were mounted on their camels and leading their horses.
-Ali understood that they were heading to Makkah.
-After Quraysh had departed, the Muslims went out into the field to search for the slain and wounded.
-The Messenger of Allah [pbuh] sent Zayd bin Thabit on the Day of Uhud to look for Saad bin ar-Rabi.
-Zayd bin Thabit searched among the slain until he came upon Saad bin ar-Rabi in his final moments.
-Saad bin ar-Rabi had many wounds from swords, spears, and arrows all over his body.
-Saad bin ar-Rabi died.
-They found among the wounded a man known as al-Usayrim, Amr bin Thabit from the clan of Banu Abd al-Ashhal.
-They saw al-Usayrim lying badly wounded among the fighters.
-Al-Usayrim died shortly thereafter.
-It is related that al-Usayrim had not prayed a single prayer before he died.
-They came across Qazman, who had fought fiercely that day and killed a number of the idolaters.
-Qazman was badly wounded and carried to the quarters of Banu Zufar.
-Qazman said: “I did not fight except out of zeal for my people.”
-Qazman took his own life.
-Among those who fought that day was a man from the Jews of Banu Tha’labah named Mukhayriq.
-Mukhayriq took his sword and war gear.
-Mukhayriq said: “If I am killed, my wealth is for Muhammad; he may dispose of it as he sees fit.”
-The next morning Mukhayriq went out.
-Mukhayriq fought until he was killed.`,
+    statementOfFactsText: `The last attack: That was the last attack the idolaters made directly against the Messenger of Allah ﷺ. They withdrew from his immediate position, returned to their camp, and began preparing to go back to Makkah.
+Mutilation: Some of them mutilated the bodies of the slain Muslims, cutting off ears, noses, and private parts, and opening bellies. Reports mention that Hind bint Utbah tore out Hamzah’s liver, chewed it, and spat it out, and that she made anklets and necklaces from the ears and noses of the Muslims. Kaab bin Malik said he was present, witnessed the mutilation, and saw a well-armed idolater walking among the slain.
+Abu Dujanah: Kaab bin Malik noticed an armed Muslim lying in wait for that idolater. The two met in single combat. The Muslim cut through the disbeliever’s hip and split him in two, then lifted his face covering and said, “I am Abu Dujanah.”
+Women on the field: After the fighting ceased, some Muslim women came to the battlefield. Anas said he saw Aishah bint Abi Bakr and Umm Sulaym with their garments tucked up so that their anklets were visible. They carried water-skins, poured water into the mouths of the wounded, and went back to refill the skins and do it again. Umar said, “Umm Salit used to carry water-skins for us on the Day of Uhud.” Umm Ayman saw some defeated fighters entering Madinah, threw dust at their faces, ran to the battlefield, and gave water to the wounded. An arrow from Hibban bin al-Arqah struck her and she fell.
+Saad’s arrow: Reports mention that the Messenger of Allah ﷺ handed Saad bin Abi Waqqas an arrow without an iron head. Saad shot, and the arrow struck that man’s throat.
+Treatment: When the Messenger of Allah ﷺ reached the sheltered mountain pass, Ali bin Abi Talib brought him water from al-Mihras, said to be a hollow rock filled with water or a spring on Mount Uhud. The Prophet ﷺ found the smell unpleasant and did not drink it. He washed the blood from his face and poured some of the water over his head. Sahl bin Saad said that Fatimah washed his wound while Ali poured water from a container over it. When the water increased the bleeding, Fatimah burned a piece of a straw mat slightly and pressed the ash onto the wound, and the bleeding stopped. Muhammad bin Maslamah brought him fresh water, and he drank from it. Because of his wounds he led the prayer sitting, and the Muslims prayed sitting behind him.
+Abu Sufyan’s call: Abu Sufyan climbed to a high place and called out, “Is Muhammad among you?” then asked for Ibn Abi Quhafah and for Umar bin al-Khattab. The Muslims stayed silent because the Prophet ﷺ had forbidden them to answer. Abu Sufyan said, “As for these three, we have spared you from them,” and, “Come here, Umar.” The Messenger of Allah ﷺ told Umar to go and see what he wanted. Abu Sufyan asked, “Have we killed Muhammad?” Umar said, “No. And he is listening to your words now.”
+Badr next year: Ibn Ishaq related that as Abu Sufyan and those with him were turning away, Abu Sufyan called out, “We will meet again at Badr next year.” The Messenger of Allah ﷺ told one of his men to answer, “Yes, it is an appointment between us and you.”
+Which way Quraysh went: The Messenger of Allah ﷺ sent Ali bin Abi Talib to follow Quraysh. He said that if they had mounted their camels and were leading their horses, they were heading to Makkah, and that if they were mounted on their horses and driving the camels in front of them, they were turning back toward Madinah. Ali saw them mounted on their camels and leading their horses, and understood that they were heading to Makkah.
+Saad bin ar-Rabi: After Quraysh departed, the Muslims searched the field for the slain and wounded. The Messenger of Allah ﷺ sent Zayd bin Thabit to look for Saad bin ar-Rabi. Zayd found him in his final moments, with many wounds from swords, spears, and arrows, and Saad died.
+Al-Usayrim: Among the wounded they found al-Usayrim, Amr bin Thabit of Banu Abd al-Ashhal, lying badly wounded. He died shortly afterward. It is related that he had not prayed a single prayer before he died. The lesson sets his case, with Mukhayriq and Saad bin ar-Rabi, beside deeds driven by tribal zeal.
+Qazman: They came across Qazman, who had fought fiercely that day and killed a number of the idolaters. He was badly wounded and carried to the quarters of Banu Zufar. He said, “I did not fight except out of zeal for my people,” and he took his own life.
+Mukhayriq: Among those who fought that day was Mukhayriq, a man from the Jews of Banu Tha’labah. He took his sword and war gear and said, “If I am killed, my wealth is for Muhammad; he may dispose of it as he sees fit.” The next morning he went out and fought until he was killed.`,
     briefingHtml: `<div class="h-4"></div>
 <h2 class="seerah-h2">Lesson Purpose</h2>
 <ul class="seerah-list">
@@ -18101,33 +16312,13 @@ The Expedition of Hamrā’ al-Asad is presented as a direct sequel to the event
 - The Muslims’ response to threats emphasized reliance on Allah—“Hasbunallāhu wa ni‘ma al-Wakīl”—as related in the Qur’an.
 - Covenant violations were addressed decisively, underscoring accountability during and after the expedition.
 `,
-    statementOfFactsText: `On Sunday morning, the day after Uhud, the 8th of Shawwal, 3 A.H., the Messenger of Allah [pbuh] called upon the people and ordered them to march out.
-He said: “No one shall go out with us except those who participated in the battle of Uhud.”
-‘Abdullah bin Ubayy said: “I will go out with you,” and the Prophet [pbuh] replied: “No.”
-The Messenger of Allah [pbuh] permitted Jabir bin ‘Abdullah to join Hamrā’ al-Asad.
-The Muslims marched until they reached a place called Hamrā’ al-Asad, about eight miles from Madinah, and encamped there.
-At Hamrā’ al-Asad, Ma‘bad bin Abī Ma‘bad from the tribe of Khuza‘ah came to the Messenger of Allah [pbuh].
-Reports mention that Ma‘bad had embraced Islam; other reports state that he was still upon his people’s religion.
-The Messenger of Allah [pbuh] directed Ma‘bad, according to reports, to go on and meet Abu Sufyan and his people.
-The idolaters halted and encamped at ar-Rawha’, about thirty-six miles from Madinah.
-Ma‘bad bin Abī Ma‘bad arrived in the Makkan camp.
-The Quraysh decided to continue their withdrawal and return to Makkah.
-A caravan from the tribe of ‘Abd al-Qays was passing by on its way to Madinah.
-Abu Sufyan spoke to the ‘Abd al-Qays caravan to deliver a message to Muhammad.
-Abu Sufyan promised the caravan loads of raisins at the market of ‘Ukaz in the coming year as payment for delivering the message.
-The caravan reached Hamrā’ al-Asad and delivered Abu Sufyan’s message to the Messenger of Allah [pbuh] and the Muslims.
-The Messenger of Allah [pbuh] remained encamped at Hamrā’ al-Asad for three days: Monday, Tuesday, and Wednesday, the 9th to the 11th of Shawwal, 3 A.H.
-The Messenger of Allah [pbuh] then returned with the Muslims to Madinah.
-Before returning, the Muslims seized Abu ‘Azza al-Jumahi.
-Abu ‘Azza al-Jumahi had been taken prisoner at Badr.
-He had been released without ransom on the condition that he would never again fight against the Muslims nor assist their enemies.
-Abu ‘Azza al-Jumahi went out with the idolaters at Uhud.
-When he was captured again at Hamrā’ al-Asad, the Messenger of Allah [pbuh] ordered his execution, and he was put to death.
-Mu‘awiyah bin al-Mughīrah bin Abī al-‘As, a man from Quraysh, came to Madinah after Uhud as a spy for the idolaters.
-He went to his cousin ‘Uthman bin ‘Affan, who sheltered him with the permission of the Prophet [pbuh] on condition that he would leave Madinah within three days.
-Mu‘awiyah remained beyond the three days and continued to gather news for Quraysh.
-The Messenger of Allah [pbuh] sent Zayd bin Harithah and ‘Ammar bin Yasir in pursuit of Mu‘awiyah and ordered them to kill him if they found him.
-Zayd bin Harithah and ‘Ammar bin Yasir caught up with Mu‘awiyah bin al-Mughīrah and killed him.`,
+    statementOfFactsText: `The march: On Sunday morning, the day after Uhud, the 8th of Shawwal, 3 AH, the Messenger of Allah ﷺ ordered the people to march out. He said, “No one shall go out with us except those who participated in the battle of Uhud.” ‘Abdullah bin Ubayy said, “I will go out with you,” and the Prophet ﷺ replied, “No.” He permitted Jabir bin ‘Abdullah to join. The lesson says Hamrā’ al-Asad was meant to deter a renewed Makkan attack by a swift show of mobilization and resolve.
+Hamrā’ al-Asad: The Muslims marched to Hamrā’ al-Asad, about eight miles from Madinah, and encamped there. Ma‘bad bin Abī Ma‘bad of Khuza‘ah came to the Messenger of Allah ﷺ. Reports mention that Ma‘bad had embraced Islam; other reports state that he was still upon his people’s religion. According to reports, the Prophet ﷺ directed him to go on and meet Abu Sufyan and his people. The lesson says Ma‘bad’s message helped weaken Makkan resolve and avert a return attack.
+Quraysh turn back: The idolaters halted and encamped at ar-Rawha’, about thirty-six miles from Madinah. Ma‘bad arrived in the Makkan camp, and Quraysh decided to continue their withdrawal to Makkah.
+The ‘Abd al-Qays message: A caravan of ‘Abd al-Qays was passing on its way to Madinah. Abu Sufyan asked them to deliver a message to Muhammad and promised them loads of raisins at the market of ‘Ukaz the next year. The caravan reached Hamrā’ al-Asad and delivered the message.
+Three days: The Messenger of Allah ﷺ remained at Hamrā’ al-Asad for three days, Monday through Wednesday, the 9th to the 11th of Shawwal, 3 AH, then returned with the Muslims to Madinah. The lesson says their response to the threats emphasized reliance on Allah, “Hasbunallāhu wa ni‘ma al-Wakīl,” as related in the Qur’an.
+Abu ‘Azza al-Jumahi: Before returning, the Muslims seized Abu ‘Azza al-Jumahi. He had been taken prisoner at Badr and released without ransom on condition that he would never again fight the Muslims or assist their enemies. He went out with the idolaters at Uhud. Captured again at Hamrā’ al-Asad, he was executed by order of the Messenger of Allah ﷺ. The lesson presents this, with the case that follows, as decisive accountability for a broken covenant.
+Mu‘awiyah the spy: Mu‘awiyah bin al-Mughīrah bin Abī al-‘As, a man of Quraysh, came to Madinah after Uhud as a spy. He went to his cousin ‘Uthman bin ‘Affan, who sheltered him with the Prophet’s permission on condition that he leave within three days. He stayed beyond those three days and continued to gather news for Quraysh. The Messenger of Allah ﷺ sent Zayd bin Harithah and ‘Ammar bin Yasir after him and ordered them to kill him if they found him. They caught up with him and killed him.`,
     briefingHtml: `<div class="h-4"></div>
 <h2 class="seerah-h2">Lesson Purpose</h2>
 <ul class="seerah-list">
@@ -18364,61 +16555,14 @@ The series of military expeditions and missions following the Battle of Uḥud w
 - Explain how Qur’anic verses frame Uḥud as divine testing and purification.
 - Remember the sequence and purpose of the missions in 4 A.H.: Abū Salamah’s expedition, ‘Abdullah bin Unays’s mission, and the events at ar-Raji‘.
 `,
-    statementOfFactsText: `The archers whom the Messenger of Allah had placed on the hillside abandoned the position he had explicitly ordered them to hold until the end of the battle.
-Soon after Uḥud, the tribe of Banu Asad prepared a raid against Madinah.
-The people of ‘Udal and Qarah plotted against the Muslims in Safar, 4 A.H., resulting in the killing of a group of the Prophet’s Companions.
-Banu ‘Amir were involved in events that led to the tragedy of Bi’r Ma‘unah, in which around seventy Qur’an-reciters were slain.
-Banu Nadir plotted to assassinate the Prophet in Rabi‘ al-Awwal, 4 A.H.
-Banu Ghatafan were close to attacking Madinah in Jumada al-Ula, 4 A.H.
-The expedition of Hamrā’ al-Asad pursued the Quraysh after Uḥud.
-The first to take up arms against the Muslims after Uḥud were Banu Asad bin Khuzaimah.
-News reached Madinah that Talhah and Salamah, the sons of Khuwaylid, had gathered men.
-Talhah and Salamah were calling them to war against the Messenger of Allah.
-The Prophet dispatched a platoon of about one hundred and fifty men from the Helpers and the Emigrants under the command of Abū Salamah.
-The Muslim force surprised Banu Asad in their own land.
-The Muslim force scattered their gathering.
-The Muslim force seized their livestock.
-On the return, the old wound which Abū Salamah had sustained at Uḥud was aggravated.
-Abū Salamah died soon after the expedition.
-This expedition took place at the beginning of Muharram, 4 A.H.
-On the fifth of Muharram, 4 A.H., news came that Khalid bin Sufyan al-Hudhali was mobilising his people and others to attack Muslim positions.
-The Messenger of Allah sent ‘Abdullah bin Unays alone.
-‘Abdullah bin Unays came upon Khalid bin Sufyan and struck him down.
-‘Abdullah bin Unays remained away from Madinah for eighteen days.
-‘Abdullah bin Unays returned with the head of Khalid bin Sufyan.
-The Messenger of Allah gave ‘Abdullah bin Unays a staff.
-‘Abdullah bin Unays kept this staff with him throughout his life.
-Near his death, ‘Abdullah bin Unays instructed his family to shroud him with the staff.
-In Safar, 4 A.H., a group from the tribes of ‘Udal and Qarah came to the Messenger of Allah in Madinah and asked that he send instructors to teach them.
-The Prophet sent a group of his Companions as teachers.
-Reports mention that they were six; other reports mention that they were ten.
-Among those named as their leader are Murthid bin Abī Murthid al-Ghanawi; in other reports, ‘Asim bin Thabit.
-They reached a place called ar-Raji‘, between Rabigh and Jeddah.
-At ar-Raji‘, they were betrayed.
-A hundred archers from Banu Lihyan surrounded them.
-Banu Lihyan had been hired by Quraysh in retaliation for men of theirs who had been killed at Badr.
-The Muslims withdrew to a height and took up a defensive position.
-The enemy offered them security if they would come down and surrender.
-‘Asim bin Thabit refused.
-‘Asim bin Thabit fought until he and six others were killed.
-Three remained alive: Khubayb bin ‘Adiy, Zayd bin ad-Dathinnah, and another Companion.
-The Bedouins bound them after they descended under apparent safe-conduct.
-The third Companion refused to accompany them in that state and was killed.
-Khubayb bin ‘Adiy and Zayd bin ad-Dathinnah had both slain leaders of Quraysh at Badr.
-Khubayb and Zayd were taken to Makkah and sold there.
-Each was handed over to the family of the man he had killed.
-Khubayb was held prisoner for some time.
-Quraysh decided to execute Khubayb and took him out of the Haram to a place called Tan‘im.
-Khubayb asked to pray two rak‘ahs before his execution, and they permitted him.
-Khubayb prayed two rak‘ahs.
-Quraysh killed Khubayb and crucified his body.
-Guards were set to prevent his Companions from taking him down.
-‘Amr bin Umayyah ad-Damri came by night, overpowered the guards, lowered Khubayb’s body, and buried him.
-Safwan bin Umayyah purchased Zayd bin ad-Dathinnah.
-Safwan took Zayd outside the Haram to kill him in vengeance for his father Umayyah.
-Zayd bin ad-Dathinnah was killed outside the Haram.
-‘Asim bin Thabit’s killers wanted to mutilate him and take part of his body.
-They sent men to cut off a piece of him.`,
+    statementOfFactsText: `The archers at Uḥud: The archers whom the Messenger of Allah had placed on the hillside abandoned the position he had explicitly ordered them to hold until the end of the battle. The lesson says that disobedience at that post opened the way for the enemy counterattack and the loss, and that Qur’anic revelation presents Uḥud as a test that exposes hypocrites and refines believers, cultivating humility and patience and opening a path to high ranks, including martyrdom.
+Threats after Uḥud: Soon after Uḥud, Banu Asad prepared a raid against Madinah. In Safar, 4 AH, the people of ‘Udal and Qarah plotted against the Muslims, and a group of the Prophet’s Companions were killed. Banu ‘Amir were involved in events that led to the tragedy of Bi’r Ma‘unah, in which around seventy Qur’an-reciters were slain. Banu Nadir plotted to assassinate the Prophet in Rabi‘ al-Awwal, 4 AH. Banu Ghatafan were close to attacking Madinah in Jumada al-Ula, 4 AH. The expedition of Hamrā’ al-Asad pursued the Quraysh after Uḥud. The lesson says these missions checked threats, restored deterrence, and limited further emboldenment of hostile groups.
+Banu Asad: The first to take up arms against the Muslims after Uḥud were Banu Asad bin Khuzaimah. News reached Madinah that Talhah and Salamah, the sons of Khuwaylid, had gathered men and were calling them to war against the Messenger of Allah. He sent a platoon of about one hundred and fifty Helpers and Emigrants under Abū Salamah. The force surprised Banu Asad in their own land, scattered their gathering, and seized their livestock. On the return, the old wound Abū Salamah had received at Uḥud was aggravated, and he died soon afterward. This expedition was at the beginning of Muharram, 4 AH.
+Khalid bin Sufyan: On the fifth of Muharram, 4 AH, news came that Khalid bin Sufyan al-Hudhali was mobilising his people and others to attack Muslim positions. The Messenger of Allah sent ‘Abdullah bin Unays alone. ‘Abdullah came upon Khalid and struck him down, remained away from Madinah for eighteen days, and returned with Khalid’s head. The Messenger of Allah gave him a staff, which he kept throughout his life. Near death he instructed his family to shroud him with it.
+The request from ‘Udal and Qarah: In Safar, 4 AH, a group from ‘Udal and Qarah came to the Messenger of Allah in Madinah and asked him to send instructors. He sent a group of Companions as teachers. Reports mention that they were six; other reports mention that they were ten. Among those named as their leader are Murthid bin Abī Murthid al-Ghanawi; in other reports, ‘Asim bin Thabit.
+Betrayal at ar-Raji‘: They reached ar-Raji‘, between Rabigh and Jeddah, and were betrayed. A hundred archers from Banu Lihyan, hired by Quraysh in retaliation for men of theirs killed at Badr, surrounded them. The Muslims withdrew to a height. The enemy offered security if they came down and surrendered. ‘Asim bin Thabit refused and fought until he and six others were killed. Three remained alive: Khubayb bin ‘Adiy, Zayd bin ad-Dathinnah, and another Companion. The Bedouins bound them after they descended under apparent safe-conduct. The third Companion refused to go with them in that state and was killed.
+Khubayb and Zayd in Makkah: Khubayb bin ‘Adiy and Zayd bin ad-Dathinnah had both slain leaders of Quraysh at Badr. They were taken to Makkah, sold, and each was handed to the family of the man he had killed. Khubayb was held for some time. Quraysh took him out of the Haram to Tan‘im to execute him. He asked to pray two rak‘ahs, they permitted him, and he prayed. Quraysh killed him and crucified his body, and guards were set to keep his Companions from taking him down. ‘Amr bin Umayyah ad-Damri came by night, overpowered the guards, lowered the body, and buried him. Safwan bin Umayyah purchased Zayd and took him outside the Haram to kill him in vengeance for his father Umayyah, and Zayd was killed there.
+‘Asim’s body: ‘Asim bin Thabit’s killers wanted to mutilate him and take part of his body, and they sent men to cut off a piece of him.`,
     briefingHtml: `<div class="h-4"></div>
 <h2 class="seerah-h2">Lesson Purpose</h2>
 <ul class="seerah-list">
@@ -18668,98 +16812,20 @@ These campaigns collectively stabilized areas around Madinah. Opponents among th
 - **Dūmat al-Jandal**: A northern oasis region toward Syria targeted to secure trade routes and deter raids.
 - **Munafiqun (Hypocrites)**: Individuals who outwardly professed Islam while undermining the community from within; their promises of aid to Banu Naḍir proved empty.
 `,
-    statementOfFactsText: `Abū Barā’, ‘Āmir bin Mālik, known as “the Spear Player,” came to the Messenger in Madinah.
-Reports mention that some said they were forty men.
-In the most well-known report they were around seventy.
-They were under the leadership of al-Munḏhir bin ‘Amr from Banu Sa‘īdah.
-Al-Munḏhir bin ‘Amr was nicknamed “Freed to Die.”
-Bi’r Ma‘ūna is a well situated between the lands of Banu ‘Āmir, the lava-plain, and Banu Sulaym.
-They sent the letter with Haram bin Milhān to ‘Āmir bin at-Tufayl.
-‘Āmir bin at-Tufayl ordered a man to stab Haram bin Milhān from behind with a spear.
-‘Āmir bin at-Tufayl called Banu ‘Āmir to attack the rest of the Muslims.
-Banu ‘Āmir refused to attack because the group was under the protection of Abū Barā’.
-‘Āmir bin at-Tufayl turned to Banu Sulaym and sought support.
-The clans of ‘Usayyah, Ri‘l, and Dhakwan from Banu Sulaym responded.
-They surrounded the Companions at Bi’r Ma‘ūna from all sides.
-Ka‘b bin Zayd bin an-Najjār was struck and left among the slain, still showing signs of life.
-‘Amr bin Umayyah ad-Damri and another Companion were at some distance tending the mounts and animals.
-The other Companion hurried toward the battlefield and was killed.
-‘Amr bin Umayyah was taken captive.
-‘Āmir bin at-Tufayl released ‘Amr bin Umayyah after learning that he was of the tribe of Mudar.
-‘Āmir bin at-Tufayl shaved ‘Amr bin Umayyah’s head in fulfilment of a vow his mother had made to free a slave from Mudar.
-‘Amr bin Umayyah returned to Madinah with news that around seventy had been slain at Bi’r Ma‘ūna.
-On his way back, ‘Amr stopped at Qarqarah and rested under a tree.
-Two men from Banu Kilab joined ‘Amr at Qarqarah and slept near him.
-When they fell asleep, ‘Amr killed the two men from Banu Kilab.
-The two men from Banu Kilab had been given the guarantee of protection by the Messenger.
-The Messenger said to ‘Amr that their blood-money was a debt upon him to discharge.
-He gathered their blood-money from the Muslims and from their allies among the Jews.
-Anas ibn Malik related that for about thirty days the Prophet invoked against Ri‘l, Dhakwan, Lihyan, and ‘Usayyah in the dawn prayer.
-The Prophet went out to Banu Naḍir with a group of his Companions to ask them for help in paying the blood-money for the two men of Banu Kilab whom ‘Amr bin Umayyah had mistakenly killed.
-They invited the Prophet and his Companions—among them Abu Bakr, ‘Umar, and ‘Ali—to sit under a wall while they gathered the contribution.
-The leaders of Banu Naḍir met privately and planned to kill the Prophet.
-‘Amr bin Jihash offered to climb above where the Prophet was sitting and drop a heavy stone upon him.
-Salām bin Mashkam advised against this plan.
-The Prophet rose quickly and returned to Madinah without informing them, leaving his Companions to follow him.
-The Prophet sent Muhammad bin Maslamah with a message to Banu Naḍir to leave Madinah within ten days or face war and execution.
-Banu Naḍir initially accepted and began preparing to depart.
-‘Abdullah bin Ubayy sent word to Banu Naḍir encouraging defiance and promising support.
-Huyayy bin Akhtab sent back a message to the Prophet: “We will not leave our homes.”
-The Prophet marched out to fight Banu Naḍir, appointing Ibn Umm Maktum over Madinah in his absence.
-The standard was carried by ‘Ali bin Abi Talib.
-Banu Naḍir withdrew into their strong forts among the palm groves.
-Banu Naḍir showered arrows and stones from behind their walls and trees.
-The Muslims laid siege to Banu Naḍir.
-Some accounts say the siege lasted about six nights.
-Other accounts say the siege lasted up to fifteen nights.
-The Muslims cut down and burned some of the palm trees which shielded Banu Naḍir.
-Banu Qurayzah remained neutral and did not support Banu Naḍir.
-The promised help from ‘Abdullah bin Ubayy and from Ghatafan did not come.
-Banu Naḍir asked to be spared on condition that they leave.
-The Prophet accepted their surrender and permitted them to depart from Madinah, taking with them what their camels could carry except for weapons.
-They dismantled their homes, removing beams and doors to carry off.
-Their caravan left Madinah with hundreds of loaded camels.
-Huyayy bin Akhtab and Salam bin Abi al-Huqayq went to Khaybar.
-Others from Banu Naḍir departed toward Syria.
-Yamin bin ‘Amr embraced Islam and was allowed to keep his property.
-Abu Sa‘d bin Wahb embraced Islam and was allowed to keep his property.
-The Prophet took possession of the land, homes, wealth, and arms Banu Naḍir left behind.
-Among the arms taken were coats of mail, helmets, and swords.
-Because these spoils were taken without actual fighting, they were classified as fay’.
-The Prophet allocated this fay’ chiefly to the early Emigrants.
-The Prophet gave a share to Abu Dujanah and Sahl bin Hunayf.
-From this fay’ the Prophet set aside provisions for his family for a year.
-He used the remainder to prepare forces.
-This occurred in Rabi‘ al-Awwal of the fourth year after Hijrah.
-Ibn ‘Abbas used to call Surat al-Hashr “Surat an-Naḍir.”
-Groups from Banu Muharib and Tha‘labah of Ghatafan were gathering forces in Najd near Madinah.
-The Prophet marched with a force of believers toward Najd to confront them.
-The tribes fled into the mountains and dispersed upon hearing of the approach.
-No major battle took place in that expedition.
-Among the expeditions in that region is the campaign known as Dhāt ar-Riqā‘.
-Some scholars placed Dhāt ar-Riqā‘ among the Najd expeditions of the fourth year after Hijrah.
-Many other scholars held that Dhāt ar-Riqā‘ took place after Khaybar.
-In Sha‘ban of the fourth year after Hijrah, the Prophet set out from Madinah with around one thousand five hundred fighters and about ten horsemen.
-The standard at Badr al-Maw‘īd was carried by ‘Ali bin Abi Talib.
-The Prophet appointed ‘Abdullah bin Rawahah in charge of Madinah in his absence.
-The Muslims reached the area of Badr and encamped there.
-Abu Sufyan gathered around two thousand men from Quraysh and set out.
-Quraysh reached the area of Mar az-Zahran and camped at Mijannah.
-Quraysh returned toward Makkah without meeting the Muslims.
-The Muslims remained at Badr for about eight days.
-This expedition is known as Badr al-Maw‘īd, Badr al-Akhirah, Badr al-Sughra, and Badr ath-Thaniyah.
-The Prophet entrusted the affairs of Madinah to Sibā‘ bin ‘Arfatah al-Ghifari before setting out to Dūmat al-Jandal.
-He set out with around one thousand in the latter part of Rabi‘ al-Awwal of the fifth year after Hijrah.
-They took as a guide a man named Maḏkur from Banu ‘Uḍrah.
-They travelled by night and concealed themselves by day.
-Near Dūmat al-Jandal, the Muslims seized some livestock and captured some shepherds.
-The Messenger remained in the region for about five days, sending out patrols and scouting parties.
-They did not encounter a gathered enemy at Dūmat al-Jandal.
-The Prophet returned to Madinah from Dūmat al-Jandal.
-On the way back, he concluded a peace agreement with ‘Uyaynah bin Hisn.
-Dūmat al-Jandal lies many days’ journey from Madinah.
-Dūmat al-Jandal lies a few days from Damascus.
-Dūmat al-Jandal is on the route toward Syria.`,
+    statementOfFactsText: `Bi’r Ma‘ūna: Abū Barā’, ‘Āmir bin Mālik, known as the Spear Player, came to the Messenger in Madinah. A group under al-Munḏhir bin ‘Amr of Banu Sa‘īdah, nicknamed Freed to Die, sent a letter with Haram bin Milhān to ‘Āmir bin at-Tufayl. Some reports say the group numbered forty; the best-known report says around seventy. Bi’r Ma‘ūna is a well between the lands of Banu ‘Āmir, the lava-plain, and Banu Sulaym.
+The attack: ‘Āmir bin at-Tufayl ordered a man to stab Haram bin Milhān from behind with a spear, then called Banu ‘Āmir to attack the rest of the Muslims. Banu ‘Āmir refused because the group was under Abū Barā’s protection. ‘Āmir turned to Banu Sulaym. The clans of ‘Usayyah, Ri‘l, and Dhakwan responded and surrounded the Companions at Bi’r Ma‘ūna. Ka‘b bin Zayd bin an-Najjār was struck and left among the slain, still showing signs of life. The lesson says the massacre deeply affected the community.
+‘Amr bin Umayyah: ‘Amr bin Umayyah ad-Damri and another Companion were some distance away, tending the mounts and animals. The other Companion hurried toward the battlefield and was killed. ‘Amr was taken captive. ‘Āmir bin at-Tufayl released him after learning that he was of Mudar, and shaved his head in fulfilment of a vow ‘Āmir’s mother had made to free a slave from Mudar. ‘Amr returned to Madinah with news that around seventy had been slain.
+Two men of Banu Kilab: On the way back, ‘Amr stopped at Qarqarah and rested under a tree. Two men from Banu Kilab joined him and slept near him. When they fell asleep he killed them. They had been given the Messenger’s guarantee of protection. The Messenger told ‘Amr that their blood-money was a debt upon him, and he gathered it from the Muslims and from their allies among the Jews.
+The qunūt: Anas ibn Malik related that for about thirty days the Prophet invoked against Ri‘l, Dhakwan, Lihyan, and ‘Usayyah in the dawn prayer.
+The plot of Banu Naḍir: The Prophet went out to Banu Naḍir with Companions, among them Abu Bakr, ‘Umar, and ‘Ali, to ask help in paying the blood-money for the two men of Banu Kilab whom ‘Amr had mistakenly killed. Banu Naḍir invited them to sit under a wall while they gathered the contribution. Their leaders met privately and planned to kill the Prophet. ‘Amr bin Jihash offered to climb above him and drop a heavy stone on him. Salām bin Mashkam advised against the plan. The Prophet rose quickly, returned to Madinah without informing them, and left his Companions to follow.
+The order to leave: The Prophet sent Muhammad bin Maslamah to tell Banu Naḍir to leave Madinah within ten days or face war and execution. They initially accepted and began preparing to depart. ‘Abdullah bin Ubayy sent word encouraging defiance and promising support. Huyayy bin Akhtab sent back, “We will not leave our homes.” The lesson says the promised support proved empty and exposed the hypocrites’ unreliability.
+The siege: The Prophet marched out against Banu Naḍir, appointed Ibn Umm Maktum over Madinah, and gave the standard to ‘Ali bin Abi Talib. Banu Naḍir withdrew into their forts among the palm groves and showered arrows and stones from behind their walls and trees. The Muslims laid siege. Some accounts say the siege lasted about six nights; others say up to fifteen. The Muslims cut down and burned some of the palms that shielded Banu Naḍir. Banu Qurayzah stayed neutral. The promised help from ‘Abdullah bin Ubayy and from Ghatafan did not come.
+The expulsion: Banu Naḍir asked to be spared on condition that they leave. The Prophet accepted and let them depart with what their camels could carry, except weapons. They dismantled their homes, taking beams and doors, and their caravan left with hundreds of loaded camels. Huyayy bin Akhtab and Salam bin Abi al-Huqayq went to Khaybar. Others went toward Syria. Yamin bin ‘Amr and Abu Sa‘d bin Wahb embraced Islam and were allowed to keep their property. This was in Rabi‘ al-Awwal of the fourth year after Hijrah.
+The fay’: The Prophet took the land, homes, wealth, and arms Banu Naḍir left behind, including coats of mail, helmets, and swords. Because the spoils were taken without actual fighting, they were classified as fay’. He allocated this fay’ chiefly to the early Emigrants, gave a share to Abu Dujanah and Sahl bin Hunayf, set aside provisions for his family for a year, and used the remainder to prepare forces.
+Surat al-Hashr: Ibn ‘Abbas used to call Surat al-Hashr “Surat an-Naḍir.”
+Najd: Groups from Banu Muharib and Tha‘labah of Ghatafan were gathering forces in Najd near Madinah. The Prophet marched toward Najd. The tribes fled into the mountains and dispersed when they heard of the approach, and no major battle took place. Among the expeditions in that region is Dhāt ar-Riqā‘. Some scholars placed it among the Najd expeditions of the fourth year after Hijrah; many others held that it took place after Khaybar.
+Badr al-Maw‘īd: In Sha‘ban of the fourth year after Hijrah, the Prophet set out with around one thousand five hundred fighters and about ten horsemen. ‘Ali bin Abi Talib carried the standard, and ‘Abdullah bin Rawahah was left in charge of Madinah. The Muslims reached Badr and encamped. Abu Sufyan gathered around two thousand men from Quraysh, reached Mar az-Zahran, camped at Mijannah, and returned toward Makkah without meeting the Muslims. The Muslims remained at Badr about eight days. The expedition is known as Badr al-Maw‘īd, Badr al-Akhirah, Badr al-Sughra, and Badr ath-Thaniyah.
+Dūmat al-Jandal: The Prophet left Madinah in the charge of Sibā‘ bin ‘Arfatah al-Ghifari and set out with around one thousand in the latter part of Rabi‘ al-Awwal of the fifth year after Hijrah. Their guide was Maḏkur of Banu ‘Uḍrah. They travelled by night and concealed themselves by day. Near Dūmat al-Jandal they seized some livestock and captured some shepherds. The Messenger remained about five days, sending out patrols, and did not encounter a gathered enemy. On the way back he concluded a peace agreement with ‘Uyaynah bin Hisn. Dūmat al-Jandal lies many days’ journey from Madinah, a few days from Damascus, and on the route toward Syria. The lesson says the Najd expedition, Second Badr, and Dūmat al-Jandal deterred hostile tribes and reduced Quraysh’s prestige without major battles.`,
     briefingHtml: `<div class="h-4"></div>
 <h2 class="seerah-h2">Lesson Purpose</h2>
 <ul class="seerah-list">
@@ -19062,56 +17128,18 @@ The retreat marked a victory of great strategic importance, altering the course 
 - Recognize the role of the storm in ending the siege and how sources describe it as divine aid.
 - Identify the strategic consequences for Madinah and the Prophet’s ﷺ statement about seizing the initiative.
 `,
-    statementOfFactsText: `A group of Jewish leaders, including chiefs of Banu Naḍir, travelled to Makkah to forge an alliance with Quraysh.
-The same delegation went to Ghatafān and urged them to join this alliance, promising them a share of the spoils if Madinah was overrun.
-Ghatafān agreed to join the alliance.
-From the south, Quraysh, Kinānah, and allied tribes of Tihāmah rallied around Abu Sufyan with several thousand men.
-From the east, tribes of Banu Salīm, Ghatafān, Banu Murrah, and others advanced.
-Altogether, their numbers reached about ten thousand.
-The Prophet [pbuh] accepted Salman al-Fārisi’s proposal to dig a trench.
-A trench was dug along the exposed northern side of Madinah.
-The other sides of Madinah were naturally protected by mountains and dense palm groves.
-He divided the line into sections, assigning every group of ten men a stretch to dig.
-This tactic was unknown in Arabia.
-The Muslims continued working by day and resting by night until the trench was completed.
-The Confederates advanced and encamped around Madinah.
-Quraysh and their allies encamped at the area of al-Asyāl.
-Ghatafān and their allies encamped near Uḥud.
-Around three thousand Muslims took position at Mount Sal‘, with the trench between them and the disbelievers.
-A group of horsemen led by ‘Amr bin ‘Abd Wudd and ‘Ikrimah bin Abi Jahl crossed at a narrow section and took position in a low area between the trench and Mount Sal‘.
-‘Ali bin Abi Talib fought ‘Amr bin ‘Abd Wudd in single combat.
-‘Amr bin ‘Abd Wudd was killed in the duel.
-Because the trench separated the lines, there was no continuous hand-to-hand battle.
-Reports mention around six Muslims and about ten from among the Confederates were killed.
-Fighting and defence were so intense that the Messenger of Allah [pbuh] and his Companions were prevented from praying ‘Aṣr in its time.
-They performed ablution and prayed ‘Aṣr after sunset, followed by Maghrib.
-Sa‘d bin Mu‘ādh was struck by an arrow that cut a vein in his arm.
-A tent was set up for Sa‘d bin Mu‘ādh in the mosque for his treatment.
-Huyayy bin Akhṭab went to the fortress of Banu Qurayẓah.
-Banu Qurayẓah had a binding pact with the Messenger of Allah [pbuh] to defend Madinah alongside the Muslims.
-Huyayy urged Ka‘b bin Asad al-Qurazī to break the covenant.
-After repeated pressure, Ka‘b bin Asad agreed to break the treaty and side with the Confederates.
-In one fort, Safiyyah bint ‘Abd al-Muṭṭalib was present with women and children, and with them was Ḥassān bin Thābit.
-Safiyyah killed a man scouting the fort with a wooden club.
-The Prophet [pbuh] sent Sa‘d bin Mu‘ādh, Sa‘d bin ‘Ubādah, and ‘Abdullah bin Rawāḥah to Banu Qurayẓah to confirm the news.
-When the deputation reached Banu Qurayẓah, the Jews declared that there was no covenant between them and the Prophet [pbuh].
-The Messenger of Allah [pbuh] considered offering some of the Ghatafān leaders a portion of the date harvest of Madinah if they would withdraw.
-He consulted Sa‘d bin Mu‘ādh and Sa‘d bin ‘Ubādah about this and then abandoned the idea.
-Nu‘aym bin Mas‘ud al-Ashja‘i had been with Ghatafān and then embraced Islam secretly.
-The Prophet [pbuh] told Nu‘aym bin Mas‘ud to try to break the unity of the enemy.
-Nu‘aym advised Banu Qurayẓah to demand hostages from Quraysh and Ghatafān as a guarantee.
-Nu‘aym told Quraysh that Banu Qurayẓah might ask for hostages and warned them not to give any.
-He delivered a similar message to Ghatafān.
-When Quraysh and Ghatafān called upon Banu Qurayẓah to come out and fight with them, Banu Qurayẓah demanded hostages from their nobles.
-Quraysh and Ghatafān refused to provide hostages.
-A cold wind arose at night with intense gusts that tore up tents, overturned cooking pots, scattered belongings, and extinguished fires.
-Ḥudhayfah bin al-Yamān went at night to observe the camp of the Confederates.
-Abu Sufyan called his men to ride and withdraw, saying that their mounts were perishing and their provisions were failing.
-Each group of the Confederates began to depart in the darkness.
-By morning, the enemies’ camp was empty.
-The Battle of the Trench took place in the fifth year after Hijrah.
-The siege began in Shawwāl and ended in Dhū al-Qa‘dah.
-The Messenger of Allah [pbuh] said: “From now on, we will attack them and they will not attack us.”`,
+    statementOfFactsText: `The confederacy: A group of Jewish leaders, including chiefs of Banu Naḍir, travelled to Makkah to forge an alliance with Quraysh, then went to Ghatafān and urged them to join, promising a share of the spoils if Madinah was overrun. Ghatafān agreed. From the south, Quraysh, Kinānah, and allied tribes of Tihāmah rallied around Abu Sufyan with several thousand men. From the east, Banu Salīm, Ghatafān, Banu Murrah, and others advanced. Altogether their numbers reached about ten thousand. The lesson says Banu Naḍir instigated this coalition.
+The trench: The Prophet ﷺ accepted Salman al-Fārisi’s proposal to dig a trench along the exposed northern side of Madinah. The other sides were naturally protected by mountains and dense palm groves. He divided the line into sections and assigned every group of ten men a stretch to dig. This tactic was unknown in Arabia. The Muslims worked by day and rested by night until the trench was completed. The lesson says the trench neutralized the Confederates’ cavalry and numbers.
+The siege: The Confederates advanced and encamped around Madinah. Quraysh and their allies encamped at al-Asyāl, and Ghatafān and their allies near Uḥud. Around three thousand Muslims took position at Mount Sal‘, with the trench between them and the disbelievers. The Battle of the Trench was in the fifth year after Hijrah. The siege began in Shawwāl and ended in Dhū al-Qa‘dah.
+The crossing: A group of horsemen led by ‘Amr bin ‘Abd Wudd and ‘Ikrimah bin Abi Jahl crossed at a narrow section and took position in a low area between the trench and Mount Sal‘. ‘Ali bin Abi Talib fought ‘Amr bin ‘Abd Wudd in single combat, and ‘Amr was killed. Because the trench separated the lines, there was no continuous hand-to-hand battle. Reports mention around six Muslims and about ten of the Confederates killed.
+The missed ‘Aṣr: The fighting and defence were so intense that the Messenger of Allah ﷺ and his Companions were prevented from praying ‘Aṣr in its time. They performed ablution and prayed ‘Aṣr after sunset, then Maghrib.
+Sa‘d bin Mu‘ādh: Sa‘d bin Mu‘ādh was struck by an arrow that cut a vein in his arm. A tent was set up for him in the mosque for his treatment.
+Banu Qurayẓah: Huyayy bin Akhṭab went to the fortress of Banu Qurayẓah, who had a binding pact to defend Madinah alongside the Muslims, and urged Ka‘b bin Asad al-Qurazī to break the covenant. After repeated pressure, Ka‘b agreed to break the treaty and side with the Confederates. The Prophet ﷺ sent Sa‘d bin Mu‘ādh, Sa‘d bin ‘Ubādah, and ‘Abdullah bin Rawāḥah to confirm the news. Banu Qurayẓah declared that there was no covenant between them and the Prophet ﷺ. The lesson calls this a dangerous second front.
+Safiyyah’s fort: In one fort, Safiyyah bint ‘Abd al-Muṭṭalib was present with women and children, and with them was Ḥassān bin Thābit. She killed a man scouting the fort with a wooden club.
+The date harvest: The Messenger of Allah ﷺ considered offering some Ghatafān leaders a portion of Madinah’s date harvest if they would withdraw. He consulted Sa‘d bin Mu‘ādh and Sa‘d bin ‘Ubādah, then abandoned the idea.
+Nu‘aym bin Mas‘ud: Nu‘aym bin Mas‘ud al-Ashja‘i had been with Ghatafān and then embraced Islam secretly. The Prophet ﷺ told him to try to break the enemy’s unity. Nu‘aym advised Banu Qurayẓah to demand hostages from Quraysh and Ghatafān, told Quraysh that Banu Qurayẓah might ask for hostages and warned them not to give any, and gave Ghatafān a similar message. When Quraysh and Ghatafān called Banu Qurayẓah out to fight, Banu Qurayẓah demanded hostages from their nobles, and Quraysh and Ghatafān refused.
+The storm and withdrawal: A cold wind arose at night, with gusts that tore up tents, overturned cooking pots, scattered belongings, and extinguished fires. Ḥudhayfah bin al-Yamān went at night to observe the Confederates’ camp. Abu Sufyan called his men to ride and withdraw, saying their mounts were perishing and their provisions were failing. Each group began to depart in the darkness, and by morning the camp was empty.
+The shift: The Messenger of Allah ﷺ said, “From now on, we will attack them and they will not attack us.” The lesson reads the battle as a strategic shift in which the Muslims would take the initiative.`,
     briefingHtml: `<div class="h-4"></div>
 <h2 class="seerah-h2">Summary</h2>
 <div class="h-4"></div>
@@ -19505,78 +17533,18 @@ The source places these events in the fifth year after the Hijrah and links them
 - Notable episodes include Abū Lubābah’s repentance and the subsequent passing of Sa‘d bin Mu‘ādh after his ruling.
 - The narrative is linked to verses in Sūrat al-Aḥzāb and, in the source’s framing, to the purification and strengthening of the Muslim community.
 `,
-    statementOfFactsText: `The Messenger of Allah [pbuh] bathed in the house of Umm Salamah.
-He appointed Ibn Umm Maktūm to oversee Madinah in his absence.
-He handed the banner to ‘Alī bin Abī Ṭālib.
-‘Alī bin Abī Ṭālib advanced ahead of the army until he approached the forts of Banu Qurayẓah.
-Reports mention that the Muslims were around three thousand men.
-There was a small number of horsemen from the Muhājirīn and Anṣār.
-He instructed that none should pray ‘Aṣr except in the territory of Banu Qurayẓah.
-Some Companions prayed ‘Aṣr on the way.
-Others delayed the prayer until they reached Banu Qurayẓah after sunset.
-He did not censure either group.
-The Muslims surrounded the forts of Banu Qurayẓah and laid siege to them.
-The Jews were well-fortified with supplies of food and water.
-They called for Abū Lubābah bin ‘Abd al-Munḍir.
-Abū Lubābah had ties of alliance and hospitality with them before Islam.
-Abū Lubābah entered their fort.
-Women and children wept before Abū Lubābah.
-They asked Abū Lubābah whether they should come down and submit to the judgment of Muḥammad [pbuh].
-Abū Lubābah gestured by placing his hand upon his throat, indicating slaughter.
-Abū Lubābah left the fort and returned to Madinah.
-Abū Lubābah went to the mosque and tied himself to a pillar.
-Abū Lubābah said that he would never again return to the dwellings of Banu Qurayẓah.
-‘Alī bin Abī Ṭālib and az-Zubayr bin al-‘Awwām advanced close to the fortifications.
-They called the people of Banu Qurayẓah to surrender.
-The Confederates had withdrawn.
-They agreed to submit to the judgment of the Messenger of Allah [pbuh] on the condition that he appoint someone from among their allies in al-Aws to pronounce the verdict.
-He ordered that the men of Banu Qurayẓah be brought out and bound under guard.
-He ordered that the women and children be kept apart.
-The Muslims guarded them.
-Muḥammad bin Maslamah al-Anṣārī was among those supervising them.
-The tribe of al-Aws had been allies of Banu Qurayẓah in the days of ignorance.
-The tribe of al-Aws asked the Prophet [pbuh] to show favour to Banu Qurayẓah.
-The Prophet [pbuh] had previously shown leniency to Banu Qaynuqā‘ at the intercession of ‘Abdullah bin Ubayy.
-He said that he would appoint a man from among al-Aws to judge them.
-They named Sa‘d bin Mu‘ādh.
-Sa‘d bin Mu‘ādh was the chief of al-Aws.
-Sa‘d bin Mu‘ādh had been wounded during the Battle of the Trench.
-Sa‘d bin Mu‘ādh was being treated in a tent in the mosque.
-Sa‘d bin Mu‘ādh was brought on a mount.
-Some men from Banu Qurayẓah asked Sa‘d bin Mu‘ādh to show leniency.
-When Sa‘d arrived, the Prophet [pbuh] told the people to stand up to receive their leader.
-It was said to Sa‘d that Banu Qurayẓah had accepted his judgment.
-Sa‘d asked whether his ruling was binding upon them, upon the Muslims, and upon the Messenger of Allah [pbuh], and they answered yes.
-Sa‘d ruled that the men be killed, the women and children taken captive, and the property divided.
-Trenches were dug in the marketplace of Madinah.
-The men of Banu Qurayẓah were brought out in groups and executed.
-Reports mention that around six to seven hundred men were killed.
-The women and children were taken as captives and distributed among the Muslims.
-Those who embraced Islam among them were spared and kept with their families and property.
-One woman from Banu Qurayẓah was executed for killing a Muslim fighter by dropping a millstone on him during the siege.
-Ḥuyayy bin Akhṭab, the chief of Banu Naḍīr, was executed.
-Ḥuyayy bin Akhṭab had come into the fortresses of Banu Qurayẓah.
-Many weapons and pieces of armour were taken, including swords, spears, shields, and coats of mail, along with properties and lands.
-A fifth of the spoils was set aside.
-The remainder of the spoils was distributed among the fighters.
-A horseman received three shares and a man on foot received one share.
-Some of the captives were later exchanged in Najd for horses and weapons.
-Rayḥānah bint ‘Amr was among the captives.
-The Prophet [pbuh] chose Rayḥānah bint ‘Amr for himself.
-Reports differ whether he freed and married Rayḥānah bint ‘Amr or kept her as part of what his right hand possessed.
-Rayḥānah bint ‘Amr died during the Prophet’s lifetime and was buried in al-Baqī‘.
-Khallād bin Suwayd was killed when a woman from Banu Qurayẓah dropped a millstone on him.
-Abū Sinān bin Miḥṣan died during those days.
-After Sa‘d bin Mu‘ādh had given his judgment, the vein in his arm reopened and bled heavily.
-Sa‘d bin Mu‘ādh was in a tent in the mosque when the bleeding occurred.
-The blood ran into a neighbouring tent belonging to Banu Ghifār.
-Sa‘d bin Mu‘ādh’s wound continued to bleed until he died.
-Abū Lubābah remained tied to the pillar of the mosque for a number of days.
-His family untied Abū Lubābah at the times of prayer and then he bound himself again.
-The people went to release Abū Lubābah, but he said that he would not be untied except by the Messenger of Allah [pbuh].
-The Prophet [pbuh] came and untied Abū Lubābah with his own hand.
-The expedition against Banu Qurayẓah took place in the fifth year after Hijrah.
-The expedition occurred soon after the Confederates had withdrawn.`,
+    statementOfFactsText: `The march on Banu Qurayẓah: According to the sources used in this lesson, the expedition followed a divine command conveyed to the Prophet ﷺ immediately after the Confederates withdrew. He bathed in the house of Umm Salamah, appointed Ibn Umm Maktūm over Madinah, and gave the banner to ‘Alī bin Abī Ṭālib, who advanced ahead toward the forts. Reports mention around three thousand Muslims, with a small number of horsemen from the Muhājirīn and Anṣār. The expedition was in the fifth year after Hijrah, soon after the withdrawal. The lesson links the narrative to verses in Sūrat al-Aḥzāb.
+The ‘Aṣr order: He instructed that none should pray ‘Aṣr except in the territory of Banu Qurayẓah. Some Companions prayed ‘Aṣr on the way. Others delayed it until they reached Banu Qurayẓah after sunset. He did not censure either group.
+The siege: The Muslims surrounded the forts and laid siege. The Jews were well fortified, with food and water. They called for Abū Lubābah bin ‘Abd al-Munḍir, who had ties of alliance and hospitality with them before Islam. He entered the fort. Women and children wept before him, and they asked whether they should come down and submit to the judgment of Muḥammad ﷺ. He gestured with his hand on his throat, indicating slaughter.
+Abū Lubābah’s repentance: Abū Lubābah left the fort, returned to Madinah, went to the mosque, and tied himself to a pillar. He said he would never again return to the dwellings of Banu Qurayẓah. He remained tied for a number of days. His family untied him at the times of prayer, and he bound himself again. He refused to be untied except by the Messenger of Allah ﷺ, who came and untied him with his own hand.
+Surrender: ‘Alī bin Abī Ṭālib and az-Zubayr bin al-‘Awwām advanced close to the fortifications and called Banu Qurayẓah to surrender. The Confederates had withdrawn. Banu Qurayẓah agreed to submit to the judgment of the Messenger of Allah ﷺ on condition that he appoint someone from their allies in al-Aws to pronounce the verdict.
+Custody: He ordered the men brought out and bound under guard, and the women and children kept apart. The Muslims guarded them. Muḥammad bin Maslamah al-Anṣārī was among those supervising them.
+Sa‘d appointed: Al-Aws had been allies of Banu Qurayẓah in the days of ignorance and asked the Prophet ﷺ to show them favour. He had previously shown leniency to Banu Qaynuqā‘ at the intercession of ‘Abdullah bin Ubayy. He said he would appoint a man from al-Aws. They named Sa‘d bin Mu‘ādh, chief of al-Aws, who had been wounded in the Battle of the Trench and was being treated in a tent in the mosque. He was brought on a mount. Some men of Banu Qurayẓah asked him to show leniency. When he arrived, the Prophet ﷺ told the people to stand to receive their leader.
+The verdict: It was said to Sa‘d that Banu Qurayẓah had accepted his judgment. He asked whether his ruling was binding upon them, upon the Muslims, and upon the Messenger of Allah ﷺ, and they answered yes. He ruled that the men be killed, the women and children taken captive, and the property divided. The lesson says the Prophet ﷺ affirmed this verdict.
+The executions: Trenches were dug in the marketplace of Madinah, and the men were brought out in groups and executed. Reports mention that around six to seven hundred men were killed. Those who embraced Islam were spared and kept with their families and property. One woman was executed for killing a Muslim fighter by dropping a millstone on him during the siege. Khallād bin Suwayd was killed when a woman of Banu Qurayẓah dropped a millstone on him. Ḥuyayy bin Akhṭab, chief of Banu Naḍīr, who had come into the fortresses of Banu Qurayẓah, was executed.
+The spoils: Many weapons and pieces of armour were taken, including swords, spears, shields, and coats of mail, along with properties and lands. A fifth was set aside, and the remainder was distributed among the fighters. A horseman received three shares and a man on foot one share. Some captives were later exchanged in Najd for horses and weapons.
+Rayḥānah: Rayḥānah bint ‘Amr was among the captives, and the Prophet ﷺ chose her for himself. Reports differ on whether he freed and married her or kept her as part of what his right hand possessed. She died during his lifetime and was buried in al-Baqī‘.
+Sa‘d’s death: After Sa‘d bin Mu‘ādh gave his judgment, the vein in his arm reopened and bled heavily while he was in a tent in the mosque. The blood ran into a neighbouring tent of Banu Ghifār, and the wound continued to bleed until he died. Abū Sinān bin Miḥṣan died during those days.`,
     briefingHtml: `<div class="h-4"></div>
 <h2 class="seerah-h2">Overview</h2>
 <div class="h-4"></div>
@@ -19959,88 +17927,18 @@ Though a minor military engagement, the Ghazwah of Banū al-Muṣṭaliq proved 
 2. Purifying the Prophet’s ﷺ household: The slander against ‘Ā’ishah was definitively refuted by revelation, cementing her honor and warning against false speech.
 3. Establishing divine law: Verses in Sūrat an-Nūr set clear laws and social ethics regarding accusation, chastity, and protection of honor, shaping the community’s moral fabric.
 `,
-    statementOfFactsText: `In Sha‘bān of the sixth year after Hijrah, news reached the Messenger of Allah [pbuh] that al-Ḥārith ibn Dirār, the chief of Banū al-Muṣṭaliq, had gathered his people and some allied Arabs with the intention of attacking Madinah.
-The Prophet [pbuh] sent a man to verify the report.
-He met al-Ḥārith, who did not conceal that he was preparing for war.
-The enemy dispatched a scout toward the Muslim positions, who was captured by the Muslims and killed.
-The Messenger of Allah [pbuh] ordered the Muslims to prepare for battle.
-According to reports, he appointed Zayd bin Ḥārithah over Madinah in his absence.
-Banners were given.
-It is related that Abū Bakr carried the banner of the Muhājirūn.
-It is related that Sa‘d bin ‘Ubādah carried the banner of the Anṣār.
-The two forces met at a watering place known as al-Muraysi‘, in the territory of Banū al-Muṣṭaliq.
-There was an exchange of arrows.
-The Muslims advanced.
-Some of the enemy were killed.
-Many were taken prisoner.
-A large amount of property came into Muslim hands.
-Reports mention that only one Muslim fell, killed accidentally by a fellow Muslim from among the Helpers.
-Among the captives was Juwayriyyah bint al-Ḥārith, the daughter of the chief of Banū al-Muṣṭaliq.
-Her share of the spoils fell to Thābit bin Qays ibn Shamās or to one of his cousins.
-She sought to ransom herself.
-She approached the Messenger of Allah [pbuh].
-He freed her and married her.
-When the Muslims heard of this marriage, many of them set free the captives of Banū al-Muṣṭaliq.
-The Messenger of Allah [pbuh] later married Zaynab bint Jaḥsh after her separation from Zayd bin Ḥārithah.
-As the Muslims were returning from the campaign, a quarrel broke out between a man from the Muhājirūn and a man from the Anṣār over water or access to the spring.
-Each of them called out to his group.
-Voices were raised.
-The words of the pre-Islamic period were mentioned.
-‘Abdullāh bin Ubayy said: “They have crowded us in our own land.”
-It is related that he said: “When we return to Madinah, the more honourable will surely expel the meaner from it.”
-When news of his words reached the Messenger of Allah [pbuh], ‘Umar asked permission to kill him.
-The Prophet [pbuh] refused.
-He ordered that the caravan depart immediately, at an unusual time.
-He led the army in continuous travel.
-When they approached Madinah, ‘Abdullāh, the son of ‘Abdullāh bin Ubayy, stood at the entrance to the city with his sword and prevented his father from entering.
-When the Prophet [pbuh] was informed, he allowed ‘Abdullāh bin Ubayy to enter the city and ordered his son to let him pass.
-‘Ā’ishah bint Abī Bakr [r] accompanied the Prophet [pbuh] on that journey.
-When the army was returning and had camped near Madinah, she went out at night to relieve herself.
-On her way back, she realised that her necklace was missing.
-She went back to search for it.
-While she was away, the men responsible for carrying her litter lifted it and placed it on the camel, supposing she was inside it.
-She was light in weight.
-The women used to be carried in covered howdahs.
-The army then moved, leaving her behind.
-She did not find anyone when she returned.
-She sat in the place where the army had camped.
-Sleep overcame her.
-Ṣafwān bin al-Mu‘aṭṭal as-Sulamī adh-Dhakwānī used to travel behind the army.
-When he arrived at that place in the morning, he saw someone sleeping and recognised her.
-He had seen her before the verse of the veil was revealed.
-When he recognised her, he said: “Innā lillāhi wa innā ilayhi rāji‘ūn.”
-She woke up and covered herself with her cloak.
-He did not speak to her with any word other than that.
-He brought his camel near, placed his foot so that she could mount, and then led the camel.
-They reached the Muslims when they had halted during the day.
-‘Abdullāh bin Ubayy and those who followed him spread words of slander against ‘Ā’ishah.
-A number of Muslims repeated some of what they heard.
-When they reached Madinah, ‘Ā’ishah [r] fell ill.
-He would enter, give salām, ask how she was, and then leave.
-After some days, she went out with Umm Mistah to relieve herself.
-On their return, Umm Mistah stumbled and cursed her own son.
-‘Ā’ishah [r] reproached her for cursing a man who had been present at Badr.
-Umm Mistah replied that he had taken part in spreading the slander about her.
-She asked the Messenger of Allah [pbuh] to allow her to go to her parents’ house.
-She went to her parents.
-She asked her mother about what was being said.
-Her mother told her to take it lightly.
-She wept that night and the following morning.
-The Messenger of Allah [pbuh] gathered some of his Companions and consulted them.
-He called for Barīrah, the servant of ‘Ā’ishah, and asked her concerning what she knew.
-She testified only to good.
-The Prophet [pbuh] stood on the pulpit and addressed the people.
-The people of al-Aws and al-Khazraj spoke, and their voices were raised.
-He calmed them.
-He went to ‘Ā’ishah [r] at her parents’ house.
-She asked her father to answer on her behalf; he said that he did not know what to say.
-She asked her mother; she likewise said she did not know what to say.
-She recited: “So patience is most fitting, and it is Allah Whose help is sought against what you describe.”
-He recited the verses revealed in Sūrat an-Nūr regarding the incident.
-It is related that Miṣṭaḥ bin Uthāthah was flogged eighty lashes for false accusation.
-It is related that Ḥassān bin Thābit was flogged eighty lashes for false accusation.
-It is related that Ḥamnah bint Jaḥsh was flogged eighty lashes for false accusation.
-It is related that about a month after this, the Prophet [pbuh] said to ‘Umar bin al-Khaṭṭāb words to the effect that if he had ordered the man to be killed at the beginning many nobles would have defended him, but that today, if he were to command his killing, they would carry it out.`,
+    statementOfFactsText: `Banū al-Muṣṭaliq: In Sha‘bān of the sixth year after Hijrah, news reached the Messenger of Allah ﷺ that al-Ḥārith ibn Dirār, chief of Banū al-Muṣṭaliq, had gathered his people and some allied Arabs to attack Madinah. The Prophet ﷺ sent a man to verify the report. He met al-Ḥārith, who did not conceal that he was preparing for war. The enemy sent a scout toward the Muslim positions; the Muslims captured and killed him. The Messenger of Allah ﷺ ordered the Muslims to prepare for battle.
+Al-Muraysi‘: According to reports, he appointed Zayd bin Ḥārithah over Madinah. Banners were given. It is related that Abū Bakr carried the banner of the Muhājirūn and Sa‘d bin ‘Ubādah the banner of the Anṣār. The forces met at the watering place of al-Muraysi‘, in the territory of Banū al-Muṣṭaliq. There was an exchange of arrows, the Muslims advanced, some of the enemy were killed, many were taken prisoner, and a large amount of property came into Muslim hands. Reports mention that only one Muslim fell, killed accidentally by a fellow Muslim from the Helpers.
+Juwayriyyah: Among the captives was Juwayriyyah bint al-Ḥārith, daughter of the chief of Banū al-Muṣṭaliq. Her share fell to Thābit bin Qays ibn Shamās or to one of his cousins. She sought to ransom herself and approached the Messenger of Allah ﷺ. He freed her and married her. When the Muslims heard of the marriage, many of them set free the captives of Banū al-Muṣṭaliq. The lesson says this contributed to reconciliation and to acceptance of Islam among her people.
+Zaynab bint Jaḥsh: The Messenger of Allah ﷺ later married Zaynab bint Jaḥsh after her separation from Zayd bin Ḥārithah.
+The quarrel: On the return, a quarrel broke out between a man of the Muhājirūn and a man of the Anṣār over water or access to the spring. Each called out to his group, voices were raised, and the words of the pre-Islamic period were mentioned. ‘Abdullāh bin Ubayy said, “They have crowded us in our own land.” It is related that he said, “When we return to Madinah, the more honourable will surely expel the meaner from it.” When this reached the Messenger of Allah ﷺ, ‘Umar asked permission to kill him, and the Prophet ﷺ refused. He ordered the caravan to depart immediately, at an unusual time, and led the army in continuous travel. The lesson says he contained the sedition with restraint, avoiding an action that could be misrepresented as targeting his own Companions.
+At the gate of Madinah: As they approached Madinah, ‘Abdullāh, the son of ‘Abdullāh bin Ubayy, stood at the entrance with his sword and prevented his father from entering. When the Prophet ﷺ was informed, he allowed ‘Abdullāh bin Ubayy to enter and ordered the son to let him pass.
+‘Ā’ishah left behind: ‘Ā’ishah bint Abī Bakr [r] accompanied the Prophet ﷺ. When the army camped near Madinah on the return, she went out at night to relieve herself and, on the way back, realised her necklace was missing. She went to search for it. The men who carried her litter lifted it onto the camel, supposing she was inside; she was light, and the women were carried in covered howdahs. The army moved and left her. She found no one, sat where the army had camped, and sleep overcame her.
+Ṣafwān: Ṣafwān bin al-Mu‘aṭṭal as-Sulamī adh-Dhakwānī used to travel behind the army. In the morning he saw someone sleeping and recognised her. He had seen her before the verse of the veil was revealed. He said, “Innā lillāhi wa innā ilayhi rāji‘ūn.” She woke and covered herself with her cloak. He spoke no other word to her. He brought his camel near, placed his foot so she could mount, and led the camel. They reached the Muslims when the army had halted during the day.
+The slander: ‘Abdullāh bin Ubayy and those who followed him spread slander against ‘Ā’ishah, and a number of Muslims repeated some of what they heard. In Madinah she fell ill. The Prophet ﷺ would enter, give salām, ask how she was, and leave. After some days she went out with Umm Mistah. On the return Umm Mistah stumbled and cursed her own son. ‘Ā’ishah reproached her for cursing a man who had been present at Badr. Umm Mistah replied that he had taken part in spreading the slander. ‘Ā’ishah asked to go to her parents’ house, went, and asked her mother, who told her to take it lightly. She wept that night and the next morning.
+Consultation and revelation: The Messenger of Allah ﷺ gathered some Companions and consulted them. He called Barīrah, ‘Ā’ishah’s servant, and asked what she knew; she testified only to good. He stood on the pulpit and addressed the people. The people of al-Aws and al-Khazraj spoke and raised their voices, and he calmed them. He went to ‘Ā’ishah at her parents’ house. She asked her father to answer for her, and he said he did not know what to say; her mother said the same. She recited, “So patience is most fitting, and it is Allah Whose help is sought against what you describe.” He recited the verses revealed in Sūrat an-Nūr regarding the incident. The lesson says this revelation ended the slander and established lasting legal and moral protections.
+The flogging: It is related that Miṣṭaḥ bin Uthāthah, Ḥassān bin Thābit, and Ḥamnah bint Jaḥsh were each flogged eighty lashes for false accusation.
+The later remark to ‘Umar: It is related that about a month afterward the Prophet ﷺ said to ‘Umar bin al-Khaṭṭāb words to the effect that if he had ordered the man killed at the beginning, many nobles would have defended him, but that if he were to command his killing now, they would carry it out.`,
     briefingHtml: `<div class="h-4"></div>
 <h2 class="seerah-h2">Overview</h2>
 <div class="h-4"></div>
@@ -20371,52 +18269,12 @@ The events of 6 AH illustrate a multifaceted strategy for consolidation and secu
 - **‘Ukl/‘Uraynah**: A tribal group whose men apostatized, murdered the Prophet’s shepherd, and were punished.
 - **al-Ḥudaybiyyah**: A landmark truce between the Muslims and Quraysh that publicly recognized the Muslims’ political standing.
 `,
-    statementOfFactsText: `After the Ghazwah of Banī al-Muṣṭaliq, the Messenger of Allāh [pbuh] dispatched ‘Abd al-Raḥmān bin ‘Awf to Dūmat al-Jandal in Sha‘bān of year 6 AH.
-The Messenger of Allāh [pbuh] summoned ‘Abd al-Raḥmān bin ‘Awf, took his hand, and invoked blessings for him.
-The Messenger of Allāh [pbuh] instructed ‘Abd al-Raḥmān to act with forbearance and magnanimity.
-The Messenger of Allāh [pbuh] instructed ‘Abd al-Raḥmān to call the people first to Allāh and His Messenger before any fighting.
-‘Abd al-Raḥmān stayed among the people of Dūmat al-Jandal for some days.
-‘Abd al-Raḥmān invited the people of Dūmat al-Jandal to Islām.
-The people of Dūmat al-Jandal responded and entered the religion of Allāh.
-Tamāḍur bint al-Aṣbagh, the chief’s daughter, was married to ‘Abd al-Raḥmān.
-
-In the same month and year, ‘Alī bin Abī Ṭālib led a detachment toward Fadak, where Banū Sa‘d bin Bakr were located.
-The Muslims marched by day and concealed themselves by night.
-On the way, they captured a scout from the enemy.
-The captured scout admitted that he had been sent to Khaybar to seek assistance in return for dates.
-‘Alī and his Companions raided the encampment.
-The enemy had fled with their chief, Wabr bin ‘Alīm.
-The Muslims seized about five hundred camels.
-The Muslims seized around two hundred sheep.
-
-An expedition was sent against the Fazārah clan in Ramaḍān of year 6 AH.
-In some narrations, the expedition was led by Abū Bakr al-Ṣiddīq.
-In other narrations, the expedition was led by Zayd bin Ḥārithah.
-After the morning prayer, the detachment was ordered to launch its raid.
-Some of the enemy were killed.
-Others were taken captive.
-Among the captives was Umm Qirfa.
-The daughter of Umm Qirfa was taken captive and later sent to Makkah.
-The daughter of Umm Qirfa was exchanged as ransom for Muslim prisoners.
-
-Anas bin Mālik related that some men from ‘Ukl—or ‘Uraynah—came to the Messenger of Allāh [pbuh] in Madinah and embraced Islām.
-Those men found the climate of Madinah difficult, fell ill, and complained.
-The Prophet [pbuh] permitted them to go to the camels of charity outside the city.
-The Prophet [pbuh] permitted them to drink from the camels’ milk and urine until they recovered.
-Those men apostatized.
-Those men attacked the shepherd of the Prophet [pbuh].
-Those men killed the shepherd.
-Those men drove off the camels.
-The Messenger of Allāh [pbuh] sent men in pursuit of them under the leadership of Kurz bin Jābir al-Fihrī.
-Those men were captured and brought back.
-The Prophet [pbuh] ordered that their hands and feet be cut off.
-The Prophet [pbuh] ordered that their eyes be branded.
-Those men were left on the rocky ground until they died.
-
-Biographical reports mention that a small expedition was sent against Abū Sufyān.
-‘Amr bin Umayyah al-Ḍamrī and Salamah bin Abī Salamah were dispatched to attempt the killing of Abū Sufyān.
-‘Amr bin Umayyah al-Ḍamrī and Salamah bin Abī Salamah did not reach Abū Sufyān.
-‘Amr bin Umayyah al-Ḍamrī and Salamah bin Abī Salamah encountered and killed several polytheists on their journey.`,
+    statementOfFactsText: `Dūmat al-Jandal: After the Ghazwah of Banī al-Muṣṭaliq, in Sha‘bān of 6 AH, the Messenger of Allāh ﷺ dispatched ‘Abd al-Raḥmān bin ‘Awf to Dūmat al-Jandal. He took ‘Abd al-Raḥmān’s hand, invoked blessings for him, and instructed him to act with forbearance and magnanimity and to call the people first to Allāh and His Messenger before any fighting. ‘Abd al-Raḥmān stayed some days, invited the people, and they entered the religion of Allāh. Tamāḍur bint al-Aṣbagh, the chief’s daughter, was married to him.
+Fadak: In the same month and year, ‘Alī bin Abī Ṭālib led a detachment toward Fadak, where Banū Sa‘d bin Bakr were located. The Muslims marched by day and concealed themselves by night. They captured a scout who admitted he had been sent to Khaybar to seek assistance in return for dates. ‘Alī and his Companions raided the encampment. The enemy had fled with their chief, Wabr bin ‘Alīm. The Muslims seized about five hundred camels and around two hundred sheep.
+The Fazārah expedition: An expedition was sent against the Fazārah clan in Ramaḍān of 6 AH. In some narrations Abū Bakr al-Ṣiddīq led it; in others, Zayd bin Ḥārithah. After the morning prayer the detachment was ordered to raid. Some of the enemy were killed and others taken captive. Among the captives was Umm Qirfa. Her daughter was taken captive, later sent to Makkah, and exchanged as ransom for Muslim prisoners.
+‘Ukl or ‘Uraynah: Anas bin Mālik related that some men from ‘Ukl—or ‘Uraynah—came to the Messenger of Allāh ﷺ in Madinah and embraced Islām. They found the climate difficult, fell ill, and complained. He permitted them to go to the camels of charity outside the city and to drink the camels’ milk and urine until they recovered. They apostatized, attacked the Prophet’s shepherd, killed him, and drove off the camels. He sent men in pursuit under Kurz bin Jābir al-Fihrī. The men were captured and brought back. He ordered their hands and feet cut off and their eyes branded, and they were left on the rocky ground until they died.
+The attempt on Abū Sufyān: Biographical reports mention that a small expedition was sent against Abū Sufyān. ‘Amr bin Umayyah al-Ḍamrī and Salamah bin Abī Salamah were dispatched to attempt his killing. They did not reach him. On the journey they encountered and killed several polytheists.
+The year’s pattern: The lesson says 6 AH focused on targeted, mission-based actions rather than major battles, that diplomacy and outreach succeeded alongside pre-emptive and punitive measures, and that firm responses to treachery and plots helped deter future threats and prepare the ground for the truce of al-Ḥudaybiyyah.`,
     briefingHtml: `<div class="h-4"></div>
 <h2 class="seerah-h2">Lesson Purpose</h2>
 <p class="seerah-p">Outline key missions of 6 AH—diplomatic, pre-emptive, punitive, and covert—to show how they helped secure Madinah, deter threats, and set the stage for al-Ḥudaybiyyah.</p>
@@ -20654,64 +18512,18 @@ The victory lay in peace and opportunity. The truce significantly reduced open c
 - The case of Abū Jandal tested adherence to the agreement and highlighted the community’s emotional trial.
 - The Qur’ān framed the outcome as a “clear conquest,” opening space for stability, alliances, and wider engagement across Arabia.
 `,
-    statementOfFactsText: `The Treaty of al-Ḥudaybiyah occurred in Dhū al-Qa‘dah, 6 AH.
-In the sixth year after Hijrah, the Prophet set out toward Makkah at the head of around one thousand four hundred Muslims.
-He was accompanied by his wife Umm Salamah.
-The Muslims carried no weapons except sheathed swords.
-Ibn Umm Maktūm was appointed to oversee Madinah in the Prophet’s absence.
-At Dhū’l-Ḥulayfah, the sacrificial animals were garlanded.
-At Dhū’l-Ḥulayfah, all the believers entered iḥrām.
-A scout was sent ahead to gather intelligence.
-The scout returned with news that Quraysh had mobilized a large force, including many of their slaves, to block the way.
-The Muslims agreed that they would not fight anyone unless prevented from performing the pilgrimage.
-Quraysh dispatched two hundred horsemen under Khālid bin al-Walīd to monitor the Muslims.
-The Muslims performed the prayer of fear while under threat.
-They changed their route, avoiding the main approach and taking a rugged, rocky path.
-When they reached Thaniyat al-Marār, the Prophet’s camel knelt and refused to move.
-The Muslims camped at the far side of al-Ḥudaybiyah, near a meager well.
-Budayl bin Warqā’ al-Khuza‘ī and other leaders of Khuza‘ah, who were allies of the Prophet, came and asked about his purpose.
-He said he had not come for war, but only to perform ‘Umrah in the Sacred Sanctuary.
-Quraysh sent Mikraz bin Ḥafs, and he returned with the same reply.
-Al-Ḥulays bin ‘Alqamah, leader of the Ḥums, came after Mikraz.
-‘Urwah bin Mas‘ūd al-Thaqafī came to negotiate.
-Al-Mughīrah bin Shu‘bah struck ‘Urwah’s hand with the flat of his sword when ‘Urwah reached out to touch the Prophet’s beard.
-Some young men of Quraysh infiltrated the Muslim camp.
-Muḥammad bin Maslamah, commander of the guards, captured them.
-The Messenger of Allāh released them.
-The Prophet asked ‘Umar bin al-Khaṭṭāb to go to the Qurayshite notables.
-‘Umar explained that he had no strong clan protection in Makkah.
-‘Umar suggested ‘Uthmān bin ‘Affān instead.
-‘Uthmān conveyed to Abū Sufyān and the chiefs that the Muslims had come only to honor the House and worship, not to fight.
-Quraysh refused to let the Muslims enter that year.
-Quraysh offered ‘Uthmān the chance to circumambulate the Ka‘bah alone.
-‘Uthmān refused to circumambulate the Ka‘bah while the Prophet was prevented.
-A rumor spread in the Muslim camp that ‘Uthmān had been killed.
-The Prophet called the believers to pledge under a tree that they would not flee.
-This is the Bay‘at al-Riḍwān.
-Abū Sinān al-Asadī and Salamah bin al-Akwa‘ were among the first to pledge.
-The Prophet took the pledge with his right hand and then placed his left hand in his right on behalf of ‘Uthmān.
-Suhayl bin ‘Amr came as Quraysh’s representative to agree to a peace treaty.
-The Muslims would return to Madinah that year and come back the following year for ‘Umrah, staying no more than three days in Makkah.
-They would bring no weapons except sheathed swords kept in their bags.
-There would be no warfare between the two sides for ten years.
-If anyone from Quraysh came to Muḥammad without the permission of his guardian, he would be returned to Quraysh.
-If any of those with Muḥammad went back to Quraysh, they would not be returned.
-Any tribe was free to ally with Muḥammad or with Quraysh.
-When ‘Alī bin Abī Ṭālib wrote “Bismillāh al-Raḥmān al-Raḥīm,” Suhayl objected and asked him to write “Bi-smika Allāhumma.”
-Suhayl objected to “Muḥammad, the Messenger of Allāh,” and asked to write “Muḥammad son of ‘Abdullāh.”
-The Prophet erased the words “the Messenger of Allāh” and dictated “Muḥammad son of ‘Abdullāh.”
-While the treaty was being finalized, Suhayl’s son Abū Jandal arrived, dragging his chains, having escaped from Makkah.
-Suhayl insisted that the terms had already been agreed verbally and that Abū Jandal be returned.
-Abū Jandal was taken back to Makkah in chains.
-After the treaty was concluded, the Prophet ordered his Companions to slaughter their sacrificial animals and shave or shorten their hair.
-Umm Salamah advised the Prophet to go out, slaughter his animal, and have his head shaved without speaking to them.
-It was established that a camel suffices for seven men, and likewise a cow for seven, in sacrificial rites.
-During this journey, Ka‘b bin ‘Ujrah, who was in iḥrām and suffering from a severe condition on his head, was permitted to shave his head with fidyah: fasting three days, feeding six needy people, or slaughtering one sheep.
-Around this time, believing women emigrated to Madinah seeking refuge.
-When their families demanded that they be returned under the treaty’s terms, the Prophet declined to return them.
-‘Umar bin al-Khaṭṭāb divorced two such wives.
-One of these women later married Mu‘āwiyah bin Abī Sufyān.
-The other later married Ṣafwān bin Umayyah.`,
+    statementOfFactsText: `Setting out: The Treaty of al-Ḥudaybiyah was in Dhū al-Qa‘dah, 6 AH. In the sixth year after Hijrah the Prophet set out toward Makkah with around one thousand four hundred Muslims, accompanied by his wife Umm Salamah. They carried no weapons except sheathed swords. Ibn Umm Maktūm was left to oversee Madinah. At Dhū’l-Ḥulayfah the sacrificial animals were garlanded and the believers entered iḥrām. The lesson says the journey was undertaken with clear signs of peaceful intent, based on a vision affirmed by revelation.
+Quraysh block the road: A scout sent ahead returned with news that Quraysh had mobilized a large force, including many of their slaves, to block the way. The Muslims agreed they would not fight anyone unless prevented from performing the pilgrimage. Quraysh sent two hundred horsemen under Khālid bin al-Walīd to monitor them. The Muslims performed the prayer of fear while under threat, then changed route, avoiding the main approach and taking a rugged, rocky path.
+The camp: When they reached Thaniyat al-Marār, the Prophet’s camel knelt and refused to move. The Muslims camped at the far side of al-Ḥudaybiyah, near a meager well.
+Envoys: Budayl bin Warqā’ al-Khuza‘ī and other leaders of Khuza‘ah, allies of the Prophet, came and asked his purpose. He said he had not come for war, but only to perform ‘Umrah in the Sacred Sanctuary. Quraysh sent Mikraz bin Ḥafs, who returned with the same reply. Al-Ḥulays bin ‘Alqamah, leader of the Ḥums, came after Mikraz. ‘Urwah bin Mas‘ūd al-Thaqafī came to negotiate. When ‘Urwah reached out to touch the Prophet’s beard, al-Mughīrah bin Shu‘bah struck his hand with the flat of his sword.
+The young men and ‘Uthmān: Some young men of Quraysh infiltrated the Muslim camp. Muḥammad bin Maslamah, commander of the guards, captured them, and the Messenger of Allāh released them. The Prophet asked ‘Umar bin al-Khaṭṭāb to go to the Qurayshite notables. ‘Umar explained that he had no strong clan protection in Makkah and suggested ‘Uthmān bin ‘Affān. ‘Uthmān told Abū Sufyān and the chiefs that the Muslims had come only to honor the House and worship, not to fight. Quraysh refused to let the Muslims enter that year and offered ‘Uthmān the chance to circumambulate the Ka‘bah alone. He refused to do so while the Prophet was prevented.
+Bay‘at al-Riḍwān: A rumor spread that ‘Uthmān had been killed. The Prophet called the believers to pledge under a tree that they would not flee. This is the Bay‘at al-Riḍwān. Abū Sinān al-Asadī and Salamah bin al-Akwa‘ were among the first to pledge. The Prophet took the pledge with his right hand, then placed his left hand in his right on behalf of ‘Uthmān. The lesson says the pledge showed unity and resolve and shaped Quraysh’s calculations toward a negotiated peace.
+The terms: Suhayl bin ‘Amr came as Quraysh’s representative. The Muslims would return to Madinah that year and come back the following year for ‘Umrah, staying no more than three days, bringing no weapons except sheathed swords kept in their bags. There would be no warfare for ten years. Anyone from Quraysh who came to Muḥammad without his guardian’s permission would be returned; anyone with Muḥammad who went back to Quraysh would not be returned. Any tribe was free to ally with Muḥammad or with Quraysh. The lesson says the phrasing compromises and the extradition clause were painful yet accepted to secure a broader truce.
+The document: When ‘Alī bin Abī Ṭālib wrote “Bismillāh al-Raḥmān al-Raḥīm,” Suhayl objected and asked for “Bi-smika Allāhumma.” Suhayl objected to “Muḥammad, the Messenger of Allāh,” and asked for “Muḥammad son of ‘Abdullāh.” The Prophet erased “the Messenger of Allāh” and dictated “Muḥammad son of ‘Abdullāh.”
+Abū Jandal: While the treaty was being finalized, Suhayl’s son Abū Jandal arrived in chains, having escaped from Makkah. Suhayl insisted the terms had already been agreed verbally and that Abū Jandal be returned. Abū Jandal was taken back to Makkah in chains. The lesson says his case tested adherence to the agreement.
+Leaving iḥrām: After the treaty, the Prophet ordered the Companions to slaughter their sacrificial animals and shave or shorten their hair. Umm Salamah advised him to go out, slaughter his animal, and have his head shaved without speaking to them. It was established that a camel suffices for seven men, and likewise a cow, in sacrificial rites. During the journey Ka‘b bin ‘Ujrah, in iḥrām and suffering a severe condition on his head, was permitted to shave with a fidyah: fasting three days, feeding six needy people, or slaughtering one sheep.
+Believing women: Around this time, believing women emigrated to Madinah seeking refuge. When their families demanded their return under the treaty, the Prophet declined to return them. ‘Umar bin al-Khaṭṭāb divorced two such wives. One later married Mu‘āwiyah bin Abī Sufyān, and the other later married Ṣafwān bin Umayyah.
+A clear conquest: The lesson says the Qur’ān framed the outcome as a clear conquest, opening space for stability, alliances, and wider engagement across Arabia.`,
     briefingHtml: `<div class="h-4"></div>
 <h2 class="seerah-h2">Lesson Overview</h2>
 <div class="h-4"></div>
@@ -20959,23 +18771,12 @@ The aftermath of the Treaty of Al-Hudaybiyah was marked by a clear decline in Qu
 - **Saif al-Baḥr**: A strategic coastal point on Quraysh’s trade route where Abū Baṣīr and companions based their independent operations.
 - **“Manifest Victory” (Fatḥ Mubīn)**: The Qur’ānic description in 48:1 of the outcome associated with the treaty, conveying its decisive benefit for the Muslim community.
 `,
-    statementOfFactsText: `The Prophet [pbuh] went to al-Hudaybiyah with around 1,400 men.
-Two years later, when he set out to Makkah, he marched with 10,000 believers.
-The treaty included a clause stipulating a ten-year cessation of hostilities.
-The treaty required the return of men from Quraysh who came to the Prophet [pbuh] without their guardians’ permission.
-After the Prophet [pbuh] returned to Madinah, Abū Baṣīr arrived seeking refuge.
-Quraysh sent two men demanding Abū Baṣīr’s return, and the Prophet [pbuh] handed him over in compliance with the treaty.
-On the way, Abū Baṣīr killed one of his escorts, and the other fled to Madinah.
-Abū Baṣīr left Madinah of his own accord and settled at Saif al-Baḥr, on the coastal route taken by Quraysh caravans.
-Other Muslims in Makkah began escaping to join Abū Baṣīr, among them Abū Jandal bin Suhayl.
-A group formed at Saif al-Baḥr that intercepted Quraysh caravans and seized their goods.
-The Prophet [pbuh], bound by the treaty, had not dispatched the group at Saif al-Baḥr.
-Quraysh wrote to the Prophet [pbuh] requesting that he summon this group to Madinah and to admit anyone who came to him from them, on condition that they would be safe and not returned.
-The Prophet [pbuh] sent for the band at Saif al-Baḥr; they came to Madinah and joined the Muslims.
-The Muslims were barred from entering the Sacred Sanctuary that year despite having donned iḥrām and bringing sacrificial animals.
-In the period following al-Hudaybiyah and after the campaign of Khaybar, shortly before the conquest of Makkah, ʿAmr bin al-ʿĀṣ embraced Islam and migrated to Madinah.
-In the period following al-Hudaybiyah and after the campaign of Khaybar, shortly before the conquest of Makkah, Khālid bin al-Walīd embraced Islam and migrated to Madinah.
-In the period following al-Hudaybiyah and after the campaign of Khaybar, shortly before the conquest of Makkah, ʿUthmān bin Ṭalḥah embraced Islam and migrated to Madinah.`,
+    statementOfFactsText: `From 1,400 to 10,000: The Prophet ﷺ went to al-Hudaybiyah with around 1,400 men. Two years later, when he set out to Makkah, he marched with 10,000 believers.
+The truce: The treaty included a ten-year cessation of hostilities and required the return of men from Quraysh who came to the Prophet ﷺ without their guardians’ permission. The lesson says al-Hudaybiyah led Quraysh to recognize the Muslims as a legitimate political community and shifted the conflict toward diplomacy, and that peace enabled open dialogue and contributed to a rapid increase in conversions.
+Abū Baṣīr: After the Prophet ﷺ returned to Madinah, Abū Baṣīr arrived seeking refuge. Quraysh sent two men demanding his return, and the Prophet ﷺ handed him over in compliance with the treaty. On the way Abū Baṣīr killed one escort, and the other fled to Madinah. Abū Baṣīr then left Madinah of his own accord and settled at Saif al-Baḥr, on the coastal route of Quraysh caravans.
+The band at Saif al-Baḥr: Other Muslims in Makkah began escaping to join him, among them Abū Jandal bin Suhayl. The group intercepted Quraysh caravans and seized their goods. The Prophet ﷺ, bound by the treaty, had not dispatched them. Quraysh wrote asking him to summon the group to Madinah and to admit anyone who came from them, on condition that they would be safe and not returned. He sent for the band; they came to Madinah and joined the Muslims. The lesson says the extradition clause backfired on Quraysh and pressured them to annul it.
+Barred from the Sanctuary: The Muslims were barred from entering the Sacred Sanctuary that year despite having donned iḥrām and bringing sacrificial animals. The lesson says early doubts among some believers were met with divine reassurance, described as a manifest victory.
+Later conversions: In the period following al-Hudaybiyah and after the campaign of Khaybar, shortly before the conquest of Makkah, ‘Amr bin al-‘Āṣ, Khālid bin al-Walīd, and ‘Uthmān bin Ṭalḥah each embraced Islam and migrated to Madinah. The lesson presents these conversions of leading Makkan figures as a sign of the decline of Quraysh’s authority.`,
     briefingHtml: `<div class="h-4"></div>
 <h2 class="seerah-h2">Lesson Purpose</h2>
 <ul class="seerah-list">
@@ -21198,31 +18999,12 @@ Reports state that Negus’s reaction to the letter was positive and that he acc
 - The Abyssinia deputation illustrates a message tailored for a Christian ruler, highlighting shared monotheism and the Islamic position on ‘Īsā.
 - Reports state that Negus accepted Islam; the Prophet ﷺ later led his funeral prayer in absentia, and the emigrants in Abyssinia returned with his facilitation.
 `,
-    statementOfFactsText: `Quraysh withdrew from the battlefield.
-Quraysh entered a peaceful settlement with the Muslims.
-After their banishment from Madinah, the Jews regrouped in Khaybar.
-Soon after the treaty was concluded, the Messenger of Allāh made a decisive campaign against the Jews in Khaybar a first priority.
-Toward the end of the sixth year AH, upon returning from al-Hudaybiyah, the Messenger of Allāh resolved to send written invitations to the rulers beyond Arabia.
-He had a silver seal made bearing the words “Muḥammad Rasūl Allāh,” arranged in three lines: “Muḥammad,” “Rasūl,” “Allāh.”
-Envoys were dispatched in Muḥarram 7 AH.
-The envoys were dispatched a few days before the expedition of Khaybar.
-Negus (al-Najāshī) was king of Abyssinia.
-Negus’s name was Ashama ibn al-Abjar.
-The Prophet sent a letter to Negus.
-The letter to Negus was delivered by ‘Amr ibn Umayyah ad-Damrī.
-Ja‘far ibn Abī Ṭālib and other emigrants came to Negus.
-The Messenger of Allāh had previously recommended that Negus treat them with generosity.
-One wording of the letter to Negus states: “This letter is from Muḥammad, the Prophet, to Negus al-Ashama, the king of Abyssinia.”
-Negus wrote in reply to the Messenger of Allāh.
-Negus later sent Ja‘far ibn Abī Ṭālib and the remaining emigrants back at the request of the Messenger of Allāh.
-The emigrants rejoined the Prophet at Khaybar.
-Negus died in Rajab of the ninth year AH.
-The Messenger of Allāh informed his Companions of Negus’s death on the same day.
-The Messenger of Allāh led them in funeral prayer in absentia for Negus.
-After Negus, another king ruled Abyssinia.
-The Prophet sent a further letter inviting that successor to Islam.
-It is not definitively known whether that successor embraced Islam.
-One wording of Negus’s reply begins: “From Negus Ashama to Muḥammad, the Messenger of Allāh.”`,
+    statementOfFactsText: `After the treaty: Quraysh withdrew from the battlefield and entered a peaceful settlement with the Muslims. After their banishment from Madinah, the Jews regrouped in Khaybar. Soon after the treaty, the Messenger of Allāh made a decisive campaign against the Jews in Khaybar a first priority. The lesson says al-Hudaybiyah reduced Quraysh’s immediate threat and opened space for intensified da‘wah alongside limited, targeted operations, and that sources identify Khaybar as the next military priority because of ongoing incitement and plotting there.
+The seal and the envoys: Toward the end of the sixth year AH, on returning from al-Hudaybiyah, the Messenger of Allāh resolved to send written invitations to rulers beyond Arabia. He had a silver seal made bearing “Muḥammad Rasūl Allāh,” in three lines: “Muḥammad,” “Rasūl,” “Allāh.” Envoys were dispatched in Muḥarram 7 AH, a few days before the expedition of Khaybar.
+The letter to Negus: Negus (al-Najāshī), king of Abyssinia, was named Ashama ibn al-Abjar. The Prophet sent him a letter, delivered by ‘Amr ibn Umayyah ad-Damrī. One wording begins, “This letter is from Muḥammad, the Prophet, to Negus al-Ashama, the king of Abyssinia.” The lesson says the deputation illustrates a message tailored for a Christian ruler, highlighting shared monotheism and the Islamic position on ‘Īsā. Ja‘far ibn Abī Ṭālib and other emigrants came to Negus, and the Messenger of Allāh had previously recommended that Negus treat them with generosity.
+Negus’s reply and the return: Negus wrote in reply. One wording of that reply begins, “From Negus Ashama to Muḥammad, the Messenger of Allāh.” Reports state that Negus accepted Islam. He later sent Ja‘far ibn Abī Ṭālib and the remaining emigrants back at the request of the Messenger of Allāh, and they rejoined the Prophet at Khaybar.
+The funeral: Negus died in Rajab of the ninth year AH. The Messenger of Allāh informed his Companions of the death on the same day and led them in funeral prayer in absentia.
+The successor: After Negus, another king ruled Abyssinia. The Prophet sent a further letter inviting that successor to Islam. It is not definitively known whether that successor embraced Islam.`,
     briefingHtml: `<div class="h-4"></div>
 <h2 class="seerah-h2">Executive Summary</h2>
 <div class="h-4"></div>
@@ -21460,21 +19242,10 @@ While the ruler did not accept Islam, the mission produced notable outcomes.
 - **Sirīn**: Māriyah’s sister; she accepted Islam and was given to Ḥassān ibn Thābit al-Anṣārī.
 - **Ibrāhīm**: The son of the Prophet ﷺ born in Madinah to Māriyah.
 `,
-    statementOfFactsText: `After the Treaty of al-Hudaybiyah, Muḥammad returned to Madinah.
-Muḥammad sent letters to surrounding rulers.
-Muqawqas was the vicegerent of Egypt and Alexandria over the Copts.
-Muḥammad wrote to Muqawqas and chose Ḥātib ibn Abī Baltaʿah as his envoy.
-The letter was addressed from Muḥammad to Muqawqas, vicegerent of Egypt.
-Ḥātib ibn Abī Baltaʿah requested an audience with Muqawqas and presented the letter.
-Muqawqas ordered the Prophet’s letter to be preserved.
-Muqawqas called for a reply to be written.
-Muqawqas’s reply was addressed “From Muqawqas to Muḥammad ibn ʿAbdullāh.”
-In his reply, Muqawqas stated he was sending two maidservants from among the Copts, garments, and a riding animal.
-Muqawqas sent with Ḥātib two Coptic women, Māriyah and her sister Sirīn, along with clothing and a mule.
-When they reached Madinah, Māriyah remained with Muḥammad.
-Māriyah bore a son, Ibrāhīm, to Muḥammad in Madinah.
-Sirīn was given to Ḥassān ibn Thābit al-Anṣārī.
-The gifts of Muqawqas reached Muḥammad.`,
+    statementOfFactsText: `The letter to Egypt: After the Treaty of al-Hudaybiyah, Muḥammad returned to Madinah and sent letters to surrounding rulers. Muqawqas was the vicegerent of Egypt and Alexandria over the Copts. Muḥammad wrote to him and chose Ḥātib ibn Abī Baltaʿah as envoy. The letter was addressed from Muḥammad to Muqawqas, vicegerent of Egypt. The lesson says it offered a double reward upon acceptance and warned of responsibility for the Copts upon refusal, grounding the call in Qur’anic monotheism.
+The audience: Ḥātib ibn Abī Baltaʿah requested an audience and presented the letter. Muqawqas ordered the letter preserved and called for a reply to be written. The reply was addressed “From Muqawqas to Muḥammad ibn ʿAbdullāh.” The lesson says Muqawqas responded respectfully and honored the envoy, but did not accept Islam.
+The gifts: In his reply Muqawqas stated that he was sending two maidservants from among the Copts, garments, and a riding animal. He sent with Ḥātib two Coptic women, Māriyah and her sister Sirīn, along with clothing and a mule. The gifts reached Muḥammad.
+Māriyah and Sirīn: When they reached Madinah, Māriyah remained with Muḥammad, and she bore him a son, Ibrāhīm, in Madinah. Sirīn was given to Ḥassān ibn Thābit al-Anṣārī. The lesson says Māriyah and Sirīn accepted Islam on the journey to Madinah.`,
     briefingHtml: `<div class="h-4"></div>
 <h2 class="seerah-h2">Lesson Purpose</h2>
 <ul class="seerah-list">
@@ -21713,32 +19484,11 @@ The acceptance of Islam by Bādhān and the Persian leadership in Yemen had nota
 - A subsequent royal letter from Shīrūyah confirmed Kisrā’s death and ordered no action against the Prophet ﷺ.
 - Bādhān and the Persian leadership in Yemen accepted Islam, influencing the political and religious landscape of the region.
 `,
-    statementOfFactsText: `After the Treaty of al-Ḥudaybiyah, Muḥammad wrote a letter to Kisrā, emperor of Persia (Khosrow II Parwēz).
-He entrusted the letter to ‘Abdullāh bin Ḥudhāfah as-Sahmī.
-‘Abdullāh bin Ḥudhāfah passed through the region of Baḥrayn while carrying the letter to the Persian authority.
-The letter reached Kisrā.
-The letter was read in Kisrā’s presence.
-In the letter, Muḥammad’s name preceded Kisrā’s name.
-Kisrā tore the letter to pieces.
-Kisrā wrote to his governor in Yemen, Bādhān, ordering him to send men to bring the man who had appeared in the Ḥijāz into Kisrā’s presence.
-Bādhān dispatched two Persian envoys to Madinah with instructions to summon Muḥammad and bring him back.
-The envoys arrived in Madinah.
-The envoys conveyed Bādhān’s demand that Muḥammad come with them to Kisrā.
-Muḥammad told the envoys that Kisrā had been killed by his own son.
-Muḥammad named the time of Kisrā’s killing.
-Muḥammad said that Kisrā’s son had taken power.
-Muḥammad said that a letter would soon reach Bādhān confirming the event.
-The envoys returned to Yemen.
-The envoys reported to Bādhān what Muḥammad had told them.
-A letter reached Bādhān from the new Persian ruler, Shīrūyah.
-The letter from Shīrūyah said that he had killed his father Kisrā.
-The letter ordered that no further action be taken against Muḥammad.
-The letter instructed Bādhān to leave affairs in the Ḥijāz alone.
-Bādhān embraced Islam.
-The Persians under Bādhān’s authority in Yemen embraced Islam.
-Bādhān was Kisrā’s governor in Yemen.
-Kisrā was emperor of Persia.
-Shīrūyah was the new Persian ruler.`,
+    statementOfFactsText: `The letter to Kisrā: After the Treaty of al-Ḥudaybiyah, Muḥammad wrote to Kisrā, emperor of Persia (Khosrow II Parwēz), and entrusted the letter to ‘Abdullāh bin Ḥudhāfah as-Sahmī. ‘Abdullāh passed through Baḥrayn while carrying it to the Persian authority. The lesson says the letter was a formal invitation to Islam. The letter reached Kisrā and was read in his presence. In it, Muḥammad’s name preceded Kisrā’s name.
+Kisrā tears the letter: Kisrā tore the letter to pieces. The lesson states that the Prophet ﷺ said Kisrā’s dominion would be torn apart. Kisrā wrote to his governor in Yemen, Bādhān, ordering him to send men to bring the man who had appeared in the Ḥijāz into Kisrā’s presence.
+The envoys in Madinah: Bādhān dispatched two Persian envoys to Madinah to summon Muḥammad and bring him back. They conveyed that demand. Muḥammad told them that Kisrā had been killed by his own son, named the time of the killing, said that the son had taken power, and said that a letter would soon reach Bādhān confirming it.
+Shīrūyah’s letter: The envoys returned to Yemen and reported what Muḥammad had told them. A letter then reached Bādhān from the new Persian ruler, Shīrūyah. It said that he had killed his father Kisrā, ordered that no further action be taken against Muḥammad, and instructed Bādhān to leave affairs in the Ḥijāz alone.
+Yemen: Bādhān, Kisrā’s governor in Yemen, embraced Islam, and the Persians under his authority in Yemen embraced Islam. The lesson says this influenced the political and religious landscape of the region.`,
     briefingHtml: `<div class="h-4"></div>
 <h2 class="seerah-h2">Lesson Overview</h2>
 <div class="h-4"></div>
@@ -22017,62 +19767,12 @@ This outcome illustrates the upholding of justice and protection of rights under
 - Recall the key Q&A from Abū Sufyān’s testimony and how Heraclius assessed prophetic traits.
 - Track the sequence of the Hasmā incident: interception, expedition, spoils, appeals, and restitution.
 `,
-    statementOfFactsText: `After the truce of al-Hudaybiyah and return to Madinah, the Messenger of Allāh [pbuh] wrote letters to kings and rulers beyond Arabia.
-Among these was his letter to Heraclius, emperor of the Byzantines.
-The Messenger of Allāh [pbuh] entrusted this letter to Dihyah bin Khalīfah al-Kalbī.
-He instructed Dihyah to deliver it to the governor of Buṣrā in the Levant.
-The governor of Buṣrā would then forward it to Heraclius.
-Abū Sufyān bin Ḥarb and a group of Quraysh were in the lands of al-Shām.
-They were on a trading journey.
-This was during the period of truce between Quraysh and the Messenger of Allāh [pbuh].
-When Heraclius received the letter, he summoned some Arabs from the Ḥijāz.
-Heraclius ordered that whoever was closest in lineage to the man who claimed prophethood be brought before him.
-Abū Sufyān was presented as the nearest of them in lineage.
-Heraclius seated Abū Sufyān in front.
-Heraclius placed Abū Sufyān’s companions behind him.
-Heraclius instructed his interpreter that if Abū Sufyān lied, they were to refute him.
-Abū Sufyān later testified that he would have lied about the Prophet [pbuh] were it not for fear of being branded a liar by his companions.
-Heraclius asked about the Messenger of Allāh [pbuh]’s family background.
-Heraclius asked whether any of his ancestors had been kings.
-Heraclius asked whether he had ever been known to lie before his claim.
-Heraclius asked who followed him.
-Heraclius asked whether his followers increased or decreased.
-Heraclius asked whether any follower turned back from the religion out of displeasure.
-Heraclius asked whether they had fought him.
-Heraclius asked who prevailed in those battles.
-Heraclius asked whether he broke his covenants.
-Heraclius asked what he commanded them to do.
-Abū Sufyān said that none of Muḥammad’s [pbuh] forefathers had ruled as kings.
-Abū Sufyān said that they had never accused Muḥammad [pbuh] of lying.
-Abū Sufyān said that his followers increased.
-Abū Sufyān said that none of his followers apostatized after embracing Islām.
-Abū Sufyān said that war between them had been alternating in outcome.
-Abū Sufyān said that Muḥammad [pbuh] did not betray his covenants.
-Abū Sufyān said that the Prophet [pbuh] commanded them to establish prayer.
-Abū Sufyān said that the Prophet [pbuh] commanded them to speak the truth.
-Abū Sufyān said that the Prophet [pbuh] commanded them to be chaste.
-Abū Sufyān said that the Prophet [pbuh] commanded them to uphold ties of kinship.
-Heraclius ordered that the letter of the Prophet [pbuh] be read aloud in his court.
-The contents of the letter and the emperor’s statements caused unrest among the notables and clergy.
-Reports mention that Heraclius later tested his people’s reaction.
-Dihyah al-Kalbī completed his mission and set off back toward Madinah.
-On his return journey, he passed through an area called Hasmā.
-A group from the tribe of Judhām intercepted him in Hasmā.
-They seized what he carried, including garments and other gifts that had been given to him for the Messenger of Allāh [pbuh].
-When news of this attack reached the Prophet [pbuh], he dispatched Zayd bin Ḥārithah at the head of a detachment.
-They advanced toward Hasmā.
-They encountered the raiding party.
-Some of the aggressors were killed and others fled.
-They captured many animals and captives.
-Among the captured, according to early sīrah reports, were about one thousand camels.
-Among the captured, according to early sīrah reports, were around five thousand sheep and goats.
-Among the captured, according to early sīrah reports, were approximately one hundred women and boys.
-The chief of Judhām who had accepted Islām came to the Messenger of Allāh [pbuh].
-Others who had lawful claims to the seized property came with him.
-They explained what had occurred.
-They clarified which of their people were Muslim and which property had been taken unjustly from them.
-The Prophet [pbuh] ordered that the captives and goods be returned to those entitled to them.
-Their families and property were restored to them in full.`,
+    statementOfFactsText: `The letter to Heraclius: After the truce of al-Hudaybiyah and the return to Madinah, the Messenger of Allāh ﷺ wrote to kings and rulers beyond Arabia, among them Heraclius, emperor of the Byzantines. He entrusted the letter to Dihyah bin Khalīfah al-Kalbī and instructed him to deliver it to the governor of Buṣrā in the Levant, who would forward it to Heraclius.
+Abū Sufyān summoned: Abū Sufyān bin Ḥarb and a group of Quraysh were in al-Shām on a trading journey, during the truce. When Heraclius received the letter, he summoned some Arabs from the Ḥijāz and ordered that whoever was closest in lineage to the man who claimed prophethood be brought before him. Abū Sufyān was presented as the nearest of them. Heraclius seated him in front, placed his companions behind him, and told his interpreter that if Abū Sufyān lied they were to refute him. Abū Sufyān later testified that he would have lied about the Prophet ﷺ were it not for fear of being branded a liar by his companions.
+The questions and answers: Heraclius asked about the Messenger’s family background, whether any ancestor had been a king, whether he had been known to lie before his claim, who followed him, whether his followers increased or decreased, whether any turned back out of displeasure, whether they had fought him and who prevailed, whether he broke his covenants, and what he commanded them. Abū Sufyān said that none of Muḥammad’s forefathers had ruled as kings, that they had never accused him of lying, that his followers increased, that none apostatized after embracing Islām, that the war between them had alternated in outcome, and that Muḥammad did not betray his covenants. He said the Prophet ﷺ commanded them to establish prayer, speak the truth, be chaste, and uphold ties of kinship.
+In the court: Heraclius ordered the Prophet’s letter read aloud. Its contents and the emperor’s statements caused unrest among the notables and clergy. Reports mention that Heraclius later tested his people’s reaction. The lesson’s cited report also describes him as privately acknowledging what he had learned from the testimony and signs.
+Hasmā: Dihyah al-Kalbī completed his mission and set off back toward Madinah. At a place called Hasmā, a group from Judhām intercepted him and seized what he carried, including garments and other gifts given to him for the Messenger of Allāh ﷺ. When news reached the Prophet ﷺ, he sent Zayd bin Ḥārithah with a detachment toward Hasmā. They encountered the raiding party. Some of the aggressors were killed and others fled. They captured many animals and captives. According to early sīrah reports, these included about one thousand camels, around five thousand sheep and goats, and approximately one hundred women and boys.
+Restitution: The chief of Judhām who had accepted Islām came to the Messenger of Allāh ﷺ, with others who had lawful claims to the seized property. They explained what had occurred and which of their people were Muslim and which property had been taken unjustly. The Prophet ﷺ ordered the captives and goods returned to those entitled to them, and their families and property were restored in full. The lesson presents this as prompt corrective justice once rightful claims were established.`,
     briefingHtml: `<div class="h-4"></div>
 <h2 class="seerah-h2">Lesson Purpose</h2>
 <div class="h-4"></div>
@@ -22348,18 +20048,10 @@ The information presented is based on the following early Islamic sources cited 
 - Jews and Magians were permitted to remain upon their faiths with state protection in return for paying the jizyah.
 - This exchange helped tie al-Baḥrayn to Madīnah’s administrative sphere and is cited in sīrah sources as a precedent for governing non-Muslim subjects.
 `,
-    statementOfFactsText: `After the Treaty of al-Ḥudaybiyah, the Messenger of Allāh sent letters to rulers and governors in surrounding regions.
-Al-Mundhir ibn Sāwā was the governor of al-Baḥrayn.
-The Messenger of Allāh dispatched al-ʿAlāʾ ibn al-Ḥaḍramī with a letter inviting al-Mundhir and his people to accept Islām.
-Reports mention that al-Mundhir read the Prophet’s letter to the people of al-Baḥrayn.
-Some of the people of al-Baḥrayn entered Islām, and others did not.
-In his reply, al-Mundhir wrote that in his land there were Magians and Jews.
-Al-Mundhir asked what to do regarding the Magians and Jews in his land.
-The Prophet’s written response was addressed “From Muḥammad, the Messenger of Allāh, to al-Mundhir ibn Sāwā.”
-In that response he wrote, “My envoys have praised your conduct, and you shall remain in your position.”
-In that response he wrote, “Give the Muslims who are with you full opportunity to practice and convey their religion.”
-In that response he wrote, “I accept your recommendation regarding the people of al-Baḥrayn and pardon the offenders; therefore you also should forgive them.”
-In that response he wrote, “As for whoever among the people of al-Baḥrayn wishes to remain upon Judaism or Magianism, he must pay the jizyah (poll-tax).”`,
+    statementOfFactsText: `The letter to al-Baḥrayn: After the Treaty of al-Ḥudaybiyah, the Messenger of Allāh sent letters to rulers and governors in surrounding regions. Al-Mundhir ibn Sāwā was governor of al-Baḥrayn. The Messenger dispatched al-ʿAlāʾ ibn al-Ḥaḍramī with a letter inviting al-Mundhir and his people to accept Islām.
+The public reading: Reports mention that al-Mundhir read the Prophet’s letter to the people of al-Baḥrayn. Some entered Islām, and others did not. In his reply he wrote that Magians and Jews were in his land, and he asked what to do regarding them.
+The Prophet’s response: The written response was addressed “From Muḥammad, the Messenger of Allāh, to al-Mundhir ibn Sāwā.” He wrote, “My envoys have praised your conduct, and you shall remain in your position.” He wrote, “Give the Muslims who are with you full opportunity to practice and convey their religion.” He wrote, “I accept your recommendation regarding the people of al-Baḥrayn and pardon the offenders; therefore you also should forgive them.” He wrote, “As for whoever among the people of al-Baḥrayn wishes to remain upon Judaism or Magianism, he must pay the jizyah (poll-tax).”
+The lesson’s reading: The lesson says Jews and Magians were permitted to remain upon their faiths with state protection in return for the jizyah, and that this exchange helped tie al-Baḥrayn to Madīnah’s administrative sphere and is cited in sīrah sources as a precedent for governing non-Muslim subjects.`,
     briefingHtml: `<div class="h-4"></div>
 <h2 class="seerah-h2">Executive Summary</h2>
 <div class="h-4"></div>
@@ -22558,14 +20250,9 @@ The exchange thus illustrates the Prophet’s ﷺ method of inviting rulers with
 - Zād al-Maʿād 3/63  
 - Ibn Kathīr, al-Bidāyah wa’n-Nihāyah 4/270–272
 `,
-    statementOfFactsText: `Among the rulers whom the Messenger of Allāh addressed after al-Ḥudaybiyah was Ḥawdha ibn ʿAlī, the governor of Yamāmah.
-The Prophet sent Ḥawdha ibn ʿAlī a letter carried by the envoy Sulayṭ ibn ʿAmr al-ʿĀmirī.
-The letter stated: “From Muḥammad, Messenger of Allāh, to Ḥawdha ibn ʿAlī.”
-The letter stated: “Accept Islām, and whatever is under your command shall remain yours.”
-Sulayṭ ibn ʿAmr delivered the message to Ḥawdha in Yamāmah.
-When the reply reached the Messenger of Allāh, he declined the condition.
-Musaylimah al-Kadhdhāb arose in Yamāmah claiming prophethood after the death of the Messenger of Allāh.
-Musaylimah al-Kadhdhāb was killed in the battle of al-Yamāmah.`,
+    statementOfFactsText: `The letter to Yamāmah: Among the rulers the Messenger of Allāh addressed after al-Ḥudaybiyah was Ḥawdha ibn ʿAlī, governor of Yamāmah. The Prophet sent him a letter carried by Sulayṭ ibn ʿAmr al-ʿĀmirī. The letter stated, “From Muḥammad, Messenger of Allāh, to Ḥawdha ibn ʿAlī,” and, “Accept Islām, and whatever is under your command shall remain yours.” Sulayṭ delivered the message to Ḥawdha in Yamāmah.
+The condition refused: When the reply reached the Messenger of Allāh, he declined the condition. The lesson says Ḥawdha sought a share in authority as that condition, and that the Prophet ﷺ refused to bargain over political power. The reports, in the lesson’s reading, emphasize that dominion belongs to Allāh and is not a tool for negotiating entry into Islām.
+Musaylimah: Musaylimah al-Kadhdhāb arose in Yamāmah claiming prophethood after the death of the Messenger of Allāh, and he was killed in the battle of al-Yamāmah. The lesson says sīrah sources connect a report about a future “great liar” in Yamāmah to Musaylimah and the events at al-Yamāmah.`,
     briefingHtml: `<div class="h-4"></div>
 <h2 class="seerah-h2">Lesson Overview</h2>
 <div class="h-4"></div>
@@ -22744,18 +20431,9 @@ Reported text of the letter:
 | al-Bidāyah wa’n-Nihāyah by Ibn Kathīr  | 4/273     |
 | Muḥāḍarāt Tārīkh al-Umam al-Islāmiyyah | 1/146     |
 `,
-    statementOfFactsText: `Al-Ḥārith ibn Abī Shimr al-Ghassānī was the Ghassānid king in the region of Damascus.
-After the Treaty of al-Hudaybiyah, the Messenger of Allāh [pbuh] addressed al-Ḥārith ibn Abī Shimr al-Ghassānī.
-The Prophet [pbuh] sent al-Ḥārith ibn Abī Shimr a letter inviting him to Islām and assuring him that, if he believed, his authority would remain in his hands.
-The reported text of the letter states: "From Muḥammad, Messenger of Allāh, to al-Ḥārith ibn Abī Shimr."
-The reported text of the letter states: "I invite you to believe in Allāh alone with no associate; thereafter your kingdom will remain yours."
-The envoy carrying this letter was Shujāʿ ibn Wahb.
-Shujāʿ ibn Wahb delivered the message to al-Ḥārith.
-Al-Ḥārith became angry after hearing the message.
-Reports mention that al-Ḥārith rejected the call.
-Reports quote al-Ḥārith as saying: "Who dares dispossess me of my country? I will fight him."
-Al-Ḥārith did not accept Islām.
-This episode was one of several letters sent to regional rulers.`,
+    statementOfFactsText: `The letter to al-Ḥārith: Al-Ḥārith ibn Abī Shimr al-Ghassānī was the Ghassānid king in the region of Damascus. After the Treaty of al-Hudaybiyah, the Messenger of Allāh ﷺ addressed him as one of several letters to regional rulers. The Prophet ﷺ sent a letter inviting him to Islām and assuring him that, if he believed, his authority would remain in his hands. The reported text states, “From Muḥammad, Messenger of Allāh, to al-Ḥārith ibn Abī Shimr,” and, “I invite you to believe in Allāh alone with no associate; thereafter your kingdom will remain yours.”
+Delivery and rejection: The envoy was Shujāʿ ibn Wahb, and he delivered the message. Al-Ḥārith became angry after hearing it. Reports mention that he rejected the call, and reports quote him as saying, “Who dares dispossess me of my country? I will fight him.” He did not accept Islām.
+The method: The lesson notes that, in this instance, the invitation to monotheism was coupled with an assurance that the king’s existing rule would remain upon acceptance.`,
     briefingHtml: `<div class="h-4"></div>
 <h2 class="seerah-h2">Lesson Purpose</h2>
 <p class="seerah-p">Describe the context, content, delivery, and outcome of the letter sent by Prophet Muḥammad ﷺ to al-Ḥārith ibn Abī Shimr al-Ghassānī after the Treaty of al-Ḥudaybiyah, and note its diplomatic method and response.</p>
@@ -22925,36 +20603,13 @@ After several days, ʿAmr was granted an audience with Jaifar. The king question
 - Ibn Kathīr, al-Bidāyah wa’n-Nihāyah 4/274–275
 - Ibn Hishām, al-Sīrah al-Nabawiyyah (Oman correspondence)
 `,
-    statementOfFactsText: `In the later Madinan period, the Messenger of Allāh addressed the two kings of ʿOmān, Jaifar and ʿAbd.
-Jaifar and ʿAbd were sons of al-Julandā.
-The Prophet sent them a letter through his envoy ʿAmr ibn al-ʿĀṣ.
-The reported letter included: “From Muḥammad ibn ʿAbdullāh to Jaifar and ʿAbd al-Julandī.”
-ʿAmr ibn al-ʿĀṣ arrived in ʿOmān.
-ʿAmr first met ʿAbd.
-ʿAmr said he was the messenger of the Prophet to both brothers.
-ʿAbd said that Jaifar was older than him.
-ʿAbd said that Jaifar was the king.
-ʿAmr said his father died before Islām.
-ʿAmr said he embraced Islām at the court of Negus.
-ʿAmr said that Negus embraced Islām.
-ʿAmr said that Negus’s bishops and monks followed him.
-ʿAmr said that Heraclius came to know of this.
-ʿAmr said that when Negus embraced Islām, he stopped paying Heraclius the land tax.
-ʿAmr said that when Heraclius was urged to act, he refused.
-ʿAmr said that Heraclius stated that, were it not for his kingship, he would do the same.
-The letter stated: “If you accept Islām, you will remain in command of your country.”
-ʿAmr said that if Jaifar accepted Islām, the Prophet would keep him over his people.
-ʿAmr said that zakāh would be taken from the wealthy among them and given to their needy.
-ʿAbd spoke with his brother after this conversation.
-ʿAbd prepared the way for ʿAmr’s audience with Jaifar.
-After some days, ʿAmr was admitted to the king’s presence.
-Jaifar questioned ʿAmr about Quraysh, the spread of Islām, and the Prophet.
-Jaifar deliberated and consulted his brother.
-Jaifar and ʿAbd accepted Islām.
-They ruled their people as Muslim leaders.
-They collected zakāh from their subjects.
-They sent what was due to Muḥammad.
-The people of ʿOmān entered Islām under their leadership.`,
+    statementOfFactsText: `Mission to ʿOmān: In the later Madinan period, the Messenger of Allāh ﷺ sent ʿAmr ibn al-ʿĀṣ with a letter to the two kings of ʿOmān, Jaifar and ʿAbd, the sons of al-Julandā.
+The reported letter: The letter was addressed “From Muḥammad ibn ʿAbdullāh to Jaifar and ʿAbd al-Julandī,” called them to Islām, and assured them that if they accepted they would remain in command of their country.
+Meeting ʿAbd: ʿAmr arrived in ʿOmān, met ʿAbd first, and said he was the Prophet’s messenger to both brothers; ʿAbd replied that Jaifar was older and was the king, then prepared the way for an audience.
+Persuasion: ʿAmr said that his father had died before Islām, that he himself had embraced Islām at the court of the Negus, and that the Negus, followed by his bishops and monks, had stopped paying Heraclius the land tax; when urged to act, Heraclius refused and said that, were it not for his kingship, he would do the same.
+Rule and zakāh: ʿAmr said that if Jaifar accepted Islām the Prophet ﷺ would keep him over his people, and that zakāh would be taken from their wealthy and given to their needy.
+Acceptance: After questioning ʿAmr about Quraysh, the spread of Islām, and the Prophet ﷺ, and consulting his brother, Jaifar accepted Islām with ʿAbd; they ruled as Muslim leaders, collected zakāh, sent what was due to Muḥammad, and the people of ʿOmān entered Islām under them.
+Wider outreach: The mission joined a call to faith with a political assurance and shows the Prophet’s ﷺ outreach to contemporary rulers.`,
     briefingHtml: `<div class="h-4"></div>
 <h2 class="seerah-h2">Lesson Purpose</h2>
 <p class="seerah-p">Outline the Prophet’s ﷺ diplomatic mission to the rulers of ʿOmān, the contents of his letter, the envoy’s method of dialogue, and the rulers’ acceptance of Islām.</p>
@@ -23158,63 +20813,15 @@ The expedition concluded with the Prophet ﷺ and a larger group of Companions a
 - The Prophet ﷺ praised the participants, rewarded Salamah, and halted pursuit at another tribe’s sanctuary.
 - The response reasserted security near Madinah with minimal Muslim casualties.
 `,
-    statementOfFactsText: `The skirmish at Dhu Qarad occurred after the Treaty of al-Hudaybiyah and shortly before the expedition to Khaybar.
-The skirmish at Dhu Qarad was against a party from Banū Fazārah.
-Dhu Qarad is a watering place about a day’s journey from Madinah.
-The Messenger of Allāh [pbuh] sent his hireling Rabah with the Prophet’s camels to a nearby pasture.
-Salamah ibn al-Akwaʿ took the horse of Ṭalḥah ibn ʿUbaydillāh and went to the same grazing area at dawn.
-At daybreak, a raiding party led by ʿAbd al-Raḥmān al-Fazārī attacked.
-The raiding party drove off all the camels.
-The raiding party killed the man who was tending the camels.
-Salamah ordered Rabah to mount Ṭalḥah’s horse.
-Salamah ordered Rabah to return to Madinah.
-Salamah ordered Rabah to inform the Messenger of Allāh [pbuh] that the polytheists had taken his camels.
-Salamah climbed a hillock.
-Salamah turned his face toward Madinah.
-Salamah gave the alarm cry, calling the Muslims to help.
-Salamah set out alone on foot in pursuit of the raiders.
-Salamah shot arrows at the raiders as he ran.
-Salamah hamstrung their animals with arrows.
-When a horseman turned toward him, Salamah took cover behind a tree, sat at its base, loosed an arrow, and hamstrung the man’s mount.
-The raiders entered a narrow mountain pass.
-Salamah climbed above the raiders and held them at bay by hurling stones.
-Salamah forced the raiders to abandon what they had taken.
-Salamah recovered all the camels.
-As they fled, the raiders dropped many cloaks and lances.
-Salamah placed a stone by each item the raiders discarded.
-The Messenger of Allāh [pbuh] and his Companions could later identify the discarded items as enemy property left behind.
-The raiders halted in a narrow valley.
-The raiders sat down to eat.
-Salamah climbed a tapering rock above the raiders.
-Four of the raiders began to climb up toward Salamah.
-When they were within hearing distance, Salamah identified himself as Salamah ibn al-Akwaʿ.
-The raiders turned back.
-Salamah saw horsemen of the Muslims approaching through the trees.
-At their head was Akhram al-Asadī, followed by Abū Qatādah al-Anṣārī, and then al-Miqdād ibn al-Aswad.
-Akhram and ʿAbd al-Raḥmān al-Fazārī met in combat.
-Akhram hamstrung the enemy’s horse.
-ʿAbd al-Raḥmān al-Fazārī struck Akhram with his lance.
-ʿAbd al-Raḥmān al-Fazārī killed Akhram.
-ʿAbd al-Raḥmān al-Fazārī mounted Akhram’s horse and tried to ride away.
-Abū Qatādah overtook ʿAbd al-Raḥmān al-Fazārī.
-Abū Qatādah engaged ʿAbd al-Raḥmān al-Fazārī.
-Abū Qatādah killed ʿAbd al-Raḥmān al-Fazārī.
-The remaining polytheists fled in different directions.
-Before sunset, they reached a valley with a spring called Dhu Qarad.
-Salamah continued to chase them on foot until they reached Dhu Qarad.
-The raiders stopped at Dhu Qarad to drink.
-Salamah reached them at Dhu Qarad.
-Salamah drove them away from the water before they could drink.
-Later, the Messenger of Allāh [pbuh] arrived with a group of his Companions at Dhu Qarad.
-The Messenger of Allāh [pbuh] caught up with Salamah at Dhu Qarad.
-Salamah requested permission to select a hundred men and pursue the raiders further.
-The Prophet [pbuh] said that the raiders had reached the dwellings of Ghaṭafān.
-The Prophet [pbuh] said that the raiders were being hosted in the dwellings of Ghaṭafān.
-The Messenger of Allāh [pbuh] allotted Salamah a double share of the spoils: the share of a horseman and the share of a foot soldier.
-The Messenger of Allāh [pbuh] combined both shares for Salamah.
-They prepared to return to Madinah.
-The Prophet [pbuh] seated Salamah behind himself on his she-camel al-ʿAdbāʾ for the journey back.
-The Muslims recovered the Prophet’s camels.`,
+    statementOfFactsText: `Dhu Qarad: After the Treaty of al-Hudaybiyah and shortly before Khaybar, a party from Banū Fazārah raided at Dhu Qarad, a watering place about a day’s journey from Madinah.
+The camels taken: The Messenger of Allāh [pbuh] had sent his hireling Rabah with the camels to a nearby pasture; at daybreak ʿAbd al-Raḥmān al-Fazārī’s raiders drove the camels off and killed the man tending them.
+Salamah’s alarm: Salamah ibn al-Akwaʿ, who had taken Ṭalḥah ibn ʿUbaydillāh’s horse to the same pasture, sent Rabah back on that horse to tell the Messenger of Allāh [pbuh], raised the alarm from a hillock, and set out alone on foot.
+Solo pursuit: Salamah shot the raiders as he ran, hamstrung their animals, held them in a narrow pass by hurling stones, recovered all the camels, and marked dropped cloaks and lances with stones so they could later be identified as enemy property.
+They turn back: When raiders climbing toward him came within hearing, Salamah named himself Salamah ibn al-Akwaʿ, and they turned back.
+Reinforcements: Akhram al-Asadī, then Abū Qatādah al-Anṣārī, then al-Miqdād ibn al-Aswad arrived; Akhram hamstrung ʿAbd al-Raḥmān’s horse and was killed by him, and Abū Qatādah then killed ʿAbd al-Raḥmān as the rest fled.
+The spring: Salamah chased them on foot to the spring of Dhu Qarad and drove them from the water before they could drink; the Messenger of Allāh [pbuh] and a group of Companions caught up with him there.
+Pursuit halted: Salamah asked to take a hundred men after them, but the Prophet [pbuh] said they had reached the dwellings of Ghaṭafān and were being hosted there.
+Return: The Messenger of Allāh [pbuh] praised the participants, gave Salamah both a horseman’s share and a foot soldier’s share, and seated him behind himself on his she-camel al-ʿAdbāʾ; the Muslims brought the camels back, and the response reasserted security near Madinah with minimal Muslim casualties.`,
     briefingHtml: `<div class="h-4"></div>
 <h2 class="seerah-h2">Lesson Purpose</h2>
 <ul class="seerah-list">
@@ -23497,37 +21104,16 @@ Khaybar’s defense relied on a network of formidable forts and citadels in two 
 2. al-Waṭīḥ  
 3. as-Salālim
 `,
-    statementOfFactsText: `The Conquest of Khaybar occurred in Muharram, 7 AH.
-Khaybar was a spacious, strongly fortified territory studded with castles and farms.
-Khaybar lay some distance to the north of Madinah.
-After the Treaty of al-Hudaybiyah, Quraysh had entered into a truce with the Muslims.
-Khaybar was a Jewish stronghold.
-An attempt to assassinate the Prophet [pbuh] by poisoning came from Khaybar.
-The Messenger of Allāh [pbuh] called only those who had been present at al-Hudaybiyah.
-About one thousand four hundred men who had pledged allegiance under the tree answered his call.
-He appointed Sibāʿ bin ʿArfatah al-Ghifārī over Madinah during his absence.
-Abū Hurayrah [r] came from Daws and joined the Muslims as they moved toward Khaybar.
-The Jews dispatched Kinānah bin Abī al-Ḥuqayq and Ḥawdhah bin Qays to their former allies in Ghaṭafān.
-They promised Ghaṭafān up to half of Khaybar’s date harvest in return for aid.
-The Prophet [pbuh] marched forth by way of Mount Isrāʾ.
-He encamped in the valley of ar-Rajiʿ.
-He positioned his forces between Khaybar and Ghaṭafān.
-His guides led him to a junction with three routes.
-He chose the third route.
-They marched on Khaybar traveling by night.
-ʿĀmir ibn al-Akwaʿ chanted rajaz verses to urge on the camels.
-They halted at as-Sahbāʾ near Khaybar after the ʿAṣr prayer.
-At sunrise the following morning, the Muslims came upon the people of Khaybar as they were coming out to their fields with tools and livestock.
-The people of Khaybar were carrying axes, spades, and ropes when the Muslims arrived.
-He advanced and drew up his forces.
-Ḥubāb ibn al-Mundhir [r] suggested a different location for the camp.
-He accepted Ḥubāb ibn al-Mundhir’s suggestion and moved the camp.
-On the eve of the assault, he declared that the next day he would give the banner to a man.
-The next morning, he called for ʿAlī ibn Abī Ṭālib [r], who was suffering from an eye ailment.
-He gave ʿAlī ibn Abī Ṭālib [r] the banner.
-Khaybar’s defenses were divided into two main clusters of forts.
-The sector known as ash-Shiqq contained five strongholds: Naʿīm, as-Saʿb ibn Muʿādh, the Fortress of az-Zubayr, Abī Castle, and an-Nizār.
-The second cluster comprised three major forts: al-Qamūs, al-Waṭīḥ, and as-Salālim.`,
+    statementOfFactsText: `Khaybar: The conquest of Khaybar, a spacious fortified territory of castles and farms north of Madinah and a Jewish stronghold, took place in Muḥarram, 7 AH, after al-Ḥudaybiyah, while Quraysh were under truce.
+A poisoning attempt: An attempt to assassinate the Prophet [pbuh] by poisoning came from Khaybar.
+Who was called: He called only those who had been present at al-Ḥudaybiyah; about one thousand four hundred men who had pledged allegiance under the tree answered, in line with verses in Sūrat al-Fatḥ, and he appointed Sibāʿ bin ʿArfatah al-Ghifārī over Madinah.
+Abū Hurayrah [r]: Abū Hurayrah [r] came from Daws and joined the Muslims as they moved toward Khaybar.
+Ghaṭafān: The Jews sent Kinānah bin Abī al-Ḥuqayq and Ḥawdhah bin Qays to Ghaṭafān and promised them up to half of Khaybar’s date harvest for aid.
+The march: The Prophet [pbuh] went by Mount Isrāʾ, encamped in the valley of ar-Rajiʿ, and positioned his forces between Khaybar and Ghaṭafān; at a junction of three routes he chose the third, and they marched by night.
+Arrival: ʿĀmir ibn al-Akwaʿ chanted rajaz to urge the camels; they halted at as-Sahbāʾ near Khaybar after ʿAṣr, and at sunrise the next day came upon the people of Khaybar going to their fields with axes, spades, ropes, and livestock.
+The camp: He drew up his forces, accepted Ḥubāb ibn al-Mundhir’s [r] suggestion of a different camp site, and moved the camp.
+The banner: On the eve of the assault he said that the next day he would give the banner to a man; in the morning he called ʿAlī ibn Abī Ṭālib [r], who was suffering from an eye ailment, and gave him the banner after his eyes were cured, instructing him to invite to Islām before fighting.
+The forts: Khaybar’s defenses were two clusters: ash-Shiqq, with Naʿīm, as-Saʿb ibn Muʿādh, the Fortress of az-Zubayr, Abī Castle, and an-Nizār, and a second cluster of al-Qamūs, al-Waṭīḥ, and as-Salālim, taken in sequence.`,
     briefingHtml: `<div class="h-4"></div>
 <blockquote>Note: This lesson summarizes Seerah reports to aid study and reflection. It does not replace the Qur’ān, the <span class="seerah-concept">Sunnah</span>, or the guidance of qualified scholars.  Historical note: Details about the order of events, the identification of the “abundant spoils,” and the naming/order of forts at Khaybar may vary across reliable sources.</blockquote>
 <div class="h-4"></div>
@@ -23820,71 +21406,15 @@ The first phase progressed through successive forts, beginning with Naʿīm and 
 - an-Nizār’s capture marked the turning point in the first sector; the second sector submitted after siege pressure and negotiation.
 - While accounts differ on the exact manner of the final capitulations, Khaybar’s overall submission under Muslim authority is established in the cited sources.
 `,
-    statementOfFactsText: `The first fort he engaged was Naʿīm.
-Naʿīm formed a forward line of defense for the people of Khaybar.
-The warrior Marḥab came out from the defenders of Naʿīm calling for single combat.
-ʿĀmir ibn al-Akwaʿ [r] went forth from the Muslims.
-ʿĀmir’s sword rebounded upon him and wounded his knee.
-ʿĀmir later died from that injury.
-ʿAlī ibn Abī Ṭālib [r] fought Marḥab and killed him in single combat.
-Marḥab’s brother was engaged and killed by az-Zubayr ibn al-ʿAwwām [r].
-Fighting around Naʿīm continued over successive days.
-The people of the fort withdrew to the stronghold of as-Saʿb ibn Muʿādh.
-The Muslims then turned toward as-Saʿb.
-Reports mention that al-Ḥubāb ibn al-Mundhir al-Anṣārī [r] took a leading role in the assault on as-Saʿb.
-The siege of as-Saʿb continued for days.
-They captured provisions and food.
-Men from the tribe of Banū Aslam took part in the efforts.
-During these operations, the Muslims experienced severe hunger.
-Some of them slaughtered domestic donkeys and lit fires to cook their meat.
-The Messenger of Allāh [pbuh] ordered that the pots be overturned and the meat discarded.
-He forbade them from eating the flesh of domestic donkeys.
-The Jews evacuated an-Naṭāṭ.
-They concentrated in the Fortress of az-Zubayr.
-The Fortress of az-Zubayr occupied a strong defensive position difficult for cavalry and infantry to storm directly.
-The Muslims besieged the Fortress of az-Zubayr for days.
-The defenders of az-Zubayr rained down arrows and stones from above.
-The Messenger of Allāh [pbuh] ordered measures to cut off what sustained the fort.
-The defenders came out to fight.
-Several Muslims and a number of Jews were killed.
-The Fortress of az-Zubayr fell to the believers.
-After az-Zubayr, the defenders withdrew to Abī Castle and fortified themselves within it.
-The Muslims laid siege to Abī Castle.
-Fighting at Abī Castle continued for days.
-Abū Dujānah Simāk ibn Kharshah al-Anṣārī [r] distinguished himself in these engagements.
-Abū Dujānah bore the banner and fought in the storming of the strongholds.
-The defenders withdrew again and gathered in their last and most secure position.
-The strongest of these forts was an-Nizār.
-an-Nizār was regarded by the people of Khaybar as their most impregnable stronghold and a place of safety for their women and children.
-an-Nizār occupied commanding high ground and dominated the surrounding area.
-The Muslims maintained the siege of an-Nizār.
-The defenders of an-Nizār hurled volleys of arrows and stones.
-The Messenger of Allāh [pbuh] ordered the use of siege methods to weaken an-Nizār’s walls and defenses.
-The Muslims persisted in maintaining their positions under fire at an-Nizār.
-A way into an-Nizār was opened.
-The people of an-Nizār dispersed, leaving their dependants behind in the fort.
-The first sector of Khaybar fell under Muslim control.
-Jews who remained in the smaller outposts abandoned them and withdrew to the other main cluster of forts.
-The Messenger of Allāh [pbuh] moved with the army to the second sector of Khaybar, known as al-Katībah.
-The remaining major forts were concentrated in al-Katībah.
-The Jews barricaded themselves in these strongholds.
-The Prophet [pbuh] laid siege to them for a period of days.
-He prepared, when needed, to employ siege engines and methods.
-The defenders sought to open negotiations.
-The Messenger of Allāh [pbuh] accepted to deal with them on terms.
-Reports differ on the exact manner in which each fort fell.
-Some reports state that al-Qamūs was first taken after direct fighting.
-Some reports state that the sector as a whole came under Muslim control after siege and a negotiated settlement.
-By the end of these operations, Khaybar as a whole was opened for the Messenger of Allāh [pbuh].
-Its people submitted to his judgment.
-Ṣaḥīḥ al-Bukhārī, Kitāb al-Maghāzī, includes chapters on Khaybar regarding ʿĀmir b. al-Akwaʿ.
-Ṣaḥīḥ al-Bukhārī, Kitāb al-Maghāzī, includes chapters on Khaybar regarding domestic donkey meat.
-Ṣaḥīḥ al-Bukhārī, Kitāb al-Maghāzī, includes chapters on Khaybar regarding the forts and the banner given to ʿAlī [r].
-Ṣaḥīḥ Muslim, Kitāb al-Jihād wa’s-Siyar, contains reports on the march to Khaybar.
-Ṣaḥīḥ Muslim, Kitāb al-Jihād wa’s-Siyar, contains reports on ʿĀmir’s death.
-Ṣaḥīḥ Muslim, Kitāb al-Jihād wa’s-Siyar, contains reports on the prohibition of donkey meat.
-Ibn Hishām, al-Sīrah al-Nabawiyyah, presents the sequence of forts at Khaybar and the two sectors.
-Ibn al-Qayyim, Zād al-Maʿād, vol. 3, gives a detailed description of the Khaybar campaign and division of its strongholds.`,
+    statementOfFactsText: `Naʿīm: The first fort engaged was Naʿīm, a forward defense; Marḥab came out for single combat, ʿĀmir ibn al-Akwaʿ’s [r] sword rebounded and wounded his knee so that he later died, ʿAlī ibn Abī Ṭālib [r] killed Marḥab, and az-Zubayr ibn al-ʿAwwām [r] killed Marḥab’s brother.
+ʿĀmir’s reward: The Prophet ﷺ affirmed ʿĀmir ibn al-Akwaʿ’s reward.
+as-Saʿb: After days of fighting the defenders of Naʿīm withdrew to as-Saʿb ibn Muʿādh; reports mention that al-Ḥubāb ibn al-Mundhir al-Anṣārī [r] took a leading role, the siege lasted days, and the Muslims captured provisions, with men of Banū Aslam taking part.
+Donkey meat: During severe hunger some Muslims slaughtered domestic donkeys and cooked them; the Messenger of Allāh [pbuh] ordered the pots overturned and the meat discarded, and forbade the flesh of domestic donkeys.
+Fortress of az-Zubayr: The Jews evacuated an-Naṭāṭ and concentrated in the Fortress of az-Zubayr, a position hard to storm; after a siege in which they rained arrows and stones, and after he ordered that what sustained the fort be cut off, the defenders came out, several Muslims and a number of Jews were killed, and the fort fell.
+Abī Castle: The defenders then withdrew to Abī Castle, which was besieged for days; Abū Dujānah Simāk ibn Kharshah al-Anṣārī [r] bore the banner and distinguished himself in the storming.
+an-Nizār: They gathered at an-Nizār, their strongest fort, on commanding high ground and a refuge for women and children; under arrow and stone fire the Muslims used siege methods, a way in was opened, the defenders dispersed and left their dependants, and the first sector of Khaybar fell.
+al-Katībah: Jews from the smaller outposts withdrew to the second sector, al-Katībah, where the remaining forts were barricaded; the Prophet [pbuh] besieged them for days and prepared, when needed, to use siege engines, until the defenders sought negotiations and he agreed to deal with them on terms.
+How the forts fell: Reports differ: some state that al-Qamūs was taken first after direct fighting, and some that the sector came under Muslim control after siege and a negotiated settlement; by the end Khaybar was opened and its people submitted to his judgment.`,
     briefingHtml: `<div class="h-4"></div>
 <h2 class="seerah-h2">Executive Summary</h2>
 <div class="h-4"></div>
@@ -24169,75 +21699,20 @@ The campaign ended with comparatively few Muslim losses, with reports citing bet
 - **Anṣār**: Helpers of Madinah who supported the Muhājirūn upon their arrival.
 - **Pledge of al-Hudaybiyah**: The pledge given under the tree in 6 AH; those present were later allotted from Khaybar’s spoils.
 `,
-    statementOfFactsText: `Ibn Abi al-Huqaiq was among the Jewish leaders who came forward to negotiate after the forts of Khaybar fell.
-They requested that their lives be spared and that they be allowed to depart.
-The Prophet agreed to spare their lives on condition that they evacuate Khaybar and its environs and submit to his judgment regarding their wealth.
-It was stipulated that they were not permitted to conceal property and that any concealment would void the agreement regarding those who hid it.
-The remaining forts and lands of Khaybar were handed over.
-Some leaders concealed valuables that had belonged to Huyayy ibn Akhtab and had been carried with him when Banū al-Nadīr were expelled from Madinah.
-Kinana ibn al-Rabiʿ was questioned about treasure that had disappeared.
-Part of the treasure was uncovered after his denial.
-Kinana ibn al-Rabiʿ was executed.
-Safiyyah, daughter of Huyayy ibn Akhtab, was taken captive.
-The initial terms required the people of Khaybar to depart from their land.
-The people of Khaybar asked to remain as cultivators on the condition that half of the produce each year would belong to the Muslims and half to themselves.
-The Prophet agreed to allow them to stay and work the land as sharecroppers, subject to his decision whenever he wished to remove them.
-The Prophet divided the land and wealth of Khaybar into two portions.
-One portion was reserved for provisions, hosting delegations to Madinah, and supporting public affairs.
-The other portion was distributed among the Muslims who had been present at al-Hudaybiyah and had pledged allegiance there, whether they had been present at Khaybar or not.
-Reports state that the lands were treated as shares and that the total number of shares was set, with a certain number allotted to those of the people of Hudaybiyah.
-The army that participated numbered about 1,400 men.
-About 200 of them were horsemen.
-Each horseman was assigned a share for himself and two shares for his horse.
-Each infantryman was assigned a single share.
-The conquest of Khaybar coincided with the arrival of Jaʿfar ibn Abi Talib and those who had been with him in Abyssinia.
-Abu Musa al-Ashʿari and a group of Muslims came by sea at the same time.
-Abu Musa al-Ashʿari related that he and more than fifty people from his people set out by ship from Yemen.
-Their ship took them to Abyssinia, where they found Jaʿfar and the earlier emigrants.
-They remained there until the Prophet sent to them, calling them back.
-When they came to him, they found that he had conquered Khaybar.
-He allotted to them from its spoils.
-The Prophet had written to Negus, king of Abyssinia, requesting that he send the emigrants back.
-Negus sent them on ships to join the Prophet.
-When they arrived, he gave them a share of the booty from Khaybar, even though they had not been physically present in the fighting.
-Safiyyah bint Huyayy ibn Akhtab was among the captives taken at Khaybar.
-Her husband, Kinana ibn al-Rabiʿ, had been executed.
-After the division of captives, Dihyah al-Kalbi sought permission to choose a captive and selected Safiyyah.
-The Prophet instructed that she be brought to him.
-He invited her to Islam, and she accepted.
-He freed her and took her as his wife, making her emancipation her dowry.
-The wedding feast consisted of dates and clarified butter spread out on a leather cloth.
-The marriage was consummated on the journey back from Khaybar at a place called Sadd as-Sahba.
-Zaynab bint al-Harith, a Jewish woman from Khaybar, had a roasted sheep prepared and poisoned for the Prophet.
-She heavily laced the shoulder portion with poison and sent the animal as a gift.
-The Prophet took a morsel but did not swallow it and spat it out.
-Some of the Companions who ate from it were affected.
-Bishr ibn al-Bara ibn Maʿrur later died from its effects.
-Zaynab admitted what she had done when questioned.
-Reports mention that she was executed in retribution after Bishr’s death.
-Reports differ on the number of Muslim martyrs at Khaybar, with accounts ranging between about sixteen and eighteen.
-Fadak is a village north of Khaybar.
-Before being attacked, the people of Fadak sent to the Prophet seeking peace and asking to be allowed to depart in safety in return for surrendering their land.
-The Prophet accepted a settlement for Fadak on terms similar in principle to that of Khaybar.
-Fadak was surrendered without battle.
-No Muslim cavalry or infantry had to fight for Fadak.
-Fadak was treated as fay’ and became exclusively the property of the Prophet.
-The revenue of Fadak was spent upon his family’s needs and upon the general needs of the Muslims.
-Wadi al-Qura was a Jewish settlement with fertile land and strongholds.
-The Prophet called the people of Wadi al-Qura to Islam before fighting.
-They refused, and fighting broke out at Wadi al-Qura.
-A number of their warriors were killed, and some Muslims were martyred at Wadi al-Qura.
-The Prophet remained at Wadi al-Qura for several days.
-The people of Wadi al-Qura surrendered.
-Their lands were brought under Muslim authority.
-The booty from Wadi al-Qura was distributed among those who had participated.
-An agreement regarding cultivation and share of produce, resembling that of Khaybar, was established for those who remained at Wadi al-Qura.
-The people of Tayma sought a treaty requesting security in exchange for paying tribute and acknowledging Muslim authority.
-The Prophet granted the treaty to Tayma.
-Tayma came under the protection of Islam without fighting.
-The Prophet dispatched Aban ibn Saʿid at the head of a detachment to patrol the region near Madinah during the Khaybar campaign.
-Aban ibn Saʿid later joined the Prophet at Khaybar after its conquest.
-Reports place the Prophet’s arrival back in Madinah in late Safar or early Rabi al-Awwal of year 7 AH.`,
+    statementOfFactsText: `Surrender terms: After the forts fell, Ibn Abi al-Huqaiq was among the Jewish leaders who asked that their lives be spared and that they be allowed to leave; the Prophet agreed if they evacuated Khaybar and its environs and submitted their wealth to his judgment, with concealment voiding the agreement for those who hid property, and the remaining forts and lands were handed over.
+Concealed treasure: Some leaders hid valuables of Huyayy ibn Akhtab that had been carried when Banū al-Nadīr were expelled from Madinah; Kinana ibn al-Rabiʿ was questioned, part of the treasure was uncovered after his denial, and he was executed.
+Sharecropping: The first terms required the people of Khaybar to leave, but they asked to stay as cultivators for half the produce each year; the Prophet agreed, subject to his decision whenever he wished to remove them.
+Division of Khaybar: He divided the land and wealth into a portion for provisions, hosting delegations, and public affairs, and a portion for the Muslims who had pledged at al-Hudaybiyah, whether or not they were at Khaybar; reports say the lands were treated as shares, with a set total and a certain number for the people of Hudaybiyah.
+Shares: The army numbered about 1,400, of whom about 200 were horsemen; each horseman received a share for himself and two for his horse, and each infantryman a single share.
+Return from Abyssinia: The conquest coincided with the arrival of Jaʿfar ibn Abi Talib and those who had been with him in Abyssinia, and of Abu Musa al-Ashʿari with more than fifty of his people, whose ship from Yemen had taken them to Jaʿfar; the Prophet had written to the Negus to send the emigrants back, they arrived after Khaybar had been conquered, and he allotted them spoils although they had not fought there.
+Ṣafiyyah: Ṣafiyyah bint Huyayy ibn Akhtab, whose husband Kinana ibn al-Rabiʿ had been executed, was taken captive; after Dihyah al-Kalbi selected her, the Prophet had her brought, she accepted Islam, and he freed her and married her, making her emancipation her dowry, so that she became one of the Mothers of the Believers.
+The wedding: The feast was dates and clarified butter on a leather cloth, and the marriage was consummated on the return from Khaybar at Sadd as-Sahba.
+The poisoned sheep: Zaynab bint al-Harith of Khaybar sent a roasted sheep with the shoulder heavily poisoned; the Prophet took a morsel, did not swallow it, and spat it out, some Companions were affected, and Bishr ibn al-Bara ibn Maʿrur later died; she admitted it, reports say she was executed after Bishr’s death, and the attempt is reported to have had lasting effects on the Prophet’s ﷺ health.
+Muslim dead: Reports differ on the number of Muslim martyrs at Khaybar, with accounts ranging between about sixteen and eighteen.
+Fadak: Before being attacked, the people of Fadak, a village north of Khaybar, sought to leave in safety in return for their land; the Prophet accepted a settlement like Khaybar’s in principle, Fadak was taken without battle, treated as fay’, and its revenue was spent on his family’s needs and the general needs of the Muslims.
+Wadi al-Qura: He called this Jewish settlement to Islam before fighting; they refused, warriors were killed and some Muslims martyred, and after several days they surrendered, the booty went to the participants, and those who remained cultivated the land on a share like that of Khaybar.
+Tayma: The people of Tayma sought security in exchange for tribute and acknowledgment of Muslim authority; the Prophet granted the treaty, and Tayma came under the protection of Islam without fighting.
+Patrol and return: He sent Aban ibn Saʿid with a detachment to patrol near Madinah; Aban later joined him at Khaybar after the conquest, and reports place the return to Madinah in late Safar or early Rabi al-Awwal of year 7 AH.`,
     briefingHtml: `<div class="h-4"></div>
 <h2 class="seerah-h2">Overview</h2>
 <div class="h-4"></div>
@@ -24535,92 +22010,20 @@ Taken together, these expeditions contributed to the gradual pacification of the
 - The Prophet ﷺ emphasized the sanctity of the shahādah in combat, guiding judgments by outward testimony.
 - These efforts helped stabilize the region and set conditions for later milestones, including the Conquest of Makkah.
 `,
-    statementOfFactsText: `Reports mention that news reached the Prophet [pbuh] that groups from Banū Muhārib and Banū Thaʿlabah of Ghatafān were gathering men to confront the Muslims.
-The Prophet [pbuh] went out with a group of his Companions toward the Najd region.
-Narrations differ about their number, some mentioning about four hundred and others about seven hundred.
-He appointed a deputy over Madinah in his absence.
-Among the names mentioned in the reports are Abū Dharr and ʿUthmān b. ʿAffān.
-The Muslims advanced into the lands of Ghatafān until they reached an area known as Nakhlah in that direction.
-They encountered some of the Bedouins at Nakhlah.
-No major battle took place at Nakhlah.
-Reconciliation was reached at Nakhlah.
-During this expedition, the Prophet [pbuh] led his Companions in Ṣalāt al-Khawf.
-Abū Mūsā al-Ashʿarī [r] relates that they were a small group sharing a single camel, taking turns riding it.
-Abū Mūsā al-Ashʿarī [r] relates that their feet became badly wounded.
-Abū Mūsā al-Ashʿarī [r] relates that their nails fell off.
-Abū Mūsā al-Ashʿarī [r] relates that they wrapped their feet in strips of cloth.
-The expedition was called Dhāt al-Riqāʿ, “the Expedition of Patches.”
-Jābir b. ʿAbdillāh [r] relates that during one of the Prophet’s campaigns toward Najd they came to a leafy tree.
-The Messenger of Allāh [pbuh] rested beneath the tree.
-He hung his sword upon one of its branches.
-A man from the enemy came and seized the sword.
-The Prophet [pbuh] awoke to find the sword drawn in the man’s hand.
-The matter ended without the man harming the Prophet [pbuh].
-In some narrations, the sword fell and the Prophet [pbuh] took it.
-Reports also mention that on this expedition, a woman from among the Arabs was taken captive.
-Her husband approached the Muslim camp by night.
-He found ʿAbbād b. Bishr [r] standing guard in prayer, with ʿAmmār b. Yāsir [r] resting nearby.
-The attacker loosed an arrow that struck ʿAbbād.
-ʿAbbād removed the arrow and continued praying.
-He was struck a second time and then a third time.
-He did not break his prayer until he had completed the sūrah he was reciting.
-He awakened his companion.
-The aggressor fled.
-Reports mention that Ghālib b. ʿAbdullāh al-Laythī led a detachment during Ṣafar or Rabīʿ al-Awwal in the seventh year after Hijrah against a group from Banū al-Mulūḥ.
-The group from Banū al-Mulūḥ was involved in hostile activity near the Ḥijāz routes.
-The Muslims engaged them.
-Some of their fighters were killed.
-Livestock was taken as booty.
-A sizeable force set out to pursue the Muslims.
-Heavy rainfall and floodwaters hindered the pursuers.
-The Muslims returned safely.
-In the same year, the Prophet [pbuh] dispatched ʿUmar b. al-Khaṭṭāb [r] at the head of about thirty men toward Ṭurbah.
-People from Hawāzin were gathering at Ṭurbah with hostile intent.
-When ʿUmar and his men approached Ṭurbah, the enemy scattered and fled before any clash occurred.
-The detachment returned without battle.
-Around Shaʿbān of that year, about thirty men under Bashīr b. Saʿd al-Anṣārī [r] set out toward Banū Murrah near the lands of Fadak.
-The Muslims surprised Banū Murrah.
-Some of their warriors were killed.
-The Muslims drove off camels and cattle as booty.
-On their return, the enemy regrouped and ambushed them by night.
-They were showered with arrows.
-Most of the Muslims were killed.
-Bashīr b. Saʿd was gravely wounded.
-He reached the vicinity of Fadak.
-He stayed among the Jews until his wounds healed.
-He returned to the Messenger of Allāh [pbuh] and informed him of what had occurred.
-Later in the same year, Ghālib b. ʿAbdullāh al-Laythī led another expedition with about one hundred and thirty men.
-This expedition was against groups from Banū ʿAwāl and Banū ʿAbd b. Thaʿlabah.
-The Muslims launched a surprise attack at dawn.
-A number of men were killed.
-Livestock and other spoils were seized.
-During one of these raids, Usāmah b. Zayd [r] killed a man from the enemy after the man had pronounced the testimony of faith.
-When the news reached the Prophet [pbuh], he said to Usāmah: “Did you split open his heart to know whether he was truthful or lying?”
-Reports mention that the Prophet [pbuh] learned of Asīr (or Bashīr) b. Razām, a leader among the Jews of the Khaybar region.
-Asīr b. Razām was seeking the assistance of Ghatafān to launch a new attack on the Muslims.
-The Prophet [pbuh] sent ʿAbdullāh b. Rawāḥah [r] with a group of horsemen to bring Asīr to Madinah under safe-conduct.
-ʿAbdullāh b. Rawāḥah and his men assured Asīr that if he came to the Prophet [pbuh] and accepted terms, he would be left in charge over his people in Khaybar.
-Asīr agreed and set out with them, accompanied by a number of his followers.
-Tension arose on the way, and each side feared treachery from the other.
-The situation escalated into a sudden clash.
-ʿAbdullāh b. Rawāḥah and his Companions killed Asīr and his men.
-In Shawwāl of the seventh year after Hijrah, the Prophet [pbuh] sent Bashīr b. Saʿd al-Anṣārī with about three hundred warriors.
-This expedition was toward the region between Yemen and Jabar.
-A large number of polytheists were said to be gathering to raid the outskirts of Madinah and the caravan routes.
-The Muslims traveled by night and concealed themselves by day.
-When news of the Muslim force reached them, the polytheists fled.
-The polytheists abandoned their animals and equipment.
-The Muslims took considerable booty.
-The Muslims brought the booty back to Madinah.
-Among those captured were two men who later embraced Islām before the Prophet [pbuh].
-Before the Compensatory ʿUmrah, reports mention a man named Jashm b. Muʿāwiyah who came to an area called Ghābah to rally Qays and others against the Muslims.
-The Messenger of Allāh [pbuh] sent Abū Ḥadrad al-Aslamī [r] with two other men.
-Abū Ḥadrad infiltrated their gathering.
-He observed their numbers and preparation.
-He struck their leader and scattered the group.
-The enemy dispersed.
-The Muslims captured livestock and other property.
-The Muslims brought the property back to Madinah.`,
+    statementOfFactsText: `Ghatafān gathers: Reports say news reached the Prophet [pbuh] that Banū Muhārib and Banū Thaʿlabah of Ghatafān were gathering men; he went toward Najd with his Companions, narrations differing between about four hundred and about seven hundred, and appointed a deputy over Madinah, with Abū Dharr and ʿUthmān b. ʿAffān among the names mentioned.
+Nakhlah: They advanced into Ghatafān as far as Nakhlah, met some of the Bedouins, fought no major battle, and reached a reconciliation.
+Dhāt al-Riqāʿ: On this expedition he led them in Ṣalāt al-Khawf; Abū Mūsā al-Ashʿarī [r] relates that a small group shared one camel, their feet were wounded, their nails fell off, and they wrapped their feet in cloth, so the expedition was called Dhāt al-Riqāʿ, “the Expedition of Patches.”
+The sword: Jābir b. ʿAbdillāh [r] relates that on one of the campaigns toward Najd the Messenger of Allāh [pbuh] rested under a leafy tree with his sword on a branch; an enemy seized it, and the Prophet [pbuh] awoke to find it drawn in the man’s hand, but the man did not harm him, and in some narrations the sword fell and the Prophet [pbuh] took it.
+The guard at prayer: Reports also say that on this expedition a captive woman’s husband entered the camp at night and shot ʿAbbād b. Bishr [r], who was on guard in prayer while ʿAmmār b. Yāsir [r] rested; ʿAbbād was struck three times, finished the sūrah, then woke his companion, and the attacker fled.
+Banū al-Mulūḥ: Reports say that in Ṣafar or Rabīʿ al-Awwal of the seventh year Ghālib b. ʿAbdullāh al-Laythī led a detachment against Banū al-Mulūḥ, who were hostile near the Ḥijāz routes; some fighters were killed, livestock was taken, a pursuing force was hindered by heavy rain and floodwater, and the Muslims returned safely.
+Ṭurbah: In the same year the Prophet [pbuh] sent ʿUmar b. al-Khaṭṭāb [r] with about thirty men toward Ṭurbah, where people from Hawāzin were gathering; they fled before any clash, and the detachment returned without battle.
+Banū Murrah: Around Shaʿbān, about thirty men under Bashīr b. Saʿd al-Anṣārī [r] surprised Banū Murrah near Fadak, killed some warriors, and drove off camels and cattle; on the return the enemy ambushed them by night, most of the Muslims were killed, and Bashīr, gravely wounded, stayed among the Jews near Fadak until he healed and then reported to the Messenger of Allāh [pbuh].
+Banū ʿAwāl: Later that year Ghālib b. ʿAbdullāh al-Laythī led about one hundred and thirty men in a dawn attack on groups from Banū ʿAwāl and Banū ʿAbd b. Thaʿlabah; a number of men were killed and livestock and other spoils were taken.
+The testimony of faith: During one of these raids Usāmah b. Zayd [r] killed a man after the man had pronounced the testimony of faith; the Prophet [pbuh] said, “Did you split open his heart to know whether he was truthful or lying?”
+Asīr b. Razām: Reports say the Prophet [pbuh] learned that Asīr (or Bashīr) b. Razām, a Jewish leader in the Khaybar region, was seeking Ghatafān’s help for a new attack; he sent ʿAbdullāh b. Rawāḥah [r] to bring him to Madinah under safe-conduct, with the assurance that if he accepted terms he would be left over his people, but on the way each side feared treachery, a sudden clash followed, and ʿAbdullāh and his Companions killed Asīr and his men.
+Between Yemen and Jabar: In Shawwāl of the seventh year he sent Bashīr b. Saʿd with about three hundred warriors toward the region between Yemen and Jabar, where a large number of polytheists were said to be gathering; the Muslims traveled by night and hid by day, the polytheists fled and abandoned animals and equipment, and two captives later embraced Islām before the Prophet [pbuh].
+Ghābah: Before the Compensatory ʿUmrah, Jashm b. Muʿāwiyah came to Ghābah to rally Qays and others; the Messenger of Allāh [pbuh] sent Abū Ḥadrad al-Aslamī [r] with two men, Abū Ḥadrad struck their leader and scattered them, and the Muslims brought back livestock and other property.
+Purpose of the raids: These small detachments used speed, surprise, and reconnaissance to break up hostile gatherings, stabilize the approaches to Madinah, and set conditions for later milestones, including the Conquest of Makkah.`,
     briefingHtml: `<div class="h-4"></div>
 <h2 class="seerah-h2">Lesson Purpose</h2>
 <ul class="seerah-list">
@@ -24888,70 +22291,17 @@ Two expeditions in the same period aimed to deter aggression and secure the fron
   - Smaller, proactive operations against non-state tribal threats (Dhāt as-Salāsil and Khadrah).
 - Throughout, daʿwah (the call to Islām) was coupled with firm but measured military action where necessary, protecting the Muslim community and opening pathways for the message to spread.
 `,
-    statementOfFactsText: `The Battle of Muʾtah took place in Jumādā al-Ūlā of the eighth year after Hijrah.
-The Battle of Muʾtah occurred near a village called Muʾtah in the region of al-Balqāʾ on the southern edges of Syria.
-It was the first major confrontation between the Muslims and forces linked to the Byzantine realm.
-The Messenger of Allāh sent al-Ḥārith b. ʿUmayr al-Azdī with a letter to the ruler of Buṣrā.
-On the way, al-Ḥārith b. ʿUmayr al-Azdī was seized by Shuraḥbīl b. ʿAmr al-Ghassānī, a governor in al-Balqāʾ connected to the Byzantines.
-Shuraḥbīl b. ʿAmr al-Ghassānī had al-Ḥārith b. ʿUmayr al-Azdī bound and killed.
-The Messenger of Allāh ordered that an army be prepared and sent north.
-About three thousand Muslims were gathered for this expedition.
-Apart from the general mobilization at al-Khandaq, no single army of this size had previously been sent out by the Muslims.
-Zayd b. Ḥārithah was placed in command of the army.
-If Zayd were killed, Jaʿfar b. Abī Ṭālib would take command; and if Jaʿfar were killed, then ʿAbdullāh b. Rawāḥah would lead.
-The Prophet gave them the banner and sent them forth.
-He directed them to go first to the place where al-Ḥārith had been killed and call the people to Islām.
-He forbade treachery and betrayal.
-He forbade the killing of women and children and those who were not fighting.
-The people of Madinah accompanied the army out, bidding them farewell.
-The army travelled north until it reached Maʿān on the frontier of Syria.
-At Maʿān, they received reports that a large force from the Byzantines and their Arab Christian allies in the region of al-Balqāʾ had gathered.
-The Muslims halted at Maʿān for two nights.
-They first encountered the enemy near Mashārif in al-Balqāʾ, then advanced to Muʾtah, where the two forces met.
-Zayd b. Ḥārithah carried the banner and fought in the front ranks until he was killed.
-Jaʿfar b. Abī Ṭālib then took the banner.
-Jaʿfar b. Abī Ṭālib dismounted and struck the legs of his horse.
-Jaʿfar b. Abī Ṭālib fought until his right arm, with which he held the banner, was cut off.
-He grasped the banner with his left arm, which was also struck off.
-He held the banner with what remained of his upper arms until he was killed.
-After Jaʿfar’s death, ʿAbdullāh b. Rawāḥah took the banner and was killed.
-The three commanders appointed by the Prophet all were killed.
-Thābit b. al-Arqam took the banner and called upon the Muslims to agree on another leader.
-The Muslims chose Khālid b. al-Walīd as their leader.
-Khālid b. al-Walīd had embraced Islām only shortly before.
-Khālid b. al-Walīd assumed command and continued the fighting.
-Reports mention that swords were repeatedly broken in Khālid’s hand during the engagement.
-Khālid reorganized the army, moving groups from one wing to the other and bringing units from the rear to the front.
-Khālid alternated between attacks and orderly withdrawals, gradually pulling the Muslims back in a controlled manner.
-The enemy did not launch a decisive pursuit.
-Khālid b. al-Walīd withdrew the army while preserving the bulk of the force.
-Reports mention around a dozen Muslim dead, among them the three commanders named by the Prophet.
-The number of enemy dead is not firmly established.
-When news of the battle reached Madinah, the Prophet mentioned Zayd, then Jaʿfar, then ʿAbdullāh b. Rawāḥah.
-
-Dhāt as-Salāsil was an expedition sent to the north of Madinah toward the Syrian frontier.
-The expedition of Dhāt as-Salāsil occurred after Muʾtah and before the Conquest of Makkah.
-The name Dhāt as-Salāsil is connected to a place or well called Salsal in that direction.
-Several Arab tribes in those regions, such as Banū Quḍāʿah, had connections with the Byzantines.
-News reached the Messenger of Allāh that groups from among these tribes were gathering.
-He chose ʿAmr b. al-ʿĀṣ for this mission.
-ʿAmr b. al-ʿĀṣ set out with about three hundred men from the Muhājirīn and Anṣār, including a small number of horsemen.
-He was instructed to seek the support of tribes such as Balī, ʿUdhrah, and Balqīn along the way.
-He travelled mostly by night and kept the force concealed by day.
-ʿAmr b. al-ʿĀṣ sent to the Prophet asking for reinforcement.
-The Messenger of Allāh dispatched additional troops under Abū ʿUbaydah b. al-Jarrāḥ.
-Among the reinforcements were Abū Bakr and ʿUmar.
-He instructed them to remain united and to avoid division.
-Abū ʿUbaydah deferred overall command to ʿAmr b. al-ʿĀṣ when they arrived.
-The combined force advanced into the territory where Banū Quḍāʿah were gathered.
-The Muslim attack caused the opposing groups to scatter and withdraw.
-The Muslims returned without major losses.
-
-In Shaʿbān of the eighth year after Hijrah, reports reached the Messenger of Allāh that a group from Banū Ghaṭafān were preparing hostile action.
-He sent Abū Qatādah b. Ribʿī al-Anṣārī at the head of a small detachment to a place known as Khadrah.
-The detachment numbered around fifteen to eighteen men.
-They travelled from Madinah to the area where this group was located.
-The Muslims attacked those who had gathered for fighting, killed some who resisted, captured others, and took animals and property as spoils of war.`,
+    statementOfFactsText: `Cause of Muʾtah: In Jumādā al-Ūlā of the eighth year after Hijrah, near the village of Muʾtah in al-Balqāʾ on the southern edge of Syria, the Muslims met forces linked to the Byzantine realm after Shuraḥbīl b. ʿAmr al-Ghassānī seized, bound, and killed the envoy al-Ḥārith b. ʿUmayr al-Azdī, who was carrying a letter to the ruler of Buṣrā.
+The army: The Messenger of Allāh sent about three thousand men, a force larger than any single army the Muslims had previously sent out apart from the general mobilization at al-Khandaq, under Zayd b. Ḥārithah, then Jaʿfar b. Abī Ṭālib if Zayd were killed, then ʿAbdullāh b. Rawāḥah if Jaʿfar were killed.
+Orders: He gave them the banner, told them to go first to where al-Ḥārith had been killed and call the people to Islām, and forbade treachery, betrayal, and the killing of women, children, and those who were not fighting.
+Contact: The people of Madinah saw the army off; at Maʿān the Muslims heard that a large force of Byzantines and their Arab Christian allies had gathered in al-Balqāʾ, halted two nights, met the enemy near Mashārif, and then fought at Muʾtah.
+The three commanders: Zayd carried the banner until he was killed; Jaʿfar took it, dismounted, hamstrung his horse, and fought until both arms were struck off and he was killed still holding the banner; ʿAbdullāh b. Rawāḥah then took the banner and was killed.
+Khālid b. al-Walīd: Thābit b. al-Arqam called on the Muslims to choose a leader, and they chose Khālid b. al-Walīd, who had embraced Islām only shortly before; reports say swords were repeatedly broken in his hand as he shifted units between the wings and from the rear to the front, alternated attack and withdrawal, and brought the bulk of the army back without a decisive enemy pursuit.
+Honor and losses: The Prophet ﷺ honored Khālid as “a sword from the swords of Allāh”; when the news reached Madinah he mentioned Zayd, then Jaʿfar, then ʿAbdullāh b. Rawāḥah, and reports mention around a dozen Muslim dead, among them those three, while the number of enemy dead is not firmly established.
+Dhāt as-Salāsil: After Muʾtah and before the Conquest of Makkah, news that tribes connected with the Byzantines, such as Banū Quḍāʿah, were gathering led him to send ʿAmr b. al-ʿĀṣ with about three hundred Muhājirīn and Anṣār, including a few horsemen, toward the Syrian frontier; the name is connected to a place or well called Salsal.
+Reinforcement: ʿAmr was told to seek support from tribes such as Balī, ʿUdhrah, and Balqīn, traveled mostly by night, and asked for help; the Messenger of Allāh sent Abū ʿUbaydah b. al-Jarrāḥ with further troops, including Abū Bakr and ʿUmar, told them to stay united, and Abū ʿUbaydah left overall command with ʿAmr.
+Result at Dhāt as-Salāsil: The combined force advanced where Banū Quḍāʿah were gathered, the opposing groups scattered, and the Muslims returned without major losses.
+Khadrah: In Shaʿbān of the eighth year, reports that Banū Ghaṭafān were preparing hostile action led him to send Abū Qatādah b. Ribʿī al-Anṣārī with around fifteen to eighteen men to Khadrah; they killed some who resisted, captured others, and took animals and property.`,
     briefingHtml: `<div class="h-4"></div>
 <h2 class="seerah-h2">Lesson Purpose</h2>
 <ul class="seerah-list">
@@ -25227,48 +22577,14 @@ Abū Sufyān returned to Makkah and reported his rejections by his daughter, the
 - Ibn Kathīr, al-Bidāyah wa al-Nihāyah
 - Ṣaḥīḥ al-Bukhārī, Kitāb al-Maghāzī (chapters on al-Ḥudaybiyah and the Conquest of Makkah)
 `,
-    statementOfFactsText: `According to the terms of the Treaty of al-Ḥudaybiyah, the Arab tribes were free to enter an alliance with either the Muslims or Quraysh.
-Any tribe that did so would be treated as part of that side.
-If one of the allied tribes was attacked, its patron party had the right to defend it.
-Banū Bakr entered into alliance with Quraysh.
-Khuzaʿah entered into alliance with the Messenger of Allāh [pbuh].
-In Shaʿbān of the eighth year after Hijrah, men from Banū Bakr attacked people from Khuzaʿah at a place called al-Watīr.
-Quraysh supported Banū Bakr with weapons.
-Some men from Quraysh fought alongside them during the night.
-Members of Khuzaʿah sought refuge in the Sacred Precinct.
-Blood was shed in the Sacred Precinct as well.
-Nawfal, a leader of Banū Bakr, pursued them into the inviolable sanctuary.
-Fighting took place in the inviolable sanctuary.
-Some of Khuzaʿah were killed.
-Khuzaʿah, as allies of the Prophet [pbuh], came to him seeking help.
-Their spokesman travelled to Madinah.
-Their spokesman informed him of what had occurred.
-Their spokesman reminded him of their alliance and of the violation in the Ḥaram.
-The Messenger of Allāh [pbuh] promised them support.
-The Messenger of Allāh [pbuh] sent a message to Quraysh regarding this aggression and the breach of the sanctity of the Ḥaram.
-The Messenger of Allāh [pbuh] presented Quraysh with the option that they pay blood-money for those killed from Khuzaʿah.
-The Messenger of Allāh [pbuh] presented Quraysh with the option that they end their alliance with Banū Bakr.
-The Messenger of Allāh [pbuh] presented Quraysh with the option that they accept that the truce between them and the Muslims was no longer in force.
-Quraysh had broken the Treaty of al-Ḥudaybiyah.
-Quraysh decided to send Abū Sufyān b. Ḥarb to Madinah to seek renewal and strengthening of the truce.
-Abū Sufyān travelled to Madinah.
-Abū Sufyān first went to the house of his daughter Umm Ḥabībah, the wife of the Prophet [pbuh].
-When he entered and approached the bedding of the Messenger of Allāh [pbuh] to sit on it, she folded it away.
-Abū Sufyān went to the Messenger of Allāh [pbuh] and spoke to him, seeking to renew and extend the truce.
-The Prophet [pbuh] did not grant him what he sought.
-Abū Sufyān turned to Abū Bakr al-Ṣiddīq [r] and asked him to intercede.
-Abū Bakr declined.
-Abū Sufyān went to ʿUmar b. al-Khaṭṭāb [r].
-ʿUmar refused.
-Abū Sufyān went to ʿAlī b. Abī Ṭālib [r].
-ʿAlī told him that he could not secure any new pledge for him.
-Abū Sufyān returned to Makkah.
-Abū Sufyān informed Quraysh of what had happened with Umm Ḥabībah, with the Messenger of Allāh [pbuh], and with Abū Bakr, ʿUmar, and ʿAlī [r].
-The leaders of Makkah understood that no new covenant had been taken.
-Primary reference for this passage: Ibn al-Qayyim, Zād al-Maʿād (2/160).
-Primary reference for this passage: Ibn Hishām, al-Sīrah al-Nabawiyyah.
-Primary reference for this passage: Ibn Kathīr, al-Bidāyah wa al-Nihāyah.
-Primary reference for this passage: Ṣaḥīḥ al-Bukhārī, Kitāb al-Maghāzī (chapters on al-Ḥudaybiyah and the Conquest of Makkah).`,
+    statementOfFactsText: `Tribal alliances: Under the Treaty of al-Ḥudaybiyah the Arab tribes could ally with the Muslims or with Quraysh and were then treated as part of that side, so that an attack on an ally gave its patron the right to defend it.
+The allies: Banū Bakr allied with Quraysh, and Khuzaʿah allied with the Messenger of Allāh [pbuh].
+The attack: In Shaʿbān of the eighth year after Hijrah, men of Banū Bakr attacked Khuzaʿah at al-Watīr; Quraysh supplied weapons, some Quraysh fought with them by night, and blood was shed in the Sacred Precinct when Nawfal of Banū Bakr pursued refugees into the sanctuary and some of Khuzaʿah were killed.
+Appeal: Khuzaʿah’s spokesman came to Madinah, reported the attack, reminded the Prophet [pbuh] of the alliance and of the violation in the Ḥaram, and the Messenger of Allāh [pbuh] promised them support.
+The ultimatum: He sent Quraysh three options: pay blood-money for the dead of Khuzaʿah, end the alliance with Banū Bakr, or accept that the truce was no longer in force.
+The treaty broken: Quraysh had broken the Treaty of al-Ḥudaybiyah, and this failed diplomacy immediately preceded the Conquest of Makkah.
+Abū Sufyān in Madinah: Quraysh sent Abū Sufyān b. Ḥarb to renew and strengthen the truce; at the house of his daughter Umm Ḥabībah, the Prophet’s [pbuh] wife, she folded away the Messenger’s bedding when Abū Sufyān moved to sit on it.
+No renewal: The Prophet [pbuh] did not grant the renewal; Abū Bakr al-Ṣiddīq [r], ʿUmar b. al-Khaṭṭāb [r], and ʿAlī b. Abī Ṭālib [r] also declined, ʿAlī saying he could not secure any new pledge, and Abū Sufyān returned to Makkah with no new covenant.`,
     briefingHtml: `<div class="h-4"></div>
 <h2 class="seerah-h2">Lesson Purpose</h2>
 <ul class="seerah-list">
@@ -25539,99 +22855,25 @@ The Conquest of Makkah was a watershed event that transformed the religious and 
 > Historical Note:
 > Statements about tribal responses and regional practices describe broad patterns. Specific practices and timelines varied by tribe, region, and circumstance.
 `,
-    statementOfFactsText: `News of the attack on Banū Khuzaʿah reached Madīnah.
-Before formal news arrived, the Messenger of Allāh instructed ʿĀʾishah to make preparations for a campaign.
-ʿAmr b. Sālim al-Khuzaʿī came to the Prophet in Madīnah with men from his people.
-Budayl b. Warqāʾ arrived in Madīnah soon afterward.
-Abū Sufyān b. Ḥarb arrived in Madīnah soon after Budayl.
-The Prophet sent a small detachment under Qatādah b. Rabʿī toward the area of Edam.
-Ḥāṭib b. Abī Baltaʿah wrote a letter to leaders of Quraysh about the Prophet’s intention to march.
-Ḥāṭib b. Abī Baltaʿah entrusted the letter to a woman traveling toward Makkah.
-The Prophet sent ʿAlī b. Abī Ṭālib and az-Zubayr b. al-ʿAwwām to intercept the woman at a specific place.
-ʿAlī and az-Zubayr found the woman, recovered the hidden letter from her garments, and brought it back.
-ʿUmar b. al-Khaṭṭāb asked permission to execute Ḥāṭib.
-Ḥāṭib’s excuse was accepted and he was pardoned.
-Ḥāṭib b. Abī Baltaʿah had been at Badr.
-The Messenger of Allāh appointed a deputy over Madīnah before marching.
-The Messenger of Allāh marched out in Ramaḍān of the eighth year after Hijrah with around ten thousand Muslims.
-The army moved southwards along the route to Makkah.
-At al-Juhfah, al-ʿAbbās b. ʿAbd al-Muṭṭalib came out from Makkah with his family and joined the Prophet.
-At al-Juhfah, al-ʿAbbās b. ʿAbd al-Muṭṭalib embraced Islām openly.
-Near al-Abwāʾ, the Muslims encountered Abū Sufyān b. al-Ḥārith b. ʿAbd al-Muṭṭalib and ʿAbdullāh b. Abī Umayyah.
-The Muslims reached the watering place of al-Qadīd.
-At al-Qadīd, the Prophet broke his fast and the people broke theirs with him.
-The army halted at Marr al-Ẓahrān, close to Makkah.
-The Prophet ordered that many fires be lit across the valley at night so they would be seen from Makkah.
-Guards were posted and the army remained in formation.
-Abū Sufyān b. Ḥarb, Ḥakīm b. Ḥizām, and Budayl b. Warqāʾ came out from Makkah to gather information.
-Al-ʿAbbās b. ʿAbd al-Muṭṭalib encountered Abū Sufyān in the Muslim camp.
-Al-ʿAbbās brought Abū Sufyān into the Muslim camp and granted him protection.
-The next morning, Abū Sufyān embraced Islām.
-The Prophet proclaimed: “Whoever enters the house of Abū Sufyān is safe; whoever enters his own house and stays inside is safe; and whoever enters the Sacred Mosque is safe.”
-The Prophet instructed al-ʿAbbās to stand with Abū Sufyān at a narrow pass overlooking the route to watch the forces pass in their tribal units with banners.
-Saʿd b. ʿUbādah carried a banner among the commanders.
-The banner was taken from Saʿd b. ʿUbādah and reassigned.
-Abū Sufyān returned to Makkah and announced that whoever entered his house, remained in his home, or entered the Sacred Mosque would be safe.
-The entry into Makkah was organized in several columns.
-Khālid b. al-Walīd commanded the right wing entering from the lower approaches of the city with groups from the desert tribes.
-Al-Zubayr b. al-ʿAwwām led the left wing advancing from the upper side with the Prophet’s banner.
-Abū ʿUbaydah b. al-Jarrāḥ was in charge of other units entering from another direction.
-The Prophet entered with a group of the Emigrants and the Helpers.
-Clear instructions were given not to initiate fighting and to spare blood except where armed resistance was offered.
-Most of Makkah submitted without fighting.
-Men under ʿIkrimah b. Abī Jahl, Ṣafwān b. Umayyah, and Suhayl b. ʿAmr gathered with weapons at Khandamah and attacked part of Khālid’s column.
-Some of those who attacked were killed.
-A small number of Muslims were killed.
-The city came under control after resistance collapsed.
-Around the Kaʿbah stood numerous idols.
-The Prophet circumambulated the Kaʿbah.
-He struck the idols with his staff or an arrow in his hand, and the idols fell.
-The Prophet called for ʿUthmān b. Ṭalḥah, who held the key to the Kaʿbah.
-He took the key and entered the Kaʿbah.
-He ordered that the images inside the Kaʿbah be removed.
-He faced the wall opposite the door and prayed inside the Kaʿbah.
-He returned the key to ʿUthmān b. Ṭalḥah.
-He said the key would remain in the family of ʿUthmān b. Ṭalḥah.
-At the door of the Kaʿbah, the Prophet announced that all claims of blood and privilege from the days of ignorance were abolished except for the custodianship of the Kaʿbah and the provision of water to the pilgrims.
-He told the people of Quraysh: “Go, for you are free.”
-He declared that Makkah is a sanctuary and would remain so.
-He stated that fighting in Makkah had been made lawful for him for a short part of one day.
-He stated that fighting in Makkah would not be lawful for anyone after him.
-He declared that Makkah’s hunt was not to be disturbed.
-He declared that Makkah’s vegetation was not to be cut.
-He declared that lost property in Makkah should not be picked up except by one announcing it publicly.
-An exception was allowed for the shrub idhkhir to be used.
-Men of Khuzaʿah killed a man from Banū Laith within the sanctuary.
-The victim’s heirs were given a choice between blood-money and legal retaliation.
-A general amnesty was declared with a small number of individuals excluded from it.
-Ibn Khatal was executed.
-Ibn Khatal was killed while clinging to the curtains of the Kaʿbah.
-One of the singing women associated with Ibn Khatal was killed at the Kaʿbah.
-Others on the list, including ʿIkrimah b. Abī Jahl, Ṣafwān b. Umayyah, Wahshī, Hind bt. ʿUtbah, and Ḥabbār b. al-Aswad, embraced Islām and were pardoned.
-Bilāl was commanded to ascend the Kaʿbah and call the adhān.
-Men and women of Makkah came forward to give their pledge of allegiance.
-The Prophet took the pledge from the men upon obedience in what they were able.
-The Prophet took the pledge from the women upon specified conditions.
-Hind bt. ʿUtbah was among the women who pledged allegiance.
-The Prophet stayed in Makkah for about nineteen nights.
-He stated that he would return to Madīnah.
-The Prophet ordered that idols found in homes be removed.
-The Prophet dispatched expeditions to destroy remaining well-known idols in the region around Makkah.
-The Prophet sent Khālid b. al-Walīd to Nakhlah, where the idol al-ʿUzzā was venerated.
-Khālid b. al-Walīd demolished the structure of al-ʿUzzā at Nakhlah.
-On a second visit to Nakhlah, Khālid killed a woman who appeared at the site of al-ʿUzzā.
-The Prophet sent ʿAmr b. al-ʿĀṣ to the idol Suwāʿ.
-ʿAmr b. al-ʿĀṣ destroyed Suwāʿ and what was around it.
-The custodian of Suwāʿ embraced Islām.
-The Prophet sent Saʿd b. Zayd al-Ashhalī to the idol Manāt.
-Saʿd b. Zayd al-Ashhalī demolished Manāt and cleared what was associated with it.
-The Prophet dispatched Khālid b. al-Walīd with a force to Banū Jadhīmah from Kinānah.
-Khālid b. al-Walīd was instructed to invite Banū Jadhīmah to Islām and to act with forbearance.
-Khālid b. al-Walīd ordered some of Banū Jadhīmah to be killed.
-The Prophet sent ʿAlī b. Abī Ṭālib with wealth to investigate the Banū Jadhīmah incident and to pay blood-money and compensation for every loss.
-Compensation was paid even for broken utensils and damaged property.
-The remainder of the wealth sent to Banū Jadhīmah was distributed among them.
-The army at the Conquest numbered around ten thousand.`,
+    statementOfFactsText: `Preparations: When news of the attack on Banū Khuzaʿah reached Madīnah, the Messenger of Allāh had already told ʿĀʾishah to prepare for a campaign; ʿAmr b. Sālim al-Khuzaʿī came with men of his people, then Budayl b. Warqāʾ, then Abū Sufyān b. Ḥarb, and a small detachment under Qatādah b. Rabʿī was sent toward Edam.
+Ḥāṭib’s letter: Ḥāṭib b. Abī Baltaʿah, who had been at Badr, wrote to leaders of Quraysh about the intended march and gave the letter to a woman traveling to Makkah; ʿAlī b. Abī Ṭālib and az-Zubayr b. al-ʿAwwām recovered it from her garments, ʿUmar b. al-Khaṭṭāb asked to execute Ḥāṭib, and his excuse was accepted and he was pardoned.
+The march: After appointing a deputy over Madīnah, the Messenger of Allāh marched in Ramaḍān of the eighth year after Hijrah with around ten thousand Muslims.
+On the road: At al-Juhfah, al-ʿAbbās b. ʿAbd al-Muṭṭalib came out from Makkah with his family, joined the Prophet, and embraced Islām openly; near al-Abwāʾ the Muslims met Abū Sufyān b. al-Ḥārith b. ʿAbd al-Muṭṭalib and ʿAbdullāh b. Abī Umayyah; at al-Qadīd the Prophet broke his fast and the people broke theirs with him.
+Marr al-Ẓahrān: The army halted close to Makkah, guards were posted, and he ordered many fires lit across the valley at night so they would be seen from Makkah.
+Abū Sufyān’s Islām: Abū Sufyān b. Ḥarb, Ḥakīm b. Ḥizām, and Budayl b. Warqāʾ came out to gather information; al-ʿAbbās met Abū Sufyān in the camp, brought him in under protection, and the next morning Abū Sufyān embraced Islām.
+The safe places: The Prophet proclaimed that whoever entered the house of Abū Sufyān, stayed inside his own house, or entered the Sacred Mosque was safe, had al-ʿAbbās stand with Abū Sufyān where the tribal units and banners would pass, and Abū Sufyān announced the same terms in Makkah.
+Saʿd’s banner: Saʿd b. ʿUbādah carried a banner among the commanders, and the banner was taken from him and reassigned.
+The entry: Khālid b. al-Walīd led the right wing from the lower approaches with desert tribes, al-Zubayr b. al-ʿAwwām led the left from the upper side with the Prophet’s banner, Abū ʿUbaydah b. al-Jarrāḥ commanded other units, and the Prophet entered with Emigrants and Helpers; instructions were not to start fighting except against armed resistance, and most of Makkah submitted without fighting.
+Khandamah: Men under ʿIkrimah b. Abī Jahl, Ṣafwān b. Umayyah, and Suhayl b. ʿAmr attacked part of Khālid’s column at Khandamah; some of the attackers and a small number of Muslims were killed, and resistance then collapsed.
+The Kaʿbah: The Prophet circumambulated the Kaʿbah, struck the idols so that they fell, took the key from ʿUthmān b. Ṭalḥah, ordered the images inside removed, prayed facing the wall opposite the door, and returned the key, saying it would remain in ʿUthmān’s family.
+The proclamation: At the door of the Kaʿbah he abolished claims of blood and privilege from the days of ignorance except the custodianship of the Kaʿbah and the provision of water to pilgrims, told Quraysh, “Go, for you are free,” and declared Makkah a sanctuary where fighting had been lawful for him only for a short part of one day and would not be lawful for anyone after him.
+Sanctuary rules: Its hunt was not to be disturbed, its vegetation not cut, except the shrub idhkhir, and lost property was not to be picked up except by someone announcing it.
+A killing in the sanctuary: Men of Khuzaʿah killed a man from Banū Laith inside the sanctuary, and the victim’s heirs were given a choice between blood-money and legal retaliation.
+Amnesty: A general amnesty was declared with a small number excluded; Ibn Khatal was killed while clinging to the curtains of the Kaʿbah, and one of the singing women associated with him was killed there, while ʿIkrimah b. Abī Jahl, Ṣafwān b. Umayyah, Wahshī, Hind bt. ʿUtbah, and Ḥabbār b. al-Aswad embraced Islām and were pardoned.
+Allegiance: Bilāl was commanded to give the adhān from the Kaʿbah; men pledged obedience in what they were able, women pledged on specified conditions, and Hind bt. ʿUtbah was among the women.
+Stay in Makkah: He stayed about nineteen nights, said he would return to Madīnah, and ordered idols found in homes removed.
+al-ʿUzzā, Suwāʿ, and Manāt: He sent Khālid b. al-Walīd to demolish al-ʿUzzā at Nakhlah, and on a second visit Khālid killed a woman who appeared at the site; ʿAmr b. al-ʿĀṣ destroyed Suwāʿ and its custodian embraced Islām; Saʿd b. Zayd al-Ashhalī demolished Manāt and cleared what was associated with it.
+Banū Jadhīmah: Khālid was sent to Banū Jadhīmah of Kinānah with orders to invite them to Islām and to act with forbearance, but he had some of them killed; the Prophet sent ʿAlī b. Abī Ṭālib with wealth to pay blood-money and compensation for every loss, including broken utensils, and the remainder was distributed among them.`,
     briefingHtml: `<div class="h-4"></div>
 <h2 class="seerah-h2">Overview</h2>
 <div class="h-4"></div>
@@ -25984,93 +23226,20 @@ Thus, military success opened a wider door for guidance, preparing the Peninsula
 - **Muhājirūn (Emigrants)**: Early Muslims who migrated from Makkah to Madīnah.
 - **Anṣār (Helpers)**: The supporters from Madīnah who aided the Prophet ﷺ and welcomed the Muhājirūn.
 `,
-    statementOfFactsText: `The Conquest of Makkah occurred in Ramaḍān 8 A.H.
-Hawāzin, Thaqīf, Banū Naṣr, Jashm, Saʿd ibn Bakr, and groups from Banū Hilāl — all from Qays ʿAylān — gathered to resist.
-They gathered under the leadership of Mālik ibn ʿAwf al-Naṣrī.
-Mālik ibn ʿAwf ordered his people to advance to Awtās.
-Awtās is a valley in Hawāzin territory near Ḥunayn.
-Mālik ibn ʿAwf ordered them to bring their wealth, women, and children.
-Awtās lies close to Dhū al-Majāz.
-Awtās is about ten miles from Makkah in the direction of ʿArafah.
-Durayd ibn al-Ṣimmah was present among those assembled.
-Mālik ibn ʿAwf rejected Durayd ibn al-Ṣimmah’s advice to remove non-combatants.
-Mālik ibn ʿAwf sent scouts to gather intelligence on the Muslims.
-The scouts were discovered and returned wounded.
-A scout from Aslam was dispatched to mix with the enemy and report back.
-The scout returned with confirmation of the enemy’s mobilization and dispositions.
-In Shawwāl 8 A.H., the Messenger of Allāh [pbuh] left Makkah with an army of about twelve thousand.
-Ten thousand of the army had come with him at the Conquest of Makkah.
-Roughly two thousand new Muslims from Makkah joined the army.
-He borrowed one hundred suits of armor with their equipment from Ṣafwān ibn Umayyah.
-ʿItāb ibn Usayd was appointed governor over Makkah during his absence.
-That night, Anas ibn Abī Murthid al-Ghanawī guarded the army.
-On the route, the Muslims passed by a large green nabk tree called Dhāt Anwāṭ.
-Arabs used to hang their weapons on Dhāt Anwāṭ and offer sacrifices under it.
-The Muslim army reached the valley of Ḥunayn in the early hours before dawn.
-Mālik ibn ʿAwf entered Ḥunayn at night and deployed men in concealed positions along the paths, narrow passes, and entrances to the valley.
-He ordered his men to shower the Muslims with arrows as they descended and then to charge.
-Before daybreak, the ranks were arranged and banners distributed.
-At dawn, the Muslims moved down into the valley.
-A heavy barrage of arrows struck them from the heights and flanks, accompanied by a charge.
-Many of the Muslims, especially newer converts and rear groups, retreated.
-The Messenger of Allāh [pbuh] advanced on his mule toward the enemy with a small group of Emigrants and close family members.
-Abū Sufyān ibn al-Ḥārith held the rein of his mule.
-Al-ʿAbbās held the stirrup of his mule.
-Al-ʿAbbās was instructed to call out to the Companions.
-Al-ʿAbbās called the people by their former pledges and their clans.
-The Emigrants and Anṣār turned back toward the battlefield.
-Men turned their camels, and some dismounted and hurried on foot toward the voice.
-The ranks reformed around the Messenger of Allāh [pbuh], and scattered detachments returned to the fight.
-Both sides engaged in close combat.
-The Messenger of Allāh [pbuh] cast a handful of dust toward the enemy.
-Hawāzin’s ranks collapsed within a short time.
-Many leaders from Hawāzin, including some from Thaqīf, were killed.
-The Muslims captured riding camels, arms, and herds.
-After the rout, some of the defeated fled toward Ṭā’if.
-Some fled toward Nakhlah.
-Some fled toward Awtās.
-A detachment under Abū ʿĀmir al-Ashʿarī pursued a group of the enemy.
-Abū ʿĀmir al-Ashʿarī was killed in the skirmish.
-His standard was taken up by his nephew Abū Mūsā al-Ashʿarī.
-Another mounted detachment chased those fleeing toward Nakhlah.
-Durayd ibn al-Ṣimmah was killed by Rabīʿah ibn Rāfiʿ.
-The spoils included around six thousand captives.
-The spoils included some twenty-four thousand camels.
-The spoils included more than forty thousand sheep and goats.
-The spoils included a significant quantity of silver.
-The booty was gathered and secured at al-Jiʿrānah.
-Masʿūd ibn ʿAmr al-Ghifārī was placed in charge of the booty.
-Among the captives was al-Shaimā’, daughter of al-Ḥārith al-Saʿdiyyah, a foster sister of the Prophet [pbuh].
-Most of the Hawāzin and Thaqīf forces that escaped withdrew to Ṭā’if and fortified themselves there.
-After securing the spoils at al-Jiʿrānah in Shawwāl 8 A.H., a vanguard of about one thousand under Khālid ibn al-Walīd was sent toward Ṭā’if.
-The main army followed via Nakhlah al-Yamāniyyah, then by Qarn al-Manāzil and Liyyah.
-At Liyyah, a fortress belonging to Mālik ibn ʿAwf was demolished by order of the Messenger of Allāh [pbuh].
-The army encamped near the fortress of Ṭā’if and laid siege to it.
-The length of the siege is reported between about ten and twenty days.
-At the start of the siege, a heavy shower of arrows fell from the fortress walls.
-Many Muslims were wounded during the siege.
-Around a dozen Companions were killed during the siege.
-The camp was shifted to higher ground in an area where the mosque of Ṭā’if stands today.
-A manjanīq (mangonel) was used to bombard the fortress.
-A breach was made in the fortress wall.
-A group advanced under a wooden shelter to set the gate on fire.
-The defenders poured heated metal and other materials on them and forced them back.
-The vineyards and orchards of the enemy were ordered cut and burned.
-The cutting of the vineyards and orchards was then ordered to cease.
-A proclamation was made that whoever left the fortress would be free.
-About twenty-three men came down from the fortress.
-One of those who descended was nicknamed Abū Bakrah by the Prophet [pbuh].
-Those who came out were freed and assigned to Muslim households.
-The defenders had stored provisions for a long period.
-Reports mention a year’s supply of provisions in the fortress.
-The defenders continued showers of arrows and used iron hooks and heated metal.
-The Muslims suffered wounds day after day, and the fortress remained unopened.
-The Messenger of Allāh [pbuh] consulted Nawfal ibn Muʿāwiyah al-Dīlī about the situation.
-He decided to lift the siege of Ṭā’if.
-He instructed ʿUmar ibn al-Khaṭṭāb to inform the people that they would withdraw the following day.
-The fighting was renewed the next morning.
-The withdrawal was then announced again.
-The army set out back toward al-Jiʿrānah.`,
+    statementOfFactsText: `The gathering: After the Conquest of Makkah in Ramaḍān 8 A.H., Hawāzin, Thaqīf, Banū Naṣr, Jashm, Saʿd ibn Bakr, and groups from Banū Hilāl, all from Qays ʿAylān, gathered under Mālik ibn ʿAwf al-Naṣrī and advanced to Awtās, a valley in Hawāzin territory near Ḥunayn, close to Dhū al-Majāz and about ten miles from Makkah toward ʿArafah.
+Mālik’s plan: He ordered them to bring their wealth, women, and children, and he rejected Durayd ibn al-Ṣimmah’s advice to send the non-combatants away; his scouts were discovered and returned wounded, while a scout from Aslam confirmed the enemy’s dispositions.
+The Muslim army: In Shawwāl 8 A.H. the Messenger of Allāh [pbuh] left Makkah with about twelve thousand men, ten thousand from the conquest and roughly two thousand new Muslims from Makkah, borrowed one hundred suits of armor and their equipment from Ṣafwān ibn Umayyah, appointed ʿItāb ibn Usayd over Makkah, and that night Anas ibn Abī Murthid al-Ghanawī guarded the army.
+Dhāt Anwāṭ: On the way they passed a large green nabk tree called Dhāt Anwāṭ, where Arabs used to hang weapons and offer sacrifices.
+The ambush: Mālik entered Ḥunayn at night, hid men along the paths and passes, and ordered them to shower the Muslims with arrows as they descended and then charge; at dawn the barrage and charge drove many Muslims, especially newer converts and the rear, into retreat.
+The stand: The Messenger of Allāh [pbuh] advanced on his mule with a small group of Emigrants and close family; Abū Sufyān ibn al-Ḥārith held the rein and al-ʿAbbās the stirrup, and al-ʿAbbās called the Companions by their former pledges and clans until the Emigrants and Anṣār returned and the ranks reformed.
+The rout: In close combat the Messenger of Allāh [pbuh] cast a handful of dust toward the enemy, Hawāzin’s ranks collapsed quickly, and many of their leaders, including some from Thaqīf, were killed.
+The pursuit: Some fled toward Ṭā’if, some toward Nakhlah, and some toward Awtās; Abū ʿĀmir al-Ashʿarī was killed pursuing one group and his nephew Abū Mūsā al-Ashʿarī took the standard, another detachment chased those fleeing toward Nakhlah, and Rabīʿah ibn Rāfiʿ killed Durayd ibn al-Ṣimmah.
+The spoils: The Muslims took around six thousand captives, some twenty-four thousand camels, more than forty thousand sheep and goats, and a significant quantity of silver; the booty was secured at al-Jiʿrānah under Masʿūd ibn ʿAmr al-Ghifārī, and among the captives was al-Shaimā’, daughter of al-Ḥārith al-Saʿdiyyah, a foster sister of the Prophet [pbuh].
+March on Ṭā’if: Most of the Hawāzin and Thaqīf who escaped fortified themselves in Ṭā’if; in Shawwāl 8 A.H. about one thousand men under Khālid ibn al-Walīd went ahead, the main army followed by Nakhlah al-Yamāniyyah, Qarn al-Manāzil, and Liyyah, and at Liyyah a fortress of Mālik ibn ʿAwf was demolished by the Messenger’s [pbuh] order.
+The siege: The army encamped by the fortress of Ṭā’if; the siege is reported at about ten to twenty days, arrows wounded many Muslims and killed around a dozen Companions, the camp was moved to higher ground where the mosque of Ṭā’if stands today, a manjanīq bombarded the wall, and a party under a wooden shelter was driven back from the gate by heated metal and other materials.
+Vines and a proclamation: The enemy’s vineyards and orchards were ordered cut and burned, then the cutting was ordered stopped; a call promised freedom to whoever left the fortress, about twenty-three men came down, including one the Prophet [pbuh] nicknamed Abū Bakrah, and they were freed and assigned to Muslim households.
+The siege lifted: Reports mention a year’s supply of provisions in the fortress, which stayed unopened under arrows, iron hooks, and heated metal; after consulting Nawfal ibn Muʿāwiyah al-Dīlī, the Messenger of Allāh [pbuh] decided to withdraw to prevent further harm, renewed the fighting the next morning, then announced the withdrawal again, and the army returned toward al-Jiʿrānah.
+Thaqīf: He chose restraint and prayed for Thaqīf’s guidance, and these campaigns helped open the way for the later delegations and a wider acceptance of Islam in Arabia.`,
     briefingHtml: `<div class="h-4"></div>
 <h2 class="seerah-h2">Lesson Overview</h2>
 <div class="h-4"></div>
@@ -26373,49 +23542,14 @@ The Prophet ﷺ asked Saʿd to gather the Anṣār in a shaded enclosure. He the
 > - Reported by Ibn Hishām and al-Bukhārī.
 > - Wordings vary across narrations.
 `,
-    statementOfFactsText: `After lifting the siege of Ṭā’if, the Messenger of Allāh halted at al‑Jiʿrānah.
-At al‑Jiʿrānah, the captured property and captives of Ḥunayn had been gathered.
-He stayed at al‑Jiʿrānah for a number of nights before beginning the distribution.
-He delayed dividing the booty because he was waiting for Hawāzin to come as Muslims and seek reconciliation.
-A delegation from Hawāzin arrived.
-The delegation of Hawāzin accepted Islām.
-The delegation of Hawāzin pleaded regarding their families and property.
-He gave Hawāzin a choice between the captives and the goods.
-Hawāzin chose their families.
-He returned the captives to Hawāzin after consulting the Companions and obtaining their willing consent.
-The property remained as booty to be distributed among the Muslims in the prescribed manner.
-He began to distribute the remaining booty to leaders and notables of Quraysh and other tribes.
-Reports mention that the first and largest individual gifts went to people who had recently embraced Islām.
-Abū Sufyān ibn Ḥarb was given one hundred camels and an amount of gold.
-The Prophet granted Yazīd, the son of Abū Sufyān, a gift similar to that of his father.
-The Prophet gave Muʿāwiyah, the second son of Abū Sufyān, a gift similar to that of his father and brother.
-Ḥakīm ibn Ḥizām was given one hundred camels.
-Ḥakīm ibn Ḥizām was granted another one hundred camels.
-Ṣafwān ibn Umayyah received three hundred camels, one hundred at a time.
-Al‑Ḥārith ibn al‑Ḥārith ibn Kalda was granted one hundred camels.
-Several chiefs of Quraysh and other clans were given one hundred camels each.
-Some received fifty camels.
-Others received forty camels.
-Bedouins gathered around him.
-They pressed upon him so tightly that he had to seek shelter under a tree.
-Some of them pulled at his garment until it was taken from him.
-He called out: “O people! Give me back my garment!”
-He stood by his camel.
-He plucked a single hair from its hump.
-He held it between his fingers.
-He said: “I receive nothing from your booty except one‑fifth — and even this fifth is returned to you.”
-He ordered Zayd ibn Thābit to bring out the remaining booty and call the people.
-He apportioned the general shares among the fighters.
-Reports mention that a foot soldier was given a share equivalent to several camels and sheep.
-Reports mention that a horseman received three times that amount, taking into account both the man and his mount.
-According to Ibn Isḥāq, he gave gifts to Quraysh and to other Arab leaders but did not give comparable special gifts to the Anṣār.
-Saʿd ibn ʿUbādah met the Prophet regarding what he had heard.
-The Prophet said to Saʿd ibn ʿUbādah: “Gather your people for me in this enclosure.”
-Saʿd assembled the Helpers in a shaded enclosure.
-When some of the Emigrants attempted to enter, Saʿd informed them that the meeting was specifically for the Anṣār.
-When all of the Helpers were gathered, he told the Prophet, who came to them and addressed them.
-Then the Prophet left them, and the people dispersed.
-This episode is reported by Ibn Hishām 2/499–500 and by Ṣaḥīḥ al‑Bukhārī 2/620–621.`,
+    statementOfFactsText: `Waiting at al-Jiʿrānah: After the siege of Ṭā’if was lifted, the Messenger of Allāh halted at al-Jiʿrānah, where the captives and property of Ḥunayn had been gathered, and delayed the division for a number of nights while waiting for Hawāzin to come as Muslims and seek reconciliation.
+Hawāzin’s choice: A delegation from Hawāzin accepted Islām and pleaded for their families and property; he let them choose between the captives and the goods, they chose their families, and he returned the captives after consulting the Companions and receiving their willing consent, while the property remained booty to be distributed.
+Gifts to new Muslims: He then gave the remaining booty to leaders and notables of Quraysh and other tribes; reports say the first and largest individual gifts went to people who had recently embraced Islām, a choice to reconcile hearts and not a denial of the Anṣār’s virtues.
+Named gifts: Abū Sufyān ibn Ḥarb received one hundred camels and an amount of gold, and his sons Yazīd and Muʿāwiyah each received a similar gift; Ḥakīm ibn Ḥizām received one hundred camels and then another hundred; Ṣafwān ibn Umayyah received three hundred camels, one hundred at a time; al-Ḥārith ibn al-Ḥārith ibn Kalda received one hundred; several other chiefs received one hundred each, some received fifty, and others forty.
+The fifth: Bedouins pressed him until they pulled his garment away and he had to shelter under a tree; he asked for the garment back, plucked a hair from his camel’s hump, and said, “I receive nothing from your booty except one-fifth — and even this fifth is returned to you.”
+General shares: He ordered Zayd ibn Thābit to bring out the remaining booty; reports say a foot soldier received a share equal to several camels and sheep, and a horseman three times that, counting both the man and his mount.
+The Anṣār: According to Ibn Isḥāq, he gave those special gifts to Quraysh and other Arab leaders but not comparable ones to the Anṣār; when Saʿd ibn ʿUbādah came to him, he told Saʿd to gather the Helpers in an enclosure, kept the meeting for the Anṣār, and addressed them.
+What he told the Anṣār: He affirmed their past support, explained the policy, and emphasized their distinctive portion—returning with the Messenger of Allāh ﷺ—and the people then dispersed.`,
     briefingHtml: `<div class="h-4"></div>
 <h2 class="seerah-h2">Summary</h2>
 <p class="seerah-p">Following the siege of Ṭā’if, the Messenger of Allāh ﷺ halted at al-Jiʿrānah to distribute the booty captured at Ḥunayn. The distribution proceeded in stages:</p>
@@ -26711,33 +23845,14 @@ A contrast between two moments is highlighted:
 - Al-Bukhārī, with commentary in Fatḥ al-Bārī (8/3–58)
 - Modern arrangements such as Fiqh al-Sīrah
 `,
-    statementOfFactsText: `While the Messenger of Allāh ﷺ was still at al-Jiʿrānah with the spoils of Ḥunayn, a delegation from Hawāzin arrived as Muslims.
-They were fourteen men led by Zuhayr ibn Ṣard.
-Among them were men who were related to the Prophet ﷺ through fosterage.
-They requested that he return to them some of their wealth and captives.
-The Messenger of Allāh ﷺ said to them, “When I perform the noon prayer, stand and say: ‘We intercede with the Messenger of Allāh ﷺ to exhort the believers, and we intercede with the believers to exhort the Messenger of Allāh ﷺ to release the captives of our people who have fallen to their lot.’”
-When the Messenger of Allāh ﷺ had led them in the ẓuhr prayer, they stood and said what he had instructed them to say.
-The Messenger of Allāh ﷺ said, “As for what belongs to me and to the children of ʿAbd al-Muṭṭalib, you may consider it yours from now on.”
-The Messenger of Allāh ﷺ said, “I will also speak to my kinsmen so that they return their shares.”
-The Emigrants (al-Muhājirūn) and the Helpers (al-Anṣār) said, “Whatever belongs to us is offered to the Messenger of Allāh ﷺ.”
-Al-Aqraʿ ibn Ḥābis said, “We will not give up what belongs to me and to Banū Tamīm.”
-ʿUyaynah ibn Ḥiṣn said, “As for me and Banū Fazārah, we say no.”
-Al-ʿAbbās ibn Mirdās initially refused and said “No” on behalf of himself and Banū Sulaym.
-The people of Banū Sulaym said, “Whatever spoils belong to us, we offer to the Messenger of Allāh ﷺ.”
-The Messenger of Allāh ﷺ said, “Therefore, whoever among you willingly gives back what he possesses of their captives, let him do so.”
-The Messenger of Allāh ﷺ said, “Whoever wishes to keep what he owns, let him do so, and he will be given as compensation six times as much from the next booty that Allāh grants us.”
-The people said, “We will willingly return everything for the sake of the Messenger of Allāh ﷺ.”
-The Messenger of Allāh ﷺ said, “Go back, and your chiefs will return to inform us of your decisions.”
-Their leaders came back to the Prophet ﷺ and informed him that the people were content to return the captives.
-The women and children of Hawāzin were released and returned.
-ʿUyaynah ibn Ḥiṣn initially refused to release an elderly woman who had fallen to his lot, but he later released her.
-The Messenger of Allāh ﷺ gave each freed captive a garment as a gift.
-After completing the matter of the spoils and the captives at al-Jiʿrānah, the Messenger of Allāh ﷺ departed while in the raiment of iḥrām and proceeded to Makkah to perform ʿumrah.
-He entered the Sacred Mosque, performed ṭawāf and saʿy, and completed the rites of the lesser pilgrimage.
-When he had finished his ʿumrah, he returned to Madīnah.
-He appointed ʿItāb ibn Usayd as governor over Makkah.
-His arrival in Madīnah was during the last six nights of Dhū al-Qaʿdah in the eighth year after the Hijrah.
-This episode is related in the major sīrah and ḥadīth sources, including Ibn Hishām (2/389–501), Ibn al-Qayyim in Zād al-Maʿād (2/160–201), al-Bukhārī in the chapters on the Conquest of Ḥunayn, Awtās, and Ṭāʾif, with commentary in Fatḥ al-Bārī (8/3–58), and in modern arrangement in Fiqh al-Sīrah.`,
+    statementOfFactsText: `The Hawāzin delegation: While the Messenger of Allāh ﷺ was still at al-Jiʿrānah with the spoils of Ḥunayn, fourteen men of Hawāzin led by Zuhayr ibn Ṣard arrived as Muslims, some of them related to him through fosterage, and asked for some of their wealth and captives.
+How they were to ask: He told them to stand after the noon prayer and say that they interceded with him to exhort the believers, and with the believers to exhort him, to release their people’s captives; after ẓuhr they said what he had instructed.
+His own share: He said that what belonged to him and to the children of ʿAbd al-Muṭṭalib was theirs, and that he would ask his kinsmen to return their shares.
+The responses: The Emigrants and the Helpers offered whatever belonged to them; al-Aqraʿ ibn Ḥābis refused for himself and Banū Tamīm, ʿUyaynah ibn Ḥiṣn refused for himself and Banū Fazārah, and al-ʿAbbās ibn Mirdās at first said no for himself and Banū Sulaym, but the people of Banū Sulaym offered their spoils.
+Compensation: He said that whoever willingly returned captives should do so, and that whoever kept his share would receive six times as much from the next booty Allāh granted; the people said they would return everything for his sake.
+The release: Their chiefs later reported that the people were content to return the captives, the women and children of Hawāzin were released, ʿUyaynah ibn Ḥiṣn at first kept an elderly woman and then released her, and each freed captive was given a garment; the release, by this consent and compensation, covered approximately 6,000 captives.
+ʿUmrah: When the matter of the spoils and captives was finished, he left al-Jiʿrānah in iḥrām, performed ṭawāf and saʿy in Makkah, completed the ʿumrah, and appointed ʿItāb ibn Usayd governor over Makkah.
+Return to Madīnah: He arrived in Madīnah during the last six nights of Dhū al-Qaʿdah in the eighth year after the Hijrah, a return the lesson sets in contrast to the Hijrah and to the principle that patience and piety are not lost with Allāh.`,
     briefingHtml: `<div class="h-4"></div>
 <h2 class="seerah-h2">Executive Summary</h2>
 <div class="h-4"></div>
@@ -27085,83 +24200,17 @@ This dual approach:
 - The Banū Tamīm episode highlighted daʿwah through oration and poetry, followed by returning captives and honoring delegates.
 - ʿAdī ibn Ḥātim’s conversion featured mercy, reasoned dialogue, and prophecies he later reported witnessing.
 `,
-    statementOfFactsText: `After returning from his long journey that culminated in the conquest of Makkah and the campaigns of Ḥunayn and Ṭāʾif, the Messenger of Allāh ﷺ remained in Madīnah.
-There he received delegations, dispatched envoys, and appointed callers and teachers.
-The Messenger of Allāh ﷺ arrived back in Madīnah during the closing days of the eighth year after the Hijrah.
-When the crescent of Muḥarram in the ninth year appeared, he began dispatching emissaries to the various tribes.
-ʿUyaynah ibn Ḥiṣn — to Banū Tamīm.
-Yazīd ibn Ḥusayn — to Aslam and Ghifār.
-ʿAbbād ibn Bishr al-Ashhalī — to Sulaym and Muzaynah.
-Rāfiʿ ibn Mukaith — to Juhaynah.
-ʿAmr ibn al-ʿĀṣ — to Banū Fazārah.
-ad-Ḍaḥḥāk ibn Sufyān — to Banū Kilāb.
-Bashīr ibn Sufyān — to Banū Kaʿb.
-Ibn al-Lutaybiyyah al-Azdī — to Banū Dhubyān.
-al-Muhājir ibn Abī Umayyah — to Ṣanʿāʾ in Yemen.
-al-Aswad al-ʿAnsī later confronted al-Muhājir ibn Abī Umayyah in Ṣanʿāʾ and rebelled.
-Ziyād ibn Labīd — to Ḥaḍramawt.
-ʿAdī ibn Ḥātim — to Ṭayyʾ and Banū Asad.
-Mālik ibn Nuwayrah — to Banū Ḥanzalah.
-az-Zabraqān ibn Badr — to one branch of Banū Saʿd.
-Qays ibn ʿĀṣim — to another branch of Banū Saʿd.
-al-ʿAlāʾ ibn al-Ḥaḍramī — to al-Baḥrayn.
-ʿAlī ibn Abī Ṭālib — to Najrān, to collect ṣadaqah and jizyah.
-Some of these emissaries were dispatched early in Muḥarram of year 9 A.H., while others were sent later in the year.
-The Prophet ﷺ sent ʿUyaynah ibn Ḥiṣn at the head of a small cavalry detachment to Banū Tamīm in Muḥarram, 9 A.H.
-Reports mention that this platoon numbered around fifty horsemen.
-ʿUyaynah marched by night and concealed the force by day.
-ʿUyaynah surprised Banū Tamīm in the desert.
-Banū Tamīm fled.
-Men, women, and boys from Banū Tamīm were taken captive and brought to Madīnah.
-The captives were lodged in the house of Ramlah bint al-Ḥārith.
-Ten of Banū Tamīm’s leaders came as a delegation to the Messenger of Allāh ﷺ.
-They stood at his door and called out from outside his rooms.
-After the noon prayer, he sat in the mosque courtyard.
-Banū Tamīm requested that their spokesman address the gathering.
-Banū Tamīm presented their orator, ʿUṭārid ibn Ḥājib.
-The Messenger of Allāh ﷺ instructed Thābit ibn Qays ibn Shamās to reply.
-Banū Tamīm brought forward their poet, az-Zabraqān ibn Badr.
-Ḥassān ibn Thābit responded with verses.
-Banū Tamīm then embraced Islam.
-The Messenger of Allāh ﷺ returned the women and children of Banū Tamīm.
-In Ṣafar of the ninth year, the Prophet ﷺ sent Qutbah ibn ʿĀmir with about twenty men to Khathʿam in the region of Tabālah, not far from Ṭurbah.
-They had only a small number of camels and rode them in turns.
-Fighting took place and both sides suffered casualties.
-The Muslims took camels, sheep, and some women as captives and brought them back to Madīnah.
-In Rabīʿ al-Awwal, 9 A.H., the Messenger of Allāh ﷺ sent ad-Ḍaḥḥāk ibn Sufyān to Banū Kilāb.
-Banū Kilāb refused and chose to fight.
-A brief clash occurred.
-Banū Kilāb were defeated.
-Banū Kilāb lost one man.
-In Rabīʿ al-Ākhir of the ninth year, the Prophet ﷺ sent ʿAlqamah ibn Mujazziz al-Mudlijī with about three hundred men toward the shores near Jeddah.
-A group of Abyssinians (al-Ḥabasha) had gathered close to the coast and had been committing acts of piracy.
-The Muslim force crossed the water to a nearby island where these raiders had been.
-The pirates fled.
-The Muslims returned without a major engagement.
-The Prophet ﷺ dispatched ʿAlī ibn Abī Ṭālib at the head of about one hundred and fifty men to destroy al-Qullus in Rabīʿ al-Awwal, 9 A.H.
-One hundred were mounted on camels and fifty on horseback.
-He carried a black flag and a white banner.
-They made a surprise raid at dawn on Maḥallat Ḥātim, the dwelling place of Banū Ḥātim of Ṭayyʾ.
-The idol al-Qullus was demolished.
-Camels, sheep, and other goods were seized as spoils.
-ʿAdī ibn Ḥātim fled north toward the lands of ash-Shām.
-Among the captives was the sister of ʿAdī ibn Ḥātim.
-Inside the idol’s shrine the Muslims found some weapons and armor.
-The weapons and armor were taken as booty.
-Select items from the spoils were set aside for the Messenger of Allāh ﷺ.
-The captives of Banū Ḥātim were held in Madīnah.
-The Prophet ﷺ set free the sister of ʿAdī ibn Ḥātim.
-A man beside the Prophet ﷺ advised her to ask him for a mount.
-She asked for a mount, and a mount was granted to her.
-She returned to ash-Shām.
-ʿAdī ibn Ḥātim came to Madīnah and met the Messenger of Allāh ﷺ.
-Al-Bukhārī narrates that a man came and complained of poverty while they were with the Prophet ﷺ.
-Al-Bukhārī narrates that another man came and complained of highway robbery.
-ʿAdī said he was among those who opened the treasures of Kisrā ibn Hurmuz.
-The events mentioned in this section are drawn from Ibn Hishām (2/499–501, 2/581).
-The events mentioned in this section are drawn from Ibn al-Qayyim’s Zād al-Maʿād (2/160–205).
-The events mentioned in this section are drawn from the chapters on expeditions and delegations in Ṣaḥīḥ al-Bukhārī and their commentary in Fatḥ al-Bārī (8/3–59).
-The events mentioned in this section are drawn from related reports in Musnad Aḥmad and other reliable collections.`,
+    statementOfFactsText: `After the return: Back in Madīnah at the close of the eighth year, after Makkah, Ḥunayn, and Ṭāʾif, the Messenger of Allāh ﷺ received delegations, sent envoys, and appointed callers and teachers, and when Muḥarram of the ninth year began he started sending emissaries to the tribes, some early in that month and others later.
+The emissaries: ʿUyaynah ibn Ḥiṣn was sent to Banū Tamīm; Yazīd ibn Ḥusayn to Aslam and Ghifār; ʿAbbād ibn Bishr al-Ashhalī to Sulaym and Muzaynah; Rāfiʿ ibn Mukaith to Juhaynah; ʿAmr ibn al-ʿĀṣ to Banū Fazārah; ad-Ḍaḥḥāk ibn Sufyān to Banū Kilāb; Bashīr ibn Sufyān to Banū Kaʿb; Ibn al-Lutaybiyyah al-Azdī to Banū Dhubyān; al-Muhājir ibn Abī Umayyah to Ṣanʿāʾ; Ziyād ibn Labīd to Ḥaḍramawt; ʿAdī ibn Ḥātim to Ṭayyʾ and Banū Asad; Mālik ibn Nuwayrah to Banū Ḥanzalah; az-Zabraqān ibn Badr and Qays ibn ʿĀṣim to two branches of Banū Saʿd; al-ʿAlāʾ ibn al-Ḥaḍramī to al-Baḥrayn; and ʿAlī ibn Abī Ṭālib to Najrān to collect ṣadaqah and jizyah.
+al-Aswad al-ʿAnsī: al-Aswad al-ʿAnsī later confronted al-Muhājir ibn Abī Umayyah in Ṣanʿāʾ and rebelled.
+Banū Tamīm: In Muḥarram, 9 A.H., ʿUyaynah ibn Ḥiṣn led a platoon reports put at around fifty horsemen, marched by night, and surprised Banū Tamīm; they fled, and men, women, and boys were lodged in the house of Ramlah bint al-Ḥārith.
+Their delegation: Ten leaders of Banū Tamīm called out at his door; after the noon prayer their orator ʿUṭārid ibn Ḥājib spoke and Thābit ibn Qays ibn Shamās replied, their poet az-Zabraqān ibn Badr recited and Ḥassān ibn Thābit answered, they embraced Islam, and the women and children were returned.
+Khathʿam: In Ṣafar of the ninth year Qutbah ibn ʿĀmir went with about twenty men, sharing a few camels by turns, to Khathʿam near Tabālah, not far from Ṭurbah; both sides suffered casualties, and the Muslims brought back camels, sheep, and some women.
+Banū Kilāb: In Rabīʿ al-Awwal, 9 A.H., ad-Ḍaḥḥāk ibn Sufyān was sent to Banū Kilāb; they refused and fought, were defeated, and lost one man.
+al-Qullus: In Rabīʿ al-Awwal, 9 A.H., ʿAlī ibn Abī Ṭālib led about one hundred and fifty men, one hundred on camels and fifty on horses, with a black flag and a white banner, in a dawn raid on Maḥallat Ḥātim of Banū Ḥātim of Ṭayyʾ; the idol al-Qullus was demolished, and camels, sheep, goods, and weapons and armor from the shrine were taken, with select items set aside for the Messenger of Allāh ﷺ.
+ʿAdī ibn Ḥātim: ʿAdī fled toward ash-Shām; his sister was among the captives, the Prophet ﷺ set her free, a man beside him advised her to ask for a mount, a mount was granted, and she returned to ash-Shām; ʿAdī then came to Madīnah.
+What ʿAdī witnessed: Al-Bukhārī narrates that while they were with the Prophet ﷺ one man complained of poverty and another of highway robbery, and ʿAdī said he was among those who opened the treasures of Kisrā ibn Hurmuz. His conversion featured mercy, reasoned dialogue, and prophecies he later reported witnessing.
+The coast: In Rabīʿ al-Ākhir of the ninth year ʿAlqamah ibn Mujazziz al-Mudlijī took about three hundred men toward the shores near Jeddah, where Abyssinians had been committing piracy; the Muslims crossed to a nearby island, the pirates fled, and there was no major engagement.`,
     briefingHtml: `<div class="h-4"></div>
 <h2 class="seerah-h2">Lesson Purpose</h2>
 <ul class="seerah-list">
@@ -27518,43 +24567,15 @@ The hypocrites largely refused to participate, inventing excuses to stay behind.
 ## Summary
 The preparation for the Tabūk expedition was a defining test of the early Muslim state's faith, resilience, and strategic foresight, successfully mobilizing a major army to confront a great empire under strenuous conditions.
 `,
-    statementOfFactsText: `The Expedition of Tabūk occurred in Rajab, 9 A.H.
-Shuraḥbīl ibn ʿAmr al-Ghassānī killed the envoy al-Ḥārith ibn ʿUmayr al-Azdī.
-Al-Ḥārith ibn ʿUmayr al-Azdī had been sent with a letter to the ruler of Buṣrā.
-The Prophet dispatched an army under the command of Zayd ibn Ḥārithah.
-That army met the Byzantines and their Arab allies at Muʾtah.
-Heraclius began gathering a large army from the Byzantine forces and from their pro-Roman Arab allies, especially the Ghassānid tribes.
-News reached Madīnah that the Byzantines were preparing a major expedition against the Muslims.
-In the ninth year after the Hijrah, the Prophet had sworn to stay away from his wives for a month and withdrew to an upper room.
-ʿUmar ibn al-Khaṭṭāb had a neighbor from among the Anṣār, and they alternated attending the gatherings of the Prophet.
-ʿUmar asked his neighbor whether the Ghassānids had arrived.
-A mosque called Masjid aḍ-Ḍirār was established.
-They asked the Prophet to come and pray there.
-He delayed responding to their request until his return from Tabūk.
-When he returned from Tabūk, the Prophet sent a group to demolish that building.
-Nabataean traders who brought oil and other goods from the region of ash-Shām to Madīnah reported that Heraclius had prepared and equipped a large army.
-They reported that contingents from Lakhm, Judhām, and other Arab tribes allied to the Byzantines were with it.
-They said that the vanguard of this army had already reached al-Balqāʾ, in the area of the southern Syrian frontier.
-The weather was extremely hot.
-The year was one of hardship and drought.
-The distance to be traveled was long and harsh, across rough, stony terrain.
-The Prophet ordered his Companions to prepare for war.
-He sent word to the Muslims of Makkah and to the Arab tribes around the peninsula to join him.
-He openly announced his intention to meet the Byzantines.
-Verses from Sūrat at-Tawbah were revealed during this period.
-He encouraged the Muslims to give charity and to spend from their wealth for this campaign.
-Tribes and clans converged upon Madīnah.
-Some believers failed to join without a valid excuse.
-Poor men who had no animals to ride asked the Prophet for mounts.
-He told some of them that he could not find anything to carry them.
-They turned back with tears in their eyes.
-The expedition came to be known as the Army of Hardship (Jaysh al-ʿUsrah).
-Reports mention that ʿUthmān ibn ʿAffān equipped hundreds of camels and brought a significant sum of dinars.
-Abū Bakr came with all the wealth he possessed.
-ʿUmar brought half of his wealth.
-Women contributed perfume, bracelets, anklets, earrings, and rings.
-The army for Tabūk was prepared in scorching heat, scarcity of provisions, and a long, arduous route.
-They marched toward the northern frontier.`,
+    statementOfFactsText: `Tabūk: The Expedition of Tabūk was in Rajab, 9 A.H., after the danger had shifted from internal Arab conflicts to the Byzantine Empire.
+From Muʾtah to the new threat: Shuraḥbīl ibn ʿAmr al-Ghassānī had killed the envoy al-Ḥārith ibn ʿUmayr al-Azdī, who carried a letter to the ruler of Buṣrā, and the army under Zayd ibn Ḥārithah had met the Byzantines and their Arab allies at Muʾtah; the spread of Islam on the frontier and that outcome raised Muslim standing and, according to early reports, alarmed Heraclius.
+The report of an advance: News reached Madīnah that the Byzantines were preparing a major expedition; Nabataean traders who brought oil and goods from ash-Shām said Heraclius had equipped a large army, with Lakhm, Judhām, and other allied Arab tribes, and that its vanguard had reached al-Balqāʾ.
+Madīnah before the march: In the ninth year the Prophet had sworn to stay away from his wives for a month and withdrew to an upper room; ʿUmar ibn al-Khaṭṭāb and an Anṣārī neighbor took turns attending his gatherings, and ʿUmar asked whether the Ghassānids had arrived.
+Masjid aḍ-Ḍirār: A mosque called Masjid aḍ-Ḍirār was established and its people asked the Prophet to come and pray there; he delayed until his return from Tabūk, and when he returned he sent a group to demolish it.
+Why the march was hard: The weather was extremely hot, the year was one of hardship and drought, and the route was long and rough; he ordered the Companions to prepare, called the Muslims of Makkah and the Arab tribes to join him, and openly announced that he meant to meet the Byzantines.
+Spending: Verses of Sūrat at-Tawbah were revealed in this period, and he urged the Muslims to spend for the campaign; reports say ʿUthmān ibn ʿAffān equipped hundreds of camels and brought a significant sum of dinars, Abū Bakr brought all the wealth he possessed, ʿUmar brought half of his, and women contributed perfume, bracelets, anklets, earrings, and rings.
+Who stayed and who could not go: Tribes converged on Madīnah, some believers failed to join without a valid excuse, and poor men who asked for mounts were told he could find nothing to carry them, so they turned back in tears.
+Jaysh al-ʿUsrah: The army was prepared in scorching heat, scarce provisions, and a long route, and the expedition came to be known as the Army of Hardship (Jaysh al-ʿUsrah) as they marched toward the northern frontier rather than wait for a Byzantine advance.`,
     briefingHtml: `<div class="h-4"></div>
 <h2 class="seerah-h2">Lesson Purpose</h2>
 <p class="seerah-p">Organize the strategic, political, and social dynamics of the Expedition of Tabūk (Rajab, 9 A.H.) to show why it was launched, how the community in Madīnah responded, and how it addressed the rising Byzantine threat.</p>
@@ -27795,64 +24816,16 @@ Local rulers sought peace, formalizing their relationship with the Islamic state
 - Khālid ibn al-Walīd’s mission to Dūmat al-Jandal captured ʿUkaidir and secured a tribute-based treaty.
 - The campaign helped secure the northern approaches and contributed to a broader realignment of regional alliances.
 `,
-    statementOfFactsText: `Reports mention that the Messenger of Allāh appointed Muḥammad ibn Maslamah al-Anṣārī in charge of Madīnah.
-Other narrations state that Sibaʿ ibn ʿArfatah was given that responsibility in Madīnah.
-He entrusted ʿAlī ibn Abī Ṭālib with the care of his household and instructed him to remain in Madīnah with them.
-ʿAlī went out, caught up with the Messenger of Allāh, then returned to Madīnah and took charge of the Prophet’s family.
-On a Thursday, the Messenger of Allāh marched northward with the army toward Tabūk.
-The force numbered around thirty thousand fighters.
-A number of men had to ride a single camel in turns.
-Some had no mounts at all.
-Some men ate tree leaves until their lips became swollen.
-The army came to be known as Jaysh al-ʿUsrah (“the Army of Difficulty”).
-On the way to Tabūk, the Muslim army passed by al-Ḥijr, the dwelling place of Thamūd.
-Thamūd had carved homes in the rock valleys in the northern Ḥijāz.
-Some of the Companions took water from the wells of al-Ḥijr and used it for drinking and making dough.
-The Messenger of Allāh ordered them not to drink from that water.
-The Messenger of Allāh ordered them not to use that water for ablution.
-He commanded that the dough prepared from that water be fed to their camels.
-He forbade them from eating any of that dough.
-He directed them to draw water from the well from which the she-camel of the Prophet Ṣāliḥ had drunk.
-Ibn ʿUmar related that when the Prophet passed by al-Ḥijr he hastened his pace until he had left the valley behind him.
-It rained on the army.
-The army drank and filled their containers.
-When they reached the spring of Tabūk, it was barely trickling.
-Some men had preceded the rest and taken some of the spring’s water.
-People drank and watered their animals at the spring of Tabūk.
-That night a violent wind came.
-One man was carried by the wind until he was cast down at Ṭā’ (Ṭayʾ) Mountain.
-Throughout the journey, the Messenger of Allāh combined prayers on the march.
-He joined Ẓuhr and ʿAṣr together.
-He joined Maghrib and ʿIshā’ together.
-He prayed the combined prayers either at the earlier or later of the two times during travel.
-The Muslims reached Tabūk and encamped there.
-At Tabūk, the army stood ready to meet the enemy.
-At Tabūk, the Messenger of Allāh delivered an address to his Companions.
-The Byzantines and their Arab allies did not come out to face the Muslims in the open field.
-The Byzantines and their Arab allies remained within their own territories.
-The Byzantines and their Arab allies did not present themselves for battle.
-The chief of Aylah, Yūḥannā (Yahna) ibn Ruʾbah, came to the Messenger of Allāh.
-Yūḥannā ibn Ruʾbah made peace with the Messenger of Allāh.
-Yūḥannā ibn Ruʾbah agreed to pay the jizyah.
-The people of Jarbāʾ made an agreement and paid tribute.
-The people of Adhruḥ made an agreement and paid tribute.
-The Prophet granted each of them a written guarantee of security.
-The document for Aylah stated that it was a covenant and protection from Allāh and from Muḥammad, the Prophet, for Yūḥannā ibn Ruʾbah and the people of Aylah.
-The document stated that their ships and their caravans by land and sea are under the protection of Allāh and His Messenger.
-The document stated that whoever violates the treaty, his wealth will not protect him, and it will be lawful booty for those who seize it.
-The document stated that they are not to be prevented from their customary routes by land or sea, nor from their springs.
-From Tabūk, the Messenger of Allāh sent Khālid ibn al-Walīd at the head of a detachment of horsemen.
-Khālid ibn al-Walīd was sent toward ʿUkaidir, the ruler of Dūmat al-Jandal.
-Reports mention that the Prophet informed Khālid that he would find ʿUkaidir out hunting wild cattle.
-When Khālid approached the fortress by night, he saw wild cattle rubbing their horns against the gate.
-ʿUkaidir came out to hunt the wild cattle.
-Khālid attacked and captured ʿUkaidir.
-Khālid brought ʿUkaidir to the Messenger of Allāh.
-The Messenger of Allāh spared ʿUkaidir’s life.
-The Messenger of Allāh made peace with ʿUkaidir on the basis of paying specified tribute in livestock, armor, and weapons.
-ʿUkaidir accepted the obligation of jizyah.
-ʿUkaidir undertook to collect and deliver the jizyah from the people of his territory.
-This account follows the reports in Ibn Hishām (as-Sīrah an-Nabawiyyah 2/409–422), Ibn Saʿd (aṭ-Ṭabaqāt 2/165–175), at-Ṭabarī (Tārīkh al-Umam wa’l-Mulūk events of year 9 A.H.), Ibn Kathīr (al-Bidāyah wa’n-Nihāyah 5/6–42), Ibn al-Qayyim (Zād al-Maʿād 3/2–39), and the authentic narrations in Ṣaḥīḥ al-Bukhārī, Ṣaḥīḥ Muslim, and other reliable collections.`,
+    statementOfFactsText: `Who remained in Madīnah: Reports mention that Muḥammad ibn Maslamah al-Anṣārī was left in charge of Madīnah, while other narrations give that responsibility to Sibaʿ ibn ʿArfatah; the Messenger of Allāh entrusted his household to ʿAlī ibn Abī Ṭālib and told him to stay with them, and ʿAlī caught up with the army, then returned and took charge of the family.
+Jaysh al-ʿUsrah: On a Thursday he marched north with around thirty thousand fighters, the largest Muslim army to that point; some shared a camel by turns, some had no mount, and some ate tree leaves until their lips swelled, so the army was known as Jaysh al-ʿUsrah, “the Army of Difficulty.”
+al-Ḥijr: They passed al-Ḥijr, where Thamūd had carved homes in the rock valleys of the northern Ḥijāz; when some Companions used its well water for drinking and dough, he forbade drinking it, using it for ablution, or eating the dough, ordered that dough fed to the camels, and directed them to the well from which the she-camel of the Prophet Ṣāliḥ had drunk; Ibn ʿUmar related that the Prophet hastened until he had left the valley.
+Rain, the spring, and the wind: It rained and the army drank and filled their containers; at the spring of Tabūk, which was barely trickling after some men had gone ahead and taken water, people drank and watered their animals; that night a violent wind carried one man until he was cast down at Ṭā’ (Ṭayʾ) Mountain. The rainfall, the spring of Tabūk, and this windstorm warning are recounted as miraculous events that sustained the army’s morale and safety.
+Prayer on the march: Throughout the journey he combined Ẓuhr with ʿAṣr and Maghrib with ʿIshā’, praying each pair at the earlier or the later of the two times.
+No battle: The Muslims encamped at Tabūk ready to meet the enemy, and he addressed his Companions, but the Byzantines and their Arab allies stayed in their own territories and did not come out to fight.
+Aylah, Jarbāʾ, and Adhruḥ: Yūḥannā (Yahna) ibn Ruʾbah, chief of Aylah, made peace and agreed to pay the jizyah, and the people of Jarbāʾ and of Adhruḥ did the same; each received a written guarantee of security.
+The covenant for Aylah: The document called it a covenant and protection from Allāh and from Muḥammad, the Prophet, for Yūḥannā ibn Ruʾbah and the people of Aylah, covering their ships and their caravans by land and sea, warning that whoever violated it would find his wealth no protection and lawful booty for those who seized it, and stating that they were not to be kept from their customary routes or their springs.
+Dūmat al-Jandal: From Tabūk he sent Khālid ibn al-Walīd with horsemen to ʿUkaidir, ruler of Dūmat al-Jandal; reports say the Prophet told Khālid he would find ʿUkaidir hunting wild cattle, and by night Khālid saw wild cattle rubbing their horns against the gate, captured ʿUkaidir when he came out, and brought him to the Messenger of Allāh.
+ʿUkaidir’s treaty: The Messenger of Allāh spared ʿUkaidir’s life and made peace for specified tribute in livestock, armor, and weapons; ʿUkaidir accepted the jizyah and undertook to collect and deliver it from his territory, and the campaign secured the northern approaches and contributed to a realignment of regional alliances.`,
     briefingHtml: `<div class="h-4"></div>
 <h2 class="seerah-h2">Lesson Purpose</h2>
 <p class="seerah-p">Study the Tabūk expedition’s mobilization, hardships, prophetic guidance, and outcomes, including its diplomatic agreements and impact on the northern frontier.</p>
@@ -28141,62 +25114,19 @@ This account draws on reports in classical Islamic historical works, including:
 - Ibn al-Qayyim (Zād al-Maʿād)
 - Authentic narrations in Ṣaḥīḥ al-Bukhārī and Ṣaḥīḥ Muslim.
 `,
-    statementOfFactsText: `The Muslim army returned from Tabūk to Madīnah.
-On the way back, they were passing along a narrow mountain path.
-At that time, the Messenger of Allāh ﷺ was riding with only ʿAmmār holding the rein of his she-camel.
-Ḥudhayfah ibn al-Yamān was driving the she-camel from behind.
-The rest of the people had already descended into the bottom of the valley.
-Some hypocrites came up from behind with their faces covered, intending to startle the Prophet’s mount and cast him down.
-The Messenger of Allāh ﷺ instructed Ḥudhayfah to go and see who they were.
-Ḥudhayfah went forward and struck the faces of their riding animals with a stick he had in his hand.
-They turned back in haste and rejoined their people.
-Ḥudhayfah later informed the Prophet ﷺ of who they were and of their intention.
-From that time, Ḥudhayfah was known among the Companions as the keeper of the Prophet’s secret regarding the names of certain hypocrites.
-Uḥud is a mountain.
-When the people of Madīnah learned of the army’s return, they went out to meet them.
-Men, women, youths, and children came forth to welcome the Messenger of Allāh ﷺ and his Companions.
-The march to Tabūk began in the month of Rajab.
-The return to Madīnah was in Ramaḍān.
-The entire expedition lasted around fifty days.
-About twenty days were spent encamped at Tabūk.
-The remainder of the time was spent on the journey to and from the frontier.
-The Tabūk expedition was the last campaign led in person by the Prophet ﷺ.
-When the Messenger of Allāh ﷺ returned to Madīnah, he entered the mosque and prayed two rakʿahs.
-Then he sat so that people could come to him.
-The hypocrites came and began to present their excuses and swear oaths.
-The three sincere believers who did not present false excuses were Kaʿb ibn Mālik, Murārah ibn ar-Rabīʿ, and Hilāl ibn Umayyah.
-The Messenger of Allāh ﷺ ordered the Muslims not to speak to Kaʿb ibn Mālik, Murārah ibn ar-Rabīʿ, and Hilāl ibn Umayyah.
-After about forty days, they were instructed to separate from their wives.
-After fifty days had passed, Qur’ān 9:118 was revealed concerning them.
-He commanded the Muslims to demolish the mosque which the hypocrites had built—Masjid ad-Dirār.
-Many verses from Sūrat at-Tawbah (Barā’ah) were revealed in connection with the expedition to Tabūk.
-Some of those verses came down before the march.
-Other verses were revealed during the journey and at the time of the campaign.
-Further verses were revealed after the return to Madīnah.
-One of the important events of that year was the case of mutual imprecation (liʿān) between ʿUwaymir al-ʿAjlānī and his wife.
-They both appeared before the Prophet ﷺ and performed the prescribed oaths.
-After the completion of the oaths, they were separated and their marriage was dissolved.
-Another event was the stoning of a woman from the tribe of Ghamīd who came to the Prophet ﷺ confessing adultery.
-He ordered that the prescribed punishment be delayed until she had given birth to her child.
-He ordered that it be delayed until she had weaned the child.
-When that was completed, the legal punishment was carried out upon her.
-In that year also died an-Najāshī, Ashamah, the king of Abyssinia.
-The Messenger of Allāh ﷺ informed his Companions of his death on the day it occurred.
-He led them in the funeral prayer in absentia.
-The Prophet’s daughter Umm Kulthūm, the wife of ʿUthmān ibn ʿAffān, died that year.
-After the return from Tabūk, ʿAbdullāh ibn Ubayy ibn Salūl fell ill and died.
-The Messenger of Allāh ﷺ went to him while he was sick.
-Upon his death his son requested that the Prophet ﷺ give him his shirt to be used as a shroud.
-The Prophet ﷺ gave it to him.
-The Prophet ﷺ stood to pray over ʿAbdullāh ibn Ubayy ibn Salūl.
-ʿUmar ibn al-Khaṭṭāb tried to dissuade the Prophet ﷺ from praying over him.
-Verses were revealed later forbidding the Prophet ﷺ from praying over those who were clearly known for hypocrisy and died in a state of disbelief.
-This account follows the reports in Ibn Hishām (as-Sīrah an-Nabawiyyah 2/422–600).
-This account follows the reports in Ibn Saʿd (aṭ-Ṭabaqāt 2/175–190).
-This account follows the reports in at-Ṭabarī (Tārīkh al-Umam wa’l-Mulūk events of year 9 A.H.).
-This account follows the reports in Ibn Kathīr (al-Bidāyah wa’n-Nihāyah 5/42–80).
-This account follows the reports in Ibn al-Qayyim (Zād al-Maʿād 3/39–90).
-This account follows the authentic narrations in Ṣaḥīḥ al-Bukhārī and Ṣaḥīḥ Muslim.`,
+    statementOfFactsText: `The attempt on the return: On a narrow mountain path the Messenger of Allāh ﷺ rode with only ʿAmmār holding the rein and Ḥudhayfah ibn al-Yamān driving the she-camel, the rest of the people already in the valley; some hypocrites came up with their faces covered to startle the mount and cast him down, Ḥudhayfah struck their animals’ faces with a stick, and they turned back.
+Ḥudhayfah’s trust: Ḥudhayfah later told the Prophet ﷺ who they were and what they intended, and from then he was known as the keeper of the Prophet’s secret regarding the names of certain hypocrites.
+The welcome: When Madīnah learned of the return, men, women, youths, and children came out to meet the Messenger of Allāh ﷺ and his Companions.
+How long Tabūk lasted: The march began in Rajab and the return was in Ramaḍān; the expedition lasted around fifty days, about twenty of them encamped at Tabūk and the rest on the journeys, and it was the last campaign the Prophet ﷺ led in person.
+Those who stayed behind: On his return he prayed two rakʿahs in the mosque and sat for the people; the hypocrites offered excuses and oaths, while three truthful believers, Kaʿb ibn Mālik, Murārah ibn ar-Rabīʿ, and Hilāl ibn Umayyah, did not present false excuses.
+The three: He ordered the Muslims not to speak to those three; after about forty days they were told to separate from their wives, and after fifty days Qur’ān 9:118 was revealed concerning them and their repentance was accepted.
+Masjid ad-Dirār and Sūrat at-Tawbah: He commanded that the mosque the hypocrites had built, Masjid ad-Dirār, be demolished; many verses of Sūrat at-Tawbah were revealed before the march, during the campaign, and after the return, taking a firmer public stance on hypocrisy, including rejecting showy donations and prohibiting funeral prayer over those known as hypocrites.
+Liʿān: That year ʿUwaymir al-ʿAjlānī and his wife made mutual imprecation before the Prophet ﷺ, and after the prescribed oaths they were separated and the marriage dissolved.
+The woman of Ghamīd: A woman from Ghamīd confessed adultery; he delayed the prescribed punishment until she had given birth and weaned the child, and it was then carried out.
+an-Najāshī: an-Najāshī, Ashamah, king of Abyssinia, died that year; the Messenger of Allāh ﷺ told the Companions on the day it occurred and led the funeral prayer in absentia.
+Umm Kulthūm: The Prophet’s daughter Umm Kulthūm, wife of ʿUthmān ibn ʿAffān, died that year.
+ʿAbdullāh ibn Ubayy: After Tabūk, ʿAbdullāh ibn Ubayy ibn Salūl fell ill and died; the Messenger of Allāh ﷺ visited him, gave his shirt as a shroud at his son’s request, and stood to pray over him although ʿUmar ibn al-Khaṭṭāb tried to dissuade him; verses later forbade praying over those clearly known for hypocrisy who died in disbelief.
+What followed: The expedition showed the community’s growing strength and was followed by the Year of Delegations.`,
     briefingHtml: `<div class="h-4"></div>
 <h2 class="seerah-h2">Lesson Purpose</h2>
 <ul class="seerah-list">
@@ -28452,24 +25382,11 @@ Specific wording:
 - Ibn al-Qayyim, Zād al-Maʿād (3/56–60)
 - Narrations in Ṣaḥīḥ al-Bukhārī and Ṣaḥīḥ Muslim
 `,
-    statementOfFactsText: `In the ninth year after the Hijrah, during the Hajj season, the Messenger of Allāh sent Abū Bakr aṣ-Ṣiddīq as the leader of the Muslims to perform the pilgrimage.
-He appointed Abū Bakr as the amīr al-ḥajj to lead the people in the rites.
-Abū Bakr departed from Madīnah with the pilgrims around the time of Dhū’l-Qaʿdah.
-They aimed to reach Makkah in time for the rites of Dhū’l-Ḥijjah.
-The Prophet then sent ʿAlī ibn Abī Ṭālib with this declaration and commissioned him to convey it.
-ʿAlī set out and caught up with Abū Bakr at a place mentioned as al-ʿArj in some reports.
-Abū Bakr asked ʿAlī whether he was sent as a leader or as one who would recite.
-ʿAlī replied that he was sent as one who would recite.
-The leadership of Ḥajj remained with Abū Bakr.
-Abū Bakr and ʿAlī proceeded together to complete the pilgrimage with the Muslims.
-This proclamation was to be made publicly during the pilgrimage.
-On the Day of Sacrifice at Minā, ʿAlī stood at al-Jamrah and addressed the assembled people.
-ʿAlī recited the opening verses of Sūrat at-Tawbah.
-ʿAlī announced that groups who had broken their treaties were given a respite of four months to move about in the land.
-For polytheists who had a treaty with the Muslims and had not violated it, ʿAlī announced that their covenants would remain valid until their agreed duration ended.
-Abū Bakr sent heralds among the pilgrims to call out publicly that from that year onward no disbeliever would be allowed to perform Ḥajj.
-Abū Bakr’s heralds also announced that no one would be permitted to circumambulate the Kaʿbah while naked.
-“No polytheist shall perform Ḥajj after this year, and no naked person shall circumambulate the House.”`,
+    statementOfFactsText: `Amīr of the Ḥajj: In the ninth year after the Hijrah, during the Ḥajj season, the Messenger of Allāh sent Abū Bakr aṣ-Ṣiddīq as amīr al-ḥajj; Abū Bakr left Madīnah with the pilgrims around Dhū’l-Qaʿdah so as to reach Makkah for the rites of Dhū’l-Ḥijjah.
+ʿAlī’s commission: After Abū Bakr’s departure the beginning of Sūrat at-Tawbah was revealed, and the Prophet sent ʿAlī ibn Abī Ṭālib to recite the declaration; ʿAlī caught up with Abū Bakr at a place some reports call al-ʿArj.
+Leadership unchanged: When Abū Bakr asked whether ʿAlī had been sent as a leader or as one who would recite, ʿAlī said he was sent to recite, and leadership of the Ḥajj remained with Abū Bakr as they completed the pilgrimage together.
+The announcement at Minā: On the Day of Sacrifice, ʿAlī stood at al-Jamrah, recited the opening verses of Sūrat at-Tawbah, gave groups who had broken their treaties four months to move about in the land, and announced that polytheists who had kept their treaties would have those covenants honored until they ended.
+No polytheist and no naked ṭawāf: Abū Bakr sent heralds to announce that from that year no disbeliever would perform Ḥajj and no one would circumambulate the Kaʿbah naked: “No polytheist shall perform Ḥajj after this year, and no naked person shall circumambulate the House.”`,
     briefingHtml: `<div class="h-4"></div>
 <h2 class="seerah-h2">Lesson Purpose</h2>
 <p class="seerah-p">Outline the key events of the ninth-year Ḥajj and how the rites were purified from pre-Islamic practices through clear proclamations: the leadership of Abū Bakr aṣ-Ṣiddīq, the <span class="seerah-revelation">revelation</span> of Sūrat at-Tawbah, and the public announcement delivered by ʿAlī ibn Abī Ṭālib.</p>
@@ -28709,33 +25626,16 @@ The Prophet ﷺ established a strict code of conduct for warfare, making it a sa
 
 By these commands, the Prophet ﷺ removed warfare from “passion and tribal fury” and placed it “under the rule of revelation and sharīʿah,” offering a pattern that prioritized mercy, justice, and accountability to Allāh.
 `,
-    statementOfFactsText: `At Uḥud, the archers were placed at an assigned post.
-At Uḥud, a group left their assigned post contrary to the Prophet’s explicit command.
-At Ḥunayn, the army was large and well-equipped.
-When he arrived by night close to an enemy, he would wait until morning before engaging.
-He forbade killing women and children.
-He forbade striking women and children.
-He forbade burning with fire as a means of punishment.
-He prohibited theft from the spoils (ghulūl).
-He instructed his commanders not to destroy crops and livestock or cut down trees without need.
-Envoys and messengers were not to be harmed.
-He emphasized honoring covenants and protections.
-He commanded that matters be made easy and not made hard.
-He commanded that people be invited and not repelled.
-In the report of Sulaymān ibn Buraydah from his father, the Prophet instructed commanders: do not act treacherously.
-In the report of Sulaymān ibn Buraydah from his father, the Prophet instructed commanders: do not commit ghulūl.
-In the report of Sulaymān ibn Buraydah from his father, the Prophet instructed commanders: do not mutilate.
-In the report of Sulaymān ibn Buraydah from his father, the Prophet instructed commanders: do not kill a child.
-The Rightly Guided Caliphs followed his practice regarding not destroying crops and livestock or cutting down trees without need.
-The emigrants had left their homes and wealth in Makkah.
-Armies were equipped with mounts, weapons, and provisions.
-Many of the commanders who later led the armies of Islam in the lands of ash-Shām and ʿIrāq—facing the Persians and the Byzantines—had been trained under the Prophet.
-Qur’ān 4:75 is cited.
-Qur’ān 9:25–26 is cited.
-Qur’ān 9:79 is cited.
-Ṣaḥīḥ Muslim is cited for the ḥadīth of Buraydah on the Prophet’s instructions to commanders.
-Ṣaḥīḥ al-Bukhārī and Ṣaḥīḥ Muslim are cited for prohibitions on killing women and children and on ghulūl from spoils, and for the ḥadīth of the muʿāhad.
-Classical Sīrah works cited include Ibn Hishām, Ibn Saʿd, and Zād al-Maʿād of Ibn al-Qayyim.`,
+    statementOfFactsText: `Judgment and revelation: The Prophet’s ﷺ leadership in war joined sound judgment with adherence to revelation.
+Uḥud: At Uḥud the archers were placed at an assigned post, and a group left it contrary to his explicit command; that setback is described as a test linked to disobedience, not to prophetic error.
+Ḥunayn: At Ḥunayn the army was large and well-equipped; that setback is described as a test linked to reliance on numbers, not to prophetic error.
+When he would fight: When he arrived by night close to an enemy, he would wait until morning before engaging.
+Who was not to be killed: He forbade killing or striking women and children, forbade burning with fire as a punishment, and ordered that envoys and messengers not be harmed.
+Spoils, crops, and covenants: He prohibited theft from the spoils (ghulūl), instructed commanders not to destroy crops and livestock or cut down trees without need, and emphasized honoring covenants and protections; the Rightly Guided Caliphs followed that practice concerning crops, livestock, and trees.
+Buraydah’s report: In the report of Sulaymān ibn Buraydah from his father, he instructed commanders not to act treacherously, not to commit ghulūl, not to mutilate, and not to kill a child.
+Ease: He commanded that matters be made easy and not hard, and that people be invited and not repelled.
+What the campaigns did: The campaigns helped establish security, reduced obstructions to the message, and supported the community, while conflict exposed hypocrisy and affirmed sincere faith.
+Those who learned under him: The emigrants had left their homes and wealth in Makkah, armies were equipped with mounts, weapons, and provisions, and many who later led the armies of Islam in ash-Shām and ʿIrāq against the Persians and the Byzantines had been trained under the Prophet.`,
     briefingHtml: `<div class="h-4"></div>
 <h2 class="seerah-h2">Executive Summary</h2>
 <div class="h-4"></div>
@@ -28980,22 +25880,13 @@ The Final Pilgrimage of the Prophet ﷺ served as a public manifestation of the 
 - **Talbiyah**: The proclamation recited by pilgrims during Hajj and ‘Umrah, affirming devotion and Allah’s oneness.
 - **Da‘wah**: Inviting to Islam through teaching and calling people to the worship of Allah.
 `,
-    statementOfFactsText: `The invasion and conquest of Makkah took place.
-‘Amr ibn Salamah said he and his people used to live by a water-place where travellers would pass.
-When mounted riders went by, they would ask them about the news of the people, about the Messenger of Allah, and what he was calling to.
-‘Amr would memorize those words.
-‘Amr related that his father returned from meeting the Prophet.
-He said: “He commanded us to pray such-and-such a prayer at such-and-such a time, and another prayer at another time.”
-He said: “When the time for prayer comes, let one of you call the adhān.”
-He said: “Let the one among you who knows the most Qur’an lead the prayer.”
-News spread that the Messenger of Allah had marched with a large army to confront the Byzantines at their borders.
-News spread that the Byzantines had not come out to face him.
-Delegations came to Madinah in the ninth and tenth years after the Hijrah.
-These years became known as the “Year of Delegations.”
-At the time of the conquest of Makkah, the army numbered around ten thousand fighters.
-By the time of Tabuk, within roughly one year, the army had grown to about thirty thousand participants.
-The final pilgrimage that the Prophet performed is called Ḥajjat al-Wadā‘.
-Reports mention that around one hundred thousand or more pilgrims were present with the Messenger of Allah during Ḥajjat al-Wadā‘.`,
+    statementOfFactsText: `After Makkah: The conquest of Makkah catalyzed a rapid shift toward Islam across the peninsula, and many tribes moved from hesitation to obedience after perceiving support for the Prophet ﷺ.
+Learning the practice: ʿAmr ibn Salamah said that he and his people lived by a water-place where travellers passed; they asked riders for news of the Messenger of Allah and what he was calling to, and ʿAmr memorized those words.
+Prayer in a new community: When ʿAmr’s father returned from the Prophet, he reported the command to pray specified prayers at specified times, to call the adhān when the time came, and to have the one who knew the most Qur’an lead the prayer.
+Tabuk’s effect: News spread that the Messenger of Allah had marched with a large army to the Byzantine borders and that the Byzantines had not come out to face him.
+Growth of the army: At the conquest of Makkah the army numbered around ten thousand; by Tabuk, within roughly one year, it had grown to about thirty thousand.
+The Year of Delegations: Delegations came to Madinah in the ninth and tenth years after the Hijrah, and those years became known as the “Year of Delegations.”
+Ḥajjat al-Wadāʿ: The Prophet’s final pilgrimage is called Ḥajjat al-Wadāʿ, and reports mention that around one hundred thousand or more pilgrims were present, a gathering that showed broad unification upon tawḥīd.`,
     briefingHtml: `<div class="h-4"></div>
 <h2 class="seerah-h2">Overview</h2>
 <div class="h-4"></div>
@@ -29316,145 +26207,37 @@ The most deeply rooted faith is often seen among the inhabitants of established 
 - The Najrān delegation declined mubāhalah and agreed to a treaty with jizyah, securing protection for their lives, property, and churches, and the ability to practice their religion under agreed terms.
 - The rise of false claimants—most notably Musaylima—emerged in this period and was confronted in the subsequent ridda.
 `,
-    statementOfFactsText: `The delegations mentioned in the books of maghāzī and sīrah are reported to number more than seventy.
-Most tribes came to Madinah after the conquest of Makkah.
-Some delegations had already come before the conquest of Makkah.
-The tribe of ʿAbd al-Qays is reported to have come to the Prophet twice.
-Their first arrival was in the fifth year after the Hijrah, or slightly before that.
-Munqidh ibn Ḥayyān used to trade in Madinah.
-Thirteen or fourteen men from ʿAbd al-Qays came to the Prophet during one of the sacred months.
-Their chief on that visit was al-Ashajj al-ʿUṣrī.
-Their second known arrival was in the “Year of Delegations” (ʿām al-wufūd).
-They came as a larger group of about forty men.
-Among them was al-Jārūd ibn al-ʿAlāʾ al-ʿAbdī, who had been Christian before accepting Islam.
-The collective arrival of the tribe of Daws was early in the seventh year after the Hijrah, while the Messenger of Allah was at Khaybar.
-Their chief was al-Ṭufayl ibn ʿAmr al-Dawsī.
-Al-Ṭufayl ibn ʿAmr had embraced Islam earlier in Makkah.
-Al-Ṭufayl came to Madinah with around seventy or eighty households early in the seventh year.
-He rejoined the Prophet at Khaybar.
-Farwah ibn ʿAmr was an Arab leader in the Byzantine service.
-He was a local governor over Arab tribes allied to the Byzantines.
-His residence was in Muʿān and its surrounding areas in the lands of al-Shām.
-The Battle of Muʾtah took place in the eighth year after the Hijrah.
-Farwah sent a white mule as a gift to the Prophet along with a messenger to announce his Islam.
-After the Byzantines learned of his conversion, they seized him and imprisoned him.
-Reports mention that he was crucified at a spring called ʿAfrāʾ in the region of Palestine.
-The delegation of Sudāʾ came after the Prophet departed from al-Jiʿrānah in the eighth year after the Hijrah.
-Before their arrival, the Prophet had sent a force toward the area of Sudāʾ in Yemen.
-Sudāʾ is a freshwater spring region in Yemen.
-The army camped at the beginning of a canal there.
-The Prophet ordered the army to turn back.
-About fifteen men from Sudāʾ later came to Madinah and pledged allegiance to the Prophet.
-Around one hundred men from Sudāʾ joined the Prophet during the Farewell Pilgrimage.
-In the eighth year after the Hijrah, after the expedition of Ṭāʾif, Bujayr ibn Zuhayr wrote to his brother Kaʿb.
-Kaʿb traveled secretly to Madinah.
-He stayed as a guest with a man from Juhaynah.
-Kaʿb went to the Prophet and identified himself.
-Kaʿb recited an ode beginning with the words “Suʿād has departed…”.
-The delegation of ʿUdhrah, around twelve men, arrived in Madinah in Ṣafar of the ninth year after the Hijrah.
-They stayed for three days.
-One of them was Ḥamzah ibn al-Nuʿmān.
-They said they were Banū ʿUdhrah, the foster brothers of Quṣayy through his mother.
-They said they had supported Quṣayy and driven Khuzaʿah and Banū Bakr away from Makkah.
-The Prophet forbade them from consulting soothsayers.
-He forbade them from eating animals slaughtered for idols or in superstitious ways.
-The Balī delegation arrived in Rabīʿ al-Awwal of the ninth year after the Hijrah.
-They embraced Islam and stayed in Madinah for three days.
-Their chief was Abū al-Duʾayb.
-The delegation of Thaqīf arrived in Ramaḍān of the ninth year after the Hijrah, after the return from Tabuk.
-ʿUrwah ibn Masʿūd al-Thaqafī came to the Prophet in Dhū al-Qaʿdah and embraced Islam.
-When ʿUrwah returned to his people, they killed him by shooting arrows at him.
-ʿAbd Yalīl ibn ʿAmr refused to go to Madinah alone.
-Two men from their allies and three from Banū Mālik went with him, making six in total.
-Among them was ʿUthmān ibn Abī al-ʿĀṣ al-Thaqafī, the youngest.
-When they entered the mosque in Madinah, a tent was set up for them in one corner.
-They asked that their idol al-Lāt not be destroyed.
-They asked to be exempt from prayer and to keep fornication, wine, and usury.
-The Prophet rejected these requests and did not grant them any exemption.
-They accepted Islam and insisted that they not be the ones to demolish al-Lāt.
-The Prophet accepted that condition and took their pledge of Islam.
-Each morning the delegation went to meet the Prophet, leaving ʿUthmān in charge of guarding their mounts and belongings.
-If the Prophet was resting, ʿUthmān went to Abū Bakr.
-The Prophet appointed ʿUthmān ibn Abī al-ʿĀṣ as leader over his people.
-The Messenger sent a detachment under the command of Khālid ibn al-Walīd to demolish al-Lāt.
-Al-Mughīrah ibn Shuʿbah was among those sent to demolish al-Lāt.
-The men demolished al-Lāt completely and dug up its foundations.
-They took what valuables had been placed at al-Lāt.
-Khālid and his companions returned to the Prophet with what they had taken.
-After the return from Tabuk, a letter came to the Prophet from the Himyarite rulers al-Ḥārith ibn ʿAbd Kulāl, Naʿīm ibn ʿAbd Kulāl, al-Nuʿmān ibn Qīl Dhī Ruʿayn, and others from Hamdān and Muʿāfir.
-Their messenger was Mālik ibn Murrah al-Rahāwī.
-They informed the Prophet of their acceptance of Islam and their abandonment of idolatry.
-The Prophet wrote to them granting them protection and covenant on the condition that they pay what was due from them in zakāh and jizyah.
-He sent some of his Companions to them under the leadership of Muʿādh ibn Jabal.
-The delegation of Hamdān arrived in the ninth year after the Hijrah, after the return from Tabuk.
-The Prophet appointed Mālik ibn al-Namṭ as their leader and representative among those of his people who had embraced Islam.
-He had sent Khālid ibn al-Walīd to them, instructing him to call them to Islam.
-Khālid remained among them for some months inviting them, but none responded.
-Then ʿAlī ibn Abī Ṭālib was sent, and Khālid was ordered to return.
-When ʿAlī arrived, the people of Hamdān entered Islam.
-After the return from Tabuk in the ninth year, a delegation from Banī Fazārah came to the Prophet.
-They were more than ten men.
-They professed Islam.
-They complained about drought in their lands.
-Najrān is a large region to the south of Makkah, along the route to Yemen.
-Najrān comprises many villages.
-Reports mention that its settled area required a long day’s ride for a swift rider to traverse.
-The Najrān delegation arrived in the ninth year after the Hijrah.
-They were about sixty men.
-Around twenty-four of them were nobles.
-Among their leaders was al-ʿĀqib, responsible for governance and political leadership, whose name was ʿAbd al-Masīḥ.
-Among their leaders was al-Sayyid, overseeing general affairs, whose name was reported as al-Ayham or Sharḥabīl.
-Among their leaders was Abū Ḥārithah ibn ʿAlqamah, a bishop who held religious authority among them.
-They came to Madinah.
-They chose to pay jizyah and live under the protection of the Muslims rather than proceed with mubāhalah.
-The Prophet concluded a treaty with them guaranteeing their safety, their churches, and their religious practices, so long as they fulfilled the agreed payment.
-Reports mention two thousand garments as the agreed payment.
-Half of the garments were to be delivered in Rajab and half in Ṣafar.
-Each garment had a fixed amount of payment attached.
-They asked him to send a trustworthy man to collect the tribute and oversee the agreement.
-The Prophet appointed Abū ʿUbaydah ibn al-Jarrāḥ as their overseer.
-As Islam later spread in Najrān, those who became Muslims no longer paid jizyah but only zakāh.
-The delegation of Banī Ḥanīfah came in the ninth year after the Hijrah.
-They were about seventeen men.
-Among them was Musaylima ibn Thumāmah ibn Kabīr.
-They stayed in a house of one of the Anṣār.
-They came to the Prophet and declared Islam.
-The Prophet visited Musaylima accompanied by Thābit ibn Qays ibn Shamās.
-Musaylima returned to Yamāmah and began claiming prophethood for himself.
-He composed rhymed phrases imitating revelation.
-He permitted wine and fornication.
-He acknowledged Muhammad as a prophet and claimed that prophethood had been shared between them.
-Many from Banī Ḥanīfah followed him.
-They called him “the beneficent one of Yamāmah.”
-Musaylima wrote to the Prophet saying, “Let us share the matter: half for us and half for Quraysh.”
-The Prophet replied to Musaylima calling him “the liar.”
-Two of Musaylima’s envoys, Ibn al-Nawāḥah and Ibn Athāl, came to the Prophet.
-He allowed the two envoys to depart.
-Musaylima’s claim to prophethood was openly known by the tenth year after the Hijrah.
-Musaylima was killed in the battle of Yamāmah during the caliphate of Abū Bakr al-Ṣiddīq.
-He was killed in Rabīʿ al-Awwal of the twelfth year.
-He was killed by the spear of Wahshī.
-Al-Aswad al-ʿAnsī in Yemen was killed by Fayrūz al-Daylamī shortly before the death of the Prophet.
-News of al-Aswad al-ʿAnsī’s death reached Madinah.
-Among the delegation of Banī ʿĀmir ibn Saʿsaʿah were ʿĀmir ibn al-Ṭufayl, Arbad ibn Qays, Khālid ibn Jaʿfar, and Jabbār ibn Aslam.
-Arbad ibn Qays was the half-brother of the poet Labīd.
-ʿĀmir had previously been behind the treachery at Biʾr Maʿūnah.
-ʿĀmir and Arbad plotted to kill the Prophet.
-ʿĀmir kept the Prophet engaged in conversation while Arbad tried to draw his sword to strike him from behind.
-Reports mention that Arbad could not draw his sword fully.
-A thunderbolt is reported to have struck Arbad, killing him and his camel.
-ʿĀmir died from a swelling like a camel’s gland in the house of a woman from Banī Salūl.
-The delegation of Tujīb came to Madinah bringing the surplus of their ṣadaqah.
-They were around thirteen men.
-The Tujīb delegation later met the Prophet during the Farewell Pilgrimage.
-Among the Ṭayʾ delegation was Zayd al-Khayl.
-The Prophet renamed him Zayd al-Khayr.
-Delegations continued to arrive in Madinah during the ninth and tenth years after the Hijrah.
-Biographers mention delegations from al-Azd, Banī Saʿd Hudhaym from Quḍāʿah, Banī ʿĀmir ibn Qays, Banī Asad, Bahraʾ, Khaulān, Muḥārib, Banī al-Ḥārith ibn Kaʿb, Ghamid, Banī al-Muntafiq, Salmān, Banī ʿAbs, Muzaynah, Murād, Zabīd, Kindah, Dhū Murrah, Ghassān, Banī ʿĀʾish, and Nakhʿ.
-Nakhʿ was the last major delegation.
-Nakhʿ comprised about two hundred men.
-Nakhʿ arrived in mid-Muḥarram of the eleventh year after the Hijrah.
-Most of these delegations came in the ninth and tenth years.`,
+    statementOfFactsText: `The Year of Delegations: The delegations in the books of maghāzī and sīrah are reported to number more than seventy; most tribes came to Madinah after the conquest of Makkah, though some had come before, and most of these delegations came in the ninth and tenth years, when tribes dealt with Madinah as the center of authority, from sincere belief, political calculation, or repentance.
+ʿAbd al-Qays: The tribe is reported to have come twice: thirteen or fourteen men during a sacred month in the fifth year after the Hijrah, or slightly before, under al-Ashajj al-ʿUṣrī, Munqidh ibn Ḥayyān having traded in Madinah; and again in the Year of Delegations as about forty men, among them al-Jārūd ibn al-ʿAlāʾ al-ʿAbdī, who had been Christian.
+Daws: Early in the seventh year, while the Messenger of Allah was at Khaybar, al-Ṭufayl ibn ʿAmr al-Dawsī, who had embraced Islam earlier in Makkah, brought around seventy or eighty households and rejoined the Prophet at Khaybar.
+Farwah ibn ʿAmr: An Arab leader in Byzantine service, governing allied Arab tribes from Muʿān and its area in al-Shām, sent a white mule and a messenger to announce his Islam; after Muʾtah in the eighth year the Byzantines seized and imprisoned him, and reports mention that he was crucified at a spring called ʿAfrāʾ in Palestine.
+Sudāʾ: After the Prophet left al-Jiʿrānah in the eighth year, a force he had sent toward Sudāʾ, a freshwater spring region in Yemen, camped at the start of a canal and was ordered to turn back; about fifteen men of Sudāʾ later pledged allegiance in Madinah, and around one hundred joined him at the Farewell Pilgrimage.
+Kaʿb ibn Zuhayr: In the eighth year, after the expedition of Ṭāʾif, Bujayr ibn Zuhayr wrote to his brother Kaʿb, who traveled secretly to Madinah, stayed with a man from Juhaynah, identified himself to the Prophet, and recited an ode beginning “Suʿād has departed…”.
+ʿUdhrah: About twelve men, including Ḥamzah ibn al-Nuʿmān, arrived in Ṣafar of the ninth year, stayed three days, and said they were Banū ʿUdhrah, foster brothers of Quṣayy through his mother, who had supported Quṣayy and driven Khuzaʿah and Banū Bakr from Makkah; the Prophet forbade them to consult soothsayers or to eat animals slaughtered for idols or in superstitious ways.
+Balī: Their delegation arrived in Rabīʿ al-Awwal of the ninth year, embraced Islam, and stayed three days; their chief was Abū al-Duʾayb.
+ʿUrwah ibn Masʿūd: In Dhū al-Qaʿdah ʿUrwah ibn Masʿūd al-Thaqafī came to the Prophet, embraced Islam, and was killed with arrows when he returned to his people.
+Thaqīf’s terms: The delegation of Thaqīf arrived in Ramaḍān of the ninth year, after Tabuk; ʿAbd Yalīl ibn ʿAmr would not go alone, so two allies and three of Banū Mālik went with him, six in all, including the youngest, ʿUthmān ibn Abī al-ʿĀṣ, and a tent was set up for them in a corner of the mosque.
+No exemption: They asked that al-Lāt not be destroyed and that they be excused from prayer and allowed to keep fornication, wine, and usury; the Prophet refused every exemption, they accepted Islam on condition that they themselves not demolish al-Lāt, and he accepted that and took their pledge.
+ʿUthmān ibn Abī al-ʿĀṣ: Each morning the others went to the Prophet and left ʿUthmān with their mounts and belongings; if the Prophet was resting, ʿUthmān went to Abū Bakr, and the Prophet appointed him leader over his people.
+al-Lāt destroyed: A detachment under Khālid ibn al-Walīd, with al-Mughīrah ibn Shuʿbah among them, demolished al-Lāt completely, dug up its foundations, took the valuables placed there, and brought them back to the Prophet.
+Himyar: After Tabuk a letter came from the Himyarite rulers al-Ḥārith ibn ʿAbd Kulāl, Naʿīm ibn ʿAbd Kulāl, al-Nuʿmān ibn Qīl Dhī Ruʿayn, and others from Hamdān and Muʿāfir, by their messenger Mālik ibn Murrah al-Rahāwī, announcing acceptance of Islam and abandonment of idolatry; the Prophet granted them protection and covenant if they paid the zakāh and jizyah due, and sent Companions under Muʿādh ibn Jabal.
+Hamdān: Their delegation arrived in the ninth year after Tabuk; Khālid ibn al-Walīd had stayed among them for some months calling them to Islam and none responded, then ʿAlī ibn Abī Ṭālib was sent and Khālid was ordered back, and when ʿAlī arrived Hamdān entered Islam; the Prophet appointed Mālik ibn al-Namṭ as their leader among those who had embraced Islam.
+Banī Fazārah: After Tabuk in the ninth year more than ten men of Banī Fazārah professed Islam and complained of drought in their lands.
+Najrān’s delegation: Najrān, a large region of many villages south of Makkah on the way to Yemen, whose settled area reports say took a swift rider a long day to cross, sent about sixty men in the ninth year, around twenty-four of them nobles.
+Najrān’s leaders: al-ʿĀqib, responsible for governance, was ʿAbd al-Masīḥ; al-Sayyid, overseeing general affairs, is reported as al-Ayham or Sharḥabīl; and Abū Ḥārithah ibn ʿAlqamah was a bishop with religious authority.
+Jizyah instead of mubāhalah: They chose to pay jizyah and live under Muslim protection rather than proceed with mubāhalah; the treaty guaranteed their safety, churches, and religious practices so long as they paid, and reports mention two thousand garments, half in Rajab and half in Ṣafar, each with a fixed amount attached.
+Abū ʿUbaydah: They asked for a trustworthy man to collect the tribute and oversee the agreement, and the Prophet appointed Abū ʿUbaydah ibn al-Jarrāḥ; as Islam later spread in Najrān, those who became Muslims paid zakāh and no longer paid jizyah.
+Banī Ḥanīfah: About seventeen men came in the ninth year, stayed in a house of one of the Anṣār, and declared Islam; among them was Musaylima ibn Thumāmah ibn Kabīr, whom the Prophet visited with Thābit ibn Qays ibn Shamās.
+Musaylima’s claim: Back in Yamāmah he claimed prophethood, composed rhymed phrases imitating revelation, permitted wine and fornication, acknowledged Muhammad as a prophet, and said prophethood was shared between them; many of Banī Ḥanīfah followed him and called him “the beneficent one of Yamāmah.”
+The reply and the envoys: Musaylima wrote proposing half the matter for them and half for Quraysh; the Prophet replied calling him “the liar,” allowed his envoys Ibn al-Nawāḥah and Ibn Athāl to depart, and the claim was openly known by the tenth year.
+Musaylima’s death: He was killed in the battle of Yamāmah during the caliphate of Abū Bakr al-Ṣiddīq, in Rabīʿ al-Awwal of the twelfth year, by the spear of Wahshī; the rise of such claimants was confronted in the subsequent ridda.
+al-Aswad al-ʿAnsī: al-Aswad al-ʿAnsī in Yemen was killed by Fayrūz al-Daylamī shortly before the Prophet’s death, and news of that death reached Madinah.
+Banī ʿĀmir ibn Saʿsaʿah: Their delegation included ʿĀmir ibn al-Ṭufayl, Arbad ibn Qays, the half-brother of the poet Labīd, Khālid ibn Jaʿfar, and Jabbār ibn Aslam; ʿĀmir had been behind the treachery at Biʾr Maʿūnah.
+The plot: ʿĀmir and Arbad plotted to kill the Prophet, ʿĀmir keeping him in conversation while Arbad tried to draw his sword from behind; reports mention that Arbad could not draw the sword fully, a thunderbolt is reported to have killed Arbad and his camel, and ʿĀmir died of a swelling like a camel’s gland in the house of a woman from Banī Salūl.
+Tujīb: Around thirteen men of Tujīb brought the surplus of their ṣadaqah, and the delegation later met the Prophet during the Farewell Pilgrimage.
+Ṭayʾ: Among the Ṭayʾ delegation was Zayd al-Khayl, whom the Prophet renamed Zayd al-Khayr.
+Other delegations: Biographers also mention al-Azd, Banī Saʿd Hudhaym from Quḍāʿah, Banī ʿĀmir ibn Qays, Banī Asad, Bahraʾ, Khaulān, Muḥārib, Banī al-Ḥārith ibn Kaʿb, Ghamid, Banī al-Muntafiq, Salmān, Banī ʿAbs, Muzaynah, Murād, Zabīd, Kindah, Dhū Murrah, Ghassān, Banī ʿĀʾish, and Nakhʿ.
+Nakhʿ: Nakhʿ was the last major delegation, about two hundred men, and arrived in mid-Muḥarram of the eleventh year after the Hijrah.`,
     briefingHtml: `<div class="h-4"></div>
 <h2 class="seerah-h2">Executive Summary</h2>
 <div class="h-4"></div>
@@ -29784,13 +26567,13 @@ This comprehensive reformation is described as a “blessed revival” for Arabi
 - Justice, equality, and the primacy of piety challenged oppressive hierarchies and lineage-based status.
 - The emergent order emphasized clarity of belief, sincere worship, upright action, and justice, nurturing renewal and dignified living.
 `,
-    statementOfFactsText: `“O you who wraps himself [in clothing], stand [to pray] the night, except for a little.” (al-Muzzammil 73:1–2)
-“O you who covers himself [with a garment], arise and warn.” (al-Muddaththir 74:1–2)
-Campaigns and confrontations within the Arabian Peninsula had been settled.
-The Byzantines on the northern frontier started preparing to confront this emerging ummah.
-The religion of Islam spread throughout the Arabian Peninsula and became the manifest and dominant religion there.
-The call to prayer was raised five times a day.
-Qur’an reciters and teachers travelled to the north and south.`,
+    statementOfFactsText: `The command to rise: The Prophet’s ﷺ mission was a divinely mandated call, begun in the charge “O you who wraps himself [in clothing], stand [to pray] the night, except for a little” (al-Muzzammil 73:1–2) and “O you who covers himself [with a garment], arise and warn” (al-Muddaththir 74:1–2), and pursued with steadfast commitment throughout his life.
+Two fronts: The struggle of the call unfolded in purifying the human conscience and in defending the emerging community.
+Arabia settled: Campaigns and confrontations within the Arabian Peninsula had been settled, Islam had spread through the peninsula and become the manifest and dominant religion there, affirming monotheism, ending public idolatry, and uniting the tribes on the basis of faith.
+The northern frontier: The Byzantines on the northern frontier started preparing to confront this emerging ummah.
+Worship established: The call to prayer was raised five times a day, and Qur’an reciters and teachers travelled to the north and south.
+What the new order challenged: Justice, equality, and the primacy of piety challenged oppressive hierarchies and lineage-based status.
+The emerging order: It emphasized clarity of belief, sincere worship, upright action, and justice, nurturing renewal and dignified living.`,
     briefingHtml: `<div class="h-4"></div>
 <h2 class="seerah-h2">Executive Summary</h2>
 <div class="h-4"></div>
@@ -30030,102 +26813,21 @@ After asking the assembled masses if he had fulfilled his mission, they bore wit
 - The sequence of rites moved from Madinah to Makkah, ʿArafah, Muzdalifah, and Minā, and concluded with the Farewell Ṭawāf.
 - The revelation on the Day of ʿArafah marked the completion of the religion and indicated the nearing end of the Prophet's ﷺ earthly life.
 `,
-    statementOfFactsText: `He sent Muʿādh ibn Jabal to Yemen in the tenth year after the Hijrah.
-He announced his intention to perform the pilgrimage in person.
-On a Saturday near the end of Dhū al-Qaʿdah in the tenth year after the Hijrah, he prepared to depart.
-He saddled his she-camel al-Qaṣwāʾ.
-He set out in the afternoon.
-He reached Dhū al-Ḥulayfah before the afternoon prayer.
-Dhū al-Ḥulayfah is the miqāt of the people of Madinah.
-He prayed at Dhū al-Ḥulayfah.
-He spent the night at Dhū al-Ḥulayfah.
-He bathed for ihrām.
-ʿĀʾishah perfumed his body and his head.
-He put on the garments of ihrām.
-He pronounced his intention for a Hajj combined with ʿUmrah.
-He mounted al-Qaṣwāʾ.
-He spent the night at Dhī Ṭuwā.
-He entered Makkah after praying Fajr.
-He bathed before entering al-Masjid al-Ḥarām.
-He entered al-Masjid al-Ḥarām on Sunday morning, the fourth of Dhū al-Ḥijjah.
-He performed ṭawāf around the Kaʿbah.
-He walked between al-Ṣafā and al-Marwah in saʿī.
-He had brought sacrificial animals.
-He remained in ihrām.
-He marked and garlanded the animals as hady.
-He stayed in Makkah in a place known as al-Ḥajūn.
-His ṭawāf served as the ṭawāf of Hajj.
-He ordered those of his Companions who had not brought hady to enter ihrām only for ʿUmrah.
-He ordered them to circumambulate the House.
-He ordered them to perform saʿī between al-Ṣafā and al-Marwah.
-He ordered them to shave or shorten their hair and exit from ihrām.
-On the eighth of Dhū al-Ḥijjah, the Day of Tarwiyah, he set out to Minā.
-In Minā he prayed the noon prayer.
-In Minā he prayed the afternoon prayer.
-In Minā he prayed the sunset prayer.
-In Minā he prayed the night prayer.
-In Minā he prayed the dawn prayer.
-In Minā he shortened the four-rakʿah prayers.
-In Minā he prayed each prayer at its proper time.
-When the sun rose on the ninth, he moved from Minā towards ʿArafah.
-A tent had been set up for him at Namirah.
-Namirah is on the outskirts of the plain of ʿArafah.
-He remained at Namirah until the sun passed its zenith.
-Reports mention more than one hundred thousand were present with him.
-After the sermon, the adhān was given.
-After the sermon, the call to commence prayer was made.
-He led the noon and afternoon prayers combined at the time of ẓuhr.
-He shortened the noon and afternoon prayers.
-No supererogatory prayers were prayed between them.
-He remained at the place of standing in ʿArafah until the sun set.
-After sunset he moved towards Muzdalifah.
-In Muzdalifah he prayed the sunset and night prayers combined.
-In Muzdalifah they were called with one adhān and two calls to commence.
-No supererogatory prayers were prayed between them at Muzdalifah.
-He rested in Muzdalifah until dawn.
-At the break of true dawn he prayed the dawn prayer in Muzdalifah at its earliest time.
-He went to al-Mashʿar al-Ḥarām.
-He remained at al-Mashʿar al-Ḥarām until the morning light was very clear.
-Before sunrise he set out towards Minā taking the middle road.
-When he reached the valley of Muḥaṣṣir he quickened his mount slightly.
-He reached Jamrat al-ʿAqabah.
-He threw seven small pebbles at Jamrat al-ʿAqabah.
-He threw the pebbles one after another.
-He cast the stones from the bottom of the valley.
-The stones were the size of small pebbles, not large rocks.
-After the stoning, he went to the place of sacrifice in Minā.
-He had brought one hundred camels as hady.
-He slaughtered sixty-three of the camels with his own hand.
-ʿAlī ibn Abī Ṭālib slaughtered the rest of the camels, completing the hundred.
-A piece of meat from each animal was placed in a pot and cooked.
-He and ʿAlī ate from the meat.
-He and ʿAlī drank from its broth.
-He shaved or shortened his hair.
-He exited from ihrām.
-He rode to the Sacred House.
-He performed ṭawāf at the Sacred House.
-At Zamzam he found the children of ʿAbd al-Muṭṭalib drawing water for the people.
-They brought him a bucket.
-He drank from the bucket.
-On the Day of Sacrifice he delivered another sermon while mounted.
-Some of his Companions repeated his words so they could reach the large crowds.
-He clarified that the year consisted of twelve months.
-He stated that four months were sacred.
-He named three consecutive sacred months: Dhū al-Qaʿdah, Dhū al-Ḥijjah, and al-Muḥarram.
-He named a fourth sacred month: Rajab of Muḍar between Jumādā and Shaʿbān.
-He remained in Minā during the Days of Tashrīq.
-The Days of Tashrīq are the eleventh, twelfth, and thirteenth of Dhū al-Ḥijjah.
-During the Days of Tashrīq he stoned the jamarāt after the sun had passed its zenith.
-On the second day of departure, the thirteenth of Dhū al-Ḥijjah, he left Minā.
-He stayed for part of the day and night at al-Abṭaḥ in the area of Banū Kinānah.
-At al-Abṭaḥ he prayed the noon prayer.
-At al-Abṭaḥ he prayed the afternoon prayer.
-At al-Abṭaḥ he prayed the sunset prayer.
-At al-Abṭaḥ he prayed the night prayer.
-He entered Makkah.
-He performed the Farewell ṭawāf around the Kaʿbah.
-He ordered those who had come from outside Makkah to make their final act in the sanctuary a ṭawāf of the House.
-When he had completed all the rites of Hajj, he returned to al-Madīnah al-Munawwarah.`,
+    statementOfFactsText: `Before the journey: He sent Muʿādh ibn Jabal to Yemen in the tenth year after the Hijrah and announced that he would perform the pilgrimage in person.
+Leaving Madinah: On a Saturday near the end of Dhū al-Qaʿdah in the tenth year he saddled al-Qaṣwāʾ and set out in the afternoon, reaching Dhū al-Ḥulayfah, the miqāt of the people of Madinah, before the afternoon prayer.
+Iḥrām: He prayed and spent the night at Dhū al-Ḥulayfah, bathed for iḥrām, was perfumed on his body and head by ʿĀʾishah, put on the garments of iḥrām, and pronounced the intention for a Hajj combined with ʿUmrah.
+Entering Makkah: He spent the night at Dhī Ṭuwā, bathed, and entered al-Masjid al-Ḥarām on Sunday morning, the fourth of Dhū al-Ḥijjah, after Fajr; he performed ṭawāf, which served as the ṭawāf of Hajj, and saʿī between al-Ṣafā and al-Marwah, and because he had brought garlanded sacrificial animals he remained in iḥrām, staying at al-Ḥajūn.
+Those without hady: He ordered Companions who had not brought hady to enter iḥrām only for ʿUmrah, to perform ṭawāf and saʿī, and to shave or shorten their hair and leave iḥrām.
+Minā and ʿArafah: On the eighth, the Day of Tarwiyah, he went to Minā and prayed Ẓuhr, ʿAṣr, Maghrib, ʿIshāʾ, and Fajr there, each at its time, shortening the four-rakʿah prayers; on the ninth, after sunrise, he moved toward ʿArafah and stayed at a tent at Namirah, on the edge of the plain, until the sun passed its zenith, with reports of more than one hundred thousand present.
+The standing: After the sermon the adhān and the call to commence prayer were given; he led shortened Ẓuhr and ʿAṣr combined at the time of ẓuhr, with no supererogatory prayer between them, and remained at the place of standing until sunset; the revelation that day marked the completion of the religion and indicated that his earthly life was nearing its end.
+The sermons’ principles: The sermons set out the sanctity of life, wealth, and honor, the abolition of blood feuds and usury, mutual rights within families, and reliance on the Book of Allah and the Sunnah.
+Muzdalifah: After sunset he went to Muzdalifah, prayed Maghrib and ʿIshāʾ combined with one adhān and two calls to commence and no supererogatory prayer between them, rested until dawn, prayed Fajr at its earliest time, and stayed at al-Mashʿar al-Ḥarām until the morning light was very clear.
+Jamrat al-ʿAqabah: Before sunrise he took the middle road toward Minā, quickened his mount slightly in the valley of Muḥaṣṣir, and at Jamrat al-ʿAqabah threw seven small pebbles, one after another, from the bottom of the valley.
+The sacrifice: He had brought one hundred camels; he slaughtered sixty-three with his own hand, ʿAlī ibn Abī Ṭālib slaughtered the rest, a piece from each animal was cooked, and he and ʿAlī ate the meat and drank the broth; he then shaved or shortened his hair and left iḥrām.
+The Sacred House: He rode to the Sacred House and performed ṭawāf; at Zamzam the children of ʿAbd al-Muṭṭalib were drawing water, they brought him a bucket, and he drank.
+The twelve months: On the Day of Sacrifice, mounted, he gave another sermon, with Companions repeating his words to the crowds; he said the year has twelve months, four of them sacred—Dhū al-Qaʿdah, Dhū al-Ḥijjah, and al-Muḥarram in a row, and Rajab of Muḍar between Jumādā and Shaʿbān.
+The Days of Tashrīq: He remained in Minā on the eleventh, twelfth, and thirteenth and stoned the jamarāt after the sun had passed its zenith; on the thirteenth he left Minā, stayed part of the day and night at al-Abṭaḥ among Banū Kinānah, and prayed Ẓuhr, ʿAṣr, Maghrib, and ʿIshāʾ there.
+Farewell ṭawāf: He entered Makkah, performed the Farewell ṭawāf, ordered those who had come from outside Makkah to make their last act in the sanctuary a ṭawāf of the House, and when the rites were complete returned to al-Madīnah al-Munawwarah.`,
     briefingHtml: `<div class="h-4"></div>
 <h2 class="seerah-h2">Overview</h2>
 <div class="h-4"></div>
@@ -30299,28 +27001,12 @@ Abū Bakr’s execution of the expedition as planned in the prophetic era meant 
 - The Prophet ﷺ repeatedly ordered the army’s dispatch during his final illness.
 - Abū Bakr al-Ṣiddīq made the dispatch of Usāmah’s army a first major act of his caliphate, preserving the Prophet’s ﷺ command and direction.
 `,
-    statementOfFactsText: `Farwah ibn ʿAmr al-Judhāmī was the Byzantine-appointed governor over Muʿān.
-Farwah ibn ʿAmr al-Judhāmī was killed.
-Farwah ibn ʿAmr al-Judhāmī had embraced Islam.
-Farwah ibn ʿAmr al-Judhāmī had sent a gift to the Messenger of Allah ﷺ.
-In Ṣafar of the eleventh year after the Hijrah, the Messenger of Allah ﷺ began preparing an expedition.
-The Messenger of Allah ﷺ placed the expedition under the command of Usāmah ibn Zayd ibn Hārithah.
-The Messenger of Allah ﷺ ordered Usāmah to advance with the cavalry of the Muslims toward the lands of al-Balqāʾ and the area of ad-Dārūm in the direction of Palestine.
-These areas were near the regions where the Muslims had previously met the Romans and their Arab allies at Muʾtah.
-Some people criticized the appointment of Usāmah because of his young age.
-Objection had earlier been shown when his father Zayd ibn Hārithah had been appointed as a commander.
-The Companions accepted Usāmah’s leadership.
-The Companions joined his army.
-The Muslims assembled for the expedition until a large camp formed outside Madinah.
-The banner of Usāmah was tied for him.
-The Messenger of Allah ﷺ urged them to hasten in preparing and dispatching this army.
-While the army was being readied, news spread of the illness of the Messenger of Allah ﷺ.
-The expedition remained encamped.
-During his illness, the Messenger of Allah ﷺ repeated his command that Usāmah’s army should be dispatched.
-The army did not leave during the lifetime of the Messenger of Allah ﷺ.
-After the death of the Messenger of Allah ﷺ and the pledge of allegiance to Abū Bakr al-Ṣiddīq, the first major expedition sent out in his caliphate was the expedition of Usāmah.
-Abū Bakr maintained the appointment of Usāmah as commander.
-Abū Bakr dispatched the army as the Prophet ﷺ had ordered.`,
+    statementOfFactsText: `Farwah ibn ʿAmr al-Judhāmī: Farwah, the Byzantine-appointed governor over Muʿān, had embraced Islam and sent a gift to the Messenger of Allah ﷺ, and he was killed; the expedition answered that Roman-aligned hostility.
+Usāmah’s command: In Ṣafar of the eleventh year after the Hijrah the Messenger of Allah ﷺ began preparing an expedition under Usāmah ibn Zayd ibn Hārithah and ordered him to take the Muslim cavalry toward al-Balqāʾ and ad-Dārūm, in the direction of Palestine, near where the Muslims had met the Romans and their Arab allies at Muʾtah.
+The objection: Some people criticized Usāmah’s appointment because of his youth, as objection had earlier been shown when his father Zayd ibn Hārithah was made a commander; the Prophet ﷺ settled the matter, and the Companions accepted Usāmah’s leadership and joined the army.
+The camp: The Muslims assembled until a large camp formed outside Madinah, Usāmah’s banner was tied, and the Messenger of Allah ﷺ urged them to hasten the army’s dispatch.
+The illness: While the army was being readied, news spread of his illness, the expedition stayed encamped, and during the illness he repeated the command that Usāmah’s army be sent, but it did not leave in his lifetime.
+Abū Bakr’s dispatch: After the death of the Messenger of Allah ﷺ and the pledge to Abū Bakr al-Ṣiddīq, the first major expedition of his caliphate was Usāmah’s; Abū Bakr kept Usāmah in command and sent the army as the Prophet ﷺ had ordered.`,
     briefingHtml: `<div class="h-4"></div>
 <h2 class="seerah-h2">Lesson Purpose</h2>
 <p class="seerah-p">Outline the context, objectives, leadership decisions, and execution of the expedition ordered by the <span class="seerah-prophet">Prophet Muhammad ﷺ</span> and dispatched at the start of Abū Bakr al-Ṣiddīq’s caliphate.</p>
@@ -30560,95 +27246,25 @@ Before the burial, the community addressed the urgent matter of leadership.
 - He was buried in ʿĀ’ishah’s room, at the very spot where he passed away, and the funeral prayer was performed in successive groups.
 - The initial shock and grief were followed by an agreement on leadership, beginning with the pledge to Abū Bakr رضي الله عنه.
 `,
-    statementOfFactsText: `In the Ramadān of the tenth year after the Hijrah, he made iʿtikāf in the mosque for twenty days.
-Previously he had customarily secluded himself for ten days in Ramadān.
-During the Farewell Pilgrimage he told the people that he did not know whether he would meet them again at that place after that year.
-In the early days of Ṣafar in the eleventh year, he went out to Uḥud and prayed for the martyrs there as one prays over the dead.
-Then he ascended the pulpit and addressed the people.
-On another night, he went to the cemetery of al-Baqīʿ and greeted its inhabitants and supplicated for them.
-On a Monday, near the end of Ṣafar in the eleventh year after the Hijrah, the Prophet ﷺ attended a funeral at al-Baqīʿ.
-On the way back he felt a severe headache, and his temperature rose so that its heat could be felt through the cloth tied around his head.
-He continued to lead the Muslims in prayer for a number of days despite his fever and pain.
-Reports mention that the length of his illness was around two weeks in total.
-As his illness intensified, he moved to the room of ʿĀ’ishah رضي الله عنها with the permission of his wives.
-He moved to her quarters leaning on al-Faḍl ibn al-ʿAbbās and ʿAlī ibn Abī Ṭālib.
-His head was bandaged and his feet dragged along the ground from weakness until he entered her room.
-He spent the last week of his life in ʿĀ’ishah’s room.
-During these days ʿĀ’ishah would recite the Muʿawwidhatayn over him, blow lightly, and wipe him with her hand.
-On a Wednesday, about five days before his passing, his fever became extremely severe and he lost consciousness at times.
-He requested that seven water-skins of water from different wells be poured over him so he could go out to the people.
-They seated him in a large vessel used for washing and poured water over him until he signalled for them to stop.
-He then went out to the mosque with his head bandaged and sat upon the pulpit.
-He offered himself for retribution and the settling of rights and declared that whoever had a right against him could take it.
-He led the Ẓuhr prayer, then returned to the pulpit and continued his address.
-He ordered that all small doors opening into the mosque be closed except the door of Abū Bakr.
-On Thursday, about four days before he died, he asked for writing materials to write something for the people.
-A disagreement arose among those present about bringing the writing.
-He told them to leave him, and they did so.
-On that day he emphasized that people of shirk and the People of the Book should not remain established in the heart of the Arabian Peninsula.
-On that day he emphasized that delegations should be treated with honour and generosity.
-Despite the severity of his illness, he continued to lead the Muslims in prayer up to that day.
-At Maghrib that day he led them and recited Sūrat al-Mursalāt.
-That evening he was no longer able to go out for the congregational prayers.
-He sent word that Abū Bakr should lead the people in prayer.
-From that time until the end of his life, Abū Bakr led the prayers.
-On a Saturday or Sunday, he went out for the Ẓuhr prayer leaning on two men.
-Abū Bakr was leading the prayer and tried to step back, but the Prophet ﷺ indicated that he should remain where he was.
-They seated the Prophet ﷺ beside Abū Bakr, and he led the prayer while seated.
-Abū Bakr followed him, raising his voice with the takbīr so that the people could hear.
-On the Sunday before his passing, he set his remaining slaves free.
-On the Sunday before his passing, he gave in charity the few dinars that were still in his possession.
-On the Sunday before his passing, he gifted his personal weapons.
-That night there was nothing left in his house that could be spent.
-ʿĀ’ishah borrowed oil from a neighbour to light the lamp that night.
-His armour was held in pledge with a Jew for a measure of barley.
-The barley had been taken as food for his household.
-On Monday morning, while the Muslims were praying Fajr behind Abū Bakr, he lifted the curtain of ʿĀ’ishah’s room and looked at them.
-He smiled when he saw them standing in rows for prayer.
-He signalled to them to complete their prayer and let the curtain fall.
-He did not come out for another prayer after that.
-Later that day he called his daughter Fāṭimah and spoke to her privately.
-She wept, then she smiled.
-He asked that al-Ḥasan and al-Ḥusayn be brought to him.
-He embraced and kissed al-Ḥasan and al-Ḥusayn.
-He asked that his wives be brought, and they came to him.
-He told ʿĀ’ishah that he still felt the painful effect of the food he had eaten at Khaybar.
-He said it was as if his aorta was being cut by it.
-ʿĀ’ishah supported him against her chest as he was dying.
-She said he died in her house on her day with his head between her chest and neck.
-ʿAbd al-Raḥmān ibn Abī Bakr entered holding a siwāk in his hand.
-ʿĀ’ishah softened the siwāk with her own mouth and gave it to him.
-He used the siwāk as well as he was able.
-Beside him there was a small vessel with water.
-He dipped his hand into the water and wiped his face.
-His death occurred on a Monday, in the forenoon of the 12th of Rabīʿ al-Awwal in the eleventh year after the Hijrah.
-He was about sixty-three years old at his death.
-The news of his passing spread quickly through Madinah.
-ʿUmar ibn al-Khaṭṭāb addressed the people and denied that the Messenger of Allah ﷺ had died.
-ʿUmar threatened those who claimed he had died.
-Abū Bakr came from his dwelling at al-Sunḥ and entered the mosque.
-Abū Bakr went to the room of ʿĀ’ishah where the Prophet ﷺ lay covered with a garment.
-Abū Bakr uncovered his face, kissed him, and wept.
-Abū Bakr went out while ʿUmar was still addressing the people.
-Abū Bakr called to ʿUmar to sit down, but ʿUmar refused.
-Abū Bakr recited a verse from the Qur’an to the people.
-When he heard Abū Bakr reciting the verse, ʿUmar’s legs could no longer support him and he fell.
-ʿUmar then knew with certainty that the Messenger of Allah ﷺ had died.
-The Anṣār gathered in the portico of Banī Sāʿidah, and the Muhājirīn joined them.
-They agreed upon Abū Bakr as caliph and pledged allegiance to him.
-During this period the body of the Prophet ﷺ remained in the room of ʿĀ’ishah, covered on his bed.
-On the following day his body was washed while his garment remained over him.
-Those who carried out the ghusl were al-ʿAbbās, ʿAlī ibn Abī Ṭālib, al-Faḍl ibn al-ʿAbbās, Qutham ibn al-ʿAbbās, Usāmah ibn Zayd, Shaqrān, and Aws ibn Khawlī.
-Al-ʿAbbās and his two sons turned him.
-Usāmah and Shaqrān poured water.
-ʿAlī washed him.
-Aws supported him.
-He was shrouded in three white garments of cotton cloth from Ṣaḥūl, without a shirt or turban.
-The bed on which he had died was lifted, and a grave was dug beneath it in that spot.
-People entered the room to pray over him in groups without an imām leading them.
-First the men of his family prayed, then the Muhājirīn, then the Anṣār, then the women, and finally the children.
-The prayers continued through the day and into the night.
-He was buried in the night in the place where he had died.`,
+    statementOfFactsText: `Signs of departure: In Ramaḍān of the tenth year he made iʿtikāf for twenty days, having customarily secluded himself for ten; signs of his approaching death included intensified worship, the double Qur’anic review, and the revelation of Sūrat al-Naṣr, and at the Farewell Pilgrimage he said he did not know whether he would meet the people again at that place after that year.
+Uḥud and al-Baqīʿ: In the early days of Ṣafar in the eleventh year he went to Uḥud, prayed for the martyrs as one prays over the dead, and addressed the people from the pulpit; on another night he greeted the people of al-Baqīʿ and supplicated for them.
+The illness begins: On a Monday near the end of Ṣafar he attended a funeral at al-Baqīʿ, and on the way back a severe headache and fever set in, the heat felt through the cloth on his head; reports put the illness at around two weeks, and he continued to lead the prayer for a number of days.
+ʿĀʾishah’s room: As the illness worsened he moved, with his wives’ permission, to the room of ʿĀʾishah رضي الله عنها, leaning on al-Faḍl ibn al-ʿAbbās and ʿAlī ibn Abī Ṭālib, his head bandaged and his feet dragging, and he spent his last week there while she recited the Muʿawwidhatayn over him, blew lightly, and wiped him with her hand.
+The Wednesday address: About five days before his death his fever was extremely severe and he lost consciousness at times; he asked that seven water-skins from different wells be poured over him, then went out with his head bandaged, sat on the pulpit, and offered himself for the settling of any right against him.
+Abū Bakr’s door: He led Ẓuhr, returned to the pulpit, and ordered every small door into the mosque closed except the door of Abū Bakr.
+Thursday: About four days before he died he asked for writing materials, a disagreement arose about bringing them, and he told the people to leave him; that day he stressed that people of shirk and the People of the Book should not remain established in the heart of the Arabian Peninsula, and that delegations should be treated with honor and generosity.
+Abū Bakr leads: He still led the prayers up to that day, including Maghrib, when he recited Sūrat al-Mursalāt; that evening he could no longer go out and sent word that Abū Bakr should lead, and Abū Bakr led from then until the end of the Prophet’s ﷺ life, a charge that signaled Abū Bakr’s standing and helped steady the community after the Prophet’s ﷺ death.
+The seated prayer: On a Saturday or Sunday he came to Ẓuhr leaning on two men; Abū Bakr tried to step back, the Prophet ﷺ indicated that he stay, and they seated the Prophet ﷺ beside him so that he led while seated, with Abū Bakr raising his voice in the takbīr.
+What he gave away: On the Sunday before his death he freed his remaining slaves, gave away the few dinars he still had, and gifted his weapons, until nothing in the house could be spent; ʿĀʾishah borrowed oil from a neighbor for the lamp, and his armor was pledged with a Jew for a measure of barley for the household.
+Final counsels: In these last days he emphasized establishing the prayer and just treatment of those under one’s care.
+Monday morning: While the Muslims prayed Fajr behind Abū Bakr, he lifted the curtain of ʿĀʾishah’s room, smiled to see them in rows, signalled them to finish, and let the curtain fall; he did not come out for another prayer.
+His family: Later that day he spoke privately to Fāṭimah, who wept and then smiled, embraced and kissed al-Ḥasan and al-Ḥusayn, and had his wives brought; he told ʿĀʾishah that he still felt the painful effect of the food he had eaten at Khaybar, as if it were cutting his aorta.
+His death: ʿĀʾishah supported him against her chest; she said he died in her house, on her day, with his head between her chest and neck; ʿAbd al-Raḥmān ibn Abī Bakr brought a siwāk, which she softened and gave him, and he dipped his hand in a small vessel of water and wiped his face.
+When he died: He died on Monday, in the forenoon of the 12th of Rabīʿ al-Awwal in the eleventh year after the Hijrah, at about sixty-three.
+ʿUmar and Abū Bakr: The news spread quickly; ʿUmar denied that the Messenger of Allah ﷺ had died and threatened those who said so, until Abū Bakr came from al-Sunḥ, uncovered the Prophet’s face, kissed him, and recited a verse of the Qur’an, at which ʿUmar’s legs gave way and he knew that the Messenger of Allah ﷺ had died.
+The pledge: The Anṣār gathered in the portico of Banī Sāʿidah, the Muhājirīn joined them, and they agreed on Abū Bakr as caliph and pledged allegiance to him.
+The washing: The next day his body was washed with his garment still over him by al-ʿAbbās, ʿAlī ibn Abī Ṭālib, al-Faḍl ibn al-ʿAbbās, Qutham ibn al-ʿAbbās, Usāmah ibn Zayd, Shaqrān, and Aws ibn Khawlī: al-ʿAbbās and his two sons turned him, Usāmah and Shaqrān poured the water, ʿAlī washed him, and Aws supported him.
+Shroud, prayer, and burial: He was shrouded in three white cotton garments from Ṣaḥūl, with no shirt or turban; the bed on which he died was lifted and a grave dug beneath it, people prayed over him in groups without an imām—his family, then the Muhājirīn, then the Anṣār, then the women, then the children—through the day and into the night, and he was buried that night where he had died, in ʿĀʾishah’s room.`,
     briefingHtml: `<div class="h-4"></div>
 <h2 class="seerah-h2">Lesson Summary</h2>
 <div class="h-4"></div>
@@ -30965,81 +27581,25 @@ The Prophet’s ﷺ multiple marriages—mostly in his later years in Madinah—
    - His period of greatest material hardship coincided with overseeing multiple households.
    - These marriages supported key objectives for the Ummah: strengthening leadership, mending tribal relations, educating women, and implementing legal reforms—making his household a lived means for transmitting faith and law to later generations.
 `,
-    statementOfFactsText: `In Makkah before the Hijrah, the household of the Messenger of Allah consisted of himself and Khadījah bint Khuwaylid.
-He was about twenty-five years old and she around forty when they married.
-She was the first woman he married and remained his only wife until she died in the Makkan period.
-He had children through Khadījah bint Khuwaylid.
-His sons from Khadījah all died in childhood.
-His daughters from Khadījah were Zaynab, Ruqayyah, Umm Kulthūm, and Fāṭimah.
-Zaynab was married to her maternal cousin Abū al-ʿĀṣ ibn al-Rabīʿ before the Hijrah.
-Ruqayyah and Umm Kulthūm were successively married to ʿUthmān ibn ʿAffān.
-When Ruqayyah died, Umm Kulthūm was later married to ʿUthmān ibn ʿAffān.
-Fāṭimah was married to ʿAlī ibn Abī Ṭālib between the battles of Badr and Uḥud.
-From the marriage of Fāṭimah and ʿAlī came al-Ḥasan, al-Ḥusayn, Zaynab, and Umm Kulthūm.
-Altogether, the women he married were thirteen.
-He consummated marriage with eleven of them.
-Two of his wives died during his lifetime: Khadījah and Zaynab bint Khuzaimah.
-Zaynab bint Khuzaimah was known as Umm al-Masākīn.
-Nine wives outlived him.
-There were two women whom he married but did not consummate the marriage.
-After the death of Khadījah, he married Sawda bint Zamʿah in Makkah.
-This was in the later Makkan years, shortly after Khadījah’s passing.
-Sawda had previously been married to her cousin as-Sakran ibn ʿAmr.
-He then married ʿĀʾishah bint Abī Bakr.
-The marriage contract with ʿĀʾishah was concluded in Makkah before the Hijrah.
-He consummated the marriage with ʿĀʾishah in Madinah some months after the Hijrah.
-ʿĀʾishah was the only virgin he married.
-Ḥafṣah had first been married to Khunays ibn Ḥudhāfah al-Sahmī.
-Khunays ibn Ḥudhāfah al-Sahmī participated in Badr and Uḥud and then passed away.
-He married Ḥafṣah in Madinah in the years after those battles.
-Zaynab bint Khuzaimah was from Banī Hilāl ibn ʿĀmir ibn Saʿsaʿah.
-She had been married to ʿAbdullah ibn Jaḥsh, who was martyred at Uḥud.
-He married Zaynab bint Khuzaimah in Madinah.
-Zaynab bint Khuzaimah died within a few months after the marriage.
-Umm Salamah was first the wife of Abū Salamah.
-Abū Salamah died in Madinah.
-He later married Umm Salamah.
-Umm Salamah was from Banī Makhzūm.
-Zaynab bint Jaḥsh was from Banī Asad ibn Khuzaymah.
-Zaynab bint Jaḥsh was a paternal cousin of the Prophet.
-She was first married to Zayd ibn Ḥārithah.
-Zayd ibn Ḥārithah had been freed by the Prophet.
-Zayd ibn Ḥārithah was not his real son in lineage.
-After Zayd divorced her and her ʿiddah ended, Zaynab bint Jaḥsh was married to the Prophet.
-Juwairiyah was the daughter of al-Ḥārith ibn Abī Ḍirār.
-Al-Ḥārith ibn Abī Ḍirār was chief of Banī al-Muṣṭaliq of Khuzaʿah.
-Juwairiyah was captured among the prisoners in the campaign against her tribe.
-She came into the share of Thābit ibn Qays ibn Shammās with a contract for manumission for a sum of wealth.
-He paid that sum, freed Juwairiyah, and married her.
-Many Companions freed the captives from her tribe after she became the wife of the Prophet.
-Umm Ḥabībah was the daughter of Abū Sufyān ibn Ḥarb.
-She had first been married to ʿUbaydullah ibn Jaḥsh.
-She migrated with ʿUbaydullah ibn Jaḥsh to Abyssinia.
-In Abyssinia ʿUbaydullah ibn Jaḥsh later embraced Christianity and then died.
-He sent a message to the Negus of Abyssinia asking him to arrange the marriage to Umm Ḥabībah on his behalf.
-The Negus concluded the marriage contract for the Prophet and provided the dowry from his own wealth.
-The Negus later sent Umm Ḥabībah to Madinah.
-Ṣafiyyah was the daughter of Ḥuyayy ibn Akhṭab.
-Ṣafiyyah was from the Children of Isrā’īl.
-Ḥuyayy ibn Akhṭab was a leader from Banī Naḍīr.
-Ṣafiyyah was taken captive at Khaybar.
-He chose Ṣafiyyah for himself, freed her, and married her.
-Maymūnah bint al-Ḥārith was the sister of Umm al-Faḍl, the wife of al-ʿAbbās.
-He married Maymūnah after the Compensatory ʿUmrah (ʿUmrat al-Qaḍāʾ).
-ʿUmrat al-Qaḍāʾ took place when he returned to Makkah under treaty terms.
-Maymūnah’s marriage was among the last of his marriages.
-The two women with whom he married but did not consummate the marriage were a woman from Banī Kilāb and another from Kindah, often referred to as al-Jawniyyah.
-He had bondwomen in addition to his wives.
-Māriyah al-Qibṭiyyah was a Coptic woman sent as a gift from the ruler of Egypt.
-Through Māriyah al-Qibṭiyyah he had his son Ibrāhīm.
-Ibrāhīm died in Madinah as a small child in the later years of the Prophet’s life.
-Rayḥānah bint Zayd was captured from among the people of Banī Qurayẓah.
-Some reports mention a captive named Jamīlah as one of his bondwomen.
-Some reports mention another bondwoman given to him by Zaynab bint Jaḥsh.
-He spent about twenty-five years married only to Khadījah.
-Afterwards he lived for a period with only Sawda in his house.
-His household sometimes passed months without a fire being lit for cooking in any of his houses.
-They lived on dates and water.`,
+    statementOfFactsText: `Khadījah: In Makkah before the Hijrah his household was himself and Khadījah bint Khuwaylid; he was about twenty-five and she around forty when they married, she was his only wife until she died in the Makkan period, and he spent about twenty-five years married only to her.
+Their children: He had children through Khadījah; his sons by her all died in childhood, and his daughters were Zaynab, Ruqayyah, Umm Kulthūm, and Fāṭimah; all of his children except one son were from her.
+The daughters’ marriages: Zaynab was married before the Hijrah to her maternal cousin Abū al-ʿĀṣ ibn al-Rabīʿ; Ruqayyah and then, after Ruqayyah’s death, Umm Kulthūm were married to ʿUthmān ibn ʿAffān; Fāṭimah was married to ʿAlī ibn Abī Ṭālib between Badr and Uḥud, and their children were al-Ḥasan, al-Ḥusayn, Zaynab, and Umm Kulthūm.
+How many wives: Altogether he married thirteen women and consummated marriage with eleven; two wives, Khadījah and Zaynab bint Khuzaimah, died during his lifetime, and nine outlived him; most of these marriages were in the later Madinan period, when he was older and bearing leadership.
+Why these marriages: They were guided by revelation and served to strengthen ties with leading Companions, reduce tribal hostility, enable women to learn matters not accessible to men, and establish legal precedents.
+Sawdah: Shortly after Khadījah’s death, in the later Makkan years, he married Sawdah bint Zamʿah, who had been married to her cousin as-Sakran ibn ʿAmr, and for a time he lived with only Sawdah in his house.
+ʿĀʾishah: He contracted marriage with ʿĀʾishah bint Abī Bakr in Makkah before the Hijrah and consummated it in Madinah some months after the Hijrah; she was the only virgin he married, and with Umm Salamah she transmitted extensive knowledge of his private conduct, family life, and purification.
+Ḥafṣah: Ḥafṣah had been married to Khunays ibn Ḥudhāfah al-Sahmī, who fought at Badr and Uḥud and then died; the Prophet married her in Madinah in the years after those battles.
+Zaynab bint Khuzaimah: Known as Umm al-Masākīn, she was from Banī Hilāl ibn ʿĀmir ibn Saʿsaʿah, had been married to ʿAbdullah ibn Jaḥsh, who was martyred at Uḥud, was married to the Prophet in Madinah, and died within a few months.
+Umm Salamah: She was from Banī Makhzūm, was first the wife of Abū Salamah, who died in Madinah, and was later married to the Prophet.
+Zaynab bint Jaḥsh: A paternal cousin from Banī Asad ibn Khuzaymah, she was first married to Zayd ibn Ḥārithah, whom the Prophet had freed and who was not his son by lineage; after Zayd divorced her and her ʿiddah ended, she was married to the Prophet.
+Juwairiyah: Daughter of al-Ḥārith ibn Abī Ḍirār, chief of Banī al-Muṣṭaliq of Khuzaʿah, she was captured in the campaign against her tribe and fell to Thābit ibn Qays ibn Shammās under a contract of manumission for a sum; the Prophet paid that sum, freed her, and married her, and many Companions then freed the captives of her tribe.
+Umm Ḥabībah: Daughter of Abū Sufyān ibn Ḥarb, she had migrated to Abyssinia with ʿUbaydullah ibn Jaḥsh, who later embraced Christianity and died there; the Prophet sent to the Negus to arrange the marriage, the Negus concluded the contract and paid the dowry from his own wealth, and later sent her to Madinah.
+Ṣafiyyah: Daughter of Ḥuyayy ibn Akhṭab, a leader of Banī Naḍīr, and from the Children of Isrāʾīl, she was taken captive at Khaybar; he chose her, freed her, and married her.
+Maymūnah: Maymūnah bint al-Ḥārith, sister of Umm al-Faḍl the wife of al-ʿAbbās, was married after the Compensatory ʿUmrah, when he returned to Makkah under the treaty, and her marriage was among the last of his.
+Marriages not consummated: He married but did not consummate marriage with two women, one from Banī Kilāb and another from Kindah, often referred to as al-Jawniyyah.
+Māriyah: Besides his wives he had bondwomen; Māriyah al-Qibṭiyyah, a Coptic woman sent by the ruler of Egypt, bore his son Ibrāhīm, who died in Madinah as a small child in the later years of the Prophet’s life.
+Other bondwomen: Rayḥānah bint Zayd was captured from Banī Qurayẓah; some reports mention a captive named Jamīlah, and some mention another bondwoman given to him by Zaynab bint Jaḥsh.
+The household’s austerity: His home was marked by simplicity; the household sometimes passed months without a cooking fire and lived on dates and water, his wives knowingly chose that detachment, and his conduct with them exemplified justice, patience, and mercy.`,
     briefingHtml: `<div class="h-4"></div>
 <h2 class="seerah-h2">Lesson Purpose</h2>
 <div class="h-4"></div>

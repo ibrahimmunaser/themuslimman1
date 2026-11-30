@@ -5,26 +5,46 @@ import 'package:flutter/services.dart';
 
 import '../models/salah_prayer.dart';
 
+/// A direct-launch call recorded by the native alarm (see
+/// [IncomingCallAlarmService.consumePending]) and waiting to be presented:
+/// either a prayer entering, or a du'a reminder with the full-screen
+/// takeover on ([personId] null = the general "loved ones" du'a).
+class PendingIncomingCall {
+  final SalahPrayer? prayer;
+  final String? personId;
+  final bool isDua;
+
+  const PendingIncomingCall.prayer(SalahPrayer this.prayer)
+    : personId = null,
+      isDua = false;
+
+  const PendingIncomingCall.dua(this.personId) : prayer = null, isDua = true;
+}
+
 /// Android-only bridge to a direct-launch native alarm (see
 /// `IncomingCallAlarmReceiver.kt`) that force-foregrounds the app the
-/// instant a prayer enters, when "Display over other apps" is granted.
+/// instant a prayer enters, or a du'a reminder with the full-screen
+/// takeover on comes due, when "Display over other apps" is granted.
 ///
-/// Why this exists: the ordinary prayer notification's `fullScreenIntent`
-/// only auto-presents as a full screen while the device is locked/off —
-/// while unlocked and in another app, Android downgrades it to a heads-up
-/// banner the user must tap, so the "incoming call" never visibly takes
-/// over. This alarm closes that gap, the same way App Guard's block screen
-/// already bypasses it. A no-op shell on every other platform.
+/// Why this exists: the ordinary notification's `fullScreenIntent` only
+/// auto-presents as a full screen while the device is locked/off — while
+/// unlocked and in another app, Android downgrades it to a heads-up banner
+/// the user must tap, so the "incoming call" (or the du'a card) never
+/// visibly takes over. This alarm closes that gap, the same way App Guard's
+/// block screen already bypasses it. A no-op shell on every other platform.
 class IncomingCallAlarmService {
   static const MethodChannel _channel = MethodChannel(
     'com.themuslimman.seerah/incoming_call',
   );
 
+  static const _kindPrayer = 'prayer';
+  static const _kindDua = 'dua';
+
   bool get isSupported => !kIsWeb && Platform.isAndroid;
 
-  /// Schedules the direct-launch alarm for [triggerAt], keyed by the same
-  /// deterministic [id] as the prayer's primary notification so cancelling
-  /// one id cancels both.
+  /// Schedules the direct-launch alarm for a prayer entering at
+  /// [triggerAt], keyed by the same deterministic [id] as the prayer's
+  /// primary notification so cancelling one id cancels both.
   Future<void> schedule({
     required int id,
     required SalahPrayer prayer,
@@ -34,11 +54,35 @@ class IncomingCallAlarmService {
     try {
       await _channel.invokeMethod('schedule', {
         'id': id,
+        'kind': _kindPrayer,
         'prayer': prayer.name,
         'triggerAtMillis': triggerAt.toUtc().millisecondsSinceEpoch,
       });
     } catch (e) {
       debugPrint('IncomingCallAlarm schedule failed: $e');
+    }
+  }
+
+  /// Schedules the direct-launch alarm for a du'a reminder due at
+  /// [triggerAt] (the full-screen takeover), keyed by the same
+  /// deterministic [id] as the reminder's own notification so cancelling
+  /// one id cancels both. [personId] is null for the general "loved ones"
+  /// du'a.
+  Future<void> scheduleDua({
+    required int id,
+    String? personId,
+    required DateTime triggerAt,
+  }) async {
+    if (!isSupported) return;
+    try {
+      await _channel.invokeMethod('schedule', {
+        'id': id,
+        'kind': _kindDua,
+        if (personId != null) 'personId': personId,
+        'triggerAtMillis': triggerAt.toUtc().millisecondsSinceEpoch,
+      });
+    } catch (e) {
+      debugPrint('IncomingCallAlarm scheduleDua failed: $e');
     }
   }
 
@@ -61,7 +105,7 @@ class IncomingCallAlarmService {
   }
 
   /// Whether "Display over other apps" is granted — without it, this alarm
-  /// can only record the pending prayer, never force-launch the app.
+  /// can only record the pending call, never force-launch the app.
   Future<bool> hasOverlayPermission() async {
     if (!isSupported) return false;
     try {
@@ -85,16 +129,25 @@ class IncomingCallAlarmService {
     }
   }
 
-  /// Consumes (reads and clears) a pending direct-launch prayer recorded by
+  /// Consumes (reads and clears) a pending direct-launch call recorded by
   /// the native alarm, if any. Call at cold start and on every app resume —
   /// whichever observes it first wins; the native side clears it so it is
   /// only ever presented once.
-  Future<SalahPrayer?> consumePending() async {
+  Future<PendingIncomingCall?> consumePending() async {
     if (!isSupported) return null;
     try {
-      final raw = await _channel.invokeMethod<String>('consumePending');
+      final raw = await _channel.invokeMapMethod<String, Object?>(
+        'consumePending',
+      );
       if (raw == null) return null;
-      return SalahPrayer.fromName(raw);
+      if (raw['kind'] == _kindDua) {
+        return PendingIncomingCall.dua(raw['personId'] as String?);
+      }
+      final prayerName = raw['prayer'] as String?;
+      final prayer = prayerName == null
+          ? null
+          : SalahPrayer.fromName(prayerName);
+      return prayer == null ? null : PendingIncomingCall.prayer(prayer);
     } catch (e) {
       debugPrint('IncomingCallAlarm consumePending failed: $e');
       return null;

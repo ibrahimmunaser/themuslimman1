@@ -12,6 +12,7 @@ import '../../core/providers/part_provider.dart';
 import '../../core/theme/app_colors.dart';
 import '../../core/utils/system_insets.dart';
 import '../../l10n/app_strings.dart';
+import '../tour/app_tour.dart';
 
 class AppShell extends ConsumerWidget {
   final Widget child;
@@ -21,10 +22,11 @@ class AppShell extends ConsumerWidget {
     final loc = GoRouterState.of(context).uri.path;
     if (loc.startsWith('/salah')) return 0;
     if (loc.startsWith('/quran')) return 1;
-    if (loc.startsWith('/account')) return 3;
+    if (loc.startsWith('/dua')) return 2;
+    if (loc.startsWith('/account')) return 4;
     // Seerah (hub, lessons, resources, references, progress, pricing and
     // any other non-tab shell route) is the default tab.
-    return 2;
+    return 3;
   }
 
   @override
@@ -41,7 +43,9 @@ class AppShell extends ConsumerWidget {
         ? 60.0
         : 64.0 + (textScale - 1.0).clamp(0.0, 0.3) * 20;
 
-    return Scaffold(
+    return Stack(
+      children: [
+        Scaffold(
       body: child,
       // No BackdropFilter blur here on purpose: this is a Scaffold
       // bottomNavigationBar, so the body is laid out *above* it and never
@@ -110,6 +114,7 @@ class AppShell extends ConsumerWidget {
                   ),
                 ),
                 child: NavigationBar(
+                  key: AppTourTargets.navBar,
                   selectedIndex: idx,
                   onDestinationSelected: (i) {
                     HapticFeedback.selectionClick();
@@ -125,9 +130,12 @@ class AppShell extends ConsumerWidget {
                         context.go('/quran');
                         break;
                       case 2:
-                        context.go('/course');
+                        context.go('/dua');
                         break;
                       case 3:
+                        context.go('/course');
+                        break;
+                      case 4:
                         context.go('/account');
                         break;
                     }
@@ -155,6 +163,15 @@ class AppShell extends ConsumerWidget {
                       tooltip: translateSalah(lang, t(lang, 'navQuran')),
                     ),
                     NavigationDestination(
+                      icon: const Icon(Icons.volunteer_activism_outlined),
+                      selectedIcon: Icon(
+                        Icons.volunteer_activism_rounded,
+                        color: AppColors.gold,
+                      ),
+                      label: t(lang, 'duaTabTitle'),
+                      tooltip: t(lang, 'duaTabTitle'),
+                    ),
+                    NavigationDestination(
                       icon: const Icon(Icons.menu_book_outlined),
                       selectedIcon: Icon(
                         Icons.menu_book_rounded,
@@ -179,6 +196,9 @@ class AppShell extends ConsumerWidget {
           ),
         ),
       ),
+        ),
+        const AppTourLayer(),
+      ],
     );
   }
 }

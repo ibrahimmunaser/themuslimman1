@@ -19,7 +19,6 @@
     <style name="NormalTheme" parent="@android:style/Theme.Black.NoTitleBar">
         <item name="android:windowBackground">?android:colorBackground</item>
     </style>
-
     <!-- Same deep-green guard themes as values/ — deliberately NOT black in
          night mode; see values/styles.xml. -->
     <style name="GuardLaunchTheme" parent="@android:style/Theme.Black.NoTitleBar">
