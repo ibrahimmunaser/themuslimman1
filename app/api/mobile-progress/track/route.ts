@@ -4,6 +4,7 @@ import { prisma } from "@/lib/db";
 import { getActiveProfileId } from "@/app/actions/profiles";
 import { hasActiveCourseAccess, TOTAL_COURSE_PARTS, FREE_PART_NUMBER } from "@/lib/access";
 import { getPartPageData } from "@/lib/part-content-cache";
+import { parseLang } from "@/lib/course-lang";
 import { computeQuizScore, VIDEO_COMPLETION_THRESHOLD } from "@/lib/progress";
 import { getUserPlan, recomputeAndSaveStatus } from "@/lib/progress-writes";
 import { checkRateLimit } from "@/lib/rate-limit";
@@ -139,7 +140,13 @@ export async function POST(request: NextRequest) {
         if (!answers || typeof answers !== "object" || Array.isArray(answers)) {
           return NextResponse.json({ error: "Quiz answers required" }, { status: 400 });
         }
-        const partData = await getPartPageData(partNumber);
+        // Grade against the quiz in the language the learner answered.
+        // The app sends the chosen option text, which only matches
+        // correct_answer in that language. Missing lang stays English.
+        const partData = await getPartPageData(
+          partNumber,
+          parseLang(typeof body.lang === "string" ? body.lang : undefined),
+        );
         const quizData = partData.quizData as Quiz | null | undefined;
         if (!quizData || quizData.questions.length === 0) {
           return NextResponse.json({ error: "No quiz data for this part" }, { status: 400 });

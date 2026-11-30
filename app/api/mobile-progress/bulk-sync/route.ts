@@ -4,6 +4,7 @@ import { prisma } from "@/lib/db";
 import { getActiveProfileId } from "@/app/actions/profiles";
 import { hasActiveCourseAccess, TOTAL_COURSE_PARTS, FREE_PART_NUMBER } from "@/lib/access";
 import { getPartPageData } from "@/lib/part-content-cache";
+import { parseLang } from "@/lib/course-lang";
 import { computeQuizScore, VIDEO_COMPLETION_THRESHOLD } from "@/lib/progress";
 import { getUserPlan, recomputeAndSaveStatus } from "@/lib/progress-writes";
 import { checkRateLimit } from "@/lib/rate-limit";
@@ -29,6 +30,7 @@ const MAX_PARTS_PER_REQUEST = 100;
  *     viewedParts?: number[],
  *     quizScores?: { [partNumber: string]: number },
  *     quizAnswers?: { [partNumber: string]: { [questionId: string]: string } },
+ *     quizLangs?: { [partNumber: string]: string },
  *     videoWatchPercents?: { [partNumber: string]: number },
  *   }
  */
@@ -54,6 +56,7 @@ export async function POST(request: NextRequest) {
       viewedParts?: unknown;
       quizScores?: unknown;
       quizAnswers?: unknown;
+      quizLangs?: unknown;
       videoWatchPercents?: unknown;
     };
 
@@ -77,6 +80,10 @@ export async function POST(request: NextRequest) {
     const quizAnswersRaw =
       body.quizAnswers && typeof body.quizAnswers === "object" && !Array.isArray(body.quizAnswers)
         ? (body.quizAnswers as Record<string, unknown>)
+        : {};
+    const quizLangsRaw =
+      body.quizLangs && typeof body.quizLangs === "object" && !Array.isArray(body.quizLangs)
+        ? (body.quizLangs as Record<string, unknown>)
         : {};
     // Audit C4: offline video/audio watch % previously never reached the
     // server (track is fire-and-forget, bulk-sync ignored it).
@@ -164,7 +171,12 @@ export async function POST(request: NextRequest) {
         typeof rawAnswers === "object" &&
         !Array.isArray(rawAnswers)
       ) {
-        const partData = await getPartPageData(partNumber);
+        const lang = parseLang(
+          typeof quizLangsRaw[String(partNumber)] === "string"
+            ? (quizLangsRaw[String(partNumber)] as string)
+            : undefined,
+        );
+        const partData = await getPartPageData(partNumber, lang);
         const quizData = partData.quizData as Quiz | null | undefined;
         // If a quiz genuinely exists for this part, the answers we were
         // given are authoritative — recompute and DISCARD the client's

@@ -26,6 +26,9 @@ const _kQuizScoresKey = 'seerah:quiz_scores';
 // re-verified server-side (via bulk-sync) once connectivity returns, instead
 // of the server having no choice but to trust a bare percentage.
 const _kQuizAnswersKey = 'seerah:quiz_answers';
+// partNumber -> course language the answers were written in. The server
+// grades the option text against that language's quiz.
+const _kQuizLangsKey = 'seerah:quiz_langs';
 // Audit C4: partNumber -> highest watchPercent observed locally. Previously
 // trackVideoProgress was fire-and-forget POST only — offline/flaky network
 // permanently lost video completion toward the shared 85% threshold.
@@ -48,6 +51,9 @@ class ProgressState {
   /// by the server; see [ProgressNotifier.pushLocalToServer].
   final Map<int, Map<String, String>> quizAnswers;
 
+  /// partNumber -> language code the cached answers were chosen in.
+  final Map<int, String> quizLangs;
+
   /// partNumber -> highest video/audio watch percent cached locally that
   /// may not yet have reached the server (Audit C4).
   final Map<int, int> videoWatchPercents;
@@ -66,6 +72,7 @@ class ProgressState {
     this.lastPartNumber,
     this.quizScores = const {},
     this.quizAnswers = const {},
+    this.quizLangs = const {},
     this.videoWatchPercents = const {},
     this.syncFailed = false,
   });
@@ -76,6 +83,7 @@ class ProgressState {
     int? lastPartNumber,
     Map<int, int>? quizScores,
     Map<int, Map<String, String>>? quizAnswers,
+    Map<int, String>? quizLangs,
     Map<int, int>? videoWatchPercents,
     bool? syncFailed,
   }) => ProgressState(
@@ -84,6 +92,7 @@ class ProgressState {
     lastPartNumber: lastPartNumber ?? this.lastPartNumber,
     quizScores: quizScores ?? this.quizScores,
     quizAnswers: quizAnswers ?? this.quizAnswers,
+    quizLangs: quizLangs ?? this.quizLangs,
     videoWatchPercents: videoWatchPercents ?? this.videoWatchPercents,
     syncFailed: syncFailed ?? this.syncFailed,
   );
@@ -191,6 +200,17 @@ class ProgressNotifier extends AsyncNotifier<ProgressState> {
       lastPartNumber: prefs.getInt(_scoped(_kLastPartKey, profileId)),
       quizScores: parseScores(),
       quizAnswers: parseAnswers(),
+      quizLangs: () {
+        final raw = prefs.getString(_scoped(_kQuizLangsKey, profileId));
+        if (raw == null) return <int, String>{};
+        try {
+          return (jsonDecode(raw) as Map<String, dynamic>).map(
+            (k, v) => MapEntry(int.parse(k), v as String),
+          );
+        } catch (_) {
+          return <int, String>{};
+        }
+      }(),
       videoWatchPercents: () {
         final raw = prefs.getString(_scoped(_kVideoWatchKey, profileId));
         if (raw == null) return <int, int>{};
@@ -225,6 +245,10 @@ class ProgressNotifier extends AsyncNotifier<ProgressState> {
     await prefs.setString(
       _scoped(_kQuizAnswersKey, profileId),
       jsonEncode(s.quizAnswers.map((k, v) => MapEntry(k.toString(), v))),
+    );
+    await prefs.setString(
+      _scoped(_kQuizLangsKey, profileId),
+      jsonEncode(s.quizLangs.map((k, v) => MapEntry(k.toString(), v))),
     );
     await prefs.setString(
       _scoped(_kVideoWatchKey, profileId),
@@ -345,6 +369,7 @@ class ProgressNotifier extends AsyncNotifier<ProgressState> {
         // carry the locally-cached recovery copy forward untouched so a
         // later pushLocalToServer() can still resubmit it for verification.
         quizAnswers: baseLocal.quizAnswers,
+        quizLangs: baseLocal.quizLangs,
         // Server doesn't return watch % today — keep local pending values
         // until bulk-sync pushes them (Audit C4).
         videoWatchPercents: baseLocal.videoWatchPercents,
@@ -472,6 +497,7 @@ class ProgressNotifier extends AsyncNotifier<ProgressState> {
     int partNumber,
     int score, {
     required Map<String, String> answers,
+    required String lang,
   }) async {
     final current = state.valueOrNull ?? const ProgressState();
     final prevBest = current.quizScores[partNumber] ?? 0;
@@ -484,7 +510,11 @@ class ProgressNotifier extends AsyncNotifier<ProgressState> {
     // makes it to the server (offline attempt), so it must correspond to the
     // score actually being kept.
     final newAnswers = Map<int, Map<String, String>>.from(current.quizAnswers);
-    if (isNewBest) newAnswers[partNumber] = answers;
+    final newLangs = Map<int, String>.from(current.quizLangs);
+    if (isNewBest) {
+      newAnswers[partNumber] = answers;
+      newLangs[partNumber] = lang;
+    }
     // Do NOT optimistically add to completedParts — server re-grade +
     // quizScoreVerified is the source of truth (Continue would otherwise
     // advance before verify). Sync after track pulls the canonical set.
@@ -492,6 +522,7 @@ class ProgressNotifier extends AsyncNotifier<ProgressState> {
     final updated = current.copyWith(
       quizScores: newScores,
       quizAnswers: newAnswers,
+      quizLangs: newLangs,
     );
     state = AsyncData(updated);
     await _saveLocal(updated, _profileId ?? _kUnscopedSuffix);
@@ -500,6 +531,7 @@ class ProgressNotifier extends AsyncNotifier<ProgressState> {
       'partNumber': partNumber,
       'score': score,
       'answers': answers,
+      'lang': lang,
     });
     await _syncFromServer(
       state.valueOrNull ?? updated,
@@ -527,6 +559,9 @@ class ProgressNotifier extends AsyncNotifier<ProgressState> {
             (k, v) => MapEntry(k.toString(), v),
           ),
           'quizAnswers': current.quizAnswers.map(
+            (k, v) => MapEntry(k.toString(), v),
+          ),
+          'quizLangs': current.quizLangs.map(
             (k, v) => MapEntry(k.toString(), v),
           ),
           'videoWatchPercents': current.videoWatchPercents.map(

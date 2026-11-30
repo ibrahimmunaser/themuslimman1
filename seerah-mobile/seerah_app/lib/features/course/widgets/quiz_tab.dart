@@ -83,6 +83,7 @@ class _QuizTabState extends ConsumerState<QuizTab> {
             widget.partNumber,
             pct,
             answers: Map.of(_answerTexts),
+            lang: ref.read(courseLangProvider),
           );
       setState(() { _done = true; _busy = false; });
     }
