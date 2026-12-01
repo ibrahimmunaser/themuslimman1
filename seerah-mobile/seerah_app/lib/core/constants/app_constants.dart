@@ -54,7 +54,7 @@ class AppConstants {
   /// "What's new" framing (decided via [keyAppEverLaunched]) — then never
   /// shown again. Device-level, kept out of [authPrefKeys]: signing out/in
   /// must never bring it back.
-  static const String keyMajorUpdateIntroSeen = 'major_update_intro_v1_seen';
+  static const String keyMajorUpdateIntroSeen = 'major_update_intro_v2_seen';
 
   /// One-time flag for a focused, single-screen "what's new" spotlight on
   /// one specific feature — lighter than [keyMajorUpdateIntroSeen]'s full
@@ -69,7 +69,7 @@ class AppConstants {
   static const String keyDuaFeatureIntroSeen = 'dua_feature_intro_v1_seen';
 
   /// Set when the one-time spotlight tour is finished or skipped.
-  static const String keyAppTourSeen = 'app_tour_v1_seen';
+  static const String keyAppTourSeen = 'app_tour_v5_seen';
 
   // All auth-related pref keys — used for selective clear on logout
   static const List<String> authPrefKeys = [

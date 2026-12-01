@@ -41,6 +41,7 @@ import 'services/prayer_time_service.dart';
 import 'services/timezone_service.dart';
 import 'state/app_controller.dart';
 import '../../core/theme/app_theme.dart' as host_theme;
+import '../../core/widgets/animated_splash.dart';
 
 /// Lazily creates (once) and wires up the Salah [AppController] exactly as
 /// the standalone app's `main()` did, then caches it for the lifetime of
@@ -111,6 +112,9 @@ class SalahBootstrap {
     Future<NavigatorState?> waitForNavigator({
       Duration timeout = const Duration(seconds: 8),
     }) async {
+      // A prayer call or du'a card takes the screen straight away, even
+      // while the opening animation is still playing.
+      AppSplash.skip.value = true;
       final deadline = DateTime.now().add(timeout);
       while (DateTime.now().isBefore(deadline)) {
         // The root navigator (not salahNavigatorKey) so the call screen
@@ -339,6 +343,14 @@ class SalahBootstrap {
   }
 }
 
+/// The controller for the Salah screens, released at the calm beat of the
+/// opening animation so their heavy first build never interrupts it.
+final Future<AppController> _controllerForScreens = () async {
+  final controller = await SalahBootstrap.ensure();
+  await AppSplash.quiet;
+  return controller;
+}();
+
 /// The embeddable Salah section: its own [Navigator] (so Settings / Qibla /
 /// the incoming-call screen push the same way they did as a standalone app),
 /// defaulting to the host app's black/gold [host_theme.AppTheme], wrapped in
@@ -351,7 +363,7 @@ class SalahSection extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return FutureBuilder<AppController>(
-      future: SalahBootstrap.ensure(),
+      future: _controllerForScreens,
       builder: (context, snapshot) {
         if (snapshot.hasError) {
           debugPrint('Salah section failed to initialize: ${snapshot.error}');

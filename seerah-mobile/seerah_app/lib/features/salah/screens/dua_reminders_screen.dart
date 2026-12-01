@@ -56,7 +56,7 @@ class DuaRemindersScreen extends StatelessWidget {
         title: const Text('Du\'a for loved ones'),
         actions: [
           IconButton(
-            tooltip: 'Settings',
+            tooltip: translateSalah(salahLang, 'Settings'),
             icon: const Icon(Icons.settings_outlined),
             onPressed: () => Navigator.of(context).push(
               MaterialPageRoute(builder: (_) => const _DuaSettingsScreen()),
@@ -102,7 +102,7 @@ class DuaRemindersScreen extends StatelessWidget {
                     subtitle: Text(_personSubtitle(people[i])),
                     onTap: () => _editPerson(context, controller, people, i),
                     trailing: IconButton(
-                      tooltip: 'Remove',
+                      tooltip: translateSalah(salahLang, 'Remove'),
                       icon: const Icon(Icons.delete_outline),
                       onPressed: () => controller.setDuaPeople([
                         for (var j = 0; j < people.length; j++)
@@ -297,7 +297,7 @@ class _DuaSettingsScreen extends StatelessWidget {
                     title: Text(_duaTimeLabel(settings.duaTimes[i])),
                     trailing: IconButton(
                       icon: const Icon(Icons.delete_outline),
-                      tooltip: 'Remove',
+                      tooltip: translateSalah(salahLang, 'Remove'),
                       onPressed: () => _removeTime(controller, i),
                     ),
                     onTap: () => _editTime(context, controller, i),

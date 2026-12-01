@@ -7,6 +7,7 @@ import '../../../core/providers/part_provider.dart';
 import '../../../core/providers/progress_provider.dart';
 import '../../../core/theme/app_colors.dart';
 import '../../../l10n/app_strings.dart';
+import '../utils/id_text.dart';
 
 class QuizTab extends ConsumerStatefulWidget {
   final int partNumber;

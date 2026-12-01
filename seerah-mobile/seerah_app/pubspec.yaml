@@ -113,14 +113,16 @@ flutter_native_splash:
   color: "#000000"
   color_dark: "#000000"
 
-  image: assets/images/splash_logo.png
-  image_dark: assets/images/splash_logo.png
+  # Plain black on purpose: the launch image cannot move, so the logo
+  # arrives in the animated opening instead (AnimatedSplash).
+  image: assets/images/splash_blank.png
+  image_dark: assets/images/splash_blank.png
 
   android_12:
     color: "#000000"
     color_dark: "#000000"
-    image: assets/images/splash_logo.png
-    image_dark: assets/images/splash_logo.png
+    image: assets/images/splash_blank.png
+    image_dark: assets/images/splash_blank.png
     icon_background_color: "#000000"
     icon_background_color_dark: "#000000"
 

@@ -11,6 +11,7 @@ import '../../../core/widgets/ui_kit.dart';
 import '../../../l10n/app_strings.dart';
 import '../widgets/continue_learning_card.dart';
 import '../widgets/prophet_facts_section.dart';
+import '../../tour/app_tour.dart';
 import '../widgets/seerah_welcome_intro.dart';
 
 /// First screen of the Seerah tab: free sample (when locked) plus the

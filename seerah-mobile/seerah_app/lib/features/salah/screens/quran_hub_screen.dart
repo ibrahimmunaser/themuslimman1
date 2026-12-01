@@ -8,6 +8,7 @@ import '../utils/quran_fonts.dart';
 import '../utils/quran_l10n.dart';
 import '../../../l10n/course_numbers.dart';
 import '../../../core/theme/app_colors.dart';
+import '../../tour/app_tour.dart';
 import 'full_quran_screen.dart';
 import 'juz_reader_screen.dart';
 import 'surah_reader_screen.dart';
@@ -259,7 +260,10 @@ class _QuranHubScreenState extends State<QuranHubScreen> {
           _buildFullQuranCard(),
           if (_lastRead != null) ...[
             const SizedBox(height: 14),
-            _buildContinueCard(),
+          KeyedSubtree(
+            key: AppTourTargets.quranLibrary,
+            child: _buildFullQuranCard(),
+          ),
           ],
           if (_recent.isNotEmpty) ...[
             const SizedBox(height: 18),

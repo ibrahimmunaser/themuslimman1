@@ -2113,6 +2113,46 @@ String translateSalahDynamic(String lang, String text) {
     ];
     return used[i].replaceAll('{n}', name);
   }
+  m = RegExp(r'^(\d+) min$').firstMatch(text);
+  if (m != null) {
+    const tpl = <String>[
+      '{n} د',
+      '{n} min',
+      '{n} min',
+      '{n} Min.',
+      '{n} dk',
+      '{n} منٹ',
+      '{n} menit',
+      '{n} minit',
+      '{n} मिनट',
+      '{n} মিনিট',
+      '{n} دقیقه',
+      '{n} мин',
+      '{n} 分钟',
+      'dakika {n}',
+    ];
+    return tpl[i].replaceAll('{n}', m.group(1)!);
+  }
+  m = RegExp(r'^(\d+) times daily$').firstMatch(text);
+  if (m != null) {
+    const tpl = <String>[
+      '{n} مرة يوميًا',
+      '{n} fois par jour',
+      '{n} veces al día',
+      '{n} Mal täglich',
+      'Günde {n} kez',
+      'روزانہ {n} بار',
+      '{n} kali sehari',
+      '{n} kali sehari',
+      'रोज़ {n} बार',
+      'প্রতিদিন {n} বার',
+      '{n} بار در روز',
+      '{n} раз в день',
+      '每天 {n} 次',
+      'mara {n} kwa siku',
+    ];
+    return tpl[i].replaceAll('{n}', m.group(1)!);
+  }
   m = RegExp(r'^(\d+) min before (.+)$').firstMatch(text);
   if (m != null) {
     const tpl = <String>[

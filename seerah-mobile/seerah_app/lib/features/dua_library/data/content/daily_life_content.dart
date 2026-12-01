@@ -39,6 +39,7 @@ import '../../models/dua_library_models.dart';
 /// Bukhari 6324 wording.
 const beforeSleeping = DuaEntry(
   id: 'daily_life_before_sleeping',
+  idTransliteration: 'Bismika Allāhumma amūtu wa aḥyā.',
   title: 'With Your name I die and I live',
   arabic: 'بِاسْمِكَ اللَّهُمَّ أَمُوتُ وَأَحْيَا',
   source: 'Sahih al-Bukhari 6324 (narrated by Hudhayfah)',
@@ -60,6 +61,8 @@ const beforeSleeping = DuaEntry(
 /// entry since it belongs to a different subcategory.
 const uponWaking = DuaEntry(
   id: 'daily_life_upon_waking',
+  idTransliteration:
+      'Al-ḥamdu lillāhil-ladzī aḥyānā ba\'da mā amātanā, wa ilayhin-nusyūr.',
   title: 'Praise be to Allah, who gave us life after death',
   arabic: 'الْحَمْدُ لِلَّهِ الَّذِي أَحْيَانَا بَعْدَ مَا أَمَاتَنَا، وَإِلَيْهِ النُّشُورُ',
   source: 'Sahih al-Bukhari 6324 (narrated by Hudhayfah)',
@@ -84,6 +87,8 @@ const uponWaking = DuaEntry(
 /// Sahih al-Bukhari 1154, narrated by 'Ubadah ibn as-Samit.
 const wakingDuringNight = DuaEntry(
   id: 'daily_life_waking_during_night',
+  idTransliteration:
+      'Lā ilāha illallāhu waḥdahu lā syarīka lah, lahul-mulku wa lahul-ḥamd, wa huwa \'alā kulli syay\'in qadīr. Al-ḥamdu lillāhi wa subḥānallāhi wa lā ilāha illallāhu wallāhu akbar, wa lā ḥawla wa lā quwwata illā billāh.',
   title: 'There is no god but Allah alone',
   arabic:
       'لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ، '
@@ -122,6 +127,8 @@ const wakingDuringNight = DuaEntry(
 /// honestly in the source string rather than overstating it as Sahih.
 const afterFrighteningDream = DuaEntry(
   id: 'daily_life_after_frightening_dream',
+  idTransliteration:
+      'A\'ūdzu bikalimātillāhit-tāmmati min ghaḍabihi wa \'iqābihi wa syarri \'ibādihi, wa min hamazātisy-syayāṭīni wa an yaḥḍurūn.',
   title: "I seek refuge in Allah's perfect words",
   arabic:
       'أَعُوذُ بِكَلِمَاتِ اللَّهِ التَّامَّاتِ مِنْ غَضَبِهِ وَعِقَابِهِ وَشَرِّ عِبَادِهِ، '
@@ -160,6 +167,7 @@ const afterFrighteningDream = DuaEntry(
 /// covered in this hadith's HadeethEnc translation set).
 const beforeEnteringBathroom = DuaEntry(
   id: 'daily_life_before_entering_bathroom',
+  idTransliteration: 'A\'ūdzu billāhi minal-khubutsi wal-khabā\'its.',
   title: 'I seek refuge with Allah from the male and female devils',
   arabic: 'أَعُوذُ بِاللهِ مِنَ الْخُبُثِ وَالْخَبَائِثِ',
   source: 'Sunan Ibn Majah / Sunan Abi Dawud / Musnad Ahmad '
@@ -244,6 +252,7 @@ const beforeEnteringBathroom = DuaEntry(
 /// Sunan Abi Dawud 30 / Jami' at-Tirmidhi 7).
 const ghufranak = DuaEntry(
   id: 'daily_life_ghufranak',
+  idTransliteration: 'Ghufrānaka.',
   title: 'Your forgiveness',
   arabic: 'غُفْرَانَكَ',
   source: "Sunan Abi Dawud 30 / Jami' at-Tirmidhi 7 / Sunan Ibn Majah "
@@ -326,6 +335,7 @@ const ghufranak = DuaEntry(
 /// directly rather than chased per-hadith.
 const beforeWudu = DuaEntry(
   id: 'daily_life_before_wudu',
+  idTransliteration: 'Bismillāh.',
   title: 'In the name of Allah',
   arabic: 'بِسْمِ اللَّهِ',
   source: 'Sunan Ibn Majah / Sunan Abi Dawud / Musnad Ahmad '
@@ -365,6 +375,8 @@ const beforeWudu = DuaEntry(
 /// covers for this specific hadith.
 const afterWudu = DuaEntry(
   id: 'daily_life_after_wudu',
+  idTransliteration:
+      'Asyhadu an lā ilāha illallāhu wa anna Muḥammadan \'abdullāhi wa rasūluh.',
   title: 'I bear witness that there is no god but Allah',
   arabic: 'أَشْهَدُ أَنْ لَا إِلَهَ إِلَّا اللهُ وَأَنَّ مُحَمَّدًا عَبْدُ اللهِ وَرَسُولُهُ',
   source: "Sahih Muslim 234 (narrated by \u2018Uqbah ibn \u2018Amir) "
@@ -461,6 +473,8 @@ const afterWudu = DuaEntry(
 /// Said when putting on any garment, old or new.
 const gettingDressed = DuaEntry(
   id: 'daily_life_getting_dressed',
+  idTransliteration:
+      'Al-ḥamdu lillāhil-ladzī kasānī hādzats-tsawba wa razaqanīhi min ghayri ḥawlin minnī wa lā quwwah.',
   title: 'Praise be to Allah who clothed me with this',
   arabic: 'الْحَمْدُ لِلَّهِ الَّذِي كَسَانِي هَذَا الثَّوْبَ وَرَزَقَنِيهِ مِنْ غَيْرِ حَوْلٍ مِنِّي وَلَا قُوَّةٍ',
   source: "Sunan Abi Dawud 4023 (narrated by Mu\u2019adh ibn Anas, Hasan "
@@ -489,6 +503,8 @@ const gettingDressed = DuaEntry(
 /// garment, as distinct from [gettingDressed] above.
 const wearingNewClothes = DuaEntry(
   id: 'daily_life_wearing_new_clothes',
+  idTransliteration:
+      'Allāhumma lakal-ḥamd, anta kasawtanīhi, as\'aluka min khayrihi wa khayri mā ṣuni\'a lah, wa a\'ūdzu bika min syarrihi wa syarri mā ṣuni\'a lah.',
   title: 'O Allah, to You be praise, You have clothed me with it',
   arabic:
       'اللَّهُمَّ لَكَ الْحَمْدُ أَنْتَ كَسَوْتَنِيهِ، أَسْأَلُكَ مِنْ خَيْرِهِ وَخَيْرِ مَا صُنِعَ لَهُ، '
@@ -526,6 +542,7 @@ const wearingNewClothes = DuaEntry(
 /// while eating); the recited dua text itself is simply "Bismillah".
 const enteringHome = DuaEntry(
   id: 'daily_life_entering_home',
+  idTransliteration: 'Bismillāh.',
   title: "Mention Allah's name upon entering",
   arabic: 'بِسْمِ اللَّهِ',
   source: "Sahih Muslim (narrated by Jabir ibn \u2018Abdullah) "
@@ -564,6 +581,8 @@ const enteringHome = DuaEntry(
 /// al-Muslim rendering of this widely published travel/leaving-home dua.
 const leavingHome = DuaEntry(
   id: 'daily_life_leaving_home',
+  idTransliteration:
+      'Bismillāhi tawakkaltu \'alallāh, wa lā ḥawla wa lā quwwata illā billāh.',
   title: 'In the name of Allah, I rely on Allah',
   arabic: 'بِسْمِ اللَّهِ تَوَكَّلْتُ عَلَى اللَّهِ، وَلَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ',
   source: "Jami' at-Tirmidhi / Sunan Abi Dawud (narrated by Anas ibn "
@@ -659,6 +678,7 @@ const leavingHome = DuaEntry(
 /// 'Umar ibn Abi Salamah.
 const beforeEating = DuaEntry(
   id: 'daily_life_before_eating',
+  idTransliteration: 'Bismillāh.',
   title: 'Mention Allah\u2019s name before eating',
   arabic: 'بِسْمِ اللَّهِ',
   source: "Agreed upon (narrated by \u2018Umar ibn Abi Salamah) "
@@ -695,6 +715,7 @@ const beforeEating = DuaEntry(
 /// Graded Sahih by al-Albani.
 const forgotBismillah = DuaEntry(
   id: 'daily_life_forgot_bismillah',
+  idTransliteration: 'Bismillāhi awwalahu wa ākhirahu.',
   title: 'In the name of Allah, at its beginning and its end',
   arabic: 'بِسْمِ اللهِ أَوَّلَهُ وَآخِرَهُ',
   source: "Sunan Abi Dawud 3767 / Jami' at-Tirmidhi 1858 (narrated by "
@@ -719,6 +740,8 @@ const forgotBismillah = DuaEntry(
 /// translation set).
 const afterEating = DuaEntry(
   id: 'daily_life_after_eating',
+  idTransliteration:
+      'Al-ḥamdu lillāhil-ladzī aṭ\'amanī hādzā wa razaqanīhi min ghayri ḥawlin minnī wa lā quwwah.',
   title: 'Praise be to Allah who fed me this',
   arabic: 'الحَمْدُ لِلَّهِ الَّذِي أَطْعَمَنِي هَذَا وَرَزَقَنِيهِ مِنْ غَيْرِ حَوْلٍ مِنِّي وَلاَ قُوَّةٍ',
   source: 'Sunan Abi Dawud / Jami\u2019 at-Tirmidhi / Sunan Ibn Majah '
@@ -818,6 +841,8 @@ const afterEating = DuaEntry(
 /// a host after being fed.
 const someoneFeedsYou = DuaEntry(
   id: 'daily_life_someone_feeds_you',
+  idTransliteration:
+      'Allāhumma bārik lahum fīmā razaqtahum, waghfir lahum warḥamhum.',
   title: 'O Allah, bless them in what You have provided them',
   arabic: 'اللَّهُمَّ بَارِكْ لَهُمْ فِيمَا رَزَقْتَهُمْ، وَاغْفِرْ لَهُمْ وَارْحَمْهُمْ',
   source: "Sahih Muslim 2042 (narrated by \u2018Abdullah ibn Busr)",
@@ -842,6 +867,8 @@ const someoneFeedsYou = DuaEntry(
 /// (al-Daraqutni and Ibn Hajar considered its chain Sahih).
 const breakingTheFast = DuaEntry(
   id: 'daily_life_breaking_the_fast',
+  idTransliteration:
+      'Dzahabaẓ-ẓama\'u, wabtallatil-\'urūqu, wa tsabatal-ajru in syā\'allāh.',
   title: 'Thirst has gone, the veins are moistened',
   arabic: 'ذَهَبَ الظَّمَأُ وَابْتَلَّتِ الْعُرُوقُ وَثَبَتَ الْأَجْرُ إِنْ شَاءَ اللَّهُ',
   source: "Sunan Abi Dawud 2357 (narrated by Ibn \u2018Umar, Hasan per "
@@ -877,6 +904,8 @@ const breakingTheFast = DuaEntry(
 /// travel dua (not in this hadith's HadeethEnc translation set).
 const ridingInVehicle = DuaEntry(
   id: 'daily_life_riding_in_vehicle',
+  idTransliteration:
+      'Subḥānal-ladzī sakhkhara lanā hādzā wa mā kunnā lahu muqrinīn, wa innā ilā rabbinā lamunqalibūn.',
   title: 'Glory be to the One who subdued this for us',
   arabic:
       'سُبْحَانَ الَّذِي سَخَّرَ لَنَا هَذَا وَمَا كُنَّا لَهُ مُقْرِنِينَ، وَإِنَّا إِلَى رَبِّنَا '
@@ -987,6 +1016,8 @@ const ridingInVehicle = DuaEntry(
 /// translation set).
 const startingAJourney = DuaEntry(
   id: 'daily_life_starting_a_journey',
+  idTransliteration:
+      'Allāhumma innī a\'ūdzu bika min wa\'tsā\'is-safar, wa ka\'ābatil-munqalab, wal-ḥawri ba\'dal-kawn, wa da\'watil-maẓlūm, wa sū\'il-manẓari fil-ahli wal-māl.',
   title: 'O Allah, I seek refuge in You from the hardships of travel',
   arabic:
       'اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ وَعْثَاءِ السَّفَرِ، وَكَآبَةِ الْمُنْقَلَبِ، وَالْحَوْرِ '
@@ -1110,6 +1141,7 @@ const startingAJourney = DuaEntry(
 /// states that nothing will harm the person until they move on.
 const stoppingSomewhere = DuaEntry(
   id: 'daily_life_stopping_somewhere',
+  idTransliteration: 'A\'ūdzu bikalimātillāhit-tāmmati min syarri mā khalaq.',
   title: "I seek refuge in Allah's perfect words from the evil He has "
       'created',
   arabic: 'أَعُوذُ بِكَلِمَاتِ اللَّهِ التَّامَّاتِ مِنْ شَرِّ مَا خَلَقَ',
@@ -1136,6 +1168,7 @@ const stoppingSomewhere = DuaEntry(
 /// back from a journey. Same language coverage as [ridingInVehicle].
 const returningHomeTravel = DuaEntry(
   id: 'daily_life_returning_home_travel',
+  idTransliteration: 'Āyibūna, tā\'ibūna, \'ābidūn, li rabbinā ḥāmidūn.',
   title: 'We are those who return, repent, worship, and praise',
   arabic: 'آيِبُونَ، تَائِبُونَ، عَابِدُونَ، لِرَبِّنَا حَامِدُونَ',
   source: "Sahih Muslim (narrated by \u2018Abdullah ibn \u2018Umar) "

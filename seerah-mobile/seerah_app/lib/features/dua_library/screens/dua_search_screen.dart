@@ -1,22 +1,23 @@
 import 'package:flutter/material.dart' hide Text;
+import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:seerah_app/core/widgets/localized_text.dart';
 
+import '../../../core/providers/part_provider.dart' show courseLangProvider;
 import '../../../core/theme/app_colors.dart';
+import '../../../l10n/salah_phrases.dart';
 import '../data/dua_entries.dart';
 import '../models/dua_library_models.dart';
 import 'dua_entry_detail_screen.dart';
 
-/// Simple title/source substring search across every seeded [DuaEntry].
-/// Intentionally searches English title + source only for now — searching
-/// translated text too is a follow-up once more languages are verified.
-class DuaSearchScreen extends StatefulWidget {
+/// Title, source, and the verified translation for the selected language.
+class DuaSearchScreen extends ConsumerStatefulWidget {
   const DuaSearchScreen({super.key});
 
   @override
-  State<DuaSearchScreen> createState() => _DuaSearchScreenState();
+  ConsumerState<DuaSearchScreen> createState() => _DuaSearchScreenState();
 }
 
-class _DuaSearchScreenState extends State<DuaSearchScreen> {
+class _DuaSearchScreenState extends ConsumerState<DuaSearchScreen> {
   final _controller = TextEditingController();
   String _query = '';
 
@@ -28,6 +29,7 @@ class _DuaSearchScreenState extends State<DuaSearchScreen> {
 
   @override
   Widget build(BuildContext context) {
+    final lang = ref.watch(courseLangProvider);
     final q = _query.trim().toLowerCase();
     final results = q.isEmpty
         ? const <DuaEntry>[]
@@ -35,7 +37,8 @@ class _DuaSearchScreenState extends State<DuaSearchScreen> {
               .where(
                 (e) =>
                     e.title.toLowerCase().contains(q) ||
-                    e.source.toLowerCase().contains(q),
+                    e.source.toLowerCase().contains(q) ||
+                    e.displayTitle(lang).toLowerCase().contains(q),
               )
               .toList();
 
@@ -45,8 +48,8 @@ class _DuaSearchScreenState extends State<DuaSearchScreen> {
           controller: _controller,
           autofocus: true,
           onChanged: (v) => setState(() => _query = v),
-          decoration: const InputDecoration(
-            hintText: 'Search du\u2019as\u2026',
+          decoration: InputDecoration(
+            hintText: translateSalah(lang, 'Search du\u2019as\u2026'),
             border: InputBorder.none,
           ),
         ),
@@ -79,7 +82,11 @@ class _DuaSearchScreenState extends State<DuaSearchScreen> {
                     side: BorderSide(color: AppColors.border),
                   ),
                   child: ListTile(
-                    title: Text(e.title),
+                    title: Text(
+                      e.displayTitle(lang),
+                      maxLines: 3,
+                      overflow: TextOverflow.ellipsis,
+                    ),
                     subtitle: Text(
                       e.source,
                       style: TextStyle(fontSize: 12.5, color: AppColors.textMuted),

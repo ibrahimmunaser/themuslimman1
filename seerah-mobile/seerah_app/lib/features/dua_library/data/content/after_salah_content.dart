@@ -25,6 +25,8 @@ import '../../models/dua_library_models.dart';
 
 final tasbihTahmidTakbir = DuaEntry(
   id: 'after_salah_tasbih_tahmid_takbir',
+  idTransliteration:
+      'Subḥānallāh (33x). Alḥamdulillāh (33x). Allāhu Akbar (33x). Lā ilāha illallāhu waḥdahu lā syarīka lah, lahul-mulku wa lahul-ḥamdu wa huwa \'alā kulli syay\'in qadīr.',
   title: 'Tasbih, tahmid, and takbir after salah',
   arabic:
       'مَنْ سَبَّحَ اللَّهَ فِي دُبُرِ كُلِّ صَلَاةٍ ثَلَاثًا وَثَلَاثِينَ، '
@@ -243,6 +245,8 @@ final tasbihTahmidTakbir = DuaEntry(
 /// pending the same HadeethEnc pipeline used above.
 final istighfarAfterSalam = DuaEntry(
   id: 'after_salah_istighfar',
+  idTransliteration:
+      'Astaghfirullāh (3x). Allāhumma antas-salāmu, wa minkas-salāmu, tabārakta yā dzal-jalāli wal-ikrām.',
   title: 'Seeking forgiveness right after the salam',
   arabic:
       'أَسْتَغْفِرُ اللَّهَ (ثَلَاثًا) اللَّهُمَّ أَنْتَ السَّلَامُ، وَمِنْكَ '
@@ -268,6 +272,8 @@ final istighfarAfterSalam = DuaEntry(
 
 final tahlilAfterSalah = DuaEntry(
   id: 'after_salah_tahlil',
+  idTransliteration:
+      'Lā ilāha illallāhu waḥdahu lā syarīka lah, lahul-mulku wa lahul-ḥamdu wa huwa \'alā kulli syay\'in qadīr. Allāhumma lā māni\'a limā a\'ṭayta, wa lā mu\'ṭiya limā mana\'ta, wa lā yanfa\'u dzal-jaddi minkal-jadd.',
   title: 'Declaring Allah\u2019s oneness after salah',
   arabic:
       'لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ '
@@ -298,30 +304,65 @@ final tahlilAfterSalah = DuaEntry(
 
 final ayatulKursiAfterSalah = DuaEntry(
   id: 'after_salah_ayatul_kursi',
+  idTransliteration:
+      'Allāhu lā ilāha illā Huwa, al-Ḥayyul-Qayyūm. Lā ta\'khudzuhu sinatun wa lā nawm. Lahu mā fis-samāwāti wa mā fil-arḍ. Man dzal-ladzī yasyfa\'u \'indahu illā bi-idznih. Ya\'lamu mā bayna aydīhim wa mā khalfahum, wa lā yuḥīṭūna bisyay\'in min \'ilmihi illā bimā syā\'. Wasi\'a kursiyyuhus-samāwāti wal-arḍ, wa lā ya\'ūduhu ḥifẓuhumā, wa Huwal-\'Aliyyul-\'Aẓīm.',
   title: 'Ayat al-Kursi after salah',
   arabic:
-      'اللَّهُ لَا إِلَهَ إِلَّا هُوَ الْحَيُّ الْقَيُّومُ... (Qur\u2019an 2:255, '
-      'recited in full)',
+      'اللَّهُ لَا إِلَٰهَ إِلَّا هُوَ الْحَيُّ الْقَيُّومُ ۚ لَا تَأْخُذُهُ '
+      'سِنَةٌ وَلَا نَوْمٌ ۚ لَّهُ مَا فِي السَّمَاوَاتِ وَمَا فِي الْأَرْضِ ۗ '
+      'مَن ذَا الَّذِي يَشْفَعُ عِندَهُ إِلَّا بِإِذْنِهِ ۚ يَعْلَمُ مَا بَيْنَ '
+      'أَيْدِيهِمْ وَمَا خَلْفَهُمْ ۖ وَلَا يُحِيطُونَ بِشَيْءٍ مِّنْ عِلْمِهِ '
+      'إِلَّا بِمَا شَاءَ ۚ وَسِعَ كُرْسِيُّهُ السَّمَاوَاتِ وَالْأَرْضَ ۖ '
+      'وَلَا يَئُودُهُ حِفْظُهُمَا ۚ وَهُوَ الْعَلِيُّ الْعَظِيمُ',
   source: 'Qur\u2019an 2:255; recitation after salah per Sunan an-Nasa\u2019i / '
       'Hisn al-Muslim',
   sourceType: DuaSourceType.quran,
   subcategoryIds: ['other_adhkar_after_salah'],
   verifiedLanguages: {'ar', 'en'},
   texts: {
-    'ar': const DuaLanguageText(translation: 'اللَّهُ لَا إِلَهَ إِلَّا هُوَ...'),
+    'ar': const DuaLanguageText(
+      translation:
+          'اللَّهُ لَا إِلَٰهَ إِلَّا هُوَ الْحَيُّ الْقَيُّومُ ۚ لَا تَأْخُذُهُ '
+          'سِنَةٌ وَلَا نَوْمٌ ۚ لَّهُ مَا فِي السَّمَاوَاتِ وَمَا فِي الْأَرْضِ',
+    ),
     'en': const DuaLanguageText(
       translation:
-          'Allah \u2014 there is no deity except Him, the Ever-Living, the '
-          'Sustainer of existence... (recited in full after each '
-          'obligatory prayer).',
+          'Allah — there is no deity except Him, the Ever-Living, the '
+          'Sustainer of existence. Neither drowsiness overtakes Him nor '
+          'sleep. To Him belongs whatever is in the heavens and whatever '
+          'is on the earth. Who is it that can intercede with Him except '
+          'by His permission? He knows what is before them and what will '
+          'be after them, and they encompass not a thing of His knowledge '
+          'except for what He wills. His Kursi extends over the heavens '
+          'and the earth, and their preservation tires Him not. And He is '
+          'the Most High, the Most Great. Recited in full after each '
+          'obligatory prayer.',
+      transliteration:
+          'Allahu la ilaha illa Huwa, al-Hayyu-l-Qayyum. La ta\u2019khudhuhu '
+          'sinatun wa la nawm. Lahu ma fi-s-samawati wa ma fi-l-ard. Man '
+          'dha-lladhi yashfa\u2019u \u2019indahu illa bi-idhnih. Ya\u2019lamu ma '
+          'bayna aydihim wa ma khalfahum, wa la yuhituna bi-shay\u2019in min '
+          '\u2019ilmihi illa bima sha\u2019. Wasi\u2019a kursiyyuhu-s-samawati '
+          'wa-l-ard, wa la ya\u2019uduhu hifdhuhuma, wa Huwa-l-\u2019Aliyyu-l-'
+          '\u2019Adhim.',
     ),
   },
 );
 
 final threeQulsAfterSalah = DuaEntry(
   id: 'after_salah_three_quls',
+  idTransliteration:
+      'Qul Huwallāhu Aḥad. Allāhuṣ-Ṣamad. Lam yalid wa lam yūlad. Wa lam yakun lahu kufuwan aḥad.\n\nQul a\'ūdzu bi-Rabbil-falaq. Min syarri mā khalaq. Wa min syarri ghāsiqin idzā waqab. Wa min syarrin-naffātsāti fil-\'uqad. Wa min syarri ḥāsidin idzā ḥasad.\n\nQul a\'ūdzu bi-Rabbin-nās. Malikin-nās. Ilāhin-nās. Min syarril-waswāsil-khannās. Alladzī yuwaswisu fī ṣudūrin-nās. Minal-jinnati wan-nās.',
   title: 'Al-Ikhlas, al-Falaq, and an-Nas after salah',
-  arabic: 'سورة الإخلاص، سورة الفلق، سورة الناس',
+  arabic:
+      'قُلْ هُوَ اللَّهُ أَحَدٌ ۝ اللَّهُ الصَّمَدُ ۝ لَمْ يَلِدْ وَلَمْ '
+      'يُولَدْ ۝ وَلَمْ يَكُن لَّهُ كُفُوًا أَحَدٌ\n\n'
+      'قُلْ أَعُوذُ بِرَبِّ الْفَلَقِ ۝ مِن شَرِّ مَا خَلَقَ ۝ وَمِن شَرِّ '
+      'غَاسِقٍ إِذَا وَقَبَ ۝ وَمِن شَرِّ النَّفَّاثَاتِ فِي الْعُقَدِ ۝ '
+      'وَمِن شَرِّ حَاسِدٍ إِذَا حَسَدَ\n\n'
+      'قُلْ أَعُوذُ بِرَبِّ النَّاسِ ۝ مَلِكِ النَّاسِ ۝ إِلَٰهِ النَّاسِ ۝ '
+      'مِن شَرِّ الْوَسْوَاسِ الْخَنَّاسِ ۝ الَّذِي يُوَسْوِسُ فِي صُدُورِ '
+      'النَّاسِ ۝ مِنَ الْجِنَّةِ وَالنَّاسِ',
   source: 'Sunan Abi Dawud 1523 / Hisn al-Muslim',
   sourceType: DuaSourceType.quran,
   repetitions: 1,
@@ -334,12 +375,22 @@ final threeQulsAfterSalah = DuaEntry(
           'Recite Surat al-Ikhlas, al-Falaq, and an-Nas once each after '
           'every obligatory prayer (three times each after Fajr and '
           'Maghrib, per some narrations).',
+      transliteration:
+          'Qul Huwa Allahu Ahad. Allahu-s-Samad. Lam yalid wa lam yulad. '
+          'Wa lam yakun lahu kufuwan ahad.\n\n'
+          'Qul a\u2019udhu bi-Rabbi-l-falaq. Min sharri ma khalaq. Wa min '
+          'sharri ghasiqin idha waqab. Wa min sharri-n-naffathati '
+          'fi-l-\u2019uqad. Wa min sharri hasidin idha hasad.\n\n'
+          'Qul a\u2019udhu bi-Rabbi-n-nas. Maliki-n-nas. Ilahi-n-nas. Min '
+          'sharri-l-waswasi-l-khannas. Alladhi yuwaswisu fi suduri-n-nas. '
+          'Mina-l-jinnati wa-n-nas.',
     ),
   },
 );
 
 final subhanallahBeforeSleepingNote = DuaEntry(
   id: 'after_salah_other_forms_note',
+  idTransliteration: 'Subḥānallāh. Alḥamdulillāh. Allāhu Akbar.',
   title: 'Other authentic counts (33/33/34 and 25/25/25/25)',
   arabic:
       'مُعَقِّبَاتٌ لَا يَخِيبُ قَائِلُهُنَّ... ثَلَاثٌ وَثَلَاثُونَ تَسْبِيحَةً '
@@ -358,6 +409,7 @@ final subhanallahBeforeSleepingNote = DuaEntry(
           'thirty-three times, and takbir (Allahu Akbar) thirty-four '
           'times \u2014 an authentic alternative count to the 33/33/33+tahlil '
           'form above; either is correct Sunnah.',
+      transliteration: 'Subhanallah. Alhamdulillah. Allahu Akbar.',
     ),
   },
 );

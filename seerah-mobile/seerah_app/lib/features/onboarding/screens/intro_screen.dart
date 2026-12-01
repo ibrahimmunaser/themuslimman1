@@ -1,10 +1,12 @@
 import 'package:flutter/material.dart' hide Text;
+import 'package:shared_preferences/shared_preferences.dart';
 import 'package:seerah_app/core/widgets/localized_text.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_animate/flutter_animate.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 
+import '../../../core/constants/app_constants.dart';
 import '../../../core/providers/dua_feature_intro_provider.dart';
 import '../../../core/providers/onboarding_provider.dart';
 import '../../../core/providers/part_provider.dart';
@@ -49,7 +51,7 @@ class _IntroScreenState extends ConsumerState<IntroScreen> {
   final _controller = PageController();
   int _page = 0;
 
-  static const _pageCount = 7; // 1 language + 5 feature pages + 1 theme page
+  static const _pageCount = 2;
 
   @override
   void dispose() {
@@ -59,47 +61,28 @@ class _IntroScreenState extends ConsumerState<IntroScreen> {
 
   void _next() {
     HapticFeedback.selectionClick();
-    if (_page == _pageCount - 1) {
-      _finish();
-      return;
-    }
+    if (_page >= _pageCount - 1) return;
     _controller.nextPage(
       duration: const Duration(milliseconds: 320),
       curve: Curves.easeOutCubic,
     );
   }
 
-  void _back() {
-    if (_page == 0) return;
-    HapticFeedback.selectionClick();
-    _controller.previousPage(
-      duration: const Duration(milliseconds: 320),
-      curve: Curves.easeOutCubic,
-    );
-  }
-
-  Future<void> _finish() async {
+  Future<void> _leave({required bool watchTour}) async {
     await markOnboardingIntroSeen(ref);
-    // This funnel's own Du'a-reminders page (above) already covers the
-    // standalone /whats-new/dua spotlight's content, so clear that flag
-    // here too — otherwise a brand-new install would land on this screen's
-    // '/salah' target just to immediately get redirected right back out to
-    // /whats-new/dua for a feature it was just shown.
     await markDuaFeatureIntroSeen(ref);
+    if (!watchTour) {
+      final prefs = await SharedPreferences.getInstance();
+      await prefs.setBool(AppConstants.keyAppTourSeen, true);
+    }
     if (!mounted) return;
     context.go('/salah');
   }
 
   @override
   Widget build(BuildContext context) {
-    final isNewInstall = ref.watch(onboardingIsNewInstallProvider);
     final lang = ref.watch(courseLangProvider);
-    final isLast = _page == _pageCount - 1;
-
     return PopScope(
-      // Can't back out of the funnel to nowhere (there's nothing behind it
-      // on the nav stack — it's the very first route) — the in-page Back
-      // button is the only way to move backward, and only between pages.
       canPop: false,
       child: Scaffold(
         backgroundColor: AppColors.background,
@@ -107,24 +90,6 @@ class _IntroScreenState extends ConsumerState<IntroScreen> {
           child: Column(
             children: [
               const SizedBox(height: 12),
-              SizedBox(
-                height: 20,
-                child: _page == 0
-                    ? null
-                    : Text(
-                        isNewInstall
-                            ? 'Welcome to The Muslim Man'
-                            : "What's New in This Update",
-                        textAlign: TextAlign.center,
-                        style: TextStyle(
-                          color: AppColors.textPrimary,
-                          fontSize: 15,
-                          fontWeight: FontWeight.w700,
-                          letterSpacing: 0.1,
-                        ),
-                      ).animate().fadeIn(duration: 300.ms),
-              ),
-              const SizedBox(height: 14),
               _Dots(count: _pageCount, index: _page),
               Expanded(
                 child: PageView(
@@ -133,104 +98,50 @@ class _IntroScreenState extends ConsumerState<IntroScreen> {
                   onPageChanged: (i) => setState(() => _page = i),
                   children: [
                     const _LanguagePage(),
-                    _FeaturePage(
-                      icon: Icons.access_time_filled_rounded,
-                      iconColor: const Color(0xFF5AAE8A),
-                      isNew: !isNewInstall,
-                      title: 'Prayer Times & Adhan',
-                      description:
-                          'Accurate prayer times for your location, the '
-                          'call to prayer when it\'s time, reminders, and '
-                          'Qibla direction — all built in.',
-                    ),
-                    _FeaturePage(
-                      icon: Icons.menu_book_rounded,
-                      iconColor: const Color(0xFFD4A017),
-                      isNew: !isNewInstall,
-                      title: 'The Full Quran',
-                      description:
-                          'Read the Quran in Arabic with translation and '
-                          'audio recitation, right inside the app.',
-                    ),
-                    _FeaturePage(
-                      icon: Icons.favorite_rounded,
-                      iconColor: const Color(0xFFD97A8B),
-                      isNew: !isNewInstall,
-                      title: "Du'a for Your Loved Ones",
-                      description:
-                          'Add the people you love — parents, siblings, '
-                          'children, and more — and get a gentle reminder '
-                          "to make du'a for them. When it's time, "
-                          "suggested du'as appear in your language, or "
-                          "you can make du'a in your own words instead.",
-                    ),
-                    _FeaturePage(
-                      icon: Icons.auto_stories_outlined,
-                      iconColor: const Color(0xFF5A90B0),
-                      isNew: !isNewInstall,
-                      title: 'The Seerah, Part by Part',
-                      description:
-                          'Walk through the life of the Prophet Muhammad ﷺ '
-                          '— video, audio, text, quizzes, and more.',
-                    ),
-                    _FeaturePage(
-                      icon: Icons.language_rounded,
-                      iconColor: const Color(0xFFC5A3E8),
-                      isNew: !isNewInstall,
-                      title: '15 Languages',
-                      description:
-                          'Salah, Quran, and the Seerah are all available '
-                          'in 15 languages, including Arabic, Urdu, French, '
-                          'and more.',
-                    ),
-                    const _ThemePage(),
-                  ],
-                ),
-              ),
-              Padding(
-                padding: EdgeInsets.fromLTRB(
-                  24,
-                  8,
-                  24,
-                  16 + bottomSystemInset(context),
-                ),
-                child: Row(
-                  children: [
-                    if (_page > 0)
-                      TextButton(
-                        onPressed: _back,
-                        style: TextButton.styleFrom(
-                          foregroundColor: AppColors.textMuted,
-                        ),
-                        child: Text(t(lang, 'back')),
-                      ),
-                    const Spacer(),
-                    SizedBox(
-                      width: 150,
-                      child: ElevatedButton(
-                        onPressed: _next,
-                        style: ElevatedButton.styleFrom(
-                          backgroundColor: AppColors.gold,
-                          foregroundColor: Colors.black,
-                          padding: const EdgeInsets.symmetric(vertical: 15),
-                          shape: RoundedRectangleBorder(
-                            borderRadius: BorderRadius.circular(14),
-                          ),
-                          elevation: 0,
-                          shadowColor: Colors.transparent,
-                        ),
-                        child: Text(
-                          isLast ? 'Get Started' : t(lang, 'next'),
-                          style: const TextStyle(
-                            fontSize: 15,
-                            fontWeight: FontWeight.w700,
-                          ),
-                        ),
-                      ),
+                    _TourAsk(
+                      onWatch: () => _leave(watchTour: true),
+                      onSkip: () => _leave(watchTour: false),
                     ),
                   ],
                 ),
               ),
+              if (_page == 0)
+                Padding(
+                  padding: EdgeInsets.fromLTRB(
+                    24,
+                    8,
+                    24,
+                    16 + bottomSystemInset(context),
+                  ),
+                  child: Row(
+                    children: [
+                      const Spacer(),
+                      SizedBox(
+                        width: 150,
+                        child: ElevatedButton(
+                          onPressed: _next,
+                          style: ElevatedButton.styleFrom(
+                            backgroundColor: AppColors.gold,
+                            foregroundColor: Colors.black,
+                            padding: const EdgeInsets.symmetric(vertical: 15),
+                            shape: RoundedRectangleBorder(
+                              borderRadius: BorderRadius.circular(14),
+                            ),
+                            elevation: 0,
+                            shadowColor: Colors.transparent,
+                          ),
+                          child: Text(
+                            t(lang, 'next'),
+                            style: const TextStyle(
+                              fontSize: 15,
+                              fontWeight: FontWeight.w700,
+                            ),
+                          ),
+                        ),
+                      ),
+                    ],
+                  ),
+                ),
             ],
           ),
         ),
@@ -240,6 +151,77 @@ class _IntroScreenState extends ConsumerState<IntroScreen> {
 }
 
 // ── Page indicator dots ──────────────────────────────────────────────────
+class _TourAsk extends StatelessWidget {
+  const _TourAsk({required this.onWatch, required this.onSkip});
+
+  final VoidCallback onWatch;
+  final VoidCallback onSkip;
+
+  @override
+  Widget build(BuildContext context) {
+    return Padding(
+      padding: const EdgeInsets.fromLTRB(28, 24, 28, 16),
+      child: Column(
+        children: [
+          const Spacer(),
+          Icon(Icons.tips_and_updates_outlined, color: AppColors.gold, size: 56),
+          const SizedBox(height: 20),
+          Text(
+            'Watch the tour?',
+            textAlign: TextAlign.center,
+            style: TextStyle(
+              color: AppColors.textPrimary,
+              fontSize: 26,
+              fontWeight: FontWeight.w800,
+            ),
+          ),
+          const SizedBox(height: 12),
+          Text(
+            'A short look at Salah, Quran, Du\'a, and Seerah. It plays by itself.',
+            textAlign: TextAlign.center,
+            style: TextStyle(
+              color: AppColors.textSecondary,
+              fontSize: 16,
+              height: 1.4,
+            ),
+          ),
+          const Spacer(),
+          SizedBox(
+            width: double.infinity,
+            child: FilledButton(
+              style: FilledButton.styleFrom(
+                backgroundColor: AppColors.gold,
+                foregroundColor: AppColors.onGold,
+                minimumSize: const Size.fromHeight(52),
+              ),
+              onPressed: onWatch,
+              child: const Text(
+                'Watch',
+                style: TextStyle(fontWeight: FontWeight.w700, fontSize: 16),
+              ),
+            ),
+          ),
+          const SizedBox(height: 10),
+          SizedBox(
+            width: double.infinity,
+            child: TextButton(
+              onPressed: onSkip,
+              child: Text(
+                'Skip',
+                style: TextStyle(
+                  color: AppColors.textMuted,
+                  fontWeight: FontWeight.w600,
+                  fontSize: 16,
+                ),
+              ),
+            ),
+          ),
+        ],
+      ),
+    );
+  }
+}
+
 
 class _Dots extends StatelessWidget {
   final int count;

@@ -4,6 +4,7 @@ import 'package:audioplayers/audioplayers.dart';
 import 'package:confetti/confetti.dart';
 import 'package:flutter/material.dart' hide Text;
 import 'package:seerah_app/core/widgets/localized_text.dart';
+import 'package:shared_preferences/shared_preferences.dart';
 
 import '../models/prayer_settings.dart';
 import '../models/quran_models.dart';
@@ -26,10 +27,15 @@ class SurahReaderScreen extends StatefulWidget {
   final int surahNumber;
   final int initialVerse;
 
+  /// Tour playback: shows the stacked layout, then side by side, then the
+  /// celebration, and closes itself. Nothing is saved or counted.
+  final bool glance;
+
   const SurahReaderScreen({
     super.key,
     required this.surahNumber,
     this.initialVerse = 1,
+    this.glance = false,
   });
 
   @override
@@ -59,6 +65,11 @@ class _SurahReaderScreenState extends State<SurahReaderScreen> {
   /// listener (which runs outside of build) can look up "the next verse"
   /// without re-awaiting the future itself.
   SurahContent? _loadedContent;
+
+  /// Meaning beside the Arabic, instead of stacked under it.
+  bool _sideBySide = false;
+
+  static const _layoutKey = 'quran_verse_layout_side_by_side';
 
   /// True while verses are being played back-to-back (either "Play Surah"
   /// or a chain started from a single verse tap continuing automatically).
@@ -100,11 +111,16 @@ class _SurahReaderScreenState extends State<SurahReaderScreen> {
   void initState() {
     super.initState();
     _surahNumber = widget.surahNumber;
-    _swipeMode = widget.initialVerse > 1;
+    _swipeMode = !widget.glance && widget.initialVerse > 1;
     _currentPage = (widget.initialVerse - 1).clamp(0, 9999);
     _setFuture(QuranApiService.instance.fetchSurah(_surahNumber, lang: quranLang(context)));
-    _loadState();
     _loadBismillah();
+    if (widget.glance) {
+      WidgetsBinding.instance.addPostFrameCallback((_) => _runGlance());
+    } else {
+      _loadState();
+      _loadLayout();
+    }
     _player.onPlayerComplete.listen((_) {
       if (!mounted) return;
       final finished = _playingVerse;
@@ -215,9 +231,39 @@ class _SurahReaderScreenState extends State<SurahReaderScreen> {
     _pageController?.dispose();
     _confetti.dispose();
     _sessionWatch.stop();
-    // Fire-and-forget: persist the reading session time.
-    _progress.addReadingSession(_sessionWatch.elapsed);
+    // A tour glance must not add reading time.
+    if (!widget.glance) {
+      _progress.addReadingSession(_sessionWatch.elapsed);
+    }
     super.dispose();
+  }
+
+  Future<void> _loadLayout() async {
+    final prefs = await SharedPreferences.getInstance();
+    final side = prefs.getBool(_layoutKey) ?? false;
+    if (!mounted || widget.glance) return;
+    setState(() => _sideBySide = side);
+  }
+
+  Future<void> _toggleLayout() async {
+    final next = !_sideBySide;
+    setState(() => _sideBySide = next);
+    final prefs = await SharedPreferences.getInstance();
+    await prefs.setBool(_layoutKey, next);
+  }
+
+  /// Up and down, then the meaning beside the Arabic, then the celebration.
+  Future<void> _runGlance() async {
+    await Future<void>.delayed(const Duration(milliseconds: 3400));
+    if (!mounted) return;
+    setState(() => _sideBySide = true);
+    await Future<void>.delayed(const Duration(milliseconds: 4200));
+    if (!mounted) return;
+    _confetti.play();
+    await Future<void>.delayed(const Duration(milliseconds: 2000));
+    if (!mounted) return;
+    final route = ModalRoute.of(context);
+    if (route?.isCurrent ?? false) Navigator.of(context).pop();
   }
 
   /// Quietly warms the tafsir cache for the verse just shown plus the next
@@ -260,7 +306,7 @@ class _SurahReaderScreenState extends State<SurahReaderScreen> {
     // Called un-awaited from audio-sequence callbacks that can resolve after
     // the reader was closed; setState on an unmounted State throws
     // "Null check operator used on a null value" (Sentry SEERAH-MOBILE-4).
-    if (!mounted) return;
+    if (!mounted || widget.glance) return;
     if (rememberScrollMark &&
         !_readThisSession.contains(verse.numberInSurah)) {
       setState(() => _readThisSession.add(verse.numberInSurah));
@@ -432,7 +478,9 @@ class _SurahReaderScreenState extends State<SurahReaderScreen> {
     // context.select from inside them directly trips Provider's "outside
     // of build" assertion.
     final quranFont = watchQuranFont(context);
-    return FutureBuilder<SurahContent>(
+    return PopScope(
+      canPop: !widget.glance,
+      child: FutureBuilder<SurahContent>(
       future: _future,
       builder: (context, snapshot) {
         final content = snapshot.data;
@@ -453,7 +501,18 @@ class _SurahReaderScreenState extends State<SurahReaderScreen> {
               IconButton(
                 icon: const Icon(Icons.text_fields),
                 tooltip: 'Quran Font',
-                onPressed: () => showQuranFontPicker(context),
+                onPressed: widget.glance ? null : () => showQuranFontPicker(context),
+              ),
+              IconButton(
+                icon: Icon(
+                  _sideBySide
+                      ? Icons.view_agenda_outlined
+                      : Icons.view_column_outlined,
+                ),
+                tooltip: _sideBySide
+                    ? qc(context, 'stackedLayout')
+                    : qc(context, 'sideBySideLayout'),
+                onPressed: widget.glance ? null : _toggleLayout,
               ),
               if (!_swipeMode && _readThisSession.isNotEmpty)
                 IconButton(
@@ -510,6 +569,7 @@ class _SurahReaderScreenState extends State<SurahReaderScreen> {
           ),
         );
       },
+    ),
     );
   }
 
@@ -754,6 +814,77 @@ class _SurahReaderScreenState extends State<SurahReaderScreen> {
     });
   }
 
+  /// Stacked verse, or the meaning on the left and the Arabic on the right.
+  Widget _verseBody(QuranVerse verse, QuranFontOption quranFont) {
+    final arabicSize = _sideBySide ? 18.0 : 24.0;
+    final arabic = Text(
+      _displayArabic(verse),
+      textAlign: TextAlign.right,
+      textDirection: TextDirection.rtl,
+      style: quranTextStyle(
+        quranFont,
+        TextStyle(
+          fontSize: arabicSize,
+          height: 1.8,
+          color: AppColors.textPrimary,
+          fontWeight: FontWeight.w500,
+        ),
+      ),
+    );
+    final transliteration = verse.transliteration.isEmpty
+        ? null
+        : Text(
+            verse.transliteration,
+            style: TextStyle(
+              fontSize: _sideBySide ? 12 : 13,
+              fontStyle: FontStyle.italic,
+              height: 1.45,
+              color: AppColors.textPrimary.withValues(alpha: 0.6),
+            ),
+          );
+    final meaning = Text(
+      verse.translation,
+      style: TextStyle(fontSize: _sideBySide ? 13 : 15, height: 1.5),
+    );
+    final arabicColumn = Column(
+      crossAxisAlignment: CrossAxisAlignment.stretch,
+      children: [
+        arabic,
+        if (transliteration != null) ...[
+          const SizedBox(height: 8),
+          transliteration,
+        ],
+      ],
+    );
+    if (!_sideBySide) {
+      return Column(
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        children: [
+          arabicColumn,
+          const SizedBox(height: 10),
+          meaning,
+        ],
+      );
+    }
+    final readingDirection = Directionality.of(context);
+    return Directionality(
+      textDirection: TextDirection.ltr,
+      child: Row(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          Expanded(
+            child: Directionality(
+              textDirection: readingDirection,
+              child: meaning,
+            ),
+          ),
+          const SizedBox(width: 14),
+          Expanded(child: arabicColumn),
+        ],
+      ),
+    );
+  }
+
   Widget _buildVerseCard(
     SurahContent content,
     QuranVerse verse,
@@ -844,37 +975,7 @@ class _SurahReaderScreenState extends State<SurahReaderScreen> {
               ],
             ),
             const SizedBox(height: 12),
-            Text(
-              _displayArabic(verse),
-              textAlign: TextAlign.right,
-              textDirection: TextDirection.rtl,
-              style: quranTextStyle(
-                quranFont,
-                TextStyle(
-                  fontSize: 24,
-                  height: 1.9,
-                  color: AppColors.textPrimary,
-                  fontWeight: FontWeight.w500,
-                ),
-              ),
-            ),
-            if (verse.transliteration.isNotEmpty) ...[
-              const SizedBox(height: 10),
-              Text(
-                verse.transliteration,
-                style: TextStyle(
-                  fontSize: 13,
-                  fontStyle: FontStyle.italic,
-                  height: 1.5,
-                  color: AppColors.textPrimary.withValues(alpha: 0.6),
-                ),
-              ),
-            ],
-            const SizedBox(height: 10),
-            Text(
-              verse.translation,
-              style: const TextStyle(fontSize: 15, height: 1.5),
-            ),
+            _verseBody(verse, quranFont),
             const SizedBox(height: 4),
             Row(
               children: [

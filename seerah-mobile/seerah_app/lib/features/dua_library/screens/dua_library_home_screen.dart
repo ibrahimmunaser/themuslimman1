@@ -10,6 +10,7 @@ import '../models/dua_library_models.dart';
 import '../providers/dua_favorites_provider.dart';
 import 'dua_entry_detail_screen.dart';
 import 'dua_search_screen.dart';
+import '../../tour/app_tour.dart';
 import 'dua_sections_screen.dart';
 
 /// Entry point for the whole Dua feature: Favorites + Search pinned at
@@ -33,7 +34,9 @@ class DuaLibraryHomeScreen extends ConsumerWidget {
       body: ListView(
         padding: const EdgeInsets.all(16),
         children: [
-          Card(
+          KeyedSubtree(
+            key: AppTourTargets.duaSearch,
+            child: Card(
             shape: RoundedRectangleBorder(
               borderRadius: BorderRadius.circular(12),
               side: BorderSide(color: AppColors.border),
@@ -45,6 +48,7 @@ class DuaLibraryHomeScreen extends ConsumerWidget {
                 MaterialPageRoute(builder: (_) => const DuaSearchScreen()),
               ),
             ),
+          ),
           ),
           const SizedBox(height: 10),
           if (favoriteEntries.isNotEmpty) ...[
@@ -69,7 +73,11 @@ class DuaLibraryHomeScreen extends ConsumerWidget {
                   ),
                   child: ListTile(
                     leading: Icon(Icons.star_rounded, color: AppColors.gold),
-                    title: Text(e.title),
+                    title: Text(
+                      e.displayTitle(lang),
+                      maxLines: 3,
+                      overflow: TextOverflow.ellipsis,
+                    ),
                     onTap: () => Navigator.of(context).push(
                       MaterialPageRoute(
                         builder: (_) => DuaEntryDetailScreen(
@@ -85,6 +93,7 @@ class DuaLibraryHomeScreen extends ConsumerWidget {
             const SizedBox(height: 10),
           ],
           _LibraryCard(
+            tourKey: AppTourTargets.duaLoved,
             icon: Icons.favorite_rounded,
             title: t(lang, 'forLovedOnes'),
             subtitle: t(lang, 'forLovedOnesSubtitle'),
@@ -94,6 +103,7 @@ class DuaLibraryHomeScreen extends ConsumerWidget {
           ),
           const SizedBox(height: 10),
           _LibraryCard(
+            tourKey: AppTourTargets.duaLibrary,
             icon: Icons.menu_book_rounded,
             title: t(lang, 'duasAndDhikr'),
             subtitle: t(lang, 'duasAndDhikrSubtitle'),
@@ -108,12 +118,14 @@ class DuaLibraryHomeScreen extends ConsumerWidget {
 }
 
 class _LibraryCard extends StatelessWidget {
+  final Key? tourKey;
   final IconData icon;
   final String title;
   final String subtitle;
   final VoidCallback onTap;
 
   const _LibraryCard({
+    this.tourKey,
     required this.icon,
     required this.title,
     required this.subtitle,
@@ -122,7 +134,9 @@ class _LibraryCard extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return Card(
+    return KeyedSubtree(
+      key: tourKey,
+      child: Card(
       shape: RoundedRectangleBorder(
         borderRadius: BorderRadius.circular(14),
         side: BorderSide(color: AppColors.gold.withValues(alpha: 0.5)),
@@ -163,6 +177,7 @@ class _LibraryCard extends StatelessWidget {
             ],
           ),
         ),
+      ),
       ),
     );
   }

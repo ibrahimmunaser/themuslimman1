@@ -29,6 +29,8 @@ import '../../models/dua_library_models.dart';
 /// al-Kubra, Ibn Majah (narrated by Abu Hurayrah) — graded Hasan.
 final allahummaBikaAsbahna = DuaEntry(
   id: 'morning_evening_allahumma_bika_asbahna',
+  idTransliteration:
+      'Allāhumma bika aṣbaḥnā, wa bika amsainā, wa bika naḥyā, wa bika namūtu, wa ilaikan-nusyūr.',
   title: 'O Allah, by You we reach the morning',
   arabic:
       'اللَّهُمَّ بِكَ أَصْبَحْنَا، وَبِكَ أَمْسَيْنَا، وَبِكَ نَحْيَا، وَبِكَ '
@@ -196,6 +198,8 @@ final allahummaBikaAsbahna = DuaEntry(
 /// Evening wording of the same hadith (HadeethEnc 5490).
 final allahummaBikaAmsayna = DuaEntry(
   id: 'morning_evening_allahumma_bika_amsayna',
+  idTransliteration:
+      'Bika amsaynā, wa bika aṣbaḥnā, wa bika naḥyā, wa bika namūtu, wa ilaykal-maṣīr.',
   title: 'By You we reach the evening',
   arabic:
       'بِكَ أَمْسَيْنَا، وَبِكَ أَصْبَحْنَا، وَبِكَ نَحْيَا، وَبِكَ نَمُوتُ، '
@@ -228,6 +232,8 @@ final allahummaBikaAmsayna = DuaEntry(
 /// Abdullah ibn Mas'ud.
 final asbahnaWaAsbahaMulkuLillah = DuaEntry(
   id: 'morning_evening_asbahna_mulku_lillah',
+  idTransliteration:
+      'Aṣbaḥnā wa aṣbaḥal-mulku lillāh, wal-ḥamdu lillāh, lā ilāha illallāhu waḥdahu lā syarīka lah, lahul-mulku wa lahul-ḥamdu wa huwa \'alā kulli syay\'in qadīr. Rabbi as\'aluka khayra hādzal-yawmi wa khayra mā ba\'dahu, wa a\'ūdzu bika min syarri hādzal-yawmi wa syarri mā ba\'dahu. Rabbi a\'ūdzu bika minal-kasali wa sū\'il-kibar. Rabbi a\'ūdzu bika min \'adzābin fin-nāri wa \'adzābin fil-qabr.',
   title: 'We have reached the morning, and dominion belongs to Allah',
   arabic:
       'أَصْبَحْنَا وَأَصْبَحَ الْمُلْكُ لِلَّهِ، وَالْحَمْدُ لِلَّهِ، لَا '
@@ -273,6 +279,8 @@ final asbahnaWaAsbahaMulkuLillah = DuaEntry(
 /// Evening wording of the same hadith.
 final amsaynaWaAmsaMulkuLillah = DuaEntry(
   id: 'morning_evening_amsayna_mulku_lillah',
+  idTransliteration:
+      'Amsaynā wa amsal-mulku lillāh, wal-ḥamdu lillāh, lā ilāha illallāhu waḥdahu lā syarīka lah, lahul-mulku wa lahul-ḥamdu wa huwa \'alā kulli syay\'in qadīr. Rabbi as\'aluka khayra hādzihil-laylati wa khayra mā ba\'dahā, wa a\'ūdzu bika min syarri hādzihil-laylati wa syarri mā ba\'dahā. Rabbi a\'ūdzu bika minal-kasali wa sū\'il-kibar. Rabbi a\'ūdzu bika min \'adzābin fin-nāri wa \'adzābin fil-qabr.',
   title: 'We have reached the evening, and dominion belongs to Allah',
   arabic:
       'أَمْسَيْنَا وَأَمْسَى الْمُلْكُ لِلَّهِ، وَالْحَمْدُ لِلَّهِ، لَا '
@@ -318,6 +326,8 @@ final amsaynaWaAmsaMulkuLillah = DuaEntry(
 /// Sayyid al-Istighfar — recited once by day and once by night.
 final sayyidAlIstighfarMorningEvening = DuaEntry(
   id: 'morning_evening_sayyid_al_istighfar',
+  idTransliteration:
+      'Allāhumma anta Rabbī lā ilāha illā ant, khalaqtanī wa ana \'abduk, wa ana \'alā \'ahdika wa wa\'dika māstaṭa\'t, a\'ūdzu bika min syarri mā ṣana\'t, abū\'u laka bini\'matika \'alayya, wa abū\'u laka bidzanbī faghfir lī, fa innahu lā yaghfirudz-dzunūba illā ant.',
   title: 'The master supplication for seeking forgiveness',
   arabic:
       'اللَّهُمَّ أَنْتَ رَبِّي لاَ إِلَهَ إِلَّا أَنْتَ، خَلَقْتَنِي وَأَنَا '
@@ -356,8 +366,18 @@ final sayyidAlIstighfarMorningEvening = DuaEntry(
 /// evening.
 final threeQulsMorningEvening = DuaEntry(
   id: 'morning_evening_three_quls',
+  idTransliteration:
+      'Qul Huwallāhu Aḥad. Allāhuṣ-Ṣamad. Lam yalid wa lam yūlad. Wa lam yakun lahu kufuwan aḥad.\n\nQul a\'ūdzu bi-Rabbil-falaq. Min syarri mā khalaq. Wa min syarri ghāsiqin idzā waqab. Wa min syarrin-naffātsāti fil-\'uqad. Wa min syarri ḥāsidin idzā ḥasad.\n\nQul a\'ūdzu bi-Rabbin-nās. Malikin-nās. Ilāhin-nās. Min syarril-waswāsil-khannās. Alladzī yuwaswisu fī ṣudūrin-nās. Minal-jinnati wan-nās.',
   title: 'Al-Ikhlas, al-Falaq, and an-Nas, three times',
-  arabic: 'سورة الإخلاص، سورة الفلق، سورة الناس — ثَلَاثَ مَرَّاتٍ',
+  arabic:
+      'قُلْ هُوَ اللَّهُ أَحَدٌ ۝ اللَّهُ الصَّمَدُ ۝ لَمْ يَلِدْ وَلَمْ '
+      'يُولَدْ ۝ وَلَمْ يَكُن لَّهُ كُفُوًا أَحَدٌ\n\n'
+      'قُلْ أَعُوذُ بِرَبِّ الْفَلَقِ ۝ مِن شَرِّ مَا خَلَقَ ۝ وَمِن شَرِّ '
+      'غَاسِقٍ إِذَا وَقَبَ ۝ وَمِن شَرِّ النَّفَّاثَاتِ فِي الْعُقَدِ ۝ '
+      'وَمِن شَرِّ حَاسِدٍ إِذَا حَسَدَ\n\n'
+      'قُلْ أَعُوذُ بِرَبِّ النَّاسِ ۝ مَلِكِ النَّاسِ ۝ إِلَٰهِ النَّاسِ ۝ '
+      'مِن شَرِّ الْوَسْوَاسِ الْخَنَّاسِ ۝ الَّذِي يُوَسْوِسُ فِي صُدُورِ '
+      'النَّاسِ ۝ مِنَ الْجِنَّةِ وَالنَّاسِ',
   source: 'Sunan Abi Dawud / Jami\u2019 at-Tirmidhi / Sunan an-Nasa\u2019i '
       '(narrated by Abdullah ibn Khubayb)',
   sourceType: DuaSourceType.quran,
@@ -372,6 +392,15 @@ final threeQulsMorningEvening = DuaEntry(
           'with al-Mu\u2019awwidhatan (Surat al-Falaq and Surat an-Nas), '
           'three times each, in the morning and in the evening — they '
           'will suffice you against everything.',
+      transliteration:
+          'Qul Huwa Allahu Ahad. Allahu-s-Samad. Lam yalid wa lam yulad. '
+          'Wa lam yakun lahu kufuwan ahad.\n\n'
+          'Qul a\u2019udhu bi-Rabbi-l-falaq. Min sharri ma khalaq. Wa min '
+          'sharri ghasiqin idha waqab. Wa min sharri-n-naffathati '
+          'fi-l-\u2019uqad. Wa min sharri hasidin idha hasad.\n\n'
+          'Qul a\u2019udhu bi-Rabbi-n-nas. Maliki-n-nas. Ilahi-n-nas. Min '
+          'sharri-l-waswasi-l-khannas. Alladhi yuwaswisu fi suduri-n-nas. '
+          'Mina-l-jinnati wa-n-nas.',
     ),
   },
 );
@@ -380,6 +409,8 @@ final threeQulsMorningEvening = DuaEntry(
 /// times in the evening.
 final bismillahProtectionMorningEvening = DuaEntry(
   id: 'morning_evening_bismillah_protection',
+  idTransliteration:
+      'Bismillāhil-ladzī lā yaḍurru ma\'a ismihi syay\'un fil-arḍi wa lā fis-samā\'i wa huwas-Samī\'ul-\'Alīm.',
   title: 'In the name of Allah, nothing can cause harm',
   arabic:
       'بِسْمِ اللَّهِ الَّذِي لَا يَضُرُّ مَعَ اسْمِهِ شَيْءٌ، فِي '

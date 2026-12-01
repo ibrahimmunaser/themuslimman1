@@ -23,6 +23,7 @@ const _keys = [
   'clearChapter', 'clearChapterBody', 'clearAllTitle', 'clearAllBody',
   'clearAllAction',
   'fontTitle', 'fontAmiri', 'fontScheherazade', 'fontLateef', 'fontNoto',
+  'stackedLayout', 'sideBySideLayout',
 ];
 
 const _tr = <String, List<String>>{
@@ -52,6 +53,8 @@ const _tr = <String, List<String>>{
     'Classic Naskh style, very readable',
     'Simpler, more modern Naskh',
     'Clean, widely used for Quran apps',
+    'Up and down',
+    'Side by side',
   ],
   'ar': [
     'القرآن', 'الهدف اليومي', 'حدد الهدف اليومي', 'آيات في اليوم',

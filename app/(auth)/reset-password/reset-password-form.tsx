@@ -122,12 +122,14 @@ function ResetPasswordContent() {
               autoComplete="new-password"
               minLength={8}
               dir="ltr"
+              className="pr-12 [&::-ms-reveal]:hidden [&::-ms-clear]:hidden"
             />
             <button
               type="button"
               onClick={() => setShowPassword(!showPassword)}
-              className="absolute right-2 top-1/2 -translate-y-1/2 min-w-[44px] min-h-[44px] flex items-center justify-center text-text-muted hover:text-text-secondary transition-colors"
+              className="absolute right-0 top-6 min-h-[44px] min-w-[44px] flex items-center justify-center text-text-muted hover:text-text-secondary transition-colors"
               aria-label={showPassword ? "Hide password" : "Show password"}
+              aria-pressed={showPassword}
             >
               {showPassword ? <EyeOff className="w-4 h-4" /> : <Eye className="w-4 h-4" />}
             </button>

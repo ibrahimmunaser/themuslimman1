@@ -1,3 +1,5 @@
+import 'dart:async';
+
 import 'package:flutter/material.dart' hide Text;
 import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
@@ -9,10 +11,31 @@ import '../../core/constants/app_constants.dart';
 import '../../core/providers/part_provider.dart';
 import '../../core/theme/app_colors.dart';
 import '../../l10n/salah_phrases.dart';
+import '../salah/navigation.dart';
+import 'tour_film.dart';
+import 'tour_glances.dart';
 
 /// Targets the spotlight can point at. Tab slots are measured from the
 /// bottom bar; the Salah-screen targets are real widgets on that screen.
-enum TourTarget { salahTab, settings, qibla, prayers, quranTab, duaTab, seerahTab, accountTab }
+enum TourTarget {
+  salahTab,
+  settings,
+  qibla,
+  prayers,
+  quranTab,
+  quranGoal,
+  quranLibrary,
+  duaTab,
+  duaSearch,
+  duaLoved,
+  duaLibrary,
+  seerahTab,
+  seerahLessons,
+  seerahResources,
+  seerahReferences,
+  seerahProgress,
+  accountTab,
+}
 
 class TourStep {
   const TourStep({
@@ -20,56 +43,151 @@ class TourStep {
     required this.route,
     required this.title,
     required this.body,
+    this.demo = TourDemo.none,
   });
 
   final TourTarget target;
   final String route;
   final String title;
   final String body;
+
+  /// Played on its own when this step opens. Skip stays unavailable
+  /// until it finishes.
+  final TourDemo demo;
 }
+
+/// A short, automatic look at a real screen. The user cannot skip it.
+enum TourDemo { none, salahCalls, quranReading, duaCard, seerahFacts }
 
 const kTourSteps = <TourStep>[
   TourStep(
     target: TourTarget.salahTab,
     route: '/salah',
     title: 'Salah',
-    body: 'This tab shows today\'s prayers, the next prayer, and the adhan.',
-  ),
-  TourStep(
-    target: TourTarget.settings,
-    route: '/salah',
-    title: 'Settings',
-    body: 'Adhan sound, each prayer\'s alert, and the calculation method are in here.',
-  ),
-  TourStep(
-    target: TourTarget.qibla,
-    route: '/salah',
-    title: 'Qibla',
-    body: 'Opens the compass, pointed toward the Kaaba.',
+    body:
+        'Today\'s prayers, the next prayer, and how long until it. Duha and Tahajjud are on the same list.',
   ),
   TourStep(
     target: TourTarget.prayers,
     route: '/salah',
     title: 'Prayer times',
-    body: 'Each row is one prayer. The symbol on the end chooses that prayer\'s alert.',
+    demo: TourDemo.salahCalls,
+    body:
+        'The five daily prayers open on their own, half a second each: Fajr, Dhuhr, Asr, Maghrib, and Isha. The icon at the end of a row sets that prayer\'s alert — a full-screen adhan, a beep, vibration, or silence.',
+  ),
+  TourStep(
+    target: TourTarget.qibla,
+    route: '/salah',
+    title: 'Qibla',
+    body: 'Opens the compass, pointed toward the Kaaba. Turn until the needle lines up.',
+  ),
+  TourStep(
+    target: TourTarget.settings,
+    route: '/salah',
+    title: 'Settings',
+    body:
+        'Set your city, the calculation method, and the Hijri date. You can also preview each adhan before it is used.',
   ),
   TourStep(
     target: TourTarget.quranTab,
     route: '/quran',
     title: 'Quran',
-    body: 'Read and listen here. Tap a verse number to count it, and your progress stays on this tab.',
+    body:
+        'Your reading home: a daily verse goal, the days you read this week, and your totals.',
+  ),
+  TourStep(
+    target: TourTarget.quranGoal,
+    route: '/quran',
+    title: 'Daily goal',
+    body:
+        'Example: set the goal to 10 verses. Open a surah and tap a verse number to count it toward today.',
+  ),
+  TourStep(
+    target: TourTarget.quranLibrary,
+    route: '/quran',
+    title: 'Full Quran',
+    body:
+        'Opens every surah and juz. Continue reading returns to the last verse. The chips jump to Al-Fatihah, Yasin, and others. The font button changes the Arabic typeface.',
+  ),
+  TourStep(
+    target: TourTarget.quranLibrary,
+    route: '/quran',
+    title: 'How you read',
+    demo: TourDemo.quranReading,
+    body:
+        'Up and down stacks each verse: the Arabic, the Latin line, then the meaning. Side by side puts the Arabic beside the meaning. A short celebration plays over the page.',
   ),
   TourStep(
     target: TourTarget.duaTab,
     route: '/dua',
     title: 'Du\'a',
-    body: 'Add the people you love and get a reminder to make du\'a for them.',
+    body:
+        'Search the library, keep reminders for people you love, and browse du\'a and dhikr by situation.',
+  ),
+  TourStep(
+    target: TourTarget.duaSearch,
+    route: '/dua',
+    title: 'Search',
+    body:
+        'Example: type a word from the meaning, such as forgiveness, and open a match.',
+  ),
+  TourStep(
+    target: TourTarget.duaLoved,
+    route: '/dua',
+    title: 'For loved ones',
+    demo: TourDemo.duaCard,
+    body:
+        'Your own person opens on their own: a second with just their name, so you can make du\'a in your own words, then a second with a suggested du\'a. Add someone and tap Make du\'a now for the full quiet card.',
+  ),
+  TourStep(
+    target: TourTarget.duaLibrary,
+    route: '/dua',
+    title: 'Duas and dhikr',
+    body:
+        'Each card shows the Arabic, a Latin line so you can recite it, the meaning, and the source. Tap to count a dhikr, then mark it read.',
   ),
   TourStep(
     target: TourTarget.seerahTab,
     route: '/course',
     title: 'Seerah',
-    body: 'The life of the Prophet, part by part: video, audio, text, and quizzes.',
+    body:
+        'The life of the Prophet ﷺ in 100 parts, plus a library of study materials, references, and your progress.',
+  ),
+  TourStep(
+    target: TourTarget.seerahTab,
+    route: '/course',
+    title: 'From the Prophet ﷺ',
+    demo: TourDemo.seerahFacts,
+    body:
+        'Did you know, the miracles, and the prophecies. The cards use the theme you chose, and the words change on their own.',
+  ),
+  TourStep(
+    target: TourTarget.seerahLessons,
+    route: '/course',
+    title: 'Lessons',
+    body:
+        'Example: open Part 1. Each part has a video, audio, a briefing, key facts, flashcards, and a quiz.',
+  ),
+  TourStep(
+    target: TourTarget.seerahResources,
+    route: '/course',
+    title: 'Resources',
+    body:
+        'Briefings, key facts, slides, infographics, mind maps, flashcards, and quizzes, gathered by type.',
+  ),
+  TourStep(
+    target: TourTarget.seerahReferences,
+    route: '/course',
+    title: 'References',
+    body:
+        'Family, the timeline, battles, miracles, places, and the tribes. Each entry names its source.',
+  ),
+  TourStep(
+    target: TourTarget.seerahProgress,
+    route: '/course',
+    title: 'Progress',
+    body:
+        'Parts you have studied, quizzes you have passed, and the course map by era.',
   ),
   TourStep(
     target: TourTarget.accountTab,
@@ -86,6 +204,15 @@ class AppTourTargets {
   static final settings = GlobalKey();
   static final qibla = GlobalKey();
   static final prayers = GlobalKey();
+  static final quranGoal = GlobalKey();
+  static final quranLibrary = GlobalKey();
+  static final duaSearch = GlobalKey();
+  static final duaLoved = GlobalKey();
+  static final duaLibrary = GlobalKey();
+  static final seerahLessons = GlobalKey();
+  static final seerahResources = GlobalKey();
+  static final seerahReferences = GlobalKey();
+  static final seerahProgress = GlobalKey();
 }
 
 /// Active step, or null when the tour is closed.
@@ -133,10 +260,26 @@ class AppTourLayer extends ConsumerStatefulWidget {
 class _AppTourLayerState extends ConsumerState<AppTourLayer> {
   var _measure = 0;
 
+  /// Step whose automatic glance has finished. Cleared when the step
+  /// changes, so coming back plays it again.
+  int? _shownDemoStep;
+
+  /// Glance currently on the root navigator, so a step change can close it
+  /// without popping whatever sits under it.
+  Route<void>? _demoRoute;
+  int? _runningDemo;
+
   @override
   void initState() {
     super.initState();
     WidgetsBinding.instance.addPostFrameCallback((_) => _maybeStart());
+  }
+
+  @override
+  void dispose() {
+    final route = _demoRoute;
+    if (route != null && route.isActive) route.navigator?.pop();
+    super.dispose();
   }
 
   Future<void> _maybeStart() async {
@@ -161,48 +304,62 @@ class _AppTourLayerState extends ConsumerState<AppTourLayer> {
   Widget build(BuildContext context) {
     final step = ref.watch(appTourProvider);
     ref.listen(appTourProvider, (prev, next) {
-      if (next == null) return;
-      final route = kTourSteps[next].route;
-      final loc = GoRouterState.of(context).uri.path;
-      if (!loc.startsWith(route)) context.go(route);
-      _remeasure();
+      if (next == null) _popDemo();
     });
     if (step == null) return const SizedBox.shrink();
-
-    final lang = ref.watch(courseLangProvider);
-    final rtl = isRtlCourseLang(lang);
-    final hole = _holeFor(kTourSteps[step].target, rtl);
-    final size = MediaQuery.sizeOf(context);
-    final spec = kTourSteps[step];
-    final counter = translateSalah(
-      lang,
-      '{n} of {t}',
-    ).replaceAll('{n}', '${step + 1}').replaceAll('{t}', '${kTourSteps.length}');
-    final last = step == kTourSteps.length - 1;
-    final card = _card(spec, counter, step, last);
-
-    return Stack(
-      children: [
-        Positioned.fill(
-          child: GestureDetector(
-            behavior: HitTestBehavior.opaque,
-            onTap: () {},
-            child: CustomPaint(
-              painter: _DimPainter(hole: hole, ring: AppColors.gold),
-            ),
-          ),
-        ),
-        if (hole == null)
-          Positioned(
-            left: 16,
-            right: 16,
-            top: size.height * 0.32,
-            child: card,
-          )
-        else
-          _placedCard(size, hole, card),
-      ],
+    return TourFilm(
+      onDone: () => ref.read(appTourProvider.notifier).finish(),
     );
+  }
+
+  void _popDemo() {
+    final route = _demoRoute;
+    if (route != null && route.isActive) route.navigator?.pop();
+    _demoRoute = null;
+    _runningDemo = null;
+  }
+
+  Widget _reelFor(TourDemo demo) {
+    return switch (demo) {
+      TourDemo.salahCalls => const TourPrayerReel(),
+      TourDemo.quranReading => const TourQuranReel(),
+      TourDemo.duaCard => const TourDuaReel(),
+      TourDemo.seerahFacts => const TourFactsReel(),
+      TourDemo.none => const SizedBox.shrink(),
+    };
+  }
+
+  void _kickDemo(int step) {
+    final demo = kTourSteps[step].demo;
+    if (demo == TourDemo.none) return;
+    if (_shownDemoStep == step || _runningDemo == step) return;
+    final nav = rootNavigatorKey.currentState;
+    if (nav == null || !nav.mounted) {
+      setState(() => _shownDemoStep = step);
+      return;
+    }
+    _runningDemo = step;
+    final route = GlanceRoute<void>(builder: (_) => _reelFor(demo));
+    _demoRoute = route;
+    Future<void>.delayed(const Duration(seconds: 12), () {
+      if (!mounted || ref.read(appTourProvider) != step) return;
+      if (_shownDemoStep == step) return;
+      _popDemo();
+      setState(() => _shownDemoStep = step);
+    });
+    unawaited(() async {
+      try {
+        await nav.push(route);
+      } catch (_) {}
+      if (!mounted) return;
+      if (identical(_demoRoute, route)) _demoRoute = null;
+      if (ref.read(appTourProvider) == step) {
+        setState(() {
+          _shownDemoStep = step;
+          _runningDemo = null;
+        });
+      }
+    }());
   }
 
   Widget _placedCard(Size size, Rect hole, Widget card) {
@@ -265,12 +422,17 @@ class _AppTourLayerState extends ConsumerState<AppTourLayer> {
               ),
             ),
             const SizedBox(height: 6),
-            Text(
-              spec.body,
-              style: TextStyle(
-                color: AppColors.textSecondary,
-                fontSize: 14,
-                height: 1.35,
+            ConstrainedBox(
+              constraints: const BoxConstraints(maxHeight: 132),
+              child: SingleChildScrollView(
+                child: Text(
+                  spec.body,
+                  style: TextStyle(
+                    color: AppColors.textSecondary,
+                    fontSize: 14,
+                    height: 1.35,
+                  ),
+                ),
               ),
             ),
             const SizedBox(height: 12),
@@ -326,10 +488,28 @@ class _AppTourLayerState extends ConsumerState<AppTourLayer> {
         return _tabRect(0, rtl);
       case TourTarget.quranTab:
         return _tabRect(1, rtl);
+      case TourTarget.quranGoal:
+        return _rectOf(AppTourTargets.quranGoal);
+      case TourTarget.quranLibrary:
+        return _rectOf(AppTourTargets.quranLibrary);
       case TourTarget.duaTab:
         return _tabRect(2, rtl);
+      case TourTarget.duaSearch:
+        return _rectOf(AppTourTargets.duaSearch);
+      case TourTarget.duaLoved:
+        return _rectOf(AppTourTargets.duaLoved);
+      case TourTarget.duaLibrary:
+        return _rectOf(AppTourTargets.duaLibrary);
       case TourTarget.seerahTab:
         return _tabRect(3, rtl);
+      case TourTarget.seerahLessons:
+        return _rectOf(AppTourTargets.seerahLessons);
+      case TourTarget.seerahResources:
+        return _rectOf(AppTourTargets.seerahResources);
+      case TourTarget.seerahReferences:
+        return _rectOf(AppTourTargets.seerahReferences);
+      case TourTarget.seerahProgress:
+        return _rectOf(AppTourTargets.seerahProgress);
       case TourTarget.accountTab:
         return _tabRect(4, rtl);
       case TourTarget.settings:
@@ -407,7 +587,7 @@ class AppTourReplayTile extends ConsumerWidget {
       child: ListTile(
         leading: Icon(Icons.tips_and_updates_outlined, color: AppColors.gold),
         title: const Text('App tour'),
-        subtitle: const Text('A short walk through the app'),
+        subtitle: const Text('Salah, Quran, Du\'a, and Seerah, with an example in each'),
         trailing: Icon(Icons.chevron_right, color: AppColors.textMuted),
         onTap: () {
           HapticFeedback.selectionClick();

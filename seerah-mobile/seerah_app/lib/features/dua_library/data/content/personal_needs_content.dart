@@ -20,6 +20,7 @@ final kPersonalNeedsEntries = <DuaEntry>[
     repetitionSource: 'Sahih Muslim 2702a',
     repetitionLabel: '100 times daily',
     transliteration: 'Astaghfirullaha wa atubu ilayh.',
+    idTransliteration: 'Astaghfirullāha wa atūbu ilayh.',
     subcategoryIds: ['seeking_forgiveness'],
     translations: [
       'I seek Allah\'s forgiveness and I repent to Him.',
@@ -47,6 +48,8 @@ final kPersonalNeedsEntries = <DuaEntry>[
     sourceType: DuaSourceType.authenticHadith,
     transliteration:
         'Allahumma anta Rabbi, la ilaha illa ant, khalaqtani wa ana \'abduk, wa ana \'ala \'ahdika wa wa\'dika mastata\'t, a\'udhu bika min sharri ma sana\'t, abu\'u laka bini\'matika \'alayya, wa abu\'u bidhanbi, faghfir li, fa innahu la yaghfirudh-dhunuba illa ant.',
+    idTransliteration:
+        'Allāhumma anta Rabbī, lā ilāha illā ant, khalaqtanī wa ana \'abduk, wa ana \'alā \'ahdika wa wa\'dika māstaṭa\'t, a\'ūdzu bika min syarri mā ṣana\'t, abū\'u laka bini\'matika \'alayya, wa abū\'u bidzanbī, faghfir lī, fa innahu lā yaghfirudz-dzunūba illā ant.',
     subcategoryIds: ['repenting_from_sins'],
     translations: [
       'O Allah, You are my Lord. There is no god but You. You created me and I am Your servant, and I keep Your covenant and promise as best I can. I seek refuge in You from the evil of what I have done. I admit Your blessing upon me, and I admit my sin, so forgive me. No one forgives sins except You.',
@@ -72,6 +75,7 @@ final kPersonalNeedsEntries = <DuaEntry>[
     source: 'Jami\' at-Tirmidhi 2140',
     sourceType: DuaSourceType.authenticHadith,
     transliteration: 'Ya Muqallibal-qulub, thabbit qalbi \'ala dinik.',
+    idTransliteration: 'Yā Muqallibal-qulūb, tsabbit qalbī \'alā dīnik.',
     subcategoryIds: ['steadfastness'],
     translations: [
       'O Turner of hearts, keep my heart firm upon Your faith.',
@@ -97,6 +101,7 @@ final kPersonalNeedsEntries = <DuaEntry>[
     source: 'Sahih Muslim 2725',
     sourceType: DuaSourceType.authenticHadith,
     transliteration: 'Allahummahdini wa saddidni.',
+    idTransliteration: 'Allāhummahdinī wa saddidnī.',
     subcategoryIds: ['guidance'],
     translations: [
       'O Allah, guide me and keep me on the right course.',
@@ -124,6 +129,8 @@ final kPersonalNeedsEntries = <DuaEntry>[
     sourceType: DuaSourceType.authenticHadith,
     transliteration:
         'Allahumma ati nafsi taqwaha, wa zakkiha anta khayru man zakkaha, anta waliyyuha wa mawlaha.',
+    idTransliteration:
+        'Allāhumma āti nafsī taqwāhā, wa zakkihā anta khayru man zakkāhā, anta waliyyuhā wa mawlāhā.',
     subcategoryIds: ['sincerity'],
     translations: [
       'O Allah, grant my soul its mindfulness of You and purify it. You are the best to purify it. You are its Guardian and Master.',
@@ -149,6 +156,8 @@ final kPersonalNeedsEntries = <DuaEntry>[
     source: 'Sunan Abi Dawud 1522; Sunan an-Nasa\'i 1303',
     sourceType: DuaSourceType.authenticHadith,
     transliteration: 'Allahumma a\'inni \'ala dhikrika wa shukrika wa husni \'ibadatik.',
+    idTransliteration:
+        'Allāhumma a\'innī \'alā dzikrika wa syukrika wa ḥusni \'ibādatik.',
     subcategoryIds: ['help_with_worship'],
     translations: [
       'O Allah, help me to remember You, to thank You, and to worship You well.',
@@ -176,6 +185,8 @@ final kPersonalNeedsEntries = <DuaEntry>[
     sourceType: DuaSourceType.authenticHadith,
     transliteration:
         'Allahummanfa\'ni bima \'allamtani, wa \'allimni ma yanfa\'uni, wa zidni \'ilma.',
+    idTransliteration:
+        'Allāhummanfa\'nī bimā \'allamtanī, wa \'allimnī mā yanfa\'unī, wa zidnī \'ilmā.',
     subcategoryIds: ['beneficial_knowledge'],
     translations: [
       'O Allah, benefit me by what You have taught me, teach me what will benefit me, and increase me in knowledge.',
@@ -201,6 +212,7 @@ final kPersonalNeedsEntries = <DuaEntry>[
     source: 'Qur\'an 20:114',
     sourceType: DuaSourceType.quran,
     transliteration: 'Rabbi zidni \'ilma.',
+    idTransliteration: 'Rabbi zidnī \'ilmā.',
     subcategoryIds: ['seeking_increase_knowledge'],
     translations: [
       'My Lord, increase me in knowledge.',
@@ -228,6 +240,8 @@ final kPersonalNeedsEntries = <DuaEntry>[
     sourceType: DuaSourceType.authenticHadith,
     transliteration:
         'Allahummakfini bihalalika \'an haramik, wa aghnini bifadlik \'amman siwak.',
+    idTransliteration:
+        'Allāhummakfinī biḥalālika \'an ḥarāmik, wa aghninī bifaḍlika \'amman siwāk.',
     subcategoryIds: ['halal_provision'],
     translations: [
       'O Allah, suffice me with what You have made lawful instead of what You have forbidden, and make me, by Your bounty, independent of anyone besides You.',
@@ -253,6 +267,7 @@ final kPersonalNeedsEntries = <DuaEntry>[
     source: 'Qur\'an 28:24',
     sourceType: DuaSourceType.quran,
     transliteration: 'Rabbi inni lima anzalta ilayya min khayrin faqir.',
+    idTransliteration: 'Rabbī innī limā anzalta ilayya min khayrin faqīr.',
     subcategoryIds: ['blessings_in_provision'],
     translations: [
       'My Lord, I am in need of whatever good You send down to me.',
@@ -280,6 +295,8 @@ final kPersonalNeedsEntries = <DuaEntry>[
     sourceType: DuaSourceType.authenticHadith,
     transliteration:
         'Allahumma inni a\'udhu bika minal-hammi wal-hazan, wa a\'udhu bika minal-\'ajzi wal-kasal, wa a\'udhu bika minal-jubni wal-bukhl, wa a\'udhu bika min ghalabatid-dayni wa qahrir-rijal.',
+    idTransliteration:
+        'Allāhumma innī a\'ūdzu bika minal-hammi wal-ḥazan, wa a\'ūdzu bika minal-\'ajzi wal-kasal, wa a\'ūdzu bika minal-jubni wal-bukhl, wa a\'ūdzu bika min ghalabatid-dayni wa qahrir-rijāl.',
     subcategoryIds: ['relief_from_debt'],
     translations: [
       'O Allah, I seek refuge in You from worry and grief, from inability and laziness, from cowardice and miserliness, and from being overcome by debt and overpowered by people.',
@@ -305,6 +322,7 @@ final kPersonalNeedsEntries = <DuaEntry>[
     source: 'Qur\'an 21:87',
     sourceType: DuaSourceType.quran,
     transliteration: 'La ilaha illa anta subhanaka inni kuntu minaz-zalimin.',
+    idTransliteration: 'Lā ilāha illā anta subḥānaka innī kuntu minaẓ-ẓālimīn.',
     subcategoryIds: ['anxiety'],
     translations: [
       'There is no god but You. Glory be to You. I have been of those who wrong themselves.',
@@ -330,6 +348,7 @@ final kPersonalNeedsEntries = <DuaEntry>[
     source: 'Sahih al-Bukhari 6369',
     sourceType: DuaSourceType.authenticHadith,
     transliteration: 'Allahumma inni a\'udhu bika minal-hammi wal-hazan.',
+    idTransliteration: 'Allāhumma innī a\'ūdzu bika minal-hammi wal-ḥazan.',
     subcategoryIds: ['sadness'],
     translations: [
       'O Allah, I seek refuge in You from worry and grief.',
@@ -355,6 +374,7 @@ final kPersonalNeedsEntries = <DuaEntry>[
     source: 'Qur\'an 3:173',
     sourceType: DuaSourceType.quran,
     transliteration: 'Hasbunallahu wa ni\'mal-wakil.',
+    idTransliteration: 'Ḥasbunallāhu wa ni\'mal-wakīl.',
     subcategoryIds: ['hardship'],
     translations: [
       'Allah is sufficient for us, and He is the best Disposer of affairs.',
@@ -380,6 +400,7 @@ final kPersonalNeedsEntries = <DuaEntry>[
     source: 'Sahih al-Bukhari 6115; Sahih Muslim 2610',
     sourceType: DuaSourceType.authenticHadith,
     transliteration: 'A\'udhu billahi minash-shaytanir-rajim.',
+    idTransliteration: 'A\'ūdzu billāhi minasy-syayṭānir-rajīm.',
     subcategoryIds: ['anger'],
     translations: [
       'I seek refuge in Allah from the accursed devil.',
@@ -407,6 +428,8 @@ final kPersonalNeedsEntries = <DuaEntry>[
     sourceType: DuaSourceType.authenticHadith,
     transliteration:
         'Adhhibil-ba\'s, Rabban-nas, ishfi wa antash-Shafi, la shifa\'a illa shifa\'uk, shifa\'an la yughadiru saqama.',
+    idTransliteration:
+        'Adzhibil-ba\'s, Rabban-nās, isyfi wa antasy-Syāfī, lā syifā\'a illā syifā\'uk, syifā\'an lā yughādiru saqamā.',
     subcategoryIds: ['asking_for_healing'],
     translations: [
       'Remove the harm, Lord of people. Heal, for You are the Healer. There is no healing except Your healing, a healing that leaves no illness behind.',
@@ -435,6 +458,8 @@ final kPersonalNeedsEntries = <DuaEntry>[
     repetitions: 7,
     transliteration:
         'Bismillah. A\'udhu billahi wa qudratihi min sharri ma ajidu wa uhadhir.',
+    idTransliteration:
+        'Bismillāh. A\'ūdzu billāhi wa qudratihi min syarri mā ajidu wa uḥādzir.',
     subcategoryIds: ['experiencing_pain'],
     translations: [
       'In the name of Allah. I seek refuge in Allah and in His power from the evil of what I feel and what I fear.',
@@ -460,6 +485,7 @@ final kPersonalNeedsEntries = <DuaEntry>[
     source: 'Sahih al-Bukhari 5656',
     sourceType: DuaSourceType.authenticHadith,
     transliteration: 'La ba\'sa, tahurun in sha\' Allah.',
+    idTransliteration: 'Lā ba\'sa, ṭahūrun in syā\' Allāh.',
     subcategoryIds: ['visiting_someone_sick'],
     translations: [
       'No harm. It is a purification, if Allah wills.',
@@ -486,6 +512,7 @@ final kPersonalNeedsEntries = <DuaEntry>[
     sourceType: DuaSourceType.authenticHadith,
     repetitions: 3,
     transliteration: 'A\'udhu bikalimatillahit-tammati min sharri ma khalaq.',
+    idTransliteration: 'A\'ūdzu bikalimātillāhit-tāmmati min syarri mā khalaq.',
     subcategoryIds: ['protection_from_harm'],
     translations: [
       'I seek refuge in the perfect words of Allah from the evil of what He has created.',
@@ -513,6 +540,8 @@ final kPersonalNeedsEntries = <DuaEntry>[
     sourceType: DuaSourceType.quran,
     transliteration:
         'Qul a\'udhu bi-Rabbil-falaq, min sharri ma khalaq, wa min sharri ghaqiqin idha waqab, wa min sharrin-naffathati fil-\'uqad, wa min sharri hasidin idha hasad.',
+    idTransliteration:
+        'Qul a\'ūdzu bi-Rabbil-falaq, min syarri mā khalaq, wa min syarri ghāsiqin idzā waqab, wa min syarrin-naffātsāti fil-\'uqad, wa min syarri ḥāsidin idzā ḥasad.',
     subcategoryIds: ['seeking_refuge_from_evil'],
     translations: [
       'Say: I seek refuge in the Lord of daybreak, from the evil of what He created, from the evil of darkness when it settles, from the evil of those who blow on knots, and from the evil of an envier when he envies.',
@@ -540,6 +569,8 @@ final kPersonalNeedsEntries = <DuaEntry>[
     sourceType: DuaSourceType.authenticHadith,
     transliteration:
         'U\'idhukuma bikalimatillahit-tammah, min kulli shaytanin wa hammah, wa min kulli \'aynin lammah.',
+    idTransliteration:
+        'U\'īdzukumā bikalimātillāhit-tāmmah, min kulli syayṭānin wa hāmmah, wa min kulli \'aynin lāmmah.',
     subcategoryIds: ['protection_for_children'],
     translations: [
       'I place you both in the protection of Allah\'s perfect words, from every devil and poisonous creature, and from every envious eye.',
@@ -565,6 +596,7 @@ final kPersonalNeedsEntries = <DuaEntry>[
     source: 'Sunan Ibn Majah 3803',
     sourceType: DuaSourceType.authenticHadith,
     transliteration: 'Al-hamdu lillahi \'ala kulli hal.',
+    idTransliteration: 'Al-ḥamdu lillāhi \'alā kulli ḥāl.',
     subcategoryIds: ['thanking_allah'],
     translations: [
       'Praise be to Allah in every condition.',
@@ -590,6 +622,7 @@ final kPersonalNeedsEntries = <DuaEntry>[
     source: 'Sunan Ibn Majah 3803',
     sourceType: DuaSourceType.authenticHadith,
     transliteration: 'Al-hamdu lillahil-ladhi bini\'matihi tatimmus-salihat.',
+    idTransliteration: 'Al-ḥamdu lillāhil-ladzī bini\'matihi tatimmuṣ-ṣāliḥāt.',
     subcategoryIds: ['receiving_good_news'],
     translations: [
       'Praise be to Allah, by Whose blessing good things are completed.',
@@ -617,6 +650,8 @@ final kPersonalNeedsEntries = <DuaEntry>[
     sourceType: DuaSourceType.quran,
     transliteration:
         'Rabbana hab lana min azwajina wa dhurriyyatina qurrata a\'yunin waj\'alna lil-muttaqina imama.',
+    idTransliteration:
+        'Rabbanā hab lanā min azwājinā wa dzurriyyātinā qurrata a\'yunin waj\'alnā lil-muttaqīna imāmā.',
     subcategoryIds: ['righteous_spouse'],
     translations: [
       'Our Lord, grant us from our spouses and our children comfort to our eyes, and make us a model for the mindful.',
@@ -642,6 +677,8 @@ final kPersonalNeedsEntries = <DuaEntry>[
     source: 'Qur\'an 3:38',
     sourceType: DuaSourceType.quran,
     transliteration: 'Rabbi hab li min ladunka dhurriyyatan tayyibah, innaka sami\'ud-du\'a.',
+    idTransliteration:
+        'Rabbī hab lī min ladunka dzurriyyatan ṭayyibah, innaka samī\'ud-du\'ā.',
     subcategoryIds: ['righteous_offspring'],
     translations: [
       'My Lord, grant me from Yourself good offspring. You are the Hearer of prayer.',
@@ -667,6 +704,8 @@ final kPersonalNeedsEntries = <DuaEntry>[
     source: 'Sunan Abi Dawud 2130; Jami\' at-Tirmidhi 1091',
     sourceType: DuaSourceType.authenticHadith,
     transliteration: 'Barakallahu laka, wa baraka \'alayk, wa jama\'a baynakuma fi khayr.',
+    idTransliteration:
+        'Bārakallāhu laka, wa bāraka \'alayk, wa jama\'a baynakumā fī khayr.',
     subcategoryIds: ['blessings_for_newlyweds'],
     translations: [
       'May Allah bless you, and bless upon you, and join you both in good.',
@@ -694,6 +733,8 @@ final kPersonalNeedsEntries = <DuaEntry>[
     sourceType: DuaSourceType.authenticHadith,
     transliteration:
         'Allahumma inni astakhiruka bi\'ilmik, wa astaqdiruka biqudratik, wa as\'aluka min fadlikal-\'azim, fa innaka taqdiru wa la aqdir, wa ta\'lamu wa la a\'lam, wa anta \'Allamul-ghuyub. Allahumma in kunta ta\'lamu anna hadhal-amra khayrun li fi dini wa ma\'ashi wa \'aqibati amri faqdurhu li wa yassirhu li thumma barik li fih, wa in kunta ta\'lamu anna hadhal-amra sharrun li fi dini wa ma\'ashi wa \'aqibati amri fasrifhu \'anni wasrifni \'anh, waqdur liyal-khayra haythu kana thumma ardini bih.',
+    idTransliteration:
+        'Allāhumma innī astakhīruka bi\'ilmik, wa astaqdiruka biqudratik, wa as\'aluka min faḍlikal-\'aẓīm, fa innaka taqdiru wa lā aqdir, wa ta\'lamu wa lā a\'lam, wa anta \'Allāmul-ghuyūb. Allāhumma in kunta ta\'lamu anna hādzal-amra khayrun lī fī dīnī wa ma\'āsyī wa \'āqibati amrī faqduruḥu lī wa yassirhu lī tsumma bārik lī fīh, wa in kunta ta\'lamu anna hādzal-amra syarrun lī fī dīnī wa ma\'āsyī wa \'āqibati amrī faṣrifhu \'annī waṣrifnī \'anh, waqdur liyal-khayra ḥaytsu kāna tsumma arḍinī bih.',
     subcategoryIds: ['istikhara'],
     translations: [
       'O Allah, I ask You to choose for me by Your knowledge, and I ask You to give me ability by Your power, and I ask You of Your immense bounty. You are able and I am not. You know and I do not, and You know the unseen. O Allah, if You know this matter is good for me in my faith, my livelihood, and the outcome of my affair, then decree it for me, make it easy, and bless me in it. And if You know it is bad for me in my faith, my livelihood, and the outcome of my affair, then turn it away from me and turn me away from it, and decree good for me wherever it is, then make me content with it.',

@@ -17,6 +17,7 @@ final kOccasionsEntries = <DuaEntry>[
     source: 'Jami\' at-Tirmidhi 3513; Sunan Ibn Majah 3850',
     sourceType: DuaSourceType.authenticHadith,
     transliteration: 'Allahumma innaka \'Afuwwun tuhibbul-\'afwa fa\'fu \'anni.',
+    idTransliteration: 'Allāhumma innaka \'Afuwwun tuḥibbul-\'afwa fa\'fu \'annī.',
     subcategoryIds: ['laylat_al_qadr'],
     translations: [
       'O Allah, You are the Pardoner, You love to pardon, so pardon me.',
@@ -42,6 +43,7 @@ final kOccasionsEntries = <DuaEntry>[
     source: 'Sahih Muslim 1150',
     sourceType: DuaSourceType.authenticHadith,
     transliteration: 'Inni sa\'im.',
+    idTransliteration: 'Innī ṣāʾim.',
     subcategoryIds: ['invited_while_fasting'],
     translations: [
       'I am fasting.',
@@ -70,6 +72,8 @@ final kOccasionsEntries = <DuaEntry>[
     transliteration:
         'Labbayka Allahumma labbayk, labbayka la sharika laka labbayk, innal-hamda wan-ni\'mata laka wal-mulk, la sharika lak.',
     subcategoryIds: ['talbiyah'],
+    idTransliteration:
+        'Labbayka Allāhumma labbayk, labbayka lā syarīka laka labbayk, innal-ḥamda wan-ni\'mata laka wal-mulk, lā syarīka lak.',
     translations: [
       'Here I am, O Allah, here I am. Here I am, You have no partner, here I am. All praise, blessing, and dominion belong to You. You have no partner.',
       'Me voici, ô Allah, me voici. Me voici, Tu n\'as pas d\'associé, me voici. La louange, le bienfait et la royauté T\'appartiennent. Tu n\'as pas d\'associé.',
@@ -97,6 +101,8 @@ final kOccasionsEntries = <DuaEntry>[
     transliteration:
         'Innas-safa wal-marwata min sha\'a\'irillah, abda\'u bima bada\'allahu bih. La ilaha illallahu wahdahu la sharika lah, lahu-l-mulku wa lahu-l-hamd, wa huwa \'ala kulli shay\'in qadir.',
     subcategoryIds: ['safa_marwah'],
+    idTransliteration:
+        'Innaṣ-ṣafā wal-marwata min sya\'ā\'irillāh, abda\'u bimā bada\'allāhu bih. Lā ilāha illallāhu waḥdahu lā syarīka lah, lahul-mulku wa lahul-ḥamd, wa huwa \'alā kulli syay\'in qadīr.',
     translations: [
       'Safa and Marwah are among the symbols of Allah. I begin with what Allah began with. There is no god but Allah alone, with no partner. His is the dominion and His is the praise, and He has power over all things.',
       'Safa et Marwah font partie des rites d\'Allah. Je commence par ce par quoi Allah a commencé. Il n\'y a de dieu qu\'Allah seul, sans associé. À Lui la royauté et la louange, et Il est capable de toute chose.',
@@ -124,6 +130,8 @@ final kOccasionsEntries = <DuaEntry>[
     transliteration:
         'La ilaha illallahu wahdahu la sharika lah, lahu-l-mulku wa lahu-l-hamd, wa huwa \'ala kulli shay\'in qadir.',
     subcategoryIds: ['at_arafah'],
+    idTransliteration:
+        'Lā ilāha illallāhu waḥdahu lā syarīka lah, lahul-mulku wa lahul-ḥamd, wa huwa \'alā kulli syay\'in qadīr.',
     translations: [
       'There is no god but Allah alone, with no partner. His is the dominion and His is the praise, and He has power over all things.',
       'Il n\'y a de dieu qu\'Allah seul, sans associé. À Lui la royauté et la louange, et Il est capable de toute chose.',
@@ -151,6 +159,8 @@ final kOccasionsEntries = <DuaEntry>[
     transliteration:
         'Rabbana atina fid-dunya hasanatan wa fil-akhirati hasanatan wa qina \'adhaban-nar.',
     subcategoryIds: ['other_pilgrimage_supplications'],
+    idTransliteration:
+        'Rabbanā ātinā fid-dunyā ḥasanatan wa fil-ākhirati ḥasanatan wa qinā \'adzāban-nār.',
     translations: [
       'Our Lord, give us good in this world and good in the Hereafter, and protect us from the punishment of the Fire.',
       'Notre Seigneur, donne-nous le bien ici-bas et le bien dans l\'au-delà, et protège-nous du châtiment du Feu.',
@@ -176,6 +186,7 @@ final kOccasionsEntries = <DuaEntry>[
     sourceType: DuaSourceType.quran,
     transliteration: 'Inna lillahi wa inna ilayhi raji\'un.',
     subcategoryIds: ['on_hearing_of_death'],
+    idTransliteration: 'Innā lillāhi wa innā ilayhi rāji\'ūn.',
     translations: [
       'Indeed we belong to Allah, and indeed to Him we return.',
       'Nous appartenons à Allah, et c\'est vers Lui que nous retournons.',
@@ -201,6 +212,7 @@ final kOccasionsEntries = <DuaEntry>[
     sourceType: DuaSourceType.authenticHadith,
     transliteration: 'Allahummaghfir lahu warhamhu, wa \'afihi wa\'fu \'anh.',
     subcategoryIds: ['for_the_deceased'],
+    idTransliteration: 'Allāhummaghfir lahu warḥamhu, wa \'āfihi wa\'fu \'anh.',
     translations: [
       'O Allah, forgive him, have mercy on him, grant him well-being, and pardon him.',
       'Ô Allah, pardonne-lui, fais-lui miséricorde, accorde-lui le salut et passe sur lui.',
@@ -228,6 +240,8 @@ final kOccasionsEntries = <DuaEntry>[
     transliteration:
         'Allahummaghsilhu bil-ma\'i wath-thalji wal-barad, wa naqqihi minal-khataya kama naqqaytath-thawbal-abyada minad-danas.',
     subcategoryIds: ['funeral_prayer'],
+    idTransliteration:
+        'Allāhummaghsilhu bil-mā\'i wats-tsalji wal-barad, wa naqqihi minal-khaṭāyā kamā naqqaytats-tsawbal-abyaḍa minad-danas.',
     translations: [
       'O Allah, wash him with water, snow, and hail, and cleanse him of sins as a white garment is cleansed of dirt.',
       'Ô Allah, lave-le avec l\'eau, la neige et la grêle, et purifie-le des fautes comme Tu purifies le vêtement blanc de la souillure.',
@@ -255,6 +269,8 @@ final kOccasionsEntries = <DuaEntry>[
     transliteration:
         'As-salamu \'alaykum ahlad-diyari minal-mu\'minina wal-muslimin, wa inna in sha\'allahu bikum lahiqun, as\'alullaha lana wa lakumul-\'afiyah.',
     subcategoryIds: ['visiting_graves'],
+    idTransliteration:
+        'As-salāmu \'alaykum ahlad-diyāri minal-mu\'minīna wal-muslimīn, wa innā in syā\'allāhu bikum lāḥiqūn, as\'alullāha lanā wa lakumul-\'āfiyah.',
     translations: [
       'Peace be upon you, people of these dwellings, among the believers and the Muslims. We, if Allah wills, will join you. I ask Allah for well-being for us and for you.',
       'Paix sur vous, habitants de ces demeures, croyants et musulmans. Nous, si Allah veut, vous rejoindrons. Je demande à Allah le salut pour nous et pour vous.',
@@ -281,6 +297,7 @@ final kOccasionsEntries = <DuaEntry>[
     sourceType: DuaSourceType.authenticHadith,
     transliteration: 'Inna lillahi ma akhadha, wa lahu ma a\'ta, wa kullun \'indahu bi-ajalin musamma.',
     subcategoryIds: ['offering_condolences'],
+    idTransliteration: 'Inna lillāhi mā akhadza, wa lahu mā a\'ṭā, wa kullun \'indahu bi-ajalin musammā.',
     translations: [
       'To Allah belongs what He has taken, and to Him belongs what He has given, and everything with Him has an appointed term.',
       'À Allah appartient ce qu\'Il a pris, et à Lui ce qu\'Il a donné, et toute chose auprès de Lui a un terme fixé.',
@@ -305,6 +322,7 @@ final kOccasionsEntries = <DuaEntry>[
     source: 'Sahih al-Bukhari 1032',
     sourceType: DuaSourceType.authenticHadith,
     transliteration: 'Allahumma sayyiban nafi\'a.',
+    idTransliteration: 'Allāhumma ṣayyiban nāfi\'ā.',
     subcategoryIds: ['when_rain_falls'],
     translations: [
       'O Allah, a beneficial downpour.',
@@ -330,6 +348,7 @@ final kOccasionsEntries = <DuaEntry>[
     source: 'Sahih al-Bukhari 1038; Sahih Muslim 71',
     sourceType: DuaSourceType.authenticHadith,
     transliteration: 'Mutirna bifadlillahi wa rahmatih.',
+    idTransliteration: 'Muṭirnā bifaḍlillāhi wa raḥmatih.',
     subcategoryIds: ['after_rain'],
     translations: [
       'We have been given rain by the grace and mercy of Allah.',
@@ -358,6 +377,8 @@ final kOccasionsEntries = <DuaEntry>[
     transliteration:
         'Allahumma inni as\'aluka khayraha, wa khayra ma fiha, wa khayra ma ursilat bih, wa a\'udhu bika min sharriha, wa sharri ma fiha, wa sharri ma ursilat bih.',
     subcategoryIds: ['strong_wind'],
+    idTransliteration:
+        'Allāhumma innī as\'aluka khayrahā, wa khayra mā fīhā, wa khayra mā ursilat bih, wa a\'ūdzu bika min syarrihā, wa syarri mā fīhā, wa syarri mā ursilat bih.',
     translations: [
       'O Allah, I ask You for its good, the good within it, and the good it was sent with, and I seek refuge in You from its evil, the evil within it, and the evil it was sent with.',
       'Ô Allah, je Te demande son bien, le bien qu\'elle contient et le bien avec lequel elle a été envoyée, et je cherche refuge auprès de Toi contre son mal, le mal qu\'elle contient et le mal avec lequel elle a été envoyée.',
@@ -384,6 +405,7 @@ final kOccasionsEntries = <DuaEntry>[
     sourceType: DuaSourceType.authenticHadith,
     transliteration: 'Subhanal-ladhi yusabbihur-ra\'du bihamdihi wal-mala\'ikatu min khifatih.',
     subcategoryIds: ['thunder'],
+    idTransliteration: 'Subḥānal-ladzī yusabbiḥur-ra\'du biḥamdihi wal-malā\'ikatu min khīfatih.',
     translations: [
       'Glory be to the One Whom the thunder praises, and the angels, out of fear of Him.',
       'Gloire à Celui que le tonnerre glorifie par Sa louange, ainsi que les anges, par crainte de Lui.',
@@ -409,6 +431,7 @@ final kOccasionsEntries = <DuaEntry>[
     sourceType: DuaSourceType.authenticHadith,
     transliteration: 'Yarhamukallah.',
     subcategoryIds: ['sneezing_and_responding'],
+    idTransliteration: 'Yarḥamukallāh.',
     translations: [
       'May Allah have mercy on you. The one who sneezed says "Praise be to Allah," and this is the reply.',
       'Qu\'Allah te fasse miséricorde. Celui qui éternue dit « Louange à Allah », et ceci est la réponse.',
@@ -434,6 +457,7 @@ final kOccasionsEntries = <DuaEntry>[
     sourceType: DuaSourceType.authenticHadith,
     transliteration: 'Jazakallahu khayran.',
     subcategoryIds: ['thanking_someone'],
+    idTransliteration: 'Jazākallāhu khayrā.',
     translations: [
       'May Allah reward you with good.',
       'Qu\'Allah te récompense en bien.',
@@ -459,6 +483,7 @@ final kOccasionsEntries = <DuaEntry>[
     sourceType: DuaSourceType.authenticHadith,
     transliteration: 'Ahabbakal-ladhi ahbabtani lah.',
     subcategoryIds: ['responding_to_kindness'],
+    idTransliteration: 'Aḥabbakal-ladzī aḥbabtanī lah.',
     translations: [
       'May the One for Whose sake you love me love you.',
       'Que Celui pour Lequel tu m\'aimes t\'aime.',
@@ -486,6 +511,8 @@ final kOccasionsEntries = <DuaEntry>[
     transliteration:
         'Subhanaka Allahumma wa bihamdik, ashhadu an la ilaha illa ant, astaghfiruka wa atubu ilayk.',
     subcategoryIds: ['ending_a_gathering'],
+    idTransliteration:
+        'Subḥānaka Allāhumma wa biḥamdik, asyhadu an lā ilāha illā ant, astaghfiruka wa atūbu ilayk.',
     translations: [
       'Glory and praise be to You, O Allah. I bear witness that there is no god but You. I seek Your forgiveness and I repent to You.',
       'Gloire et louange à Toi, ô Allah. J\'atteste qu\'il n\'y a de dieu que Toi. Je Te demande pardon et je me repens auprès de Toi.',

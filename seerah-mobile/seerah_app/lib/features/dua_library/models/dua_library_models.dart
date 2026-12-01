@@ -84,6 +84,10 @@ class DuaEntry {
   /// ids of every [DuaSubcategory] this entry appears under.
   final List<String> subcategoryIds;
 
+  /// Latin reading line in Indonesian spelling. Shown when Indonesian is
+  /// selected. English keeps its own spelling on the English text.
+  final String? idTransliteration;
+
   const DuaEntry({
     required this.id,
     required this.title,
@@ -96,6 +100,7 @@ class DuaEntry {
     required this.texts,
     required this.verifiedLanguages,
     required this.subcategoryIds,
+    this.idTransliteration,
   });
 
   /// Text for [langCode], falling back to English when that language
@@ -108,6 +113,15 @@ class DuaEntry {
     }
     final fallback = exact ?? texts['en']!;
     return (text: fallback, isPending: true);
+  }
+
+  /// Short label for lists. A verified translation is shown in that
+  /// language; anything still pending stays on the English title.
+  String displayTitle(String langCode) {
+    final shown = textFor(langCode);
+    if (shown.isPending) return title;
+    final text = shown.text.translation.trim();
+    return text.isEmpty ? title : text;
   }
 }
 

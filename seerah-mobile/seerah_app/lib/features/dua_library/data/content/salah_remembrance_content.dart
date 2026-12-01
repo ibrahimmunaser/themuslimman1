@@ -18,6 +18,8 @@ final kSalahRemembranceEntries = <DuaEntry>[
     sourceType: DuaSourceType.authenticHadith,
     transliteration:
         'Subhanaka Allahumma wa bihamdik, wa tabarakasmuk, wa ta\'ala jadduk, wa la ilaha ghayruk.',
+    idTransliteration:
+        'Subḥānaka Allāhumma wa biḥamdik, wa tabārakasmuk, wa ta\'ālā jadduk, wa lā ilāha ghayruk.',
     subcategoryIds: ['opening_supplications'],
     translations: [
       'Glory is to You, O Allah, and praise. Blessed is Your name, exalted is Your majesty, and there is no god but You.',
@@ -44,6 +46,7 @@ final kSalahRemembranceEntries = <DuaEntry>[
     sourceType: DuaSourceType.authenticHadith,
     repetitions: 3,
     transliteration: 'Subhana Rabbiyal-\'Adhim.',
+    idTransliteration: 'Subḥāna Rabbiyal-\'Aẓīm.',
     subcategoryIds: ['bowing'],
     translations: [
       'Glory be to my Lord, the Magnificent.',
@@ -69,6 +72,7 @@ final kSalahRemembranceEntries = <DuaEntry>[
     source: 'Sahih al-Bukhari 789; Sahih Muslim 392',
     sourceType: DuaSourceType.authenticHadith,
     transliteration: 'Sami\'allahu liman hamidah. Rabbana wa lakal-hamd.',
+    idTransliteration: 'Sami\'allāhu liman ḥamidah. Rabbanā wa lakal-ḥamd.',
     subcategoryIds: ['rising_from_bowing'],
     translations: [
       'Allah hears whoever praises Him. Our Lord, and to You belongs all praise.',
@@ -95,6 +99,7 @@ final kSalahRemembranceEntries = <DuaEntry>[
     sourceType: DuaSourceType.authenticHadith,
     repetitions: 3,
     transliteration: 'Subhana Rabbiyal-A\'la.',
+    idTransliteration: 'Subḥāna Rabbiyal-A\'lā.',
     subcategoryIds: ['prostration'],
     translations: [
       'Glory be to my Lord, the Most High.',
@@ -120,6 +125,7 @@ final kSalahRemembranceEntries = <DuaEntry>[
     source: 'Sunan Abi Dawud 874 (narrated by Hudhayfah)',
     sourceType: DuaSourceType.authenticHadith,
     transliteration: 'Rabbighfir li.',
+    idTransliteration: 'Rabbighfir lī.',
     subcategoryIds: ['between_prostrations'],
     translations: [
       'My Lord, forgive me.',
@@ -147,6 +153,8 @@ final kSalahRemembranceEntries = <DuaEntry>[
     sourceType: DuaSourceType.authenticHadith,
     transliteration:
         'Allahumma inni a\'udhu bika min \'adhabil-qabr, wa min \'adhabi jahannam, wa min fitnatil-mahya wal-mamat, wa min sharri fitnatil-masihid-dajjal.',
+    idTransliteration:
+        'Allāhumma innī a\'ūdzu bika min \'adzābil-qabr, wa min \'adzābi jahannam, wa min fitnatil-maḥyā wal-mamāt, wa min syarri fitnatil-masīḥid-dajjāl.',
     subcategoryIds: ['before_final_salam'],
     translations: [
       'O Allah, I seek refuge in You from the punishment of the grave, from the punishment of Hell, from the trials of life and death, and from the evil of the trial of the False Messiah.',
@@ -173,6 +181,7 @@ final kSalahRemembranceEntries = <DuaEntry>[
     sourceType: DuaSourceType.authenticHadith,
     repetitions: 100,
     transliteration: 'Subhanallahi wa bihamdih.',
+    idTransliteration: 'Subḥānallāhi wa biḥamdih.',
     subcategoryIds: ['praising_allah'],
     translations: [
       'Glory and praise be to Allah.',
@@ -198,6 +207,7 @@ final kSalahRemembranceEntries = <DuaEntry>[
     source: 'Sahih al-Bukhari 6406; Sahih Muslim 2694',
     sourceType: DuaSourceType.authenticHadith,
     transliteration: 'Subhanallahi wa bihamdih, Subhanallahil-\'Adhim.',
+    idTransliteration: 'Subḥānallāhi wa biḥamdih, Subḥānallāhil-\'Aẓīm.',
     subcategoryIds: ['glorifying_allah'],
     translations: [
       'Glory and praise be to Allah. Glory be to Allah, the Magnificent.',
@@ -226,6 +236,8 @@ final kSalahRemembranceEntries = <DuaEntry>[
     repetitions: 100,
     transliteration:
         'La ilaha illallahu wahdahu la sharika lah, lahu-l-mulku wa lahu-l-hamd, wa huwa \'ala kulli shay\'in qadir.',
+    idTransliteration:
+        'Lā ilāha illallāhu waḥdahu lā syarīka lah, lahul-mulku wa lahul-ḥamd, wa huwa \'alā kulli syay\'in qadīr.',
     subcategoryIds: ['declaring_oneness'],
     translations: [
       'There is no god but Allah alone, with no partner. His is the dominion and His is the praise, and He has power over all things.',
@@ -253,6 +265,8 @@ final kSalahRemembranceEntries = <DuaEntry>[
     sourceType: DuaSourceType.authenticHadith,
     transliteration:
         'Allahumma salli \'ala Muhammad wa \'ala ali Muhammad, kama sallayta \'ala Ibrahim wa \'ala ali Ibrahim, innaka Hamidun Majid. Allahumma barik \'ala Muhammad wa \'ala ali Muhammad, kama barakta \'ala Ibrahim wa \'ala ali Ibrahim, innaka Hamidun Majid.',
+    idTransliteration:
+        'Allāhumma ṣalli \'alā Muḥammad wa \'alā āli Muḥammad, kamā ṣallayta \'alā Ibrāhīm wa \'alā āli Ibrāhīm, innaka Ḥamīdun Majīd. Allāhumma bārik \'alā Muḥammad wa \'alā āli Muḥammad, kamā bārakta \'alā Ibrāhīm wa \'alā āli Ibrāhīm, innaka Ḥamīdun Majīd.',
     subcategoryIds: ['sending_blessings_prophet'],
     translations: [
       'O Allah, send blessings upon Muhammad and the family of Muhammad, as You sent blessings upon Ibrahim and the family of Ibrahim. You are Praiseworthy, Glorious. O Allah, bless Muhammad and the family of Muhammad, as You blessed Ibrahim and the family of Ibrahim. You are Praiseworthy, Glorious.',
@@ -278,6 +292,7 @@ final kSalahRemembranceEntries = <DuaEntry>[
     source: 'Sahih al-Bukhari 613; Sahih Muslim 385',
     sourceType: DuaSourceType.authenticHadith,
     transliteration: 'La hawla wa la quwwata illa billah.',
+    idTransliteration: 'Lā ḥawla wa lā quwwata illā billāh.',
     subcategoryIds: ['responding_to_adhan'],
     translations: [
       'There is no power and no strength except with Allah. Say this instead of repeating "Come to the prayer" and "Come to success."',
@@ -305,6 +320,8 @@ final kSalahRemembranceEntries = <DuaEntry>[
     sourceType: DuaSourceType.authenticHadith,
     transliteration:
         'Allahumma Rabba hadhihid-da\'watit-tammah, was-salatil-qa\'imah, ati Muhammadan al-wasilata wal-fadilah, wab\'athhu maqaman mahmudan alladhi wa\'adtah.',
+    idTransliteration:
+        'Allāhumma Rabba hādzihid-da\'watit-tāmmah, waṣ-ṣalātil-qā\'imah, āti Muḥammadan al-wasīlata wal-faḍīlah, wab\'ats-hu maqāman maḥmūdan alladzī wa\'adtah.',
     subcategoryIds: ['after_the_adhan'],
     translations: [
       'O Allah, Lord of this perfect call and the established prayer, grant Muhammad the means and the virtue, and raise him to the praiseworthy station You have promised him.',
@@ -332,6 +349,8 @@ final kSalahRemembranceEntries = <DuaEntry>[
     sourceType: DuaSourceType.authenticHadith,
     transliteration:
         'Allahumma aj\'al fi qalbi nuran, wa fi lisani nuran, wa fi sam\'i nuran, wa fi basari nuran.',
+    idTransliteration:
+        'Allāhumma aj\'al fī qalbī nūran, wa fī lisānī nūran, wa fī sam\'ī nūran, wa fī baṣarī nūran.',
     subcategoryIds: ['going_to_mosque'],
     translations: [
       'O Allah, place light in my heart, light on my tongue, light in my hearing, and light in my sight.',
@@ -357,6 +376,7 @@ final kSalahRemembranceEntries = <DuaEntry>[
     source: 'Sahih Muslim 713',
     sourceType: DuaSourceType.authenticHadith,
     transliteration: 'Allahummaftah li abwaba rahmatik.',
+    idTransliteration: 'Allāhummaftaḥ lī abwāba raḥmatik.',
     subcategoryIds: ['entering_mosque'],
     translations: [
       'O Allah, open for me the gates of Your mercy.',
@@ -382,6 +402,7 @@ final kSalahRemembranceEntries = <DuaEntry>[
     source: 'Sahih Muslim 713',
     sourceType: DuaSourceType.authenticHadith,
     transliteration: 'Allahumma inni as\'aluka min fadlik.',
+    idTransliteration: 'Allāhumma innī as\'aluka min faḍlik.',
     subcategoryIds: ['leaving_mosque'],
     translations: [
       'O Allah, I ask You of Your bounty.',

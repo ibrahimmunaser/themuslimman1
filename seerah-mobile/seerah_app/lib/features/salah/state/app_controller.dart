@@ -3,6 +3,7 @@ import 'dart:io';
 
 import 'package:device_info_plus/device_info_plus.dart';
 import 'package:seerah_app/core/app_log.dart';
+import 'package:seerah_app/core/app_splash.dart';
 import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:timezone/timezone.dart' as tz;
@@ -307,7 +308,17 @@ class AppController extends ChangeNotifier with WidgetsBindingObserver {
       await _refreshDeviceLocation(silent: true, mayPrompt: false);
     }
 
-    await recalculateAndReschedule();
+    if (AppSplash.playing) {
+      // The opening animation is on screen. Work out today's times now so
+      // the screens are ready, and write the reminders once the animation
+      // has left: rewriting them is the slowest part of startup and made
+      // the animation stutter. The reminders written on the previous run
+      // stay in place until then, so nothing is missed in between.
+      _calculateToday();
+      unawaited(AppSplash.settled.then((_) => recalculateAndReschedule()));
+    } else {
+      await recalculateAndReschedule();
+    }
 
     // Re-mirror the persisted guard selection to the native side on every
     // launch — cheap, and guards against the native-only prefs file ever
@@ -547,16 +558,26 @@ class AppController extends ChangeNotifier with WidgetsBindingObserver {
     }
   }
 
-  Future<void> _recalculateAndRescheduleOnce() async {
+  /// Works out today's prayer times. Returns whether a location is set.
+  bool _calculateToday() {
     _cachedNextPrayer = null;
-    if (_settings.hasLocation && _settings.timezone != null) {
-      try {
-        _today = prayerTimeService.calculateForDate(_settings, nowInUserZone());
-        _statusMessage = null;
-      } catch (e) {
-        _today = null;
-        _statusMessage = 'Could not calculate prayer times: $e';
-      }
+    if (!(_settings.hasLocation && _settings.timezone != null)) {
+      _today = null;
+      _statusMessage = 'Set your location to see prayer times.';
+      return false;
+    }
+    try {
+      _today = prayerTimeService.calculateForDate(_settings, nowInUserZone());
+      _statusMessage = null;
+    } catch (e) {
+      _today = null;
+      _statusMessage = 'Could not calculate prayer times: $e';
+    }
+    return true;
+  }
+
+  Future<void> _recalculateAndRescheduleOnce() async {
+    if (_calculateToday()) {
       try {
         await schedulerService.rescheduleAll(_settings);
       } catch (e) {
@@ -570,9 +591,7 @@ class AppController extends ChangeNotifier with WidgetsBindingObserver {
       }
       _nextReminder = schedulerService.nextScheduledReminder();
     } else {
-      _today = null;
       _nextReminder = null;
-      _statusMessage = 'Set your location to see prayer times.';
     }
     _schedulePrayerWatch();
     notifyListeners();

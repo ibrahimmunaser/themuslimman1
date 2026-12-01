@@ -3,8 +3,9 @@
 ///
 /// [translations] is the meaning in this order:
 /// en, fr, id, ms, zh, ru, sw, es, de, tr, hi, ur, bn, fa.
-/// Arabic uses the vocalized [arabic] itself. English also carries the
-/// Latin transliteration.
+/// Arabic uses the vocalized [arabic] itself. English carries the Latin
+/// transliteration, and [idTransliteration] is the same wording in
+/// Indonesian spelling.
 library;
 
 import '../../models/dua_library_models.dart';
@@ -36,6 +37,7 @@ DuaEntry citedDua({
   String? repetitionSource,
   String? repetitionLabel,
   required String transliteration,
+  required String idTransliteration,
   required List<String> translations,
   required List<String> subcategoryIds,
 }) {
@@ -54,12 +56,17 @@ DuaEntry citedDua({
     repetitions: repetitions,
     repetitionSource: repetitionSource,
     repetitionLabel: repetitionLabel,
+    idTransliteration: idTransliteration,
     texts: {
       'ar': DuaLanguageText(translation: arabic),
       for (var i = 0; i < _meaningLangs.length; i++)
         _meaningLangs[i]: DuaLanguageText(
           translation: translations[i],
-          transliteration: i == 0 ? transliteration : null,
+          transliteration: i == 0
+              ? transliteration
+              : i == 2
+              ? idTransliteration
+              : null,
         ),
     },
     verifiedLanguages: {'ar', ..._meaningLangs},

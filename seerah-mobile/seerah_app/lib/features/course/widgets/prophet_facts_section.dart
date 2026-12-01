@@ -6,6 +6,8 @@ import 'package:flutter/material.dart' hide Text;
 import 'package:seerah_app/core/widgets/localized_text.dart';
 import 'package:flutter/services.dart' show rootBundle;
 
+import '../../../core/theme/app_colors.dart';
+
 /// Rotating "Did you know / Miracles / Prophecies" cards, mirroring the
 /// website widgets: all three fade out together, swap to a new random
 /// entry, and fade back in every [_displayDuration].
@@ -143,22 +145,15 @@ class _ProphetFactsSectionState extends State<ProphetFactsSection> {
       return (translated ?? base).toUpperCase();
     }
 
-    Widget card({
-      required String key,
-      required String title,
-      required Color accent,
-      required Color bg,
-      required Color text,
-      required Color sub,
-    }) {
+    Widget card({required String key, required String title}) {
       final list = _data[key]!;
       final e = list[(_index[key] ?? 0).clamp(0, list.length - 1)];
       return _FactCard(
         title: title,
-        accent: accent,
-        bg: bg,
-        textColor: text,
-        subColor: sub,
+        accent: AppColors.gold,
+        bg: AppColors.card,
+        textColor: AppColors.textPrimary,
+        subColor: AppColors.textSecondary,
         entry: e,
         visible: _visible,
         rtl: isRtl,
@@ -170,30 +165,24 @@ class _ProphetFactsSectionState extends State<ProphetFactsSection> {
         card(
           key: 'facts',
           title: tr('DID YOU KNOW?', 'هل تعلم؟', 'LE SAVIEZ-VOUS ?'),
-          accent: const Color(0xFFD4A017),
-          bg: const Color(0xFF1A1409),
-          text: const Color(0xFFE8E4F0),
-          sub: const Color(0xFF9E9AAC),
         ),
         const SizedBox(height: 12),
         card(
           key: 'miracles',
-          title: tr('MIRACLES OF THE PROPHET ﷺ', 'معجزات النبي ﷺ',
-              'MIRACLES DU PROPHÈTE ﷺ'),
-          accent: const Color(0xFF7DD3FC),
-          bg: const Color(0xFF0A1520),
-          text: const Color(0xFFC8E4F8),
-          sub: const Color(0xFF7AAAC4),
+          title: tr(
+            'MIRACLES OF THE PROPHET ﷺ',
+            'معجزات النبي ﷺ',
+            'MIRACLES DU PROPHÈTE ﷺ',
+          ),
         ),
         const SizedBox(height: 12),
         card(
           key: 'prophecies',
-          title: tr('PROPHECIES OF THE PROPHET ﷺ', 'نبوءات النبي ﷺ',
-              'PROPHÉTIES DU PROPHÈTE ﷺ'),
-          accent: const Color(0xFF6EE7B7),
-          bg: const Color(0xFF0A1A10),
-          text: const Color(0xFFC8F0DA),
-          sub: const Color(0xFF7ABFA0),
+          title: tr(
+            'PROPHECIES OF THE PROPHET ﷺ',
+            'نبوءات النبي ﷺ',
+            'PROPHÉTIES DU PROPHÈTE ﷺ',
+          ),
         ),
       ],
     );

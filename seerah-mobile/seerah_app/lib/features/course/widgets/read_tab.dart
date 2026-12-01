@@ -10,6 +10,7 @@ import '../../../core/providers/progress_provider.dart';
 import '../../../core/theme/app_colors.dart';
 import '../../../l10n/app_strings.dart';
 import '../data/revised_key_facts.dart';
+import '../utils/id_text.dart';
 
 class ReadTab extends ConsumerStatefulWidget {
   final int partNumber;
@@ -245,10 +246,12 @@ class _ReadTabState extends ConsumerState<ReadTab> {
                 return _EmptySection(section: sections[_activeSection], lang: lang);
               }
 
+              final shown = prepareIndonesianText(lang, text);
+
               // Key Facts: plain newline-separated sentences → individual fact cards
               if (_activeSection == 1) {
                 return _KeyFactsList(
-                  text: _prepareFacts(widget.partNumber, lang, text),
+                  text: _prepareFacts(widget.partNumber, lang, shown),
                   controller: _scrollController,
                   onLaidOut: () {
                     WidgetsBinding.instance.addPostFrameCallback((_) {
@@ -259,7 +262,7 @@ class _ReadTabState extends ConsumerState<ReadTab> {
               }
 
               return _LessonNotes(
-                text: _prepareLesson(lang, text),
+                text: _prepareLesson(lang, shown),
                 lang: lang,
                 controller: _scrollController,
               );
@@ -509,6 +512,13 @@ Map<int, String>? _revisedFactsEn;
 /// English Key Facts were revised in the course source. Until the server
 /// returns that same text, the phone uses the bundled revision.
 String _prepareFacts(int partNumber, String lang, String text) {
+  if (lang == 'id') {
+    // A few packs glued the next fact onto the previous sentence.
+    return text.replaceAllMapped(
+      RegExp(r'\.([A-ZÁÉÍÓÚĀ])'),
+      (m) => '.\n${m[1]}',
+    );
+  }
   if (lang != 'en') return text;
   _revisedFactsEn ??= (jsonDecode(revisedKeyFactsJson) as Map<String, dynamic>)
       .map((key, value) => MapEntry(int.parse(key), value as String));

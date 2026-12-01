@@ -1,4 +1,4 @@
-import 'dart:async' show unawaited;
+import 'dart:async' show Timer, unawaited;
 import 'dart:io' show Platform;
 
 import 'package:flutter/foundation.dart';
@@ -27,6 +27,7 @@ import 'core/router/app_router.dart';
 import 'core/sentry_filter.dart';
 import 'core/theme/app_colors.dart';
 import 'core/theme/app_theme.dart';
+import 'core/widgets/animated_splash.dart';
 import 'features/salah/salah_section.dart';
 import 'features/salah/state/app_controller.dart';
 
@@ -111,6 +112,7 @@ Future<void> _runApp() async {
   bool needsOnboarding = false;
   bool onboardingIsNewInstall = true;
   bool needsDuaFeatureIntro = false;
+  var startupFinished = false;
   try {
     // Every step is individually guarded: a failure in one (e.g. secure
     // storage on a quirky device) is recorded and replaced by a safe
@@ -188,11 +190,18 @@ Future<void> _runApp() async {
             : Brightness.dark,
       ),
     );
+    startupFinished = true;
   } finally {
-    // Always remove the splash, even if init throws — prevents an infinite
-    // splash hang on startup failure.
-    FlutterNativeSplash.remove();
+    // On a normal start the animated opening (AnimatedSplash) takes the
+    // still launch image down once its own logo is ready, so the two join
+    // without a gap. If startup threw, take it down here so the app can
+    // never hang on the launch image.
+    if (!startupFinished) FlutterNativeSplash.remove();
   }
+  // Safety net: the launch image always comes down, even if the animated
+  // opening never gets to build.
+  Timer(const Duration(seconds: 3), FlutterNativeSplash.remove);
+  AppSplash.begin();
 
   runApp(
     ProviderScope(
@@ -223,6 +232,9 @@ class SeerahApp extends ConsumerStatefulWidget {
 class _SeerahAppState extends ConsumerState<SeerahApp>
     with WidgetsBindingObserver {
   AppController? _salahController;
+
+  /// False while the opening animation is still covering the app.
+  bool _splashDone = false;
 
   @override
   void initState() {
@@ -290,7 +302,13 @@ class _SeerahAppState extends ConsumerState<SeerahApp>
           AppLog.info('Salah controller ready', {
             'boot_ms': DateTime.now().difference(bootStart).inMilliseconds,
           });
-          if (mounted) setState(() => _salahController = controller);
+          // Hand the controller to the screens at the calm beat of the
+          // opening animation: the first Salah build is a heavy one, and
+          // landing mid-motion made the animation stutter. Scheduling and
+          // prayer calls are already live at this point.
+          return AppSplash.quiet.then((_) {
+            if (mounted) setState(() => _salahController = controller);
+          });
         });
       }).catchError((Object e, StackTrace st) {
         AppLog.error('Salah controller failed to start', {
@@ -442,7 +460,20 @@ class _SeerahAppState extends ConsumerState<SeerahApp>
             textDirection: isRtlCourseLang(lang)
                 ? TextDirection.rtl
                 : TextDirection.ltr,
-            child: wrapped,
+            // The Stack stays in place after the opening animation ends so
+            // the routed content keeps its position in the tree.
+            child: Stack(
+              fit: StackFit.expand,
+              children: [
+                wrapped,
+                if (!_splashDone)
+                  AnimatedSplash(
+                    onDone: () {
+                      if (mounted) setState(() => _splashDone = true);
+                    },
+                  ),
+              ],
+            ),
           ),
         );
       },
