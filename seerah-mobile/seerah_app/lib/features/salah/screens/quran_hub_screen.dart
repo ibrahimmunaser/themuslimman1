@@ -241,7 +241,10 @@ class _QuranHubScreenState extends State<QuranHubScreen> {
           ),
         ],
       ),
-      body: CustomScrollView(
+      body: SafeArea(
+        top: false,
+        bottom: false,
+        child: CustomScrollView(
         slivers: [
           SliverPadding(
             padding: const EdgeInsets.fromLTRB(16, 14, 16, 0),
@@ -306,6 +309,7 @@ class _QuranHubScreenState extends State<QuranHubScreen> {
             sliver: _browseByJuz ? _juzSliver() : _surahSliver(),
           ),
         ],
+        ),
       ),
     );
   }
@@ -402,9 +406,11 @@ class _QuranHubScreenState extends State<QuranHubScreen> {
 
   Widget _buildWeeklyTracker() {
     final now = DateTime.now();
-    final dayLetters = quranLang(context) == 'ar'
-        ? ['ن', 'ث', 'ر', 'خ', 'ج', 'س', 'ح']
-        : ['M', 'T', 'W', 'T', 'F', 'S', 'S'];
+    final dayLetters = switch (quranLang(context)) {
+      'ar' => ['ن', 'ث', 'ر', 'خ', 'ج', 'س', 'ح'],
+      'id' => ['Sen', 'Sel', 'Rab', 'Kam', 'Jum', 'Sab', 'Min'],
+      _ => ['M', 'T', 'W', 'T', 'F', 'S', 'S'],
+    };
     return Card(
       child: Padding(
         padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 14),

@@ -839,9 +839,27 @@ const Map<String, List<String>> _p = {
     'नमाज़',
     'নামাজ',
     'نماز',
-    'Намаз',
+    'Намаز',
     '礼拜',
     'Swala',
+  ],
+  // Status-bar ticker. The banner title is separate; this is the short
+  // line Android announces when the reminder arrives.
+  'Prayer time': [
+    'وقت الصلاة',
+    'Heure de la prière',
+    'Hora de la oración',
+    'Gebetszeit',
+    'Namaz vakti',
+    'نماز کا وقت',
+    'Waktu salat',
+    'Waktu solat',
+    'नमाज़ का समय',
+    'নামাজের সময়',
+    'وقت نماز',
+    'Время намаза',
+    '礼拜时间',
+    'Wakati wa swala',
   ],
   'Quran': [
     'القرآن',

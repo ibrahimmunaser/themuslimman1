@@ -177,7 +177,11 @@ class _SettingsScreenState extends State<SettingsScreen> with RouteAware {
                     ListTile(
                       leading: const Icon(Icons.location_on_outlined),
                       title: settings.locationLabel != null
-                          ? PlaceText(settings.locationLabel!)
+                          ? FittedBox(
+                              fit: BoxFit.scaleDown,
+                              alignment: AlignmentDirectional.centerStart,
+                              child: PlaceText(settings.locationLabel!),
+                            )
                           : const Text('Not set'),
                       subtitle: Text(settings.locationSource.displayName),
                     ),
@@ -197,35 +201,53 @@ class _SettingsScreenState extends State<SettingsScreen> with RouteAware {
                     const Divider(height: 1),
                     Padding(
                       padding: const EdgeInsets.all(8),
-                      child: Row(
-                        children: [
-                          Expanded(
-                            child: TextButton.icon(
-                              onPressed: () async {
-                                final status = await controller
-                                    .useCurrentLocation();
-                                if (!context.mounted) return;
-                                showLocationStatusFeedback(context, status);
-                              },
-                              icon: const Icon(Icons.my_location, size: 18),
-                              label: const Text('Use current location'),
+                      child: LayoutBuilder(
+                        builder: (context, constraints) {
+                          final useCurrent = TextButton.icon(
+                            onPressed: () async {
+                              final status = await controller
+                                  .useCurrentLocation();
+                              if (!context.mounted) return;
+                              showLocationStatusFeedback(context, status);
+                            },
+                            icon: const Icon(Icons.my_location, size: 18),
+                            label: const Text(
+                              'Use current location',
+                              maxLines: 1,
+                              overflow: TextOverflow.ellipsis,
                             ),
-                          ),
-                          Expanded(
-                            child: TextButton.icon(
-                              onPressed: () => Navigator.of(context).push(
-                                MaterialPageRoute(
-                                  builder: (_) => const ManualLocationScreen(),
-                                ),
+                          );
+                          final setManually = TextButton.icon(
+                            onPressed: () => Navigator.of(context).push(
+                              MaterialPageRoute(
+                                builder: (_) => const ManualLocationScreen(),
                               ),
-                              icon: const Icon(
-                                Icons.edit_location_alt_outlined,
-                                size: 18,
-                              ),
-                              label: const Text('Set manually'),
                             ),
-                          ),
-                        ],
+                            icon: const Icon(
+                              Icons.edit_location_alt_outlined,
+                              size: 18,
+                            ),
+                            label: const Text(
+                              'Set manually',
+                              maxLines: 1,
+                              overflow: TextOverflow.ellipsis,
+                            ),
+                          );
+                          // Two buttons side by side wrap "Use current
+                          // location" on a phone. Stack them instead.
+                          if (constraints.maxWidth < 520) {
+                            return Column(
+                              crossAxisAlignment: CrossAxisAlignment.stretch,
+                              children: [useCurrent, setManually],
+                            );
+                          }
+                          return Row(
+                            children: [
+                              Expanded(child: useCurrent),
+                              Expanded(child: setManually),
+                            ],
+                          );
+                        },
                       ),
                     ),
                   ],

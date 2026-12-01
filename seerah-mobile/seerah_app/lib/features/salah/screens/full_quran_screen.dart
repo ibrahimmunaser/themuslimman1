@@ -531,7 +531,11 @@ class _FullQuranScreenState extends State<FullQuranScreen> {
         title: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
-            Text(qc(context, 'fullTitle')),
+            FittedBox(
+              fit: BoxFit.scaleDown,
+              alignment: AlignmentDirectional.centerStart,
+              child: Text(qc(context, 'fullTitle')),
+            ),
             if (currentName.isNotEmpty)
               Text(
                 '$currentName \u2022 ${qc(context, 'verse')} $_currentVerse',
@@ -562,7 +566,10 @@ class _FullQuranScreenState extends State<FullQuranScreen> {
           ),
         ],
       ),
-      body: FutureBuilder<void>(
+      body: SafeArea(
+        top: false,
+        bottom: false,
+        child: FutureBuilder<void>(
         future: _initFuture,
         builder: (context, snapshot) {
           if (snapshot.connectionState == ConnectionState.waiting) {
@@ -591,6 +598,7 @@ class _FullQuranScreenState extends State<FullQuranScreen> {
             },
           );
         },
+      ),
       ),
     );
   }

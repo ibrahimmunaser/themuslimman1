@@ -569,7 +569,7 @@ class LocalNotificationService implements NotificationScheduler {
             ? const RawResourceAndroidNotificationSound('seerah_beep')
             : null,
         enableVibration: vibrate,
-        ticker: 'Prayer time',
+        ticker: translateSalah(salahLang, 'Prayer time'),
         audioAttributesUsage: callStyle
             ? AudioAttributesUsage.notificationRingtone
             : AudioAttributesUsage.notification,
@@ -857,7 +857,7 @@ class LocalNotificationService implements NotificationScheduler {
   /// vibration, and the call screen. This channel only makes the
   /// notification appear at the top.
   NotificationDetails _voluntaryDetails() {
-    return const NotificationDetails(
+    return NotificationDetails(
       android: AndroidNotificationDetails(
         voluntaryChannelId,
         voluntaryChannelName,
@@ -866,7 +866,7 @@ class LocalNotificationService implements NotificationScheduler {
         priority: Priority.high,
         category: AndroidNotificationCategory.reminder,
         visibility: NotificationVisibility.public,
-        ticker: 'Prayer time',
+        ticker: translateSalah(salahLang, 'Prayer time'),
       ),
       iOS: DarwinNotificationDetails(
         presentAlert: true,

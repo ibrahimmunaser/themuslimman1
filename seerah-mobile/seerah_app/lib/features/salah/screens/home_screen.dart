@@ -238,6 +238,10 @@ class _HomeScreenState extends State<HomeScreen> {
                 // to edge. Height never scales the width.
                 final wide = constraints.maxWidth > 640;
                 final columnWidth = wide ? 560.0 : constraints.maxWidth;
+                // Landscape and split-screen are shorter than the stacked
+                // card. Let that page scroll instead of painting an overflow
+                // stripe across the countdown.
+                final short = constraints.maxHeight < 420;
                 return RefreshIndicator(
                   onRefresh: controller.recalculateAndReschedule,
                   child: ScrollConfiguration(
@@ -249,11 +253,12 @@ class _HomeScreenState extends State<HomeScreen> {
                       child: Align(
                         alignment: Alignment.topCenter,
                         child: SizedBox(
-                          height: constraints.maxHeight,
+                          height: short ? null : constraints.maxHeight,
                           width: columnWidth,
                           child: _HomeBody(
                             height: constraints.maxHeight,
                             width: columnWidth,
+                            compact: short,
                           ),
                         ),
                       ),
@@ -368,8 +373,13 @@ void _showAlertMeaning(String key, PrayerAlertMode mode) {
 class _HomeBody extends StatelessWidget {
   final double height;
   final double width;
+  final bool compact;
 
-  const _HomeBody({required this.height, required this.width});
+  const _HomeBody({
+    required this.height,
+    required this.width,
+    this.compact = false,
+  });
 
   @override
   Widget build(BuildContext context) {
@@ -386,6 +396,7 @@ class _HomeBody extends StatelessWidget {
         _lerp(room, 6, 12),
       ),
       child: Column(
+        mainAxisSize: compact ? MainAxisSize.min : MainAxisSize.max,
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
           _HijriDateLine(controller: controller),
@@ -398,10 +409,28 @@ class _HomeBody extends StatelessWidget {
             _CallScreenOverlayBanner(controller: controller),
             SizedBox(height: gap),
           ],
-          _NextPrayerCard(controller: controller, room: room),
+          _NextPrayerCard(
+            controller: controller,
+            room: room,
+            compact: compact,
+          ),
           SizedBox(height: gap),
           if (controller.today != null)
-            Expanded(child: _TodayCard(controller: controller, room: room))
+            compact
+                ? _TodayCard(
+                    controller: controller,
+                    room: room,
+                    compact: true,
+                  )
+                : Expanded(
+                    child: Align(
+                      alignment: Alignment.topCenter,
+                      child: _TodayCard(
+                        controller: controller,
+                        room: room,
+                      ),
+                    ),
+                  )
           else
             _LocationNeededCard(controller: controller),
         ],
@@ -413,12 +442,31 @@ class _HomeBody extends StatelessWidget {
 class _TodayCard extends StatelessWidget {
   final AppController controller;
   final double room;
+  final bool compact;
 
-  const _TodayCard({required this.controller, required this.room});
+  const _TodayCard({
+    required this.controller,
+    required this.room,
+    this.compact = false,
+  });
 
   @override
   Widget build(BuildContext context) {
-    return Card(
+    return LayoutBuilder(
+      builder: (context, constraints) {
+        final bounded =
+            !compact && constraints.maxHeight.isFinite;
+        final rowCount = controller.voluntaryTimes == null ? 5 : 7;
+        // Chrome above the rows: card padding, the Today header, and the gap.
+        const chrome = 64.0;
+        final listSpace = bounded
+            ? (constraints.maxHeight - chrome).clamp(0.0, 10000.0)
+            : rowCount * 52.0;
+        final perRow = rowCount == 0 ? 52.0 : listSpace / rowCount;
+        // Cap a tall screen so the rows stay a normal height and the card
+        // ends under the last prayer instead of leaving an empty box.
+        final slot = bounded ? (perRow > 52 ? 52.0 : perRow) : null;
+        return Card(
       margin: EdgeInsets.zero,
       shape: RoundedRectangleBorder(
         borderRadius: BorderRadius.circular(12),
@@ -427,6 +475,7 @@ class _TodayCard extends StatelessWidget {
       child: Padding(
         padding: EdgeInsets.fromLTRB(12, _lerp(room, 8, 14), 12, 8),
         child: Column(
+          mainAxisSize: MainAxisSize.min,
           crossAxisAlignment: CrossAxisAlignment.stretch,
           children: [
             Row(
@@ -515,43 +564,27 @@ class _TodayCard extends StatelessWidget {
               ],
             ),
             SizedBox(height: _lerp(room, 4, 8)),
-            Expanded(
-              child: KeyedSubtree(
-                key: AppTourTargets.prayers,
-                child: LayoutBuilder(
-                builder: (context, constraints) {
-                  final rowCount = controller.voluntaryTimes == null
-                      ? 5
-                      : 7;
-                  // Share whatever height is left. Cap each row so a tall
-                  // phone doesn't turn the bars into huge blocks; never
-                  // scale the card's width.
-                  final raw = constraints.maxHeight / rowCount;
-                  final slot = raw > 52 ? 52.0 : raw;
-                  return Column(
-                    children: [
-                      PrayerTimesList(
-                        day: controller.today!,
-                        highlighted: _highlightOnSchedule(
-                          controller.nextPrayer,
-                          controller.today!.date,
-                        ),
-                        voluntaryTimes: controller.voluntaryTimes,
-                        now: controller.nowInUserZone(),
-                        settings: controller.settings,
-                        onCycleAlert: (key) => _cycleAlert(context, controller, key),
-                        slotHeight: slot,
-                      ),
-                      const Spacer(),
-                    ],
-                  );
-                },
-              ),
+            KeyedSubtree(
+              key: AppTourTargets.prayers,
+              child: PrayerTimesList(
+                day: controller.today!,
+                highlighted: _highlightOnSchedule(
+                  controller.nextPrayer,
+                  controller.today!.date,
+                ),
+                voluntaryTimes: controller.voluntaryTimes,
+                now: controller.nowInUserZone(),
+                settings: controller.settings,
+                onCycleAlert: (key) =>
+                    _cycleAlert(context, controller, key),
+                slotHeight: slot,
               ),
             ),
           ],
         ),
       ),
+    );
+      },
     );
   }
 }
@@ -605,8 +638,13 @@ SalahPrayer? _highlightOnSchedule(
 class _NextPrayerCard extends StatelessWidget {
   final AppController controller;
   final double room;
+  final bool compact;
 
-  const _NextPrayerCard({required this.controller, this.room = 1});
+  const _NextPrayerCard({
+    required this.controller,
+    this.room = 1,
+    this.compact = false,
+  });
 
   @override
   Widget build(BuildContext context) {
@@ -621,11 +659,12 @@ class _NextPrayerCard extends StatelessWidget {
             next.value.day != today.day);
     final nameStyle = TextStyle(
       color: AppColors.textPrimary,
-      fontSize: _lerp(room, 24, 32),
+      fontSize: compact ? 22 : _lerp(room, 24, 32),
       fontWeight: FontWeight.w700,
       height: 1.1,
     );
-    final padV = _lerp(room, 8, 14);
+    final padV = compact ? 8.0 : _lerp(room, 8, 14);
+    final location = controller.settings.locationLabel;
 
     return Container(
       padding: EdgeInsets.fromLTRB(20, padV, 20, padV),
@@ -639,6 +678,65 @@ class _NextPrayerCard extends StatelessWidget {
               'Prayer times unavailable.\nPlease set your location.',
               style: TextStyle(color: AppColors.textPrimary, fontSize: 16),
               textAlign: TextAlign.center,
+            )
+          : compact
+          ? Row(
+              children: [
+                Expanded(
+                  child: Column(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [
+                      Text(
+                        'Next Prayer',
+                        style: TextStyle(
+                          color: AppColors.gold,
+                          fontSize: 12,
+                          letterSpacing: 1.1,
+                        ),
+                      ),
+                      const SizedBox(height: 2),
+                      Wrap(
+                        crossAxisAlignment: WrapCrossAlignment.center,
+                        children: [
+                          if (isTomorrow) ...[
+                            Text('Tomorrow', style: nameStyle),
+                            Text(' · ', style: nameStyle),
+                          ],
+                          Text(next.key.displayName, style: nameStyle),
+                        ],
+                      ),
+                      Text(
+                        formatTime(next.value),
+                        style: TextStyle(
+                          color: AppColors.textPrimary,
+                          fontSize: 16,
+                          fontWeight: FontWeight.w500,
+                        ),
+                      ),
+                      if (location != null) ...[
+                        const SizedBox(height: 2),
+                        FittedBox(
+                          fit: BoxFit.scaleDown,
+                          alignment: Alignment.centerLeft,
+                          child: PlaceText(
+                            location,
+                            style: TextStyle(
+                              color: AppColors.textPrimary,
+                              fontSize: 12,
+                            ),
+                          ),
+                        ),
+                      ],
+                    ],
+                  ),
+                ),
+                const SizedBox(width: 12),
+                _CountdownRing(
+                  controller: controller,
+                  target: next.value,
+                  diameter: 52,
+                ),
+              ],
             )
           : Column(
               children: [

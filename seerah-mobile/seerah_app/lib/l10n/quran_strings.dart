@@ -215,7 +215,7 @@ const _tr = <String, List<String>>{
     'Batalkan semua ayat yang dipilih di surah ini.',
     'Hapus ayat yang dipilih',
     'Ketik ini untuk membatalkan semua ayat yang dipilih di Al-Qur’an.',
-    'Batalkan semua', 'Font Al-Qur’an',
+    'Batalkan semua', 'Huruf Al-Qur’an',
     'Kaligrafi mushaf Utsmani tradisional',
     'Gaya Naskh klasik, sangat mudah dibaca',
     'Naskh yang lebih sederhana dan modern',
