@@ -6,6 +6,7 @@ import '../../../core/theme/app_colors.dart';
 import '../../../l10n/app_strings.dart';
 import '../../../l10n/salah_phrases.dart';
 import '../models/dua_library_models.dart';
+import 'allah_names_screen.dart';
 import '../providers/dua_favorites_provider.dart';
 
 /// Latin reading line under the Arabic. The selected language's own
@@ -374,6 +375,7 @@ class _DuaCard extends ConsumerWidget {
                               color: note,
                             ),
                           ),
+                          NamesInDua(arabic: entry.arabic),
                           if (entry.repetitionSource != null) ...[
                             const SizedBox(height: 6),
                             Text(

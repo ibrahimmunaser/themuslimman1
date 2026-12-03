@@ -269,7 +269,10 @@ class _SettingsScreenState extends State<SettingsScreen> with RouteAware {
                         selected: settings.calculationMethod,
                         labelOf: (v) => v.displayName,
                         onSelected: (v) => controller.updateSettings(
-                          settings.copyWith(calculationMethod: v),
+                          settings.copyWith(
+                            calculationMethod: v,
+                            calculationMethodChosenManually: true,
+                          ),
                         ),
                       ),
                     ),
@@ -584,6 +587,20 @@ class _SettingsScreenState extends State<SettingsScreen> with RouteAware {
                         ),
                       ),
                     ],
+                  ),
+                ),
+              ),
+              const SizedBox(height: 16),
+              Card(
+                child: SwitchListTile(
+                  key: const ValueKey('period-mode-switch'),
+                  title: const Text('Period mode'),
+                  subtitle: const Text(
+                    'Prayer reminders pause. Qur\'an, du\'a, and Seerah stay open.',
+                  ),
+                  value: settings.periodMode,
+                  onChanged: (on) => controller.updateSettings(
+                    settings.copyWith(periodMode: on),
                   ),
                 ),
               ),

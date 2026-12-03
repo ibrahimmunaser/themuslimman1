@@ -1,6 +1,11 @@
 import 'dart:async';
+import 'dart:math' as math;
 
+import 'package:cached_network_image/cached_network_image.dart';
 import 'package:flutter/material.dart' hide Text;
+import 'package:flutter/rendering.dart';
+import 'package:flutter/scheduler.dart';
+import 'package:flutter/services.dart';
 import 'package:flutter_animate/flutter_animate.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
@@ -27,10 +32,66 @@ import '../dua_library/screens/dua_entry_detail_screen.dart';
 import '../salah/navigation.dart';
 import '../salah/screens/full_quran_screen.dart';
 import '../salah/screens/qibla_screen.dart';
-import '../salah/screens/settings_screen.dart';
 import '../salah/screens/surah_reader_screen.dart';
 import 'app_tour.dart';
 import 'tour_glances.dart';
+
+/// A full screen of the tour. It fades in and out, so the stops run
+/// together like one clip.
+class FilmRoute<T> extends PageRouteBuilder<T> {
+  FilmRoute({required WidgetBuilder builder})
+    : super(
+        pageBuilder: (context, animation, secondaryAnimation) =>
+            builder(context),
+        transitionsBuilder: (context, animation, secondaryAnimation, child) =>
+            FadeTransition(
+              opacity: CurvedAnimation(
+                parent: animation,
+                curve: Curves.easeOut,
+              ),
+              child: child,
+            ),
+        transitionDuration: const Duration(milliseconds: 220),
+        reverseTransitionDuration: const Duration(milliseconds: 180),
+        opaque: true,
+      );
+
+  /// Routes the tour has open, so Skip can take them down even though each
+  /// one refuses the back button.
+  static final List<Route<dynamic>> open = [];
+
+  @override
+  TickerFuture didPush() {
+    open.add(this);
+    return super.didPush();
+  }
+
+  @override
+  bool didPop(T? result) {
+    open.remove(this);
+    return super.didPop(result);
+  }
+
+  @override
+  void dispose() {
+    open.remove(this);
+    super.dispose();
+  }
+}
+
+/// One moment of the countdown. Null while the tour is not running.
+class TourClockTick {
+  const TourClockTick({required this.fraction, required this.seconds});
+
+  /// Share of the tour still ahead, from 1 down to 0.
+  final double fraction;
+  final int seconds;
+}
+
+final ValueNotifier<TourClockTick?> tourClockTick = ValueNotifier(null);
+
+/// Set while a tour is on screen. The ring calls it.
+VoidCallback? tourClockSkip;
 
 /// What the caption says at one moment of the tour.
 class TourNote {
@@ -58,8 +119,8 @@ class TourCue {
   final String body;
 }
 
-/// One automated pass. No skip, back, or next. Each stop explains itself
-/// and ends on its own.
+/// One automated pass. Each stop explains itself and ends on its own.
+/// The countdown ring can skip the rest at any moment.
 class TourFilm extends ConsumerStatefulWidget {
   const TourFilm({super.key, required this.onDone});
 
@@ -69,25 +130,104 @@ class TourFilm extends ConsumerStatefulWidget {
   ConsumerState<TourFilm> createState() => _TourFilmState();
 }
 
-class _TourFilmState extends ConsumerState<TourFilm> {
-  static const _stops = 26;
+class _TourFilmState extends ConsumerState<TourFilm>
+    with SingleTickerProviderStateMixin {
+  static const _stops = 28;
 
   TourNote? _note;
   GlobalKey? _spotKey;
+  int? _spotTab;
+  var _spotTrailing = false;
+
+  /// Follows the ringed widget every frame, so the ring stays on it when
+  /// the page scrolls or its content loads and moves.
+  late final Ticker _follow;
+  Rect? _lastRect;
+  var _spotSince = DateTime.now();
+
+  /// A plain backdrop under the full screens, so one screen fades into the
+  /// next without the tab page flashing between them.
+  var _cover = false;
   String _section = '';
   var _done = 0;
   var _closed = false;
 
+  /// Scripted length of [_run], including the fades between screens.
+  /// The ring counts down from this and holds its last second if a stop
+  /// runs long, so it never reads 0 while the tour is still going.
+  static const _tourLength = Duration(seconds: 61);
+
+  Timer? _clockTimer;
+  late DateTime _clockStart;
+
   @override
   void initState() {
     super.initState();
+    _clockStart = DateTime.now();
+    tourClockSkip = _skip;
+    _publishClock();
+    _clockTimer = Timer.periodic(
+      const Duration(milliseconds: 200),
+      (_) => _publishClock(),
+    );
+    // Debug builds can have the inspector's baseline guides turned on.
+    // Those paint a line under every piece of text. The tour should not
+    // show them.
+    assert(() {
+      debugPaintBaselinesEnabled = false;
+      return true;
+    }());
+    _follow = createTicker((_) {
+      if (_note == null || _spotKey == null) return;
+      final now = _spotRect();
+      if (now != _lastRect) setState(() {});
+    })..start();
     WidgetsBinding.instance.addPostFrameCallback((_) => _run());
   }
 
   @override
   void dispose() {
     _closed = true;
+    _clockTimer?.cancel();
+    tourClockSkip = null;
+    if (tourClockTick.value != null) tourClockTick.value = null;
+    _follow.dispose();
     super.dispose();
+  }
+
+  void _publishClock() {
+    if (!mounted || _closed) return;
+    if (SchedulerBinding.instance.schedulerPhase ==
+        SchedulerPhase.persistentCallbacks) {
+      return;
+    }
+    final total = _tourLength.inMilliseconds;
+    final gone = DateTime.now().difference(_clockStart).inMilliseconds;
+    final left = math.max(0, total - gone);
+    // A stop that runs past the script keeps one second on the ring.
+    final shown = left == 0 ? 1000 : left;
+    tourClockTick.value = TourClockTick(
+      fraction: (left == 0 ? 0.04 : left / total).clamp(0.0, 1.0),
+      seconds: (shown / 1000).ceil(),
+    );
+  }
+
+  /// Leaves the tour wherever it is and returns to Salah.
+  void _skip() {
+    if (_closed) return;
+    _closed = true;
+    _clockTimer?.cancel();
+    tourClockTick.value = null;
+    HapticFeedback.selectionClick();
+    for (final route in List<Route<dynamic>>.of(FilmRoute.open)) {
+      if (route.isActive) route.navigator?.removeRoute(route);
+    }
+    if (!mounted) {
+      widget.onDone();
+      return;
+    }
+    context.go('/salah');
+    widget.onDone();
   }
 
   bool get _alive => mounted && !_closed;
@@ -95,129 +235,178 @@ class _TourFilmState extends ConsumerState<TourFilm> {
   double get _progress => (_done / _stops).clamp(0.0, 1.0);
 
   Future<void> _run() async {
-    const short = Duration(milliseconds: 2600);
-    const medium = Duration(milliseconds: 3400);
-    const long = Duration(milliseconds: 4200);
+    const beat = Duration(milliseconds: 1500);
+    const page = Duration(milliseconds: 1500);
+    const tab = Duration(milliseconds: 1150);
     try {
       final lang = ref.read(courseLangProvider);
       final part = ref.read(authProvider).hasAccess
           ? 1
           : AppConstants.kFreePartNumber;
+      // Load the Seerah part now, so its pages open already filled in.
+      _warm(part);
 
       // ── Salah ──
       await _chapter(
         Icons.mosque_rounded,
         'Salah',
-        'Today\'s prayers, the next prayer, and how long until it. Duha and Tahajjud are on the same list.',
+        'Prayer times, alerts, and Qibla.',
+      );
+      await _spot(
+        AppTourTargets.nextPrayer,
+        'Next Prayer',
+        'The next prayer and the time left until it.',
+        '/salah',
+        const Duration(milliseconds: 1500),
       );
       await _spot(
         AppTourTargets.prayers,
         'Today',
-        'Each row is one prayer. The symbol on the end chooses that prayer\'s alert.',
+        'Every prayer time for today, with Duha and Qiyam.',
         '/salah',
-        medium,
+        const Duration(milliseconds: 1600),
+      );
+      await _spot(
+        AppTourTargets.prayers,
+        'Alerts',
+        'Tap a symbol to choose that prayer\'s alert.',
+        '/salah',
+        const Duration(milliseconds: 1800),
+        trailing: true,
       );
       await _show(const TourPrayerReel(), const [
         TourCue(
           Duration.zero,
           'Full screen, adhan',
-          'See each prayer\'s full-screen call.',
+          'Each prayer can call you like this.',
         ),
       ]);
-      const qibla =
-          'Opens the compass, pointed toward the Kaaba. Turn until the needle lines up.';
-      await _spot(AppTourTargets.qibla, 'Qibla', qibla, '/salah', short);
+      const qibla = 'Find the direction of the Kaaba.';
+      await _spot(
+        AppTourTargets.qibla,
+        'Qibla',
+        qibla,
+        '/salah',
+        const Duration(milliseconds: 1100),
+      );
       await _show(const QiblaScreen(), const [
         TourCue(Duration.zero, 'Qibla', qibla),
-      ], hold: medium);
-      const settings =
-          'Set your city, the calculation method, and the Hijri date. You can also preview each adhan before it is used.';
-      await _spot(AppTourTargets.settings, 'Settings', settings, '/salah', short);
-      await _show(const SettingsScreen(), const [
-        TourCue(Duration.zero, 'Settings', settings),
-      ], hold: medium);
+      ], hold: page);
 
       // ── Quran ──
       await _chapter(
         Icons.auto_stories_rounded,
         'Quran',
-        'Your reading home: a daily verse goal, the days you read this week, and your totals.',
+        'Read, count, and keep a daily goal.',
       );
       await _spot(
         AppTourTargets.quranGoal,
         'Daily goal',
-        'Example: set the goal to 10 verses. Open a surah and tap a verse number to count it toward today.',
+        'Set how many verses to read each day.',
         '/quran',
-        long,
+        beat,
       );
-      await _show(const FullQuranScreen(), const [
+      await _show(const FullQuranScreen(glance: true), const [
         TourCue(
           Duration.zero,
           'Full Quran',
-          'Opens every surah and juz. Continue reading returns to the last verse. The chips jump to Al-Fatihah, Yasin, and others. The font button changes the Arabic typeface.',
+          'One continuous page, surah after surah.',
         ),
-      ], hold: long);
-      const reading =
-          'Up and down stacks each verse: the Arabic, the Latin line, then the meaning. Side by side puts the Arabic beside the meaning. A short celebration plays over the page.';
+        TourCue(
+          Duration(milliseconds: 1100),
+          'Tap the verse number',
+          'That counts the verse and its hasanat.',
+        ),
+      ], hold: const Duration(milliseconds: 2800));
       await _show(const SurahReaderScreen(surahNumber: 1, glance: true), const [
-        TourCue(Duration.zero, 'Up and down', reading),
-        TourCue(Duration(milliseconds: 3400), 'Side by side', reading),
+        TourCue(
+          Duration.zero,
+          'Up and down',
+          'One verse per card. Tap the number to count its hasanat.',
+        ),
+        TourCue(
+          Duration(milliseconds: 2500),
+          'Side by side',
+          'Arabic beside the meaning.',
+        ),
       ]);
+      await _show(
+        const SurahReaderScreen(
+          surahNumber: 1,
+          glance: true,
+          glanceVerseByVerse: true,
+        ),
+        const [
+          TourCue(
+            Duration.zero,
+            'Verse by verse',
+            'Tap Next to go to the next verse.',
+          ),
+        ],
+      );
 
       // ── Du'a ──
       await _chapter(
         Icons.volunteer_activism_rounded,
         'Du\'a',
-        'Search the library, keep reminders for people you love, and browse du\'a and dhikr by situation.',
+        'Search, loved ones, and daily dhikr.',
       );
       await _spot(
         AppTourTargets.duaSearch,
         'Search',
-        'Example: type a word from the meaning, such as forgiveness, and open a match.',
+        'Find a du\'a by a word, such as forgiveness.',
         '/dua',
-        medium,
+        const Duration(milliseconds: 1300),
       );
       await _spot(
         AppTourTargets.duaLoved,
         'For loved ones',
-        'Add the people you love and get a reminder to make du\'a for them.',
+        'Get a reminder to make du\'a for them.',
         '/dua',
-        short,
+        const Duration(milliseconds: 1300),
       );
       await _show(const TourDuaReel(), const [
         TourCue(
           Duration.zero,
           'My own words',
-          'Shows only their name, so you can make du\'a in your own words.',
+          'Their name, and your own du\'a.',
         ),
         TourCue(
-          Duration(milliseconds: 2600),
+          Duration(milliseconds: 1400),
           'Suggested duas',
-          'Shows the suggested duas on the card.',
+          'Or read a du\'a written for them.',
         ),
       ]);
-      const cards =
-          'Each card shows the Arabic, a Latin line so you can recite it, the meaning, and the source. Tap to count a dhikr, then mark it read.';
-      await _spot(AppTourTargets.duaLibrary, 'Duas and dhikr', cards, '/dua', medium);
+      const cards = 'Arabic, a Latin line, the meaning, and the source.';
+      await _spot(
+        AppTourTargets.duaLibrary,
+        'Duas and dhikr',
+        cards,
+        '/dua',
+        const Duration(milliseconds: 1200),
+      );
       await _show(const DuaEntryDetailScreen(entries: [beforeEating]), const [
         TourCue(Duration.zero, 'Duas and dhikr', cards),
-      ], hold: long);
+      ], hold: page);
 
       // ── Seerah ──
       await _chapter(
         Icons.menu_book_rounded,
         t(lang, 'navSeerah'),
-        'The life of the Prophet ﷺ in 100 parts, plus a library of study materials, references, and your progress.',
+        'The life of the Prophet ﷺ in 100 parts.',
       );
-      const lessons =
-          'Example: open Part 1. Each part has a video, audio, a briefing, key facts, flashcards, and a quiz.';
       await _show(PartScreen(partNumber: part), const [
-        TourCue(Duration.zero, 'Lessons', lessons),
-      ], hold: medium);
+        TourCue(
+          Duration.zero,
+          'Lessons',
+          'Each part has a video, audio, reading, visuals, flashcards, and a quiz.',
+        ),
+      ], hold: page);
       await _tab(
         t(lang, 'watch'),
         'The lesson as a video.',
         VideoTab(partNumber: part),
+        tab,
       );
       final audio = (await _partAssets(part))?.audioUrl;
       if (audio != null && audio.isNotEmpty) {
@@ -234,6 +423,7 @@ class _TourFilmState extends ConsumerState<TourFilm> {
                 )
                 .localizedTitle(lang),
           ),
+          tab,
         );
       } else {
         _done++;
@@ -242,61 +432,78 @@ class _TourFilmState extends ConsumerState<TourFilm> {
         t(lang, 'visuals'),
         'Slides, infographics, and a mind map of the part.',
         VisualsTab(partNumber: part),
+        tab,
       );
       await _tab(
         t(lang, 'briefing'),
         'The story of the part, written out in full.',
         ReadTab(partNumber: part, initialSection: 0),
+        tab,
       );
       await _tab(
         t(lang, 'keyFacts'),
         'The main points, one line each.',
         ReadTab(partNumber: part, initialSection: 1),
+        tab,
       );
       await _tab(
         t(lang, 'flashcards'),
         'A question on the front. Tap the card for the answer.',
         FlashcardsTab(partNumber: part),
+        tab,
       );
       await _tab(
         t(lang, 'quiz'),
         'Check what you remember. A passed quiz counts in your progress.',
         QuizTab(partNumber: part),
+        tab,
       );
       await _show(const ReferenceScreen(), const [
         TourCue(
           Duration.zero,
           'References',
-          'Family, the timeline, battles, miracles, places, and the tribes. Each entry names its source.',
+          'Family, timeline, battles, places, and tribes.',
         ),
-      ], hold: medium);
+      ], hold: tab);
       await _show(const ProgressScreen(), const [
         TourCue(
           Duration.zero,
           'Progress',
-          'Parts you have studied, quizzes you have passed, and the course map by era.',
+          'See what you have studied and passed.',
         ),
-      ], hold: medium);
+      ], hold: tab);
       await _show(const ResourcesScreen(), const [
         TourCue(
           Duration.zero,
           'Resources',
-          'Briefings, key facts, slides, infographics, mind maps, flashcards, and quizzes, gathered by type.',
+          'Every study material, gathered by type.',
         ),
-      ], hold: medium);
+      ], hold: tab);
 
       // ── Account ──
       _section = t(lang, 'account');
       await _spot(
-        null,
+        AppTourTargets.navBar,
         t(lang, 'account'),
-        'Language, theme, and your account live here. You can replay this tour anytime.',
+        'Replay this tour here anytime.',
         '/account',
-        medium,
+        beat,
+        tab: 4,
       );
+
+      // Themes are only painted here. The saved theme stays Black & Gold.
+      await _show(const TourThemeReel(), const [
+        TourCue(
+          Duration.zero,
+          'Appearance',
+          'Every color theme. Black and gold stays yours.',
+        ),
+      ]);
     } catch (_) {}
     if (!_alive) return;
-    setState(() => _note = null);
+    _clockTimer?.cancel();
+    if (tourClockTick.value != null) tourClockTick.value = null;
+    if (!mounted) return;
     context.go('/salah');
     await widget.onDone();
   }
@@ -309,11 +516,12 @@ class _TourFilmState extends ConsumerState<TourFilm> {
     setState(() {
       _section = title;
       _note = null;
+      _cover = true;
     });
     await nav.push<void>(
-      GlanceRoute<void>(
+      FilmRoute<void>(
         builder: (_) => TourHold(
-          hold: const Duration(milliseconds: 3200),
+          hold: const Duration(milliseconds: 1500),
           child: _TourChapter(icon: icon, title: title, body: body),
         ),
       ),
@@ -326,12 +534,24 @@ class _TourFilmState extends ConsumerState<TourFilm> {
     String title,
     String body,
     String route,
-    Duration hold,
-  ) async {
+    Duration hold, {
+    int? tab,
+    bool trailing = false,
+  }) async {
     if (!_alive) return;
-    if (GoRouterState.of(context).uri.path != route) context.go(route);
+    if (GoRouterState.of(context).uri.path != route) {
+      context.go(route);
+      // Let the route land before measuring, so the ring is not drawn on
+      // the page we just left.
+      await Future<void>.delayed(const Duration(milliseconds: 200));
+    }
+    if (!_alive) return;
     setState(() {
+      _cover = false;
+      _spotSince = DateTime.now();
       _spotKey = key;
+      _spotTab = tab;
+      _spotTrailing = trailing;
       _note = TourNote(
         section: _section,
         title: title,
@@ -339,15 +559,13 @@ class _TourFilmState extends ConsumerState<TourFilm> {
         progress: _progress,
       );
     });
-    // The page needs a moment to lay out before its widget can be ringed.
-    await Future<void>.delayed(const Duration(milliseconds: 350));
     final target = key?.currentContext;
     if (_alive && target != null && target.mounted) {
       // Bring it onto the screen when it sits below the fold.
       await Scrollable.ensureVisible(
         target,
         alignment: 0.5,
-        duration: const Duration(milliseconds: 350),
+        duration: const Duration(milliseconds: 220),
         curve: Curves.easeOutCubic,
       );
     }
@@ -366,11 +584,14 @@ class _TourFilmState extends ConsumerState<TourFilm> {
     if (!_alive) return;
     final nav = rootNavigatorKey.currentState;
     if (nav == null || !nav.mounted) return;
-    setState(() => _note = null);
+    setState(() {
+      _note = null;
+      _cover = true;
+    });
     final section = _section;
     final progress = _progress;
     await nav.push<void>(
-      GlanceRoute<void>(
+      FilmRoute<void>(
         builder: (_) => TourStage(
           section: section,
           progress: progress,
@@ -383,7 +604,36 @@ class _TourFilmState extends ConsumerState<TourFilm> {
     _done++;
   }
 
-  Future<void> _tab(String title, String body, Widget child) {
+  /// Starts loading everything the Seerah stops show.
+  void _warm(int part) {
+    for (final load in <Future<Object?> Function()>[
+      () => ref.read(partAssetsProvider(part).future),
+      () => ref.read(partContentProvider(part).future),
+      () => ref.read(flashcardSetProvider(part).future),
+      () => ref.read(quizProvider(part).future),
+      () async {
+        // The first slide of each deck, so Visuals opens on a picture.
+        final slides = await ref.read(slidesProvider(part).future);
+        for (final deck in [slides.detailed, slides.presented, slides.facts]) {
+          if (deck.isEmpty || !mounted) continue;
+          unawaited(
+            precacheImage(
+              CachedNetworkImageProvider(deck.first.medium),
+              context,
+              onError: (_, __) {},
+            ),
+          );
+        }
+        return slides;
+      },
+    ]) {
+      try {
+        unawaited(load().catchError((Object _) => null));
+      } catch (_) {}
+    }
+  }
+
+  Future<void> _tab(String title, String body, Widget child, Duration hold) {
     return _show(
       Scaffold(
         backgroundColor: AppColors.background,
@@ -391,7 +641,7 @@ class _TourFilmState extends ConsumerState<TourFilm> {
         body: child,
       ),
       [TourCue(Duration.zero, title, body)],
-      hold: const Duration(milliseconds: 3800),
+      hold: hold,
     );
   }
 
@@ -413,7 +663,31 @@ class _TourFilmState extends ConsumerState<TourFilm> {
     if (ctx == null) return null;
     final box = ctx.findRenderObject();
     if (box is! RenderBox || !box.attached || !box.hasSize) return null;
-    final raw = box.localToGlobal(Offset.zero) & box.size;
+    var raw = box.localToGlobal(Offset.zero) & box.size;
+    if (_spotTrailing) {
+      // Only the column of alert symbols at the end of each row.
+      final rtl = Directionality.of(context) == TextDirection.rtl;
+      raw = rtl
+          ? Rect.fromLTRB(raw.left + 8, raw.top, raw.left + 54, raw.bottom)
+          : Rect.fromLTRB(raw.right - 54, raw.top, raw.right - 8, raw.bottom);
+    }
+    final tab = _spotTab;
+    if (tab != null) {
+      // One slot of the bottom bar: its icon and its label.
+      final rtl = Directionality.of(context) == TextDirection.rtl;
+      final slot = raw.width / 5;
+      final inset = MediaQuery.paddingOf(context).bottom;
+      final bottom = math.min(
+        raw.bottom,
+        MediaQuery.sizeOf(context).height - inset,
+      );
+      raw = Rect.fromLTRB(
+        raw.left + (rtl ? 4 - tab : tab) * slot + 6,
+        raw.top + 6,
+        raw.left + ((rtl ? 4 - tab : tab) + 1) * slot - 6,
+        bottom - 8,
+      );
+    }
     return _keepOnScreen(raw, MediaQuery.sizeOf(context));
   }
 
@@ -421,41 +695,76 @@ class _TourFilmState extends ConsumerState<TourFilm> {
   /// ring around it stays fully visible. The settings gear is the case
   /// that was clipped on the right.
   Rect _keepOnScreen(Rect hole, Size size) {
-    const margin = 14.0;
-    const pad = 8.0;
-    final opening = hole.inflate(pad);
-    var dx = 0.0;
-    var dy = 0.0;
-    if (opening.right > size.width - margin) {
-      dx = size.width - margin - opening.right;
-    } else if (opening.left < margin) {
-      dx = margin - opening.left;
-    }
-    if (opening.bottom > size.height - margin) {
-      dy = size.height - margin - opening.bottom;
-    } else if (opening.top < margin) {
-      dy = margin - opening.top;
-    }
-    return hole.shift(Offset(dx, dy));
+    const margin = 5.0;
+    final opening = hole.inflate(_SpotPainter.pad);
+    // Shrink evenly about the centre instead of sliding, so the ring stays
+    // centred on the control it marks.
+    var over = 0.0;
+    over = math.max(over, opening.right - (size.width - margin));
+    over = math.max(over, margin - opening.left);
+    over = math.max(over, margin - opening.top);
+    over = math.max(over, opening.bottom - (size.height - margin));
+    if (over <= 0) return hole;
+    final most = math.min(hole.width, hole.height) / 2 - 12;
+    return hole.deflate(math.min(over, math.max(0, most)));
   }
 
   @override
   Widget build(BuildContext context) {
     final note = _note;
     if (note == null) {
-      return const PopScope(
+      return PopScope(
         canPop: false,
-        child: ModalBarrier(dismissible: false, color: Colors.transparent),
+        child: Stack(
+          children: [
+            const Positioned.fill(
+              child: ModalBarrier(
+                dismissible: false,
+                color: Colors.transparent,
+              ),
+            ),
+            Positioned.fill(
+              child: IgnorePointer(
+                child: AnimatedOpacity(
+                  opacity: _cover ? 1 : 0,
+                  duration: const Duration(milliseconds: 200),
+                  child: ColoredBox(color: AppColors.background),
+                ),
+              ),
+            ),
+            const TourClockSlot(),
+          ],
+        ),
       );
     }
     final size = MediaQuery.sizeOf(context);
     final padding = MediaQuery.paddingOf(context);
     var hole = _spotRect();
+    _lastRect = hole;
+    // Glide only when moving to a new target. After that, stay locked on.
+    final gliding =
+        DateTime.now().difference(_spotSince) <
+        const Duration(milliseconds: 420);
     if (hole != null &&
-        (hole.bottom < 0 || hole.top > size.height - 100)) {
+        (hole.bottom < 0 || hole.top > size.height - 40)) {
       hole = null;
     }
-    final captionOnTop = hole != null && hole.center.dy > size.height * 0.5;
+    final captionOnTop =
+        hole != null && _spotTab == null && hole.center.dy > size.height * 0.5;
+    // Keep the ring out from under the caption, so the box matches the
+    // control instead of running behind the card.
+    if (hole != null) {
+      final limit = captionOnTop
+          ? padding.top + 210.0
+          : size.height - padding.bottom - 230;
+      if (captionOnTop && hole.top < limit && hole.bottom > limit + 28) {
+        hole = Rect.fromLTRB(hole.left, limit, hole.right, hole.bottom);
+      } else if (!captionOnTop &&
+          hole.bottom > limit &&
+          hole.top < limit - 28) {
+        hole = Rect.fromLTRB(hole.left, hole.top, hole.right, limit);
+      }
+    }
     return PopScope(
       canPop: false,
       child: Stack(
@@ -472,7 +781,9 @@ class _TourFilmState extends ConsumerState<TourFilm> {
                     )
                   : TweenAnimationBuilder<Rect?>(
                       tween: RectTween(end: hole),
-                      duration: const Duration(milliseconds: 450),
+                      duration: gliding
+                          ? const Duration(milliseconds: 300)
+                          : Duration.zero,
                       curve: Curves.easeOutCubic,
                       builder: (context, rect, _) => CustomPaint(
                         painter: _SpotPainter(
@@ -490,6 +801,7 @@ class _TourFilmState extends ConsumerState<TourFilm> {
             bottom: captionOnTop ? null : padding.bottom + 104,
             child: TourCaption(note: note),
           ),
+          TourClockSlot(low: captionOnTop),
         ],
       ),
     );
@@ -503,6 +815,10 @@ class _SpotPainter extends CustomPainter {
   final Rect? hole;
   final Color ring;
 
+  /// The ring is drawn on the widget's own edge, so it thickens a card's
+  /// border instead of sitting outside it as a second box.
+  static const pad = 0.0;
+
   @override
   void paint(Canvas canvas, Size size) {
     final overlay = Path()..addRect(Offset.zero & size);
@@ -510,8 +826,8 @@ class _SpotPainter extends CustomPainter {
     final rect = hole;
     if (rect != null) {
       opening = RRect.fromRectAndRadius(
-        rect.inflate(8),
-        const Radius.circular(16),
+        rect,
+        Radius.circular(math.min(20, rect.shortestSide / 2)),
       );
       overlay
         ..addRRect(opening)
@@ -523,7 +839,7 @@ class _SpotPainter extends CustomPainter {
         opening,
         Paint()
           ..style = PaintingStyle.stroke
-          ..strokeWidth = 2.5
+          ..strokeWidth = 2
           ..color = ring,
       );
     }
@@ -532,6 +848,154 @@ class _SpotPainter extends CustomPainter {
   @override
   bool shouldRepaint(covariant _SpotPainter old) =>
       old.hole != hole || old.ring != ring;
+}
+
+/// The countdown ring, pinned to the top corner of whichever tour
+/// screen is showing. The number is the time left. Skip ends the tour.
+class TourClockSlot extends StatelessWidget {
+  const TourClockSlot({super.key, this.low = false});
+
+  /// Drops the ring above the tab bar when the caption is using the top.
+  final bool low;
+
+  @override
+  Widget build(BuildContext context) {
+    if (low) {
+      final bottom = MediaQuery.paddingOf(context).bottom + 6;
+      return PositionedDirectional(
+        bottom: bottom,
+        start: 6,
+        child: const TourClock(),
+      );
+    }
+    final toolbar = 56.0;
+    final size = TourClock.size;
+    final top = MediaQuery.paddingOf(context).top + (toolbar - size) / 2;
+    return PositionedDirectional(
+      top: top,
+      start: 6,
+      child: const TourClock(),
+    );
+  }
+}
+
+class TourClock extends StatelessWidget {
+  const TourClock({super.key});
+
+  static const size = 44.0;
+
+  @override
+  Widget build(BuildContext context) {
+    return ValueListenableBuilder<TourClockTick?>(
+      valueListenable: tourClockTick,
+      builder: (context, tick, _) {
+        if (tick == null) return const SizedBox.shrink();
+        final seconds = tick.seconds;
+        final label = seconds >= 60
+            ? '${seconds ~/ 60}:${(seconds % 60).toString().padLeft(2, '0')}'
+            : '$seconds';
+        return Material(
+          color: AppColors.surface.withValues(alpha: 0.94),
+          elevation: 8,
+          shadowColor: Colors.black,
+          shape: const CircleBorder(),
+          child: InkWell(
+            customBorder: const CircleBorder(),
+            onTap: tourClockSkip,
+            child: SizedBox(
+              width: size,
+              height: size,
+              child: CustomPaint(
+                painter: _ClockPainter(
+                  fraction: tick.fraction,
+                  color: AppColors.gold,
+                  track: AppColors.gold.withValues(alpha: 0.28),
+                ),
+                child: Column(
+                  mainAxisAlignment: MainAxisAlignment.center,
+                  children: [
+                    Text(
+                      label,
+                      style: TextStyle(
+                        color: AppColors.textPrimary,
+                        fontSize: 12,
+                        height: 1,
+                        fontWeight: FontWeight.w800,
+                        decoration: TextDecoration.none,
+                      ),
+                    ),
+                    const SizedBox(height: 1),
+                    SizedBox(
+                      width: 30,
+                      child: FittedBox(
+                        fit: BoxFit.scaleDown,
+                        child: Text(
+                          'Skip',
+                          maxLines: 1,
+                          style: TextStyle(
+                            color: AppColors.gold,
+                            fontSize: 11,
+                            height: 1,
+                            fontWeight: FontWeight.w800,
+                            decoration: TextDecoration.none,
+                          ),
+                        ),
+                      ),
+                    ),
+                  ],
+                ),
+              ),
+            ),
+          ),
+        );
+      },
+    );
+  }
+}
+
+class _ClockPainter extends CustomPainter {
+  const _ClockPainter({
+    required this.fraction,
+    required this.color,
+    required this.track,
+  });
+
+  final double fraction;
+  final Color color;
+  final Color track;
+
+  @override
+  void paint(Canvas canvas, Size size) {
+    const stroke = 2.5;
+    final rect = (Offset.zero & size).deflate(stroke / 2);
+    canvas.drawArc(
+      rect,
+      0,
+      math.pi * 2,
+      false,
+      Paint()
+        ..style = PaintingStyle.stroke
+        ..strokeWidth = stroke
+        ..color = track,
+    );
+    final sweep = fraction.clamp(0.0, 1.0) * math.pi * 2;
+    if (sweep <= 0) return;
+    canvas.drawArc(
+      rect,
+      -math.pi / 2,
+      sweep,
+      false,
+      Paint()
+        ..style = PaintingStyle.stroke
+        ..strokeWidth = stroke
+        ..strokeCap = StrokeCap.round
+        ..color = color,
+    );
+  }
+
+  @override
+  bool shouldRepaint(covariant _ClockPainter old) =>
+      old.fraction != fraction || old.color != color || old.track != track;
 }
 
 /// The explaining card: section, a progress line, a title, and a sentence.
@@ -543,18 +1007,15 @@ class TourCaption extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return Container(
-      decoration: BoxDecoration(
-        color: AppColors.surface,
+    // Material gives the text the app's font and theme. Without it the
+    // overlay falls back to Flutter's raw text style.
+    return Material(
+      color: AppColors.surface,
+      elevation: 10,
+      shadowColor: Colors.black,
+      shape: RoundedRectangleBorder(
         borderRadius: BorderRadius.circular(18),
-        border: Border.all(color: AppColors.gold, width: 1.5),
-        boxShadow: [
-          BoxShadow(
-            color: Colors.black.withValues(alpha: 0.45),
-            blurRadius: 18,
-            offset: const Offset(0, 8),
-          ),
-        ],
+        side: BorderSide(color: AppColors.gold, width: 1.5),
       ),
       child: Padding(
         padding: const EdgeInsets.fromLTRB(18, 14, 18, 16),
@@ -571,6 +1032,7 @@ class TourCaption extends StatelessWidget {
                     fontSize: 12,
                     fontWeight: FontWeight.w800,
                     letterSpacing: 0.6,
+                    decoration: TextDecoration.none,
                   ),
                 ),
                 const SizedBox(width: 12),
@@ -603,6 +1065,7 @@ class TourCaption extends StatelessWidget {
                         color: AppColors.textPrimary,
                         fontSize: 19,
                         fontWeight: FontWeight.w800,
+                        decoration: TextDecoration.none,
                       ),
                     ),
                     const SizedBox(height: 6),
@@ -612,20 +1075,26 @@ class TourCaption extends StatelessWidget {
                         color: AppColors.textSecondary,
                         fontSize: 14.5,
                         height: 1.38,
+                        decoration: TextDecoration.none,
                       ),
                     ),
                   ],
                 )
                 .animate(key: ValueKey('${note.title}|${note.body}'))
-                .fadeIn(duration: 320.ms)
-                .slideY(begin: 0.18, end: 0, curve: Curves.easeOutCubic),
+                .fadeIn(duration: 220.ms)
+                .slideY(
+                  begin: 0.18,
+                  end: 0,
+                  duration: 260.ms,
+                  curve: Curves.easeOutCubic,
+                ),
           ],
         ),
       ),
-    ).animate().fadeIn(duration: 260.ms).slideY(
+    ).animate().fadeIn(duration: 200.ms).slideY(
       begin: 0.25,
       end: 0,
-      duration: 380.ms,
+      duration: 280.ms,
       curve: Curves.easeOutCubic,
     );
   }
@@ -701,19 +1170,44 @@ class _TourStageState extends State<TourStage> {
           const Positioned.fill(
             child: ModalBarrier(dismissible: false, color: Colors.transparent),
           ),
+          // The page fades out behind the caption, so no line of it is
+          // left showing under the card.
           Positioned(
-            left: 16,
-            right: 16,
-            bottom: MediaQuery.paddingOf(context).bottom + 20,
-            child: TourCaption(
-              note: TourNote(
-                section: widget.section,
-                title: cue.title,
-                body: cue.body,
-                progress: widget.progress,
+            left: 0,
+            right: 0,
+            bottom: 0,
+            child: DecoratedBox(
+              decoration: BoxDecoration(
+                gradient: LinearGradient(
+                  begin: Alignment.topCenter,
+                  end: Alignment.bottomCenter,
+                  colors: [
+                    AppColors.background.withValues(alpha: 0),
+                    AppColors.background.withValues(alpha: 0.94),
+                    AppColors.background,
+                  ],
+                  stops: const [0, 0.22, 1],
+                ),
+              ),
+              child: Padding(
+                padding: EdgeInsets.fromLTRB(
+                  16,
+                  56,
+                  16,
+                  MediaQuery.paddingOf(context).bottom + 20,
+                ),
+                child: TourCaption(
+                  note: TourNote(
+                    section: widget.section,
+                    title: cue.title,
+                    body: cue.body,
+                    progress: widget.progress,
+                  ),
+                ),
               ),
             ),
           ),
+          const TourClockSlot(),
         ],
       ),
     );
@@ -760,10 +1254,10 @@ class _TourChapter extends StatelessWidget {
                   .scale(
                     begin: const Offset(0.6, 0.6),
                     end: const Offset(1, 1),
-                    duration: 520.ms,
+                    duration: 380.ms,
                     curve: Curves.easeOutBack,
                   )
-                  .fadeIn(duration: 300.ms),
+                  .fadeIn(duration: 220.ms),
               const SizedBox(height: 26),
               Text(
                     title,
@@ -774,8 +1268,8 @@ class _TourChapter extends StatelessWidget {
                       fontWeight: FontWeight.w800,
                     ),
                   )
-                  .animate(delay: 220.ms)
-                  .fadeIn(duration: 360.ms)
+                  .animate(delay: 120.ms)
+                  .fadeIn(duration: 260.ms)
                   .slideY(begin: 0.3, end: 0, curve: Curves.easeOutCubic),
               const SizedBox(height: 14),
               Text(
@@ -787,8 +1281,8 @@ class _TourChapter extends StatelessWidget {
                       height: 1.45,
                     ),
                   )
-                  .animate(delay: 480.ms)
-                  .fadeIn(duration: 420.ms)
+                  .animate(delay: 260.ms)
+                  .fadeIn(duration: 280.ms)
                   .slideY(begin: 0.3, end: 0, curve: Curves.easeOutCubic),
             ],
           ),
@@ -798,7 +1292,7 @@ class _TourChapter extends StatelessWidget {
   }
 }
 
-/// Shows [child] and closes itself. The person watching cannot leave early.
+/// Shows [child] and closes itself. Skip on the countdown can leave early.
 class TourHold extends StatefulWidget {
   const TourHold({super.key, required this.hold, required this.child});
 
@@ -830,6 +1324,14 @@ class _TourHoldState extends State<TourHold> {
 
   @override
   Widget build(BuildContext context) {
-    return PopScope(canPop: false, child: widget.child);
+    return PopScope(
+      canPop: false,
+      child: Stack(
+        children: [
+          Positioned.fill(child: widget.child),
+          const TourClockSlot(),
+        ],
+      ),
+    );
   }
 }

@@ -12,6 +12,7 @@ import '../services/quran_api_service.dart';
 import '../services/quran_progress_service.dart';
 import '../utils/quran_fonts.dart';
 import '../utils/quran_l10n.dart';
+import '../widgets/go_to_ayah_dialog.dart';
 import '../../../core/theme/app_colors.dart';
 
 /// The entire Quran as one continuous vertical scroll, from Al-Fatihah
@@ -34,7 +35,11 @@ import '../../../core/theme/app_colors.dart';
 /// the app bar, and saved so reopening the screen resumes at the same
 /// spot. A surah selector in the app bar jumps directly to any surah.
 class FullQuranScreen extends StatefulWidget {
-  const FullQuranScreen({super.key});
+  /// Tour playback. The first verse number turns into a count, and nothing
+  /// is saved: no selection, no hasanat, no resume position.
+  final bool glance;
+
+  const FullQuranScreen({super.key, this.glance = false});
 
   @override
   State<FullQuranScreen> createState() => _FullQuranScreenState();
@@ -86,6 +91,12 @@ class _FullQuranScreenState extends State<FullQuranScreen> {
   int _currentVerse = 1;
   Timer? _saveDebounce;
 
+  /// The ayah just jumped to. Its words stay lit for a moment.
+  int? _highlightSurah;
+  int? _highlightVerse;
+  Timer? _highlightTimer;
+  final GlobalKey _highlightKey = GlobalKey();
+
   /// One long-press recognizer per verse ("surah:verse"), reused across
   /// rebuilds and disposed with the screen.
   final Map<String, LongPressGestureRecognizer> _verseRecognizers = {};
@@ -93,6 +104,9 @@ class _FullQuranScreenState extends State<FullQuranScreen> {
   /// Verses already counted today, as "surah:verse". Tapping the gold
   /// verse marker adds to this set. Scrolling does not.
   final Set<String> _countedToday = {};
+
+  /// Tour only. Verse 1 of Al-Fatihah shows as counted, without saving.
+  var _glanceCounted = false;
   int _versesToday = 0;
   int _dailyGoal = 10;
   bool _goalCelebrated = false;
@@ -104,19 +118,29 @@ class _FullQuranScreenState extends State<FullQuranScreen> {
     _positionsListener.itemPositions.addListener(_onPositionsChanged);
     // Al-Fatihah provides the Bismillah string and is the top of the scroll.
     _ensureSurahLoaded(1);
+    if (widget.glance) {
+      WidgetsBinding.instance.addPostFrameCallback((_) async {
+        await Future<void>.delayed(const Duration(milliseconds: 1100));
+        if (!mounted) return;
+        setState(() => _glanceCounted = true);
+      });
+    }
   }
 
   @override
   void dispose() {
+    _highlightTimer?.cancel();
     _positionsListener.itemPositions.removeListener(_onPositionsChanged);
     for (final recognizer in _verseRecognizers.values) {
       recognizer.dispose();
     }
     _saveDebounce?.cancel();
-    QuranProgressService.instance.setFullQuranPosition(
-      _currentSurah,
-      _currentVerse,
-    );
+    if (!widget.glance) {
+      QuranProgressService.instance.setFullQuranPosition(
+        _currentSurah,
+        _currentVerse,
+      );
+    }
     super.dispose();
   }
 
@@ -125,7 +149,9 @@ class _FullQuranScreenState extends State<FullQuranScreen> {
     _metas = metas;
     _items = _buildItems(metas);
 
-    final saved = await QuranProgressService.instance.getFullQuranPosition();
+    final saved = widget.glance
+        ? null
+        : await QuranProgressService.instance.getFullQuranPosition();
     if (saved != null) {
       _currentSurah = saved.$1.clamp(1, 114);
       _currentVerse = saved.$2;
@@ -173,6 +199,8 @@ class _FullQuranScreenState extends State<FullQuranScreen> {
     if (items == null) return;
     final positions = _positionsListener.itemPositions.value;
     if (positions.isEmpty) return;
+    // While a jump highlight is showing, keep the ayah the user asked for.
+    if (_highlightVerse != null) return;
 
     // Topmost item still visible on screen.
     ItemPosition? top;
@@ -306,6 +334,57 @@ class _FullQuranScreenState extends State<FullQuranScreen> {
       _currentVerse = 1;
     });
     QuranProgressService.instance.setFullQuranPosition(surah, 1);
+  }
+
+  /// Asks for an ayah in [surah], then jumps to it. The range is that
+  /// surah's own ayah count, so it changes when the surah changes.
+  Future<void> _askForAyah(int surah) async {
+    final metas = _metas;
+    if (metas == null || surah < 1 || surah > metas.length) return;
+    final count = metas[surah - 1].verseCount;
+    final picked = await showDialog<int>(
+      context: context,
+      builder: (dialogContext) => GoToAyahDialog(count: count),
+    );
+    if (picked == null || !mounted) return;
+    _jumpToAyah(surah, picked);
+  }
+
+  /// Scrolls to [verse] even when that part of the surah is not on screen
+  /// yet, and lights the words for a moment.
+  void _jumpToAyah(int surah, int verse) {
+    _highlightTimer?.cancel();
+    setState(() {
+      _highlightSurah = surah;
+      _highlightVerse = verse;
+      _currentSurah = surah;
+      _currentVerse = verse;
+    });
+    _highlightTimer = Timer(const Duration(milliseconds: 1800), () {
+      if (!mounted) return;
+      setState(() {
+        _highlightSurah = null;
+        _highlightVerse = null;
+      });
+    });
+    _ensureSurahLoaded(surah);
+    final index = _indexFor(surah, verse);
+    if (!_scrollController.isAttached) return;
+    _scrollController.jumpTo(index: index);
+    // The first jump builds the paragraph. A second jump, then a scroll to
+    // the verse marker, lands on that ayah even inside a tall paragraph.
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      if (!mounted || !_scrollController.isAttached) return;
+      _scrollController.jumpTo(index: index);
+      final marker = _highlightKey.currentContext;
+      if (marker != null) {
+        Scrollable.ensureVisible(
+          marker,
+          alignment: 0.3,
+          duration: const Duration(milliseconds: 250),
+        );
+      }
+    });
   }
 
   // ----------------------------------------------------------- Verse popup
@@ -565,6 +644,20 @@ class _FullQuranScreenState extends State<FullQuranScreen> {
             onPressed: _openSurahSelector,
           ),
         ],
+        bottom: widget.glance || metas == null
+            ? null
+            : PreferredSize(
+                preferredSize: const Size.fromHeight(40),
+                child: Align(
+                  alignment: AlignmentDirectional.centerStart,
+                  child: TextButton.icon(
+                    key: const ValueKey('go-to-ayah'),
+                    onPressed: () => _askForAyah(_currentSurah),
+                    icon: const Icon(Icons.tag, size: 18),
+                    label: Text(qc(context, 'goToAyah')),
+                  ),
+                ),
+              ),
       ),
       body: SafeArea(
         top: false,
@@ -640,6 +733,17 @@ class _FullQuranScreenState extends State<FullQuranScreen> {
                     fontSize: 13,
                   ),
                 ),
+                if (!widget.glance)
+                  TextButton.icon(
+                    key: ValueKey('go-to-ayah-header-${meta.number}'),
+                    onPressed: () => _askForAyah(meta.number),
+                    icon: const Icon(Icons.tag, size: 18),
+                    label: Text(qc(context, 'goToAyah')),
+                    style: TextButton.styleFrom(
+                      foregroundColor: AppColors.textPrimary,
+                      minimumSize: const Size(48, 40),
+                    ),
+                  ),
                 if (_chapterHasSelections(meta.number))
                   TextButton(
                     onPressed: () => _confirmClearChapter(meta),
@@ -728,15 +832,37 @@ class _FullQuranScreenState extends State<FullQuranScreen> {
                 TextSpan(
                   text: _verseText(item.surah, verse),
                   recognizer: _recognizerFor(content, verse),
+                  style: _highlightSurah == item.surah &&
+                          _highlightVerse == verse.numberInSurah
+                      ? TextStyle(
+                          backgroundColor: AppColors.gold.withValues(alpha: 0.45),
+                        )
+                      : null,
                 ),
                 WidgetSpan(
                   alignment: PlaceholderAlignment.middle,
                   child: _VerseMarker(
+                    key: _highlightSurah == item.surah &&
+                            _highlightVerse == verse.numberInSurah
+                        ? _highlightKey
+                        : null,
                     number: _arabicNumber(verse.numberInSurah),
                     counted: _countedToday.contains(
-                      '${item.surah}:${verse.numberInSurah}',
-                    ),
-                    onTap: () => _toggleVerse(content, verse),
+                          '${item.surah}:${verse.numberInSurah}',
+                        ) ||
+                        (widget.glance &&
+                            _glanceCounted &&
+                            item.surah == 1 &&
+                            verse.numberInSurah == 1),
+                    highlighted: (_highlightSurah == item.surah &&
+                            _highlightVerse == verse.numberInSurah) ||
+                        (widget.glance &&
+                            !_glanceCounted &&
+                            item.surah == 1 &&
+                            verse.numberInSurah == 1),
+                    onTap: widget.glance
+                        ? () {}
+                        : () => _toggleVerse(content, verse),
                     onLongPress: () =>
                         _showVersePopup(content, verse.numberInSurah),
                   ),
@@ -859,12 +985,15 @@ class _ClearAllDialogState extends State<_ClearAllDialog> {
 class _VerseMarker extends StatelessWidget {
   final String number;
   final bool counted;
+  final bool highlighted;
   final VoidCallback onTap;
   final VoidCallback onLongPress;
 
   const _VerseMarker({
+    super.key,
     required this.number,
     required this.counted,
+    this.highlighted = false,
     required this.onTap,
     required this.onLongPress,
   });
@@ -887,12 +1016,26 @@ class _VerseMarker extends StatelessWidget {
                 ),
                 child: Icon(Icons.check, size: 14, color: AppColors.onGold),
               )
-            : Text(
-                '\uFD3F$number\uFD3E',
-                style: TextStyle(
-                  color: AppColors.gold,
-                  fontWeight: FontWeight.w700,
-                  fontSize: 16,
+            : DecoratedBox(
+                decoration: BoxDecoration(
+                  shape: BoxShape.circle,
+                  boxShadow: highlighted
+                      ? [
+                          BoxShadow(
+                            color: AppColors.gold.withValues(alpha: 0.85),
+                            blurRadius: 12,
+                            spreadRadius: 2,
+                          ),
+                        ]
+                      : null,
+                ),
+                child: Text(
+                  '\uFD3F$number\uFD3E',
+                  style: TextStyle(
+                    color: AppColors.gold,
+                    fontWeight: FontWeight.w700,
+                    fontSize: highlighted ? 22 : 16,
+                  ),
                 ),
               ),
       ),

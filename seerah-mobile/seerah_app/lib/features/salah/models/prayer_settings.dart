@@ -134,6 +134,11 @@ class PrayerSettings {
   final String? timezone;
 
   final CalculationMethodOption calculationMethod;
+
+  /// True once the person picks a method in Settings. Until then, setting a
+  /// location chooses the method from that place's country.
+  final bool calculationMethodChosenManually;
+
   final AsrMethod asrMethod;
   final HighLatitudeRuleOption highLatitudeRule;
 
@@ -229,6 +234,12 @@ class PrayerSettings {
   /// moon-sighting authority. Display only — never affects salah times.
   final int hijriAdjustmentDays;
 
+  /// While on, the five prayers, their follow-ups, Duha, Qiyam, and the
+  /// prayer-time app lock are not scheduled. Du'a reminders stay. The
+  /// choice is kept here so turning it off brings the same reminders back.
+  /// Nothing else in these settings changes.
+  final bool periodMode;
+
   /// Arabic typeface for Quran verse text. Display only.
   final QuranFontOption quranFont;
 
@@ -239,6 +250,7 @@ class PrayerSettings {
     this.locationSource = LocationSource.device,
     this.timezone,
     this.calculationMethod = CalculationMethodOption.isna,
+    this.calculationMethodChosenManually = false,
     this.asrMethod = AsrMethod.standard,
     this.highLatitudeRule = HighLatitudeRuleOption.middleOfTheNight,
     this.customFajrAngle = 18.0,
@@ -263,6 +275,7 @@ class PrayerSettings {
     this.alertsMigrated = false,
     this.snoozeMinutes = 10,
     this.hijriAdjustmentDays = 0,
+    this.periodMode = false,
     this.quranFont = QuranFontOption.notoNaskhArabic,
   });
 
@@ -406,6 +419,7 @@ class PrayerSettings {
     LocationSource? locationSource,
     String? timezone,
     CalculationMethodOption? calculationMethod,
+    bool? calculationMethodChosenManually,
     AsrMethod? asrMethod,
     HighLatitudeRuleOption? highLatitudeRule,
     double? customFajrAngle,
@@ -434,6 +448,7 @@ class PrayerSettings {
     bool? alertsMigrated,
     int? snoozeMinutes,
     int? hijriAdjustmentDays,
+    bool? periodMode,
     QuranFontOption? quranFont,
   }) {
     return PrayerSettings(
@@ -443,6 +458,8 @@ class PrayerSettings {
       locationSource: locationSource ?? this.locationSource,
       timezone: timezone ?? this.timezone,
       calculationMethod: calculationMethod ?? this.calculationMethod,
+      calculationMethodChosenManually: calculationMethodChosenManually ??
+          this.calculationMethodChosenManually,
       asrMethod: asrMethod ?? this.asrMethod,
       highLatitudeRule: highLatitudeRule ?? this.highLatitudeRule,
       customFajrAngle: customFajrAngle ?? this.customFajrAngle,
@@ -474,6 +491,7 @@ class PrayerSettings {
       alertsMigrated: alertsMigrated ?? this.alertsMigrated,
       snoozeMinutes: snoozeMinutes ?? this.snoozeMinutes,
       hijriAdjustmentDays: hijriAdjustmentDays ?? this.hijriAdjustmentDays,
+      periodMode: periodMode ?? this.periodMode,
       quranFont: quranFont ?? this.quranFont,
     );
   }
@@ -486,6 +504,7 @@ class PrayerSettings {
       'locationSource': locationSource.name,
       'timezone': timezone,
       'calculationMethod': calculationMethod.name,
+      'calculationMethodChosenManually': calculationMethodChosenManually,
       'asrMethod': asrMethod.name,
       'highLatitudeRule': highLatitudeRule.name,
       'customFajrAngle': customFajrAngle,
@@ -514,6 +533,7 @@ class PrayerSettings {
       'duaAmeenEnabled': duaAmeenEnabled,
       'snoozeMinutes': snoozeMinutes,
       'hijriAdjustmentDays': hijriAdjustmentDays,
+      'periodMode': periodMode,
       'quranFont': quranFont.name,
     };
   }
@@ -537,6 +557,17 @@ class PrayerSettings {
       return fallback;
     }
 
+    final calculationMethod = enumByName(
+      CalculationMethodOption.values,
+      json['calculationMethod'],
+      CalculationMethodOption.isna,
+    );
+    // Older saves have no flag. A method other than the old default was
+    // picked by hand, so a new location must not replace it.
+    final chosenManually =
+        json['calculationMethodChosenManually'] as bool? ??
+        calculationMethod != CalculationMethodOption.isna;
+
     return PrayerSettings(
       latitude: (json['latitude'] as num?)?.toDouble(),
       longitude: (json['longitude'] as num?)?.toDouble(),
@@ -547,11 +578,8 @@ class PrayerSettings {
         LocationSource.device,
       ),
       timezone: json['timezone'] as String?,
-      calculationMethod: enumByName(
-        CalculationMethodOption.values,
-        json['calculationMethod'],
-        CalculationMethodOption.isna,
-      ),
+      calculationMethod: calculationMethod,
+      calculationMethodChosenManually: chosenManually,
       asrMethod: enumByName(
         AsrMethod.values,
         json['asrMethod'],
@@ -636,6 +664,7 @@ class PrayerSettings {
       snoozeMinutes: (json['snoozeMinutes'] as num?)?.toInt() ?? 10,
       hijriAdjustmentDays: ((json['hijriAdjustmentDays'] as num?)?.toInt() ?? 0)
           .clamp(-2, 2),
+      periodMode: json['periodMode'] as bool? ?? false,
       quranFont: enumByName(
         QuranFontOption.values,
         json['quranFont'],
@@ -644,9 +673,52 @@ class PrayerSettings {
     );
   }
 
-  /// Default calculation method for new users. ISNA is the app default;
-  /// users can switch to other Sunni methods in Settings.
-  static CalculationMethodOption suggestMethodForTimezone(String? timezone) {
-    return CalculationMethodOption.isna;
+  /// The calculation method used for [country] until the person picks one
+  /// themselves. [countryCode] is the ISO code, which wins over the name
+  /// because a phone in another language still returns the same code.
+  ///
+  /// Returns null when the place has no country, so the current method is
+  /// left alone. A known country without its own method here uses the
+  /// Muslim World League.
+  static CalculationMethodOption? suggestMethodForCountry(
+    String? country, {
+    String? countryCode,
+  }) {
+    const byCode = <String, CalculationMethodOption>{
+      'ID': CalculationMethodOption.kemenag,
+      'MY': CalculationMethodOption.jakim,
+      'SG': CalculationMethodOption.muis,
+      'TR': CalculationMethodOption.diyanet,
+      'EG': CalculationMethodOption.egyptian,
+      'PK': CalculationMethodOption.karachi,
+      'SA': CalculationMethodOption.ummAlQura,
+      'TN': CalculationMethodOption.tunisia,
+      'DZ': CalculationMethodOption.algeria,
+      'RU': CalculationMethodOption.russia,
+      'US': CalculationMethodOption.isna,
+      'CA': CalculationMethodOption.isna,
+    };
+    final code = countryCode?.trim().toUpperCase();
+    if (code != null && code.isNotEmpty) {
+      return byCode[code] ?? CalculationMethodOption.muslimWorldLeague;
+    }
+    final name = country?.trim().toLowerCase() ?? '';
+    if (name.isEmpty) return null;
+    const byName = <String, CalculationMethodOption>{
+      'indonesia': CalculationMethodOption.kemenag,
+      'malaysia': CalculationMethodOption.jakim,
+      'singapore': CalculationMethodOption.muis,
+      'turkey': CalculationMethodOption.diyanet,
+      'türkiye': CalculationMethodOption.diyanet,
+      'egypt': CalculationMethodOption.egyptian,
+      'pakistan': CalculationMethodOption.karachi,
+      'saudi arabia': CalculationMethodOption.ummAlQura,
+      'tunisia': CalculationMethodOption.tunisia,
+      'algeria': CalculationMethodOption.algeria,
+      'russia': CalculationMethodOption.russia,
+      'united states': CalculationMethodOption.isna,
+      'canada': CalculationMethodOption.isna,
+    };
+    return byName[name] ?? CalculationMethodOption.muslimWorldLeague;
   }
 }

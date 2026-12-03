@@ -5,6 +5,7 @@ import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart' hide Text;
 import 'package:flutter/widgets.dart' as raw;
 import 'package:seerah_app/core/widgets/localized_text.dart';
+import '../../iman_heart/iman_heart_widgets.dart';
 import '../utils/quran_l10n.dart';
 import 'package:hijri/hijri_calendar.dart';
 import 'package:provider/provider.dart';
@@ -20,7 +21,9 @@ import '../../../core/theme/app_colors.dart';
 import '../../tour/app_tour.dart';
 import '../../../l10n/course_numbers.dart';
 import '../../../l10n/salah_phrases.dart';
+import '../../../l10n/app_strings.dart';
 import '../utils/formatting.dart';
+import 'hijri_calendar_screen.dart';
 import '../widgets/location_feedback.dart';
 import '../widgets/place_text.dart';
 import '../widgets/prayer_times_list.dart';
@@ -217,6 +220,7 @@ class _HomeScreenState extends State<HomeScreen> {
           style: TextStyle(fontSize: 18, fontWeight: FontWeight.w600),
         ),
         actions: [
+          const ImanHeartButton(),
           KeyedSubtree(
             key: AppTourTargets.settings,
             child: IconButton(
@@ -409,10 +413,13 @@ class _HomeBody extends StatelessWidget {
             _CallScreenOverlayBanner(controller: controller),
             SizedBox(height: gap),
           ],
-          _NextPrayerCard(
-            controller: controller,
-            room: room,
-            compact: compact,
+          KeyedSubtree(
+            key: AppTourTargets.nextPrayer,
+            child: _NextPrayerCard(
+              controller: controller,
+              room: room,
+              compact: compact,
+            ),
           ),
           SizedBox(height: gap),
           if (controller.today != null)
@@ -604,10 +611,16 @@ class _HijriDateLine extends StatelessWidget {
     final hijri = HijriCalendar.fromDate(
       now.add(Duration(days: controller.settings.hijriAdjustmentDays)),
     );
-    return FittedBox(
+    final month = t(salahLang, 'hijriMonth${hijri.hMonth}');
+    return InkWell(
+      key: const ValueKey('hijri-date-line'),
+      onTap: () => Navigator.of(context).push(
+        MaterialPageRoute(builder: (_) => const HijriCalendarScreen()),
+      ),
+      child: FittedBox(
       fit: BoxFit.scaleDown,
       child: Text(
-        '${hijri.hDay} ${hijri.longMonthName} ${hijri.hYear} AH'
+        '${hijri.hDay} $month ${hijri.hYear} AH'
         '  •  ${formatDate(now)}',
         maxLines: 1,
         style: TextStyle(
@@ -616,6 +629,7 @@ class _HijriDateLine extends StatelessWidget {
           color: AppColors.gold,
           letterSpacing: 0.3,
         ),
+      ),
       ),
     );
   }

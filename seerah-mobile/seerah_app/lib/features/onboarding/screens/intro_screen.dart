@@ -1,3 +1,5 @@
+import 'dart:math' as math;
+
 import 'package:flutter/material.dart' hide Text;
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:seerah_app/core/widgets/localized_text.dart';
@@ -14,7 +16,9 @@ import '../../../core/providers/app_theme_provider.dart';
 import '../../../core/theme/app_colors.dart';
 import '../../../core/theme/theme_options.dart';
 import '../../../core/utils/system_insets.dart';
+import '../../../core/widgets/app_logo.dart';
 import '../../../l10n/app_strings.dart';
+import '../../tour/app_tour.dart';
 
 /// Forced, one-time intro funnel shown before the app is usable — see
 /// onboarding_provider.dart for how app_router routes here and leaves.
@@ -51,7 +55,7 @@ class _IntroScreenState extends ConsumerState<IntroScreen> {
   final _controller = PageController();
   int _page = 0;
 
-  static const _pageCount = 2;
+  static const _pageCount = 3;
 
   @override
   void dispose() {
@@ -71,12 +75,17 @@ class _IntroScreenState extends ConsumerState<IntroScreen> {
   Future<void> _leave({required bool watchTour}) async {
     await markOnboardingIntroSeen(ref);
     await markDuaFeatureIntroSeen(ref);
-    if (!watchTour) {
-      final prefs = await SharedPreferences.getInstance();
-      await prefs.setBool(AppConstants.keyAppTourSeen, true);
-    }
+    // Watch always plays the tour, including on a device that already
+    // finished it. Skip marks it seen so it does not start on its own.
+    final prefs = await SharedPreferences.getInstance();
+    await prefs.setBool(AppConstants.keyAppTourSeen, !watchTour);
     if (!mounted) return;
+    final container = ProviderScope.containerOf(context);
     context.go('/salah');
+    if (!watchTour) return;
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      container.read(appTourProvider.notifier).start();
+    });
   }
 
   @override
@@ -87,6 +96,8 @@ class _IntroScreenState extends ConsumerState<IntroScreen> {
       child: Scaffold(
         backgroundColor: AppColors.background,
         body: SafeArea(
+          bottom: false,
+          minimum: EdgeInsets.only(bottom: bottomSystemInset(context)),
           child: Column(
             children: [
               const SizedBox(height: 12),
@@ -98,6 +109,7 @@ class _IntroScreenState extends ConsumerState<IntroScreen> {
                   onPageChanged: (i) => setState(() => _page = i),
                   children: [
                     const _LanguagePage(),
+                    const _MajorUpdatePage(),
                     _TourAsk(
                       onWatch: () => _leave(watchTour: true),
                       onSkip: () => _leave(watchTour: false),
@@ -105,14 +117,9 @@ class _IntroScreenState extends ConsumerState<IntroScreen> {
                   ],
                 ),
               ),
-              if (_page == 0)
+              if (_page < _pageCount - 1)
                 Padding(
-                  padding: EdgeInsets.fromLTRB(
-                    24,
-                    8,
-                    24,
-                    16 + bottomSystemInset(context),
-                  ),
+                  padding: const EdgeInsets.fromLTRB(24, 8, 24, 16),
                   child: Row(
                     children: [
                       const Spacer(),
@@ -222,6 +229,316 @@ class _TourAsk extends StatelessWidget {
   }
 }
 
+
+// ── Major update announcement ─────────────────────────────────────────────
+
+/// Shown right before the tour question: a short, animated announcement that
+/// this build is a major update (or a welcome, on a fresh install).
+class _MajorUpdatePage extends ConsumerWidget {
+  const _MajorUpdatePage();
+
+  @override
+  Widget build(BuildContext context, WidgetRef ref) {
+    final lang = ref.watch(courseLangProvider);
+    final isNewInstall = ref.watch(onboardingIsNewInstallProvider);
+    final rows = <(IconData, String, String)>[
+      (Icons.mosque_rounded, 'Salah', 'Prayer times, alerts, and Qibla.'),
+      (
+        Icons.auto_stories_rounded,
+        'Quran',
+        'Read, count, and keep a daily goal.',
+      ),
+      (
+        Icons.volunteer_activism_rounded,
+        'Du\'a',
+        'Search, loved ones, and daily dhikr.',
+      ),
+      (
+        Icons.menu_book_rounded,
+        t(lang, 'navSeerah'),
+        'The life of the Prophet ﷺ in 100 parts.',
+      ),
+    ];
+    return Center(
+      child: SingleChildScrollView(
+        padding: const EdgeInsets.fromLTRB(22, 8, 22, 8),
+        child: Column(
+          mainAxisSize: MainAxisSize.min,
+          children: [
+            const _UpdateEmblem(),
+            const SizedBox(height: 18),
+            if (!isNewInstall) ...[
+              Container(
+                padding: const EdgeInsets.symmetric(
+                  horizontal: 14,
+                  vertical: 6,
+                ),
+                decoration: BoxDecoration(
+                  color: AppColors.goldFaded,
+                  borderRadius: BorderRadius.circular(20),
+                  border: Border.all(
+                    color: AppColors.gold.withValues(alpha: 0.45),
+                  ),
+                ),
+                child: Row(
+                  mainAxisSize: MainAxisSize.min,
+                  children: [
+                    Icon(
+                      Icons.auto_awesome_rounded,
+                      color: AppColors.gold,
+                      size: 14,
+                    ),
+                    const SizedBox(width: 6),
+                    Flexible(
+                      child: Text(
+                        'MAJOR UPDATE',
+                        style: TextStyle(
+                          color: AppColors.gold,
+                          fontSize: 11.5,
+                          fontWeight: FontWeight.w800,
+                          letterSpacing: 1.2,
+                        ),
+                      ),
+                    ),
+                  ],
+                ),
+              )
+                  .animate()
+                  .fadeIn(delay: 350.ms, duration: 350.ms)
+                  .scaleXY(begin: 0.8, end: 1, curve: Curves.easeOutBack),
+              const SizedBox(height: 14),
+            ],
+            Text(
+              isNewInstall
+                  ? 'Welcome to The Muslim Man'
+                  : 'The Muslim Man is all new',
+              textAlign: TextAlign.center,
+              style: TextStyle(
+                color: AppColors.textPrimary,
+                fontSize: 28,
+                fontWeight: FontWeight.w800,
+                height: 1.2,
+              ),
+            )
+                .animate()
+                .fadeIn(delay: 500.ms, duration: 450.ms)
+                .slideY(begin: 0.25, end: 0, curve: Curves.easeOutCubic)
+                .then(delay: 300.ms)
+                .shimmer(
+                  duration: 1400.ms,
+                  color: AppColors.gold.withValues(alpha: 0.9),
+                ),
+            const SizedBox(height: 10),
+            Text(
+              'Salah, Quran, Du\'a, and Seerah. All in one app.',
+              textAlign: TextAlign.center,
+              style: TextStyle(
+                color: AppColors.textSecondary,
+                fontSize: 15.5,
+                height: 1.45,
+              ),
+            ).animate().fadeIn(delay: 750.ms, duration: 450.ms),
+            const SizedBox(height: 22),
+            for (var r = 0; r < 2; r++)
+              Padding(
+                padding: const EdgeInsets.only(bottom: 10),
+                child: IntrinsicHeight(
+                  child: Row(
+                    crossAxisAlignment: CrossAxisAlignment.stretch,
+                    children: [
+                      for (var c = 0; c < 2; c++) ...[
+                        if (c == 1) const SizedBox(width: 10),
+                        Expanded(
+                          child: _UpdateRow(
+                            icon: rows[r * 2 + c].$1,
+                            title: rows[r * 2 + c].$2,
+                            body: rows[r * 2 + c].$3,
+                          )
+                              .animate()
+                              .fadeIn(
+                                delay: (950 + (r * 2 + c) * 140).ms,
+                                duration: 380.ms,
+                              )
+                              .slideY(
+                                begin: 0.2,
+                                end: 0,
+                                curve: Curves.easeOutCubic,
+                              ),
+                        ),
+                      ],
+                    ],
+                  ),
+                ),
+              ),
+          ],
+        ),
+      ),
+    );
+  }
+}
+
+class _UpdateRow extends StatelessWidget {
+  const _UpdateRow({
+    required this.icon,
+    required this.title,
+    required this.body,
+  });
+
+  final IconData icon;
+  final String title;
+  final String body;
+
+  @override
+  Widget build(BuildContext context) {
+    return Container(
+      padding: const EdgeInsets.fromLTRB(12, 12, 12, 12),
+      decoration: BoxDecoration(
+        color: AppColors.card,
+        borderRadius: BorderRadius.circular(16),
+        border: Border.all(color: AppColors.gold.withValues(alpha: 0.22)),
+      ),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          Row(
+            children: [
+              Container(
+                width: 34,
+                height: 34,
+                decoration: BoxDecoration(
+                  color: AppColors.gold.withValues(alpha: 0.14),
+                  shape: BoxShape.circle,
+                ),
+                child: Icon(icon, color: AppColors.gold, size: 18),
+              ),
+              const SizedBox(width: 10),
+              Expanded(
+                child: Text(
+                  title,
+                  maxLines: 1,
+                  overflow: TextOverflow.ellipsis,
+                  style: TextStyle(
+                    color: AppColors.textPrimary,
+                    fontSize: 15.5,
+                    fontWeight: FontWeight.w700,
+                  ),
+                ),
+              ),
+            ],
+          ),
+          const SizedBox(height: 8),
+          Text(
+            body,
+            style: TextStyle(
+              color: AppColors.textSecondary,
+              fontSize: 12.5,
+              height: 1.35,
+            ),
+          ),
+        ],
+      ),
+    );
+  }
+}
+
+/// The logo inside a slowly turning eight-pointed star, on a soft glow.
+class _UpdateEmblem extends StatelessWidget {
+  const _UpdateEmblem();
+
+  static const _size = 172.0;
+
+  @override
+  Widget build(BuildContext context) {
+    final gold = AppColors.gold;
+    return SizedBox(
+      width: _size,
+      height: _size,
+      child: Stack(
+        alignment: Alignment.center,
+        children: [
+          Container(
+            decoration: BoxDecoration(
+              shape: BoxShape.circle,
+              gradient: RadialGradient(
+                colors: [
+                  gold.withValues(alpha: 0.34),
+                  gold.withValues(alpha: 0.10),
+                  gold.withValues(alpha: 0),
+                ],
+                stops: const [0, 0.55, 1],
+              ),
+            ),
+          )
+              .animate(onPlay: (c) => c.repeat(reverse: true))
+              .scaleXY(
+                begin: 0.86,
+                end: 1.06,
+                duration: 2200.ms,
+                curve: Curves.easeInOut,
+              ),
+          CustomPaint(
+            size: const Size.square(_size * 0.86),
+            painter: _StarPainter(gold.withValues(alpha: 0.75), 1.6),
+          ).animate(onPlay: (c) => c.repeat()).rotate(duration: 28.seconds),
+          CustomPaint(
+            size: const Size.square(_size * 0.66),
+            painter: _StarPainter(gold.withValues(alpha: 0.35), 1.2),
+          )
+              .animate(onPlay: (c) => c.repeat())
+              .rotate(begin: 0, end: -1, duration: 40.seconds),
+          Container(
+            decoration: BoxDecoration(
+              borderRadius: BorderRadius.circular(22),
+              boxShadow: [
+                BoxShadow(
+                  color: gold.withValues(alpha: 0.45),
+                  blurRadius: 26,
+                  spreadRadius: 1,
+                ),
+              ],
+            ),
+            child: const AppLogo(size: 76, borderRadius: 22),
+          ),
+        ],
+      ),
+    )
+        .animate()
+        .fadeIn(duration: 500.ms)
+        .scaleXY(begin: 0.6, end: 1, duration: 800.ms, curve: Curves.easeOutBack);
+  }
+}
+
+/// Two squares, one turned 45 degrees: the eight-pointed star.
+class _StarPainter extends CustomPainter {
+  _StarPainter(this.color, this.stroke);
+
+  final Color color;
+  final double stroke;
+
+  @override
+  void paint(Canvas canvas, Size size) {
+    final paint = Paint()
+      ..color = color
+      ..style = PaintingStyle.stroke
+      ..strokeWidth = stroke
+      ..strokeJoin = StrokeJoin.round;
+    final c = size.center(Offset.zero);
+    final r = size.shortestSide / 2;
+    for (final turn in [0.0, math.pi / 4]) {
+      final path = Path();
+      for (var i = 0; i < 4; i++) {
+        final a = turn + math.pi / 4 + i * math.pi / 2;
+        final pt = c + Offset(math.cos(a), math.sin(a)) * r;
+        i == 0 ? path.moveTo(pt.dx, pt.dy) : path.lineTo(pt.dx, pt.dy);
+      }
+      canvas.drawPath(path..close(), paint);
+    }
+  }
+
+  @override
+  bool shouldRepaint(_StarPainter old) =>
+      old.color != color || old.stroke != stroke;
+}
 
 class _Dots extends StatelessWidget {
   final int count;

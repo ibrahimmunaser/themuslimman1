@@ -8,6 +8,7 @@ import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:timezone/timezone.dart' as tz;
 
+import '../../iman_heart/iman_heart_service.dart';
 import '../models/city.dart';
 import '../models/dua.dart';
 import '../models/prayer_day_times.dart';
@@ -291,13 +292,6 @@ class AppController extends ChangeNotifier with WidgetsBindingObserver {
     if (_settings.timezone != detectedTimezone &&
         (_settings.locationSource == LocationSource.device || isFirstRun)) {
       _settings = _settings.copyWith(timezone: detectedTimezone);
-      if (isFirstRun) {
-        _settings = _settings.copyWith(
-          calculationMethod: PrayerSettings.suggestMethodForTimezone(
-            detectedTimezone,
-          ),
-        );
-      }
       await repository.saveSettings(_settings);
     }
 
@@ -307,6 +301,10 @@ class AppController extends ChangeNotifier with WidgetsBindingObserver {
     if (_settings.locationSource == LocationSource.device) {
       await _refreshDeviceLocation(silent: true, mayPrompt: false);
     }
+    // A location already saved, including one entered before this choice
+    // existed, picks up its country's method. A method chosen in Settings
+    // is left as it is.
+    await _applyCountryMethod();
 
     if (AppSplash.playing) {
       // The opening animation is on screen. Work out today's times now so
@@ -418,12 +416,19 @@ class AppController extends ChangeNotifier with WidgetsBindingObserver {
             result.latitude!,
             result.longitude!,
           )) {
+        final nearest = await _nearestCity(
+          result.latitude!,
+          result.longitude!,
+        );
         _settings = _settings.copyWith(
           latitude: result.latitude,
           longitude: result.longitude,
-          locationLabel: await _labelForCoordinates(
-            result.latitude!,
-            result.longitude!,
+          locationLabel: nearest == null
+              ? _coordinatesLabel(result.latitude!, result.longitude!)
+              : 'Near ${nearest.shortLabel}',
+          calculationMethod: _methodForPlace(
+            nearest?.country,
+            countryCode: nearest?.countryCode,
           ),
         );
         await repository.saveSettings(_settings);
@@ -618,15 +623,19 @@ class AppController extends ChangeNotifier with WidgetsBindingObserver {
       // GPS is the top priority source. The device timezone is authoritative
       // when the user is physically at the location.
       final detectedTimezone = await timezoneService.detectTimezone();
+      final nearest = await _nearestCity(result.latitude!, result.longitude!);
       _settings = _settings.copyWith(
         latitude: result.latitude,
         longitude: result.longitude,
-        locationLabel: await _labelForCoordinates(
-          result.latitude!,
-          result.longitude!,
-        ),
+        locationLabel: nearest == null
+            ? _coordinatesLabel(result.latitude!, result.longitude!)
+            : 'Near ${nearest.shortLabel}',
         locationSource: LocationSource.device,
         timezone: detectedTimezone,
+        calculationMethod: _methodForPlace(
+          nearest?.country,
+          countryCode: nearest?.countryCode,
+        ),
       );
       await repository.saveSettings(_settings);
     }
@@ -649,6 +658,10 @@ class AppController extends ChangeNotifier with WidgetsBindingObserver {
       locationLabel: city.label,
       locationSource: LocationSource.manualCity,
       timezone: timezone,
+      calculationMethod: _methodForPlace(
+        city.country,
+        countryCode: city.countryCode,
+      ),
     );
     await repository.saveSettings(_settings);
     await recalculateAndReschedule();
@@ -661,29 +674,62 @@ class AppController extends ChangeNotifier with WidgetsBindingObserver {
   ) async {
     final resolved =
         timezone ?? timezoneService.timezoneForCoordinates(latitude, longitude);
+    final nearest = await _nearestCity(latitude, longitude);
     _settings = _settings.copyWith(
       latitude: latitude,
       longitude: longitude,
-      locationLabel: await _labelForCoordinates(latitude, longitude),
+      locationLabel: nearest == null
+          ? _coordinatesLabel(latitude, longitude)
+          : 'Near ${nearest.shortLabel}',
       locationSource: LocationSource.manualCoordinates,
       timezone: resolved,
+      calculationMethod: _methodForPlace(
+        nearest?.country,
+        countryCode: nearest?.countryCode,
+      ),
     );
     await repository.saveSettings(_settings);
     await recalculateAndReschedule();
   }
 
-  /// Names coordinates using the offline city database (nearest city),
-  /// falling back to raw numbers when the database is unavailable.
-  Future<String> _labelForCoordinates(double latitude, double longitude) async {
+  /// The method for this place, or the current one when the person has
+  /// chosen a method themselves or the country cannot be told.
+  CalculationMethodOption _methodForPlace(
+    String? country, {
+    String? countryCode,
+  }) {
+    if (_settings.calculationMethodChosenManually) {
+      return _settings.calculationMethod;
+    }
+    return PrayerSettings.suggestMethodForCountry(
+          country,
+          countryCode: countryCode,
+        ) ??
+        _settings.calculationMethod;
+  }
+
+  /// Applies the country's method to a location that is already saved.
+  Future<void> _applyCountryMethod() async {
+    if (_settings.calculationMethodChosenManually || !_settings.hasLocation) {
+      return;
+    }
+    final nearest = await _nearestCity(
+      _settings.latitude!,
+      _settings.longitude!,
+    );
+    final method = PrayerSettings.suggestMethodForCountry(nearest?.country);
+    if (method == null || method == _settings.calculationMethod) return;
+    _settings = _settings.copyWith(calculationMethod: method);
+    await repository.saveSettings(_settings);
+  }
+
+  Future<City?> _nearestCity(double latitude, double longitude) async {
     try {
-      final nearest = await CityDatabase.instance.nearest(latitude, longitude);
-      if (nearest != null) {
-        return 'Near ${nearest.shortLabel}';
-      }
+      return await CityDatabase.instance.nearest(latitude, longitude);
     } catch (e) {
       debugPrint('Nearest-city lookup failed: $e');
+      return null;
     }
-    return _coordinatesLabel(latitude, longitude);
   }
 
   String _coordinatesLabel(double latitude, double longitude) =>
@@ -851,8 +897,23 @@ class AppController extends ChangeNotifier with WidgetsBindingObserver {
   /// Marks [prayer] completed for today and cancels its pending follow-up.
   Future<void> markPrayerCompleted(SalahPrayer prayer) async {
     await repository.savePrayerCompletion(nowInUserZone(), prayer);
+    await ImanHeartService.instance.setPrayer(prayer.name, true);
     await cancelCurrentFollowUp(prayer);
     notifyListeners();
+  }
+
+  /// Takes back a completion marked by mistake. Reminders stay as they are.
+  Future<void> unmarkPrayerCompleted(SalahPrayer prayer) async {
+    await repository.removePrayerCompletion(nowInUserZone(), prayer);
+    await ImanHeartService.instance.setPrayer(prayer.name, false);
+    notifyListeners();
+  }
+
+  /// Whether [prayer]'s time has entered today, so it can be marked as
+  /// prayed. True when today's times are not known yet.
+  bool hasPrayerEnteredToday(SalahPrayer prayer) {
+    final time = _today?.times[prayer];
+    return time == null || !nowInUserZone().isBefore(time);
   }
 
   bool isPrayerCompletedToday(SalahPrayer prayer) =>
@@ -866,6 +927,7 @@ class AppController extends ChangeNotifier with WidgetsBindingObserver {
   /// it complete, and its window is still open (the next prayer has not
   /// entered). Null when there is nothing to ask about.
   SalahPrayer? get pendingCompletionPrayer {
+    if (_settings.periodMode) return null;
     final now = nowInUserZone();
     for (final prayer in SalahPrayer.values) {
       final answeredAt = repository.prayerAnsweredAt(now, prayer);

@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../../../core/providers/part_provider.dart' show courseLangProvider;
+import '../../iman_heart/iman_heart_widgets.dart';
 import '../../../core/theme/app_colors.dart';
 import '../../../l10n/app_strings.dart';
 import '../../salah/screens/dua_reminders_screen.dart';
@@ -12,6 +13,8 @@ import 'dua_entry_detail_screen.dart';
 import 'dua_search_screen.dart';
 import '../../tour/app_tour.dart';
 import 'dua_sections_screen.dart';
+import 'allah_names_screen.dart';
+import 'tasbeeh_screen.dart';
 
 /// Entry point for the whole Dua feature: Favorites + Search pinned at
 /// the top (per the user's spec), then the two things that live under the
@@ -30,7 +33,10 @@ class DuaLibraryHomeScreen extends ConsumerWidget {
         .toList();
 
     return Scaffold(
-      appBar: AppBar(title: Text(t(lang, 'duaTabTitle'))),
+      appBar: AppBar(
+        title: Text(t(lang, 'duaTabTitle')),
+        actions: const [ImanHeartButton()],
+      ),
       body: ListView(
         padding: const EdgeInsets.all(16),
         children: [
@@ -109,6 +115,24 @@ class DuaLibraryHomeScreen extends ConsumerWidget {
             subtitle: t(lang, 'duasAndDhikrSubtitle'),
             onTap: () => Navigator.of(context).push(
               MaterialPageRoute(builder: (_) => const DuaSectionsScreen()),
+            ),
+          ),
+          const SizedBox(height: 10),
+          _LibraryCard(
+            icon: Icons.auto_awesome_rounded,
+            title: t(lang, 'namesOfAllah'),
+            subtitle: t(lang, 'namesOfAllahSubtitle'),
+            onTap: () => Navigator.of(context).push(
+              MaterialPageRoute(builder: (_) => const AllahNamesScreen()),
+            ),
+          ),
+          const SizedBox(height: 10),
+          _LibraryCard(
+            icon: Icons.blur_circular_rounded,
+            title: t(lang, 'tasbeehTitle'),
+            subtitle: t(lang, 'tasbeehSubtitle'),
+            onTap: () => Navigator.of(context).push(
+              MaterialPageRoute(builder: (_) => const TasbeehScreen()),
             ),
           ),
         ],

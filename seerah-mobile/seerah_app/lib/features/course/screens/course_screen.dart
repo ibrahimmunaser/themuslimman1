@@ -3,6 +3,7 @@ import 'package:seerah_app/core/widgets/localized_text.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 import '../../../core/constants/app_constants.dart';
+import '../../iman_heart/iman_heart_widgets.dart';
 import '../../../core/data/parts_data.dart';
 import '../../../core/data/parts_titles_fr.dart';
 import '../../../core/models/part_model.dart';
@@ -53,7 +54,7 @@ class _CourseScreenState extends ConsumerState<CourseScreen> {
               )
             : null,
         title: Text(t(lang, 'lessons')),
-        actions: const [ProfileAvatarButton()],
+        actions: const [ImanHeartButton(), ProfileAvatarButton()],
         bottom: PreferredSize(
           preferredSize: const Size.fromHeight(72),
           child: Padding(

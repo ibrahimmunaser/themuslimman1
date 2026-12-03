@@ -240,7 +240,10 @@ class PrayerSchedulerService {
     // Cancel old reminders first, so stale times never fire even if
     // notifications get disabled or the location changes. Pending snoozes
     // are user-requested and carry over — unless reminders were disabled.
-    final carriedSnoozes = await _cancelPersisted(keepFutureSnoozes: enabled);
+    // A snoozed prayer is still a prayer reminder, so it pauses too.
+    final carriedSnoozes = await _cancelPersisted(
+      keepFutureSnoozes: enabled && !settings.periodMode,
+    );
 
     if (!enabled) {
       await repository.saveScheduledReminders([]);
@@ -286,12 +289,16 @@ class PrayerSchedulerService {
     // guarding is both supported and enabled (checked natively — see
     // IosAppGuardService/AppGuardManager.swift).
     if (iosAppGuardService != null && repository.guardEnabled) {
-      final nextByPrayer = <SalahPrayer, DateTime>{};
-      for (final (prayer, time) in allPrayers) {
-        nextByPrayer.putIfAbsent(prayer, () => time);
-      }
-      if (nextByPrayer.isNotEmpty) {
-        unawaited(iosAppGuardService!.syncSchedule(nextByPrayer));
+      if (settings.periodMode) {
+        unawaited(iosAppGuardService!.cancelAllGuardWindows());
+      } else {
+        final nextByPrayer = <SalahPrayer, DateTime>{};
+        for (final (prayer, time) in allPrayers) {
+          nextByPrayer.putIfAbsent(prayer, () => time);
+        }
+        if (nextByPrayer.isNotEmpty) {
+          unawaited(iosAppGuardService!.syncSchedule(nextByPrayer));
+        }
       }
     }
 
@@ -365,6 +372,13 @@ class PrayerSchedulerService {
 
     // ---- Opt-in du'a-for-loved-ones reminders. ----
     // Plain notifications; slots reserved up front like the voluntary ones.
+    // Period mode pauses salah only. Du'a reminders below still go out.
+    if (settings.periodMode) {
+      primaries.clear();
+      followUps.clear();
+      voluntary.clear();
+    }
+
     final dua = _duaReminders(
       settings,
       days: days,

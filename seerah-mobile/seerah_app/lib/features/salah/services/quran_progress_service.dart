@@ -3,6 +3,8 @@ import 'dart:convert';
 
 import 'package:shared_preferences/shared_preferences.dart';
 
+import '../../iman_heart/iman_heart_service.dart';
+
 /// Statistics period for the hub dashboard.
 enum QuranStatsPeriod { today, week, allTime }
 
@@ -195,6 +197,7 @@ class QuranProgressService {
 
     final records = await _dailyRecords();
     final today = await _recordFor(records, _todayKey);
+    ImanHeartService.instance.addVerse();
     today['v'] = (today['v'] as int) + 1;
     today['h'] = (today['h'] as int) + hasanatForText(arabicText);
 

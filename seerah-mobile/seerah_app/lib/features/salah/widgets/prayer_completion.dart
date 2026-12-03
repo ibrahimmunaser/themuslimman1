@@ -17,6 +17,7 @@ Future<void> showPrayerCompletionPrompt(
   SalahPrayer prayer,
 ) async {
   final controller = context.read<AppController>();
+  if (controller.settings.periodMode) return;
   final completed = await showDialog<bool>(
     context: context,
     builder:

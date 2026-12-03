@@ -12,6 +12,7 @@ import 'package:vibration/vibration.dart';
 import '../../../core/providers/part_provider.dart';
 import '../../../l10n/dua_composed_phrases.dart';
 import '../../../l10n/salah_phrases.dart';
+import '../../iman_heart/iman_heart_service.dart';
 import '../models/dua.dart';
 import '../widgets/dua_animations.dart';
 
@@ -50,7 +51,12 @@ class DuaCardScreen extends ConsumerStatefulWidget {
     this.startIndex = 0,
     this.vibrationEnabled = true,
     this.ameenEnabled = true,
+    this.countsForHeart = true,
   });
+
+  /// Whether finishing a person's du'a adds to today's iman heart. Off
+  /// for the tour's preview of this card.
+  final bool countsForHeart;
 
   /// Whether the phone should gently vibrate, in time with the pulsing
   /// heart, for the first few seconds this screen is open. The user's
@@ -217,6 +223,7 @@ class _DuaCardScreenState extends ConsumerState<DuaCardScreen>
   /// either rotate to the next person or, if this was the last one, leave.
   void _finishCurrent() {
     if (_done || !mounted) return;
+    _countForHeart();
     setState(() => _done = true);
     _progress.stop();
     _closeTimer = Timer(const Duration(milliseconds: 1400), () {
@@ -227,6 +234,20 @@ class _DuaCardScreenState extends ConsumerState<DuaCardScreen>
         _advance();
       }
     });
+  }
+
+  /// How long a du'a has to last before it adds to the iman heart, so an
+  /// Ameen pressed straight away does not count.
+  static const _heartSeconds = 10;
+
+  /// Adds this person's du'a to today's iman heart.
+  void _countForHeart() {
+    if (!widget.countsForHeart) return;
+    final needed = widget.seconds < _heartSeconds
+        ? widget.seconds
+        : _heartSeconds;
+    if (_progress.value * widget.seconds < needed - 0.05) return;
+    ImanHeartService.instance.addDuaPerson(_order[_index]?.id ?? 'everyone');
   }
 
   void _advance() {

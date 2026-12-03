@@ -35,14 +35,28 @@ final allahummaBikaAsbahna = DuaEntry(
   arabic:
       'اللَّهُمَّ بِكَ أَصْبَحْنَا، وَبِكَ أَمْسَيْنَا، وَبِكَ نَحْيَا، وَبِكَ '
       'نَمُوتُ، وَإِلَيْكَ النُّشُورُ',
-  source: 'Abu Dawud / Jami\u2019 at-Tirmidhi 3391 / An-Nasa\u2019i al-Kubra / '
+  source:
+      'Abu Dawud / Jami\u2019 at-Tirmidhi 3391 / An-Nasa\u2019i al-Kubra / '
       'Ibn Majah (narrated by Abu Hurayrah)',
   sourceType: DuaSourceType.authenticHadith,
   repetitions: 1,
   subcategoryIds: ['morning_adhkar'],
   verifiedLanguages: {
-    'ar', 'en', 'es', 'fa', 'id', 'tr', 'ur', 'zh', 'hi', 'ru', 'sw', 'de',
-    'bn', 'fr', 'ms',
+    'ar',
+    'en',
+    'es',
+    'fa',
+    'id',
+    'tr',
+    'ur',
+    'zh',
+    'hi',
+    'ru',
+    'sw',
+    'de',
+    'bn',
+    'fr',
+    'ms',
   },
   texts: {
     'ar': const DuaLanguageText(
@@ -204,7 +218,8 @@ final allahummaBikaAmsayna = DuaEntry(
   arabic:
       'بِكَ أَمْسَيْنَا، وَبِكَ أَصْبَحْنَا، وَبِكَ نَحْيَا، وَبِكَ نَمُوتُ، '
       'وَإِلَيْكَ الْمَصِيرُ',
-  source: 'Abu Dawud / Jami\u2019 at-Tirmidhi 3391 / An-Nasa\u2019i al-Kubra / '
+  source:
+      'Abu Dawud / Jami\u2019 at-Tirmidhi 3391 / An-Nasa\u2019i al-Kubra / '
       'Ibn Majah (narrated by Abu Hurayrah)',
   sourceType: DuaSourceType.authenticHadith,
   repetitions: 1,
@@ -250,7 +265,8 @@ final asbahnaWaAsbahaMulkuLillah = DuaEntry(
   verifiedLanguages: {'ar', 'en'},
   texts: {
     'ar': const DuaLanguageText(
-      translation: 'أَصْبَحْنَا وَأَصْبَحَ الْمُلْكُ لِلَّهِ، وَالْحَمْدُ لِلَّهِ...',
+      translation:
+          'أَصْبَحْنَا وَأَصْبَحَ الْمُلْكُ لِلَّهِ، وَالْحَمْدُ لِلَّهِ...',
     ),
     'en': const DuaLanguageText(
       translation:
@@ -297,7 +313,8 @@ final amsaynaWaAmsaMulkuLillah = DuaEntry(
   verifiedLanguages: {'ar', 'en'},
   texts: {
     'ar': const DuaLanguageText(
-      translation: 'أَمْسَيْنَا وَأَمْسَى الْمُلْكُ لِلَّهِ، وَالْحَمْدُ لِلَّهِ...',
+      translation:
+          'أَمْسَيْنَا وَأَمْسَى الْمُلْكُ لِلَّهِ، وَالْحَمْدُ لِلَّهِ...',
     ),
     'en': const DuaLanguageText(
       translation:
@@ -378,14 +395,17 @@ final threeQulsMorningEvening = DuaEntry(
       'قُلْ أَعُوذُ بِرَبِّ النَّاسِ ۝ مَلِكِ النَّاسِ ۝ إِلَٰهِ النَّاسِ ۝ '
       'مِن شَرِّ الْوَسْوَاسِ الْخَنَّاسِ ۝ الَّذِي يُوَسْوِسُ فِي صُدُورِ '
       'النَّاسِ ۝ مِنَ الْجِنَّةِ وَالنَّاسِ',
-  source: 'Sunan Abi Dawud / Jami\u2019 at-Tirmidhi / Sunan an-Nasa\u2019i '
+  source:
+      'Sunan Abi Dawud / Jami\u2019 at-Tirmidhi / Sunan an-Nasa\u2019i '
       '(narrated by Abdullah ibn Khubayb)',
   sourceType: DuaSourceType.quran,
   repetitions: 3,
   subcategoryIds: ['morning_adhkar', 'evening_adhkar'],
   verifiedLanguages: {'ar', 'en'},
   texts: {
-    'ar': const DuaLanguageText(translation: 'سورة الإخلاص، الفلق، الناس — ثلاث مرات'),
+    'ar': const DuaLanguageText(
+      translation: 'سورة الإخلاص، الفلق، الناس — ثلاث مرات',
+    ),
     'en': const DuaLanguageText(
       translation:
           'Recite Surat al-Ikhlas ("Say, He is Allah, the One") together '
@@ -415,7 +435,8 @@ final bismillahProtectionMorningEvening = DuaEntry(
   arabic:
       'بِسْمِ اللَّهِ الَّذِي لَا يَضُرُّ مَعَ اسْمِهِ شَيْءٌ، فِي '
       'الْأَرْضِ، وَلَا فِي السَّمَاءِ، وَهُوَ السَّمِيعُ الْعَلِيمُ',
-  source: 'Sunan Abi Dawud / Jami\u2019 at-Tirmidhi / Sunan an-Nasa\u2019i '
+  source:
+      'Sunan Abi Dawud / Jami\u2019 at-Tirmidhi / Sunan an-Nasa\u2019i '
       'al-Kubra / Ibn Majah (narrated by Uthman ibn Affan)',
   sourceType: DuaSourceType.authenticHadith,
   repetitions: 3,

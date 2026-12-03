@@ -3,6 +3,7 @@ import 'dart:convert';
 import 'package:flutter/foundation.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:shared_preferences/shared_preferences.dart';
+import '../../features/iman_heart/iman_heart_service.dart';
 import '../constants/app_constants.dart';
 import '../network/api_client.dart';
 import 'auth_provider.dart';
@@ -470,6 +471,7 @@ class ProgressNotifier extends AsyncNotifier<ProgressState> {
 
   Future<void> trackVideoProgress(int partNumber, int watchPercent) async {
     final clamped = watchPercent.clamp(0, 100);
+    if (clamped >= 90) ImanHeartService.instance.addLesson(partNumber);
     final current = state.valueOrNull ?? const ProgressState();
     final prev = current.videoWatchPercents[partNumber] ?? 0;
     if (clamped > prev) {
@@ -499,6 +501,7 @@ class ProgressNotifier extends AsyncNotifier<ProgressState> {
     required Map<String, String> answers,
     required String lang,
   }) async {
+    if (score >= 80) ImanHeartService.instance.addLesson(partNumber);
     final current = state.valueOrNull ?? const ProgressState();
     final prevBest = current.quizScores[partNumber] ?? 0;
     final isNewBest = score > prevBest;

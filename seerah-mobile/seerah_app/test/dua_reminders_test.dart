@@ -144,6 +144,21 @@ void main() {
     expect(fake.primaries, isNotEmpty);
   });
 
+  test('period mode pauses salah reminders and keeps du\'a reminders', () async {
+    final (service, fake) = await _build(
+      const SchedulingPolicy.android(),
+      people: [_mom],
+    );
+    final scheduled = await service.rescheduleAll(
+      _nyc.copyWith(periodMode: true, duaReminderEnabled: true),
+    );
+    expect(fake.primaries, isEmpty);
+    expect(scheduled.where((r) => r.kind == ReminderKind.prayer), isEmpty);
+    expect(scheduled.where((r) => r.kind == ReminderKind.followUp), isEmpty);
+    expect(scheduled.where((r) => r.kind == ReminderKind.voluntary), isEmpty);
+    expect(fake.dua, isNotEmpty);
+  });
+
   test('Android: one reminder per selected window per day, persisted', () async {
     final (service, fake) = await _build(
       const SchedulingPolicy.android(),

@@ -197,6 +197,20 @@ class PrayerSettingsRepository {
     await _prefs.setString(_completionsKey, jsonEncode(map));
   }
 
+  /// Takes back a completion marked by mistake.
+  Future<void> removePrayerCompletion(
+    DateTime localDate,
+    SalahPrayer prayer,
+  ) async {
+    final map = _loadCompletionsRaw();
+    final key = _dateKey(localDate);
+    final existing =
+        (map[key] as List<dynamic>? ?? const []).cast<String>().toSet();
+    if (!existing.remove(prayer.name)) return;
+    map[key] = existing.toList();
+    await _prefs.setString(_completionsKey, jsonEncode(map));
+  }
+
   bool isPrayerCompleted(DateTime localDate, SalahPrayer prayer) {
     final list = _loadCompletionsRaw()[_dateKey(localDate)];
     return list is List && list.contains(prayer.name);

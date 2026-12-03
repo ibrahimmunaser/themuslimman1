@@ -1,0 +1,255 @@
+import 'dart:convert';
+
+import 'package:flutter/foundation.dart';
+import 'package:shared_preferences/shared_preferences.dart';
+
+/// What one day's worship adds to the heart. The heart is full at
+/// [ImanHeartRules.full].
+///
+/// Salah is the largest share. The five prayers alone fill most of the
+/// heart, and any one other act of worship fills the rest. Every other
+/// source stops at its own limit, so no single one can fill the heart.
+class ImanHeartRules {
+  static const full = 100;
+
+  static const perPrayer = 16;
+  static const prayers = 5;
+
+  static const perVerse = 2;
+  static const verseGoal = 10;
+
+  static const perTasbeehRound = 10;
+  static const tasbeehRoundGoal = 2;
+
+  /// A tasbeeh round counts once it is at least this many.
+  static const tasbeehRoundSize = 33;
+
+  static const perLesson = 20;
+  static const lessonGoal = 1;
+
+  static const perDuaPerson = 7;
+  static const duaPeopleGoal = 3;
+
+  /// The most any source other than salah can add.
+  static const sourceLimit = 20;
+}
+
+/// Everything counted toward the heart on one calendar day.
+@immutable
+class ImanHeartDay {
+  final String date;
+  final Set<String> prayers;
+  final int verses;
+  final int tasbeehRounds;
+  final Set<int> lessons;
+  final Set<String> duaPeople;
+
+  const ImanHeartDay({
+    required this.date,
+    this.prayers = const {},
+    this.verses = 0,
+    this.tasbeehRounds = 0,
+    this.lessons = const {},
+    this.duaPeople = const {},
+  });
+
+  int get prayerCount => prayers.length.clamp(0, ImanHeartRules.prayers);
+  int get verseCount => verses.clamp(0, ImanHeartRules.verseGoal);
+  int get roundCount => tasbeehRounds.clamp(0, ImanHeartRules.tasbeehRoundGoal);
+  int get lessonCount => lessons.length.clamp(0, ImanHeartRules.lessonGoal);
+  int get duaCount => duaPeople.length.clamp(0, ImanHeartRules.duaPeopleGoal);
+
+  int get salahPoints => prayerCount * ImanHeartRules.perPrayer;
+  int get quranPoints => _limited(verseCount * ImanHeartRules.perVerse);
+  int get tasbeehPoints => _limited(roundCount * ImanHeartRules.perTasbeehRound);
+  int get seerahPoints => _limited(lessonCount * ImanHeartRules.perLesson);
+  int get duaPoints => _limited(duaCount * ImanHeartRules.perDuaPerson);
+
+  static int _limited(int points) =>
+      points > ImanHeartRules.sourceLimit ? ImanHeartRules.sourceLimit : points;
+
+  int get points {
+    final sum =
+        salahPoints + quranPoints + tasbeehPoints + seerahPoints + duaPoints;
+    return sum > ImanHeartRules.full ? ImanHeartRules.full : sum;
+  }
+
+  /// How full the heart is, 0 to 1.
+  double get fill => points / ImanHeartRules.full;
+
+  bool get isFull => points >= ImanHeartRules.full;
+
+  ImanHeartDay copyWith({
+    Set<String>? prayers,
+    int? verses,
+    int? tasbeehRounds,
+    Set<int>? lessons,
+    Set<String>? duaPeople,
+  }) => ImanHeartDay(
+    date: date,
+    prayers: prayers ?? this.prayers,
+    verses: verses ?? this.verses,
+    tasbeehRounds: tasbeehRounds ?? this.tasbeehRounds,
+    lessons: lessons ?? this.lessons,
+    duaPeople: duaPeople ?? this.duaPeople,
+  );
+
+  Map<String, dynamic> toJson() => {
+    'date': date,
+    'prayers': prayers.toList(),
+    'verses': verses,
+    'tasbeeh': tasbeehRounds,
+    'lessons': lessons.toList(),
+    'dua': duaPeople.toList(),
+  };
+
+  factory ImanHeartDay.fromJson(Map<String, dynamic> json) => ImanHeartDay(
+    date: json['date'] as String? ?? '',
+    prayers: ((json['prayers'] as List?) ?? const [])
+        .whereType<String>()
+        .toSet(),
+    verses: (json['verses'] as num?)?.toInt() ?? 0,
+    tasbeehRounds: (json['tasbeeh'] as num?)?.toInt() ?? 0,
+    lessons: ((json['lessons'] as List?) ?? const [])
+        .whereType<num>()
+        .map((n) => n.toInt())
+        .toSet(),
+    duaPeople: ((json['dua'] as List?) ?? const []).whereType<String>().toSet(),
+  );
+}
+
+/// The daily iman heart. It starts empty each day and fills as the user
+/// prays, reads Qur'an, completes tasbeeh rounds, finishes a Seerah
+/// lesson, and makes du'a for loved ones. Kept on this device only.
+///
+/// A plain singleton, like the Qur'an progress service, so the prayer
+/// controller, the readers, and the Riverpod screens can all report to it.
+class ImanHeartService extends ChangeNotifier {
+  ImanHeartService._();
+
+  static final ImanHeartService instance = ImanHeartService._();
+
+  static const _key = 'iman_heart_day_v1';
+
+  /// The clock. Tests replace it to move to another day.
+  @visibleForTesting
+  DateTime Function() clock = DateTime.now;
+
+  ImanHeartDay _day = const ImanHeartDay(date: '');
+  bool _loaded = false;
+  Future<void>? _loading;
+  int _gains = 0;
+
+  /// Goes up by one each time the heart gains, so widgets can pulse.
+  int get gains => _gains;
+
+  bool get loaded => _loaded;
+
+  String _dateKey(DateTime d) =>
+      '${d.year.toString().padLeft(4, '0')}-'
+      '${d.month.toString().padLeft(2, '0')}-'
+      '${d.day.toString().padLeft(2, '0')}';
+
+  /// Today's heart. A record from an earlier day reads as empty.
+  ImanHeartDay get today {
+    final key = _dateKey(clock());
+    if (_day.date != key) _day = ImanHeartDay(date: key);
+    return _day;
+  }
+
+  /// Reads the saved day. Safe to call more than once.
+  Future<void> load() => _loading ??= _load();
+
+  Future<void> _load() async {
+    try {
+      final prefs = await SharedPreferences.getInstance();
+      final raw = prefs.getString(_key);
+      if (raw != null) {
+        final saved = ImanHeartDay.fromJson(
+          jsonDecode(raw) as Map<String, dynamic>,
+        );
+        if (saved.date == _dateKey(clock())) _day = saved;
+      }
+    } catch (_) {
+      // Unreadable saved data starts an empty heart.
+    }
+    _loaded = true;
+    notifyListeners();
+  }
+
+  /// How long until the heart empties for the new day.
+  Duration get untilMidnight {
+    final now = clock();
+    return DateTime(now.year, now.month, now.day + 1).difference(now);
+  }
+
+  /// Call when the day may have changed (midnight passed, or the app came
+  /// back to the front) so the heart on screen empties.
+  void refresh() {
+    if (_day.date != _dateKey(clock())) notifyListeners();
+  }
+
+  Future<void> _update(ImanHeartDay Function(ImanHeartDay) change) async {
+    await load();
+    final before = today;
+    final after = change(before);
+    if (identical(after, before)) return;
+    _day = after;
+    if (after.points > before.points) _gains++;
+    notifyListeners();
+    try {
+      final prefs = await SharedPreferences.getInstance();
+      await prefs.setString(_key, jsonEncode(after.toJson()));
+    } catch (_) {
+      // The heart stays in memory for this visit.
+    }
+  }
+
+  /// Marks one of the five prayers as prayed today, or takes that back.
+  Future<void> setPrayer(String prayer, bool prayed) => _update((day) {
+    if (day.prayers.contains(prayer) == prayed) return day;
+    final next = {...day.prayers};
+    prayed ? next.add(prayer) : next.remove(prayer);
+    return day.copyWith(prayers: next);
+  });
+
+  /// One more verse read today.
+  Future<void> addVerse() => _update((day) {
+    // Past the goal nothing changes, so there is nothing to save.
+    if (day.verses >= ImanHeartRules.verseGoal) return day;
+    return day.copyWith(verses: day.verses + 1);
+  });
+
+  /// One tasbeeh round finished.
+  Future<void> addTasbeehRound() =>
+      _update((day) => day.copyWith(tasbeehRounds: day.tasbeehRounds + 1));
+
+  /// A finished round was undone.
+  Future<void> removeTasbeehRound() => _update((day) {
+    if (day.tasbeehRounds <= 0) return day;
+    return day.copyWith(tasbeehRounds: day.tasbeehRounds - 1);
+  });
+
+  /// A Seerah lesson finished today.
+  Future<void> addLesson(int partNumber) => _update((day) {
+    if (day.lessons.contains(partNumber)) return day;
+    return day.copyWith(lessons: {...day.lessons, partNumber});
+  });
+
+  /// Du'a made for one person today. [personId] keeps the same person
+  /// from counting twice.
+  Future<void> addDuaPerson(String personId) => _update((day) {
+    if (day.duaPeople.contains(personId)) return day;
+    return day.copyWith(duaPeople: {...day.duaPeople, personId});
+  });
+
+  /// Forgets everything. Tests only.
+  @visibleForTesting
+  void resetForTest() {
+    _day = const ImanHeartDay(date: '');
+    _loaded = false;
+    _loading = null;
+    _gains = 0;
+    clock = DateTime.now;
+  }
+}

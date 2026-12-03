@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart' hide Text;
 import 'package:seerah_app/core/widgets/localized_text.dart';
 
+import '../../iman_heart/iman_heart_widgets.dart';
 import '../models/quran_models.dart';
 import '../services/quran_api_service.dart';
 import '../services/quran_progress_service.dart';
@@ -230,6 +231,7 @@ class _QuranHubScreenState extends State<QuranHubScreen> {
         centerTitle: true,
         title: Text(qc(context, 'title')),
         actions: [
+          const ImanHeartButton(),
           IconButton(
             icon: const Icon(Icons.text_fields_rounded),
             tooltip: qc(context, 'fontTitle'),
@@ -251,20 +253,19 @@ class _QuranHubScreenState extends State<QuranHubScreen> {
             padding: const EdgeInsets.fromLTRB(16, 14, 16, 0),
             sliver: SliverList(
               delegate: SliverChildListDelegate([
-          _buildGoalCard(),
+          KeyedSubtree(
+            key: AppTourTargets.quranGoal,
+            child: _buildGoalCard(),
+          ),
           const SizedBox(height: 14),
           _buildWeeklyTracker(),
           const SizedBox(height: 14),
           _buildStatsCard(),
           const SizedBox(height: 14),
-          _buildFullQuranCard(),
-          if (_lastRead != null) ...[
-            const SizedBox(height: 14),
           KeyedSubtree(
             key: AppTourTargets.quranLibrary,
             child: _buildFullQuranCard(),
           ),
-          ],
           if (_recent.isNotEmpty) ...[
             const SizedBox(height: 18),
             _sectionTitle(qc(context, 'recentlyRead')),

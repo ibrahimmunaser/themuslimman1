@@ -7,6 +7,8 @@ import 'package:provider/provider.dart' hide Consumer;
 
 import '../../core/providers/part_provider.dart';
 import '../../core/theme/app_colors.dart';
+import '../../core/theme/theme_options.dart';
+import '../../l10n/app_strings.dart';
 import '../course/widgets/prophet_facts_section.dart';
 import '../salah/models/dua.dart';
 import '../salah/models/salah_prayer.dart';
@@ -17,6 +19,112 @@ import '../salah/utils/app_strings.dart';
 import '../salah/utils/app_theme.dart';
 import '../salah/utils/system_ui.dart';
 import '../salah/widgets/prayer_call_scene.dart';
+
+/// Every color theme, one after another, ending on Black & Gold.
+/// The saved theme is never changed.
+class TourThemeReel extends ConsumerStatefulWidget {
+  const TourThemeReel({super.key});
+
+  @override
+  ConsumerState<TourThemeReel> createState() => _TourThemeReelState();
+}
+
+class _TourThemeReelState extends ConsumerState<TourThemeReel> {
+  static const _hold = Duration(milliseconds: 420);
+
+  Timer? _timer;
+  var _step = 0;
+
+  /// Other themes first, then Black & Gold.
+  late final List<int> _order = [
+    for (var i = 1; i < kAppThemeOptions.length; i++) i,
+    0,
+  ];
+
+  @override
+  void initState() {
+    super.initState();
+    _timer = Timer.periodic(_hold, (timer) {
+      if (!mounted) return;
+      if (_step >= _order.length - 1) {
+        timer.cancel();
+        Future<void>.delayed(const Duration(milliseconds: 700), () {
+          if (!mounted) return;
+          final route = ModalRoute.of(context);
+          if (route?.isCurrent ?? false) Navigator.of(context).pop();
+        });
+        return;
+      }
+      setState(() => _step++);
+    });
+  }
+
+  @override
+  void dispose() {
+    _timer?.cancel();
+    super.dispose();
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final option = kAppThemeOptions[_order[_step]];
+    final lang = ref.watch(courseLangProvider);
+    final name = t(lang, option.labelKey);
+    return PopScope(
+      canPop: false,
+      child: Scaffold(
+        backgroundColor: option.background,
+        body: Center(
+          child: Padding(
+            padding: const EdgeInsets.fromLTRB(28, 24, 28, 180),
+            child: Column(
+              mainAxisSize: MainAxisSize.min,
+              children: [
+                Container(
+                  width: 84,
+                  height: 84,
+                  decoration: BoxDecoration(
+                    shape: BoxShape.circle,
+                    color: option.accent,
+                  ),
+                ),
+                const SizedBox(height: 22),
+                Text(
+                  name,
+                  textAlign: TextAlign.center,
+                  style: TextStyle(
+                    color: option.mainText,
+                    fontSize: 32,
+                    fontWeight: FontWeight.w800,
+                  ),
+                ),
+                const SizedBox(height: 18),
+                Container(
+                  width: double.infinity,
+                  padding: const EdgeInsets.symmetric(horizontal: 18, vertical: 16),
+                  decoration: BoxDecoration(
+                    color: option.cardNav,
+                    borderRadius: BorderRadius.circular(18),
+                    border: Border.all(color: option.accent, width: 1.5),
+                  ),
+                  child: Text(
+                    name,
+                    textAlign: TextAlign.center,
+                    style: TextStyle(
+                      color: option.mainText,
+                      fontSize: 16,
+                      fontWeight: FontWeight.w600,
+                    ),
+                  ),
+                ),
+              ],
+            ),
+          ),
+        ),
+      ),
+    );
+  }
+}
 
 /// A route with no slide, so a glance replaces the screen at once.
 class GlanceRoute<T> extends PageRouteBuilder<T> {
@@ -95,7 +203,7 @@ class TourPrayerReel extends StatefulWidget {
 }
 
 class _TourPrayerReelState extends State<TourPrayerReel> {
-  static const _hold = Duration(milliseconds: 750);
+  static const _hold = Duration(milliseconds: 430);
 
   Timer? _timer;
   var _index = 0;
@@ -178,10 +286,10 @@ class _TourDuaReelState extends State<TourDuaReel> {
   @override
   void initState() {
     super.initState();
-    _timer = Timer(const Duration(milliseconds: 2600), () {
+    _timer = Timer(const Duration(milliseconds: 1400), () {
       if (!mounted) return;
       setState(() => _suggested = true);
-      _timer = Timer(const Duration(milliseconds: 3000), () {
+      _timer = Timer(const Duration(milliseconds: 1700), () {
         if (!mounted) return;
         final route = ModalRoute.of(context);
         if (route?.isCurrent ?? false) Navigator.of(context).pop();
@@ -224,6 +332,7 @@ class _TourDuaReelState extends State<TourDuaReel> {
         seconds: seconds,
         vibrationEnabled: false,
         ameenEnabled: false,
+        countsForHeart: false,
       ),
     );
   }

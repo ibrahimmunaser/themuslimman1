@@ -48,6 +48,7 @@ class GeocodingService {
     for (final location in locations.take(5)) {
       String name = query.trim();
       String country = '';
+      String countryCode = '';
       String region = '';
       try {
         final placemarks = await geo.placemarkFromCoordinates(
@@ -64,6 +65,7 @@ class GeocodingService {
                       : name);
           region = p.administrativeArea ?? '';
           country = p.country ?? '';
+          countryCode = p.isoCountryCode ?? '';
         }
       } catch (e) {
         debugPrint('Reverse geocoding for label failed: $e');
@@ -74,6 +76,7 @@ class GeocodingService {
           name: name,
           alternateNames: const [],
           country: country,
+          countryCode: countryCode,
           region: region,
           latitude: location.latitude,
           longitude: location.longitude,

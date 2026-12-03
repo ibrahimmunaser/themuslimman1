@@ -3,6 +3,7 @@ import 'dart:io' show Platform;
 
 import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart' hide Text;
+import 'package:flutter/rendering.dart';
 import 'package:seerah_app/core/widgets/localized_text.dart';
 import 'package:flutter/services.dart';
 import 'package:intl/date_symbol_data_local.dart';
@@ -52,6 +53,12 @@ Future<void> main() async {
   // Preserve the native splash until init is complete.
   final widgetsBinding = WidgetsFlutterBinding.ensureInitialized();
   FlutterNativeSplash.preserve(widgetsBinding: widgetsBinding);
+  // A debug session can leave the inspector's text baselines on. They
+  // draw a line under every sentence. Keep them off.
+  assert(() {
+    debugPaintBaselinesEnabled = false;
+    return true;
+  }());
 
   // First thing: catch every uncaught error (framework, async, platform
   // channel) so none of them can silently kill the app — see ErrorReporter.

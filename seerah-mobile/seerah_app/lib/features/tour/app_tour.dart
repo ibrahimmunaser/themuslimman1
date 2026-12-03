@@ -204,6 +204,7 @@ class AppTourTargets {
   static final settings = GlobalKey();
   static final qibla = GlobalKey();
   static final prayers = GlobalKey();
+  static final nextPrayer = GlobalKey();
   static final quranGoal = GlobalKey();
   static final quranLibrary = GlobalKey();
   static final duaSearch = GlobalKey();

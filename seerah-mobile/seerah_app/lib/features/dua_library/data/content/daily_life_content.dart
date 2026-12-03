@@ -64,7 +64,8 @@ const uponWaking = DuaEntry(
   idTransliteration:
       'Al-ḥamdu lillāhil-ladzī aḥyānā ba\'da mā amātanā, wa ilayhin-nusyūr.',
   title: 'Praise be to Allah, who gave us life after death',
-  arabic: 'الْحَمْدُ لِلَّهِ الَّذِي أَحْيَانَا بَعْدَ مَا أَمَاتَنَا، وَإِلَيْهِ النُّشُورُ',
+  arabic:
+      'الْحَمْدُ لِلَّهِ الَّذِي أَحْيَانَا بَعْدَ مَا أَمَاتَنَا، وَإِلَيْهِ النُّشُورُ',
   source: 'Sahih al-Bukhari 6324 (narrated by Hudhayfah)',
   sourceType: DuaSourceType.authenticHadith,
   texts: {
@@ -76,7 +77,8 @@ const uponWaking = DuaEntry(
       translation:
           'All praise is for Allah, who gave us life after He had caused '
           'us to die, and to Him is the resurrection.',
-      transliteration: 'Al-hamdu lillahil-ladhi ahyana ba\u2019da ma '
+      transliteration:
+          'Al-hamdu lillahil-ladhi ahyana ba\u2019da ma '
           'amatana, wa ilayhin-nushur.',
     ),
   },
@@ -170,7 +172,8 @@ const beforeEnteringBathroom = DuaEntry(
   idTransliteration: 'A\'ūdzu billāhi minal-khubutsi wal-khabā\'its.',
   title: 'I seek refuge with Allah from the male and female devils',
   arabic: 'أَعُوذُ بِاللهِ مِنَ الْخُبُثِ وَالْخَبَائِثِ',
-  source: 'Sunan Ibn Majah / Sunan Abi Dawud / Musnad Ahmad '
+  source:
+      'Sunan Ibn Majah / Sunan Abi Dawud / Musnad Ahmad '
       '(narrated by Zayd ibn Arqam) \u2014 HadeethEnc 10571',
   sourceType: DuaSourceType.authenticHadith,
   texts: {
@@ -178,8 +181,7 @@ const beforeEnteringBathroom = DuaEntry(
       translation: 'أَعُوذُ بِاللهِ مِنَ الْخُبُثِ وَالْخَبَائِثِ',
     ),
     'en': DuaLanguageText(
-      translation:
-          'I seek refuge with Allah from the male and female devils.',
+      translation: 'I seek refuge with Allah from the male and female devils.',
       transliteration: "A\u2019udhu billahi minal-khubuthi wal-khaba\u2019ith.",
     ),
     'fr': DuaLanguageText(
@@ -199,7 +201,8 @@ const beforeEnteringBathroom = DuaEntry(
           'пола.',
     ),
     'es': DuaLanguageText(
-      translation: 'Me refugio en Al-láh de los genios femeninos y '
+      translation:
+          'Me refugio en Al-láh de los genios femeninos y '
           'masculinos.',
     ),
     'hi': DuaLanguageText(
@@ -218,7 +221,8 @@ const beforeEnteringBathroom = DuaEntry(
           'می‌برم.',
     ),
     'tr': DuaLanguageText(
-      translation: 'Pis ve zararlı erkek ve kadın şeytanlardan Allah\u2019a '
+      translation:
+          'Pis ve zararlı erkek ve kadın şeytanlardan Allah\u2019a '
           'sığınırım.',
     ),
     'bn': DuaLanguageText(
@@ -227,21 +231,37 @@ const beforeEnteringBathroom = DuaEntry(
           'প্রার্থনা করি।',
     ),
     'sw': DuaLanguageText(
-      translation: 'Najikinga kwa Mwenyezi Mungu dhidi ya majini wachafu, '
+      translation:
+          'Najikinga kwa Mwenyezi Mungu dhidi ya majini wachafu, '
           'wanaume na wanawake.',
     ),
     'de': DuaLanguageText(
-      translation: 'Ich suche Schutz bei Allah vor den unreinen '
+      translation:
+          'Ich suche Schutz bei Allah vor den unreinen '
           'männlichen und weiblichen Teufeln.',
     ),
     'ms': DuaLanguageText(
-      translation: 'Aku berlindung dengan Allah daripada syaitan lelaki '
+      translation:
+          'Aku berlindung dengan Allah daripada syaitan lelaki '
           'dan perempuan yang jahat.',
     ),
   },
   verifiedLanguages: {
-    'ar', 'en', 'fr', 'id', 'zh', 'ru', 'es', 'hi', 'ur', 'fa', 'tr', 'bn',
-    'sw', 'de', 'ms',
+    'ar',
+    'en',
+    'fr',
+    'id',
+    'zh',
+    'ru',
+    'es',
+    'hi',
+    'ur',
+    'fa',
+    'tr',
+    'bn',
+    'sw',
+    'de',
+    'ms',
   },
   subcategoryIds: ['before_entering_bathroom'],
 );
@@ -255,7 +275,8 @@ const ghufranak = DuaEntry(
   idTransliteration: 'Ghufrānaka.',
   title: 'Your forgiveness',
   arabic: 'غُفْرَانَكَ',
-  source: "Sunan Abi Dawud 30 / Jami' at-Tirmidhi 7 / Sunan Ibn Majah "
+  source:
+      "Sunan Abi Dawud 30 / Jami' at-Tirmidhi 7 / Sunan Ibn Majah "
       '(narrated by \u2018A\u2019ishah) \u2014 HadeethEnc 10046',
   sourceType: DuaSourceType.authenticHadith,
   texts: {
@@ -278,7 +299,8 @@ const ghufranak = DuaEntry(
       transliteration: 'Ghufraanaka.',
     ),
     'es': DuaLanguageText(
-      translation: '\u2018Gufranaka\u2019 (\u00a1Oh Al-lah, imploro tu '
+      translation:
+          '\u2018Gufranaka\u2019 (\u00a1Oh Al-lah, imploro tu '
           'perdón!).',
       transliteration: 'Gufranaka.',
     ),
@@ -287,7 +309,8 @@ const ghufranak = DuaEntry(
       transliteration: 'Ghufranak.',
     ),
     'tr': DuaLanguageText(
-      translation: '(Allah\u0131m!) Senden beni ba\u011f\u0131\u015flamani '
+      translation:
+          '(Allah\u0131m!) Senden beni ba\u011f\u0131\u015flamani '
           'dilerim.',
       transliteration: 'Gufr\u00e2nek.',
     ),
@@ -317,8 +340,21 @@ const ghufranak = DuaEntry(
     ),
   },
   verifiedLanguages: {
-    'ar', 'en', 'id', 'zh', 'ru', 'sw', 'es', 'de', 'tr', 'hi', 'ur', 'bn',
-    'fa', 'fr', 'ms',
+    'ar',
+    'en',
+    'id',
+    'zh',
+    'ru',
+    'sw',
+    'es',
+    'de',
+    'tr',
+    'hi',
+    'ur',
+    'bn',
+    'fa',
+    'fr',
+    'ms',
   },
   subcategoryIds: ['after_leaving_bathroom'],
 );
@@ -338,7 +374,8 @@ const beforeWudu = DuaEntry(
   idTransliteration: 'Bismillāh.',
   title: 'In the name of Allah',
   arabic: 'بِسْمِ اللَّهِ',
-  source: 'Sunan Ibn Majah / Sunan Abi Dawud / Musnad Ahmad '
+  source:
+      'Sunan Ibn Majah / Sunan Abi Dawud / Musnad Ahmad '
       '(narrated by Abu Hurayrah) \u2014 HadeethEnc 8384',
   sourceType: DuaSourceType.authenticHadith,
   texts: {
@@ -362,8 +399,21 @@ const beforeWudu = DuaEntry(
     'fa': DuaLanguageText(translation: 'به نام الله.'),
   },
   verifiedLanguages: {
-    'ar', 'en', 'fr', 'id', 'ms', 'zh', 'ru', 'sw', 'es', 'de', 'tr', 'hi',
-    'ur', 'bn', 'fa',
+    'ar',
+    'en',
+    'fr',
+    'id',
+    'ms',
+    'zh',
+    'ru',
+    'sw',
+    'es',
+    'de',
+    'tr',
+    'hi',
+    'ur',
+    'bn',
+    'fa',
   },
   subcategoryIds: ['before_wudu'],
 );
@@ -378,8 +428,10 @@ const afterWudu = DuaEntry(
   idTransliteration:
       'Asyhadu an lā ilāha illallāhu wa anna Muḥammadan \'abdullāhi wa rasūluh.',
   title: 'I bear witness that there is no god but Allah',
-  arabic: 'أَشْهَدُ أَنْ لَا إِلَهَ إِلَّا اللهُ وَأَنَّ مُحَمَّدًا عَبْدُ اللهِ وَرَسُولُهُ',
-  source: "Sahih Muslim 234 (narrated by \u2018Uqbah ibn \u2018Amir) "
+  arabic:
+      'أَشْهَدُ أَنْ لَا إِلَهَ إِلَّا اللهُ وَأَنَّ مُحَمَّدًا عَبْدُ اللهِ وَرَسُولُهُ',
+  source:
+      "Sahih Muslim 234 (narrated by \u2018Uqbah ibn \u2018Amir) "
       '\u2014 HadeethEnc 8388',
   sourceType: DuaSourceType.authenticHadith,
   texts: {
@@ -391,7 +443,8 @@ const afterWudu = DuaEntry(
       translation:
           'I bear witness that there is no god but Allah, and that '
           'Muhammad is the servant and Messenger of Allah.',
-      transliteration: "Ash-hadu an la ilaha illallahu wa anna Muhammadan "
+      transliteration:
+          "Ash-hadu an la ilaha illallahu wa anna Muhammadan "
           "\u2019abdullahi wa rasuluh.",
     ),
     'fr': DuaLanguageText(
@@ -457,8 +510,21 @@ const afterWudu = DuaEntry(
     ),
   },
   verifiedLanguages: {
-    'ar', 'en', 'fr', 'id', 'ms', 'zh', 'ru', 'sw', 'es', 'de', 'tr', 'hi',
-    'ur', 'bn', 'fa',
+    'ar',
+    'en',
+    'fr',
+    'id',
+    'ms',
+    'zh',
+    'ru',
+    'sw',
+    'es',
+    'de',
+    'tr',
+    'hi',
+    'ur',
+    'bn',
+    'fa',
   },
   subcategoryIds: ['after_wudu'],
 );
@@ -476,8 +542,10 @@ const gettingDressed = DuaEntry(
   idTransliteration:
       'Al-ḥamdu lillāhil-ladzī kasānī hādzats-tsawba wa razaqanīhi min ghayri ḥawlin minnī wa lā quwwah.',
   title: 'Praise be to Allah who clothed me with this',
-  arabic: 'الْحَمْدُ لِلَّهِ الَّذِي كَسَانِي هَذَا الثَّوْبَ وَرَزَقَنِيهِ مِنْ غَيْرِ حَوْلٍ مِنِّي وَلَا قُوَّةٍ',
-  source: "Sunan Abi Dawud 4023 (narrated by Mu\u2019adh ibn Anas, Hasan "
+  arabic:
+      'الْحَمْدُ لِلَّهِ الَّذِي كَسَانِي هَذَا الثَّوْبَ وَرَزَقَنِيهِ مِنْ غَيْرِ حَوْلٍ مِنِّي وَلَا قُوَّةٍ',
+  source:
+      "Sunan Abi Dawud 4023 (narrated by Mu\u2019adh ibn Anas, Hasan "
       'per al-Albani)',
   sourceType: DuaSourceType.authenticHadith,
   texts: {
@@ -489,7 +557,8 @@ const gettingDressed = DuaEntry(
       translation:
           'Praise be to Allah who clothed me with this garment and '
           'provided it for me through no might or power on my part.',
-      transliteration: "Al-hamdu lillahil-ladhi kasani hadhath-thawba wa "
+      transliteration:
+          "Al-hamdu lillahil-ladhi kasani hadhath-thawba wa "
           'razaqanihi min ghayri hawlin minni wa la quwwah.',
     ),
   },
@@ -509,7 +578,8 @@ const wearingNewClothes = DuaEntry(
   arabic:
       'اللَّهُمَّ لَكَ الْحَمْدُ أَنْتَ كَسَوْتَنِيهِ، أَسْأَلُكَ مِنْ خَيْرِهِ وَخَيْرِ مَا صُنِعَ لَهُ، '
       'وَأَعُوذُ بِكَ مِنْ شَرِّهِ وَشَرِّ مَا صُنِعَ لَهُ',
-  source: "Sunan Abi Dawud 4020 / Jami' at-Tirmidhi 1767 (narrated by "
+  source:
+      "Sunan Abi Dawud 4020 / Jami' at-Tirmidhi 1767 (narrated by "
       'Abu Sa\u2019id al-Khudri, Sahih per Ibn al-Qayyim and al-Albani)',
   sourceType: DuaSourceType.authenticHadith,
   texts: {
@@ -524,7 +594,8 @@ const wearingNewClothes = DuaEntry(
           'ask You for its good and the good of that for which it was '
           'made, and I seek refuge in You from its evil and the evil of '
           'that for which it was made.',
-      transliteration: "Allahumma laka al-hamd, anta kasawtanihi, "
+      transliteration:
+          "Allahumma laka al-hamd, anta kasawtanihi, "
           "as\u2019aluka min khayrihi wa khayri ma suni\u2019a lahu, wa "
           "a\u2019udhu bika min sharrihi wa sharri ma suni\u2019a lahu.",
     ),
@@ -545,7 +616,8 @@ const enteringHome = DuaEntry(
   idTransliteration: 'Bismillāh.',
   title: "Mention Allah's name upon entering",
   arabic: 'بِسْمِ اللَّهِ',
-  source: "Sahih Muslim (narrated by Jabir ibn \u2018Abdullah) "
+  source:
+      "Sahih Muslim (narrated by Jabir ibn \u2018Abdullah) "
       '\u2014 HadeethEnc 3037',
   sourceType: DuaSourceType.authenticHadith,
   texts: {
@@ -569,8 +641,21 @@ const enteringHome = DuaEntry(
     'fa': DuaLanguageText(translation: 'به نام الله.'),
   },
   verifiedLanguages: {
-    'ar', 'en', 'fr', 'id', 'ms', 'zh', 'ru', 'sw', 'es', 'de', 'tr', 'hi',
-    'ur', 'bn', 'fa',
+    'ar',
+    'en',
+    'fr',
+    'id',
+    'ms',
+    'zh',
+    'ru',
+    'sw',
+    'es',
+    'de',
+    'tr',
+    'hi',
+    'ur',
+    'bn',
+    'fa',
   },
   subcategoryIds: ['entering_home'],
 );
@@ -584,8 +669,10 @@ const leavingHome = DuaEntry(
   idTransliteration:
       'Bismillāhi tawakkaltu \'alallāh, wa lā ḥawla wa lā quwwata illā billāh.',
   title: 'In the name of Allah, I rely on Allah',
-  arabic: 'بِسْمِ اللَّهِ تَوَكَّلْتُ عَلَى اللَّهِ، وَلَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ',
-  source: "Jami' at-Tirmidhi / Sunan Abi Dawud (narrated by Anas ibn "
+  arabic:
+      'بِسْمِ اللَّهِ تَوَكَّلْتُ عَلَى اللَّهِ، وَلَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ',
+  source:
+      "Jami' at-Tirmidhi / Sunan Abi Dawud (narrated by Anas ibn "
       'Malik) \u2014 HadeethEnc 3504',
   sourceType: DuaSourceType.authenticHadith,
   texts: {
@@ -597,7 +684,8 @@ const leavingHome = DuaEntry(
       translation:
           'In the name of Allah, I rely on Allah; there is no might and '
           'no power save in Allah.',
-      transliteration: 'Bismillahi tawakkaltu \u2019alallah, wa la hawla '
+      transliteration:
+          'Bismillahi tawakkaltu \u2019alallah, wa la hawla '
           'wa la quwwata illa billah.',
     ),
     'fr': DuaLanguageText(
@@ -610,9 +698,7 @@ const leavingHome = DuaEntry(
           'Dengan nama Allah, aku bertawakal kepada Allah dan tidak ada '
           'daya serta kekuatan selain dari Allah.',
     ),
-    'zh': DuaLanguageText(
-      translation: '以真主的名义，我托靠真主，除真主外绝无能力，也无力量。',
-    ),
+    'zh': DuaLanguageText(translation: '以真主的名义，我托靠真主，除真主外绝无能力，也无力量。'),
     'ru': DuaLanguageText(
       translation:
           'С именем Аллаха, уповаю на Аллаха, и нет мощи и силы ни у '
@@ -624,7 +710,8 @@ const leavingHome = DuaEntry(
           'hakuna uwezo wala nguvu isipokuwa kwa Mwenyezi Mungu.',
     ),
     'es': DuaLanguageText(
-      translation: 'En el nombre de Al-lah, en Él confío. Y no hay poder '
+      translation:
+          'En el nombre de Al-lah, en Él confío. Y no hay poder '
           'ni capacidad excepto por Al-lah.',
     ),
     'tr': DuaLanguageText(
@@ -664,8 +751,21 @@ const leavingHome = DuaEntry(
     ),
   },
   verifiedLanguages: {
-    'ar', 'en', 'fr', 'id', 'zh', 'ru', 'sw', 'es', 'tr', 'hi', 'bn', 'fa',
-    'ur', 'de', 'ms',
+    'ar',
+    'en',
+    'fr',
+    'id',
+    'zh',
+    'ru',
+    'sw',
+    'es',
+    'tr',
+    'hi',
+    'bn',
+    'fa',
+    'ur',
+    'de',
+    'ms',
   },
   subcategoryIds: ['leaving_home'],
 );
@@ -681,7 +781,8 @@ const beforeEating = DuaEntry(
   idTransliteration: 'Bismillāh.',
   title: 'Mention Allah\u2019s name before eating',
   arabic: 'بِسْمِ اللَّهِ',
-  source: "Agreed upon (narrated by \u2018Umar ibn Abi Salamah) "
+  source:
+      "Agreed upon (narrated by \u2018Umar ibn Abi Salamah) "
       '\u2014 HadeethEnc 58120',
   sourceType: DuaSourceType.authenticHadith,
   texts: {
@@ -705,8 +806,21 @@ const beforeEating = DuaEntry(
     'fa': DuaLanguageText(translation: 'به نام الله.'),
   },
   verifiedLanguages: {
-    'ar', 'en', 'fr', 'id', 'ms', 'zh', 'ru', 'sw', 'es', 'de', 'tr', 'hi',
-    'ur', 'bn', 'fa',
+    'ar',
+    'en',
+    'fr',
+    'id',
+    'ms',
+    'zh',
+    'ru',
+    'sw',
+    'es',
+    'de',
+    'tr',
+    'hi',
+    'ur',
+    'bn',
+    'fa',
   },
   subcategoryIds: ['before_eating'],
 );
@@ -718,7 +832,8 @@ const forgotBismillah = DuaEntry(
   idTransliteration: 'Bismillāhi awwalahu wa ākhirahu.',
   title: 'In the name of Allah, at its beginning and its end',
   arabic: 'بِسْمِ اللهِ أَوَّلَهُ وَآخِرَهُ',
-  source: "Sunan Abi Dawud 3767 / Jami' at-Tirmidhi 1858 (narrated by "
+  source:
+      "Sunan Abi Dawud 3767 / Jami' at-Tirmidhi 1858 (narrated by "
       "\u2018A\u2019ishah, graded Sahih by al-Albani)",
   sourceType: DuaSourceType.authenticHadith,
   texts: {
@@ -743,8 +858,10 @@ const afterEating = DuaEntry(
   idTransliteration:
       'Al-ḥamdu lillāhil-ladzī aṭ\'amanī hādzā wa razaqanīhi min ghayri ḥawlin minnī wa lā quwwah.',
   title: 'Praise be to Allah who fed me this',
-  arabic: 'الحَمْدُ لِلَّهِ الَّذِي أَطْعَمَنِي هَذَا وَرَزَقَنِيهِ مِنْ غَيْرِ حَوْلٍ مِنِّي وَلاَ قُوَّةٍ',
-  source: 'Sunan Abi Dawud / Jami\u2019 at-Tirmidhi / Sunan Ibn Majah '
+  arabic:
+      'الحَمْدُ لِلَّهِ الَّذِي أَطْعَمَنِي هَذَا وَرَزَقَنِيهِ مِنْ غَيْرِ حَوْلٍ مِنِّي وَلاَ قُوَّةٍ',
+  source:
+      'Sunan Abi Dawud / Jami\u2019 at-Tirmidhi / Sunan Ibn Majah '
       '(Hasan) \u2014 HadeethEnc 5431',
   sourceType: DuaSourceType.authenticHadith,
   texts: {
@@ -756,7 +873,8 @@ const afterEating = DuaEntry(
       translation:
           'Praise be to Allah who fed me this and provided me with it '
           'through no might or power on my part.',
-      transliteration: "Al-hamdu lillahil-ladhi at\u2019amani hadha wa "
+      transliteration:
+          "Al-hamdu lillahil-ladhi at\u2019amani hadha wa "
           'razaqanihi min ghayri hawlin minni wa la quwwah.',
     ),
     'fr': DuaLanguageText(
@@ -770,9 +888,7 @@ const afterEating = DuaEntry(
           'dan menganugerahkan rezeki kepadaku tanpa ada daya dan '
           'kekuatan dariku.',
     ),
-    'zh': DuaLanguageText(
-      translation: '一切赞颂全归安拉，他赐我这食物，并供给我这一切，并非凭我自己的能力或力量。',
-    ),
+    'zh': DuaLanguageText(translation: '一切赞颂全归安拉，他赐我这食物，并供给我这一切，并非凭我自己的能力或力量。'),
     'ru': DuaLanguageText(
       translation:
           'Хвала Аллаху, Который накормил меня этой едой, тогда как у '
@@ -831,8 +947,21 @@ const afterEating = DuaEntry(
     ),
   },
   verifiedLanguages: {
-    'ar', 'en', 'fr', 'id', 'zh', 'ru', 'sw', 'es', 'de', 'tr', 'hi', 'ur',
-    'bn', 'fa', 'ms',
+    'ar',
+    'en',
+    'fr',
+    'id',
+    'zh',
+    'ru',
+    'sw',
+    'es',
+    'de',
+    'tr',
+    'hi',
+    'ur',
+    'bn',
+    'fa',
+    'ms',
   },
   subcategoryIds: ['after_eating'],
 );
@@ -844,18 +973,21 @@ const someoneFeedsYou = DuaEntry(
   idTransliteration:
       'Allāhumma bārik lahum fīmā razaqtahum, waghfir lahum warḥamhum.',
   title: 'O Allah, bless them in what You have provided them',
-  arabic: 'اللَّهُمَّ بَارِكْ لَهُمْ فِيمَا رَزَقْتَهُمْ، وَاغْفِرْ لَهُمْ وَارْحَمْهُمْ',
+  arabic:
+      'اللَّهُمَّ بَارِكْ لَهُمْ فِيمَا رَزَقْتَهُمْ، وَاغْفِرْ لَهُمْ وَارْحَمْهُمْ',
   source: "Sahih Muslim 2042 (narrated by \u2018Abdullah ibn Busr)",
   sourceType: DuaSourceType.authenticHadith,
   texts: {
     'ar': DuaLanguageText(
-      translation: 'اللَّهُمَّ بَارِكْ لَهُمْ فِيمَا رَزَقْتَهُمْ، وَاغْفِرْ لَهُمْ وَارْحَمْهُمْ',
+      translation:
+          'اللَّهُمَّ بَارِكْ لَهُمْ فِيمَا رَزَقْتَهُمْ، وَاغْفِرْ لَهُمْ وَارْحَمْهُمْ',
     ),
     'en': DuaLanguageText(
       translation:
           'O Allah, bless them in what You have provided them, forgive '
           'them, and have mercy on them.',
-      transliteration: 'Allahumma barik lahum fima razaqtahum, waghfir '
+      transliteration:
+          'Allahumma barik lahum fima razaqtahum, waghfir '
           'lahum warhamhum.',
     ),
   },
@@ -870,19 +1002,23 @@ const breakingTheFast = DuaEntry(
   idTransliteration:
       'Dzahabaẓ-ẓama\'u, wabtallatil-\'urūqu, wa tsabatal-ajru in syā\'allāh.',
   title: 'Thirst has gone, the veins are moistened',
-  arabic: 'ذَهَبَ الظَّمَأُ وَابْتَلَّتِ الْعُرُوقُ وَثَبَتَ الْأَجْرُ إِنْ شَاءَ اللَّهُ',
-  source: "Sunan Abi Dawud 2357 (narrated by Ibn \u2018Umar, Hasan per "
+  arabic:
+      'ذَهَبَ الظَّمَأُ وَابْتَلَّتِ الْعُرُوقُ وَثَبَتَ الْأَجْرُ إِنْ شَاءَ اللَّهُ',
+  source:
+      "Sunan Abi Dawud 2357 (narrated by Ibn \u2018Umar, Hasan per "
       'al-Albani)',
   sourceType: DuaSourceType.authenticHadith,
   texts: {
     'ar': DuaLanguageText(
-      translation: 'ذَهَبَ الظَّمَأُ وَابْتَلَّتِ الْعُرُوقُ وَثَبَتَ الْأَجْرُ إِنْ شَاءَ اللَّهُ',
+      translation:
+          'ذَهَبَ الظَّمَأُ وَابْتَلَّتِ الْعُرُوقُ وَثَبَتَ الْأَجْرُ إِنْ شَاءَ اللَّهُ',
     ),
     'en': DuaLanguageText(
       translation:
           'Thirst has gone, the veins are moistened, and the reward is '
           'confirmed, if Allah wills.',
-      transliteration: 'Dhahaba az-zama\u2019u, wabtallatil-\u2019uruqu, '
+      transliteration:
+          'Dhahaba az-zama\u2019u, wabtallatil-\u2019uruqu, '
           'wa thabatal-ajru in sha\u2019a Allah.',
     ),
   },
@@ -910,7 +1046,8 @@ const ridingInVehicle = DuaEntry(
   arabic:
       'سُبْحَانَ الَّذِي سَخَّرَ لَنَا هَذَا وَمَا كُنَّا لَهُ مُقْرِنِينَ، وَإِنَّا إِلَى رَبِّنَا '
       'لَمُنْقَلِبُونَ',
-  source: "Sahih Muslim (narrated by \u2018Abdullah ibn \u2018Umar) "
+  source:
+      "Sahih Muslim (narrated by \u2018Abdullah ibn \u2018Umar) "
       '\u2014 HadeethEnc 6003',
   sourceType: DuaSourceType.authenticHadith,
   texts: {
@@ -924,7 +1061,8 @@ const ridingInVehicle = DuaEntry(
           'Glory be to the One who subdued this (ride) for us, and we '
           'were not ourselves powerful enough to use it as a ride, and '
           'to our Lord we shall indeed return.',
-      transliteration: 'Subhanal-ladhi sakhkhara lana hadha wa ma kunna '
+      transliteration:
+          'Subhanal-ladhi sakhkhara lana hadha wa ma kunna '
           'lahu muqrinin, wa inna ila rabbina lamunqalibun.',
     ),
     'fr': DuaLanguageText(
@@ -1003,8 +1141,21 @@ const ridingInVehicle = DuaEntry(
     ),
   },
   verifiedLanguages: {
-    'ar', 'en', 'fr', 'id', 'zh', 'ru', 'es', 'tr', 'hi', 'ur', 'fa', 'sw',
-    'de', 'bn', 'ms',
+    'ar',
+    'en',
+    'fr',
+    'id',
+    'zh',
+    'ru',
+    'es',
+    'tr',
+    'hi',
+    'ur',
+    'fa',
+    'sw',
+    'de',
+    'bn',
+    'ms',
   },
   subcategoryIds: ['riding_in_vehicle'],
 );
@@ -1022,7 +1173,8 @@ const startingAJourney = DuaEntry(
   arabic:
       'اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ وَعْثَاءِ السَّفَرِ، وَكَآبَةِ الْمُنْقَلَبِ، وَالْحَوْرِ '
       'بَعْدَ الْكَوْنِ، وَدَعْوَةِ الْمَظْلُومِ، وَسُوءِ الْمَنْظَرِ فِي الْأَهْلِ وَالْمَالِ',
-  source: "Sahih Muslim (narrated by \u2018Abdullah ibn Sarjis) "
+  source:
+      "Sahih Muslim (narrated by \u2018Abdullah ibn Sarjis) "
       '\u2014 HadeethEnc 5937',
   sourceType: DuaSourceType.authenticHadith,
   texts: {
@@ -1038,7 +1190,8 @@ const startingAJourney = DuaEntry(
           'worse after being in a good state, from the supplication of '
           'one who is wronged, and from an evil turn of fortune '
           'affecting my family and wealth.',
-      transliteration: "Allahumma inni a\u2019udhu bika min wa\u2019tha\u2019i "
+      transliteration:
+          "Allahumma inni a\u2019udhu bika min wa\u2019tha\u2019i "
           'as-safar, wa ka\u2019abatil-munqalab, wal-hawri ba\u2019dal-kawn, '
           'wa da\u2019watil-mazlum, wa su\u2019il-manzari fil-ahli wal-mal.',
     ),
@@ -1058,8 +1211,7 @@ const startingAJourney = DuaEntry(
           'keluarga serta harta.',
     ),
     'zh': DuaLanguageText(
-      translation:
-          '主啊！我求你保护，免遭旅途的艰辛、归途的忧愁、顺境之后转为逆境、被压迫者的诉告，以及家人和财产遭遇不测。',
+      translation: '主啊！我求你保护，免遭旅途的艰辛、归途的忧愁、顺境之后转为逆境、被压迫者的诉告，以及家人和财产遭遇不测。',
     ),
     'ru': DuaLanguageText(
       translation:
@@ -1130,8 +1282,21 @@ const startingAJourney = DuaEntry(
     ),
   },
   verifiedLanguages: {
-    'ar', 'en', 'fr', 'id', 'zh', 'ru', 'es', 'tr', 'hi', 'ur', 'fa', 'sw',
-    'de', 'bn', 'ms',
+    'ar',
+    'en',
+    'fr',
+    'id',
+    'zh',
+    'ru',
+    'es',
+    'tr',
+    'hi',
+    'ur',
+    'fa',
+    'sw',
+    'de',
+    'bn',
+    'ms',
   },
   subcategoryIds: ['starting_a_journey'],
 );
@@ -1142,21 +1307,25 @@ const startingAJourney = DuaEntry(
 const stoppingSomewhere = DuaEntry(
   id: 'daily_life_stopping_somewhere',
   idTransliteration: 'A\'ūdzu bikalimātillāhit-tāmmati min syarri mā khalaq.',
-  title: "I seek refuge in Allah's perfect words from the evil He has "
+  title:
+      "I seek refuge in Allah's perfect words from the evil He has "
       'created',
   arabic: 'أَعُوذُ بِكَلِمَاتِ اللَّهِ التَّامَّاتِ مِنْ شَرِّ مَا خَلَقَ',
-  source: 'Sahih Muslim 2708 (narrated by Khawlah bint Hakim '
+  source:
+      'Sahih Muslim 2708 (narrated by Khawlah bint Hakim '
       'as-Sulamiyyah)',
   sourceType: DuaSourceType.authenticHadith,
   texts: {
     'ar': DuaLanguageText(
-      translation: 'أَعُوذُ بِكَلِمَاتِ اللَّهِ التَّامَّاتِ مِنْ شَرِّ مَا خَلَقَ',
+      translation:
+          'أَعُوذُ بِكَلِمَاتِ اللَّهِ التَّامَّاتِ مِنْ شَرِّ مَا خَلَقَ',
     ),
     'en': DuaLanguageText(
       translation:
           'I seek refuge in the perfect words of Allah from the evil '
           'of what He has created.',
-      transliteration: "A\u2019udhu bikalimatillahit-tammati min sharri "
+      transliteration:
+          "A\u2019udhu bikalimatillahit-tammati min sharri "
           'ma khalaq.',
     ),
   },
@@ -1171,7 +1340,8 @@ const returningHomeTravel = DuaEntry(
   idTransliteration: 'Āyibūna, tā\'ibūna, \'ābidūn, li rabbinā ḥāmidūn.',
   title: 'We are those who return, repent, worship, and praise',
   arabic: 'آيِبُونَ، تَائِبُونَ، عَابِدُونَ، لِرَبِّنَا حَامِدُونَ',
-  source: "Sahih Muslim (narrated by \u2018Abdullah ibn \u2018Umar) "
+  source:
+      "Sahih Muslim (narrated by \u2018Abdullah ibn \u2018Umar) "
       '\u2014 HadeethEnc 6003',
   sourceType: DuaSourceType.authenticHadith,
   texts: {
@@ -1182,7 +1352,8 @@ const returningHomeTravel = DuaEntry(
       translation:
           'We are those who return, repent, worship, and praise our '
           'Lord.',
-      transliteration: "Ayibuna, ta\u2019ibuna, \u2019abidun, li rabbina "
+      transliteration:
+          "Ayibuna, ta\u2019ibuna, \u2019abidun, li rabbina "
           'hamidun.',
     ),
     'fr': DuaLanguageText(
@@ -1197,7 +1368,8 @@ const returningHomeTravel = DuaEntry(
     ),
     'zh': DuaLanguageText(translation: '我们都将回归到真主那里，都应向真主悔过自新，应崇拜真主，应赞颂我们的养主。'),
     'ru': DuaLanguageText(
-      translation: 'Мы возвращаемся, каемся, поклоняемся и воздаём хвалу '
+      translation:
+          'Мы возвращаемся, каемся, поклоняемся и воздаём хвалу '
           'Господу нашему.',
     ),
     'es': DuaLanguageText(
@@ -1247,8 +1419,21 @@ const returningHomeTravel = DuaEntry(
     ),
   },
   verifiedLanguages: {
-    'ar', 'en', 'fr', 'id', 'zh', 'ru', 'es', 'tr', 'hi', 'ur', 'fa', 'sw',
-    'de', 'bn', 'ms',
+    'ar',
+    'en',
+    'fr',
+    'id',
+    'zh',
+    'ru',
+    'es',
+    'tr',
+    'hi',
+    'ur',
+    'fa',
+    'sw',
+    'de',
+    'bn',
+    'ms',
   },
   subcategoryIds: ['returning_home_travel'],
 );

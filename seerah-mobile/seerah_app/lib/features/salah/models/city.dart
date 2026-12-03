@@ -7,6 +7,10 @@ class City {
   final List<String> alternateNames;
   final String country;
 
+  /// ISO country code, when the source provides one. Empty for the offline
+  /// city list, which carries the English country name instead.
+  final String countryCode;
+
   /// Admin region / state, e.g. "Illinois". May be empty.
   final String region;
   final double latitude;
@@ -21,6 +25,7 @@ class City {
     required this.name,
     required this.alternateNames,
     required this.country,
+    this.countryCode = '',
     required this.region,
     required this.latitude,
     required this.longitude,
@@ -39,6 +44,7 @@ class City {
     'name': name,
     'alternateNames': alternateNames,
     'country': country,
+    'countryCode': countryCode,
     'region': region,
     'latitude': latitude,
     'longitude': longitude,
@@ -51,6 +57,7 @@ class City {
     alternateNames:
         (json['alternateNames'] as List<dynamic>? ?? const []).cast<String>(),
     country: json['country'] as String? ?? '',
+    countryCode: json['countryCode'] as String? ?? '',
     region: json['region'] as String? ?? '',
     latitude: (json['latitude'] as num).toDouble(),
     longitude: (json['longitude'] as num).toDouble(),

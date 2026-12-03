@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Placeholder Android TV banner (required size: 320x180dp). Shown on the TV
+  launcher's home-screen row for this app. This is a quick black/gold
+  placeholder built from the existing launcher icon so the app shows up
+  correctly on the TV launcher immediately — swap in real banner artwork
+  (a proper 320x180 PNG under res/drawable-xhdpi/banner_tv.png) before
+  shipping.
+-->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="#0A0A0A"/>
+            <stroke android:width="2dp" android:color="#D4A017"/>
+        </shape>
+    </item>
+    <item
+        android:width="90dp"
+        android:height="90dp"
+        android:gravity="center">
+        <bitmap android:src="@mipmap/ic_launcher" android:gravity="center"/>
+    </item>
+</layer-list>
