@@ -1,0 +1,181 @@
+== assets/facts/facts.json list
+  [0] dict
+    'id': int
+      1
+    'fact': str len=89
+      'Did you know the Prophet ﷺ’s kunya was Abu al-Qasim and he forbade others from taking it?'
+    'clean_fact': str len=76
+      'The Prophet ﷺ’s kunya was Abu al-Qasim and he forbade others from taking it.'
+    'category': str len=16
+      'Names and Titles'
+    'reference': str len=16
+      'Sahih al-Bukhari'
+    'reference_quote': str len=51
+      'Name yourselves after me, but do not take my kunya.'
+    'source_type': str len=16
+      'Sahih al-Bukhari'
+    'confidence': str len=4
+      'high'
+    ... (11 keys)
+  [1] dict
+    'id': int
+      2
+    'fact': str len=118
+      'Did you know the Prophet ﷺ wore a silver ring engraved with “Muhammad, the Messenger of Allah” that he used as a seal?'
+    'clean_fact': str len=105
+      'The Prophet ﷺ wore a silver ring engraved with “Muhammad, the Messenger of Allah” that he used as a seal.'
+    'category': str len=10
+      'Daily Life'
+    'reference': str len=16
+      'Sahih al-Bukhari'
+    'reference_quote': str len=48
+      '“Muhammad, the Messenger of Allah” was engraved.'
+    'source_type': str len=16
+      'Sahih al-Bukhari'
+    'confidence': str len=4
+      'high'
+    ... (11 keys)
+== assets/facts/facts-ar.json list
+  [0] dict
+    'id': int
+      1
+    'clean_fact': str len=54
+      'كانت كنية النبي ﷺ أبا القاسم، ونهى أن يتكّنى بها غيره.'
+    'category': str len=16
+      'الأسماء والألقاب'
+  [1] dict
+    'id': int
+      2
+    'clean_fact': str len=61
+      'كان للنبي ﷺ خاتم فضة منقوش عليه «محمد رسول الله» يتخذه ختمًا.'
+    'category': str len=13
+      'حياته اليومية'
+== assets/facts/miracles.json list
+  [0] dict
+    'id': int
+      1
+    'fact': str len=99
+      "Allah challenged all of mankind and jinn to produce anything like the Qur'an — and none ever could."
+    'type': str len=15
+      'Eternal Miracle'
+    'reference': str len=19
+      "Qur'an 2:23 · 17:88"
+  [1] dict
+    'id': int
+      2
+    'fact': str len=104
+      'The Prophet ﷺ pointed toward the moon, and Allah split it into two parts before the eyes of the Quraysh.'
+    'type': str len=11
+      'Cosmic Sign'
+    'reference': str len=30
+      "Qur'an 54:1 · Bukhari & Muslim"
+== assets/facts/miracles-ar.json list
+  [0] dict
+    'id': int
+      1
+    'fact': str len=60
+      'تحدّى الله الإنس والجن أن يأتوا بمثل القرآن — فلم يستطع أحد.'
+    'type': str len=11
+      'معجزة خالدة'
+    'reference': str len=19
+      "Qur'an 2:23 · 17:88"
+  [1] dict
+    'id': int
+      2
+    'fact': str len=56
+      'أشار النبي ﷺ إلى القمر فانشقه الله شقّين أمام أعين قريش.'
+    'type': str len=9
+      'آية كونية'
+    'reference': str len=30
+      "Qur'an 54:1 · Bukhari & Muslim"
+== assets/facts/prophecies.json list
+  [0] dict
+    'id': int
+      1
+    'fact': str len=64
+      'The Prophet ﷺ foretold that Islam would spread across the earth.'
+    'fulfillment': str len=30
+      'Islam reached every continent.'
+    'reference': str len=6
+      'Muslim'
+  [1] dict
+    'id': int
+      2
+    'fact': str len=61
+      'The Prophet ﷺ foretold that the Muslims would conquer Persia.'
+    'fulfillment': str len=39
+      'The Persian Empire fell to the Muslims.'
+    'reference': str len=16
+      'Bukhari & Muslim'
+== assets/facts/i18n/id.json dict
+  'Did You Know?': str len=13
+    'Tahukah Anda?'
+  'Miracles of the Prophet ﷺ': str len=15
+    'Mukjizat Nabi ﷺ'
+  'Prophecies of the Prophet ﷺ': str len=13
+    'Nubuat Nabi ﷺ'
+  'The Prophet ﷺ’s kunya was Abu al-Qasim and he forbade others from taking it.': str len=77
+    'Kunya Nabi ﷺ adalah Abu al-Qasim dan beliau melarang orang lain mengambilnya.'
+  'Names and Titles': str len=14
+    'Nama dan Gelar'
+  'The Prophet ﷺ wore a silver ring engraved with “Muhammad, the Messenger of Allah” that he used as a seal.': str len=94
+    'Nabi ﷺ mengenakan cincin perak berukir “Muhammad, Rasulullah” yang digunakannya sebagai segel.'
+  ... (487 keys)
+== assets/i18n/id.json dict
+  'ui': dict len=503
+    'navHome': str len=5
+      'Rumah'
+    'navLessons': str len=9
+      'Pelajaran'
+    'navResources': str len=11
+      'Sumber daya'
+    'navReference': str len=9
+      'Referensi'
+    'navProgress': str len=8
+      'Kemajuan'
+    'back': str len=7
+      'Kembali'
+    ... (503 keys)
+  'phrases': dict len=727
+    'Pre-Islamic Arabia': str len=14
+      'Arab Pra-Islam'
+    'Birth & Early Life': str len=26
+      'Kelahiran & Kehidupan Awal'
+    'Beginning of Revelation': str len=10
+      'Awal Wahyu'
+    'Revelation': str len=5
+      'Wahyu'
+    'Makkah — Persecution': str len=21
+      'Makkah — Penganiayaan'
+    'The Hijrah': str len=6
+      'Hijrah'
+    ... (727 keys)
+== assets/i18n/fr.json dict
+  'ui': dict len=503
+    'welcomeTitleLine1': str len=15
+      'Complete Seerah'
+    'guest': str len=5
+      'Guest'
+    'theMuslimMan': str len=14
+      'The Muslim Man'
+    'navHome': str len=6
+      'Maison'
+    'navLessons': str len=6
+      'Leçons'
+    'navResources': str len=10
+      'Ressources'
+    ... (503 keys)
+  'phrases': dict len=727
+    'Pre-Islamic Arabia': str len=19
+      'Arabie préislamique'
+    'The world awaiting transformation': str len=37
+      'Le monde en attente de transformation'
+    'A vast Arabian landscape — tribal fires, ancient trade routes, and a people without a guide.': str len=104
+      'Un vaste paysage arabe – des incendies tribaux, d’anciennes routes commerciales et un peuple sans guide.'
+    'Tribes': str len=6
+      'Tribus'
+    'Trade Routes': str len=19
+      'Routes commerciales'
+    'Desert Arabia': str len=15
+      "Désert d'Arabie"
+    ... (727 keys)

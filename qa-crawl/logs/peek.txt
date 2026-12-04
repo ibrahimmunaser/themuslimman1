@@ -1,0 +1,31 @@
+﻿{'meta': True, 'mode': 'layout', 'tag': 'smoke', 'logicalWidth': 411.42857142857144, 'logicalHeight': 731.4285714285714, 'dpr': 2.625, 'textScale': 1.0, 'targets': ['salah_home', 'pricing', 'account', 'profile_screen', 'part_free', 'part_free_read', 'part_free_quiz', 'part_locked', 'tour_step_1', 'salah_settings', 'qibla', 'incoming_fajr', 'dua_card_30', 'surah_reader_1'], 'langs': ['en', 'ar'], 'themes': ['blackGold']}
+salah_home en /salah texts 19 taps 8 err 1 cut 0 lowcr [] None
+   ERR ══╡ EXCEPTION CAUGHT BY WIDGETS LIBRARY ╞════════════════════════ | The following assertion was thrown while finalizing the widget | tree: | Duplicate GlobalKey detected in widget tree. | The following GlobalKey was specified multiple times in the | widget tree. This will lead to parts of the widget tree bein
+pricing en /pricing texts 22 taps 11 err 0 cut 0 lowcr [] None
+account en /account texts 16 taps 10 err 0 cut 0 lowcr [] None
+profile_screen en /account texts 15 taps 6 err 0 cut 0 lowcr [] None
+part_free en /part/15 texts 15 taps 14 err 0 cut 0 lowcr [] None
+part_free_read en /part/15?tab=read texts 15 taps 4 err 0 cut 0 lowcr [] None
+part_free_quiz en /part/15?tab=quiz texts 9 taps 5 err 0 cut 0 lowcr [] None
+part_locked en /part/1 texts 10 taps 9 err 0 cut 0 lowcr [] None
+tour_step_1 en /salah texts 24 taps 11 err 1 cut 0 lowcr [('20 Jumada Al-Thani 1', 1.43), ('One more step for pr', 1.47), ('Without "Display ove', 1.62), ('Enable', 1.34)] None
+   ERR ══╡ EXCEPTION CAUGHT BY RENDERING LIBRARY ╞══════════════════════ | The following assertion was thrown during layout: | A RenderFlex overflowed by 20 pixels on the bottom. |  | The relevant error-causing widget was: |   Column |   Column:file:///C:/Users/abe/Documents/Websites/Seerah/seerah-mobile/seerah_app/li
+salah_settings en /account texts 18 taps 6 err 0 cut 0 lowcr [] None
+qibla en /account texts 7 taps 1 err 0 cut 0 lowcr [] None
+incoming_fajr en /account texts 5 taps 0 err 0 cut 0 lowcr [] None
+dua_card_30 en /account texts 6 taps 1 err 0 cut 0 lowcr [] None
+surah_reader_1 en /account texts 15 taps 13 err 0 cut 0 lowcr [] None
+salah_home ar /salah texts 19 taps 8 err 0 cut 0 lowcr [] None
+pricing ar /pricing texts 21 taps 11 err 0 cut 0 lowcr [] None
+account ar /account texts 16 taps 10 err 0 cut 0 lowcr [] None
+profile_screen ar /account texts 15 taps 6 err 0 cut 0 lowcr [] None
+part_free ar /part/15 texts 15 taps 14 err 0 cut 0 lowcr [] None
+part_free_read ar /part/15?tab=read texts 17 taps 4 err 0 cut 0 lowcr [] None
+part_free_quiz ar /part/15?tab=quiz texts 9 taps 5 err 0 cut 0 lowcr [] None
+part_locked ar /part/1 texts 10 taps 9 err 0 cut 0 lowcr [] None
+tour_step_1 ar /salah texts 24 taps 11 err 0 cut 0 lowcr [('٢٠ جُمَادَى الآخِرَة', 1.43), ('خطوة أخرى لتنبيهات ا', 1.47), ('بدون «العرض فوق التط', 1.62), ('تفعيل', 1.34)] None
+salah_settings ar /account texts 18 taps 6 err 0 cut 0 lowcr [] None
+qibla ar /account texts 7 taps 1 err 0 cut 0 lowcr [] None
+incoming_fajr ar /account texts 5 taps 0 err 0 cut 0 lowcr [] None
+dua_card_30 ar /account texts 6 taps 1 err 0 cut 0 lowcr [] None
+surah_reader_1 ar /account texts 12 taps 10 err 0 cut 0 lowcr [] None

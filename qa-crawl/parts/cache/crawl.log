@@ -1,0 +1,28 @@
+11:49:08 === stage free ===
+11:49:17 free part 15: 90 requests, status counts {200: 90}
+11:49:17 === stage media ===
+11:49:18 media: 353 urls listed, 353 to probe
+11:49:50 media probes status counts: {206: 353}
+11:49:50 === stage extras ===
+11:49:55 extras: 27 requests, status counts {200: 7, 401: 10, 302: 1, 400: 2, 410: 3, 403: 3, 307: 1}
+11:49:55 === stage edge ===
+11:50:08 edge cases: 183 requests, status counts {401: 37, 400: 11, 200: 102, 404: 33}
+11:50:08 ALL DONE
+11:50:14 === stage gate ===
+11:50:29   paid gate: 250/3960 {401: 250}
+11:50:43   paid gate: 500/3960 {401: 500}
+11:50:58   paid gate: 750/3960 {401: 750}
+11:51:13   paid gate: 1000/3960 {401: 1000}
+11:51:27   paid gate: 1250/3960 {401: 1250}
+11:51:41   paid gate: 1500/3960 {401: 1500}
+11:51:56   paid gate: 1750/3960 {401: 1750}
+11:52:10   paid gate: 2000/3960 {401: 2000}
+11:52:24   paid gate: 2250/3960 {401: 2250}
+11:52:39   paid gate: 2500/3960 {401: 2500}
+11:52:53   paid gate: 2750/3960 {401: 2750}
+11:53:08   paid gate: 3000/3960 {401: 3000}
+11:53:22   paid gate: 3250/3960 {401: 3250}
+11:53:36   paid gate: 3500/3960 {401: 3500}
+11:53:51   paid gate: 3750/3960 {401: 3750}
+11:54:03 paid gate: 3960 requests, status counts {401: 3960}
+11:54:03 ALL DONE

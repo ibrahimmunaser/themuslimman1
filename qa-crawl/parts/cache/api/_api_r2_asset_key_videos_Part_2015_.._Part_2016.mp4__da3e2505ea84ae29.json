@@ -1,0 +1,1 @@
+{"path": "/api/r2/asset?key=videos/Part%2015/../Part%2016.mp4", "status": 403, "headers": {"content-type": "text/plain;charset=UTF-8", "cache-control": "public, max-age=0, must-revalidate", "x-vercel-cache": "MISS"}, "body": "Forbidden", "fetched_at": 1796057393.4596114}

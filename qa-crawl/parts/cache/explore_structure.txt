@@ -1,0 +1,295 @@
+== data/i18n/id.json top keys: ['parts']
+   parts -> dict(100) keys=['1', '2', '3', '4', '5', '6', '7', '8'] | first-> dict(5) keys=['briefingText', 'statementOfFactsText', 'studyGuideText', 'quiz', 'flashcards'] | first-> str(4962) '# Pengarahan: Konteks Arab Pra-Islam\n\n## Ikhtisar Pelajaran\n\nPemahaman'
+   part15. briefingText -> str(6719) '# Permulaan Wahyu: Sintesis Peristiwa Awal\n\n## Ikhtisar Pelajaran\n\nCat'
+   part15. statementOfFactsText -> str(1190) 'Usia empat puluh: Ketika dia mendekati usia empat puluh, menyendiri me'
+   part15. studyGuideText -> None
+   part15. quiz -> dict(3) keys=['part', 'question_count', 'questions'] | first-> 15
+   part15. flashcards -> dict(6) keys=['part', 'source_file', 'counts', 'easy', 'medium', 'full'] | first-> 15
+  parts count 100 keys sample ['1', '2', '3', '4', '5']
+== data/i18n/bn.json top keys: ['parts']
+   parts -> dict(100) keys=['1', '2', '3', '4', '5', '6', '7', '8'] | first-> dict(5) keys=['briefingText', 'statementOfFactsText', 'studyGuideText', 'quiz', 'flashcards'] | first-> str(4645) '# ব্রিফিং: প্রাক-ইসলামিক আরব প্রসঙ্গ\n\n## পাঠ ওভারভিউ\n\nনবী মুহাম্মদ ﷺ দ'
+   part15. briefingText -> str(6274) '# উদ্ঘাটনের সূত্রপাত: প্রাথমিক ঘটনাগুলির সংশ্লেষণ\n\n## পাঠ ওভারভিউ\n\nএই '
+   part15. statementOfFactsText -> str(1010) 'চল্লিশ বছর বয়স: তিনি চল্লিশের কাছে আসলে নির্জনতা তাঁর প্রিয় হয়। এটি'
+   part15. studyGuideText -> None
+   part15. quiz -> dict(3) keys=['part', 'question_count', 'questions'] | first-> 15
+   part15. flashcards -> dict(6) keys=['part', 'source_file', 'counts', 'easy', 'medium', 'full'] | first-> 15
+  parts count 100 keys sample ['1', '2', '3', '4', '5']
+== shell dir: [('bn.json', 875236), ('de.json', 587417), ('es.json', 574927), ('fa.json', 660541), ('hi.json', 943308), ('id.json', 561556), ('ms.json', 563033), ('ru.json', 741600), ('sw.json', 556130), ('tr.json', 569488), ('ur.json', 690955), ('zh.json', 530008)]
+   bn.json dict(2) keys=['ui', 'phrases'] | first-> dict(308) keys=['tabDashboard', 'tabHome', 'tabLessons', 'tabResources', 'tabMedia', 'tabReference', 'tabRef', 'tabProgress'] | first-> str(10) 'ড্যাশবোর্ড'
+   de.json dict(2) keys=['ui', 'phrases'] | first-> dict(308) keys=['tabLessons', 'tabHome', 'tabResources', 'tabDashboard', 'tabMedia', 'tabReference', 'tabRef', 'tabProgress'] | first-> str(9) 'Lektionen'
+== app assets/i18n/id.json: dict(2) keys=['ui', 'phrases'] | first-> dict(503) keys=['navHome', 'navLessons', 'navResources', 'navReference', 'navProgress', 'back', 'cancel', 'done'] | first-> str(5) 'Rumah'
+   ui -> dict(503) keys=['navHome', 'navLessons', 'navResources', 'navReference', 'navProgress', 'back', 'cancel', 'done'] | first-> str(5) 'Rumah'
+   phrases -> dict(727) keys=['Pre-Islamic Arabia', 'Birth & Early Life', 'Beginning of Revelation', 'Revelation', 'Makkah — Persecution', 'The Hijrah', 'Madinah Period', 'Major Campaigns'] | first-> str(14) 'Arab Pra-Islam'
+   phrase['The First Revelation'] = 'Wahyu Pertama'
+   phrase['The Pre-Islamic Arabian Context'] = 'Konteks Arab Pra-Islam'
+   phrase['Setting the Stage'] = 'Mengatur Panggung'
+== app assets/i18n/fr.json: dict(2) keys=['ui', 'phrases'] | first-> dict(503) keys=['welcomeTitleLine1', 'guest', 'theMuslimMan', 'navHome', 'navLessons', 'navResources', 'navReference', 'navProgress'] | first-> str(15) 'Complete Seerah'
+   ui -> dict(503) keys=['welcomeTitleLine1', 'guest', 'theMuslimMan', 'navHome', 'navLessons', 'navResources', 'navReference', 'navProgress'] | first-> str(15) 'Complete Seerah'
+   phrases -> dict(727) keys=['Pre-Islamic Arabia', 'The world awaiting transformation', 'A vast Arabian landscape — tribal fires, ancient trade routes, and a people without a guide.', 'Tribes', 'Trade Routes', 'Desert Arabia', 'Jahiliyyah', 'Birth & Early Life'] | first-> str(19) 'Arabie préislamique'
+   phrase['The First Revelation'] = 'La première révélation'
+   phrase['The Pre-Islamic Arabian Context'] = 'Le contexte arabe préislamique'
+   phrase['Setting the Stage'] = 'Préparer le terrain'
+== lib/ar-quizzes: [('batch-01-25.ts', 226275), ('batch-26-50.ts', 253775), ('batch-51-75.ts', 230703), ('batch-76-100.ts', 230601)]
+import type { Quiz } from "../types";
+
+export const PART_QUIZ_AR_1_25: Record<number, Quiz> = {
+  1: {
+    part: 1,
+    question_count: 10,
+    questions: [
+    {
+      question_number: 1,
+      question: "في الاستعمال العربي الكلاسيكي، بماذا يرتبط لفظ «عرب»؟",
+      options: [
+          "بالغابات والأنهار",
+          "بالصحارى والأراضي المفتوحة القاحلة",
+          "بالوديان الجبلية ذات الأمطار الغزيرة",
+          "بقرى الصيد الساحلية"
+      ],
+      correct_answer: "بالصحارى والأراضي المفتوحة القاحلة",
+      explanation: "يبين النص أن لفظ «عرب» يرتبط بالصحارى والأراضي المفتوحة القاحلة قليلة الماء والنبات.",
+      tags: ["Arab", "meaning", "geography"],
+      id: "Part_01__Q1",
+    },
+    {
+      question_number: 2,
+      question: "أي المسطحات المائية يحدّ شبه الجزيرة العربية من الغرب؟",
+      options: [
+          "الخليج العربي",
+          "بحر العرب",
+          "البحر الأحمر",
+          "البحر المتوسط"
+      ],
+      correct_answer: "البحر الأحمر",
+      explanation: "يذكر النص أن شبه الجزيرة العربية يحدّها من الغرب البحر الأحمر ومنطقة سيناء.",
+      tags: ["Arabian Peninsula", "boundaries", "west"],
+      id: "Part_01__Q2",
+    },
+    {
+      question_number: 3,
+      question: "ماذا يقع إلى الشرق من شبه الجزيرة العربية حسب النص؟",
+      options: [
+          "البحر الأحمر",
+          "الخليج العربي",
+          "الشام",
+          "منطقة سيناء"
+      ],
+      correct_answer: "الخليج العربي",
+      explanation: "يُحدَّد الحد الشرقي لشبه الجزيرة العربية في النص بالخليج العربي
+== lib/fr-quizzes: [('batch-01-25.ts', 224550), ('batch-26-50.ts', 228315), ('batch-51-75.ts', 223415), ('batch-76-100.ts', 237079)]
+import type { Quiz } from "../types";
+
+export const PART_QUIZ_FR_1_25: Record<number, Quiz> = {
+  1: {
+    part: 1,
+    question_count: 10,
+    questions: [
+      {
+        question_number: 1,
+        question: "Dans l'usage arabe classique, à quoi le terme « ʿArab » est-il associé ?",
+        options: [
+          "Aux forêts et aux rivières",
+          "Aux déserts et aux terres ouvertes et arides",
+          "Aux vallées montagneuses à forte pluviométrie",
+          "Aux villages de pêcheurs côtiers",
+        ],
+        correct_answer: "Aux déserts et aux terres ouvertes et arides",
+        explanation: "Le texte indique que « ʿArab » est associé aux déserts et aux terres ouvertes et arides, peu pourvues en eau et en végétation.",
+        tags: ["Arab", "meaning", "geography"],
+        id: "Part_01__Q1",
+      },
+      {
+        question_number: 2,
+        question: "Quelle étendue d'eau délimite la péninsule arabique à l'ouest ?",
+        options: [
+          "Le golfe Arabique",
+          "La mer d'Arabie",
+          "La mer Rouge",
+          "La mer Méditerranée",
+        ],
+        correct_answer: "La mer Rouge",
+        explanation: "Le texte indique que la péninsule arabique est délimitée à l'ouest par la mer Rouge et la région du Sinaï.",
+        tags: ["Arabian Peninsula", "boundaries", "west"],
+        id: "Part_01__Q2",
+      },
+      {
+        question_number: 3,
+        question: "Selon le texte, qu'est-ce qui se trouve à l'est de la péninsule arabique ?",
+     
+== lib/ar-flashcards: [('batch-01-25.ts', 394477), ('batch-26-50.ts', 447341), ('batch-51-75.ts', 466275), ('batch-76-100.ts', 546458)]
+import type { FlashcardSet } from "../types";
+
+export const PART_FLASHCARDS_AR_1_25: Record<number, FlashcardSet> = {
+  1: {
+    part: 1,
+    counts: { easy: 5, medium: 7, full: 7 },
+    easy: [
+      {
+        id: "Part_1__10",
+        card_number: 10,
+        side1: "ما الذي ربط الجزيرة العربية بالأراضي المجاورة والأسواق البعيدة؟",
+        side2: "سواحلها وطرق القوافل.",
+        tags: ["seerah","arabian_peninsula","trade","routes"],
+      },
+      {
+        id: "Part_1__4",
+        card_number: 4,
+        side1: "ما الذي يحدّ الجزيرة العربية من الشرق؟",
+        side2: "الخليج العربي.",
+        tags: ["seerah","arabian_peninsula","geography","boundaries"],
+      },
+      {
+        id: "Part_1__5",
+        card_number: 5,
+        side1: "ما الذي يحدّ الجزيرة العربية من الجنوب؟",
+        side2: "بحر العرب، وهو امتداد للمحيط الهندي.",
+        tags: ["seerah","arabian_peninsula","geography","boundaries"],
+      },
+      {
+        id: "Part_1__6",
+        card_number: 6,
+        side1: "ما الأراضي التي تحدّ الجزيرة العربية من الشمال؟",
+        side2: "بلاد الشام وجزء من العراق.",
+        tags: ["seerah","arabian_peninsula","geography","boundaries"],
+      },
+      {
+        id: "Part_1__2",
+        card_number: 2,
+        side1: "ما المسطح المائي الذي يحدّ الجزيرة العربية من الغرب؟",
+        side2: "البحر الأحمر.",
+        tags: ["seerah","arabian_peninsula","geography","boundaries"],
+      }
+    ],
+    medium: [
+      {
+        id: "Part_1__10",
+        card_number: 10,
+        
+== lib/fr-flashcards: [('batch-01-25.ts', 387692), ('batch-26-50.ts', 433163), ('batch-51-75.ts', 448367), ('batch-76-100.ts', 533795)]
+import type { FlashcardSet } from "../types";
+
+export const PART_FLASHCARDS_FR_1_25: Record<number, FlashcardSet> = {
+  1: {
+    part: 1,
+    counts: { easy: 5, medium: 7, full: 7 },
+    easy: [
+      {
+        id: "Part_1__10",
+        card_number: 10,
+        side1: "Qu’est-ce qui reliait la péninsule Arabique aux terres voisines et aux marchés lointains ?",
+        side2: "Ses côtes et ses routes caravanières.",
+        tags: ["seerah", "arabian_peninsula", "trade", "routes"],
+      },
+      {
+        id: "Part_1__4",
+        card_number: 4,
+        side1: "Qu’est-ce qui limite la péninsule Arabique à l’est ?",
+        side2: "Le golfe Arabique.",
+        tags: ["seerah", "arabian_peninsula", "geography", "boundaries"],
+      },
+      {
+        id: "Part_1__5",
+        card_number: 5,
+        side1: "Qu’est-ce qui limite la péninsule Arabique au sud ?",
+        side2: "La mer d’Arabie, prolongement de l’océan Indien.",
+        tags: ["seerah", "arabian_peninsula", "geography", "boundaries"],
+      },
+      {
+        id: "Part_1__6",
+        card_number: 6,
+        side1: "Quelles terres limitent la péninsule Arabique au nord ?",
+        side2: "Les terres d’ash-Shām (la Grande Syrie) et une partie de l’Irak.",
+        tags: ["seerah", "arabian_peninsula", "geography", "boundaries"],
+      },
+      {
+        id: "Part_1__2",
+        card_number: 2,
+        side1: "Quelle étendue d’eau limite la péninsule Arabique à l’ouest ?",
+        side2: "La mer Rouge.",
+        tags: [
+== lib/part-content-data.ts len=2471866
+// Auto-generated by scripts/generate-content-data.ts — do not edit manually.
+// Regenerate with: npx tsx scripts/generate-content-data.ts (while dev server is running)
+// HTML-only re-render: npx tsx scripts/patch-html-only.ts
+
+export interface PartTextContent {
+  briefingText: string | null;
+  statementOfFactsText: string | null;
+  /** Pre-rendered HTML — use this in TextViewer to skip the formatter at runtime */
+  briefingHtml: string | null;
+}
+
+export const PART_CONTENT: Record<number, PartTextContent> = {
+  1: {
+    briefingText: `# Briefing: The Pre-Islamic Arabian Context
+
+## Lesson Overview
+
+A clearer understanding of the Divine Message conveyed by the Prophet Muhammad ﷺ is strengthened by knowing the environment in which his mission arose. The Prophet’s biography is described as a clear embodiment of the call from shirk (polytheism) to tawḥīd (monotheism), and its study is closely connected to the pre-Islamic Arabian context.
+
+The geography of the Arabian Peninsula played a dual role. Internally, its vast deserts and harsh terrain provided a natural defense against foreign invasion, allowing many inhabitants to maintain independence and preserve distinctive social structur
+   ... numeric keys: 100
+== lib/part-content-data-ar.ts len=1823677
+// Hardcoded Arabic translations of PART_CONTENT (English source).
+// Do not load from R2 at runtime.
+// Generated by scripts/merge-part-content-ar.ts from tmp/ar-parts/*.json
+// HTML re-rendered by scripts/regen-ar-html.ts
+
+import type { PartTextContent } from "./part-content-data";
+
+export const PART_CONTENT_AR: Record<number, PartTextContent> = {
+  1: {
+    briefingText: "# موجز: الجزيرة العربية قبل الإسلام\n\n## نظرة عامة على الدرس\n\nيتعزّز فهم الرسالة الإلهية التي بلّغها النبي محمد ﷺ بمعرفة البيئة التي نشأت فيها بعثته. وتُوصف السيرة النبوية بأنها التجسيد الواضح للدعوة من الشرك إلى التوحيد، ودراستها مرتبطة ارتباطاً وثيقاً بأحوال الجزيرة العربية قبل الإسلام.\n\nأدّى جغرافيا شبه الجزيرة العربية دوراً مزدوجاً. ففي الداخل وفّرت صحاريها الواسعة وتضاريسها القاسية دفاعاً طبيعياً ضد الغزو الأجنبي، فمكّن ذلك كثيراً من أهلها من المحافظة على استقلالهم وعلى بنى اجتماعية مميزة رغم قربهم من إمبراطوريات قوية. أما في الخارج فقد جعل موقع شبه الجزيرة عند ملتقى العالم القديم منها مركزاً للتجارة والثقافة والتبادل الديني عبر الطرق البرية والبحرية.\n\n> ملاحظة تاريخية:\n> هذه أنماط عامة. وقد اختلفت التجارب بحسب القبيلة والمنطقة والعصر.\n\n## هدف الدرس\n\n- فهم سبب إسهام سياق الجزيرة قبل الإسلام في 
+   ... numeric keys: 100
+== lib/part-content-data-fr.ts len=2651050
+// Traductions françaises codées en dur de PART_CONTENT (source anglaise).
+// Ne pas charger depuis R2 à l'exécution.
+// Généré par scripts/merge-part-content-fr.ts depuis tmp/fr-parts/*.json
+
+import type { PartTextContent } from "./part-content-data";
+
+export const PART_CONTENT_FR: Record<number, PartTextContent> = {
+  1: {
+    briefingText: "# Briefing : Le Contexte Arabique Préislamique\r\n\r\n## Aperçu de la Leçon\r\n\r\nUne compréhension plus claire du Message Divin transmis par le Prophète Muhammad ﷺ est renforcée par la connaissance de l'environnement dans lequel sa mission est née. La biographie du Prophète est décrite comme l'incarnation claire de l'appel du shirk (polythéisme) au tawḥīd (monothéisme), et son étude est étroitement liée au contexte arabique préislamique.\r\n\r\nLa géographie de la Péninsule Arabique jouait un double rôle. En interne, ses vastes déserts et son terrain difficile offraient une défense naturelle contre l'invasion étrangère, permettant à de nombreux habitants de maintenir leur indépendance et de préserver des structures sociales distinctives malgré la proximité d'empires puissants. En externe, la position de la Péninsule au carrefour du monde an
+   ... numeric keys: 100
+== lib/part-titles-ar.ts len=8821
+/**
+ * Arabic titles + subtitles for all 100 Seerah parts.
+ * Used when course language is "ar" — English PARTS in content.ts stay the source of truth for EN.
+ */
+
+export const PART_TITLES_AR: Record<number, { title: string; subtitle: string }> = {
+  1:  { title: "السياق العربي قبل الإسلام", subtitle: "تمهيد المشهد" },
+  2:  { title: "القبائل العربية وهجراتها", subtitle: "أصول شعب" },
+  3:  { title: "البُنى السياسية في اليمن قبل الإسلام", subtitle: "ممالك الجنوب" },
+  4:  { title: "مملكة الحيرة", subtitle: "دولة حاجزة فارسية–عربية" },
+  5:  { title: "الغساسنة في الشام", subtitle: "عملاء العرب لبيزنطة" },
+  6:  { title: "حُرّاس مكة قبل الإسلام", subtitle: "الولاية على البلد الحرام" },
+  7:  { title: "من التوحيد إلى الوثنية", subtitle: "كيف فارقت الجزيرة ملة إبراهيم ﷺ" },
+  8:  { title: "المشهد الديني في الجزيرة قبل الإسلام", subtitle: "نسيج معقّد من المعتقدات" },
+  9:  { title: "المجتمع العربي قبل الإسلام", subtitle: "القبيلة والشرف والعُرف" },
+  10: { title: "العالم الاجتماعي والاقتصادي قبل الإسلام", subtitle: "الفقر والتجارة والأخلاق" },
+
+  11: { title: "نسب النبي ﷺ", subtitle: "سلسلة شرف عريق" },
+  12: { title: "آل هاشم", subtitle: "سدنة مكة" },
+  13: { title: "نشأة النبي ﷺ المبك
+   ... numeric keys: 100
+== lib/part-titles-fr.ts len=12442
+/**
+ * French titles + subtitles for all 100 Seerah parts.
+ * Used when course language is "fr" — English PARTS in content.ts stay the source of truth for EN.
+ */
+
+export const PART_TITLES_FR: Record<number, { title: string; subtitle: string }> = {
+  1:  { title: "Le contexte arabique préislamique",              subtitle: "Poser le décor" },
+  2:  { title: "Les tribus arabes et leurs migrations",           subtitle: "Origines d'un peuple" },
+  3:  { title: "Structures politiques du Yémen préislamique",     subtitle: "Royaumes du Sud" },
+  4:  { title: "Le royaume de Hîra",                              subtitle: "Un État tampon arabo-perse" },
+  5:  { title: "Les Ghassânides de Syrie",                        subtitle: "Clients arabes de Byzance" },
+  6:  { title: "Les gardiens de La Mecque avant l'islam",         subtitle: "La custodie de la Cité sacrée" },
+  7:  { title: "Du monothéisme à l'idolâtrie",                    subtitle: "Comment l'Arabie perdit la foi d'Ibrahim ﷺ" },
+  8:  { title: "Le paysage religieux de l'Arabie préislamique",   subtitle: "Une tapisserie complexe de croyances" },
+  9:  { title: "La société arabique préislamique",                subtitle: "Tribus, honn
+   ... numeric keys: 100
+== scripts dir: ['_check_bundleconfig.py', '_check_bundletool_output.py', '_check_compression.py', '_check_device_apk.py', '_check_device_apks2.py', '_final1.png', '_find_allow.py', '_intro1.png', '_intro2.png', '_intro3.png', '_intro4.png', '_intro5.png', '_intro6.png', '_intro7.png', '_l1.png', '_l10.png', '_l2.png', '_l3.png', '_l4.png', '_l5.png', '_l6.png', '_l7.png', '_l8.png', '_l9.png', '_s1.png', '_ui.xml', '_ui2.xml', '_ui3.xml', '_ui4.xml', '_ui5.xml', '_ui6.xml', '_ui7.xml', '_yt_logo_inspect.py', '_yt_logo_preview_circle.py', 'ar-source', 'audit-profiles.mjs', 'audit-readability.ts', 'backfill-past-due-grace.mjs', 'bootstrap-ui-fr.mjs', 'build-mobile-i18n.mjs', 'cancel-old-incomplete-subs.mjs', 'check-all-assets.ts', 'check-all-users.js', 'check-constraints.mjs', 'check-courses.ts', 'check-google-play-api.mjs', 'check-monthly-customers.mjs', 'check-part7-status.ts', 'check-progress.ts', 'check-purchases.ts', 'check-r2-structure.ts', 'check-recent-purchase.mjs', 'check-session.js', 'check-slide-sizes.ts', 'check-subscriptions.js', 'check-user-session.ts', 'check-user.js', 'check-webp-status.ts', 'cleanup-all-students.ts', 'cleanup-r2-multipart.js', 'clear-all-progress.ts', 'clear-test-purchases.ts', 'convert-to-hls.js', 'create-admin.ts', 'create-test-account.ts', 'debug-course-access.mjs', 'debug-teacher-query.mjs', 'debug-template-status.mjs', 'delete-all-users.ts', 'delete-test-accounts.ts', 'delete-test-user.js', 'delete-user.ts', 'dump-en-quizzes-flashcards.ts', 'export-play-prices.py', 'extract-en-text-for-fr.mjs', 'extract-localized-audio.ts', 'extract-part-content-en.ts', 'fill-missing-ui.mjs', 'fix-app-screenshot.py', 'fix-partprogress-constraint.mjs', 'fix-shell-placeholders.mjs', 'fix-trial-hapaid.js', 'fix-trial-user.js', 'fr-source', 'generate-content-data.ts', 'generate-infographics-webp.ts', 'generate-part-content-ar.ts', 'generate-slide-thumbnails.js', 'generate-thumbnails.ts', 'generate-video-posters.js', 'get-org-admin.mjs', 'get-org-admins.mjs', 'git-push.ps1', 'grant-free-access.ts', 'i18n-work', 'infographic-perf-test.ts', 'list-r2-folders.ts', 'list-r2-infographics.js', 'list-r2-structure.js', 'list-r2-videos.js', 'list-users.ts', 'make_youtube_pfp.py', 'merge-help-faq-phrases.mjs', 'merge-part-content-ar.ts', 'merge-part-content-fr.ts', 'migrate-enrollment-audit.mjs', 'optimize-images.js', 'patch-html-only.ts', 'probe-verify-endpoint.mjs', 'qa-blockquote-dash-leak.ts', 'qa-callout-labels.ts', 'qa-html-tags.ts', 'qa-name-consistency.ts', 'qa-part-content-ar-v2.ts', 'qa-part-content-ar.ts', 'reencode-arabic-videos.ts', 'regen-ar-html.ts', 'remove-all-students.ts', 'reset-all-progress.ts', 'reset-part-status.ts', 'reset-progress-clean.ts', 'reset-to-part1-only.ts', 'reset-user-password.ts', 'reset-users.ts', 'safe-build.ps1', 'set-cache-headers.js', 'set-family-plan.mjs', 'setup-google-play-codemagic.ps1', 'setup-test-data.ts', 'simulate-video-progress.mjs', 'split-en-qf-batches.ts', 'stress-test-current-part.ts', 'test-apple-jws-forgery.mjs', 'test-card.mjs', 'test-db-connection.mjs', 'test-payments.ts', 'test-r2-audio.ts', 'test-signup.ts', 'test-stripe-api.js', 'thumbnail-perf-test.ts', 'translate-course-ar.ts', 'translate-course-langs.ts', 'translate-remaining-parts.mjs', 'translate-ui-shell.ts', 'unlock-part7-for-testing.ts', 'update-all-briefings-from-md.ts', 'update-part1.ts', 'upload-text-to-r2.js', 'verify-backfill.mjs', 'verify-callouts-html.ts', 'verify-checkout-analytics.ts', 'verify-content-access.ts', 'verify-content-completeness.ts', 'verify-help-faq-i18n.mjs', 'verify-infographic-coverage.ts', 'verify-migration-checks.mjs']
+== scripts/fr-source: [('QUICK-START.txt', 2725), ('README-TRANSLATION.md', 4596), ('USE_API_KEY_HERE.txt', 739), ('_build-fr-qz-51-75.mjs', 3233), ('_dump-26.txt', 0), ('_dump-27.txt', 0), ('_dump-28.txt', 0), ('_dump-29.txt', 0), ('_dump-30.txt', 0), ('_dump-31.txt', 0), ('_dump-32.txt', 4428), ('_dump-33.txt', 4026), ('_dump-34.txt', 4917), ('_dump-35.txt', 0), ('_dump-36.txt', 4331), ('_dump-37.txt', 4927), ('_dump-38.txt', 5140), ('_dump-39.txt', 4758), ('_dump-40.txt', 5267), ('_dump-41.txt', 5208), ('_dump-42.txt', 4827), ('_dump-43.txt', 5149), ('_dump-44.txt', 5250), ('_dump-45.txt', 5152), ('_dump-46.txt', 5534), ('_dump-47.txt', 5100), ('_dump-48.txt', 3683), ('_dump-49.txt', 2460), ('_dump-50.txt', 4497), ('_dump-61-65.txt', 26108), ('_dump-66-70.txt', 23069), ('_dump-71-75.txt', 20327), ('_en-chunk-51-55.json', 30868), ('_en-chunk-56-60.json', 34983), ('_en-chunk-61-65.json', 37063), ('_en-chunk-66-70.json', 32966), ('_en-chunk-71-75.json', 29138), ('_en-p11.json', 7705), ('_en-p12.json', 9653), ('_en-p13.json', 9084), ('_en-p14.json', 7050), ('_en-p15.json', 8856), ('_en-part-1.json', 6421), ('_en-part-10.json', 8852), ('_en-part-11.json', 7705), ('_en-part-12.json', 9653), ('_en-part-13.json', 9084), ('_en-part-14.json', 7050), ('_en-part-15.json', 8856), ('_en-part-16.json', 9758), ('_en-part-17.json', 8799), ('_en-part-18.json', 8375), ('_en-part-19.json', 9653), ('_en-part-2.json', 8173), ('_en-part-20.json', 7773), ('_en-part-21.json', 9000), ('_en-part-22.json', 10148), ('_en-part-23.json', 10144), ('_en-part-24.json', 8209), ('_en-part-25.json', 9078), ('_en-part-3.json', 7841), ('_en-part-4.json', 9603), ('_en-part-5.json', 7641), ('_en-part-6.json', 7295), ('_en-part-7.json', 9074), ('_en-part-8.json', 9492), ('_en-part-9.json', 9800), ('_en-qz-26-50-compact.json', 167054), ('_en-qz-26-50-pipe.txt', 128972), ('_en-qz-51-75-lines.txt', 148419), ('_en-qz-compact-1-10.txt', 43704), ('_en-qz-compact-11-25.txt', 72770), ('_en-qz-flat-1-25.jsonl', 134367), ('_en-qz-part-26.txt', 6092), ('_en-qz-part-27.txt', 4479), ('_en-qz-part-28.txt', 4364), ('_en-qz-part-29.txt', 4666), ('_en-qz-part-30.txt', 3842), ('_en-qz-part-31.txt', 4305), ('_en-qz-part-32.txt', 4657)]

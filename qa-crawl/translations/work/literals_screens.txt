@@ -1,0 +1,844 @@
+
+
+################ NOT-IN-TABLE ################
+
+### lib/core/error_reporter.dart  [PLAIN]
+  129    StringBuffer               | The Muslim Man — error report
+  130  $ b.write                    |  (v$appVersion)
+  133    b.writeln                  | No uncaught errors recorded.
+  151  $                            | ${s.substring(0, _maxFieldLength)}…[truncated]
+
+### lib/core/models/part_model.dart  [PLAIN]
+   23  $                            | part-$partNumber
+
+### lib/core/network/cookie_helper_native.dart  [PLAIN]
+  130                               | _cookieGen
+
+### lib/core/providers/part_provider.dart  [PLAIN]
+  131  $                            | part-$partNumber
+  205  $                            | part-$partNumber
+  247  $                            | part-$partNumber
+
+### lib/core/widgets/animated_splash.dart  [PLAIN]
+   51                               | The Muslim Man
+
+### lib/core/widgets/subscription_legal_text.dart  [PLAIN]
+   40  $ widget.onOpenUrl           | $_baseUrl/privacy
+   42  $ widget.onOpenUrl           | $_baseUrl/terms
+
+### lib/features/auth/screens/signup_screen.dart  [auto]
+  313  $ widget.onOpenUrl           | $_baseUrl/terms
+  315  $ widget.onOpenUrl           | $_baseUrl/privacy
+
+### lib/features/certificate/screens/certificate_screen.dart  [auto]
+   61 u  Exception                  | Capture returned no data
+  451 T$ Text                       | $current / $required${suffix != null ? " $suffix" : ""}
+
+### lib/features/course/screens/course_screen.dart  [auto]
+  156  $ PARTS.where                | part ${p.partNumber}
+
+### lib/features/course/widgets/prophet_facts_section.dart  [auto]
+  138                               | Did You Know?
+  139                               | Miracles of the Prophet ﷺ
+  140                               | Prophecies of the Prophet ﷺ
+  172    tr                         | DID YOU KNOW?
+  172    tr                         | LE SAVIEZ-VOUS ?
+  181    tr                         | MIRACLES OF THE PROPHET ﷺ
+  182    tr                         | MIRACLES DU PROPHÈTE ﷺ
+  191    tr                         | PROPHECIES OF THE PROPHET ﷺ
+  192    tr                         | PROPHÉTIES DU PROPHÈTE ﷺ
+
+### lib/features/course/widgets/video_tab.dart  [auto]
+  744 u  IconButton:tooltip         | Exit fullscreen
+  745 u  IconButton:tooltip         | Fullscreen
+
+### lib/features/dashboard/screens/dashboard_screen.dart  [auto]
+  241  $                            | $hours hours
+  242  $                            | ${hours}h ${minutes}m
+
+### lib/features/dua_library/models/dua_library_models.dart  [PLAIN]
+   26    quran                      | Qur’an
+   27    authenticHadith            | Authentic hadith
+   28    generalSuggested           | General / suggested wording
+
+### lib/features/dua_library/screens/dua_entry_detail_screen.dart  [PLAIN]
+  120 T$ Text                       | ${_index + 1} of ${entries.length}
+  273 T  Text                       | Remove from favorites
+  274 T  Text                       | Add to favorites
+
+### lib/features/onboarding/screens/dua_feature_intro_screen.dart  [auto]
+   66 T  Text                       | What's New
+  134 T  Text                       | Du'a for Your Loved Ones
+  146 T  Text                       | Add the people you love — parents, siblings, children, and more — and get a gentle reminder to make du'a for them. When it's time,
+  187 T  Text                       | Try It Now
+  201 T  Text                       | Maybe Later
+
+### lib/features/onboarding/screens/intro_screen.dart  [auto]
+  159 u  _FeaturePage:title         | Du'a for Your Loved Ones
+  161 u  _FeaturePage:description   | Add the people you love — parents, siblings, children, and more — and get a gentle reminder to make du'a for them. When it's time,
+
+### lib/features/profile/screens/legal_text_screen.dart  [auto]
+   86 T  tv                         | May 2026
+  160 u  LegalSection:heading       | 1. Overview
+  162    LegalSection               | This Privacy Policy explains how Complete Seerah ("we," "our," or "the platform") collects, uses, and protects your personal data 
+  166 u  LegalSection:heading       | 2. Data We Collect
+  168    LegalSection               | Account Data: When you create an account, we collect your name and email address. This is required to provide access to your purch
+  169    LegalSection               | Purchase Data: We record what plan you purchased and when, to manage your access rights. Payment details (card numbers, billing ad
+  170    LegalSection               | Progress Data: We track your course progress (which parts you have viewed, quiz scores, completion status) to power your dashboard
+  171    LegalSection               | Support Data: If you contact us through the contact form or by email, we store your message to respond to your request. This data 
+  175 u  LegalSection:heading       | 3. Payment Processing
+  177    LegalSection               | Payments are processed by Stripe. When you check out, your payment information goes directly to Stripe's secure servers. We receiv
+  181 u  LegalSection:heading       | 4. Analytics
+  183    LegalSection               | We may use Vercel Analytics to understand aggregate page view data (e.g., which pages are most visited). This data is anonymized a
+  187 u  LegalSection:heading       | 5. Cookies and Sessions
+  189    LegalSection               | We use a single secure, HTTP-only session cookie to keep you logged in. This cookie contains a session token only — no personal da
+  190    LegalSection               | No advertising cookies or third-party tracking cookies are set by this platform.
+  194 u  LegalSection:heading       | 6. Data Storage
+  196    LegalSection               | Account and progress data is stored in a PostgreSQL database hosted on Supabase (cloud-hosted, US-based). Course media files (vide
+  200 u  LegalSection:heading       | 7. Your Rights
+  202    LegalSection               | You have the right to:
+  205    LegalSection               | Request a copy of the personal data we hold about you
+  206    LegalSection               | Request correction of inaccurate data
+  207    LegalSection               | Request deletion of your account and associated data
+  208    LegalSection               | Withdraw consent for optional communications
+  212 u  LegalSection:heading       | 8. Children's Privacy
+  214    LegalSection               | This platform is not directed at children under 13. We do not knowingly collect personal data from children under 13. If you belie
+  218 u  LegalSection:heading       | 9. Changes to This Policy
+  220    LegalSection               | We may update this Privacy Policy from time to time. We will notify you of significant changes via email if you have an account wi
+  224 u  LegalSection:heading       | 10. Contact
+  226    LegalSection               | Privacy questions? Contact us from the Support section of this app, or email themuslimman77@gmail.com.
+  234 u  LegalSection:heading       | 1. Acceptance
+  236    LegalSection               | By creating an account or purchasing access to Complete Seerah ("the Course"), you agree to these Terms of Service. If you do not 
+  240 u  LegalSection:heading       | 2. Digital Course Access
+  242    LegalSection               | Access to the Course is provided on a recurring monthly subscription basis. Upon successful payment, you receive personal, non-tra
+  243    LegalSection               | Customers who purchased a one-time, lifetime-access plan prior to its discontinuation keep the lifetime access granted under the t
+  247 u  LegalSection:heading       | 3. Account Responsibility
+  249    LegalSection               | You are responsible for maintaining the confidentiality of your login credentials. You may not share your account with others. Eac
+  253 u  LegalSection:heading       | 4. Acceptable Use
+  255    LegalSection               | You agree not to:
+  258    LegalSection               | Share, redistribute, or resell Course content in any form
+  259    LegalSection               | Download, copy, screen-record, or mass-save Course materials beyond personal study notes
+  260    LegalSection               | Use automated tools to scrape or extract content from this platform
+  261    LegalSection               | Share your login credentials with anyone else
+  262    LegalSection               | Use the Course for commercial purposes, teaching, or public distribution without written consent
+  263    LegalSection               | Circumvent or attempt to circumvent content access restrictions
+  267 u  LegalSection:heading       | 5. Educational Purpose
+  269    LegalSection               | This Course is provided for personal Islamic education and enrichment. The content is based on established Seerah scholarship and 
+  273 u  LegalSection:heading       | 6. Payment Terms
+  275    LegalSection               | All prices are in USD. Payments are processed securely through Stripe. Your payment details are handled by Stripe and are not stor
+  276    LegalSection               | Access is granted only after payment is confirmed. In rare cases, access may be delayed briefly while payment processing completes
+  280 u  LegalSection:heading       | 7. Refund Policy
+  282    LegalSection               | We offer a 7-Day Clarity Guarantee. If the course is not what you expected, contact us within 7 days of purchase for a full refund
+  286 u  LegalSection:heading       | 8. Intellectual Property
+  288    LegalSection               | All Course content — including videos, audio, slides, infographics, mind maps, quizzes, and written materials — is owned by TheMus
+  292 u  LegalSection:heading       | 9. Limitation of Liability
+  294    LegalSection               | The Course is provided "as is." We make no warranties about uninterrupted access or fitness for any particular purpose. Our total 
+  298 u  LegalSection:heading       | 10. Changes to Terms
+  300    LegalSection               | We may update these terms from time to time. Continued use of the platform after changes constitutes acceptance of the updated ter
+  304 u  LegalSection:heading       | 11. Contact
+  306    LegalSection               | Questions about these terms? Contact us from the Support section of this app, or email themuslimman77@gmail.com.
+
+### lib/features/profile/screens/profile_screen.dart  [auto]
+  399  $ _launch                    | ${AppConstants.baseUrl}/billing?app=1
+  581  $                            | ${parts[0][0]}${parts[1][0]}
+  741  $                            | ${_formatAmount(cents, currency)}${t(lang, 'perMonth')}
+ 1240    ctrl.runJavaScript         | \n            (function() {\n              var s = document.createElement('style');\n              s.textContent = [\n                
+ 1393 T  Text                       | Error report copied to clipboard.
+
+### lib/features/reference/screens/reference_detail_screen.dart  [auto]
+   23 u  ReferenceSection:title     | Not Found
+  754    ListView                   | Banu Hashim
+  754    ListView                   | The Prophet's clan. Custodians of Zamzam. Known for nobility and generosity.
+  756    ListView                   | Banu Umayya
+  756    ListView                   | Powerful Qurayshi clan. Abu Sufyan was from this clan. Later became the Umayyad caliphs.
+  758    ListView                   | Banu Makhzum
+  758    ListView                   | Warrior clan of Quraysh. Khalid ibn al-Walid was from Banu Makhzum.
+  760    ListView                   | Banu Asad
+  760    ListView                   | Another Qurayshi clan connected to several prominent companions.
+  762    ListView                   | Banu Zuhrah
+  762    ListView                   | Clan of Aminah, the Prophet's ﷺ mother. Abd al-Rahman ibn Awf ؓ was from here.
+  764    ListView                   | Banu Taym
+  764    ListView                   | Clan of Abu Bakr al-Siddiq ؓ.
+  766    ListView                   | Banu Adi
+  766    ListView                   | Clan of Umar ibn al-Khattab ؓ.
+  775    ListView                   | Banu Aws
+  775    ListView                   | One of the two main tribes of Madinah. They were among the Ansar who welcomed the Prophet ﷺ.
+  777    ListView                   | Banu Khazraj
+  777    ListView                   | The larger of the two main Madinan tribes. Many leading Ansar companions were from here.
+  786    ListView                   | Banu Qaynuqa'
+  786    ListView                   | Exiled from Madinah after breaking the treaty following Badr.
+  788    ListView                   | Banu Nadir
+  788    ListView                   | Exiled from Madinah in 4 AH for plotting against the Prophet ﷺ.
+  790    ListView                   | Banu Qurayza
+  790    ListView                   | Broke their covenant during the Battle of the Trench.
+  820                               | Muhammad ﷺ
+  821                               | Abdullah (father)
+  822                               | Abd al-Muttalib (grandfather)
+  823                               | Hashim (great-grandfather)
+  824                               | Abd Manaf
+  825                               | Qusayy
+  826                               | Kilab → Murrah → Ka'b → Luayy → Ghalib → Fihr (Quraysh)
+  827                               | ... → Kinanah → Khuzaymah → Mudrika → Ilyas → Mudar → Nizar → Ma'add → Adnan
+  828                               | ... → Ibrahim ؑ
+
+### lib/features/salah/config/app_config.dart  [PLAIN]
+   34    ng.fromEnvironment         | TERMS_URL
+   38    ng.fromEnvironment         | WEBSITE_URL
+
+### lib/features/salah/guard_main.dart  [PLAIN]
+   52 T  w.Text                     | Allah Is Calling\n(guard screen error — see logs)
+
+### lib/features/salah/models/dua.dart  [PLAIN]
+  346    DuaText:transliteration    | Allāhumma-rzuqhā al-hudā wa-t-tuqā wa-l-ʿafāfa wa-l-ghinā.
+  347    DuaText:transliteration    | Allāhumma-rzuqhu al-hudā wa-t-tuqā wa-l-ʿafāfa wa-l-ghinā.
+  362    DuaText:transliteration    | Allāhumma ātihā fī-d-dunyā ḥasanatan wa fī-l-ākhirati ḥasanatan wa qihā ʿadhāba-n-nār.
+  364    DuaText:transliteration    | Allāhumma ātihi fī-d-dunyā ḥasanatan wa fī-l-ākhirati ḥasanatan wa qihi ʿadhāba-n-nār.
+  382    DuaText:transliteration    | Allāhumma innī asʾaluka lahā al-ʿāfiyata fī-d-dunyā wa-l-ākhirah.
+  384    DuaText:transliteration    | Allāhumma innī asʾaluka lahu al-ʿāfiyata fī-d-dunyā wa-l-ākhirah.
+  401    DuaText:transliteration    | Allāhumma-jʿalhā qurrata ʿaynin wa-jʿalhā mina-l-muttaqīn.
+  402    DuaText:transliteration    | Allāhumma-jʿalhu qurrata ʿaynin wa-jʿalhu mina-l-muttaqīn.
+  424    DuaText:transliteration    | Allāhumma ighfir li-ummī wa-rḥamhā.
+  431    DuaText:transliteration    | Allāhumma ighfir li-abī wa-rḥamhu.
+  438    DuaText:transliteration    | Allāhumma ighfir li-akhī wa-rḥamhu.
+  445    DuaText:transliteration    | Allāhumma ighfir li-ukhtī wa-rḥamhā.
+  452    DuaText:transliteration    | Allāhumma ighfir li-zawjī wa-rḥamhu.
+  459    DuaText:transliteration    | Allāhumma ighfir li-zawjatī wa-rḥamhā.
+  466    DuaText:transliteration    | Allāhumma ighfir li-ibnī wa-rḥamhu.
+  473    DuaText:transliteration    | Allāhumma ighfir li-ibnatī wa-rḥamhā.
+  480    DuaText:transliteration    | Allāhumma ighfir li-jaddī wa-rḥamhu.
+  488    DuaText:transliteration    | Allāhumma ighfir li-jaddatī wa-rḥamhā.
+  496    DuaText:transliteration    | Allāhumma ighfir li-ʿammatī wa-rḥamhā.
+  503    DuaText:transliteration    | Allāhumma ighfir li-ʿammī wa-rḥamhu.
+  514    DuaText:transliteration    | Allāhumma ighfir li-ibnati akhī wa-rḥamhā.
+  521    DuaText:transliteration    | Allāhumma ighfir li-ibni akhī wa-rḥamhu.
+  529    DuaText:transliteration    | Allāhumma ighfir li-ibnati ʿammī wa-rḥamhā.
+  535    DuaText:transliteration    | Allāhumma ighfir li-ibni ʿammī wa-rḥamhu.
+  543    DuaText:transliteration    | Allāhumma ighfir li-ṣadīqatī wa-rḥamhā.
+  549    DuaText:transliteration    | Allāhumma ighfir li-ṣadīqī wa-rḥamhu.
+  557    DuaText:transliteration    | Allāhumma ighfir lahā wa-rḥamhā.
+  563    DuaText:transliteration    | Allāhumma ighfir lahu wa-rḥamhu.
+  586    DuaText:transliteration    | Allāhumma adkhilhā al-jannata wa-aʿidhhā min ʿadhābi-l-qabri wa-ʿadhābi-n-nār.
+  588    DuaText:transliteration    | Allāhumma adkhilhu al-jannata wa-aʿidhhu min ʿadhābi-l-qabri wa-ʿadhābi-n-nār.
+  605    DuaText:transliteration    | Allāhumma-fsaḥ lahā fī qabrihā wa-nawwir lahā fīhi.
+  606    DuaText:transliteration    | Allāhumma-fsaḥ lahu fī qabrihi wa-nawwir lahu fīhi.
+  620    DuaText:transliteration    | Allāhumma-rfaʿ darajatahā fī-l-mahdiyyīn.
+  621    DuaText:transliteration    | Allāhumma-rfaʿ darajatahu fī-l-mahdiyyīn.
+  651  $ DuaText:translation        | O Allah, bless my $relationNoun with good health, a long life filled with goodness, and peace in $possessive heart. Forgive $posse
+  678  $ DuaText:translation        | O Allah, bless my $relationNoun with good health, a long life filled with goodness, and peace in $possessive heart. Forgive $posse
+  719    DuaText:transliteration    | Rabbanā-ghfir lī wa-li-wālidayya wa-li-l-muʾminīna yawma yaqūmu-l-ḥisāb.
+  750    DuaText:transliteration    | Rabbi irḥamhumā kamā rabbayānī ṣaghīrā.
+
+### lib/features/salah/models/prayer_settings.dart  [PLAIN]
+   58    amiriQuran                 | Amiri Quran
+   58    amiriQuran                 | Traditional Uthmani mushaf calligraphy
+   59    scheherazadeNew            | Scheherazade New
+   59    scheherazadeNew            | Classic Naskh style, very readable
+   60    lateef                     | Lateef
+   60    lateef                     | Simpler, more modern Naskh
+   61    notoNaskhArabic            | Noto Naskh Arabic
+   61    notoNaskhArabic            | Clean, widely used for Quran apps
+   85    wikimediaCc0               | Public domain (CC0), via Wikimedia Commons
+   90    aaqibAzeez                 | Aaqib Azeez — CC BY-SA 4.0, via Wikimedia Commons
+   92    adhan3                     | Bundled recording
+
+### lib/features/salah/salah_section.dart  [auto]
+  378 T  Text                       | Prayer times are unavailable right now.
+
+### lib/features/salah/screens/app_guard_screen.dart  [auto]
+   63 T$ Text                       | Guarding $count app${count == 1 ? '' : 's'}.
+
+### lib/features/salah/screens/debug_prayer_screen.dart  [auto]
+   19                               | Loading...
+   20                               | Loading...
+   38  $                            | Pending count: ${pending.length}
+   39  $ pending.map                | ID ${p.id}: ${p.title} / ${p.body}
+   42  $                            | Error: $e
+   52  $                            | Notifications enabled: $notificationsEnabled
+   53  $                            | Exact alarms allowed: $exactAlarms
+   54  $                            | Location permission: ${locationPermission.name}
+   57  $                            | Error: $e
+   72 T  Text                       | Debug
+   81 u  _DebugSection:title        | Device
+   83  $ _DebugSection              | Device time: ${DateTime.now()}
+   84  $ _DebugSection              | Device time (user zone): ${controller.nowInUserZone()}
+   85  $ _DebugSection              | Timezone (settings): ${settings.timezone ?? "not set"}
+   86  $ _DebugSection              | Last known timezone: ${controller.repository.loadLastKnownTimezone() ?? "none"}
+   92  $ _DebugSection              | Latitude: ${settings.latitude ?? "not set"}
+   93  $ _DebugSection              | Longitude: ${settings.longitude ?? "not set"}
+   94  $ _DebugSection              | Label: ${settings.locationLabel ?? "none"}
+   95  $ _DebugSection              | Source: ${settings.locationSource.displayName}
+  101  $ _DebugSection              | Method: ${settings.calculationMethod.displayName}
+  102  $ _DebugSection              | Asr: ${settings.asrMethod.displayName}
+  103  $ _DebugSection              | High latitude: ${settings.highLatitudeRule.displayName}
+  104  $ _DebugSection              | Adjustments: ${settings.manualAdjustments.map((k, v) => MapEntry(k.displayName, v))}
+  105  $ _DebugSection              | Last calculation: ${controller.lastSchedulingTime ?? "never"}
+  109 u  _DebugSection:title        | Scheduling health
+  111  $ _DebugSection              | Last successful scheduling: ${controller.lastSchedulingTime ?? "never"}
+  112  $ _DebugSection              | Last scheduled prayer: ${stats.lastPrimaryAt?.toLocal() ?? "none"}
+  113  $ _DebugSection              | Primary reminders: ${stats.primary}
+  114  $ _DebugSection              | Follow-ups: ${stats.followUps}
+  115  $ _DebugSection              | Snoozes: ${stats.snoozes}
+  116  $ _DebugSection              | Persisted total: ${scheduled.length}
+  117  $ _DebugSection              | Days of primary coverage: ${stats.daysOfCoverage.toStringAsFixed(1)}
+  121 u  _DebugSection:title        | Today's prayer times
+  124 u  _DebugSection:content      | Not calculated
+  133 u  _DebugSection:title        | Next scheduled reminder
+  136 u  _DebugSection:content      | None
+  137 u$ _DebugSection:content      | ID ${controller.nextReminder!.notificationId}: ${controller.nextReminder!.prayer.displayName} at ${controller.nextReminder!.schedu
+  142 u$ _DebugSection:title        | Persisted scheduled IDs (${scheduled.length})
+  145 u  _DebugSection:content      | None
+  149  $ scheduled.map              | ID ${r.notificationId}: ${r.prayer.displayName} at ${r.scheduledAt.toLocal()}
+  154 u  _DebugSection:title        | Pending notifications (plugin)
+  157 u  _DebugSection:title        | Permissions
+
+### lib/features/salah/screens/diagnostics_screen.dart  [auto]
+   44    lines.add                  | === Allah Is Calling — diagnostics ===
+   45  $ lines.add                  | Generated: ${DateTime.now().toIso8601String()}
+   51  $ lines.add                  | App version: ${info.version} (${info.buildNumber})
+   53  $ lines.add                  | App version: unavailable ($e)
+   55  $ lines.add                  | Build mode: ${kReleaseMode ? "release" : "debug/profile"}
+   60  $ lines.add                  | OS: Android ${android.version.release} (SDK ${android.version.sdkInt})
+   63  $ lines.add                  | Device: ${android.manufacturer} ${android.model}
+   66    lines.add                  | Full-screen intent: special access required on this Android version — state not queryable in-app; verify under Settings > Apps > S
+   69    lines.add                  | Full-screen intent: granted at install on this Android version.
+   74  $ lines.add                  | OS: iOS ${ios.systemVersion}
+   75  $ lines.add                  | Device: Apple ${ios.utsname.machine}
+   78  $ lines.add                  | Device info: unavailable ($e)
+   84  $ lines.add                  | Timezone (selected): ${settings.timezone ?? "not set"}
+   86  $ lines.add                  | Timezone (device): ${DateTime.now().timeZoneName} (UTC${DateTime.now().timeZoneOffset.isNegative ? "" : "+"}${DateTime.now().timeZ
+   91  $ lines.add                  | Location source: ${settings.locationSource.name} (coordinates withheld from this report)
+   94  $ lines.add                  | Calculation method: ${settings.calculationMethod.name}
+   95  $ lines.add                  | Asr method: ${settings.asrMethod.name}
+   96  $ lines.add                  | Notifications enabled: ${settings.notificationsEnabled}
+   97  $ lines.add                  | Notification permission: ${controller.notificationsPermitted}
+   98  $ lines.add                  | Exact alarms available: ${controller.exactAlarmsAvailable}
+  104  $ lines.add                  | Last successful scheduling: ${controller.lastSchedulingTime?.toIso8601String() ?? "never"}
+  108  $ lines.add                  | Next primary reminder: ${controller.nextReminder?.scheduledAt.toIso8601String() ?? "none"}
+  112  $ lines.add                  | Last primary reminder: ${stats.lastPrimaryAt?.toIso8601String() ?? "none"}
+  115  $ lines.add                  | Primary reminders: ${stats.primary}
+  116  $ lines.add                  | Follow-ups: ${stats.followUps}
+  117  $ lines.add                  | Snoozes: ${stats.snoozes}
+  119  $ lines.add                  | Days of primary coverage: ${stats.daysOfCoverage.toStringAsFixed(1)}
+  125  $ lines.add                  | OS pending notifications: ${pending.length}
+  127  $ lines.add                  | OS pending notifications: unavailable ($e)
+  134    lines.add                  | Recent errors: none recorded
+  136  $ lines.add                  | Recent errors (${errors.length}, oldest first):
+  147    lines.add                  | Uncaught app errors: none recorded
+  149  $ lines.add                  | Uncaught app errors (${uncaught.length}, oldest first):
+  163    lines.add                  | This report contains no location coordinates, no prayer history, and no personal identifiers.
+  176 T  Text                       | Diagnostics copied to clipboard.
+  189 u  IconButton:tooltip         | Copy report
+  204 T  Text                       | Use this report when debugging missed, late, duplicate, or stopped reminders. It includes no location coordinates, prayer history,
+  225 T  Text                       | Copy report
+
+### lib/features/salah/screens/dua_reminders_screen.dart  [auto]
+   80 T  Text                       | Make dua now
+   90    _SectionHeader             | Your loved ones
+  129 T  Text                       | Your list stays on this phone.
+  140 T  Text                       | Off
+  194    translateSalah             | Living
+  487 T$ Text                       | $n min
+  874 T  Text                       | Du'as of forgiveness are for Muslim loved ones. For anyone else, ask Allah for guidance.
+  883 T  Text                       | Living
+  891 T  Text                       | Du'a
+
+### lib/features/salah/screens/full_quran_screen.dart  [auto]
+   59                               | clear all selected verses from whole quran
+
+### lib/features/salah/screens/home_screen.dart  [auto]
+  577 T$ Text                       | ${hijri.hDay} ${hijri.longMonthName} ${hijri.hYear} AH  •  ${formatDate(now)}
+  832                               | Std
+  832                               | Min
+  847  $ localizeNumerals           | $n$mark
+
+### lib/features/salah/screens/manual_location_screen.dart  [auto]
+  243 T  Text                       | Couldn't load the city database. You can try again, or enter coordinates manually on the other tab.
+  251 T  Text                       | Try again
+
+### lib/features/salah/screens/privacy_policy_screen.dart  [auto]
+   73 u  Exception                  | launchUrl returned false
+   91 T  Text                       | DEV WARNING: PRIVACY_POLICY_URL is not configured. Release builds fail until it is provided via --dart-define (see RELEASE_CHECKLI
+
+### lib/features/salah/screens/qibla_screen.dart  [auto]
+   19    ol.fromEnvironment         | CAPTURE_DEMO
+
+### lib/features/salah/screens/quran_hub_screen.dart  [auto]
+   30                               | Al-Baqarah
+   31                               | Al-Kahf
+   32                               | Ya-Sin
+   33                               | Ar-Rahman
+   34                               | Al-Waqi'ah
+   35                               | Al-Mulk
+   36                               | Al-Ikhlas
+
+### lib/features/salah/screens/settings_screen.dart  [auto]
+  437 T  Text                       | Full-screen takeover
+ 1005 T$ Text                       | $guardedCount app${guardedCount == 1 ? '' : 's'} guarded
+ 1291 T$ Text                       | $_appsCount app${_appsCount == 1 ? '' : 's'}/categories guarded
+
+### lib/features/salah/screens/surah_reader_screen.dart  [auto]
+  455 u  IconButton:tooltip         | Quran Font
+
+### lib/features/salah/services/beep_player.dart  [PLAIN]
+   52    str                        | RIFF
+   54    str                        | WAVE
+
+### lib/features/salah/services/city_database.dart  [PLAIN]
+  215                               | united states
+  216                               | united states
+  217                               | united kingdom
+  218                               | united arab emirates
+  219                               | saudi arabia
+
+### lib/features/salah/services/ios_alarmkit_service.dart  [PLAIN]
+   37  $ AlarmKitAnswer:prayerDispl | $prayerName Prayer
+
+### lib/features/salah/services/local_notification_service.dart  [PLAIN]
+  207                               | Salah Reminders
+  209                               | Reminders when prayer time enters
+  213                               | Duha & Qiyam
+  215                               | Reminders when Duha or Qiyam begins
+  227                               | Du'a for loved ones (full screen)
+  229                               | Optional reminders to make du'a for the people you love
+  572 u  otificationDetails:ticker  | Prayer time
+  869 u  otificationDetails:ticker  | Prayer time
+
+### lib/features/salah/services/prayer_time_service.dart  [PLAIN]
+   19  $                            | PrayerCalculationException: $message
+  121  $ lculationException         | No chronologically valid prayer sequence for ${requestedDate.toIso8601String()} at (${settings.latitude}, ${settings.longitude}): 
+
+### lib/features/salah/services/quran_api_service.dart  [PLAIN]
+   97  $ HttpException              | HTTP ${response.statusCode} for $url
+  101  $ HttpException              | API error ${decoded['code']} for $url
+  127  $ _getJson                   | $_base/surah
+  146  $ _getJson                   | $_base/meta
+  183  $ _getJson                   | $_base/surah/$number/editions/quran-uthmani,${_translationEdition(lang)}${_translitEdition(lang) == null ? '' : ',${_translitEditi
+
+### lib/features/salah/services/tafsir_service.dart  [PLAIN]
+   28  $                            | $_datasetBase/en-tafisr-ibn-kathir
+   91  $                            | n$lang:$surah:$verse
+
+### lib/features/salah/services/timezone_service.dart  [PLAIN]
+   32                               | UTC
+   46                               | UTC
+
+### lib/features/salah/state/app_controller.dart  [PLAIN]
+  566                               | Set your location to see prayer times.
+  574  $                            | Could not calculate prayer times: $e
+  681  $                            | Near ${nearest.shortLabel}
+ 1191    cheduleGuardWindow:prayer  | Test
+
+### lib/features/salah/utils/app_strings.dart  [PLAIN]
+  178                               | Daily Goal
+  179                               | Set daily goal
+  180                               | Verses per day
+  181                               | Continue Reading
+  182                               | Quick Access
+  183                               | Recently Read
+  184                               | All Surahs
+  185                               | Surah
+  186                               | Juz
+  188                               | This Week
+  189                               | All Time
+  190                               | Bookmarks
+  191                               | Favorites
+  192                               | No bookmarks yet.
+  193                               | No favorites yet.
+  194                               | Tafsir
+  196                               | Tafsir for this verse is not available offline yet. Connect to the internet once to download it.
+  198                               | Full Quran
+  200                               | Read continuously from Al-Fatihah to An-Nas
+  201                               | Jump to surah
+  203                               | Could not load the Quran text. Check your internet connection and try again. Previously opened surahs stay available offline.
+  205                               | Retry
+  207                               | Daily goal reached, may Allah accept.
+  210  $                            | $read of $goal verses today
+  213  $                            | +$hasanat hasanat, in shaa Allah
+
+### lib/features/salah/utils/athan_sound_picker.dart  [auto]
+  104    translateSalah             | Stop preview
+  104    translateSalah             | Preview
+
+### lib/features/salah/utils/formatting.dart  [PLAIN]
+   32  $                            | ${hours}h ${minutes}m
+   34  $                            | ${duration.inSeconds}s
+
+### lib/features/salah/utils/quran_l10n.dart  [PLAIN]
+   49                               | Mecquoise
+   49                               | Médinoise
+   50                               | Mecana
+   50                               | Medinense
+   50                               | Mekkanisch
+   50                               | Medinensisch
+   51                               | Mekki
+   51                               | Medeni
+   51                               | Makkiyah
+   51                               | Madaniyah
+   52                               | Makkiyah
+   52                               | Madaniyah
+   54                               | Ya Makka
+   54                               | Ya Madina
+
+### lib/features/tour/app_tour.dart  [auto]
+   53 u  TourStep:title             | Prayer times
+   65 u  TourStep:title             | Du'a
+   71 u  TourStep:title             | Seerah
+   77 u  TourStep:title             | Account
+
+### lib/main.dart  [auto]
+  259 T  Text                       | We reset the app language to English after it had trouble starting up. Please try changing the language again — if it keeps happen
+  391 u  MaterialApp.router:title   | The Muslim Man
+
+
+################ IN-TABLE-BUT-CHECK-CALLSITE ################
+
+### lib/features/dashboard/screens/dashboard_screen.dart  [auto]
+  246  $                            | $minutes minutes
+
+### lib/features/dua_library/screens/dua_search_screen.dart  [auto]
+   49 u  InputDecoration:hintText   | Search du’as…
+
+### lib/features/onboarding/screens/intro_screen.dart  [auto]
+  140 u  _FeaturePage:title         | Prayer Times & Adhan
+  142 u  _FeaturePage:description   | Accurate prayer times for your location, the call to prayer when it's time, reminders, and Qibla direction — all built in.
+  150 u  _FeaturePage:title         | The Full Quran
+  152 u  _FeaturePage:description   | Read the Quran in Arabic with translation and audio recitation, right inside the app.
+  171 u  _FeaturePage:title         | The Seerah, Part by Part
+  173 u  _FeaturePage:description   | Walk through the life of the Prophet Muhammad ﷺ — video, audio, text, quizzes, and more.
+  180 u  _FeaturePage:title         | 15 Languages
+  182 u  _FeaturePage:description   | Salah, Quran, and the Seerah are all available in 15 languages, including Arabic, Urdu, French, and more.
+
+### lib/features/salah/guard_main.dart  [PLAIN]
+  134                               | Prayer
+  135                               | This app
+  197    setState                   | Prayer
+  201    setState                   | This app
+  299    PrayerCallScene:supporting | Preparing your reminder…
+  300  $ PrayerCallScene:supporting | $_blockedAppLabel will stay closed until you answer or decline.
+
+### lib/features/salah/models/dua.dart  [PLAIN]
+   16    morning                    | Before Dhuhr
+   16    morning                    | 40 minutes before Dhuhr
+   19    afternoon                  | Before Asr
+   19    afternoon                  | 40 minutes before Asr
+   24    beforeMaghrib              | Before Maghrib
+   25    beforeMaghrib              | 40 minutes before Maghrib — a blessed time for du'a
+   29    evening                    | Before Isha
+   29    evening                    | 40 minutes before Isha
+   32    lastThird                  | Last third of the night
+   32    lastThird                  | When du'a is most likely answered
+   49    fajr                       | Fajr
+   50    dhuhr                      | Dhuhr
+   51    asr                        | Asr
+   52    maghrib                    | Maghrib
+   53    isha                       | Isha
+   54    lastThird                  | Last third of the night
+  181    suggested                  | Suggested duas
+  181    suggested                  | Shows the suggested duas on the card.
+  186    ownWords                   | My own words
+  187    ownWords                   | Shows only their name, so you can make du'a in your own words.
+  207    mother                     | Mother
+  208    father                     | Father
+  209    grandmother                | Grandmother
+  210    grandfather                | Grandfather
+  211    sister                     | Sister
+  212    brother                    | Brother
+  213    wife                       | Wife
+  214    husband                    | Husband
+  215    daughter                   | Daughter
+  216    son                        | Son
+  217    aunt                       | Aunt
+  218    uncle                      | Uncle
+  219    niece                      | Niece
+  220    nephew                     | Nephew
+  221    cousin                     | Cousin
+  222    friend                     | Friend
+  223    other                      | Someone else
+  350    DuaText:translation        | O Allah, grant her guidance, piety, chastity, and contentment.
+  351    DuaText:translation        | O Allah, grant him guidance, piety, chastity, and contentment.
+  353    DuaText:source             | Sahih Muslim
+  368    DuaText:translation        | O Allah, grant her good in this world and good in the Hereafter, and protect her from the punishment of the Fire.
+  370    DuaText:translation        | O Allah, grant him good in this world and good in the Hereafter, and protect him from the punishment of the Fire.
+  373    DuaText:source             | Qur'an 2:201
+  388    DuaText:translation        | O Allah, I ask You for her well-being in this world and the Hereafter.
+  390    DuaText:translation        | O Allah, I ask You for his well-being in this world and the Hereafter.
+  392    DuaText:source             | Sunan Ibn Majah
+  405    DuaText:translation        | O Allah, make her a comfort to the eyes, and make her among the righteous.
+  407    DuaText:translation        | O Allah, make him a comfort to the eyes, and make him among the righteous.
+  409    DuaText:source             | Qur'an 25:74
+  425    DuaText:translation        | O Allah, forgive my mother and have mercy on her.
+  426    DuaText:source             | Sahih Muslim 963a
+  432    DuaText:translation        | O Allah, forgive my father and have mercy on him.
+  433    DuaText:source             | Sahih Muslim 963a
+  439    DuaText:translation        | O Allah, forgive my brother and have mercy on him.
+  440    DuaText:source             | Sahih Muslim 963a
+  446    DuaText:translation        | O Allah, forgive my sister and have mercy on her.
+  447    DuaText:source             | Sahih Muslim 963a
+  453    DuaText:translation        | O Allah, forgive my husband and have mercy on him.
+  454    DuaText:source             | Sahih Muslim 963a
+  460    DuaText:translation        | O Allah, forgive my wife and have mercy on her.
+  461    DuaText:source             | Sahih Muslim 963a
+  467    DuaText:translation        | O Allah, forgive my son and have mercy on him.
+  468    DuaText:source             | Sahih Muslim 963a
+  474    DuaText:translation        | O Allah, forgive my daughter and have mercy on her.
+  475    DuaText:source             | Sahih Muslim 963a
+  481    DuaText:translation        | O Allah, forgive my grandfather and have mercy on him.
+  483    DuaText:source             | Sahih Muslim 963a
+  489    DuaText:translation        | O Allah, forgive my grandmother and have mercy on her.
+  491    DuaText:source             | Sahih Muslim 963a
+  497    DuaText:translation        | O Allah, forgive my aunt and have mercy on her.
+  498    DuaText:source             | Sahih Muslim 963a
+  504    DuaText:translation        | O Allah, forgive my uncle and have mercy on him.
+  505    DuaText:source             | Sahih Muslim 963a
+  515    DuaText:translation        | O Allah, forgive my niece and have mercy on her.
+  516    DuaText:source             | Sahih Muslim 963a
+  522    DuaText:translation        | O Allah, forgive my nephew and have mercy on him.
+  523    DuaText:source             | Sahih Muslim 963a
+  530    DuaText:translation        | O Allah, forgive my cousin and have mercy on her.
+  531    DuaText:source             | Sahih Muslim 963a
+  536    DuaText:translation        | O Allah, forgive my cousin and have mercy on him.
+  537    DuaText:source             | Sahih Muslim 963a
+  544    DuaText:translation        | O Allah, forgive my friend and have mercy on her.
+  545    DuaText:source             | Sahih Muslim 963a
+  550    DuaText:translation        | O Allah, forgive my friend and have mercy on him.
+  551    DuaText:source             | Sahih Muslim 963a
+  558    DuaText:translation        | O Allah, forgive her and have mercy on her.
+  559    DuaText:source             | Sahih Muslim 963a
+  564    DuaText:translation        | O Allah, forgive him and have mercy on him.
+  565    DuaText:source             | Sahih Muslim 963a
+  592    DuaText:translation        | O Allah, admit her into Paradise, and protect her from the punishment of the grave and the punishment of the Fire.
+  594    DuaText:translation        | O Allah, admit him into Paradise, and protect him from the punishment of the grave and the punishment of the Fire.
+  596    DuaText:source             | Sahih Muslim 963a
+  609    DuaText:translation        | O Allah, make her grave spacious and illuminate it for her.
+  610    DuaText:translation        | O Allah, make his grave spacious and illuminate it for him.
+  611    DuaText:source             | Sahih Muslim 920a
+  624    DuaText:translation        | O Allah, raise her rank among the rightly guided.
+  625    DuaText:translation        | O Allah, raise his rank among the rightly guided.
+  626    DuaText:source             | Sahih Muslim 920a
+  722    DuaText:translation        | Our Lord, forgive me, my parents, and the believers on the Day the account is established.
+  724    DuaText:source             | Qur'an 14:41
+  752    DuaText:translation        | My Lord, have mercy on them as they raised me when I was small.
+  753    DuaText:source             | Qur'an 17:24
+
+### lib/features/salah/models/prayer_alert_mode.dart  [PLAIN]
+   45                               | Call Screen
+   46                               | Vibration
+   47                               | Adhan
+   48                               | Beep
+   49                               | Silent
+   56                               | Silent
+   57                               | Beep only
+   58                               | Adhan only
+   59                               | Full screen, silent
+   60                               | Full screen, vibrate
+   61                               | Full screen, adhan
+
+### lib/features/salah/models/prayer_settings.dart  [PLAIN]
+   15    isna                       | North America (ISNA)
+   16    muslimWorldLeague          | Muslim World League
+   17    ummAlQura                  | Umm al-Qura (Makkah)
+   18    karachi                    | Karachi (Univ. of Islamic Sciences)
+   19    egyptian                   | Egyptian General Authority
+   20    diyanet                    | Diyanet (Turkiye)
+   21    jakim                      | JAKIM (Malaysia)
+   22    muis                       | MUIS (Singapore)
+   23    kemenag                    | Kemenag (Indonesia)
+   24    tunisia                    | Tunisia Ministry of Religious Affairs
+   25    algeria                    | Algeria Ministry of Religious Affairs
+   26    russia                     | Spiritual Administration of Muslims of Russia
+   27    custom                     | Custom Sunni Angles
+   36    standard                   | Standard (Shafi'i, Maliki, Hanbali)
+   37    hanafi                     | Hanafi
+   46    middleOfTheNight           | Middle of the night
+   47    seventhOfTheNight          | One seventh of the night
+   48    twilightAngle              | Twilight angle
+   83    wikimediaCc0               | Adhan 1
+   88    aaqibAzeez                 | Adhan 2
+   92    adhan3                     | Adhan 3
+  115    device                     | Device location
+  116    manualCity                 | Manual city
+  117    manualCoordinates          | Manual coordinates
+
+### lib/features/salah/models/salah_prayer.dart  [PLAIN]
+    3    fajr                       | Fajr
+    4    dhuhr                      | Dhuhr
+    5    asr                        | Asr
+    6    maghrib                    | Maghrib
+    7    isha                       | Isha
+
+### lib/features/salah/screens/debug_prayer_screen.dart  [auto]
+   90 u  _DebugSection:title        | Location
+   99 u  _DebugSection:title        | Calculation
+
+### lib/features/salah/screens/dua_card_screen.dart  [auto]
+  439 u  _AmeenButton:label         | Ameen — next
+  440 u  _AmeenButton:label         | Ameen
+
+### lib/features/salah/screens/dua_reminders_screen.dart  [auto]
+   59 u  IconButton:tooltip         | Settings
+  105 u  IconButton:tooltip         | Remove
+  134    _SectionHeader             | Reminders
+  272    _SectionHeader             | Reminders
+  300 u  IconButton:tooltip         | Remove
+  328    _SectionHeader             | Dua experience
+  559 u  _HadithEntry:title         | An angel makes dua for you
+  561 u  _HadithEntry:text          | When you make dua for a fellow Muslim in their absence, an angel says, "Ameen, and may you receive the same."
+  563    _HadithEntry:source        | Sahih Muslim 2733
+  566 u  _HadithEntry:title         | A righteous child's dua
+  568 u  _HadithEntry:text          | When a person dies, their deeds end except for three: ongoing charity, beneficial knowledge, and a righteous child who prays for t
+  571    _HadithEntry:source        | Sahih Muslim 1631
+  574 u  _HadithEntry:title         | A dua for your parents and believers
+  576 u  _HadithEntry:text          | Our Lord, forgive me, my parents, and the believers on the Day of Reckoning.
+  578    _HadithEntry:source        | Qur'an 14:41
+  581 u  _HadithEntry:title         | A dua for those who came before us
+  583 u  _HadithEntry:text          | Our Lord, forgive us and our fellow believers who preceded us in faith.
+  585    _HadithEntry:source        | Qur'an 59:10
+
+### lib/features/salah/screens/home_screen.dart  [auto]
+  349                               | Duha
+  350                               | Qiyam
+
+### lib/features/salah/screens/incoming_salah_screen.dart  [auto]
+  337    PrayerCallScene:prayerLabe | Duha
+  339    PrayerCallScene:prayerLabe | Qiyam
+
+### lib/features/salah/screens/manual_location_screen.dart  [auto]
+  374  $                            | ${(population / 1000000).toStringAsFixed(1)}M
+  376  $                            | ${(population / 1000).round()}K
+
+### lib/features/salah/screens/privacy_policy_screen.dart  [auto]
+   19                               | Your location stays on your device
+   20                               | Your coordinates are used only to calculate prayer times locally on your device. They are never uploaded to any server owned by th
+   25                               | City search
+   26                               | City search works from an offline database bundled with the app. If you choose "Search online", your search text is sent to your p
+   32                               | Notifications
+   33                               | All prayer reminders are local notifications scheduled on your device. No push-notification service is used.
+   37                               | Prayer completion
+   38                               | If you record that you completed a prayer, that record is stored only on your device.
+   42                               | Analytics and ads
+   43                               | This app contains no analytics, no tracking, and no advertising.
+
+### lib/features/salah/screens/qibla_screen.dart  [auto]
+   90                               | NNE
+   91                               | NE
+   92                               | ENE
+   94                               | ESE
+   95                               | SE
+   96                               | SSE
+   98                               | SSW
+   99                               | SW
+  100                               | WSW
+  102                               | WNW
+  103                               | NW
+  104                               | NNW
+
+### lib/features/salah/screens/quran_hub_screen.dart  [auto]
+  567  $                            | ${(n / 1000000).toStringAsFixed(1)}M
+  568  $                            | ${(n / 1000).toStringAsFixed(1)}K
+  574  $                            | ${(seconds / 3600).toStringAsFixed(1)}h
+  576  $                            | ${(seconds / 60).ceil()}m
+
+### lib/features/salah/screens/settings_screen.dart  [auto]
+   34                               | Prominent prayer alarms are enabled
+   36                               | Permission denied — tap Open Settings below
+   38                               | Tap to allow prominent prayer alarms (iOS 26+)
+   40    :default                   | AlarmKit unavailable on this device
+  171    _SectionHeader             | Location
+  233    _SectionHeader             | Calculation
+  243 u  ListTile:title             | Calculation Method
+  259 u  ListTile:title             | Asr Method
+  275 u  ListTile:title             | High-latitude rule
+  316    _SectionHeader             | Match my local masjid
+  373    _SectionHeader             | Reminders
+  418 u  ListTile:title             | Snooze duration
+  421 u$ ListTile:labelOf           | $v minutes
+  500    _SectionHeader             | Display
+  551    _SectionHeader             | Today
+  629    _SectionHeader             | Actions
+  760    _SectionHeader             | About
+  985    _SectionHeader             | Guard apps during prayer time
+ 1051 u  _PermissionTile:title      | Usage access
+ 1052 u  _PermissionTile:subtitle   | Lets App Guard see which app you just opened
+ 1062 u  _PermissionTile:title      | Display over other apps
+ 1063 u  _PermissionTile:subtitle   | Lets App Guard show the guard screen on top
+ 1271    _SectionHeader             | Guard apps during prayer time
+
+### lib/features/salah/services/local_notification_service.dart  [PLAIN]
+  226                               | Du'a for loved ones
+
+### lib/features/salah/utils/app_strings.dart  [PLAIN]
+   16                               | Allah Is Calling
+   21                               | Salah
+   24                               | Allah Is Calling
+   28                               | Allah is calling\nyou to prayer.
+   31                               | Allah Is Calling
+   34  $                            | $prayerName has entered
+   39                               | Come to prayer. Come to success.
+   40                               | Prayer is better than sleep.
+   42                               | Pause the dunya. Stand before your Lord.
+   44                               | Do not let the day pass without answering.
+   46                               | The sun has set. Return to your Lord.
+   48                               | End your day standing before Allah.
+   68                               | Your Salah Reminder
+   70  $                            | Return for $prayerName.
+   75                               | You have not answered yet
+   78  $                            | $prayerName time is still open.
+   83                               | Open the app to refresh salah reminders
+   85                               | Your upcoming salah reminders need to be refreshed.
+   88                               | Duha time
+   90                               | The Duha window is open until just before Dhuhr.
+   91                               | Qiyam time
+   93                               | The last third of the night has begun — a blessed time to pray and make dua.
+   98                               | Pray Now
+   99                               | Answer
+  100                               | Decline
+  103                               | Dismiss
+  106                               | May Allah accept your salah.
+  109  $                            | We will remind you again in $minutes minutes, in shaa Allah.
+  113                               | Salah reminder
+  114                               | Your salah reminder.
+  118  $                            | Did you complete $prayerName?
+  119                               | Yes
+  120                               | Not Yet
+  123                               | Full-screen salah reminders
+  125                               | To make prayer reminders feel like an incoming call, Android requires one additional permission.\n\nWithout it, you’ll still receive
+  131                               | Keep reminders reliable
+  133                               | To keep salah reminders reliable, allow background activity and disable battery restrictions for this app.
+  137                               | Turn on Prayer Alarms
+  139                               | iOS lets this app ring a system-level Prayer Alarm at salah time — the strongest, most attention-getting alert this phone allows, 
+  144                               | Prayer Alarms are off
+  146                               | Turn on Prayer Alarms so salah time rings through, even locked.
+  147                               | Prayer Alarms are disabled
+  149                               | Allow Prayer Alarms in Settings so salah time rings through, even locked.
+  154                               | Use current location for accurate salah times?
+  155                               | Search your city
+  156                               | Enter coordinates manually
+  159                               | Qibla Finder
+  160                               | You are facing the Qibla
+  161                               | Rotate until the arrow points up
+  163                               | Compass not available on this device. Use the bearing below with a physical compass.
+  166                               | Set your location to find the Qibla direction.
+  168                               | If the reading seems off, move your phone in a figure-8 motion to calibrate the compass.
+  172  $                            | Qibla is $degrees° $compassPoint of true North
+  174  $                            | $km km to the Kaaba, Makkah
+  177                               | Quran
+  187                               | Today
+  217                               | Prayer times are estimates. Please verify with your local masjid.
+  221                               | This is a test reminder. Your salah reminders are working.
+
+### lib/features/salah/utils/formatting.dart  [PLAIN]
+   33  $                            | ${minutes}m
+
+### lib/features/tour/app_tour.dart  [auto]
+   35 u  TourStep:title             | Salah
+   36 u  TourStep:body              | This tab shows today's prayers, the next prayer, and the adhan.
+   41 u  TourStep:title             | Settings
+   42 u  TourStep:body              | Adhan sound, each prayer's alert, and the calculation method are in here.
+   47 u  TourStep:title             | Qibla
+   48 u  TourStep:body              | Opens the compass, pointed toward the Kaaba.
+   54 u  TourStep:body              | Each row is one prayer. The symbol on the end chooses that prayer's alert.
+   59 u  TourStep:title             | Quran
+   60 u  TourStep:body              | Read and listen here. Tap a verse number to count it, and your progress stays on this tab.
+   66 u  TourStep:body              | Add the people you love and get a reminder to make du'a for them.
+   72 u  TourStep:body              | The life of the Prophet, part by part: video, audio, text, and quizzes.
+   78 u  TourStep:body              | Language, theme, and your account live here. You can replay this tour anytime.

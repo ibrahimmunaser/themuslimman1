@@ -1,0 +1,3556 @@
+length: 888
+by lang: {'sw': 69, 'ru': 114, 'ar': 30, 'de': 133, 'tr': 34, 'es': 78, 'fa': 49, 'fr': 104, 'id': 50, 'ms': 68, 'ur': 52, 'bn': 43, 'hi': 42, 'zh': 22}
+by source: {'app_strings': 397, 'pack.phrases': 82, 'salah._p': 31, 'salah.morePhrases': 53, 'salah.notifPhrases': 9, 'salah.extraPhrases': 79, 'salah.templates': 21, 'quran_strings': 26, 'dua_taxonomy': 63, 'dua_composed': 42, 'facts.headings': 2, 'parts_data': 7, 'reference_data': 76}
+
+[sw] app_strings | themeMidnightBlue | L83
+   EN: Midnight Blue
+   sw: Bluu ya Usiku wa Manane
+   -> ratio 1.77 (23 vs 13 chars)
+[ru] app_strings | themeRoyalPlum | L100
+   EN: Royal Plum
+   ru: Королевская слива
+   -> ratio 1.70 (17 vs 10 chars)
+[sw] app_strings | themeRoyalPlum | L100
+   EN: Royal Plum
+   sw: Zambarau ya Kifalme
+   -> ratio 1.90 (19 vs 10 chars)
+[ar] app_strings | themeSoftSage | L151
+   EN: Soft Sage
+   ar: أخضر مريمية هادئ
+   -> ratio 1.78 (16 vs 9 chars)
+[sw] app_strings | themeSoftSage | L151
+   EN: Soft Sage
+   sw: Kijani Laini cha Sage
+   -> ratio 2.33 (21 vs 9 chars)
+[de] app_strings | themeSoftSage | L151
+   EN: Soft Sage
+   de: Sanftes Salbeigrün
+   -> ratio 2.00 (18 vs 9 chars)
+[tr] app_strings | themeSoftSage | L151
+   EN: Soft Sage
+   tr: Yumuşak Adaçayı
+   -> ratio 1.67 (15 vs 9 chars)
+[ru] app_strings | themeOceanTeal | L202
+   EN: Ocean Teal
+   ru: Океанический бирюзовый
+   -> ratio 2.20 (22 vs 10 chars)
+[sw] app_strings | themeOceanTeal | L202
+   EN: Ocean Teal
+   sw: Rangi ya Bahari ya Teal
+   -> ratio 2.30 (23 vs 10 chars)
+[es] app_strings | themeOceanTeal | L202
+   EN: Ocean Teal
+   es: Turquesa Oceánico
+   -> ratio 1.70 (17 vs 10 chars)
+[tr] app_strings | themeOceanTeal | L202
+   EN: Ocean Teal
+   tr: Okyanus Camgöbeği
+   -> ratio 1.70 (17 vs 10 chars)
+[fa] app_strings | themeOceanTeal | L202
+   EN: Ocean Teal
+   fa: فیروزه‌ای اقیانوسی
+   -> ratio 1.80 (18 vs 10 chars)
+[sw] app_strings | themeBurgundyRose | L219
+   EN: Burgundy & Rose
+   sw: Zambarau Nyekundu na Waridi
+   -> ratio 1.80 (27 vs 15 chars)
+[fr] app_strings | themeBlushRosewood | L253
+   EN: Blush & Rosewood
+   fr: Rose poudré et bois de rose
+   -> ratio 1.69 (27 vs 16 chars)
+[sw] app_strings | themeBlushRosewood | L253
+   EN: Blush & Rosewood
+   sw: Waridi Hafifu na Mti wa Waridi
+   -> ratio 1.88 (30 vs 16 chars)
+[id] app_strings | themePetalPink | L304
+   EN: Petal Pink
+   id: Merah Muda Kelopak
+   -> ratio 1.80 (18 vs 10 chars)
+[ms] app_strings | themePetalPink | L304
+   EN: Petal Pink
+   ms: Merah Jambu Kelopak
+   -> ratio 1.90 (19 vs 10 chars)
+[tr] app_strings | themePetalPink | L304
+   EN: Petal Pink
+   tr: Taç Yaprak Pembesi
+   -> ratio 1.80 (18 vs 10 chars)
+[ru] app_strings | themePeachBloom | L321
+   EN: Peach Bloom
+   ru: Персиковое цветение
+   -> ratio 1.73 (19 vs 11 chars)
+[sw] app_strings | themePeachBloom | L321
+   EN: Peach Bloom
+   sw: Peachi Inayochanua
+   -> ratio 1.64 (18 vs 11 chars)
+[fr] app_strings | save | L339
+   EN: Save
+   fr: Enregistrer
+   -> ratio 2.75 (11 vs 4 chars)
+[ur] app_strings | save | L339
+   EN: Save
+   ur: محفوظ کریں۔
+   -> ratio 2.75 (11 vs 4 chars)
+[bn] app_strings | save | L339
+   EN: Save
+   bn: সংরক্ষণ করুন
+   -> ratio 3.00 (12 vs 4 chars)
+[fa] app_strings | save | L339
+   EN: Save
+   fa: ذخیره کنید
+   -> ratio 2.50 (10 vs 4 chars)
+[sw] app_strings | done | L340
+   EN: Done
+   sw: Imekamilika
+   -> ratio 2.75 (11 vs 4 chars)
+[tr] app_strings | done | L340
+   EN: Done
+   tr: Tamamlamak
+   -> ratio 2.50 (10 vs 4 chars)
+[ru] app_strings | edit | L341
+   EN: Edit
+   ru: Редактировать
+   -> ratio 3.25 (13 vs 4 chars)
+[de] app_strings | edit | L341
+   EN: Edit
+   de: Bearbeiten
+   -> ratio 2.50 (10 vs 4 chars)
+[tr] app_strings | edit | L341
+   EN: Edit
+   tr: Düzenlemek
+   -> ratio 2.50 (10 vs 4 chars)
+[hi] app_strings | edit | L341
+   EN: Edit
+   hi: संपादन करना
+   -> ratio 2.75 (11 vs 4 chars)
+[ur] app_strings | edit | L341
+   EN: Edit
+   ur: ترمیم کریں۔
+   -> ratio 2.75 (11 vs 4 chars)
+[bn] app_strings | edit | L341
+   EN: Edit
+   bn: সম্পাদনা করুন
+   -> ratio 3.25 (13 vs 4 chars)
+[fa] app_strings | edit | L341
+   EN: Edit
+   fa: ویرایش کنید
+   -> ratio 2.75 (11 vs 4 chars)
+[fr] app_strings | ok | L344
+   EN: OK
+   fr: D'ACCORD
+   -> ratio 4.00 (8 vs 2 chars)
+[es] app_strings | ok | L344
+   EN: OK
+   es: DE ACUERDO
+   -> ratio 5.00 (10 vs 2 chars)
+[ar] app_strings | retry | L346
+   EN: Retry
+   ar: إعادة المحاولة
+   -> ratio 2.80 (14 vs 5 chars)
+[id] app_strings | retry | L346
+   EN: Retry
+   id: Mencoba kembali
+   -> ratio 3.00 (15 vs 5 chars)
+[ms] app_strings | retry | L346
+   EN: Retry
+   ms: Cuba semula
+   -> ratio 2.20 (11 vs 5 chars)
+[ru] app_strings | retry | L346
+   EN: Retry
+   ru: Повторить попытку
+   -> ratio 3.40 (17 vs 5 chars)
+[sw] app_strings | retry | L346
+   EN: Retry
+   sw: Jaribu tena
+   -> ratio 2.20 (11 vs 5 chars)
+[de] app_strings | retry | L346
+   EN: Retry
+   de: Wiederholen
+   -> ratio 2.20 (11 vs 5 chars)
+[tr] app_strings | retry | L346
+   EN: Retry
+   tr: Yeniden dene
+   -> ratio 2.40 (12 vs 5 chars)
+[hi] app_strings | retry | L346
+   EN: Retry
+   hi: पुन: प्रयास करें
+   -> ratio 3.20 (16 vs 5 chars)
+[ur] app_strings | retry | L346
+   EN: Retry
+   ur: دوبارہ کوشش کریں۔
+   -> ratio 3.40 (17 vs 5 chars)
+[bn] app_strings | retry | L346
+   EN: Retry
+   bn: আবার চেষ্টা করুন
+   -> ratio 3.20 (16 vs 5 chars)
+[fa] app_strings | retry | L346
+   EN: Retry
+   fa: دوباره امتحان کنید
+   -> ratio 3.60 (18 vs 5 chars)
+[ru] app_strings | tryAgain | L347
+   EN: Try Again
+   ru: Попробуйте еще раз
+   -> ratio 2.00 (18 vs 9 chars)
+[es] app_strings | tryAgain | L347
+   EN: Try Again
+   es: Intentar otra vez
+   -> ratio 1.89 (17 vs 9 chars)
+[de] app_strings | tryAgain | L347
+   EN: Try Again
+   de: Versuchen Sie es erneut
+   -> ratio 2.56 (23 vs 9 chars)
+[hi] app_strings | tryAgain | L347
+   EN: Try Again
+   hi: पुनः प्रयास करें
+   -> ratio 1.78 (16 vs 9 chars)
+[ur] app_strings | tryAgain | L347
+   EN: Try Again
+   ur: دوبارہ کوشش کریں۔
+   -> ratio 1.89 (17 vs 9 chars)
+[bn] app_strings | tryAgain | L347
+   EN: Try Again
+   bn: আবার চেষ্টা করুন
+   -> ratio 1.78 (16 vs 9 chars)
+[fa] app_strings | tryAgain | L347
+   EN: Try Again
+   fa: دوباره امتحان کنید
+   -> ratio 2.00 (18 vs 9 chars)
+[fr] app_strings | viewPlans | L348
+   EN: View Plans
+   fr: Voir les formules
+   -> ratio 1.70 (17 vs 10 chars)
+[tr] app_strings | viewPlans | L348
+   EN: View Plans
+   tr: Planları Görüntüle
+   -> ratio 1.80 (18 vs 10 chars)
+[id] app_strings | next | L359
+   EN: Next
+   id: Berikutnya
+   -> ratio 2.50 (10 vs 4 chars)
+[ms] app_strings | next | L359
+   EN: Next
+   ms: Seterusnya
+   -> ratio 2.50 (10 vs 4 chars)
+[sw] app_strings | next | L359
+   EN: Next
+   sw: Inayofuata
+   -> ratio 2.50 (10 vs 4 chars)
+[id] app_strings | prev | L360
+   EN: Prev
+   id: Sebelumnya
+   -> ratio 2.50 (10 vs 4 chars)
+[ru] app_strings | prev | L360
+   EN: Prev
+   ru: Предыдущий
+   -> ratio 2.50 (10 vs 4 chars)
+[sw] app_strings | prev | L360
+   EN: Prev
+   sw: Iliyotangulia
+   -> ratio 3.25 (13 vs 4 chars)
+[bn] app_strings | prev | L360
+   EN: Prev
+   bn: পূর্ববর্তী
+   -> ratio 2.50 (10 vs 4 chars)
+[sw] app_strings | nPartsSuffix | L364
+   EN: {n} parts
+   sw: Sehemu za XPNX {n}
+   -> ratio 2.00 (18 vs 9 chars)
+[hi] app_strings | nPartsSuffix | L364
+   EN: {n} parts
+   hi: एक्सपीएचएनएक्स भाग {n}
+   -> ratio 2.44 (22 vs 9 chars)
+[ru] app_strings | locked | L365
+   EN: Locked
+   ru: Заблокировано
+   -> ratio 2.17 (13 vs 6 chars)
+[ur] app_strings | studied | L366
+   EN: Studied
+   ur: تعلیم حاصل کی۔
+   -> ratio 2.00 (14 vs 7 chars)
+[bn] app_strings | studied | L366
+   EN: Studied
+   bn: পড়াশুনা করেছে
+   -> ratio 2.00 (14 vs 7 chars)
+[es] app_strings | signIn | L368
+   EN: Sign In
+   es: Iniciar sesión
+   -> ratio 2.00 (14 vs 7 chars)
+[ur] app_strings | signIn | L368
+   EN: Sign In
+   ur: سائن ان کریں۔
+   -> ratio 1.86 (13 vs 7 chars)
+[de] app_strings | claim | L391
+   EN: Claim
+   de: Beanspruchen
+   -> ratio 2.40 (12 vs 5 chars)
+[ru] app_strings | welcomeReturning | L405
+   EN: Sign in
+   ru: Возвращаешься?
+   -> ratio 2.00 (14 vs 7 chars)
+[tr] app_strings | welcomeReturning | L405
+   EN: Sign in
+   tr: Geri mi dönüyorsun?
+   -> ratio 2.71 (19 vs 7 chars)
+[tr] app_strings | welcomeRestore | L445
+   EN: Restore purchase
+   tr: Satın alma işlemini geri yükle
+   -> ratio 1.88 (30 vs 16 chars)
+[de] app_strings | featureTrackProgress | L493
+   EN: Track your progress
+   de: Verfolgen Sie Ihren Fortschritt
+   -> ratio 1.63 (31 vs 19 chars)
+[de] app_strings | startLearning | L532
+   EN: Start Learning
+   de: Beginnen Sie mit dem Lernen
+   -> ratio 1.93 (27 vs 14 chars)
+[bn] app_strings | whatsIncluded | L537
+   EN: What's included
+   bn: কি অন্তর্ভুক্ত করা হয়েছে
+   -> ratio 1.67 (25 vs 15 chars)
+[es] app_strings | includedQuizzes | L548
+   EN: Quizzes & flashcards
+   es: Cuestionarios y tarjetas didácticas
+   -> ratio 1.75 (35 vs 20 chars)
+[id] app_strings | includedLifetime | L553
+   EN: Cancel anytime
+   id: Opsi akses seumur hidup tersedia
+   -> ratio 2.29 (32 vs 14 chars)
+[ms] app_strings | includedLifetime | L553
+   EN: Cancel anytime
+   ms: Pilihan akses seumur hidup tersedia
+   -> ratio 2.50 (35 vs 14 chars)
+[ru] app_strings | includedLifetime | L553
+   EN: Cancel anytime
+   ru: Доступен вариант пожизненного доступа
+   -> ratio 2.64 (37 vs 14 chars)
+[sw] app_strings | includedLifetime | L553
+   EN: Cancel anytime
+   sw: Chaguo la ufikiaji wa maisha yote linapatikana
+   -> ratio 3.29 (46 vs 14 chars)
+[es] app_strings | includedLifetime | L553
+   EN: Cancel anytime
+   es: Opción de acceso de por vida disponible
+   -> ratio 2.79 (39 vs 14 chars)
+[de] app_strings | includedLifetime | L553
+   EN: Cancel anytime
+   de: Lebenslange Zugriffsoption verfügbar
+   -> ratio 2.57 (36 vs 14 chars)
+[tr] app_strings | includedLifetime | L553
+   EN: Cancel anytime
+   tr: Ömür boyu erişim seçeneği mevcut
+   -> ratio 2.29 (32 vs 14 chars)
+[hi] app_strings | includedLifetime | L553
+   EN: Cancel anytime
+   hi: लाइफटाइम एक्सेस विकल्प उपलब्ध है
+   -> ratio 2.29 (32 vs 14 chars)
+[ur] app_strings | includedLifetime | L553
+   EN: Cancel anytime
+   ur: لائف ٹائم رسائی کا آپشن دستیاب ہے۔
+   -> ratio 2.43 (34 vs 14 chars)
+[bn] app_strings | includedLifetime | L553
+   EN: Cancel anytime
+   bn: লাইফটাইম অ্যাক্সেস বিকল্প উপলব্ধ
+   -> ratio 2.29 (32 vs 14 chars)
+[fa] app_strings | includedLifetime | L553
+   EN: Cancel anytime
+   fa: گزینه دسترسی مادام العمر در دسترس است
+   -> ratio 2.64 (37 vs 14 chars)
+[ru] app_strings | planLifetime | L595
+   EN: Lifetime
+   ru: Продолжительность жизни
+   -> ratio 2.88 (23 vs 8 chars)
+[ms] app_strings | mostPopular | L596
+   EN: Popular
+   ms: Paling Popular
+   -> ratio 2.00 (14 vs 7 chars)
+[fr] app_strings | recommended | L615
+   EN: Keep Forever
+   fr: Gardez-le pour toujours
+   -> ratio 1.92 (23 vs 12 chars)
+[es] app_strings | recommended | L615
+   EN: Keep Forever
+   es: Consérvalo para siempre
+   -> ratio 1.92 (23 vs 12 chars)
+[fa] app_strings | recommended | L615
+   EN: Keep Forever
+   fa: برای همیشه نگه دارید
+   -> ratio 1.67 (20 vs 12 chars)
+[fr] app_strings | payOnce | L642
+   EN: pay once
+   fr: payer une fois
+   -> ratio 1.75 (14 vs 8 chars)
+[ru] app_strings | payOnce | L642
+   EN: pay once
+   ru: плати один раз
+   -> ratio 1.75 (14 vs 8 chars)
+[sw] app_strings | payOnce | L642
+   EN: pay once
+   sw: kulipa mara moja
+   -> ratio 2.00 (16 vs 8 chars)
+[hi] app_strings | payOnce | L642
+   EN: pay once
+   hi: एक बार भुगतान करें
+   -> ratio 2.25 (18 vs 8 chars)
+[ur] app_strings | payOnce | L642
+   EN: pay once
+   ur: ایک بار ادا کریں
+   -> ratio 2.00 (16 vs 8 chars)
+[bn] app_strings | payOnce | L642
+   EN: pay once
+   bn: একবার পরিশোধ করুন
+   -> ratio 2.12 (17 vs 8 chars)
+[fa] app_strings | payOnce | L642
+   EN: pay once
+   fa: یکبار پرداخت کنید
+   -> ratio 2.12 (17 vs 8 chars)
+[ms] app_strings | cancelAnytime | L649
+   EN: Cancel anytime
+   ms: Batalkan bila-bila masa
+   -> ratio 1.64 (23 vs 14 chars)
+[es] app_strings | cancelAnytime | L649
+   EN: Cancel anytime
+   es: Cancelar en cualquier momento
+   -> ratio 2.07 (29 vs 14 chars)
+[tr] app_strings | cancelAnytime | L649
+   EN: Cancel anytime
+   tr: İstediğiniz zaman iptal edin
+   -> ratio 2.00 (28 vs 14 chars)
+[ur] app_strings | cancelAnytime | L649
+   EN: Cancel anytime
+   ur: کسی بھی وقت منسوخ کریں۔
+   -> ratio 1.64 (23 vs 14 chars)
+[fa] app_strings | cancelAnytime | L649
+   EN: Cancel anytime
+   fa: هر زمان خواستید لغو کنید
+   -> ratio 1.71 (24 vs 14 chars)
+[es] app_strings | benefitFlashcards | L737
+   EN: Flashcards & quizzes
+   es: Tarjetas didácticas y cuestionarios
+   -> ratio 1.75 (35 vs 20 chars)
+[ar] app_strings | onceSuffix | L793
+   EN: once
+   ar: دفعة واحدة
+   -> ratio 2.50 (10 vs 4 chars)
+[ru] app_strings | onceSuffix | L793
+   EN: once
+   ru: единоразово
+   -> ratio 2.75 (11 vs 4 chars)
+[es] app_strings | onceSuffix | L793
+   EN: once
+   es: pago único
+   -> ratio 2.50 (10 vs 4 chars)
+[tr] app_strings | onceSuffix | L793
+   EN: once
+   tr: tek seferlik
+   -> ratio 3.00 (12 vs 4 chars)
+[es] app_strings | includedQuizzesFlashcards | L891
+   EN: Quizzes & flashcards
+   es: Cuestionarios y tarjetas didácticas
+   -> ratio 1.75 (35 vs 20 chars)
+[ms] app_strings | lowerUpfrontCost | L921
+   EN: Lower upfront cost
+   ms: Kos pendahuluan yang lebih rendah
+   -> ratio 1.83 (33 vs 18 chars)
+[ru] app_strings | lowerUpfrontCost | L921
+   EN: Lower upfront cost
+   ru: Более низкая первоначальная стоимость
+   -> ratio 2.06 (37 vs 18 chars)
+[fr] app_strings | wantToPreviewFirst | L959
+   EN: Want to preview first?
+   fr: Vous voulez d’abord avoir un aperçu ?
+   -> ratio 1.68 (37 vs 22 chars)
+[id] app_strings | wantToPreviewFirst | L959
+   EN: Want to preview first?
+   id: Ingin melihat pratinjau terlebih dahulu?
+   -> ratio 1.82 (40 vs 22 chars)
+[es] app_strings | wantToPreviewFirst | L959
+   EN: Want to preview first?
+   es: ¿Quieres obtener una vista previa primero?
+   -> ratio 1.91 (42 vs 22 chars)
+[de] app_strings | wantToPreviewFirst | L959
+   EN: Want to preview first?
+   de: Möchten Sie zuerst eine Vorschau sehen?
+   -> ratio 1.77 (39 vs 22 chars)
+[hi] app_strings | wantToPreviewFirst | L959
+   EN: Want to preview first?
+   hi: क्या आप पहले पूर्वावलोकन करना चाहते हैं?
+   -> ratio 1.82 (40 vs 22 chars)
+[id] app_strings | faqCancelAnytimeQ | L987
+   EN: Can I cancel anytime?
+   id: Bisakah saya membatalkannya kapan saja?
+   -> ratio 1.86 (39 vs 21 chars)
+[ms] app_strings | faqCancelAnytimeQ | L987
+   EN: Can I cancel anytime?
+   ms: Bolehkah saya membatalkan bila-bila masa?
+   -> ratio 1.95 (41 vs 21 chars)
+[sw] app_strings | faqCancelAnytimeQ | L987
+   EN: Can I cancel anytime?
+   sw: Je, ninaweza kughairi wakati wowote?
+   -> ratio 1.71 (36 vs 21 chars)
+[es] app_strings | faqCancelAnytimeQ | L987
+   EN: Can I cancel anytime?
+   es: ¿Puedo cancelar en cualquier momento?
+   -> ratio 1.76 (37 vs 21 chars)
+[tr] app_strings | faqCancelAnytimeQ | L987
+   EN: Can I cancel anytime?
+   tr: İstediğim zaman iptal edebilir miyim?
+   -> ratio 1.76 (37 vs 21 chars)
+[ur] app_strings | faqCancelAnytimeQ | L987
+   EN: Can I cancel anytime?
+   ur: کیا میں کسی بھی وقت منسوخ کر سکتا ہوں؟
+   -> ratio 1.81 (38 vs 21 chars)
+[bn] app_strings | faqCancelAnytimeQ | L987
+   EN: Can I cancel anytime?
+   bn: আমি কি যে কোন সময় বাতিল করতে পারি?
+   -> ratio 1.67 (35 vs 21 chars)
+[ru] app_strings | faqPart1FreeQ | L1005
+   EN: Is there a free preview?
+   ru: Есть ли бесплатный предварительный просмотр?
+   -> ratio 1.83 (44 vs 24 chars)
+[de] app_strings | signInToSeerah | L1053
+   EN: Sign in to Seerah
+   de: Melden Sie sich bei Seerah an
+   -> ratio 1.71 (29 vs 17 chars)
+[ar] app_strings | email | L1089
+   EN: Email
+   ar: البريد الإلكتروني
+   -> ratio 3.40 (17 vs 5 chars)
+[ru] app_strings | email | L1089
+   EN: Email
+   ru: Электронная почта
+   -> ratio 3.40 (17 vs 5 chars)
+[es] app_strings | email | L1089
+   EN: Email
+   es: Correo electrónico
+   -> ratio 3.60 (18 vs 5 chars)
+[ru] app_strings | enterValidEmail | L1091
+   EN: Enter a valid email
+   ru: Введите действительный адрес электронной почты
+   -> ratio 2.42 (46 vs 19 chars)
+[es] app_strings | enterValidEmail | L1091
+   EN: Enter a valid email
+   es: Introduce un correo electrónico válido
+   -> ratio 2.00 (38 vs 19 chars)
+[de] app_strings | enterValidEmail | L1091
+   EN: Enter a valid email
+   de: Geben Sie eine gültige E-Mail-Adresse ein
+   -> ratio 2.16 (41 vs 19 chars)
+[es] app_strings | forgotPassword | L1101
+   EN: Forgot password?
+   es: ¿Has olvidado tu contraseña?
+   -> ratio 1.75 (28 vs 16 chars)
+[fa] app_strings | forgotPassword | L1101
+   EN: Forgot password?
+   fa: رمز عبور را فراموش کرده اید؟
+   -> ratio 1.75 (28 vs 16 chars)
+[de] app_strings | createAccount | L1155
+   EN: Create Account
+   de: Benutzerkonto erstellen
+   -> ratio 1.64 (23 vs 14 chars)
+[fr] app_strings | notNow | L1199
+   EN: Not now
+   fr: Pas maintenant
+   -> ratio 2.00 (14 vs 7 chars)
+[ms] app_strings | notNow | L1199
+   EN: Not now
+   ms: Bukan sekarang
+   -> ratio 2.00 (14 vs 7 chars)
+[fr] app_strings | saveYourProgress | L1221
+   EN: Save Your Progress
+   fr: Enregistrez votre progression
+   -> ratio 1.61 (29 vs 18 chars)
+[de] app_strings | saveYourProgress | L1221
+   EN: Save Your Progress
+   de: Speichern Sie Ihren Fortschritt
+   -> ratio 1.72 (31 vs 18 chars)
+[es] app_strings | fullName | L1247
+   EN: Full Name
+   es: Nombre completo
+   -> ratio 1.67 (15 vs 9 chars)
+[de] app_strings | fullName | L1247
+   EN: Full Name
+   de: Vollständiger Name
+   -> ratio 2.00 (18 vs 9 chars)
+[de] app_strings | enterYourName | L1248
+   EN: Enter your name
+   de: Geben Sie Ihren Namen ein
+   -> ratio 1.67 (25 vs 15 chars)
+[fr] app_strings | signInInstead | L1253
+   EN: Sign In Instead
+   fr: Connectez-vous à la place
+   -> ratio 1.67 (25 vs 15 chars)
+[ru] app_strings | signInInstead | L1253
+   EN: Sign In Instead
+   ru: Вместо этого войдите в систему
+   -> ratio 2.00 (30 vs 15 chars)
+[es] app_strings | signInInstead | L1253
+   EN: Sign In Instead
+   es: Iniciar sesión en su lugar
+   -> ratio 1.73 (26 vs 15 chars)
+[de] app_strings | signInInstead | L1253
+   EN: Sign In Instead
+   de: Melden Sie sich stattdessen an
+   -> ratio 2.00 (30 vs 15 chars)
+[ur] app_strings | signInInstead | L1253
+   EN: Sign In Instead
+   ur: اس کے بجائے سائن ان کریں۔
+   -> ratio 1.67 (25 vs 15 chars)
+[fr] app_strings | skipForNow | L1258
+   EN: Skip for now
+   fr: Passer pour l'instant
+   -> ratio 1.75 (21 vs 12 chars)
+[id] app_strings | skipForNow | L1258
+   EN: Skip for now
+   id: Lewati untuk saat ini
+   -> ratio 1.75 (21 vs 12 chars)
+[ms] app_strings | skipForNow | L1258
+   EN: Skip for now
+   ms: Langkau buat masa ini
+   -> ratio 1.75 (21 vs 12 chars)
+[de] app_strings | skipForNow | L1258
+   EN: Skip for now
+   de: Überspringen Sie es vorerst
+   -> ratio 2.25 (27 vs 12 chars)
+[ur] app_strings | skipForNow | L1258
+   EN: Skip for now
+   ur: ابھی کے لیے چھوڑ دیں۔
+   -> ratio 1.75 (21 vs 12 chars)
+[hi] app_strings | alreadyHaveAccount | L1259
+   EN: Already have an account?
+   hi: क्या आपके पास पहले से एक खाता मौजूद है?
+   -> ratio 1.62 (39 vs 24 chars)
+[es] app_strings | signInLower | L1264
+   EN: Sign in
+   es: Iniciar sesión
+   -> ratio 2.00 (14 vs 7 chars)
+[ur] app_strings | signInLower | L1264
+   EN: Sign in
+   ur: سائن ان کریں۔
+   -> ratio 1.86 (13 vs 7 chars)
+[fr] app_strings | termsOfUse | L1278
+   EN: Terms of Use (EULA)
+   fr: Conditions d'utilisation (CLUF)
+   -> ratio 1.63 (31 vs 19 chars)
+[fr] app_strings | privacyPolicy | L1283
+   EN: Privacy Policy
+   fr: politique de confidentialité
+   -> ratio 2.00 (28 vs 14 chars)
+[ru] app_strings | privacyPolicy | L1283
+   EN: Privacy Policy
+   ru: политика конфиденциальности
+   -> ratio 1.93 (27 vs 14 chars)
+[fr] app_strings | checkYourEmail | L1292
+   EN: Check your email
+   fr: Vérifiez votre courrier électronique
+   -> ratio 2.25 (36 vs 16 chars)
+[ru] app_strings | checkYourEmail | L1292
+   EN: Check your email
+   ru: Проверьте свою электронную почту
+   -> ratio 2.00 (32 vs 16 chars)
+[es] app_strings | checkYourEmail | L1292
+   EN: Check your email
+   es: Revisa tu correo electrónico
+   -> ratio 1.75 (28 vs 16 chars)
+[de] app_strings | checkYourEmail | L1292
+   EN: Check your email
+   de: Überprüfen Sie Ihre E-Mails
+   -> ratio 1.69 (27 vs 16 chars)
+[fr] app_strings | gotIt | L1297
+   EN: Got it
+   fr: J'ai compris
+   -> ratio 2.00 (12 vs 6 chars)
+[fr] app_strings | showPassword | L1310
+   EN: Show password
+   fr: Afficher le mot de passe
+   -> ratio 1.85 (24 vs 13 chars)
+[ms] app_strings | showPassword | L1310
+   EN: Show password
+   ms: Tunjukkan kata laluan
+   -> ratio 1.62 (21 vs 13 chars)
+[fr] app_strings | hidePassword | L1315
+   EN: Hide password
+   fr: Masquer le mot de passe
+   -> ratio 1.77 (23 vs 13 chars)
+[id] app_strings | hidePassword | L1315
+   EN: Hide password
+   id: Sembunyikan kata sandi
+   -> ratio 1.69 (22 vs 13 chars)
+[ms] app_strings | hidePassword | L1315
+   EN: Hide password
+   ms: Sembunyikan kata laluan
+   -> ratio 1.77 (23 vs 13 chars)
+[es] app_strings | forgotPasswordTitle | L1320
+   EN: Forgot Password
+   es: Has olvidado tu contraseña
+   -> ratio 1.73 (26 vs 15 chars)
+[fa] app_strings | forgotPasswordTitle | L1320
+   EN: Forgot Password
+   fa: رمز عبور را فراموش کرده اید
+   -> ratio 1.80 (27 vs 15 chars)
+[bn] app_strings | fullAccess | L1385
+   EN: Full Access
+   bn: সম্পূর্ণ অ্যাক্সেস
+   -> ratio 1.64 (18 vs 11 chars)
+[fr] app_strings | freeSample | L1406
+   EN: Free sample
+   fr: Échantillon gratuit
+   -> ratio 1.73 (19 vs 11 chars)
+[de] app_strings | startHere | L1422
+   EN: Start here
+   de: Beginnen Sie hier
+   -> ratio 1.70 (17 vs 10 chars)
+[ur] app_strings | startHere | L1422
+   EN: Start here
+   ur: یہاں سے شروع کریں۔
+   -> ratio 1.80 (18 vs 10 chars)
+[fa] app_strings | startHere | L1422
+   EN: Start here
+   fa: از اینجا شروع کنید
+   -> ratio 1.80 (18 vs 10 chars)
+[de] app_strings | freeStartHere | L1423
+   EN: Free — Start Here
+   de: Kostenlos – Beginnen Sie hier
+   -> ratio 1.71 (29 vs 17 chars)
+[hi] app_strings | freeStartHere | L1423
+   EN: Free — Start Here
+   hi: नि:शुल्क - यहां प्रारंभ करें
+   -> ratio 1.65 (28 vs 17 chars)
+[bn] app_strings | freeStartHere | L1423
+   EN: Free — Start Here
+   bn: বিনামূল্যে — এখানে শুরু করুন
+   -> ratio 1.65 (28 vs 17 chars)
+[es] app_strings | upNext | L1433
+   EN: Up next
+   es: A continuación
+   -> ratio 2.00 (14 vs 7 chars)
+[ms] app_strings | courseOverview | L1454
+   EN: Course Overview
+   ms: Gambaran Keseluruhan Kursus
+   -> ratio 1.80 (27 vs 15 chars)
+[es] app_strings | courseOverview | L1454
+   EN: Course Overview
+   es: Descripción general del curso
+   -> ratio 1.93 (29 vs 15 chars)
+[fr] app_strings | searchPartsEllipsis | L1466
+   EN: Search parts…
+   fr: Rechercher des parties…
+   -> ratio 1.77 (23 vs 13 chars)
+[bn] app_strings | searchPartsEllipsis | L1466
+   EN: Search parts…
+   bn: অংশ অনুসন্ধান করুন...
+   -> ratio 1.62 (21 vs 13 chars)
+[ar] app_strings | noPartsFound | L1471
+   EN: No parts found
+   ar: لم يتم العثور على أجزاء
+   -> ratio 1.64 (23 vs 14 chars)
+[id] app_strings | noPartsFound | L1471
+   EN: No parts found
+   id: Tidak ada bagian yang ditemukan
+   -> ratio 2.21 (31 vs 14 chars)
+[sw] app_strings | noPartsFound | L1471
+   EN: No parts found
+   sw: Hakuna sehemu zilizopatikana
+   -> ratio 2.00 (28 vs 14 chars)
+[es] app_strings | noPartsFound | L1471
+   EN: No parts found
+   es: No se encontraron piezas
+   -> ratio 1.71 (24 vs 14 chars)
+[sw] app_strings | watchPartN | L1483
+   EN: Watch — Part {n}
+   sw: Tazama - Sehemu ya XPNX {n}
+   -> ratio 1.69 (27 vs 16 chars)
+[sw] app_strings | keyFactsPartN | L1493
+   EN: Key Facts — Part {n}
+   sw: Mambo Muhimu - Sehemu ya XPNX {n}
+   -> ratio 1.65 (33 vs 20 chars)
+[sw] app_strings | readPartN | L1498
+   EN: Read — Part {n}
+   sw: Soma - Sehemu ya XPNX {n}
+   -> ratio 1.67 (25 vs 15 chars)
+[sw] app_strings | quizPartN | L1508
+   EN: Quiz — Part {n}
+   sw: Maswali - Sehemu ya XPNX {n}
+   -> ratio 1.87 (28 vs 15 chars)
+[sw] app_strings | audioPartN | L1523
+   EN: Audio — Part {n}
+   sw: Sauti - Sehemu ya XPNX {n}
+   -> ratio 1.62 (26 vs 16 chars)
+[sw] app_strings | listenPartN | L1528
+   EN: Listen — Part {n}
+   sw: Sikiliza - Sehemu ya XPNX {n}
+   -> ratio 1.71 (29 vs 17 chars)
+[sw] app_strings | mindmapPartN | L1533
+   EN: Mindmap — Part {n}
+   sw: Ramani ya mawazo - Sehemu ya XPNX {n}
+   -> ratio 2.06 (37 vs 18 chars)
+[id] app_strings | listen | L1567
+   EN: Listen
+   id: Mendengarkan
+   -> ratio 2.00 (12 vs 6 chars)
+[ru] app_strings | studyNotes | L1570
+   EN: Study notes
+   ru: Заметки об исследовании
+   -> ratio 2.09 (23 vs 11 chars)
+[sw] app_strings | studyNotes | L1570
+   EN: Study notes
+   sw: Vidokezo vya kusoma
+   -> ratio 1.73 (19 vs 11 chars)
+[fa] app_strings | studyNotes | L1570
+   EN: Study notes
+   fa: یادداشت های مطالعه
+   -> ratio 1.64 (18 vs 11 chars)
+[fr] app_strings | slides | L1575
+   EN: Slides
+   fr: Diapositives
+   -> ratio 2.00 (12 vs 6 chars)
+[es] app_strings | slides | L1575
+   EN: Slides
+   es: Diapositivas
+   -> ratio 2.00 (12 vs 6 chars)
+[de] app_strings | visualSummary | L1603
+   EN: Visual summary
+   de: Visuelle Zusammenfassung
+   -> ratio 1.71 (24 vs 14 chars)
+[ar] app_strings | mindmap | L1608
+   EN: Mind Map
+   ar: الخريطة الذهنية
+   -> ratio 1.88 (15 vs 8 chars)
+[sw] app_strings | mindmap | L1608
+   EN: Mind Map
+   sw: Ramani ya Mawazo
+   -> ratio 2.00 (16 vs 8 chars)
+[tr] app_strings | mindmap | L1608
+   EN: Mind Map
+   tr: Zihin Haritası
+   -> ratio 1.75 (14 vs 8 chars)
+[ar] app_strings | flashcards | L1635
+   EN: Flashcards
+   ar: البطاقات التعليمية
+   -> ratio 1.80 (18 vs 10 chars)
+[es] app_strings | flashcards | L1635
+   EN: Flashcards
+   es: Tarjetas didácticas
+   -> ratio 1.90 (19 vs 10 chars)
+[ru] app_strings | spacedRepetitionCards | L1640
+   EN: Spaced-repetition cards
+   ru: Карточки с интервальными повторениями
+   -> ratio 1.61 (37 vs 23 chars)
+[fr] app_strings | quiz | L1650
+   EN: Quiz
+   fr: Questionnaire
+   -> ratio 3.25 (13 vs 4 chars)
+[ru] app_strings | quiz | L1650
+   EN: Quiz
+   ru: Контрольный опрос
+   -> ratio 4.25 (17 vs 4 chars)
+[hi] app_strings | quiz | L1650
+   EN: Quiz
+   hi: प्रश्नोत्तरी
+   -> ratio 3.00 (12 vs 4 chars)
+[de] app_strings | unlockFullAccess | L1682
+   EN: Unlock full access
+   de: Vollständigen Zugriff freischalten
+   -> ratio 1.89 (34 vs 18 chars)
+[sw] app_strings | studyGuide | L1794
+   EN: Study Guide
+   sw: Mwongozo wa Kusoma
+   -> ratio 1.64 (18 vs 11 chars)
+[de] app_strings | keyFacts | L1799
+   EN: Key Facts
+   de: Wichtige Fakten
+   -> ratio 1.67 (15 vs 9 chars)
+[hi] app_strings | keyFacts | L1799
+   EN: Key Facts
+   hi: महत्वपूर्ण तथ्यों
+   -> ratio 1.89 (17 vs 9 chars)
+[de] app_strings | failedToLoadContent | L1800
+   EN: Failed to load content
+   de: Der Inhalt konnte nicht geladen werden
+   -> ratio 1.73 (38 vs 22 chars)
+[hi] app_strings | countCards | L1826
+   EN: {n} cards
+   hi: एक्सपीएचएनएक्स कार्ड {n}
+   -> ratio 2.67 (24 vs 9 chars)
+[ms] app_strings | restart | L1827
+   EN: Restart
+   ms: Mulakan semula
+   -> ratio 2.00 (14 vs 7 chars)
+[tr] app_strings | restart | L1827
+   EN: Restart
+   tr: Tekrar başlat
+   -> ratio 1.86 (13 vs 7 chars)
+[hi] app_strings | restart | L1827
+   EN: Restart
+   hi: पुनः आरंभ करें
+   -> ratio 2.00 (14 vs 7 chars)
+[ur] app_strings | restart | L1827
+   EN: Restart
+   ur: دوبارہ شروع کریں۔
+   -> ratio 2.43 (17 vs 7 chars)
+[bn] app_strings | restart | L1827
+   EN: Restart
+   bn: রিস্টার্ট করুন
+   -> ratio 2.00 (14 vs 7 chars)
+[fa] app_strings | restart | L1827
+   EN: Restart
+   fa: راه اندازی مجدد
+   -> ratio 2.14 (15 vs 7 chars)
+[id] app_strings | tapToRevealAnswer | L1830
+   EN: Tap to reveal answer
+   id: Ketuk untuk mengungkapkan jawaban
+   -> ratio 1.65 (33 vs 20 chars)
+[de] app_strings | tapToRevealAnswer | L1830
+   EN: Tap to reveal answer
+   de: Tippen Sie, um die Antwort anzuzeigen
+   -> ratio 1.85 (37 vs 20 chars)
+[tr] app_strings | tapToRevealAnswer | L1830
+   EN: Tap to reveal answer
+   tr: Cevabı ortaya çıkarmak için dokunun
+   -> ratio 1.75 (35 vs 20 chars)
+[ur] app_strings | tapToRevealAnswer | L1830
+   EN: Tap to reveal answer
+   ur: جواب ظاہر کرنے کے لیے تھپتھپائیں۔
+   -> ratio 1.65 (33 vs 20 chars)
+[fr] app_strings | flipCard | L1835
+   EN: Flip card
+   fr: Carte à retourner
+   -> ratio 1.89 (17 vs 9 chars)
+[ru] app_strings | flipCard | L1835
+   EN: Flip card
+   ru: Перевернутая карта
+   -> ratio 2.00 (18 vs 9 chars)
+[sw] app_strings | flipCard | L1835
+   EN: Flip card
+   sw: Kadi ya kugeuza
+   -> ratio 1.67 (15 vs 9 chars)
+[es] app_strings | flipCard | L1835
+   EN: Flip card
+   es: tarjeta invertida
+   -> ratio 1.89 (17 vs 9 chars)
+[fa] app_strings | flipCard | L1835
+   EN: Flip card
+   fa: کارت را برگردانید
+   -> ratio 1.89 (17 vs 9 chars)
+[fr] app_strings | flashcardAnswer | L1841
+   EN: Flashcard answer
+   fr: Réponse de la carte mémoire
+   -> ratio 1.69 (27 vs 16 chars)
+[es] app_strings | flashcardAnswer | L1841
+   EN: Flashcard answer
+   es: Respuesta de tarjeta didáctica
+   -> ratio 1.88 (30 vs 16 chars)
+[es] app_strings | flashcardQuestion | L1846
+   EN: Flashcard question
+   es: Pregunta de tarjeta didáctica
+   -> ratio 1.61 (29 vs 18 chars)
+[hi] app_strings | scoreLabel | L1878
+   EN: Score: {n}
+   hi: स्कोर: एक्सपीएचएनएक्स {n}
+   -> ratio 2.50 (25 vs 10 chars)
+[id] app_strings | nextQuestion | L1879
+   EN: Next Question
+   id: Pertanyaan Berikutnya
+   -> ratio 1.62 (21 vs 13 chars)
+[fr] app_strings | seeResults | L1884
+   EN: See Results
+   fr: Voir les résultats
+   -> ratio 1.64 (18 vs 11 chars)
+[ru] app_strings | seeResults | L1884
+   EN: See Results
+   ru: Посмотреть результаты
+   -> ratio 1.91 (21 vs 11 chars)
+[fr] app_strings | slideN | L1921
+   EN: Slide {n}
+   fr: Diapositive {n}
+   -> ratio 1.67 (15 vs 9 chars)
+[sw] app_strings | slideN | L1921
+   EN: Slide {n}
+   sw: Telezesha XPNX {n}
+   -> ratio 2.00 (18 vs 9 chars)
+[es] app_strings | slideN | L1921
+   EN: Slide {n}
+   es: Diapositiva {n}
+   -> ratio 1.67 (15 vs 9 chars)
+[ur] app_strings | slideN | L1921
+   EN: Slide {n}
+   ur: سلائیڈ ایکس پی ایچ این ایکس {n}
+   -> ratio 3.44 (31 vs 9 chars)
+[ru] app_strings | swipeToNavigate | L1922
+   EN: Swipe to navigate
+   ru: Проведите пальцем для навигации
+   -> ratio 1.82 (31 vs 17 chars)
+[sw] app_strings | swipeToNavigate | L1922
+   EN: Swipe to navigate
+   sw: Telezesha kidole ili kusogeza
+   -> ratio 1.71 (29 vs 17 chars)
+[hi] app_strings | swipeToNavigate | L1922
+   EN: Swipe to navigate
+   hi: नेविगेट करने के लिए स्वाइप करें
+   -> ratio 1.82 (31 vs 17 chars)
+[ur] app_strings | swipeToNavigate | L1922
+   EN: Swipe to navigate
+   ur: نیویگیٹ کرنے کے لیے سوائپ کریں۔
+   -> ratio 1.82 (31 vs 17 chars)
+[fa] app_strings | swipeToNavigate | L1922
+   EN: Swipe to navigate
+   fa: برای پیمایش انگشت خود را بکشید
+   -> ratio 1.76 (30 vs 17 chars)
+[ru] app_strings | rewind15 | L1954
+   EN: Rewind 15 seconds
+   ru: Перемотка назад на 15 секунд
+   -> ratio 1.65 (28 vs 17 chars)
+[sw] app_strings | rewind15 | L1954
+   EN: Rewind 15 seconds
+   sw: Rudisha nyuma kwa sekunde 15
+   -> ratio 1.65 (28 vs 17 chars)
+[id] app_strings | pause | L1960
+   EN: Pause
+   id: Berhenti sebentar
+   -> ratio 3.40 (17 vs 5 chars)
+[de] app_strings | couldNotLoadAudio | L1966
+   EN: Could not load audio.
+   de: Audio konnte nicht geladen werden.
+   -> ratio 1.62 (34 vs 21 chars)
+[id] app_strings | pinchToZoom | L1973
+   EN: Pinch to zoom
+   id: Cubit untuk memperbesar
+   -> ratio 1.77 (23 vs 13 chars)
+[ru] app_strings | pinchToZoom | L1973
+   EN: Pinch to zoom
+   ru: Сведите пальцы, чтобы увеличить
+   -> ratio 2.38 (31 vs 13 chars)
+[es] app_strings | pinchToZoom | L1973
+   EN: Pinch to zoom
+   es: Pellizcar para hacer zoom
+   -> ratio 1.92 (25 vs 13 chars)
+[tr] app_strings | pinchToZoom | L1973
+   EN: Pinch to zoom
+   tr: Yakınlaştırmak için sıkıştırın
+   -> ratio 2.31 (30 vs 13 chars)
+[hi] app_strings | pinchToZoom | L1973
+   EN: Pinch to zoom
+   hi: ज़ूम करने के लिए पिंच करें
+   -> ratio 2.00 (26 vs 13 chars)
+[ur] app_strings | pinchToZoom | L1973
+   EN: Pinch to zoom
+   ur: زوم کرنے کے لیے چوٹکی لگائیں۔
+   -> ratio 2.23 (29 vs 13 chars)
+[fa] app_strings | pinchToZoom | L1973
+   EN: Pinch to zoom
+   fa: برای بزرگنمایی، خرج کردن
+   -> ratio 1.85 (24 vs 13 chars)
+[es] app_strings | briefings | L2017
+   EN: Briefings
+   es: Sesiones informativas
+   -> ratio 2.33 (21 vs 9 chars)
+[ar] app_strings | mindmaps | L2038
+   EN: Mindmaps
+   ar: الخرائط الذهنية
+   -> ratio 1.88 (15 vs 8 chars)
+[fr] app_strings | mindmaps | L2038
+   EN: Mindmaps
+   fr: Cartes mentales
+   -> ratio 1.88 (15 vs 8 chars)
+[ru] app_strings | mindmaps | L2038
+   EN: Mindmaps
+   ru: Ментальные карты
+   -> ratio 2.00 (16 vs 8 chars)
+[es] app_strings | mindmaps | L2038
+   EN: Mindmaps
+   es: Mapas mentales
+   -> ratio 1.75 (14 vs 8 chars)
+[tr] app_strings | mindmaps | L2038
+   EN: Mindmaps
+   tr: Zihin haritaları
+   -> ratio 2.00 (16 vs 8 chars)
+[es] app_strings | quizzes | L2049
+   EN: Quizzes
+   es: cuestionarios
+   -> ratio 1.86 (13 vs 7 chars)
+[hi] app_strings | nPassed | L2055
+   EN: {n} passed
+   hi: एक्सपीएचएनएक्स उत्तीर्ण हुआ {n}
+   -> ratio 3.10 (31 vs 10 chars)
+[hi] app_strings | nViewedStudied | L2056
+   EN: {n} studied
+   hi: {n} ने अध्ययन किया
+   -> ratio 1.64 (18 vs 11 chars)
+[fa] app_strings | nViewedStudied | L2056
+   EN: {n} studied
+   fa: {n} مورد مطالعه قرار گرفت
+   -> ratio 2.27 (25 vs 11 chars)
+[id] app_strings | notFound | L2103
+   EN: Not Found
+   id: Tidak Ditemukan
+   -> ratio 1.67 (15 vs 9 chars)
+[id] app_strings | keyPeople | L2137
+   EN: Key People
+   id: Orang-Orang Penting
+   -> ratio 1.90 (19 vs 10 chars)
+[de] app_strings | keyPeople | L2137
+   EN: Key People
+   de: Schlüsselpersonen
+   -> ratio 1.70 (17 vs 10 chars)
+[fr] app_strings | searchPeopleEllipsis | L2138
+   EN: Search people…
+   fr: Rechercher des personnes…
+   -> ratio 1.79 (25 vs 14 chars)
+[fr] app_strings | clearSearch | L2143
+   EN: Clear search
+   fr: Effacer la recherche
+   -> ratio 1.67 (20 vs 12 chars)
+[id] app_strings | noResultsFound | L2149
+   EN: No results found
+   id: Tidak ada hasil yang ditemukan
+   -> ratio 1.88 (30 vs 16 chars)
+[sw] app_strings | noResultsFound | L2149
+   EN: No results found
+   sw: Hakuna matokeo yaliyopatikana
+   -> ratio 1.81 (29 vs 16 chars)
+[es] app_strings | noResultsFound | L2149
+   EN: No results found
+   es: No se encontraron resultados
+   -> ratio 1.75 (28 vs 16 chars)
+[de] app_strings | terms | L2185
+   EN: Terms
+   de: Bedingungen
+   -> ratio 2.20 (11 vs 5 chars)
+[es] app_strings | searchTermsEllipsis | L2186
+   EN: Search terms…
+   es: Términos de búsqueda…
+   -> ratio 1.62 (21 vs 13 chars)
+[hi] app_strings | courseMap | L2232
+   EN: Course Map
+   hi: पाठ्यक्रम मानचित्र
+   -> ratio 1.80 (18 vs 10 chars)
+[fr] app_strings | learningTips | L2234
+   EN: Learning Tips
+   fr: Conseils d'apprentissage
+   -> ratio 1.85 (24 vs 13 chars)
+[sw] app_strings | learningTips | L2234
+   EN: Learning Tips
+   sw: Vidokezo vya Kujifunza
+   -> ratio 1.69 (22 vs 13 chars)
+[es] app_strings | learningTips | L2234
+   EN: Learning Tips
+   es: Consejos de aprendizaje
+   -> ratio 1.77 (23 vs 13 chars)
+[id] app_strings | partsStudied | L2239
+   EN: Parts Studied
+   id: Bagian yang Dipelajari
+   -> ratio 1.69 (22 vs 13 chars)
+[hi] app_strings | partsStudied | L2239
+   EN: Parts Studied
+   hi: भागों का अध्ययन किया गया
+   -> ratio 1.85 (24 vs 13 chars)
+[ur] app_strings | partsStudied | L2239
+   EN: Parts Studied
+   ur: حصوں کا مطالعہ کیا گیا۔
+   -> ratio 1.77 (23 vs 13 chars)
+[es] app_strings | quizzesLabel | L2249
+   EN: Quizzes
+   es: cuestionarios
+   -> ratio 1.86 (13 vs 7 chars)
+[sw] app_strings | percentComplete | L2250
+   EN: {n}% complete
+   sw: XPNX% imekamilika {n}
+   -> ratio 1.62 (21 vs 13 chars)
+[fr] app_strings | unlockFullProgress | L2260
+   EN: Unlock Full Progress
+   fr: Débloquez la progression complète
+   -> ratio 1.65 (33 vs 20 chars)
+[de] app_strings | unlockFullProgress | L2260
+   EN: Unlock Full Progress
+   de: Schalte den vollen Fortschritt frei
+   -> ratio 1.75 (35 vs 20 chars)
+[es] app_strings | quizHistory | L2273
+   EN: Quiz History
+   es: Historial de pruebas
+   -> ratio 1.67 (20 vs 12 chars)
+[fr] app_strings | seeAllScores | L2278
+   EN: See all scores
+   fr: Voir toutes les partitions
+   -> ratio 1.86 (26 vs 14 chars)
+[ru] app_strings | seeAllScores | L2278
+   EN: See all scores
+   ru: Посмотреть все результаты
+   -> ratio 1.79 (25 vs 14 chars)
+[es] app_strings | seeAllScores | L2278
+   EN: See all scores
+   es: Ver todas las puntuaciones
+   -> ratio 1.86 (26 vs 14 chars)
+[de] app_strings | seeAllScores | L2278
+   EN: See all scores
+   de: Alle Partituren ansehen
+   -> ratio 1.64 (23 vs 14 chars)
+[ru] app_strings | tipWatchFirstTitle | L2289
+   EN: Watch first
+   ru: Сначала посмотрите
+   -> ratio 1.64 (18 vs 11 chars)
+[ms] app_strings | tipListenGoTitle | L2301
+   EN: Listen on the go
+   ms: Dengar semasa dalam perjalanan
+   -> ratio 1.88 (30 vs 16 chars)
+[tr] app_strings | tipCheckMindmapTitle | L2338
+   EN: Check the mindmap
+   tr: Zihin haritasını kontrol edin
+   -> ratio 1.71 (29 vs 17 chars)
+[id] app_strings | tipTestYourselfTitle | L2361
+   EN: Test yourself
+   id: Uji diri Anda sendiri
+   -> ratio 1.62 (21 vs 13 chars)
+[de] app_strings | tipTestYourselfTitle | L2361
+   EN: Test yourself
+   de: Testen Sie sich selbst
+   -> ratio 1.69 (22 vs 13 chars)
+[fr] app_strings | tipGoInOrderTitle | L2370
+   EN: Go in order
+   fr: Allez dans l'ordre
+   -> ratio 1.64 (18 vs 11 chars)
+[id] app_strings | tipGoInOrderTitle | L2370
+   EN: Go in order
+   id: Lakukan secara berurutan
+   -> ratio 2.18 (24 vs 11 chars)
+[ms] app_strings | tipGoInOrderTitle | L2370
+   EN: Go in order
+   ms: Pergi mengikut urutan
+   -> ratio 1.91 (21 vs 11 chars)
+[sw] app_strings | tipGoInOrderTitle | L2370
+   EN: Go in order
+   sw: Nenda kwa utaratibu
+   -> ratio 1.73 (19 vs 11 chars)
+[de] app_strings | tipGoInOrderTitle | L2370
+   EN: Go in order
+   de: Gehen Sie der Reihe nach vor
+   -> ratio 2.55 (28 vs 11 chars)
+[es] app_strings | quizHistoryTitle | L2382
+   EN: Quiz History
+   es: Historial de pruebas
+   -> ratio 1.67 (20 vs 12 chars)
+[fr] app_strings | failedToLoadProgress | L2387
+   EN: Failed to load progress
+   fr: Échec du chargement de la progression
+   -> ratio 1.61 (37 vs 23 chars)
+[de] app_strings | failedToLoadProgress | L2387
+   EN: Failed to load progress
+   de: Der Fortschritt konnte nicht geladen werden
+   -> ratio 1.87 (43 vs 23 chars)
+[fr] app_strings | noQuizzesTakenYet | L2392
+   EN: No quizzes taken yet
+   fr: Aucun quiz n'a encore été répondu
+   -> ratio 1.65 (33 vs 20 chars)
+[sw] app_strings | noQuizzesTakenYet | L2392
+   EN: No quizzes taken yet
+   sw: Bado hakuna maswali yaliyochukuliwa
+   -> ratio 1.75 (35 vs 20 chars)
+[es] app_strings | noQuizzesTakenYet | L2392
+   EN: No quizzes taken yet
+   es: Aún no se han realizado cuestionarios
+   -> ratio 1.85 (37 vs 20 chars)
+[de] app_strings | noQuizzesTakenYet | L2392
+   EN: No quizzes taken yet
+   de: Es wurden noch keine Tests durchgeführt
+   -> ratio 1.95 (39 vs 20 chars)
+[hi] app_strings | noQuizzesTakenYet | L2392
+   EN: No quizzes taken yet
+   hi: अभी तक कोई प्रश्नोत्तरी नहीं ली गई
+   -> ratio 1.70 (34 vs 20 chars)
+[hi] app_strings | attempted | L2402
+   EN: Attempted
+   hi: का प्रयास किया गया
+   -> ratio 2.00 (18 vs 9 chars)
+[sw] app_strings | avgScore | L2404
+   EN: Avg Score
+   sw: Alama ya Wastani
+   -> ratio 1.78 (16 vs 9 chars)
+[es] app_strings | avgScore | L2404
+   EN: Avg Score
+   es: Puntuación promedio
+   -> ratio 2.11 (19 vs 9 chars)
+[de] app_strings | avgScore | L2404
+   EN: Avg Score
+   de: Durchschnittlicher Wert
+   -> ratio 2.56 (23 vs 9 chars)
+[hi] app_strings | preparingEllipsis | L2437
+   EN: Preparing…
+   hi: तैयारी हो रही है...
+   -> ratio 1.90 (19 vs 10 chars)
+[bn] app_strings | preparingEllipsis | L2437
+   EN: Preparing…
+   bn: প্রস্তুত হচ্ছে...
+   -> ratio 1.70 (17 vs 10 chars)
+[fa] app_strings | preparingEllipsis | L2437
+   EN: Preparing…
+   fa: در حال آماده سازی…
+   -> ratio 1.80 (18 vs 10 chars)
+[es] app_strings | studyAllParts | L2447
+   EN: Study all {n} parts
+   es: Estudie todas las partes de {n}
+   -> ratio 1.63 (31 vs 19 chars)
+[ur] app_strings | noAccountYet | L2483
+   EN: No account yet
+   ur: ابھی تک کوئی اکاؤنٹ نہیں ہے۔
+   -> ratio 2.00 (28 vs 14 chars)
+[fr] app_strings | freePlan | L2488
+   EN: Free Plan
+   fr: Forfait gratuit
+   -> ratio 1.67 (15 vs 9 chars)
+[ru] app_strings | freePlan | L2488
+   EN: Free Plan
+   ru: Бесплатный план
+   -> ratio 1.67 (15 vs 9 chars)
+[de] app_strings | freePlan | L2488
+   EN: Free Plan
+   de: Kostenloser Plan
+   -> ratio 1.78 (16 vs 9 chars)
+[bn] app_strings | freePlan | L2488
+   EN: Free Plan
+   bn: বিনামূল্যে পরিকল্পনা
+   -> ratio 2.22 (20 vs 9 chars)
+[ru] app_strings | tapToSwitchLearner | L2495
+   EN: Tap to switch learner
+   ru: Нажмите, чтобы переключить учащегося
+   -> ratio 1.71 (36 vs 21 chars)
+[de] app_strings | tapToSwitchLearner | L2495
+   EN: Tap to switch learner
+   de: Tippen Sie, um den Lernenden zu wechseln
+   -> ratio 1.90 (40 vs 21 chars)
+[tr] app_strings | tapToSwitchLearner | L2495
+   EN: Tap to switch learner
+   tr: Öğrenciyi değiştirmek için dokunun
+   -> ratio 1.62 (34 vs 21 chars)
+[hi] app_strings | tapToSwitchLearner | L2495
+   EN: Tap to switch learner
+   hi: शिक्षार्थी स्विच करने के लिए टैप करें
+   -> ratio 1.76 (37 vs 21 chars)
+[ur] app_strings | tapToSwitchLearner | L2495
+   EN: Tap to switch learner
+   ur: سیکھنے والے کو سوئچ کرنے کے لیے تھپتھپائیں۔
+   -> ratio 2.05 (43 vs 21 chars)
+[fr] app_strings | newPasswordField | L2521
+   EN: New password
+   fr: Nouveau mot de passe
+   -> ratio 1.67 (20 vs 12 chars)
+[fr] app_strings | confirmNewPassword | L2531
+   EN: Confirm new password
+   fr: Confirmer le nouveau mot de passe
+   -> ratio 1.65 (33 vs 20 chars)
+[fr] app_strings | passwordsMatch | L2541
+   EN: Passwords match
+   fr: Les mots de passe correspondent
+   -> ratio 2.07 (31 vs 15 chars)
+[fr] app_strings | passwordsDontMatch | L2546
+   EN: Passwords don't match
+   fr: Les mots de passe ne correspondent pas
+   -> ratio 1.81 (38 vs 21 chars)
+[fr] app_strings | updatePasswordButton | L2551
+   EN: Update Password
+   fr: Mettre à jour le mot de passe
+   -> ratio 1.93 (29 vs 15 chars)
+[fr] app_strings | saving | L2561
+   EN: Saving…
+   fr: Enregistrement…
+   -> ratio 2.14 (15 vs 7 chars)
+[fr] app_strings | renewsOn | L2592
+   EN: Renews {date}
+   fr: Se renouvelle le {date}
+   -> ratio 1.77 (23 vs 13 chars)
+[de] app_strings | support | L2634
+   EN: Support
+   de: Unterstützung
+   -> ratio 1.86 (13 vs 7 chars)
+[fa] app_strings | support | L2634
+   EN: Support
+   fa: پشتیبانی کنید
+   -> ratio 1.86 (13 vs 7 chars)
+[ar] app_strings | helpAndFaq | L2635
+   EN: Help & FAQ
+   ar: المساعدة والأسئلة الشائعة
+   -> ratio 2.50 (25 vs 10 chars)
+[ms] app_strings | helpAndFaq | L2635
+   EN: Help & FAQ
+   ms: Bantuan & Soalan Lazim
+   -> ratio 2.20 (22 vs 10 chars)
+[ru] app_strings | helpAndFaq | L2635
+   EN: Help & FAQ
+   ru: Помощь и часто задаваемые вопросы
+   -> ratio 3.30 (33 vs 10 chars)
+[sw] app_strings | helpAndFaq | L2635
+   EN: Help & FAQ
+   sw: Usaidizi na Maswali Yanayoulizwa Mara kwa Mara
+   -> ratio 4.60 (46 vs 10 chars)
+[es] app_strings | helpAndFaq | L2635
+   EN: Help & FAQ
+   es: Ayuda y preguntas frecuentes
+   -> ratio 2.80 (28 vs 10 chars)
+[hi] app_strings | helpAndFaq | L2635
+   EN: Help & FAQ
+   hi: सहायता एवं अक्सर पूछे जाने वाले प्रश्न
+   -> ratio 3.80 (38 vs 10 chars)
+[ur] app_strings | helpAndFaq | L2635
+   EN: Help & FAQ
+   ur: مدد اور اکثر پوچھے گئے سوالات
+   -> ratio 2.90 (29 vs 10 chars)
+[fa] app_strings | helpAndFaq | L2635
+   EN: Help & FAQ
+   fa: راهنما و سوالات متداول
+   -> ratio 2.20 (22 vs 10 chars)
+[de] app_strings | contactUs | L2640
+   EN: Contact Us
+   de: Kontaktieren Sie uns
+   -> ratio 2.00 (20 vs 10 chars)
+[ur] app_strings | contactUs | L2640
+   EN: Contact Us
+   ur: ہم سے رابطہ کریں۔
+   -> ratio 1.70 (17 vs 10 chars)
+[bn] app_strings | contactUs | L2640
+   EN: Contact Us
+   bn: আমাদের সাথে যোগাযোগ করুন
+   -> ratio 2.40 (24 vs 10 chars)
+[ru] app_strings | legal | L2641
+   EN: Legal
+   ru: Юридический
+   -> ratio 2.20 (11 vs 5 chars)
+[ar] app_strings | sendUsAnEmail | L3164
+   EN: Send us an email
+   ar: أرسل لنا بريدًا إلكترونيًا
+   -> ratio 1.62 (26 vs 16 chars)
+[de] app_strings | sendUsAnEmail | L3164
+   EN: Send us an email
+   de: Senden Sie uns eine E-Mail
+   -> ratio 1.62 (26 vs 16 chars)
+[fr] app_strings | signOut | L3191
+   EN: Sign Out
+   fr: Se déconnecter
+   -> ratio 1.75 (14 vs 8 chars)
+[ur] app_strings | signOut | L3191
+   EN: Sign Out
+   ur: سائن آؤٹ کریں۔
+   -> ratio 1.75 (14 vs 8 chars)
+[fa] app_strings | signOut | L3191
+   EN: Sign Out
+   fa: از سیستم خارج شوید
+   -> ratio 2.25 (18 vs 8 chars)
+[fr] app_strings | signOutQuestion | L3192
+   EN: Sign Out?
+   fr: Se déconnecter?
+   -> ratio 1.67 (15 vs 9 chars)
+[bn] app_strings | signOutQuestion | L3192
+   EN: Sign Out?
+   bn: সাইন আউট করবেন?
+   -> ratio 1.67 (15 vs 9 chars)
+[sw] app_strings | deleteAccountQuestion | L3213
+   EN: Delete Account?
+   sw: Ungependa kufuta Akaunti?
+   -> ratio 1.67 (25 vs 15 chars)
+[ru] app_strings | verifyYourEmail | L3284
+   EN: Verify your email
+   ru: Подтвердите свой адрес электронной почты
+   -> ratio 2.35 (40 vs 17 chars)
+[es] app_strings | verifyYourEmail | L3284
+   EN: Verify your email
+   es: Verifica tu correo electrónico
+   -> ratio 1.76 (30 vs 17 chars)
+[ru] app_strings | resendEmail | L3302
+   EN: Resend Email
+   ru: Отправить письмо повторно
+   -> ratio 2.08 (25 vs 12 chars)
+[sw] app_strings | resendEmail | L3302
+   EN: Resend Email
+   sw: Tuma barua pepe tena
+   -> ratio 1.67 (20 vs 12 chars)
+[es] app_strings | resendEmail | L3302
+   EN: Resend Email
+   es: Reenviar correo electrónico
+   -> ratio 2.25 (27 vs 12 chars)
+[de] app_strings | resendEmail | L3302
+   EN: Resend Email
+   de: E-Mail erneut senden
+   -> ratio 1.67 (20 vs 12 chars)
+[tr] app_strings | resendEmail | L3302
+   EN: Resend Email
+   tr: E-postayı yeniden gönder
+   -> ratio 2.00 (24 vs 12 chars)
+[ur] app_strings | resendEmail | L3302
+   EN: Resend Email
+   ur: ای میل دوبارہ بھیجیں۔
+   -> ratio 1.75 (21 vs 12 chars)
+[fa] app_strings | whosLearning | L3307
+   EN: Who's Learning?
+   fa: چه کسی در حال یادگیری است؟
+   -> ratio 1.73 (26 vs 15 chars)
+[ur] app_strings | addProfile | L3318
+   EN: Add Profile
+   ur: پروفائل شامل کریں۔
+   -> ratio 1.64 (18 vs 11 chars)
+[id] app_strings | add | L3329
+   EN: Add
+   id: Menambahkan
+   -> ratio 3.67 (11 vs 3 chars)
+[ru] app_strings | add | L3329
+   EN: Add
+   ru: Добавлять
+   -> ratio 3.00 (9 vs 3 chars)
+[de] app_strings | add | L3329
+   EN: Add
+   de: Hinzufügen
+   -> ratio 3.33 (10 vs 3 chars)
+[ur] app_strings | add | L3329
+   EN: Add
+   ur: شامل کریں۔
+   -> ratio 3.33 (10 vs 3 chars)
+[fa] app_strings | add | L3329
+   EN: Add
+   fa: اضافه کنید
+   -> ratio 3.33 (10 vs 3 chars)
+[ru] app_strings | editProfile | L3330
+   EN: Edit Profile
+   ru: Редактировать профиль
+   -> ratio 1.75 (21 vs 12 chars)
+[hi] app_strings | editProfile | L3330
+   EN: Edit Profile
+   hi: प्रोफ़ाइल संपादित करें
+   -> ratio 1.83 (22 vs 12 chars)
+[ur] app_strings | editProfile | L3330
+   EN: Edit Profile
+   ur: پروفائل میں ترمیم کریں۔
+   -> ratio 1.92 (23 vs 12 chars)
+[bn] app_strings | editProfile | L3330
+   EN: Edit Profile
+   bn: প্রোফাইল সম্পাদনা করুন
+   -> ratio 1.83 (22 vs 12 chars)
+[sw] app_strings | avatarLabelSuffix | L3351
+   EN: {label} avatar
+   sw: XPLABELX avatar {label}
+   -> ratio 1.64 (23 vs 14 chars)
+[fr] app_strings | privacyPolicyTitle | L3372
+   EN: Privacy Policy
+   fr: politique de confidentialité
+   -> ratio 2.00 (28 vs 14 chars)
+[ru] app_strings | privacyPolicyTitle | L3372
+   EN: Privacy Policy
+   ru: политика конфиденциальности
+   -> ratio 1.93 (27 vs 14 chars)
+[fr] app_strings | termsOfUseTitle | L3377
+   EN: Terms of Use (EULA)
+   fr: Conditions d'utilisation (CLUF)
+   -> ratio 1.63 (31 vs 19 chars)
+[id] app_strings | pageNotFound | L3398
+   EN: Page not found
+   id: Halaman tidak ditemukan
+   -> ratio 1.64 (23 vs 14 chars)
+[ar] app_strings | goHome | L3403
+   EN: Go Home
+   ar: الصفحة الرئيسية
+   -> ratio 2.14 (15 vs 7 chars)
+[sw] app_strings | goHome | L3403
+   EN: Go Home
+   sw: Nenda Nyumbani
+   -> ratio 2.00 (14 vs 7 chars)
+[de] app_strings | goHome | L3403
+   EN: Go Home
+   de: Nach Hause gehen
+   -> ratio 2.29 (16 vs 7 chars)
+[de] app_strings | iapVerificationFailedGeneric | L3588
+   EN: Verification failed
+   de: Die Überprüfung ist fehlgeschlagen
+   -> ratio 1.79 (34 vs 19 chars)
+[sw] app_strings | refundableAppStore | L3601
+   EN: Refundable via App Store
+   sw: Inaweza kurejeshwa kupitia Duka la Programu
+   -> ratio 1.79 (43 vs 24 chars)
+[fr] app_strings | refund7DayGuarantee | L3611
+   EN: 7-day refund guarantee
+   fr: Garantie de remboursement de 7 jours
+   -> ratio 1.64 (36 vs 22 chars)
+[fr] app_strings | duaTabTitle | L3700
+   EN: Dua
+   fr: Invocation
+   -> ratio 3.33 (10 vs 3 chars)
+[de] app_strings | duaTabTitle | L3700
+   EN: Dua
+   de: Bittgebet
+   -> ratio 3.00 (9 vs 3 chars)
+[fr] app_strings | searchDuas | L3717
+   EN: Search du’as
+   fr: Rechercher des invocations
+   -> ratio 2.17 (26 vs 12 chars)
+[es] app_strings | forLovedOnes | L3751
+   EN: For Loved Ones
+   es: Para los Seres Queridos
+   -> ratio 1.64 (23 vs 14 chars)
+[fr] app_strings | duasAndDhikr | L3785
+   EN: Duas & Dhikr
+   fr: Invocations et Dhikr
+   -> ratio 1.67 (20 vs 12 chars)
+[bn] app_strings | duaRepeatTimes | L3962
+   EN: Repeat {n}×
+   bn: {n} বার পুনরাবৃত্তি করুন
+   -> ratio 2.18 (24 vs 11 chars)
+[fa] app_strings | duaRepeatTimes | L3962
+   EN: Repeat {n}×
+   fa: {n} بار تکرار کنید
+   -> ratio 1.64 (18 vs 11 chars)
+[de] pack.phrases | A Price Paid for Faith | L0
+   EN: A Price Paid for Faith
+   de: Ein Preis, der für den Glauben gezahlt wird
+   -> ratio 1.95 (43 vs 22 chars)
+[de] pack.phrases | A New Social Order | L0
+   EN: A New Social Order
+   de: Eine neue Gesellschaftsordnung
+   -> ratio 1.67 (30 vs 18 chars)
+[fr] pack.phrases | Who Stood With Allah? | L0
+   EN: Who Stood With Allah?
+   fr: Qui s’est tenu aux côtés d’Allah ?
+   -> ratio 1.62 (34 vs 21 chars)
+[sw] pack.phrases | Who Stood With Allah? | L0
+   EN: Who Stood With Allah?
+   sw: Nani Aliyesimama Pamoja na Mwenyezi Mungu?
+   -> ratio 2.00 (42 vs 21 chars)
+[de] pack.phrases | A Legacy of Justice | L0
+   EN: A Legacy of Justice
+   de: Ein Vermächtnis der Gerechtigkeit
+   -> ratio 1.74 (33 vs 19 chars)
+[fr] pack.phrases | Those He Left Behind | L0
+   EN: Those He Left Behind
+   fr: Ceux qu'il a laissés derrière lui
+   -> ratio 1.65 (33 vs 20 chars)
+[fa] pack.phrases | Study | L0
+   EN: Study
+   fa: مطالعه کنید
+   -> ratio 2.20 (11 vs 5 chars)
+[id] pack.phrases | Lineage | L0
+   EN: Lineage
+   id: Garis keturunan
+   -> ratio 2.14 (15 vs 7 chars)
+[ru] pack.phrases | Noble Birth | L0
+   EN: Noble Birth
+   ru: Благородное происхождение
+   -> ratio 2.27 (25 vs 11 chars)
+[de] pack.phrases | Resilience | L0
+   EN: Resilience
+   de: Widerstandsfähigkeit
+   -> ratio 2.00 (20 vs 10 chars)
+[es] pack.phrases | Desert Path | L0
+   EN: Desert Path
+   es: Camino del desierto
+   -> ratio 1.73 (19 vs 11 chars)
+[de] pack.phrases | Governance | L0
+   EN: Governance
+   de: Regierungsführung
+   -> ratio 1.70 (17 vs 10 chars)
+[id] pack.phrases | Final Years | L0
+   EN: Final Years
+   id: Tahun-Tahun Terakhir
+   -> ratio 1.82 (20 vs 11 chars)
+[id] pack.phrases | Farewell | L0
+   EN: Farewell
+   id: Selamat tinggal
+   -> ratio 1.88 (15 vs 8 chars)
+[id] pack.phrases | Key People | L0
+   EN: Key People
+   id: Orang-Orang Penting
+   -> ratio 1.90 (19 vs 10 chars)
+[de] pack.phrases | Key People | L0
+   EN: Key People
+   de: Schlüsselpersonen
+   -> ratio 1.70 (17 vs 10 chars)
+[id] pack.phrases | Early Converts | L0
+   EN: Early Converts
+   id: Orang yang Bertobat Awal
+   -> ratio 1.71 (24 vs 14 chars)
+[id] pack.phrases | Not Found | L0
+   EN: Not Found
+   id: Tidak Ditemukan
+   -> ratio 1.67 (15 vs 9 chars)
+[tr] pack.phrases | hadChildrenWithProphet | L0
+   EN: hadChildrenWithProphet
+   tr: Peygamber'in Yanında Çocukları vardı
+   -> ratio 1.64 (36 vs 22 chars)
+[sw] pack.phrases | historicalNote | L0
+   EN: historicalNote
+   sw: Kidokezo cha kihistoria
+   -> ratio 1.64 (23 vs 14 chars)
+[id] pack.phrases | noResultsFound | L0
+   EN: noResultsFound
+   id: tidak ada Hasil yang Ditemukan
+   -> ratio 2.14 (30 vs 14 chars)
+[es] pack.phrases | noResultsFound | L0
+   EN: noResultsFound
+   es: noResultadosEncontrados
+   -> ratio 1.64 (23 vs 14 chars)
+[bn] pack.phrases | noResultsFound | L0
+   EN: noResultsFound
+   bn: কোন ফলাফল পাওয়া যায়নি
+   -> ratio 1.64 (23 vs 14 chars)
+[id] pack.phrases | Qur | L0
+   EN: Qur
+   id: Al-Qur'an
+   -> ratio 3.00 (9 vs 3 chars)
+[es] pack.phrases | searchTermsEllipsis | L0
+   EN: searchTermsEllipsis
+   es: términos de búsqueda puntos suspensivos
+   -> ratio 2.05 (39 vs 19 chars)
+[sw] pack.phrases | Died young. | L0
+   EN: Died young.
+   sw: Alikufa akiwa mchanga.
+   -> ratio 2.00 (22 vs 11 chars)
+[id] pack.phrases | Daughter. | L0
+   EN: Daughter.
+   id: Anak perempuan.
+   -> ratio 1.67 (15 vs 9 chars)
+[ms] pack.phrases | Daughter. | L0
+   EN: Daughter.
+   ms: anak perempuan.
+   -> ratio 1.67 (15 vs 9 chars)
+[ms] pack.phrases | Died in childhood. | L0
+   EN: Died in childhood.
+   ms: Meninggal dunia pada zaman kanak-kanak.
+   -> ratio 2.17 (39 vs 18 chars)
+[ru] pack.phrases | 595 CE | L0
+   EN: 595 CE
+   ru: 595 г. н. э.
+   -> ratio 2.00 (12 vs 6 chars)
+[fa] pack.phrases | 610 CE | L0
+   EN: 610 CE
+   fa: سال 610 میلادی
+   -> ratio 2.33 (14 vs 6 chars)
+[es] pack.phrases | Public Call Begins | L0
+   EN: Public Call Begins
+   es: Comienza convocatoria pública
+   -> ratio 1.61 (29 vs 18 chars)
+[de] pack.phrases | Public Call Begins | L0
+   EN: Public Call Begins
+   de: Der öffentliche Aufruf beginnt
+   -> ratio 1.67 (30 vs 18 chars)
+[zh] pack.phrases | 622 CE / 1 AH | L0
+   EN: 622 CE / 1 AH
+   zh: 公元 622 年 / 伊斯兰历 1 年
+   -> ratio 1.46 (19 vs 13 chars)
+[ru] pack.phrases | 622 CE / 1 AH | L0
+   EN: 622 CE / 1 AH
+   ru: 622 г. н. э. / 1 ​​г. хиджры
+   -> ratio 2.15 (28 vs 13 chars)
+[de] pack.phrases | 622 CE / 1 AH | L0
+   EN: 622 CE / 1 AH
+   de: 622 n. Chr. / 1 ​​n. Chr
+   -> ratio 1.85 (24 vs 13 chars)
+[zh] pack.phrases | 624 CE / 2 AH | L0
+   EN: 624 CE / 2 AH
+   zh: 公元 624 年 / 伊斯兰历 2 年
+   -> ratio 1.46 (19 vs 13 chars)
+[ru] pack.phrases | 624 CE / 2 AH | L0
+   EN: 624 CE / 2 AH
+   ru: 624 г. н. э. / 2 г. хиджры
+   -> ratio 2.00 (26 vs 13 chars)
+[de] pack.phrases | 624 CE / 2 AH | L0
+   EN: 624 CE / 2 AH
+   de: 624 n. Chr. / 2 n. Chr
+   -> ratio 1.69 (22 vs 13 chars)
+[zh] pack.phrases | 625 CE / 3 AH | L0
+   EN: 625 CE / 3 AH
+   zh: 公元 625 年 / 伊斯兰历 3 年
+   -> ratio 1.46 (19 vs 13 chars)
+[ru] pack.phrases | 625 CE / 3 AH | L0
+   EN: 625 CE / 3 AH
+   ru: 625 г. н. э. / 3 г. хиджры
+   -> ratio 2.00 (26 vs 13 chars)
+[de] pack.phrases | 625 CE / 3 AH | L0
+   EN: 625 CE / 3 AH
+   de: 625 n. Chr. / 3 n. Chr
+   -> ratio 1.69 (22 vs 13 chars)
+[ru] pack.phrases | 627 CE / 5 AH | L0
+   EN: 627 CE / 5 AH
+   ru: 627 г. н. э. / 5 г. хиджры
+   -> ratio 2.00 (26 vs 13 chars)
+[de] pack.phrases | 627 CE / 5 AH | L0
+   EN: 627 CE / 5 AH
+   de: 627 n. Chr. / 5 n. Chr
+   -> ratio 1.69 (22 vs 13 chars)
+[ru] pack.phrases | 628 CE / 6 AH | L0
+   EN: 628 CE / 6 AH
+   ru: 628 г. н. э. / 6 г. хиджры
+   -> ratio 2.00 (26 vs 13 chars)
+[de] pack.phrases | 628 CE / 6 AH | L0
+   EN: 628 CE / 6 AH
+   de: 628 n. Chr. / 6 n. Chr
+   -> ratio 1.69 (22 vs 13 chars)
+[zh] pack.phrases | 630 CE / 8 AH | L0
+   EN: 630 CE / 8 AH
+   zh: 公元 630 年 / 伊斯兰历 8 年
+   -> ratio 1.46 (19 vs 13 chars)
+[ru] pack.phrases | 630 CE / 8 AH | L0
+   EN: 630 CE / 8 AH
+   ru: 630 г. н. э. / 8 г. хиджры
+   -> ratio 2.00 (26 vs 13 chars)
+[de] pack.phrases | 630 CE / 8 AH | L0
+   EN: 630 CE / 8 AH
+   de: 630 n. Chr. / 8 n. Chr
+   -> ratio 1.69 (22 vs 13 chars)
+[ru] pack.phrases | 631 CE / 9 AH | L0
+   EN: 631 CE / 9 AH
+   ru: 631 г. н. э. / 9 г. хиджры
+   -> ratio 2.00 (26 vs 13 chars)
+[de] pack.phrases | 631 CE / 9 AH | L0
+   EN: 631 CE / 9 AH
+   de: 631 n. Chr. / 9 n. Chr
+   -> ratio 1.69 (22 vs 13 chars)
+[zh] pack.phrases | 632 CE / 10 AH | L0
+   EN: 632 CE / 10 AH
+   zh: 公元 632 年 / 伊斯兰历 10 年
+   -> ratio 1.43 (20 vs 14 chars)
+[ru] pack.phrases | 632 CE / 10 AH | L0
+   EN: 632 CE / 10 AH
+   ru: 632 г. н. э. / 10 г. хиджры
+   -> ratio 1.93 (27 vs 14 chars)
+[de] pack.phrases | 632 CE / 10 AH | L0
+   EN: 632 CE / 10 AH
+   de: 632 n. Chr. / 10 n. Chr
+   -> ratio 1.64 (23 vs 14 chars)
+[ru] pack.phrases | 632 CE / 11 AH | L0
+   EN: 632 CE / 11 AH
+   ru: 632 г. н. э. / 11 г. хиджры
+   -> ratio 1.93 (27 vs 14 chars)
+[de] pack.phrases | 632 CE / 11 AH | L0
+   EN: 632 CE / 11 AH
+   de: 632 n. Chr. / 11 n. Chr
+   -> ratio 1.64 (23 vs 14 chars)
+[ru] pack.phrases | 2 AH / 624 CE | L0
+   EN: 2 AH / 624 CE
+   ru: 2 г. хиджры / 624 г. н.э.
+   -> ratio 1.92 (25 vs 13 chars)
+[de] pack.phrases | 2 AH / 624 CE | L0
+   EN: 2 AH / 624 CE
+   de: 2 n. Chr. / 624 n. Chr
+   -> ratio 1.69 (22 vs 13 chars)
+[ru] pack.phrases | 3 AH / 625 CE | L0
+   EN: 3 AH / 625 CE
+   ru: 3 г. хиджры / 625 г. н.э.
+   -> ratio 1.92 (25 vs 13 chars)
+[de] pack.phrases | 3 AH / 625 CE | L0
+   EN: 3 AH / 625 CE
+   de: 3 n. Chr. / 625 n. Chr
+   -> ratio 1.69 (22 vs 13 chars)
+[zh] pack.phrases | 5 AH / 627 CE | L0
+   EN: 5 AH / 627 CE
+   zh: 伊斯兰历 5 年 / 公元 627 年
+   -> ratio 1.46 (19 vs 13 chars)
+[ru] pack.phrases | 5 AH / 627 CE | L0
+   EN: 5 AH / 627 CE
+   ru: 5 г. хиджры / 627 г. н.э.
+   -> ratio 1.92 (25 vs 13 chars)
+[de] pack.phrases | 5 AH / 627 CE | L0
+   EN: 5 AH / 627 CE
+   de: 5 n. Chr. / 627 n. Chr
+   -> ratio 1.69 (22 vs 13 chars)
+[de] pack.phrases | Muslim Defence | L0
+   EN: Muslim Defence
+   de: Muslimische Verteidigung
+   -> ratio 1.71 (24 vs 14 chars)
+[ms] pack.phrases | 6 AH / 628 CE | L0
+   EN: 6 AH / 628 CE
+   ms: 6 Hijrah / 628 Masihi
+   -> ratio 1.62 (21 vs 13 chars)
+[zh] pack.phrases | 6 AH / 628 CE | L0
+   EN: 6 AH / 628 CE
+   zh: 伊斯兰历 6 年 / 公元 628 年
+   -> ratio 1.46 (19 vs 13 chars)
+[ru] pack.phrases | 6 AH / 628 CE | L0
+   EN: 6 AH / 628 CE
+   ru: 6 г. хиджры / 628 г. н.э.
+   -> ratio 1.92 (25 vs 13 chars)
+[de] pack.phrases | 6 AH / 628 CE | L0
+   EN: 6 AH / 628 CE
+   de: 6 n. Chr. / 628 n. Chr
+   -> ratio 1.69 (22 vs 13 chars)
+[ms] pack.phrases | 7 AH / 629 CE | L0
+   EN: 7 AH / 629 CE
+   ms: 7 Hijrah / 629 Masihi
+   -> ratio 1.62 (21 vs 13 chars)
+[zh] pack.phrases | 7 AH / 629 CE | L0
+   EN: 7 AH / 629 CE
+   zh: 伊斯兰历 7 年 / 公元 629 年
+   -> ratio 1.46 (19 vs 13 chars)
+[ru] pack.phrases | 7 AH / 629 CE | L0
+   EN: 7 AH / 629 CE
+   ru: 7 г. хиджры / 629 г. н.э.
+   -> ratio 1.92 (25 vs 13 chars)
+[de] pack.phrases | 7 AH / 629 CE | L0
+   EN: 7 AH / 629 CE
+   de: 7 n. Chr. / 629 n. Chr
+   -> ratio 1.69 (22 vs 13 chars)
+[ms] pack.phrases | 8 AH / 630 CE | L0
+   EN: 8 AH / 630 CE
+   ms: 8 Hijrah / 630 Masihi
+   -> ratio 1.62 (21 vs 13 chars)
+[ru] pack.phrases | 8 AH / 630 CE | L0
+   EN: 8 AH / 630 CE
+   ru: 8 г. хиджры / 630 г. н.э.
+   -> ratio 1.92 (25 vs 13 chars)
+[de] pack.phrases | 8 AH / 630 CE | L0
+   EN: 8 AH / 630 CE
+   de: 8 n. Chr. / 630 n. Chr
+   -> ratio 1.69 (22 vs 13 chars)
+[fr] pack.phrases | Bloodless Victory | L0
+   EN: Bloodless Victory
+   fr: Victoire sans effusion de sang
+   -> ratio 1.76 (30 vs 17 chars)
+[ms] pack.phrases | 9 AH / 631 CE | L0
+   EN: 9 AH / 631 CE
+   ms: 9 Hijrah / 631 Masihi
+   -> ratio 1.62 (21 vs 13 chars)
+[zh] pack.phrases | 9 AH / 631 CE | L0
+   EN: 9 AH / 631 CE
+   zh: 伊斯兰历 9 年 / 公元 631 年
+   -> ratio 1.46 (19 vs 13 chars)
+[ru] pack.phrases | 9 AH / 631 CE | L0
+   EN: 9 AH / 631 CE
+   ru: 9 г. хиджры / 631 г. н. э.
+   -> ratio 2.00 (26 vs 13 chars)
+[de] pack.phrases | 9 AH / 631 CE | L0
+   EN: 9 AH / 631 CE
+   de: 9 n. Chr. / 631 n. Chr
+   -> ratio 1.69 (22 vs 13 chars)
+[sw] pack.phrases | Expedition | L0
+   EN: Expedition
+   sw: Safari ya Kujifunza
+   -> ratio 1.90 (19 vs 10 chars)
+[de] pack.phrases | Events | L0
+   EN: Events
+   de: Veranstaltungen
+   -> ratio 2.50 (15 vs 6 chars)
+[fr] salah._p | Not now | L30
+   EN: Not now
+   fr: Pas maintenant
+   -> ratio 2.00 (14 vs 7 chars)
+[ms] salah._p | Not now | L30
+   EN: Not now
+   ms: Bukan sekarang
+   -> ratio 2.00 (14 vs 7 chars)
+[bn] salah._p | Enable | L126
+   EN: Enable
+   bn: সক্রিয় করুন
+   -> ratio 2.00 (12 vs 6 chars)
+[fr] salah._p | Today | L158
+   EN: Today
+   fr: Aujourd'hui
+   -> ratio 2.20 (11 vs 5 chars)
+[ru] salah._p | Mark as Prayed | L350
+   EN: Mark as Prayed
+   ru: Отметить как совершённую
+   -> ratio 1.71 (24 vs 14 chars)
+[tr] salah._p | Mark as Prayed | L350
+   EN: Mark as Prayed
+   tr: Kılındı olarak işaretle
+   -> ratio 1.64 (23 vs 14 chars)
+[hi] salah._p | Mark as Prayed | L350
+   EN: Mark as Prayed
+   hi: पढ़ ली के रूप में चिह्नित करें
+   -> ratio 2.14 (30 vs 14 chars)
+[bn] salah._p | Mark as Prayed | L350
+   EN: Mark as Prayed
+   bn: পড়া হয়েছে চিহ্নিত করুন
+   -> ratio 1.71 (24 vs 14 chars)
+[ru] salah._p | Use current location | L366
+   EN: Use current location
+   ru: Использовать текущее местоположение
+   -> ratio 1.75 (35 vs 20 chars)
+[ru] salah._p | Set Location | L574
+   EN: Set Location
+   ru: Указать местоположение
+   -> ratio 1.83 (22 vs 12 chars)
+[es] salah._p | Set Location | L574
+   EN: Set Location
+   es: Establecer ubicación
+   -> ratio 1.67 (20 vs 12 chars)
+[fr] salah._p | Search City | L590
+   EN: Search City
+   fr: Chercher une ville
+   -> ratio 1.64 (18 vs 11 chars)
+[fr] salah._p | Save location | L734
+   EN: Save location
+   fr: Enregistrer la position
+   -> ratio 1.77 (23 vs 13 chars)
+[ru] salah._p | Save location | L734
+   EN: Save location
+   ru: Сохранить местоположение
+   -> ratio 1.85 (24 vs 13 chars)
+[ru] salah._p | Qiyam reminder | L879
+   EN: Qiyam reminder
+   ru: Напоминание о Тахаджуде
+   -> ratio 1.64 (23 vs 14 chars)
+[sw] salah._p | Qiyam reminder | L879
+   EN: Qiyam reminder
+   sw: Kikumbusho cha Tahajjud
+   -> ratio 1.64 (23 vs 14 chars)
+[sw] salah._p | Qiyam time | L884
+   EN: Qiyam time
+   sw: Wakati wa Tahajjud
+   -> ratio 1.80 (18 vs 10 chars)
+[fr] salah._p | now | L1046
+   EN: now
+   fr: maintenant
+   -> ratio 3.33 (10 vs 3 chars)
+[fr] salah._p | Set manually | L1110
+   EN: Set manually
+   fr: Définir manuellement
+   -> ratio 1.67 (20 vs 12 chars)
+[es] salah._p | Set manually | L1110
+   EN: Set manually
+   es: Establecer manualmente
+   -> ratio 1.83 (22 vs 12 chars)
+[bn] salah._p | Set manually | L1110
+   EN: Set manually
+   bn: ম্যানুয়ালি সেট করুন
+   -> ratio 1.67 (20 vs 12 chars)
+[ru] salah._p | Location | L1126
+   EN: Location
+   ru: Местоположение
+   -> ratio 1.75 (14 vs 8 chars)
+[ru] salah._p | About | L1302
+   EN: About
+   ru: О приложении
+   -> ratio 2.40 (12 vs 5 chars)
+[hi] salah._p | About | L1302
+   EN: About
+   hi: के बारे में
+   -> ratio 2.20 (11 vs 5 chars)
+[ur] salah._p | About | L1302
+   EN: About
+   ur: کے بارے میں
+   -> ratio 2.20 (11 vs 5 chars)
+[fr] salah._p | Privacy Policy | L1318
+   EN: Privacy Policy
+   fr: Politique de confidentialité
+   -> ratio 2.00 (28 vs 14 chars)
+[ru] salah._p | Privacy Policy | L1318
+   EN: Privacy Policy
+   ru: Политика конфиденциальности
+   -> ratio 1.93 (27 vs 14 chars)
+[ms] salah._p | Not set | L1350
+   EN: Not set
+   ms: Belum ditetapkan
+   -> ratio 2.29 (16 vs 7 chars)
+[de] salah._p | Not set | L1350
+   EN: Not set
+   de: Nicht festgelegt
+   -> ratio 2.29 (16 vs 7 chars)
+[ar] salah._p | Timezone | L1382
+   EN: Timezone
+   ar: المنطقة الزمنية
+   -> ratio 1.88 (15 vs 8 chars)
+[fr] salah._p | Timezone | L1382
+   EN: Timezone
+   fr: Fuseau horaire
+   -> ratio 1.75 (14 vs 8 chars)
+[ms] salah.morePhrases | Next reminder | L297
+   EN: Next reminder
+   ms: Peringatan seterusnya
+   -> ratio 1.62 (21 vs 13 chars)
+[ru] salah.morePhrases | Next reminder | L297
+   EN: Next reminder
+   ru: Следующее напоминание
+   -> ratio 1.62 (21 vs 13 chars)
+[id] salah.morePhrases | None scheduled | L313
+   EN: None scheduled
+   id: Tidak ada yang dijadwalkan
+   -> ratio 1.86 (26 vs 14 chars)
+[es] salah.morePhrases | Preview reminder screen | L393
+   EN: Preview reminder screen
+   es: Vista previa de la pantalla de recordatorio
+   -> ratio 1.87 (43 vs 23 chars)
+[ru] salah.morePhrases | Try each alert | L425
+   EN: Try each alert
+   ru: Попробовать каждое оповещение
+   -> ratio 2.07 (29 vs 14 chars)
+[de] salah.morePhrases | Try each alert | L425
+   EN: Try each alert
+   de: Jeden Alarm ausprobieren
+   -> ratio 1.71 (24 vs 14 chars)
+[bn] salah.morePhrases | Try each alert | L425
+   EN: Try each alert
+   bn: প্রতিটি সতর্কতা চেষ্টা করুন
+   -> ratio 1.93 (27 vs 14 chars)
+[fa] salah.morePhrases | Try each alert | L425
+   EN: Try each alert
+   fa: هر هشدار را امتحان کنید
+   -> ratio 1.64 (23 vs 14 chars)
+[es] salah.morePhrases | Call Screen | L457
+   EN: Call Screen
+   es: Pantalla de llamada
+   -> ratio 1.73 (19 vs 11 chars)
+[ru] salah.morePhrases | Custom Sunni Angles | L731
+   EN: Custom Sunni Angles
+   ru: Пользовательские суннитские углы
+   -> ratio 1.68 (32 vs 19 chars)
+[de] salah.morePhrases | Custom Sunni Angles | L731
+   EN: Custom Sunni Angles
+   de: Benutzerdefinierte sunnitische Winkel
+   -> ratio 1.95 (37 vs 19 chars)
+[ru] salah.morePhrases | Device location | L827
+   EN: Device location
+   ru: Местоположение устройства
+   -> ratio 1.67 (25 vs 15 chars)
+[es] salah.morePhrases | Device location | L827
+   EN: Device location
+   es: Ubicación del dispositivo
+   -> ratio 1.67 (25 vs 15 chars)
+[tr] salah.morePhrases | Manual city | L843
+   EN: Manual city
+   tr: Elle girilen şehir
+   -> ratio 1.64 (18 vs 11 chars)
+[fr] salah.morePhrases | Guard apps | L909
+   EN: Guard apps
+   fr: Protéger les applis
+   -> ratio 1.90 (19 vs 10 chars)
+[ru] salah.morePhrases | Guard apps | L909
+   EN: Guard apps
+   ru: Защита приложений
+   -> ratio 1.70 (17 vs 10 chars)
+[tr] salah.morePhrases | Guard apps | L909
+   EN: Guard apps
+   tr: Uygulamaları koru
+   -> ratio 1.70 (17 vs 10 chars)
+[fa] salah.morePhrases | Guard apps | L909
+   EN: Guard apps
+   fa: محافظت از برنامه‌ها
+   -> ratio 1.90 (19 vs 10 chars)
+[sw] salah.morePhrases | No apps chosen yet | L925
+   EN: No apps chosen yet
+   sw: Hakuna programu zilizochaguliwa bado
+   -> ratio 2.00 (36 vs 18 chars)
+[bn] salah.morePhrases | No apps chosen yet | L925
+   EN: No apps chosen yet
+   bn: এখনও কোনো অ্যাপ বাছাই করা হয়নি
+   -> ratio 1.72 (31 vs 18 chars)
+[ar] salah.morePhrases | Usage access | L1005
+   EN: Usage access
+   ar: الوصول إلى الاستخدام
+   -> ratio 1.67 (20 vs 12 chars)
+[fr] salah.morePhrases | Usage access | L1005
+   EN: Usage access
+   fr: Accès à l'utilisation
+   -> ratio 1.75 (21 vs 12 chars)
+[ru] salah.morePhrases | Usage access | L1005
+   EN: Usage access
+   ru: Доступ к данным об использовании
+   -> ratio 2.67 (32 vs 12 chars)
+[sw] salah.morePhrases | Usage access | L1005
+   EN: Usage access
+   sw: Ufikiaji wa matumizi
+   -> ratio 1.67 (20 vs 12 chars)
+[fr] salah.morePhrases | Display over other apps | L1037
+   EN: Display over other apps
+   fr: Affichage par-dessus les autres applis
+   -> ratio 1.65 (38 vs 23 chars)
+[ru] salah.morePhrases | Granted | L1069
+   EN: Granted
+   ru: Предоставлено
+   -> ratio 1.86 (13 vs 7 chars)
+[bn] salah.morePhrases | Granted | L1069
+   EN: Granted
+   bn: অনুমতি দেওয়া হয়েছে
+   -> ratio 2.86 (20 vs 7 chars)
+[fr] salah.morePhrases | Test guard now | L1085
+   EN: Test guard now
+   fr: Tester la protection maintenant
+   -> ratio 2.21 (31 vs 14 chars)
+[ru] salah.morePhrases | Test guard now | L1085
+   EN: Test guard now
+   ru: Проверить защиту сейчас
+   -> ratio 1.64 (23 vs 14 chars)
+[es] salah.morePhrases | Test guard now | L1085
+   EN: Test guard now
+   es: Probar protección ahora
+   -> ratio 1.64 (23 vs 14 chars)
+[ur] salah.morePhrases | Test guard now | L1085
+   EN: Test guard now
+   ur: ابھی نگرانی کا ٹیسٹ کریں
+   -> ratio 1.71 (24 vs 14 chars)
+[bn] salah.morePhrases | Test guard now | L1085
+   EN: Test guard now
+   bn: এখনই গার্ড পরীক্ষা করুন
+   -> ratio 1.64 (23 vs 14 chars)
+[ar] salah.morePhrases | Apps to guard | L1133
+   EN: Apps to guard
+   ar: التطبيقات المراد حراستها
+   -> ratio 1.85 (24 vs 13 chars)
+[ms] salah.morePhrases | Apps to guard | L1133
+   EN: Apps to guard
+   ms: Aplikasi untuk dikawal
+   -> ratio 1.69 (22 vs 13 chars)
+[ru] salah.morePhrases | Apps to guard | L1133
+   EN: Apps to guard
+   ru: Приложения для защиты
+   -> ratio 1.62 (21 vs 13 chars)
+[tr] salah.morePhrases | Apps to guard | L1133
+   EN: Apps to guard
+   tr: Korunacak uygulamalar
+   -> ratio 1.62 (21 vs 13 chars)
+[hi] salah.morePhrases | Apps to guard | L1133
+   EN: Apps to guard
+   hi: सुरक्षित किए जाने वाले ऐप्स
+   -> ratio 2.08 (27 vs 13 chars)
+[fa] salah.morePhrases | Apps to guard | L1133
+   EN: Apps to guard
+   fa: برنامه‌های تحت محافظت
+   -> ratio 1.62 (21 vs 13 chars)
+[fr] salah.morePhrases | Search apps | L1149
+   EN: Search apps
+   fr: Rechercher des applis
+   -> ratio 1.91 (21 vs 11 chars)
+[ar] salah.morePhrases | No apps found. | L1165
+   EN: No apps found.
+   ar: لم يتم العثور على تطبيقات.
+   -> ratio 1.86 (26 vs 14 chars)
+[id] salah.morePhrases | No apps found. | L1165
+   EN: No apps found.
+   id: Aplikasi tidak ditemukan.
+   -> ratio 1.79 (25 vs 14 chars)
+[ms] salah.morePhrases | No apps found. | L1165
+   EN: No apps found.
+   ms: Tiada aplikasi ditemui.
+   -> ratio 1.64 (23 vs 14 chars)
+[sw] salah.morePhrases | No apps found. | L1165
+   EN: No apps found.
+   sw: Hakuna programu zilizopatikana.
+   -> ratio 2.21 (31 vs 14 chars)
+[es] salah.morePhrases | No apps found. | L1165
+   EN: No apps found.
+   es: No se encontraron apps.
+   -> ratio 1.64 (23 vs 14 chars)
+[bn] salah.morePhrases | No apps found. | L1165
+   EN: No apps found.
+   bn: কোনো অ্যাপ পাওয়া যায়নি।
+   -> ratio 1.79 (25 vs 14 chars)
+[ms] salah.morePhrases | Clear all | L1229
+   EN: Clear all
+   ms: Kosongkan semua
+   -> ratio 1.67 (15 vs 9 chars)
+[fr] salah.morePhrases | PRAYER TIME | L1359
+   EN: PRAYER TIME
+   fr: HEURE DE LA PRIÈRE
+   -> ratio 1.64 (18 vs 11 chars)
+[ms] salah.morePhrases | Keep reminders reliable | L1569
+   EN: Keep reminders reliable
+   ms: Pastikan peringatan sentiasa boleh dipercayai
+   -> ratio 1.96 (45 vs 23 chars)
+[fr] salah.morePhrases | Prayer Alarms are off | L1633
+   EN: Prayer Alarms are off
+   fr: Les alarmes de prière sont désactivées
+   -> ratio 1.81 (38 vs 21 chars)
+[es] salah.morePhrases | Prayer Alarms are off | L1633
+   EN: Prayer Alarms are off
+   es: Las alarmas de oración están desactivadas
+   -> ratio 1.95 (41 vs 21 chars)
+[fr] salah.morePhrases | City search | L1731
+   EN: City search
+   fr: Recherche de ville
+   -> ratio 1.64 (18 vs 11 chars)
+[es] salah.morePhrases | City search | L1731
+   EN: City search
+   es: Búsqueda de ciudad
+   -> ratio 1.64 (18 vs 11 chars)
+[fr] salah.morePhrases | Prayer completion | L1795
+   EN: Prayer completion
+   fr: Accomplissement de la prière
+   -> ratio 1.65 (28 vs 17 chars)
+[fr] salah.notifPhrases | Pray Now | L2146
+   EN: Pray Now
+   fr: Prier maintenant
+   -> ratio 2.00 (16 vs 8 chars)
+[id] salah.notifPhrases | Pray Now | L2146
+   EN: Pray Now
+   id: Salat sekarang
+   -> ratio 1.75 (14 vs 8 chars)
+[ms] salah.notifPhrases | Pray Now | L2146
+   EN: Pray Now
+   ms: Solat sekarang
+   -> ratio 1.75 (14 vs 8 chars)
+[ru] salah.notifPhrases | Pray Now | L2146
+   EN: Pray Now
+   ru: Молиться сейчас
+   -> ratio 1.88 (15 vs 8 chars)
+[hi] salah.notifPhrases | Pray Now | L2146
+   EN: Pray Now
+   hi: अभी नमाज़ पढ़ें
+   -> ratio 1.88 (15 vs 8 chars)
+[ur] salah.notifPhrases | Pray Now | L2146
+   EN: Pray Now
+   ur: ابھی نماز پڑھیں
+   -> ratio 1.88 (15 vs 8 chars)
+[bn] salah.notifPhrases | Pray Now | L2146
+   EN: Pray Now
+   bn: এখনই নামাজ পড়ুন
+   -> ratio 2.00 (16 vs 8 chars)
+[fa] salah.notifPhrases | Pray Now | L2146
+   EN: Pray Now
+   fa: اکنون نماز بخوان
+   -> ratio 2.00 (16 vs 8 chars)
+[es] salah.notifPhrases | Salah reminder | L2210
+   EN: Salah reminder
+   es: Recordatorio de oración
+   -> ratio 1.64 (23 vs 14 chars)
+[fr] salah.extraPhrases | Duas & Dhikr | L23
+   EN: Duas & Dhikr
+   fr: Invocations et Dhikr
+   -> ratio 1.67 (20 vs 12 chars)
+[ru] salah.extraPhrases | This app | L71
+   EN: This app
+   ru: Это приложение
+   -> ratio 1.75 (14 vs 8 chars)
+[es] salah.extraPhrases | Answer prayer reminder | L135
+   EN: Answer prayer reminder
+   es: Responder al recordatorio de oración
+   -> ratio 1.64 (36 vs 22 chars)
+[tr] salah.extraPhrases | The Full Quran | L586
+   EN: The Full Quran
+   tr: Kur'an-ı Kerim'in Tamamı
+   -> ratio 1.71 (24 vs 14 chars)
+[ms] salah.extraPhrases | Make It Yours | L698
+   EN: Make It Yours
+   ms: Jadikan Ia Milik Anda
+   -> ratio 1.62 (21 vs 13 chars)
+[tr] salah.extraPhrases | Make It Yours | L698
+   EN: Make It Yours
+   tr: Kendinize Özel Hale Getirin
+   -> ratio 2.08 (27 vs 13 chars)
+[fa] salah.extraPhrases | Make It Yours | L698
+   EN: Make It Yours
+   fa: آن را مطابق سلیقه‌تان کنید
+   -> ratio 2.00 (26 vs 13 chars)
+[ms] salah.extraPhrases | Sister | L991
+   EN: Sister
+   ms: Kakak/adik perempuan
+   -> ratio 3.33 (20 vs 6 chars)
+[ms] salah.extraPhrases | Brother | L1007
+   EN: Brother
+   ms: Abang/adik lelaki
+   -> ratio 2.43 (17 vs 7 chars)
+[tr] salah.extraPhrases | Wife | L1023
+   EN: Wife
+   tr: Eş (kadın)
+   -> ratio 2.50 (10 vs 4 chars)
+[ms] salah.extraPhrases | Daughter | L1055
+   EN: Daughter
+   ms: Anak perempuan
+   -> ratio 1.75 (14 vs 8 chars)
+[ms] salah.extraPhrases | Son | L1071
+   EN: Son
+   ms: Anak lelaki
+   -> ratio 3.67 (11 vs 3 chars)
+[ar] salah.extraPhrases | Aunt | L1087
+   EN: Aunt
+   ar: العمة/الخالة
+   -> ratio 3.00 (12 vs 4 chars)
+[ms] salah.extraPhrases | Aunt | L1087
+   EN: Aunt
+   ms: Ibu saudara
+   -> ratio 2.75 (11 vs 4 chars)
+[tr] salah.extraPhrases | Aunt | L1087
+   EN: Aunt
+   tr: Hala/Teyze
+   -> ratio 2.50 (10 vs 4 chars)
+[hi] salah.extraPhrases | Aunt | L1087
+   EN: Aunt
+   hi: फूफी/ख़ाला
+   -> ratio 2.50 (10 vs 4 chars)
+[ur] salah.extraPhrases | Aunt | L1087
+   EN: Aunt
+   ur: پھوپھی/خالہ
+   -> ratio 2.75 (11 vs 4 chars)
+[ms] salah.extraPhrases | Uncle | L1103
+   EN: Uncle
+   ms: Bapa saudara
+   -> ratio 2.40 (12 vs 5 chars)
+[ar] salah.extraPhrases | Niece | L1119
+   EN: Niece
+   ar: ابنة الأخ/الأخت
+   -> ratio 3.00 (15 vs 5 chars)
+[id] salah.extraPhrases | Niece | L1119
+   EN: Niece
+   id: Keponakan perempuan
+   -> ratio 3.80 (19 vs 5 chars)
+[ms] salah.extraPhrases | Niece | L1119
+   EN: Niece
+   ms: Anak saudara perempuan
+   -> ratio 4.40 (22 vs 5 chars)
+[sw] salah.extraPhrases | Niece | L1119
+   EN: Niece
+   sw: Mpwa wa kike
+   -> ratio 2.40 (12 vs 5 chars)
+[hi] salah.extraPhrases | Niece | L1119
+   EN: Niece
+   hi: भतीजी/भांजी
+   -> ratio 2.20 (11 vs 5 chars)
+[ur] salah.extraPhrases | Niece | L1119
+   EN: Niece
+   ur: بھتیجی/بھانجی
+   -> ratio 2.60 (13 vs 5 chars)
+[bn] salah.extraPhrases | Niece | L1119
+   EN: Niece
+   bn: ভাতিজি/ভাগ্নি
+   -> ratio 2.60 (13 vs 5 chars)
+[fa] salah.extraPhrases | Niece | L1119
+   EN: Niece
+   fa: برادرزاده/خواهرزاده (دختر)
+   -> ratio 5.20 (26 vs 5 chars)
+[ar] salah.extraPhrases | Nephew | L1135
+   EN: Nephew
+   ar: ابن الأخ/الأخت
+   -> ratio 2.33 (14 vs 6 chars)
+[id] salah.extraPhrases | Nephew | L1135
+   EN: Nephew
+   id: Keponakan laki-laki
+   -> ratio 3.17 (19 vs 6 chars)
+[ms] salah.extraPhrases | Nephew | L1135
+   EN: Nephew
+   ms: Anak saudara lelaki
+   -> ratio 3.17 (19 vs 6 chars)
+[sw] salah.extraPhrases | Nephew | L1135
+   EN: Nephew
+   sw: Mpwa wa kiume
+   -> ratio 2.17 (13 vs 6 chars)
+[ur] salah.extraPhrases | Nephew | L1135
+   EN: Nephew
+   ur: بھتیجا/بھانجا
+   -> ratio 2.17 (13 vs 6 chars)
+[bn] salah.extraPhrases | Nephew | L1135
+   EN: Nephew
+   bn: ভাতিজা/ভাগ্নে
+   -> ratio 2.17 (13 vs 6 chars)
+[fa] salah.extraPhrases | Nephew | L1135
+   EN: Nephew
+   fa: برادرزاده/خواهرزاده (پسر)
+   -> ratio 4.17 (25 vs 6 chars)
+[ar] salah.extraPhrases | Cousin | L1151
+   EN: Cousin
+   ar: ابن/ابنة العم
+   -> ratio 2.17 (13 vs 6 chars)
+[ru] salah.extraPhrases | Cousin | L1151
+   EN: Cousin
+   ru: Двоюродный брат/сестра
+   -> ratio 3.67 (22 vs 6 chars)
+[fa] salah.extraPhrases | Cousin | L1151
+   EN: Cousin
+   fa: پسرعمو/دخترعمو
+   -> ratio 2.33 (14 vs 6 chars)
+[de] salah.extraPhrases | Remind me to make du'a | L2030
+   EN: Remind me to make du'a
+   de: Erinnere mich daran, das Bittgebet zu sprechen
+   -> ratio 2.09 (46 vs 22 chars)
+[de] salah.extraPhrases | Who to make du'a for | L2254
+   EN: Who to make du'a for
+   de: Für wen das Bittgebet gesprochen wird
+   -> ratio 1.85 (37 vs 20 chars)
+[ms] salah.extraPhrases | Passed away | L2286
+   EN: Passed away
+   ms: Telah meninggal dunia
+   -> ratio 1.91 (21 vs 11 chars)
+[fr] salah.extraPhrases | Add someone | L2318
+   EN: Add someone
+   fr: Ajouter une personne
+   -> ratio 1.82 (20 vs 11 chars)
+[de] salah.extraPhrases | Add someone | L2318
+   EN: Add someone
+   de: Jemanden hinzufügen
+   -> ratio 1.73 (19 vs 11 chars)
+[es] salah.extraPhrases | Preview the card | L2350
+   EN: Preview the card
+   es: Vista previa de la tarjeta
+   -> ratio 1.62 (26 vs 16 chars)
+[de] salah.extraPhrases | Preview the card | L2350
+   EN: Preview the card
+   de: Karte als Vorschau ansehen
+   -> ratio 1.62 (26 vs 16 chars)
+[de] salah.extraPhrases | A righteous child's dua | L2449
+   EN: A righteous child's dua
+   de: Das Bittgebet eines rechtschaffenen Kindes
+   -> ratio 1.83 (42 vs 23 chars)
+[fr] salah.extraPhrases | Du'a display | L2579
+   EN: Du'a display
+   fr: Affichage de l'invocation
+   -> ratio 2.08 (25 vs 12 chars)
+[es] salah.extraPhrases | Du'a display | L2579
+   EN: Du'a display
+   es: Visualización del dua
+   -> ratio 1.75 (21 vs 12 chars)
+[de] salah.extraPhrases | Du'a display | L2579
+   EN: Du'a display
+   de: Anzeige des Bittgebets
+   -> ratio 1.83 (22 vs 12 chars)
+[de] salah.extraPhrases | Make du'a | L2627
+   EN: Make du'a
+   de: Bittgebet sprechen
+   -> ratio 2.00 (18 vs 9 chars)
+[de] salah.extraPhrases | Suggested duas | L2691
+   EN: Suggested duas
+   de: Vorgeschlagene Bittgebete
+   -> ratio 1.79 (25 vs 14 chars)
+[ms] salah.extraPhrases | My own words | L2707
+   EN: My own words
+   ms: Kata-kata saya sendiri
+   -> ratio 1.83 (22 vs 12 chars)
+[sw] salah.extraPhrases | My own words | L2707
+   EN: My own words
+   sw: Maneno yangu mwenyewe
+   -> ratio 1.75 (21 vs 12 chars)
+[es] salah.extraPhrases | My own words | L2707
+   EN: My own words
+   es: Mis propias palabras
+   -> ratio 1.67 (20 vs 12 chars)
+[de] salah.extraPhrases | Edit | L2757
+   EN: Edit
+   de: Bearbeiten
+   -> ratio 2.50 (10 vs 4 chars)
+[hi] salah.extraPhrases | Edit | L2757
+   EN: Edit
+   hi: संपादित करें
+   -> ratio 3.00 (12 vs 4 chars)
+[ur] salah.extraPhrases | Edit | L2757
+   EN: Edit
+   ur: ترمیم کریں
+   -> ratio 2.50 (10 vs 4 chars)
+[bn] salah.extraPhrases | Edit | L2757
+   EN: Edit
+   bn: সম্পাদনা করুন
+   -> ratio 3.25 (13 vs 4 chars)
+[fr] salah.extraPhrases | Save | L2853
+   EN: Save
+   fr: Enregistrer
+   -> ratio 2.75 (11 vs 4 chars)
+[ur] salah.extraPhrases | Save | L2853
+   EN: Save
+   ur: محفوظ کریں
+   -> ratio 2.50 (10 vs 4 chars)
+[bn] salah.extraPhrases | Save | L2853
+   EN: Save
+   bn: সংরক্ষণ করুন
+   -> ratio 3.00 (12 vs 4 chars)
+[fr] salah.extraPhrases | Make du'a for | L2887
+   EN: Make du'a for
+   fr: Faites l'invocation pour
+   -> ratio 1.85 (24 vs 13 chars)
+[sw] salah.extraPhrases | Make du'a for | L2887
+   EN: Make du'a for
+   sw: Omba dua kwa ajili ya
+   -> ratio 1.62 (21 vs 13 chars)
+[de] salah.extraPhrases | Make du'a for | L2887
+   EN: Make du'a for
+   de: Sprich das Bittgebet für
+   -> ratio 1.85 (24 vs 13 chars)
+[ru] salah.extraPhrases | Skip | L3598
+   EN: Skip
+   ru: Пропустить
+   -> ratio 2.50 (10 vs 4 chars)
+[de] salah.extraPhrases | Skip | L3598
+   EN: Skip
+   de: Überspringen
+   -> ratio 3.00 (12 vs 4 chars)
+[bn] salah.extraPhrases | Skip | L3598
+   EN: Skip
+   bn: এড়িয়ে যান
+   -> ratio 2.75 (11 vs 4 chars)
+[ms] salah.extraPhrases | Next | L3614
+   EN: Next
+   ms: Seterusnya
+   -> ratio 2.50 (10 vs 4 chars)
+[sw] salah.extraPhrases | Done | L3646
+   EN: Done
+   sw: Imekamilika
+   -> ratio 2.75 (11 vs 4 chars)
+[ar] salah.extraPhrases | App tour | L3678
+   EN: App tour
+   ar: جولة في التطبيق
+   -> ratio 1.88 (15 vs 8 chars)
+[fr] salah.extraPhrases | App tour | L3678
+   EN: App tour
+   fr: Visite de l'appli
+   -> ratio 2.12 (17 vs 8 chars)
+[ru] salah.extraPhrases | App tour | L3678
+   EN: App tour
+   ru: Обзор приложения
+   -> ratio 2.00 (16 vs 8 chars)
+[sw] salah.extraPhrases | App tour | L3678
+   EN: App tour
+   sw: Ziara ya programu
+   -> ratio 2.12 (17 vs 8 chars)
+[ru] salah.extraPhrases | Add reminder | L3854
+   EN: Add reminder
+   ru: Добавить напоминание
+   -> ratio 1.67 (20 vs 12 chars)
+[de] salah.extraPhrases | Add reminder | L3854
+   EN: Add reminder
+   de: Erinnerung hinzufügen
+   -> ratio 1.75 (21 vs 12 chars)
+[fr] salah.extraPhrases | Daily | L3934
+   EN: Daily
+   fr: Chaque jour
+   -> ratio 2.20 (11 vs 5 chars)
+[id] salah.extraPhrases | Daily | L3934
+   EN: Daily
+   id: Setiap hari
+   -> ratio 2.20 (11 vs 5 chars)
+[ms] salah.extraPhrases | Daily | L3934
+   EN: Daily
+   ms: Setiap hari
+   -> ratio 2.20 (11 vs 5 chars)
+[ru] salah.extraPhrases | Daily | L3934
+   EN: Daily
+   ru: Каждый день
+   -> ratio 2.20 (11 vs 5 chars)
+[ms] salah.extraPhrases | At a set time | L3998
+   EN: At a set time
+   ms: Pada waktu yang ditetapkan
+   -> ratio 2.00 (26 vs 13 chars)
+[de] salah.extraPhrases | At a set time | L3998
+   EN: At a set time
+   de: Zu einer festen Uhrzeit
+   -> ratio 1.77 (23 vs 13 chars)
+[sw] salah.templates | _inTpl | L0
+   EN: in {t}
+   sw: baada ya {t}
+   -> ratio 2.00 (12 vs 6 chars)
+[hi] salah.templates | _ampm[0] | L0
+   EN: AM
+   hi: पूर्वाह्न
+   -> ratio 4.50 (9 vs 2 chars)
+[bn] salah.templates | _ampm[0] | L0
+   EN: AM
+   bn: পূর্বাহ্ণ
+   -> ratio 4.50 (9 vs 2 chars)
+[ar] salah.templates | _hijriMonth[0] | L1538
+   EN: Muharram
+   ar: (Arabic month name)
+   -> ratio 2.38 (19 vs 8 chars)
+[ur] salah.templates | _hijriMonth[0] | L1538
+   EN: Muharram
+   ur: (Arabic month name)
+   -> ratio 2.38 (19 vs 8 chars)
+[fa] salah.templates | _hijriMonth[0] | L1538
+   EN: Muharram
+   fa: (Arabic month name)
+   -> ratio 2.38 (19 vs 8 chars)
+[ar] salah.templates | _hijriMonth[1] | L1538
+   EN: Safar
+   ar: (Arabic month name)
+   -> ratio 3.80 (19 vs 5 chars)
+[ur] salah.templates | _hijriMonth[1] | L1538
+   EN: Safar
+   ur: (Arabic month name)
+   -> ratio 3.80 (19 vs 5 chars)
+[fa] salah.templates | _hijriMonth[1] | L1538
+   EN: Safar
+   fa: (Arabic month name)
+   -> ratio 3.80 (19 vs 5 chars)
+[ar] salah.templates | _hijriMonth[6] | L1538
+   EN: Rajab
+   ar: (Arabic month name)
+   -> ratio 3.80 (19 vs 5 chars)
+[ur] salah.templates | _hijriMonth[6] | L1538
+   EN: Rajab
+   ur: (Arabic month name)
+   -> ratio 3.80 (19 vs 5 chars)
+[fa] salah.templates | _hijriMonth[6] | L1538
+   EN: Rajab
+   fa: (Arabic month name)
+   -> ratio 3.80 (19 vs 5 chars)
+[ar] salah.templates | _hijriMonth[7] | L1538
+   EN: Sha'aban
+   ar: (Arabic month name)
+   -> ratio 2.38 (19 vs 8 chars)
+[ur] salah.templates | _hijriMonth[7] | L1538
+   EN: Sha'aban
+   ur: (Arabic month name)
+   -> ratio 2.38 (19 vs 8 chars)
+[fa] salah.templates | _hijriMonth[7] | L1538
+   EN: Sha'aban
+   fa: (Arabic month name)
+   -> ratio 2.38 (19 vs 8 chars)
+[ar] salah.templates | _hijriMonth[8] | L1538
+   EN: Ramadan
+   ar: (Arabic month name)
+   -> ratio 2.71 (19 vs 7 chars)
+[ur] salah.templates | _hijriMonth[8] | L1538
+   EN: Ramadan
+   ur: (Arabic month name)
+   -> ratio 2.71 (19 vs 7 chars)
+[fa] salah.templates | _hijriMonth[8] | L1538
+   EN: Ramadan
+   fa: (Arabic month name)
+   -> ratio 2.71 (19 vs 7 chars)
+[ar] salah.templates | _hijriMonth[9] | L1538
+   EN: Shawwal
+   ar: (Arabic month name)
+   -> ratio 2.71 (19 vs 7 chars)
+[ur] salah.templates | _hijriMonth[9] | L1538
+   EN: Shawwal
+   ur: (Arabic month name)
+   -> ratio 2.71 (19 vs 7 chars)
+[fa] salah.templates | _hijriMonth[9] | L1538
+   EN: Shawwal
+   fa: (Arabic month name)
+   -> ratio 2.71 (19 vs 7 chars)
+[fr] quran_strings | dailyGoal | L0
+   EN: Daily Goal
+   fr: Objectif quotidien
+   -> ratio 1.80 (18 vs 10 chars)
+[sw] quran_strings | dailyGoal | L0
+   EN: Daily Goal
+   sw: Lengo la kila siku
+   -> ratio 1.80 (18 vs 10 chars)
+[ms] quran_strings | editGoal | L0
+   EN: Set daily goal
+   ms: Tetapkan sasaran harian
+   -> ratio 1.64 (23 vs 14 chars)
+[sw] quran_strings | editGoal | L0
+   EN: Set daily goal
+   sw: Weka lengo la kila siku
+   -> ratio 1.64 (23 vs 14 chars)
+[sw] quran_strings | recentlyRead | L0
+   EN: Recently Read
+   sw: Zilizosomwa hivi karibuni
+   -> ratio 1.92 (25 vs 13 chars)
+[fr] quran_strings | allSurahs | L0
+   EN: All Surahs
+   fr: Toutes les sourates
+   -> ratio 1.90 (19 vs 10 chars)
+[fr] quran_strings | today | L0
+   EN: Today
+   fr: Aujourd'hui
+   -> ratio 2.20 (11 vs 5 chars)
+[fr] quran_strings | noBookmarks | L0
+   EN: No bookmarks yet.
+   fr: Aucun favori pour le moment.
+   -> ratio 1.65 (28 vs 17 chars)
+[fr] quran_strings | noFavorites | L0
+   EN: No favorites yet.
+   fr: Aucun préféré pour le moment.
+   -> ratio 1.71 (29 vs 17 chars)
+[id] quran_strings | fullTitle | L0
+   EN: Full Quran
+   id: Al-Qur’an lengkap
+   -> ratio 1.70 (17 vs 10 chars)
+[ar] quran_strings | retry | L0
+   EN: Retry
+   ar: إعادة المحاولة
+   -> ratio 2.80 (14 vs 5 chars)
+[sw] quran_strings | retry | L0
+   EN: Retry
+   sw: Jaribu tena
+   -> ratio 2.20 (11 vs 5 chars)
+[de] quran_strings | retry | L0
+   EN: Retry
+   de: Erneut versuchen
+   -> ratio 3.20 (16 vs 5 chars)
+[tr] quran_strings | retry | L0
+   EN: Retry
+   tr: Tekrar dene
+   -> ratio 2.20 (11 vs 5 chars)
+[hi] quran_strings | retry | L0
+   EN: Retry
+   hi: फिर कोशिश करें
+   -> ratio 2.80 (14 vs 5 chars)
+[ur] quran_strings | retry | L0
+   EN: Retry
+   ur: دوبارہ کوشش کریں
+   -> ratio 3.20 (16 vs 5 chars)
+[bn] quran_strings | retry | L0
+   EN: Retry
+   bn: আবার চেষ্টা করুন
+   -> ratio 3.20 (16 vs 5 chars)
+[fa] quran_strings | retry | L0
+   EN: Retry
+   fa: تلاش دوباره
+   -> ratio 2.20 (11 vs 5 chars)
+[fr] quran_strings | save | L0
+   EN: Save
+   fr: Enregistrer
+   -> ratio 2.75 (11 vs 4 chars)
+[ur] quran_strings | save | L0
+   EN: Save
+   ur: محفوظ کریں
+   -> ratio 2.50 (10 vs 4 chars)
+[id] quran_strings | next | L0
+   EN: Next
+   id: Berikutnya
+   -> ratio 2.50 (10 vs 4 chars)
+[ms] quran_strings | next | L0
+   EN: Next
+   ms: Seterusnya
+   -> ratio 2.50 (10 vs 4 chars)
+[sw] quran_strings | next | L0
+   EN: Next
+   sw: Inayofuata
+   -> ratio 2.50 (10 vs 4 chars)
+[es] quran_strings | scrollMode | L0
+   EN: Scroll mode
+   es: Modo desplazamiento
+   -> ratio 1.73 (19 vs 11 chars)
+[ru] quran_strings | playSurah | L0
+   EN: Play Surah
+   ru: Воспроизвести суру
+   -> ratio 1.80 (18 vs 10 chars)
+[es] quran_strings | playSurah | L0
+   EN: Play Surah
+   es: Reproducir la sura
+   -> ratio 1.80 (18 vs 10 chars)
+[fr] dua_taxonomy | adhan | L60
+   EN: Adhan
+   fr: Appel à la prière (Adhan)
+   -> ratio 5.00 (25 vs 5 chars)
+[es] dua_taxonomy | adhan | L60
+   EN: Adhan
+   es: Llamada a la oración (Adhan)
+   -> ratio 5.60 (28 vs 5 chars)
+[de] dua_taxonomy | adhan | L60
+   EN: Adhan
+   de: Gebetsruf (Adhan)
+   -> ratio 3.40 (17 vs 5 chars)
+[es] dua_taxonomy | after_rain | L149
+   EN: After rain
+   es: Después de la lluvia
+   -> ratio 2.00 (20 vs 10 chars)
+[es] dua_taxonomy | after_salah | L63
+   EN: After Salah
+   es: Después de la Oración
+   -> ratio 1.91 (21 vs 11 chars)
+[fr] dua_taxonomy | after_the_adhan | L73
+   EN: After the adhan
+   fr: Après l’appel à la prière
+   -> ratio 1.67 (25 vs 15 chars)
+[es] dua_taxonomy | after_the_adhan | L73
+   EN: After the adhan
+   es: Después de la llamada a la oración
+   -> ratio 2.27 (34 vs 15 chars)
+[fr] dua_taxonomy | before_wudu | L41
+   EN: Before wudu
+   fr: Avant les ablutions
+   -> ratio 1.73 (19 vs 11 chars)
+[ru] dua_taxonomy | before_wudu | L41
+   EN: Before wudu
+   ru: Перед малым омовением
+   -> ratio 1.91 (21 vs 11 chars)
+[es] dua_taxonomy | before_wudu | L41
+   EN: Before wudu
+   es: Antes de la ablución
+   -> ratio 1.82 (20 vs 11 chars)
+[tr] dua_taxonomy | before_wudu | L41
+   EN: Before wudu
+   tr: Abdest almadan önce
+   -> ratio 1.73 (19 vs 11 chars)
+[de] dua_taxonomy | between_prostrations | L81
+   EN: Between prostrations
+   de: Zwischen den beiden Niederwerfungen
+   -> ratio 1.75 (35 vs 20 chars)
+[fr] dua_taxonomy | blessings_for_newlyweds | L125
+   EN: Blessings for newlyweds
+   fr: Bénédictions pour les nouveaux mariés
+   -> ratio 1.61 (37 vs 23 chars)
+[fr] dua_taxonomy | bowing | L78
+   EN: Bowing
+   fr: L’inclinaison (Rukû)
+   -> ratio 3.33 (20 vs 6 chars)
+[ru] dua_taxonomy | bowing | L78
+   EN: Bowing
+   ru: Поясной поклон (руку)
+   -> ratio 3.50 (21 vs 6 chars)
+[es] dua_taxonomy | bowing | L78
+   EN: Bowing
+   es: La inclinación (Ruku)
+   -> ratio 3.50 (21 vs 6 chars)
+[de] dua_taxonomy | bowing | L78
+   EN: Bowing
+   de: Die Verbeugung (Ruku)
+   -> ratio 3.50 (21 vs 6 chars)
+[id] dua_taxonomy | daily_life | L20
+   EN: Daily Life
+   id: Kehidupan Sehari-hari
+   -> ratio 2.10 (21 vs 10 chars)
+[ms] dua_taxonomy | daily_life | L20
+   EN: Daily Life
+   ms: Kehidupan Seharian
+   -> ratio 1.80 (18 vs 10 chars)
+[ru] dua_taxonomy | daily_life | L20
+   EN: Daily Life
+   ru: Повседневная жизнь
+   -> ratio 1.80 (18 vs 10 chars)
+[sw] dua_taxonomy | daily_life | L20
+   EN: Daily Life
+   sw: Maisha ya Kila Siku
+   -> ratio 1.90 (19 vs 10 chars)
+[ru] dua_taxonomy | decisions | L97
+   EN: Decisions
+   ru: Принятие решений
+   -> ratio 1.78 (16 vs 9 chars)
+[de] dua_taxonomy | ending_a_gathering | L155
+   EN: Ending a gathering
+   de: Beim Ende einer Zusammenkunft
+   -> ratio 1.61 (29 vs 18 chars)
+[fr] dua_taxonomy | entering_home | L46
+   EN: Entering home
+   fr: En entrant à la maison
+   -> ratio 1.69 (22 vs 13 chars)
+[de] dua_taxonomy | entering_home | L46
+   EN: Entering home
+   de: Beim Eintreten in das Haus
+   -> ratio 2.00 (26 vs 13 chars)
+[hi] dua_taxonomy | entering_home | L46
+   EN: Entering home
+   hi: घर में प्रवेश करते समय
+   -> ratio 1.69 (22 vs 13 chars)
+[ur] dua_taxonomy | entering_home | L46
+   EN: Entering home
+   ur: گھر میں داخل ہوتے وقت
+   -> ratio 1.62 (21 vs 13 chars)
+[de] dua_taxonomy | entering_mosque | L75
+   EN: Entering
+   de: Beim Eintreten
+   -> ratio 1.75 (14 vs 8 chars)
+[fr] dua_taxonomy | food_drink | L31
+   EN: Food & Drink
+   fr: Nourriture et boisson
+   -> ratio 1.75 (21 vs 12 chars)
+[id] dua_taxonomy | for_the_deceased | L144
+   EN: For the deceased
+   id: Untuk orang yang meninggal
+   -> ratio 1.62 (26 vs 16 chars)
+[fr] dua_taxonomy | halal_provision | L108
+   EN: Halal provision
+   fr: Subsistance licite (halal)
+   -> ratio 1.73 (26 vs 15 chars)
+[de] dua_taxonomy | halal_provision | L108
+   EN: Halal provision
+   de: Erlaubte (halal) Versorgung
+   -> ratio 1.80 (27 vs 15 chars)
+[fr] dua_taxonomy | istikhara | L126
+   EN: Istikhara
+   fr: Istikhara (prière de consultation)
+   -> ratio 3.78 (34 vs 9 chars)
+[zh] dua_taxonomy | istikhara | L126
+   EN: Istikhara
+   zh: 求指引祈祷（Istikhara）
+   -> ratio 1.78 (16 vs 9 chars)
+[zh] dua_taxonomy | laylat_al_qadr | L137
+   EN: Laylat al-Qadr
+   zh: 高贵之夜（Laylat al-Qadr）
+   -> ratio 1.43 (20 vs 14 chars)
+[ru] dua_taxonomy | laylat_al_qadr | L137
+   EN: Laylat al-Qadr
+   ru: Ночь предопределения (Лейлят аль-Кадр)
+   -> ratio 2.71 (38 vs 14 chars)
+[fr] dua_taxonomy | leaving_home | L45
+   EN: Leaving home
+   fr: En quittant la maison
+   -> ratio 1.75 (21 vs 12 chars)
+[de] dua_taxonomy | leaving_home | L45
+   EN: Leaving home
+   de: Beim Verlassen des Hauses
+   -> ratio 2.08 (25 vs 12 chars)
+[bn] dua_taxonomy | leaving_home | L45
+   EN: Leaving home
+   bn: ঘর থেকে বের হওয়ার সময়
+   -> ratio 1.92 (23 vs 12 chars)
+[de] dua_taxonomy | leaving_mosque | L76
+   EN: Leaving
+   de: Beim Verlassen
+   -> ratio 2.00 (14 vs 7 chars)
+[fr] dua_taxonomy | prostration | L80
+   EN: Prostration
+   fr: La prosternation (Sujûd)
+   -> ratio 2.18 (24 vs 11 chars)
+[ru] dua_taxonomy | prostration | L80
+   EN: Prostration
+   ru: Земной поклон (суджуд)
+   -> ratio 2.00 (22 vs 11 chars)
+[es] dua_taxonomy | prostration | L80
+   EN: Prostration
+   es: La postración (Sujud)
+   -> ratio 1.91 (21 vs 11 chars)
+[de] dua_taxonomy | prostration | L80
+   EN: Prostration
+   de: Die Niederwerfung (Sujud)
+   -> ratio 2.27 (25 vs 11 chars)
+[fr] dua_taxonomy | receiving_good_news | L122
+   EN: Receiving good news
+   fr: En recevant de bonnes nouvelles
+   -> ratio 1.63 (31 vs 19 chars)
+[ms] dua_taxonomy | relief_from_debt | L110
+   EN: Relief from debt
+   ms: Pembebasan daripada hutang
+   -> ratio 1.62 (26 vs 16 chars)
+[fr] dua_taxonomy | returning_home_travel | L55
+   EN: Returning home
+   fr: En rentrant à la maison
+   -> ratio 1.64 (23 vs 14 chars)
+[de] dua_taxonomy | returning_home_travel | L55
+   EN: Returning home
+   de: Bei der Rückkehr nach Hause
+   -> ratio 1.93 (27 vs 14 chars)
+[de] dua_taxonomy | riding_in_vehicle | L52
+   EN: Riding in a vehicle
+   de: Beim Einsteigen in ein Fahrzeug
+   -> ratio 1.63 (31 vs 19 chars)
+[de] dua_taxonomy | righteous_spouse | L123
+   EN: A righteous spouse
+   de: Ein rechtschaffener Ehepartner
+   -> ratio 1.67 (30 vs 18 chars)
+[fr] dua_taxonomy | rising_from_bowing | L79
+   EN: Rising from bowing
+   fr: En se relevant de l’inclinaison
+   -> ratio 1.72 (31 vs 18 chars)
+[es] dua_taxonomy | rising_from_bowing | L79
+   EN: Rising from bowing
+   es: Al levantarse de la inclinación
+   -> ratio 1.72 (31 vs 18 chars)
+[de] dua_taxonomy | rising_from_bowing | L79
+   EN: Rising from bowing
+   de: Beim Aufrichten aus der Verbeugung
+   -> ratio 1.89 (34 vs 18 chars)
+[ms] dua_taxonomy | seeking_refuge_from_evil | L119
+   EN: Seeking refuge from evil
+   ms: Memohon perlindungan daripada kejahatan
+   -> ratio 1.62 (39 vs 24 chars)
+[ms] dua_taxonomy | someone_feeds_you | L50
+   EN: When someone feeds you
+   ms: Apabila seseorang memberi anda makan
+   -> ratio 1.64 (36 vs 22 chars)
+[id] dua_taxonomy | thanking_allah | L121
+   EN: Thanking Allah
+   id: Berterima kasih kepada Allah
+   -> ratio 2.00 (28 vs 14 chars)
+[id] dua_taxonomy | thanking_someone | L153
+   EN: Thanking someone
+   id: Berterima kasih kepada seseorang
+   -> ratio 2.00 (32 vs 16 chars)
+[ms] dua_taxonomy | thanking_someone | L153
+   EN: Thanking someone
+   ms: Berterima kasih kepada seseorang
+   -> ratio 2.00 (32 vs 16 chars)
+[tr] dua_taxonomy | thunder | L151
+   EN: Thunder
+   tr: Gök Gürültüsü
+   -> ratio 1.86 (13 vs 7 chars)
+[fr] dua_taxonomy | wudu | L28
+   EN: Wudu
+   fr: Ablutions (Wudu)
+   -> ratio 4.00 (16 vs 4 chars)
+[ru] dua_taxonomy | wudu | L28
+   EN: Wudu
+   ru: Малое омовение (вуду)
+   -> ratio 5.25 (21 vs 4 chars)
+[es] dua_taxonomy | wudu | L28
+   EN: Wudu
+   es: Ablución (Wudu)
+   -> ratio 3.75 (15 vs 4 chars)
+[de] dua_taxonomy | wudu | L28
+   EN: Wudu
+   de: Waschung (Wudu)
+   -> ratio 3.75 (15 vs 4 chars)
+[ms] dua_composed | _relation.sister | L0
+   EN: my sister
+   ms: saudara perempuan saya
+   -> ratio 2.44 (22 vs 9 chars)
+[de] dua_composed | _relation.sister | L0
+   EN: my sister
+   de: meine Schwester
+   -> ratio 1.67 (15 vs 9 chars)
+[ms] dua_composed | _relation.brother | L0
+   EN: my brother
+   ms: saudara lelaki saya
+   -> ratio 1.90 (19 vs 10 chars)
+[de] dua_composed | _relation.wife | L0
+   EN: my wife
+   de: meine Ehefrau
+   -> ratio 1.86 (13 vs 7 chars)
+[bn] dua_composed | _relation.wife | L0
+   EN: my wife
+   bn: আমার স্ত্রীকে
+   -> ratio 1.86 (13 vs 7 chars)
+[ms] dua_composed | _relation.daughter | L0
+   EN: my daughter
+   ms: anak perempuan saya
+   -> ratio 1.73 (19 vs 11 chars)
+[ms] dua_composed | _relation.son | L0
+   EN: my son
+   ms: anak lelaki saya
+   -> ratio 2.67 (16 vs 6 chars)
+[sw] dua_composed | _relation.son | L0
+   EN: my son
+   sw: mwanangu wa kiume
+   -> ratio 2.83 (17 vs 6 chars)
+[ms] dua_composed | _relation.aunt | L0
+   EN: my aunt
+   ms: ibu saudara saya
+   -> ratio 2.29 (16 vs 7 chars)
+[sw] dua_composed | _relation.aunt | L0
+   EN: my aunt
+   sw: shangazi yangu
+   -> ratio 2.00 (14 vs 7 chars)
+[tr] dua_composed | _relation.aunt | L0
+   EN: my aunt
+   tr: halama/teyzeme
+   -> ratio 2.00 (14 vs 7 chars)
+[hi] dua_composed | _relation.aunt | L0
+   EN: my aunt
+   hi: मेरी फूफी/ख़ाला
+   -> ratio 2.14 (15 vs 7 chars)
+[ur] dua_composed | _relation.aunt | L0
+   EN: my aunt
+   ur: میری پھوپھی/خالہ
+   -> ratio 2.29 (16 vs 7 chars)
+[bn] dua_composed | _relation.aunt | L0
+   EN: my aunt
+   bn: আমার ফুফু/খালাকে
+   -> ratio 2.29 (16 vs 7 chars)
+[ms] dua_composed | _relation.uncle | L0
+   EN: my uncle
+   ms: bapa saudara saya
+   -> ratio 2.12 (17 vs 8 chars)
+[hi] dua_composed | _relation.uncle | L0
+   EN: my uncle
+   hi: मेरे चाचा/मामा
+   -> ratio 1.75 (14 vs 8 chars)
+[ur] dua_composed | _relation.uncle | L0
+   EN: my uncle
+   ur: میرے چچا/ماموں
+   -> ratio 1.75 (14 vs 8 chars)
+[bn] dua_composed | _relation.uncle | L0
+   EN: my uncle
+   bn: আমার চাচা/মামাকে
+   -> ratio 2.00 (16 vs 8 chars)
+[ms] dua_composed | _relation.niece | L0
+   EN: my niece
+   ms: anak saudara saya
+   -> ratio 2.12 (17 vs 8 chars)
+[ru] dua_composed | _relation.niece | L0
+   EN: my niece
+   ru: моей племяннице
+   -> ratio 1.88 (15 vs 8 chars)
+[hi] dua_composed | _relation.niece | L0
+   EN: my niece
+   hi: मेरी भतीजी/भांजी
+   -> ratio 2.00 (16 vs 8 chars)
+[ur] dua_composed | _relation.niece | L0
+   EN: my niece
+   ur: میری بھتیجی/بھانجی
+   -> ratio 2.25 (18 vs 8 chars)
+[bn] dua_composed | _relation.niece | L0
+   EN: my niece
+   bn: আমার ভাতিজি/ভাগ্নিকে
+   -> ratio 2.50 (20 vs 8 chars)
+[fa] dua_composed | _relation.niece | L0
+   EN: my niece
+   fa: برادرزاده/خواهرزاده‌ام
+   -> ratio 2.75 (22 vs 8 chars)
+[ms] dua_composed | _relation.nephew | L0
+   EN: my nephew
+   ms: anak saudara saya
+   -> ratio 1.89 (17 vs 9 chars)
+[ru] dua_composed | _relation.nephew | L0
+   EN: my nephew
+   ru: моему племяннику
+   -> ratio 1.78 (16 vs 9 chars)
+[hi] dua_composed | _relation.nephew | L0
+   EN: my nephew
+   hi: मेरे भतीजे/भांजे
+   -> ratio 1.78 (16 vs 9 chars)
+[ur] dua_composed | _relation.nephew | L0
+   EN: my nephew
+   ur: میرے بھتیجے/بھانجے
+   -> ratio 2.00 (18 vs 9 chars)
+[bn] dua_composed | _relation.nephew | L0
+   EN: my nephew
+   bn: আমার ভাতিজা/ভাগ্নেকে
+   -> ratio 2.22 (20 vs 9 chars)
+[fa] dua_composed | _relation.nephew | L0
+   EN: my nephew
+   fa: برادرزاده/خواهرزاده‌ام
+   -> ratio 2.44 (22 vs 9 chars)
+[ar] dua_composed | _relation.cousin | L0
+   EN: my cousin
+   ar: {ابنة عمي|ابن عمي}
+   -> ratio 2.00 (18 vs 9 chars)
+[fr] dua_composed | _relation.cousin | L0
+   EN: my cousin
+   fr: {ma cousine|mon cousin}
+   -> ratio 2.56 (23 vs 9 chars)
+[ru] dua_composed | _relation.cousin | L0
+   EN: my cousin
+   ru: {моей двоюродной сестре|моему двоюродному брату}
+   -> ratio 5.33 (48 vs 9 chars)
+[de] dua_composed | _relation.cousin | L0
+   EN: my cousin
+   de: {meine Cousine|meinen Cousin}
+   -> ratio 3.22 (29 vs 9 chars)
+[hi] dua_composed | _relation.cousin | L0
+   EN: my cousin
+   hi: {मेरी|मेरे} कज़िन
+   -> ratio 1.89 (17 vs 9 chars)
+[ur] dua_composed | _relation.cousin | L0
+   EN: my cousin
+   ur: {میری|میرے} کزن
+   -> ratio 1.67 (15 vs 9 chars)
+[fa] dua_composed | _relation.cousin | L0
+   EN: my cousin
+   fa: {دخترعمویم|پسرعمویم}
+   -> ratio 2.22 (20 vs 9 chars)
+[fr] dua_composed | _relation.friend | L0
+   EN: my friend
+   fr: {mon amie|mon ami}
+   -> ratio 2.00 (18 vs 9 chars)
+[ru] dua_composed | _relation.friend | L0
+   EN: my friend
+   ru: {моей подруге|моему другу}
+   -> ratio 2.89 (26 vs 9 chars)
+[de] dua_composed | _relation.friend | L0
+   EN: my friend
+   de: {meine Freundin|meinen Freund}
+   -> ratio 3.33 (30 vs 9 chars)
+[hi] dua_composed | _relation.friend | L0
+   EN: my friend
+   hi: {मेरी|मेरे} दोस्त
+   -> ratio 1.89 (17 vs 9 chars)
+[ur] dua_composed | _relation.friend | L0
+   EN: my friend
+   ur: {میری|میرے} دوست
+   -> ratio 1.78 (16 vs 9 chars)
+[ar] facts.headings | Did You Know? | L0
+   EN: Did You Know?
+   ar: (hardcoded in widget)
+   -> ratio 1.62 (21 vs 13 chars)
+[fr] facts.headings | Did You Know? | L0
+   EN: Did You Know?
+   fr: (hardcoded in widget)
+   -> ratio 1.62 (21 vs 13 chars)
+[ar] parts_data | EraModel:final-years.name | L15
+   EN: Final Years
+   ar: السنوات الأخيرة والإرث
+   -> ratio 2.00 (22 vs 11 chars)
+[fr] parts_data | EraModel:final-years.name | L15
+   EN: Final Years
+   fr: Dernières années et héritage
+   -> ratio 2.55 (28 vs 11 chars)
+[id] parts_data | EraModel:final-years.name | L15
+   EN: Final Years
+   id: Tahun-Tahun Terakhir
+   -> ratio 1.82 (20 vs 11 chars)
+[de] parts_data | PartModel:22.subtitle | L47
+   EN: A Price Paid for Faith
+   de: Ein Preis, der für den Glauben gezahlt wird
+   -> ratio 1.95 (43 vs 22 chars)
+[de] parts_data | PartModel:41.subtitle | L70
+   EN: A New Social Order
+   de: Eine neue Gesellschaftsordnung
+   -> ratio 1.67 (30 vs 18 chars)
+[sw] parts_data | PartModel:46.subtitle | L77
+   EN: Who Stood With Allah?
+   sw: Nani Aliyesimama Pamoja na Mwenyezi Mungu?
+   -> ratio 2.00 (42 vs 21 chars)
+[de] parts_data | PartModel:93.subtitle | L126
+   EN: A Legacy of Justice
+   de: Ein Vermächtnis der Gerechtigkeit
+   -> ratio 1.74 (33 vs 19 chars)
+[id] reference_data | ReferenceSection@L55.title | L55
+   EN: Key People
+   id: Orang-Orang Penting
+   -> ratio 1.90 (19 vs 10 chars)
+[de] reference_data | ReferenceSection@L55.title | L55
+   EN: Key People
+   de: Schlüsselpersonen
+   -> ratio 1.70 (17 vs 10 chars)
+[sw] reference_data | ChildEntry@L106.notes | L106
+   EN: Died young.
+   sw: Alikufa akiwa mchanga.
+   -> ratio 2.00 (22 vs 11 chars)
+[id] reference_data | ChildEntry@L107.notes | L107
+   EN: Daughter.
+   id: Anak perempuan.
+   -> ratio 1.67 (15 vs 9 chars)
+[ms] reference_data | ChildEntry@L107.notes | L107
+   EN: Daughter.
+   ms: anak perempuan.
+   -> ratio 1.67 (15 vs 9 chars)
+[ms] reference_data | ChildEntry@L112.notes | L112
+   EN: Died in childhood.
+   ms: Meninggal dunia pada zaman kanak-kanak.
+   -> ratio 2.17 (39 vs 18 chars)
+[ru] reference_data | TimelineEvent@L132.date | L132
+   EN: 595 CE
+   ru: 595 г. н. э.
+   -> ratio 2.00 (12 vs 6 chars)
+[fa] reference_data | TimelineEvent@L133.date | L133
+   EN: 610 CE
+   fa: سال 610 میلادی
+   -> ratio 2.33 (14 vs 6 chars)
+[es] reference_data | TimelineEvent@L134.title | L134
+   EN: Public Call Begins
+   es: Comienza convocatoria pública
+   -> ratio 1.61 (29 vs 18 chars)
+[de] reference_data | TimelineEvent@L134.title | L134
+   EN: Public Call Begins
+   de: Der öffentliche Aufruf beginnt
+   -> ratio 1.67 (30 vs 18 chars)
+[zh] reference_data | TimelineEvent@L138.date | L138
+   EN: 622 CE / 1 AH
+   zh: 公元 622 年 / 伊斯兰历 1 年
+   -> ratio 1.46 (19 vs 13 chars)
+[ru] reference_data | TimelineEvent@L138.date | L138
+   EN: 622 CE / 1 AH
+   ru: 622 г. н. э. / 1 ​​г. хиджры
+   -> ratio 2.15 (28 vs 13 chars)
+[de] reference_data | TimelineEvent@L138.date | L138
+   EN: 622 CE / 1 AH
+   de: 622 n. Chr. / 1 ​​n. Chr
+   -> ratio 1.85 (24 vs 13 chars)
+[zh] reference_data | TimelineEvent@L139.date | L139
+   EN: 624 CE / 2 AH
+   zh: 公元 624 年 / 伊斯兰历 2 年
+   -> ratio 1.46 (19 vs 13 chars)
+[ru] reference_data | TimelineEvent@L139.date | L139
+   EN: 624 CE / 2 AH
+   ru: 624 г. н. э. / 2 г. хиджры
+   -> ratio 2.00 (26 vs 13 chars)
+[de] reference_data | TimelineEvent@L139.date | L139
+   EN: 624 CE / 2 AH
+   de: 624 n. Chr. / 2 n. Chr
+   -> ratio 1.69 (22 vs 13 chars)
+[zh] reference_data | TimelineEvent@L140.date | L140
+   EN: 625 CE / 3 AH
+   zh: 公元 625 年 / 伊斯兰历 3 年
+   -> ratio 1.46 (19 vs 13 chars)
+[ru] reference_data | TimelineEvent@L140.date | L140
+   EN: 625 CE / 3 AH
+   ru: 625 г. н. э. / 3 г. хиджры
+   -> ratio 2.00 (26 vs 13 chars)
+[de] reference_data | TimelineEvent@L140.date | L140
+   EN: 625 CE / 3 AH
+   de: 625 n. Chr. / 3 n. Chr
+   -> ratio 1.69 (22 vs 13 chars)
+[ru] reference_data | TimelineEvent@L141.date | L141
+   EN: 627 CE / 5 AH
+   ru: 627 г. н. э. / 5 г. хиджры
+   -> ratio 2.00 (26 vs 13 chars)
+[de] reference_data | TimelineEvent@L141.date | L141
+   EN: 627 CE / 5 AH
+   de: 627 n. Chr. / 5 n. Chr
+   -> ratio 1.69 (22 vs 13 chars)
+[ru] reference_data | TimelineEvent@L142.date | L142
+   EN: 628 CE / 6 AH
+   ru: 628 г. н. э. / 6 г. хиджры
+   -> ratio 2.00 (26 vs 13 chars)
+[de] reference_data | TimelineEvent@L142.date | L142
+   EN: 628 CE / 6 AH
+   de: 628 n. Chr. / 6 n. Chr
+   -> ratio 1.69 (22 vs 13 chars)
+[zh] reference_data | TimelineEvent@L143.date | L143
+   EN: 630 CE / 8 AH
+   zh: 公元 630 年 / 伊斯兰历 8 年
+   -> ratio 1.46 (19 vs 13 chars)
+[ru] reference_data | TimelineEvent@L143.date | L143
+   EN: 630 CE / 8 AH
+   ru: 630 г. н. э. / 8 г. хиджры
+   -> ratio 2.00 (26 vs 13 chars)
+[de] reference_data | TimelineEvent@L143.date | L143
+   EN: 630 CE / 8 AH
+   de: 630 n. Chr. / 8 n. Chr
+   -> ratio 1.69 (22 vs 13 chars)
+[zh] reference_data | TimelineEvent@L144.date | L144
+   EN: 630 CE / 8 AH
+   zh: 公元 630 年 / 伊斯兰历 8 年
+   -> ratio 1.46 (19 vs 13 chars)
+[ru] reference_data | TimelineEvent@L144.date | L144
+   EN: 630 CE / 8 AH
+   ru: 630 г. н. э. / 8 г. хиджры
+   -> ratio 2.00 (26 vs 13 chars)
+[de] reference_data | TimelineEvent@L144.date | L144
+   EN: 630 CE / 8 AH
+   de: 630 n. Chr. / 8 n. Chr
+   -> ratio 1.69 (22 vs 13 chars)
+[ru] reference_data | TimelineEvent@L145.date | L145
+   EN: 631 CE / 9 AH
+   ru: 631 г. н. э. / 9 г. хиджры
+   -> ratio 2.00 (26 vs 13 chars)
+[de] reference_data | TimelineEvent@L145.date | L145
+   EN: 631 CE / 9 AH
+   de: 631 n. Chr. / 9 n. Chr
+   -> ratio 1.69 (22 vs 13 chars)
+[zh] reference_data | TimelineEvent@L146.date | L146
+   EN: 632 CE / 10 AH
+   zh: 公元 632 年 / 伊斯兰历 10 年
+   -> ratio 1.43 (20 vs 14 chars)
+[ru] reference_data | TimelineEvent@L146.date | L146
+   EN: 632 CE / 10 AH
+   ru: 632 г. н. э. / 10 г. хиджры
+   -> ratio 1.93 (27 vs 14 chars)
+[de] reference_data | TimelineEvent@L146.date | L146
+   EN: 632 CE / 10 AH
+   de: 632 n. Chr. / 10 n. Chr
+   -> ratio 1.64 (23 vs 14 chars)
+[ru] reference_data | TimelineEvent@L147.date | L147
+   EN: 632 CE / 11 AH
+   ru: 632 г. н. э. / 11 г. хиджры
+   -> ratio 1.93 (27 vs 14 chars)
+[de] reference_data | TimelineEvent@L147.date | L147
+   EN: 632 CE / 11 AH
+   de: 632 n. Chr. / 11 n. Chr
+   -> ratio 1.64 (23 vs 14 chars)
+[ru] reference_data | BattleEvent@L181.date | L181
+   EN: 2 AH / 624 CE
+   ru: 2 г. хиджры / 624 г. н.э.
+   -> ratio 1.92 (25 vs 13 chars)
+[de] reference_data | BattleEvent@L181.date | L181
+   EN: 2 AH / 624 CE
+   de: 2 n. Chr. / 624 n. Chr
+   -> ratio 1.69 (22 vs 13 chars)
+[ru] reference_data | BattleEvent@L182.date | L182
+   EN: 3 AH / 625 CE
+   ru: 3 г. хиджры / 625 г. н.э.
+   -> ratio 1.92 (25 vs 13 chars)
+[de] reference_data | BattleEvent@L182.date | L182
+   EN: 3 AH / 625 CE
+   de: 3 n. Chr. / 625 n. Chr
+   -> ratio 1.69 (22 vs 13 chars)
+[zh] reference_data | BattleEvent@L183.date | L183
+   EN: 5 AH / 627 CE
+   zh: 伊斯兰历 5 年 / 公元 627 年
+   -> ratio 1.46 (19 vs 13 chars)
+[ru] reference_data | BattleEvent@L183.date | L183
+   EN: 5 AH / 627 CE
+   ru: 5 г. хиджры / 627 г. н.э.
+   -> ratio 1.92 (25 vs 13 chars)
+[de] reference_data | BattleEvent@L183.date | L183
+   EN: 5 AH / 627 CE
+   de: 5 n. Chr. / 627 n. Chr
+   -> ratio 1.69 (22 vs 13 chars)
+[de] reference_data | BattleEvent@L183.outcome | L183
+   EN: Muslim Defence
+   de: Muslimische Verteidigung
+   -> ratio 1.71 (24 vs 14 chars)
+[ms] reference_data | BattleEvent@L184.date | L184
+   EN: 6 AH / 628 CE
+   ms: 6 Hijrah / 628 Masihi
+   -> ratio 1.62 (21 vs 13 chars)
+[zh] reference_data | BattleEvent@L184.date | L184
+   EN: 6 AH / 628 CE
+   zh: 伊斯兰历 6 年 / 公元 628 年
+   -> ratio 1.46 (19 vs 13 chars)
+[ru] reference_data | BattleEvent@L184.date | L184
+   EN: 6 AH / 628 CE
+   ru: 6 г. хиджры / 628 г. н.э.
+   -> ratio 1.92 (25 vs 13 chars)
+[de] reference_data | BattleEvent@L184.date | L184
+   EN: 6 AH / 628 CE
+   de: 6 n. Chr. / 628 n. Chr
+   -> ratio 1.69 (22 vs 13 chars)
+[ms] reference_data | BattleEvent@L185.date | L185
+   EN: 7 AH / 629 CE
+   ms: 7 Hijrah / 629 Masihi
+   -> ratio 1.62 (21 vs 13 chars)
+[zh] reference_data | BattleEvent@L185.date | L185
+   EN: 7 AH / 629 CE
+   zh: 伊斯兰历 7 年 / 公元 629 年
+   -> ratio 1.46 (19 vs 13 chars)
+[ru] reference_data | BattleEvent@L185.date | L185
+   EN: 7 AH / 629 CE
+   ru: 7 г. хиджры / 629 г. н.э.
+   -> ratio 1.92 (25 vs 13 chars)
+[de] reference_data | BattleEvent@L185.date | L185
+   EN: 7 AH / 629 CE
+   de: 7 n. Chr. / 629 n. Chr
+   -> ratio 1.69 (22 vs 13 chars)
+[ms] reference_data | BattleEvent@L186.date | L186
+   EN: 7 AH / 629 CE
+   ms: 7 Hijrah / 629 Masihi
+   -> ratio 1.62 (21 vs 13 chars)
+[zh] reference_data | BattleEvent@L186.date | L186
+   EN: 7 AH / 629 CE
+   zh: 伊斯兰历 7 年 / 公元 629 年
+   -> ratio 1.46 (19 vs 13 chars)
+[ru] reference_data | BattleEvent@L186.date | L186
+   EN: 7 AH / 629 CE
+   ru: 7 г. хиджры / 629 г. н.э.
+   -> ratio 1.92 (25 vs 13 chars)
+[de] reference_data | BattleEvent@L186.date | L186
+   EN: 7 AH / 629 CE
+   de: 7 n. Chr. / 629 n. Chr
+   -> ratio 1.69 (22 vs 13 chars)
+[ms] reference_data | BattleEvent@L187.date | L187
+   EN: 8 AH / 630 CE
+   ms: 8 Hijrah / 630 Masihi
+   -> ratio 1.62 (21 vs 13 chars)
+[ru] reference_data | BattleEvent@L187.date | L187
+   EN: 8 AH / 630 CE
+   ru: 8 г. хиджры / 630 г. н.э.
+   -> ratio 1.92 (25 vs 13 chars)
+[de] reference_data | BattleEvent@L187.date | L187
+   EN: 8 AH / 630 CE
+   de: 8 n. Chr. / 630 n. Chr
+   -> ratio 1.69 (22 vs 13 chars)
+[fr] reference_data | BattleEvent@L187.outcome | L187
+   EN: Bloodless Victory
+   fr: Victoire sans effusion de sang
+   -> ratio 1.76 (30 vs 17 chars)
+[ms] reference_data | BattleEvent@L188.date | L188
+   EN: 8 AH / 630 CE
+   ms: 8 Hijrah / 630 Masihi
+   -> ratio 1.62 (21 vs 13 chars)
+[ru] reference_data | BattleEvent@L188.date | L188
+   EN: 8 AH / 630 CE
+   ru: 8 г. хиджры / 630 г. н.э.
+   -> ratio 1.92 (25 vs 13 chars)
+[de] reference_data | BattleEvent@L188.date | L188
+   EN: 8 AH / 630 CE
+   de: 8 n. Chr. / 630 n. Chr
+   -> ratio 1.69 (22 vs 13 chars)
+[ms] reference_data | BattleEvent@L189.date | L189
+   EN: 9 AH / 631 CE
+   ms: 9 Hijrah / 631 Masihi
+   -> ratio 1.62 (21 vs 13 chars)
+[zh] reference_data | BattleEvent@L189.date | L189
+   EN: 9 AH / 631 CE
+   zh: 伊斯兰历 9 年 / 公元 631 年
+   -> ratio 1.46 (19 vs 13 chars)
+[ru] reference_data | BattleEvent@L189.date | L189
+   EN: 9 AH / 631 CE
+   ru: 9 г. хиджры / 631 г. н. э.
+   -> ratio 2.00 (26 vs 13 chars)
+[de] reference_data | BattleEvent@L189.date | L189
+   EN: 9 AH / 631 CE
+   de: 9 n. Chr. / 631 n. Chr
+   -> ratio 1.69 (22 vs 13 chars)
+[sw] reference_data | BattleEvent@L189.type | L189
+   EN: Expedition
+   sw: Safari ya Kujifunza
+   -> ratio 1.90 (19 vs 10 chars)
+[fa] reference_data | TermEntry@L251.category | L251
+   EN: Study
+   fa: مطالعه کنید
+   -> ratio 2.20 (11 vs 5 chars)
+[de] reference_data | TermEntry@L256.category | L256
+   EN: Events
+   de: Veranstaltungen
+   -> ratio 2.50 (15 vs 6 chars)
+[fa] reference_data | TermEntry@L261.category | L261
+   EN: Study
+   fa: مطالعه کنید
+   -> ratio 2.20 (11 vs 5 chars)
+[fa] reference_data | TermEntry@L262.category | L262
+   EN: Study
+   fa: مطالعه کنید
+   -> ratio 2.20 (11 vs 5 chars)
+[de] reference_data | TermEntry@L265.category | L265
+   EN: Events
+   de: Veranstaltungen
+   -> ratio 2.50 (15 vs 6 chars)
+[id] reference_data | PersonEntry@L317.category | L317
+   EN: Early Converts
+   id: Orang yang Bertobat Awal
+   -> ratio 1.71 (24 vs 14 chars)
+[id] reference_data | PersonEntry@L318.category | L318
+   EN: Early Converts
+   id: Orang yang Bertobat Awal
+   -> ratio 1.71 (24 vs 14 chars)
+[id] reference_data | PersonEntry@L319.category | L319
+   EN: Early Converts
+   id: Orang yang Bertobat Awal
+   -> ratio 1.71 (24 vs 14 chars)

@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='utf-8' standalone='yes' ?>
+<map>
+    <string name="flutter.seerah:viewed_parts">[1]</string>
+    <long name="flutter.seerah:last_part" value="1" />
+    <boolean name="flutter.has_seen_welcome" value="true" />
+</map>

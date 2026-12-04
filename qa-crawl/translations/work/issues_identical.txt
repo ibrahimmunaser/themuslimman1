@@ -1,0 +1,4416 @@
+identical: 1103
+by lang: {'fr': 183, 'ms': 158, 'de': 198, 'id': 84, 'zh': 12, 'ru': 9, 'sw': 210, 'es': 160, 'tr': 26, 'hi': 10, 'ur': 11, 'bn': 26, 'fa': 16}
+by source: {'app_strings': 87, 'pack.phrases': 500, 'salah._p': 13, 'salah.morePhrases': 19, 'salah.extraPhrases': 85, 'salah.templates': 47, 'quran_strings': 18, 'dua_taxonomy': 12, 'facts.facts': 4, 'facts.miracles': 3, 'parts_data': 1, 'reference_data': 314}
+
+[fr] app_strings | qiblaShort | L23
+   EN: Qibla
+   fr: Qibla
+   -> hand==EN
+[ms] app_strings | ok | L344
+   EN: OK
+   ms: OK
+   -> pack.ui==EN
+[de] app_strings | ok | L344
+   EN: OK
+   de: OK
+   -> pack.ui==EN
+[id] app_strings | welcomeTitleLine1 | L400
+   EN: Complete Seerah
+   id: Complete Seerah
+   -> pack.ui==EN
+[ms] app_strings | welcomeTitleLine1 | L400
+   EN: Complete Seerah
+   ms: Complete Seerah
+   -> pack.ui==EN
+[zh] app_strings | welcomeTitleLine1 | L400
+   EN: Complete Seerah
+   zh: Complete Seerah
+   -> pack.ui==EN
+[ru] app_strings | welcomeTitleLine1 | L400
+   EN: Complete Seerah
+   ru: Complete Seerah
+   -> pack.ui==EN
+[sw] app_strings | welcomeTitleLine1 | L400
+   EN: Complete Seerah
+   sw: Complete Seerah
+   -> pack.ui==EN
+[es] app_strings | welcomeTitleLine1 | L400
+   EN: Complete Seerah
+   es: Complete Seerah
+   -> pack.ui==EN
+[de] app_strings | welcomeTitleLine1 | L400
+   EN: Complete Seerah
+   de: Complete Seerah
+   -> pack.ui==EN
+[tr] app_strings | welcomeTitleLine1 | L400
+   EN: Complete Seerah
+   tr: Complete Seerah
+   -> pack.ui==EN
+[hi] app_strings | welcomeTitleLine1 | L400
+   EN: Complete Seerah
+   hi: Complete Seerah
+   -> pack.ui==EN
+[ur] app_strings | welcomeTitleLine1 | L400
+   EN: Complete Seerah
+   ur: Complete Seerah
+   -> pack.ui==EN
+[bn] app_strings | welcomeTitleLine1 | L400
+   EN: Complete Seerah
+   bn: Complete Seerah
+   -> pack.ui==EN
+[fa] app_strings | welcomeTitleLine1 | L400
+   EN: Complete Seerah
+   fa: Complete Seerah
+   -> pack.ui==EN
+[id] app_strings | jazakAllahKhayran | L520
+   EN: JazakAllahu Khayran!
+   id: JazakAllahu Khayran!
+   -> pack.ui==EN
+[ms] app_strings | jazakAllahKhayran | L520
+   EN: JazakAllahu Khayran!
+   ms: JazakAllahu Khayran!
+   -> pack.ui==EN
+[sw] app_strings | jazakAllahKhayran | L520
+   EN: JazakAllahu Khayran!
+   sw: JazakAllahu Khayran!
+   -> pack.ui==EN
+[es] app_strings | jazakAllahKhayran | L520
+   EN: JazakAllahu Khayran!
+   es: JazakAllahu Khayran!
+   -> pack.ui==EN
+[de] app_strings | jazakAllahKhayran | L520
+   EN: JazakAllahu Khayran!
+   de: JazakAllahu Khayran!
+   -> pack.ui==EN
+[id] app_strings | assalamAlaykum | L1361
+   EN: As-salamu alaykum,
+   id: As-salamu alaykum,
+   -> pack.ui==EN
+[ms] app_strings | assalamAlaykum | L1361
+   EN: As-salamu alaykum,
+   ms: As-salamu alaykum,
+   -> pack.ui==EN
+[sw] app_strings | assalamAlaykum | L1361
+   EN: As-salamu alaykum,
+   sw: As-salamu alaykum,
+   -> pack.ui==EN
+[es] app_strings | assalamAlaykum | L1361
+   EN: As-salamu alaykum,
+   es: As-salamu alaykum,
+   -> pack.ui==EN
+[de] app_strings | assalamAlaykum | L1361
+   EN: As-salamu alaykum,
+   de: As-salamu alaykum,
+   -> pack.ui==EN
+[de] app_strings | student | L1366
+   EN: Student
+   de: Student
+   -> pack.ui==EN
+[ms] app_strings | eras | L1386
+   EN: Eras
+   ms: Eras
+   -> pack.ui==EN
+[es] app_strings | eras | L1386
+   EN: Eras
+   es: Eras
+   -> pack.ui==EN
+[sw] app_strings | infographics | L1598
+   EN: Infographics
+   sw: Infographics
+   -> pack.ui==EN
+[sw] app_strings | flashcards | L1635
+   EN: Flashcards
+   sw: Flashcards
+   -> pack.ui==EN
+[de] app_strings | quiz | L1650
+   EN: Quiz
+   de: Quiz
+   -> pack.ui==EN
+[de] app_strings | briefing | L1771
+   EN: Briefing
+   de: Briefing
+   -> pack.ui==EN
+[de] app_strings | medium | L1824
+   EN: Medium
+   de: Medium
+   -> pack.ui==EN
+[fr] app_strings | question | L1828
+   EN: QUESTION
+   fr: QUESTION
+   -> pack.ui==EN
+[fr] app_strings | pause | L1960
+   EN: Pause
+   fr: Pause
+   -> pack.ui==EN
+[de] app_strings | pause | L1960
+   EN: Pause
+   de: Pause
+   -> pack.ui==EN
+[fr] app_strings | standard | L1985
+   EN: Standard
+   fr: Standard
+   -> pack.ui==EN
+[ms] app_strings | standard | L1985
+   EN: Standard
+   ms: Standard
+   -> pack.ui==EN
+[de] app_strings | standard | L1985
+   EN: Standard
+   de: Standard
+   -> pack.ui==EN
+[de] app_strings | videos | L2005
+   EN: Videos
+   de: Videos
+   -> pack.ui==EN
+[fr] app_strings | audio | L2011
+   EN: Audio
+   fr: Audio
+   -> pack.ui==EN
+[id] app_strings | audio | L2011
+   EN: Audio
+   id: Audio
+   -> pack.ui==EN
+[ms] app_strings | audio | L2011
+   EN: Audio
+   ms: Audio
+   -> pack.ui==EN
+[es] app_strings | audio | L2011
+   EN: Audio
+   es: Audio
+   -> pack.ui==EN
+[de] app_strings | audio | L2011
+   EN: Audio
+   de: Audio
+   -> pack.ui==EN
+[fr] app_strings | briefings | L2017
+   EN: Briefings
+   fr: Briefings
+   -> pack.ui==EN
+[de] app_strings | briefings | L2017
+   EN: Briefings
+   de: Briefings
+   -> pack.ui==EN
+[sw] app_strings | mindmaps | L2038
+   EN: Mindmaps
+   sw: Mindmaps
+   -> pack.ui==EN
+[de] app_strings | mindmaps | L2038
+   EN: Mindmaps
+   de: Mindmaps
+   -> pack.ui==EN
+[fr] app_strings | guest | L2482
+   EN: Guest
+   fr: Guest
+   -> pack.ui==EN
+[id] app_strings | guest | L2482
+   EN: Guest
+   id: Guest
+   -> pack.ui==EN
+[ms] app_strings | guest | L2482
+   EN: Guest
+   ms: Guest
+   -> pack.ui==EN
+[zh] app_strings | guest | L2482
+   EN: Guest
+   zh: Guest
+   -> pack.ui==EN
+[ru] app_strings | guest | L2482
+   EN: Guest
+   ru: Guest
+   -> pack.ui==EN
+[sw] app_strings | guest | L2482
+   EN: Guest
+   sw: Guest
+   -> pack.ui==EN
+[es] app_strings | guest | L2482
+   EN: Guest
+   es: Guest
+   -> pack.ui==EN
+[de] app_strings | guest | L2482
+   EN: Guest
+   de: Guest
+   -> pack.ui==EN
+[tr] app_strings | guest | L2482
+   EN: Guest
+   tr: Guest
+   -> pack.ui==EN
+[hi] app_strings | guest | L2482
+   EN: Guest
+   hi: Guest
+   -> pack.ui==EN
+[ur] app_strings | guest | L2482
+   EN: Guest
+   ur: Guest
+   -> pack.ui==EN
+[bn] app_strings | guest | L2482
+   EN: Guest
+   bn: Guest
+   -> pack.ui==EN
+[fa] app_strings | guest | L2482
+   EN: Guest
+   fa: Guest
+   -> pack.ui==EN
+[id] app_strings | legal | L2641
+   EN: Legal
+   id: Legal
+   -> pack.ui==EN
+[es] app_strings | legal | L2641
+   EN: Legal
+   es: Legal
+   -> pack.ui==EN
+[de] app_strings | legal | L2641
+   EN: Legal
+   de: Legal
+   -> pack.ui==EN
+[fr] app_strings | versionLabel | L3239
+   EN: Version {v}
+   fr: Version {v}
+   -> pack.ui==EN
+[de] app_strings | versionLabel | L3239
+   EN: Version {v}
+   de: Version {v}
+   -> pack.ui==EN
+[de] app_strings | name | L3335
+   EN: Name
+   de: Name
+   -> pack.ui==EN
+[fr] app_strings | avatarLion | L3361
+   EN: Lion
+   fr: Lion
+   -> pack.ui==EN
+[id] app_strings | avatarTarget | L3363
+   EN: Target
+   id: Target
+   -> pack.ui==EN
+[sw] app_strings | avatarSparkle | L3365
+   EN: Sparkle
+   sw: Sparkle
+   -> pack.ui==EN
+[fr] app_strings | theMuslimMan | L3691
+   EN: The Muslim Man
+   fr: The Muslim Man
+   -> pack.ui==EN
+[id] app_strings | theMuslimMan | L3691
+   EN: The Muslim Man
+   id: The Muslim Man
+   -> pack.ui==EN
+[ms] app_strings | theMuslimMan | L3691
+   EN: The Muslim Man
+   ms: The Muslim Man
+   -> pack.ui==EN
+[zh] app_strings | theMuslimMan | L3691
+   EN: The Muslim Man
+   zh: The Muslim Man
+   -> pack.ui==EN
+[ru] app_strings | theMuslimMan | L3691
+   EN: The Muslim Man
+   ru: The Muslim Man
+   -> pack.ui==EN
+[sw] app_strings | theMuslimMan | L3691
+   EN: The Muslim Man
+   sw: The Muslim Man
+   -> pack.ui==EN
+[es] app_strings | theMuslimMan | L3691
+   EN: The Muslim Man
+   es: The Muslim Man
+   -> pack.ui==EN
+[de] app_strings | theMuslimMan | L3691
+   EN: The Muslim Man
+   de: The Muslim Man
+   -> pack.ui==EN
+[tr] app_strings | theMuslimMan | L3691
+   EN: The Muslim Man
+   tr: The Muslim Man
+   -> pack.ui==EN
+[hi] app_strings | theMuslimMan | L3691
+   EN: The Muslim Man
+   hi: The Muslim Man
+   -> pack.ui==EN
+[ur] app_strings | theMuslimMan | L3691
+   EN: The Muslim Man
+   ur: The Muslim Man
+   -> pack.ui==EN
+[bn] app_strings | theMuslimMan | L3691
+   EN: The Muslim Man
+   bn: The Muslim Man
+   -> pack.ui==EN
+[fa] app_strings | theMuslimMan | L3691
+   EN: The Muslim Man
+   fa: The Muslim Man
+   -> pack.ui==EN
+[sw] app_strings | duaTabTitle | L3700
+   EN: Dua
+   sw: Dua
+   -> hand==EN
+[tr] app_strings | duaTabTitle | L3700
+   EN: Dua
+   tr: Dua
+   -> hand==EN
+[sw] app_strings | duaSourceQuran | L3979
+   EN: Qur’an
+   sw: Qur’an
+   -> hand==EN
+[fr] pack.phrases | Badr | L0
+   EN: Badr
+   fr: Badr
+   -> pack.phrase==EN
+[sw] pack.phrases | Badr | L0
+   EN: Badr
+   sw: Badr
+   -> pack.phrase==EN
+[es] pack.phrases | Badr | L0
+   EN: Badr
+   es: Badr
+   -> pack.phrase==EN
+[de] pack.phrases | Badr | L0
+   EN: Badr
+   de: Badr
+   -> pack.phrase==EN
+[id] pack.phrases | Uhud | L0
+   EN: Uhud
+   id: Uhud
+   -> pack.phrase==EN
+[ms] pack.phrases | Uhud | L0
+   EN: Uhud
+   ms: Uhud
+   -> pack.phrase==EN
+[sw] pack.phrases | Uhud | L0
+   EN: Uhud
+   sw: Uhud
+   -> pack.phrase==EN
+[es] pack.phrases | Uhud | L0
+   EN: Uhud
+   es: Uhud
+   -> pack.phrase==EN
+[de] pack.phrases | Uhud | L0
+   EN: Uhud
+   de: Uhud
+   -> pack.phrase==EN
+[tr] pack.phrases | Uhud | L0
+   EN: Uhud
+   tr: Uhud
+   -> pack.phrase==EN
+[ms] pack.phrases | Islam Goes Global | L0
+   EN: Islam Goes Global
+   ms: Islam Goes Global
+   -> pack.phrase==EN
+[de] pack.phrases | Khadijah bint Khuwaylid | L0
+   EN: Khadijah bint Khuwaylid
+   de: Khadijah bint Khuwaylid
+   -> pack.phrase==EN
+[fr] pack.phrases | Sawdah bint Zam'ah | L0
+   EN: Sawdah bint Zam'ah
+   fr: Sawdah bint Zam'ah
+   -> pack.phrase==EN
+[es] pack.phrases | Sawdah bint Zam'ah | L0
+   EN: Sawdah bint Zam'ah
+   es: Sawdah bint Zam'ah
+   -> pack.phrase==EN
+[de] pack.phrases | Sawdah bint Zam'ah | L0
+   EN: Sawdah bint Zam'ah
+   de: Sawdah bint Zam'ah
+   -> pack.phrase==EN
+[tr] pack.phrases | Sawdah bint Zam'ah | L0
+   EN: Sawdah bint Zam'ah
+   tr: Sawdah bint Zam'ah
+   -> pack.phrase==EN
+[es] pack.phrases | Aishah bint Abi Bakr | L0
+   EN: Aishah bint Abi Bakr
+   es: Aishah bint Abi Bakr
+   -> pack.phrase==EN
+[de] pack.phrases | Aishah bint Abi Bakr | L0
+   EN: Aishah bint Abi Bakr
+   de: Aishah bint Abi Bakr
+   -> pack.phrase==EN
+[de] pack.phrases | Hafsah bint Umar | L0
+   EN: Hafsah bint Umar
+   de: Hafsah bint Umar
+   -> pack.phrase==EN
+[fr] pack.phrases | Zaynab bint Khuzaymah | L0
+   EN: Zaynab bint Khuzaymah
+   fr: Zaynab bint Khuzaymah
+   -> pack.phrase==EN
+[de] pack.phrases | Zaynab bint Khuzaymah | L0
+   EN: Zaynab bint Khuzaymah
+   de: Zaynab bint Khuzaymah
+   -> pack.phrase==EN
+[sw] pack.phrases | Umm Salamah | L0
+   EN: Umm Salamah
+   sw: Umm Salamah
+   -> pack.phrase==EN
+[de] pack.phrases | Umm Salamah | L0
+   EN: Umm Salamah
+   de: Umm Salamah
+   -> pack.phrase==EN
+[fr] pack.phrases | Zaynab bint Jahsh | L0
+   EN: Zaynab bint Jahsh
+   fr: Zaynab bint Jahsh
+   -> pack.phrase==EN
+[es] pack.phrases | Zaynab bint Jahsh | L0
+   EN: Zaynab bint Jahsh
+   es: Zaynab bint Jahsh
+   -> pack.phrase==EN
+[de] pack.phrases | Zaynab bint Jahsh | L0
+   EN: Zaynab bint Jahsh
+   de: Zaynab bint Jahsh
+   -> pack.phrase==EN
+[es] pack.phrases | Juwayriyah bint al-Harith | L0
+   EN: Juwayriyah bint al-Harith
+   es: Juwayriyah bint al-Harith
+   -> pack.phrase==EN
+[de] pack.phrases | Juwayriyah bint al-Harith | L0
+   EN: Juwayriyah bint al-Harith
+   de: Juwayriyah bint al-Harith
+   -> pack.phrase==EN
+[fr] pack.phrases | Umm Habibah | L0
+   EN: Umm Habibah
+   fr: Umm Habibah
+   -> pack.phrase==EN
+[sw] pack.phrases | Umm Habibah | L0
+   EN: Umm Habibah
+   sw: Umm Habibah
+   -> pack.phrase==EN
+[de] pack.phrases | Umm Habibah | L0
+   EN: Umm Habibah
+   de: Umm Habibah
+   -> pack.phrase==EN
+[fr] pack.phrases | Safiyyah bint Huyayy | L0
+   EN: Safiyyah bint Huyayy
+   fr: Safiyyah bint Huyayy
+   -> pack.phrase==EN
+[es] pack.phrases | Safiyyah bint Huyayy | L0
+   EN: Safiyyah bint Huyayy
+   es: Safiyyah bint Huyayy
+   -> pack.phrase==EN
+[de] pack.phrases | Safiyyah bint Huyayy | L0
+   EN: Safiyyah bint Huyayy
+   de: Safiyyah bint Huyayy
+   -> pack.phrase==EN
+[es] pack.phrases | Maymunah bint al-Harith | L0
+   EN: Maymunah bint al-Harith
+   es: Maymunah bint al-Harith
+   -> pack.phrase==EN
+[de] pack.phrases | Maymunah bint al-Harith | L0
+   EN: Maymunah bint al-Harith
+   de: Maymunah bint al-Harith
+   -> pack.phrase==EN
+[sw] pack.phrases | Umm Kulthum | L0
+   EN: Umm Kulthum
+   sw: Umm Kulthum
+   -> pack.phrase==EN
+[es] pack.phrases | Umm Kulthum | L0
+   EN: Umm Kulthum
+   es: Umm Kulthum
+   -> pack.phrase==EN
+[de] pack.phrases | Umm Kulthum | L0
+   EN: Umm Kulthum
+   de: Umm Kulthum
+   -> pack.phrase==EN
+[id] pack.phrases | Abdullah | L0
+   EN: Abdullah
+   id: Abdullah
+   -> pack.phrase==EN
+[ms] pack.phrases | Abdullah | L0
+   EN: Abdullah
+   ms: Abdullah
+   -> pack.phrase==EN
+[sw] pack.phrases | Abdullah | L0
+   EN: Abdullah
+   sw: Abdullah
+   -> pack.phrase==EN
+[de] pack.phrases | Abdullah | L0
+   EN: Abdullah
+   de: Abdullah
+   -> pack.phrase==EN
+[tr] pack.phrases | Abdullah | L0
+   EN: Abdullah
+   tr: Abdullah
+   -> pack.phrase==EN
+[sw] pack.phrases | Qur'an | L0
+   EN: Qur'an
+   sw: Qur'an
+   -> pack.phrase==EN
+[ms] pack.phrases | Sahih al-Bukhari | L0
+   EN: Sahih al-Bukhari
+   ms: Sahih al-Bukhari
+   -> pack.phrase==EN
+[sw] pack.phrases | Sahih al-Bukhari | L0
+   EN: Sahih al-Bukhari
+   sw: Sahih al-Bukhari
+   -> pack.phrase==EN
+[de] pack.phrases | Sahih al-Bukhari | L0
+   EN: Sahih al-Bukhari
+   de: Sahih al-Bukhari
+   -> pack.phrase==EN
+[ms] pack.phrases | Sahih Muslim | L0
+   EN: Sahih Muslim
+   ms: Sahih Muslim
+   -> pack.phrase==EN
+[sw] pack.phrases | Sahih Muslim | L0
+   EN: Sahih Muslim
+   sw: Sahih Muslim
+   -> pack.phrase==EN
+[de] pack.phrases | Sahih Muslim | L0
+   EN: Sahih Muslim
+   de: Sahih Muslim
+   -> pack.phrase==EN
+[id] pack.phrases | Hijrah | L0
+   EN: Hijrah
+   id: Hijrah
+   -> pack.phrase==EN
+[ms] pack.phrases | Hijrah | L0
+   EN: Hijrah
+   ms: Hijrah
+   -> pack.phrase==EN
+[sw] pack.phrases | Hijrah | L0
+   EN: Hijrah
+   sw: Hijrah
+   -> pack.phrase==EN
+[fr] pack.phrases | Quraysh | L0
+   EN: Quraysh
+   fr: Quraysh
+   -> pack.phrase==EN
+[es] pack.phrases | Quraysh | L0
+   EN: Quraysh
+   es: Quraysh
+   -> pack.phrase==EN
+[de] pack.phrases | Quraysh | L0
+   EN: Quraysh
+   de: Quraysh
+   -> pack.phrase==EN
+[id] pack.phrases | Ka'bah | L0
+   EN: Ka'bah
+   id: Ka'bah
+   -> pack.phrase==EN
+[de] pack.phrases | Ka'bah | L0
+   EN: Ka'bah
+   de: Ka'bah
+   -> pack.phrase==EN
+[fr] pack.phrases | Da'wah | L0
+   EN: Da'wah
+   fr: Da'wah
+   -> pack.phrase==EN
+[sw] pack.phrases | Da'wah | L0
+   EN: Da'wah
+   sw: Da'wah
+   -> pack.phrase==EN
+[es] pack.phrases | Da'wah | L0
+   EN: Da'wah
+   es: Da'wah
+   -> pack.phrase==EN
+[de] pack.phrases | Da'wah | L0
+   EN: Da'wah
+   de: Da'wah
+   -> pack.phrase==EN
+[fr] pack.phrases | Ghazwah | L0
+   EN: Ghazwah
+   fr: Ghazwah
+   -> pack.phrase==EN
+[id] pack.phrases | Ghazwah | L0
+   EN: Ghazwah
+   id: Ghazwah
+   -> pack.phrase==EN
+[ms] pack.phrases | Ghazwah | L0
+   EN: Ghazwah
+   ms: Ghazwah
+   -> pack.phrase==EN
+[sw] pack.phrases | Ghazwah | L0
+   EN: Ghazwah
+   sw: Ghazwah
+   -> pack.phrase==EN
+[es] pack.phrases | Ghazwah | L0
+   EN: Ghazwah
+   es: Ghazwah
+   -> pack.phrase==EN
+[de] pack.phrases | Ghazwah | L0
+   EN: Ghazwah
+   de: Ghazwah
+   -> pack.phrase==EN
+[id] pack.phrases | Sariyyah | L0
+   EN: Sariyyah
+   id: Sariyyah
+   -> pack.phrase==EN
+[ms] pack.phrases | Sariyyah | L0
+   EN: Sariyyah
+   ms: Sariyyah
+   -> pack.phrase==EN
+[sw] pack.phrases | Sariyyah | L0
+   EN: Sariyyah
+   sw: Sariyyah
+   -> pack.phrase==EN
+[de] pack.phrases | Sariyyah | L0
+   EN: Sariyyah
+   de: Sariyyah
+   -> pack.phrase==EN
+[tr] pack.phrases | Sariyyah | L0
+   EN: Sariyyah
+   tr: Sariyyah
+   -> pack.phrase==EN
+[fr] pack.phrases | Ansar | L0
+   EN: Ansar
+   fr: Ansar
+   -> pack.phrase==EN
+[id] pack.phrases | Ansar | L0
+   EN: Ansar
+   id: Ansar
+   -> pack.phrase==EN
+[ms] pack.phrases | Ansar | L0
+   EN: Ansar
+   ms: Ansar
+   -> pack.phrase==EN
+[de] pack.phrases | Ansar | L0
+   EN: Ansar
+   de: Ansar
+   -> pack.phrase==EN
+[fr] pack.phrases | Muhajirun | L0
+   EN: Muhajirun
+   fr: Muhajirun
+   -> pack.phrase==EN
+[ms] pack.phrases | Muhajirun | L0
+   EN: Muhajirun
+   ms: Muhajirun
+   -> pack.phrase==EN
+[sw] pack.phrases | Muhajirun | L0
+   EN: Muhajirun
+   sw: Muhajirun
+   -> pack.phrase==EN
+[es] pack.phrases | Muhajirun | L0
+   EN: Muhajirun
+   es: Muhajirun
+   -> pack.phrase==EN
+[de] pack.phrases | Muhajirun | L0
+   EN: Muhajirun
+   de: Muhajirun
+   -> pack.phrase==EN
+[ms] pack.phrases | Al-Masjid al-Haram | L0
+   EN: Al-Masjid al-Haram
+   ms: Al-Masjid al-Haram
+   -> pack.phrase==EN
+[sw] pack.phrases | Al-Masjid al-Haram | L0
+   EN: Al-Masjid al-Haram
+   sw: Al-Masjid al-Haram
+   -> pack.phrase==EN
+[es] pack.phrases | Al-Masjid al-Haram | L0
+   EN: Al-Masjid al-Haram
+   es: Al-Masjid al-Haram
+   -> pack.phrase==EN
+[de] pack.phrases | Al-Masjid al-Haram | L0
+   EN: Al-Masjid al-Haram
+   de: Al-Masjid al-Haram
+   -> pack.phrase==EN
+[fr] pack.phrases | Hudaybiyyah | L0
+   EN: Hudaybiyyah
+   fr: Hudaybiyyah
+   -> pack.phrase==EN
+[id] pack.phrases | Hudaybiyyah | L0
+   EN: Hudaybiyyah
+   id: Hudaybiyyah
+   -> pack.phrase==EN
+[ms] pack.phrases | Hudaybiyyah | L0
+   EN: Hudaybiyyah
+   ms: Hudaybiyyah
+   -> pack.phrase==EN
+[sw] pack.phrases | Hudaybiyyah | L0
+   EN: Hudaybiyyah
+   sw: Hudaybiyyah
+   -> pack.phrase==EN
+[es] pack.phrases | Hudaybiyyah | L0
+   EN: Hudaybiyyah
+   es: Hudaybiyyah
+   -> pack.phrase==EN
+[de] pack.phrases | Hudaybiyyah | L0
+   EN: Hudaybiyyah
+   de: Hudaybiyyah
+   -> pack.phrase==EN
+[fr] pack.phrases | Khaybar | L0
+   EN: Khaybar
+   fr: Khaybar
+   -> pack.phrase==EN
+[ms] pack.phrases | Khaybar | L0
+   EN: Khaybar
+   ms: Khaybar
+   -> pack.phrase==EN
+[sw] pack.phrases | Khaybar | L0
+   EN: Khaybar
+   sw: Khaybar
+   -> pack.phrase==EN
+[de] pack.phrases | Khaybar | L0
+   EN: Khaybar
+   de: Khaybar
+   -> pack.phrase==EN
+[ms] pack.phrases | Ta'if | L0
+   EN: Ta'if
+   ms: Ta'if
+   -> pack.phrase==EN
+[sw] pack.phrases | Ta'if | L0
+   EN: Ta'if
+   sw: Ta'if
+   -> pack.phrase==EN
+[tr] pack.phrases | Ta'if | L0
+   EN: Ta'if
+   tr: Ta'if
+   -> pack.phrase==EN
+[fr] pack.phrases | Banu Hashim | L0
+   EN: Banu Hashim
+   fr: Banu Hashim
+   -> pack.phrase==EN
+[sw] pack.phrases | Banu Hashim | L0
+   EN: Banu Hashim
+   sw: Banu Hashim
+   -> pack.phrase==EN
+[es] pack.phrases | Banu Hashim | L0
+   EN: Banu Hashim
+   es: Banu Hashim
+   -> pack.phrase==EN
+[de] pack.phrases | Banu Hashim | L0
+   EN: Banu Hashim
+   de: Banu Hashim
+   -> pack.phrase==EN
+[sw] pack.phrases | Banu Makhzum | L0
+   EN: Banu Makhzum
+   sw: Banu Makhzum
+   -> pack.phrase==EN
+[es] pack.phrases | Banu Makhzum | L0
+   EN: Banu Makhzum
+   es: Banu Makhzum
+   -> pack.phrase==EN
+[de] pack.phrases | Banu Makhzum | L0
+   EN: Banu Makhzum
+   de: Banu Makhzum
+   -> pack.phrase==EN
+[sw] pack.phrases | Banu Asad | L0
+   EN: Banu Asad
+   sw: Banu Asad
+   -> pack.phrase==EN
+[es] pack.phrases | Banu Asad | L0
+   EN: Banu Asad
+   es: Banu Asad
+   -> pack.phrase==EN
+[de] pack.phrases | Banu Asad | L0
+   EN: Banu Asad
+   de: Banu Asad
+   -> pack.phrase==EN
+[fr] pack.phrases | Banu Zuhrah | L0
+   EN: Banu Zuhrah
+   fr: Banu Zuhrah
+   -> pack.phrase==EN
+[ms] pack.phrases | Banu Zuhrah | L0
+   EN: Banu Zuhrah
+   ms: Banu Zuhrah
+   -> pack.phrase==EN
+[sw] pack.phrases | Banu Zuhrah | L0
+   EN: Banu Zuhrah
+   sw: Banu Zuhrah
+   -> pack.phrase==EN
+[de] pack.phrases | Banu Zuhrah | L0
+   EN: Banu Zuhrah
+   de: Banu Zuhrah
+   -> pack.phrase==EN
+[fr] pack.phrases | Banu Taym | L0
+   EN: Banu Taym
+   fr: Banu Taym
+   -> pack.phrase==EN
+[sw] pack.phrases | Banu Taym | L0
+   EN: Banu Taym
+   sw: Banu Taym
+   -> pack.phrase==EN
+[de] pack.phrases | Banu Taym | L0
+   EN: Banu Taym
+   de: Banu Taym
+   -> pack.phrase==EN
+[tr] pack.phrases | Banu Taym | L0
+   EN: Banu Taym
+   tr: Banu Taym
+   -> pack.phrase==EN
+[fr] pack.phrases | Banu Adi | L0
+   EN: Banu Adi
+   fr: Banu Adi
+   -> pack.phrase==EN
+[sw] pack.phrases | Banu Adi | L0
+   EN: Banu Adi
+   sw: Banu Adi
+   -> pack.phrase==EN
+[de] pack.phrases | Banu Adi | L0
+   EN: Banu Adi
+   de: Banu Adi
+   -> pack.phrase==EN
+[fr] pack.phrases | Banu Nadir | L0
+   EN: Banu Nadir
+   fr: Banu Nadir
+   -> pack.phrase==EN
+[id] pack.phrases | Banu Nadir | L0
+   EN: Banu Nadir
+   id: Banu Nadir
+   -> pack.phrase==EN
+[sw] pack.phrases | Banu Nadir | L0
+   EN: Banu Nadir
+   sw: Banu Nadir
+   -> pack.phrase==EN
+[es] pack.phrases | Banu Nadir | L0
+   EN: Banu Nadir
+   es: Banu Nadir
+   -> pack.phrase==EN
+[de] pack.phrases | Banu Nadir | L0
+   EN: Banu Nadir
+   de: Banu Nadir
+   -> pack.phrase==EN
+[tr] pack.phrases | Banu Nadir | L0
+   EN: Banu Nadir
+   tr: Banu Nadir
+   -> pack.phrase==EN
+[id] pack.phrases | Muhammad ﷺ | L0
+   EN: Muhammad ﷺ
+   id: Muhammad ﷺ
+   -> pack.phrase==EN
+[ms] pack.phrases | Muhammad ﷺ | L0
+   EN: Muhammad ﷺ
+   ms: Muhammad ﷺ
+   -> pack.phrase==EN
+[sw] pack.phrases | Muhammad ﷺ | L0
+   EN: Muhammad ﷺ
+   sw: Muhammad ﷺ
+   -> pack.phrase==EN
+[es] pack.phrases | Muhammad ﷺ | L0
+   EN: Muhammad ﷺ
+   es: Muhammad ﷺ
+   -> pack.phrase==EN
+[de] pack.phrases | Muhammad ﷺ | L0
+   EN: Muhammad ﷺ
+   de: Muhammad ﷺ
+   -> pack.phrase==EN
+[fr] pack.phrases | Abd Manaf | L0
+   EN: Abd Manaf
+   fr: Abd Manaf
+   -> pack.phrase==EN
+[id] pack.phrases | Abd Manaf | L0
+   EN: Abd Manaf
+   id: Abd Manaf
+   -> pack.phrase==EN
+[ms] pack.phrases | Abd Manaf | L0
+   EN: Abd Manaf
+   ms: Abd Manaf
+   -> pack.phrase==EN
+[sw] pack.phrases | Abd Manaf | L0
+   EN: Abd Manaf
+   sw: Abd Manaf
+   -> pack.phrase==EN
+[es] pack.phrases | Abd Manaf | L0
+   EN: Abd Manaf
+   es: Abd Manaf
+   -> pack.phrase==EN
+[de] pack.phrases | Abd Manaf | L0
+   EN: Abd Manaf
+   de: Abd Manaf
+   -> pack.phrase==EN
+[tr] pack.phrases | Abd Manaf | L0
+   EN: Abd Manaf
+   tr: Abd Manaf
+   -> pack.phrase==EN
+[fr] pack.phrases | Qusayy | L0
+   EN: Qusayy
+   fr: Qusayy
+   -> pack.phrase==EN
+[id] pack.phrases | Qusayy | L0
+   EN: Qusayy
+   id: Qusayy
+   -> pack.phrase==EN
+[ms] pack.phrases | Qusayy | L0
+   EN: Qusayy
+   ms: Qusayy
+   -> pack.phrase==EN
+[sw] pack.phrases | Qusayy | L0
+   EN: Qusayy
+   sw: Qusayy
+   -> pack.phrase==EN
+[es] pack.phrases | Qusayy | L0
+   EN: Qusayy
+   es: Qusayy
+   -> pack.phrase==EN
+[de] pack.phrases | Qusayy | L0
+   EN: Qusayy
+   de: Qusayy
+   -> pack.phrase==EN
+[fr] pack.phrases | Jahiliyyah | L0
+   EN: Jahiliyyah
+   fr: Jahiliyyah
+   -> pack.phrase==EN
+[ms] pack.phrases | Jahiliyyah | L0
+   EN: Jahiliyyah
+   ms: Jahiliyyah
+   -> pack.phrase==EN
+[sw] pack.phrases | Jahiliyyah | L0
+   EN: Jahiliyyah
+   sw: Jahiliyyah
+   -> pack.phrase==EN
+[es] pack.phrases | Jahiliyyah | L0
+   EN: Jahiliyyah
+   es: Jahiliyyah
+   -> pack.phrase==EN
+[de] pack.phrases | Jahiliyyah | L0
+   EN: Jahiliyyah
+   de: Jahiliyyah
+   -> pack.phrase==EN
+[fr] pack.phrases | Providence | L0
+   EN: Providence
+   fr: Providence
+   -> pack.phrase==EN
+[sw] pack.phrases | Providence | L0
+   EN: Providence
+   sw: Providence
+   -> pack.phrase==EN
+[fr] pack.phrases | Iqra | L0
+   EN: Iqra
+   fr: Iqra
+   -> pack.phrase==EN
+[id] pack.phrases | Iqra | L0
+   EN: Iqra
+   id: Iqra
+   -> pack.phrase==EN
+[ms] pack.phrases | Iqra | L0
+   EN: Iqra
+   ms: Iqra
+   -> pack.phrase==EN
+[sw] pack.phrases | Iqra | L0
+   EN: Iqra
+   sw: Iqra
+   -> pack.phrase==EN
+[es] pack.phrases | Iqra | L0
+   EN: Iqra
+   es: Iqra
+   -> pack.phrase==EN
+[de] pack.phrases | Iqra | L0
+   EN: Iqra
+   de: Iqra
+   -> pack.phrase==EN
+[fr] pack.phrases | Migration | L0
+   EN: Migration
+   fr: Migration
+   -> pack.phrase==EN
+[de] pack.phrases | Migration | L0
+   EN: Migration
+   de: Migration
+   -> pack.phrase==EN
+[fr] pack.phrases | Constitution | L0
+   EN: Constitution
+   fr: Constitution
+   -> pack.phrase==EN
+[fr] pack.phrases | Expansion | L0
+   EN: Expansion
+   fr: Expansion
+   -> pack.phrase==EN
+[ms] pack.phrases | Abu Sufyan ibn Harb ؓ | L0
+   EN: Abu Sufyan ibn Harb ؓ
+   ms: Abu Sufyan ibn Harb ؓ
+   -> pack.phrase==EN
+[sw] pack.phrases | Abu Sufyan ibn Harb ؓ | L0
+   EN: Abu Sufyan ibn Harb ؓ
+   sw: Abu Sufyan ibn Harb ؓ
+   -> pack.phrase==EN
+[es] pack.phrases | Abu Sufyan ibn Harb ؓ | L0
+   EN: Abu Sufyan ibn Harb ؓ
+   es: Abu Sufyan ibn Harb ؓ
+   -> pack.phrase==EN
+[de] pack.phrases | Abu Sufyan ibn Harb ؓ | L0
+   EN: Abu Sufyan ibn Harb ؓ
+   de: Abu Sufyan ibn Harb ؓ
+   -> pack.phrase==EN
+[fr] pack.phrases | Khalid ibn al-Walid ؓ | L0
+   EN: Khalid ibn al-Walid ؓ
+   fr: Khalid ibn al-Walid ؓ
+   -> pack.phrase==EN
+[ms] pack.phrases | Khalid ibn al-Walid ؓ | L0
+   EN: Khalid ibn al-Walid ؓ
+   ms: Khalid ibn al-Walid ؓ
+   -> pack.phrase==EN
+[sw] pack.phrases | Khalid ibn al-Walid ؓ | L0
+   EN: Khalid ibn al-Walid ؓ
+   sw: Khalid ibn al-Walid ؓ
+   -> pack.phrase==EN
+[es] pack.phrases | Khalid ibn al-Walid ؓ | L0
+   EN: Khalid ibn al-Walid ؓ
+   es: Khalid ibn al-Walid ؓ
+   -> pack.phrase==EN
+[de] pack.phrases | Khalid ibn al-Walid ؓ | L0
+   EN: Khalid ibn al-Walid ؓ
+   de: Khalid ibn al-Walid ؓ
+   -> pack.phrase==EN
+[id] pack.phrases | Makkah al-Mukarramah | L0
+   EN: Makkah al-Mukarramah
+   id: Makkah al-Mukarramah
+   -> pack.phrase==EN
+[ms] pack.phrases | Makkah al-Mukarramah | L0
+   EN: Makkah al-Mukarramah
+   ms: Makkah al-Mukarramah
+   -> pack.phrase==EN
+[sw] pack.phrases | Makkah al-Mukarramah | L0
+   EN: Makkah al-Mukarramah
+   sw: Makkah al-Mukarramah
+   -> pack.phrase==EN
+[id] pack.phrases | Madinah al-Munawwarah | L0
+   EN: Madinah al-Munawwarah
+   id: Madinah al-Munawwarah
+   -> pack.phrase==EN
+[ms] pack.phrases | Madinah al-Munawwarah | L0
+   EN: Madinah al-Munawwarah
+   ms: Madinah al-Munawwarah
+   -> pack.phrase==EN
+[id] pack.phrases | Al-Masjid al-Nabawi | L0
+   EN: Al-Masjid al-Nabawi
+   id: Al-Masjid al-Nabawi
+   -> pack.phrase==EN
+[ms] pack.phrases | Al-Masjid al-Nabawi | L0
+   EN: Al-Masjid al-Nabawi
+   ms: Al-Masjid al-Nabawi
+   -> pack.phrase==EN
+[sw] pack.phrases | Al-Masjid al-Nabawi | L0
+   EN: Al-Masjid al-Nabawi
+   sw: Al-Masjid al-Nabawi
+   -> pack.phrase==EN
+[es] pack.phrases | Al-Masjid al-Nabawi | L0
+   EN: Al-Masjid al-Nabawi
+   es: Al-Masjid al-Nabawi
+   -> pack.phrase==EN
+[de] pack.phrases | Al-Masjid al-Nabawi | L0
+   EN: Al-Masjid al-Nabawi
+   de: Al-Masjid al-Nabawi
+   -> pack.phrase==EN
+[ms] pack.phrases | Abyssinia (Ethiopia) | L0
+   EN: Abyssinia (Ethiopia)
+   ms: Abyssinia (Ethiopia)
+   -> pack.phrase==EN
+[sw] pack.phrases | Abyssinia (Ethiopia) | L0
+   EN: Abyssinia (Ethiopia)
+   sw: Abyssinia (Ethiopia)
+   -> pack.phrase==EN
+[ms] pack.phrases | Jerusalem (Al-Quds) | L0
+   EN: Jerusalem (Al-Quds)
+   ms: Jerusalem (Al-Quds)
+   -> pack.phrase==EN
+[sw] pack.phrases | Jerusalem (Al-Quds) | L0
+   EN: Jerusalem (Al-Quds)
+   sw: Jerusalem (Al-Quds)
+   -> pack.phrase==EN
+[de] pack.phrases | Jerusalem (Al-Quds) | L0
+   EN: Jerusalem (Al-Quds)
+   de: Jerusalem (Al-Quds)
+   -> pack.phrase==EN
+[de] pack.phrases | wivesOfProphet | L0
+   EN: wivesOfProphet
+   de: wivesOfProphet
+   -> pack.phrase==EN
+[id] pack.phrases | hadChildrenWithProphet | L0
+   EN: hadChildrenWithProphet
+   id: hadChildrenWithProphet
+   -> pack.phrase==EN
+[de] pack.phrases | hadChildrenWithProphet | L0
+   EN: hadChildrenWithProphet
+   de: hadChildrenWithProphet
+   -> pack.phrase==EN
+[bn] pack.phrases | hadChildrenWithProphet | L0
+   EN: hadChildrenWithProphet
+   bn: hadChildrenWithProphet
+   -> pack.phrase==EN
+[de] pack.phrases | motherLabel | L0
+   EN: motherLabel
+   de: motherLabel
+   -> pack.phrase==EN
+[fr] pack.phrases | rayhanaNote | L0
+   EN: rayhanaNote
+   fr: rayhanaNote
+   -> pack.phrase==EN
+[sw] pack.phrases | rayhanaNote | L0
+   EN: rayhanaNote
+   sw: rayhanaNote
+   -> pack.phrase==EN
+[ur] pack.phrases | rayhanaNote | L0
+   EN: rayhanaNote
+   ur: rayhanaNote
+   -> pack.phrase==EN
+[fa] pack.phrases | rayhanaNote | L0
+   EN: rayhanaNote
+   fa: rayhanaNote
+   -> pack.phrase==EN
+[id] pack.phrases | timelineOfSeerah | L0
+   EN: timelineOfSeerah
+   id: timelineOfSeerah
+   -> pack.phrase==EN
+[de] pack.phrases | timelineOfSeerah | L0
+   EN: timelineOfSeerah
+   de: timelineOfSeerah
+   -> pack.phrase==EN
+[de] pack.phrases | searchPeopleEllipsis | L0
+   EN: searchPeopleEllipsis
+   de: searchPeopleEllipsis
+   -> pack.phrase==EN
+[ms] pack.phrases | clearSearch | L0
+   EN: clearSearch
+   ms: clearSearch
+   -> pack.phrase==EN
+[sw] pack.phrases | clearSearch | L0
+   EN: clearSearch
+   sw: clearSearch
+   -> pack.phrase==EN
+[fa] pack.phrases | clearSearch | L0
+   EN: clearSearch
+   fa: clearSearch
+   -> pack.phrase==EN
+[ru] pack.phrases | noResultsFound | L0
+   EN: noResultsFound
+   ru: noResultsFound
+   -> pack.phrase==EN
+[sw] pack.phrases | noResultsFound | L0
+   EN: noResultsFound
+   sw: noResultsFound
+   -> pack.phrase==EN
+[de] pack.phrases | noResultsFound | L0
+   EN: noResultsFound
+   de: noResultsFound
+   -> pack.phrase==EN
+[fa] pack.phrases | battlesExpeditions | L0
+   EN: battlesExpeditions
+   fa: battlesExpeditions
+   -> pack.phrase==EN
+[ms] pack.phrases | majorMilitaryEvents | L0
+   EN: majorMilitaryEvents
+   ms: majorMilitaryEvents
+   -> pack.phrase==EN
+[ms] pack.phrases | verifiedNarrations | L0
+   EN: verifiedNarrations
+   ms: verifiedNarrations
+   -> pack.phrase==EN
+[fr] pack.phrases | sourceVerificationBody | L0
+   EN: sourceVerificationBody
+   fr: sourceVerificationBody
+   -> pack.phrase==EN
+[id] pack.phrases | sourceVerificationBody | L0
+   EN: sourceVerificationBody
+   id: sourceVerificationBody
+   -> pack.phrase==EN
+[ms] pack.phrases | sourceVerificationBody | L0
+   EN: sourceVerificationBody
+   ms: sourceVerificationBody
+   -> pack.phrase==EN
+[sw] pack.phrases | sourceVerificationBody | L0
+   EN: sourceVerificationBody
+   sw: sourceVerificationBody
+   -> pack.phrase==EN
+[de] pack.phrases | sourceVerificationBody | L0
+   EN: sourceVerificationBody
+   de: sourceVerificationBody
+   -> pack.phrase==EN
+[bn] pack.phrases | sourceVerificationBody | L0
+   EN: sourceVerificationBody
+   bn: sourceVerificationBody
+   -> pack.phrase==EN
+[fa] pack.phrases | sourceVerificationBody | L0
+   EN: sourceVerificationBody
+   fa: sourceVerificationBody
+   -> pack.phrase==EN
+[ms] pack.phrases | Qur | L0
+   EN: Qur
+   ms: Qur
+   -> pack.phrase==EN
+[sw] pack.phrases | Qur | L0
+   EN: Qur
+   sw: Qur
+   -> pack.phrase==EN
+[ms] pack.phrases | placesAndMaps | L0
+   EN: placesAndMaps
+   ms: placesAndMaps
+   -> pack.phrase==EN
+[fr] pack.phrases | keyCitiesRoutes | L0
+   EN: keyCitiesRoutes
+   fr: keyCitiesRoutes
+   -> pack.phrase==EN
+[ms] pack.phrases | keyCitiesRoutes | L0
+   EN: keyCitiesRoutes
+   ms: keyCitiesRoutes
+   -> pack.phrase==EN
+[sw] pack.phrases | keyCitiesRoutes | L0
+   EN: keyCitiesRoutes
+   sw: keyCitiesRoutes
+   -> pack.phrase==EN
+[de] pack.phrases | keyCitiesRoutes | L0
+   EN: keyCitiesRoutes
+   de: keyCitiesRoutes
+   -> pack.phrase==EN
+[hi] pack.phrases | keyCitiesRoutes | L0
+   EN: keyCitiesRoutes
+   hi: keyCitiesRoutes
+   -> pack.phrase==EN
+[fa] pack.phrases | keyCitiesRoutes | L0
+   EN: keyCitiesRoutes
+   fa: keyCitiesRoutes
+   -> pack.phrase==EN
+[de] pack.phrases | tribesAndLineage | L0
+   EN: tribesAndLineage
+   de: tribesAndLineage
+   -> pack.phrase==EN
+[sw] pack.phrases | prophetLineageAndTribes | L0
+   EN: prophetLineageAndTribes
+   sw: prophetLineageAndTribes
+   -> pack.phrase==EN
+[de] pack.phrases | prophetLineageAndTribes | L0
+   EN: prophetLineageAndTribes
+   de: prophetLineageAndTribes
+   -> pack.phrase==EN
+[fa] pack.phrases | prophetLineageAndTribes | L0
+   EN: prophetLineageAndTribes
+   fa: prophetLineageAndTribes
+   -> pack.phrase==EN
+[de] pack.phrases | prophetLineageSummary | L0
+   EN: prophetLineageSummary
+   de: prophetLineageSummary
+   -> pack.phrase==EN
+[bn] pack.phrases | prophetLineageSummary | L0
+   EN: prophetLineageSummary
+   bn: prophetLineageSummary
+   -> pack.phrase==EN
+[fa] pack.phrases | prophetLineageSummary | L0
+   EN: prophetLineageSummary
+   fa: prophetLineageSummary
+   -> pack.phrase==EN
+[ms] pack.phrases | qurayshClansMakkah | L0
+   EN: qurayshClansMakkah
+   ms: qurayshClansMakkah
+   -> pack.phrase==EN
+[sw] pack.phrases | qurayshClansMakkah | L0
+   EN: qurayshClansMakkah
+   sw: qurayshClansMakkah
+   -> pack.phrase==EN
+[de] pack.phrases | qurayshClansMakkah | L0
+   EN: qurayshClansMakkah
+   de: qurayshClansMakkah
+   -> pack.phrase==EN
+[hi] pack.phrases | qurayshClansMakkah | L0
+   EN: qurayshClansMakkah
+   hi: qurayshClansMakkah
+   -> pack.phrase==EN
+[ur] pack.phrases | qurayshClansMakkah | L0
+   EN: qurayshClansMakkah
+   ur: qurayshClansMakkah
+   -> pack.phrase==EN
+[bn] pack.phrases | qurayshClansMakkah | L0
+   EN: qurayshClansMakkah
+   bn: qurayshClansMakkah
+   -> pack.phrase==EN
+[fr] pack.phrases | Banu Umayya | L0
+   EN: Banu Umayya
+   fr: Banu Umayya
+   -> pack.phrase==EN
+[sw] pack.phrases | Banu Umayya | L0
+   EN: Banu Umayya
+   sw: Banu Umayya
+   -> pack.phrase==EN
+[es] pack.phrases | Banu Umayya | L0
+   EN: Banu Umayya
+   es: Banu Umayya
+   -> pack.phrase==EN
+[de] pack.phrases | Banu Umayya | L0
+   EN: Banu Umayya
+   de: Banu Umayya
+   -> pack.phrase==EN
+[ms] pack.phrases | majorTribesMadinahAnsar | L0
+   EN: majorTribesMadinahAnsar
+   ms: majorTribesMadinahAnsar
+   -> pack.phrase==EN
+[fr] pack.phrases | Banu Aws | L0
+   EN: Banu Aws
+   fr: Banu Aws
+   -> pack.phrase==EN
+[id] pack.phrases | Banu Aws | L0
+   EN: Banu Aws
+   id: Banu Aws
+   -> pack.phrase==EN
+[sw] pack.phrases | Banu Aws | L0
+   EN: Banu Aws
+   sw: Banu Aws
+   -> pack.phrase==EN
+[es] pack.phrases | Banu Aws | L0
+   EN: Banu Aws
+   es: Banu Aws
+   -> pack.phrase==EN
+[de] pack.phrases | Banu Aws | L0
+   EN: Banu Aws
+   de: Banu Aws
+   -> pack.phrase==EN
+[tr] pack.phrases | Banu Aws | L0
+   EN: Banu Aws
+   tr: Banu Aws
+   -> pack.phrase==EN
+[fr] pack.phrases | Banu Khazraj | L0
+   EN: Banu Khazraj
+   fr: Banu Khazraj
+   -> pack.phrase==EN
+[sw] pack.phrases | Banu Khazraj | L0
+   EN: Banu Khazraj
+   sw: Banu Khazraj
+   -> pack.phrase==EN
+[es] pack.phrases | Banu Khazraj | L0
+   EN: Banu Khazraj
+   es: Banu Khazraj
+   -> pack.phrase==EN
+[de] pack.phrases | Banu Khazraj | L0
+   EN: Banu Khazraj
+   de: Banu Khazraj
+   -> pack.phrase==EN
+[fr] pack.phrases | Banu Qaynuqa' | L0
+   EN: Banu Qaynuqa'
+   fr: Banu Qaynuqa'
+   -> pack.phrase==EN
+[sw] pack.phrases | Banu Qaynuqa' | L0
+   EN: Banu Qaynuqa'
+   sw: Banu Qaynuqa'
+   -> pack.phrase==EN
+[es] pack.phrases | Banu Qaynuqa' | L0
+   EN: Banu Qaynuqa'
+   es: Banu Qaynuqa'
+   -> pack.phrase==EN
+[de] pack.phrases | Banu Qaynuqa' | L0
+   EN: Banu Qaynuqa'
+   de: Banu Qaynuqa'
+   -> pack.phrase==EN
+[fr] pack.phrases | Banu Qurayza | L0
+   EN: Banu Qurayza
+   fr: Banu Qurayza
+   -> pack.phrase==EN
+[sw] pack.phrases | Banu Qurayza | L0
+   EN: Banu Qurayza
+   sw: Banu Qurayza
+   -> pack.phrase==EN
+[es] pack.phrases | Banu Qurayza | L0
+   EN: Banu Qurayza
+   es: Banu Qurayza
+   -> pack.phrase==EN
+[de] pack.phrases | Banu Qurayza | L0
+   EN: Banu Qurayza
+   de: Banu Qurayza
+   -> pack.phrase==EN
+[fr] pack.phrases | Kilab → Murrah → Ka'b → Luayy → Ghalib → Fihr (Quraysh) | L0
+   EN: Kilab → Murrah → Ka'b → Luayy → Ghalib → Fihr (Quraysh)
+   fr: Kilab → Murrah → Ka'b → Luayy → Ghalib → Fihr (Quraysh)
+   -> pack.phrase==EN
+[sw] pack.phrases | Kilab → Murrah → Ka'b → Luayy → Ghalib → Fihr (Quraysh) | L0
+   EN: Kilab → Murrah → Ka'b → Luayy → Ghalib → Fihr (Quraysh)
+   sw: Kilab → Murrah → Ka'b → Luayy → Ghalib → Fihr (Quraysh)
+   -> pack.phrase==EN
+[de] pack.phrases | Kilab → Murrah → Ka'b → Luayy → Ghalib → Fihr (Quraysh) | L0
+   EN: Kilab → Murrah → Ka'b → Luayy → Ghalib → Fihr (Quraysh)
+   de: Kilab → Murrah → Ka'b → Luayy → Ghalib → Fihr (Quraysh)
+   -> pack.phrase==EN
+[fr] pack.phrases | ... → Kinanah → Khuzaymah → Mudrika → Ilyas → Mudar → Nizar → Ma'add → | L0
+   EN: ... → Kinanah → Khuzaymah → Mudrika → Ilyas → Mudar → Nizar → Ma'add → Adnan
+   fr: ... → Kinanah → Khuzaymah → Mudrika → Ilyas → Mudar → Nizar → Ma'add → Adnan
+   -> pack.phrase==EN
+[id] pack.phrases | ... → Kinanah → Khuzaymah → Mudrika → Ilyas → Mudar → Nizar → Ma'add → | L0
+   EN: ... → Kinanah → Khuzaymah → Mudrika → Ilyas → Mudar → Nizar → Ma'add → Adnan
+   id: ... → Kinanah → Khuzaymah → Mudrika → Ilyas → Mudar → Nizar → Ma'add → Adnan
+   -> pack.phrase==EN
+[ms] pack.phrases | ... → Kinanah → Khuzaymah → Mudrika → Ilyas → Mudar → Nizar → Ma'add → | L0
+   EN: ... → Kinanah → Khuzaymah → Mudrika → Ilyas → Mudar → Nizar → Ma'add → Adnan
+   ms: ... → Kinanah → Khuzaymah → Mudrika → Ilyas → Mudar → Nizar → Ma'add → Adnan
+   -> pack.phrase==EN
+[sw] pack.phrases | ... → Kinanah → Khuzaymah → Mudrika → Ilyas → Mudar → Nizar → Ma'add → | L0
+   EN: ... → Kinanah → Khuzaymah → Mudrika → Ilyas → Mudar → Nizar → Ma'add → Adnan
+   sw: ... → Kinanah → Khuzaymah → Mudrika → Ilyas → Mudar → Nizar → Ma'add → Adnan
+   -> pack.phrase==EN
+[es] pack.phrases | ... → Kinanah → Khuzaymah → Mudrika → Ilyas → Mudar → Nizar → Ma'add → | L0
+   EN: ... → Kinanah → Khuzaymah → Mudrika → Ilyas → Mudar → Nizar → Ma'add → Adnan
+   es: ... → Kinanah → Khuzaymah → Mudrika → Ilyas → Mudar → Nizar → Ma'add → Adnan
+   -> pack.phrase==EN
+[de] pack.phrases | ... → Kinanah → Khuzaymah → Mudrika → Ilyas → Mudar → Nizar → Ma'add → | L0
+   EN: ... → Kinanah → Khuzaymah → Mudrika → Ilyas → Mudar → Nizar → Ma'add → Adnan
+   de: ... → Kinanah → Khuzaymah → Mudrika → Ilyas → Mudar → Nizar → Ma'add → Adnan
+   -> pack.phrase==EN
+[fr] pack.phrases | ... → Ibrahim ؑ | L0
+   EN: ... → Ibrahim ؑ
+   fr: ... → Ibrahim ؑ
+   -> pack.phrase==EN
+[id] pack.phrases | ... → Ibrahim ؑ | L0
+   EN: ... → Ibrahim ؑ
+   id: ... → Ibrahim ؑ
+   -> pack.phrase==EN
+[ms] pack.phrases | ... → Ibrahim ؑ | L0
+   EN: ... → Ibrahim ؑ
+   ms: ... → Ibrahim ؑ
+   -> pack.phrase==EN
+[sw] pack.phrases | ... → Ibrahim ؑ | L0
+   EN: ... → Ibrahim ؑ
+   sw: ... → Ibrahim ؑ
+   -> pack.phrase==EN
+[es] pack.phrases | ... → Ibrahim ؑ | L0
+   EN: ... → Ibrahim ؑ
+   es: ... → Ibrahim ؑ
+   -> pack.phrase==EN
+[de] pack.phrases | ... → Ibrahim ؑ | L0
+   EN: ... → Ibrahim ؑ
+   de: ... → Ibrahim ؑ
+   -> pack.phrase==EN
+[ur] pack.phrases | ... → Ibrahim ؑ | L0
+   EN: ... → Ibrahim ؑ
+   ur: ... → Ibrahim ؑ
+   -> pack.phrase==EN
+[fa] pack.phrases | ... → Ibrahim ؑ | L0
+   EN: ... → Ibrahim ؑ
+   fa: ... → Ibrahim ؑ
+   -> pack.phrase==EN
+[id] pack.phrases | Al-Qasim | L0
+   EN: Al-Qasim
+   id: Al-Qasim
+   -> pack.phrase==EN
+[ms] pack.phrases | Al-Qasim | L0
+   EN: Al-Qasim
+   ms: Al-Qasim
+   -> pack.phrase==EN
+[sw] pack.phrases | Al-Qasim | L0
+   EN: Al-Qasim
+   sw: Al-Qasim
+   -> pack.phrase==EN
+[es] pack.phrases | Al-Qasim | L0
+   EN: Al-Qasim
+   es: Al-Qasim
+   -> pack.phrase==EN
+[de] pack.phrases | Al-Qasim | L0
+   EN: Al-Qasim
+   de: Al-Qasim
+   -> pack.phrase==EN
+[id] pack.phrases | Khadijah | L0
+   EN: Khadijah
+   id: Khadijah
+   -> pack.phrase==EN
+[ms] pack.phrases | Khadijah | L0
+   EN: Khadijah
+   ms: Khadijah
+   -> pack.phrase==EN
+[sw] pack.phrases | Khadijah | L0
+   EN: Khadijah
+   sw: Khadijah
+   -> pack.phrase==EN
+[fr] pack.phrases | Zaynab | L0
+   EN: Zaynab
+   fr: Zaynab
+   -> pack.phrase==EN
+[sw] pack.phrases | Zaynab | L0
+   EN: Zaynab
+   sw: Zaynab
+   -> pack.phrase==EN
+[de] pack.phrases | Zaynab | L0
+   EN: Zaynab
+   de: Zaynab
+   -> pack.phrase==EN
+[fr] pack.phrases | Ruqayyah | L0
+   EN: Ruqayyah
+   fr: Ruqayyah
+   -> pack.phrase==EN
+[id] pack.phrases | Ruqayyah | L0
+   EN: Ruqayyah
+   id: Ruqayyah
+   -> pack.phrase==EN
+[ms] pack.phrases | Ruqayyah | L0
+   EN: Ruqayyah
+   ms: Ruqayyah
+   -> pack.phrase==EN
+[sw] pack.phrases | Ruqayyah | L0
+   EN: Ruqayyah
+   sw: Ruqayyah
+   -> pack.phrase==EN
+[es] pack.phrases | Ruqayyah | L0
+   EN: Ruqayyah
+   es: Ruqayyah
+   -> pack.phrase==EN
+[de] pack.phrases | Ruqayyah | L0
+   EN: Ruqayyah
+   de: Ruqayyah
+   -> pack.phrase==EN
+[ms] pack.phrases | Fatimah | L0
+   EN: Fatimah
+   ms: Fatimah
+   -> pack.phrase==EN
+[sw] pack.phrases | Fatimah | L0
+   EN: Fatimah
+   sw: Fatimah
+   -> pack.phrase==EN
+[fr] pack.phrases | Ibrahim | L0
+   EN: Ibrahim
+   fr: Ibrahim
+   -> pack.phrase==EN
+[id] pack.phrases | Ibrahim | L0
+   EN: Ibrahim
+   id: Ibrahim
+   -> pack.phrase==EN
+[ms] pack.phrases | Ibrahim | L0
+   EN: Ibrahim
+   ms: Ibrahim
+   -> pack.phrase==EN
+[sw] pack.phrases | Ibrahim | L0
+   EN: Ibrahim
+   sw: Ibrahim
+   -> pack.phrase==EN
+[es] pack.phrases | Ibrahim | L0
+   EN: Ibrahim
+   es: Ibrahim
+   -> pack.phrase==EN
+[de] pack.phrases | Ibrahim | L0
+   EN: Ibrahim
+   de: Ibrahim
+   -> pack.phrase==EN
+[fr] pack.phrases | Mariyah al-Qibtiyyah | L0
+   EN: Mariyah al-Qibtiyyah
+   fr: Mariyah al-Qibtiyyah
+   -> pack.phrase==EN
+[id] pack.phrases | Mariyah al-Qibtiyyah | L0
+   EN: Mariyah al-Qibtiyyah
+   id: Mariyah al-Qibtiyyah
+   -> pack.phrase==EN
+[ms] pack.phrases | Mariyah al-Qibtiyyah | L0
+   EN: Mariyah al-Qibtiyyah
+   ms: Mariyah al-Qibtiyyah
+   -> pack.phrase==EN
+[sw] pack.phrases | Mariyah al-Qibtiyyah | L0
+   EN: Mariyah al-Qibtiyyah
+   sw: Mariyah al-Qibtiyyah
+   -> pack.phrase==EN
+[es] pack.phrases | Mariyah al-Qibtiyyah | L0
+   EN: Mariyah al-Qibtiyyah
+   es: Mariyah al-Qibtiyyah
+   -> pack.phrase==EN
+[de] pack.phrases | Mariyah al-Qibtiyyah | L0
+   EN: Mariyah al-Qibtiyyah
+   de: Mariyah al-Qibtiyyah
+   -> pack.phrase==EN
+[tr] pack.phrases | Mariyah al-Qibtiyyah | L0
+   EN: Mariyah al-Qibtiyyah
+   tr: Mariyah al-Qibtiyyah
+   -> pack.phrase==EN
+[fr] pack.phrases | 570 CE | L0
+   EN: 570 CE
+   fr: 570 CE
+   -> pack.phrase==EN
+[ms] pack.phrases | 570 CE | L0
+   EN: 570 CE
+   ms: 570 CE
+   -> pack.phrase==EN
+[sw] pack.phrases | 570 CE | L0
+   EN: 570 CE
+   sw: 570 CE
+   -> pack.phrase==EN
+[bn] pack.phrases | 570 CE | L0
+   EN: 570 CE
+   bn: 570 CE
+   -> pack.phrase==EN
+[fr] pack.phrases | 576 CE | L0
+   EN: 576 CE
+   fr: 576 CE
+   -> pack.phrase==EN
+[ms] pack.phrases | 576 CE | L0
+   EN: 576 CE
+   ms: 576 CE
+   -> pack.phrase==EN
+[sw] pack.phrases | 576 CE | L0
+   EN: 576 CE
+   sw: 576 CE
+   -> pack.phrase==EN
+[bn] pack.phrases | 576 CE | L0
+   EN: 576 CE
+   bn: 576 CE
+   -> pack.phrase==EN
+[fr] pack.phrases | 595 CE | L0
+   EN: 595 CE
+   fr: 595 CE
+   -> pack.phrase==EN
+[ms] pack.phrases | 595 CE | L0
+   EN: 595 CE
+   ms: 595 CE
+   -> pack.phrase==EN
+[sw] pack.phrases | 595 CE | L0
+   EN: 595 CE
+   sw: 595 CE
+   -> pack.phrase==EN
+[bn] pack.phrases | 595 CE | L0
+   EN: 595 CE
+   bn: 595 CE
+   -> pack.phrase==EN
+[fr] pack.phrases | 610 CE | L0
+   EN: 610 CE
+   fr: 610 CE
+   -> pack.phrase==EN
+[ms] pack.phrases | 610 CE | L0
+   EN: 610 CE
+   ms: 610 CE
+   -> pack.phrase==EN
+[sw] pack.phrases | 610 CE | L0
+   EN: 610 CE
+   sw: 610 CE
+   -> pack.phrase==EN
+[bn] pack.phrases | 610 CE | L0
+   EN: 610 CE
+   bn: 610 CE
+   -> pack.phrase==EN
+[fr] pack.phrases | 613 CE | L0
+   EN: 613 CE
+   fr: 613 CE
+   -> pack.phrase==EN
+[ms] pack.phrases | 613 CE | L0
+   EN: 613 CE
+   ms: 613 CE
+   -> pack.phrase==EN
+[sw] pack.phrases | 613 CE | L0
+   EN: 613 CE
+   sw: 613 CE
+   -> pack.phrase==EN
+[bn] pack.phrases | 613 CE | L0
+   EN: 613 CE
+   bn: 613 CE
+   -> pack.phrase==EN
+[fr] pack.phrases | 615 CE | L0
+   EN: 615 CE
+   fr: 615 CE
+   -> pack.phrase==EN
+[ms] pack.phrases | 615 CE | L0
+   EN: 615 CE
+   ms: 615 CE
+   -> pack.phrase==EN
+[sw] pack.phrases | 615 CE | L0
+   EN: 615 CE
+   sw: 615 CE
+   -> pack.phrase==EN
+[bn] pack.phrases | 615 CE | L0
+   EN: 615 CE
+   bn: 615 CE
+   -> pack.phrase==EN
+[fr] pack.phrases | 619 CE | L0
+   EN: 619 CE
+   fr: 619 CE
+   -> pack.phrase==EN
+[ms] pack.phrases | 619 CE | L0
+   EN: 619 CE
+   ms: 619 CE
+   -> pack.phrase==EN
+[sw] pack.phrases | 619 CE | L0
+   EN: 619 CE
+   sw: 619 CE
+   -> pack.phrase==EN
+[bn] pack.phrases | 619 CE | L0
+   EN: 619 CE
+   bn: 619 CE
+   -> pack.phrase==EN
+[ms] pack.phrases | 620–621 CE | L0
+   EN: 620–621 CE
+   ms: 620–621 CE
+   -> pack.phrase==EN
+[fr] pack.phrases | 622 CE / 1 AH | L0
+   EN: 622 CE / 1 AH
+   fr: 622 CE / 1 AH
+   -> pack.phrase==EN
+[sw] pack.phrases | 622 CE / 1 AH | L0
+   EN: 622 CE / 1 AH
+   sw: 622 CE / 1 AH
+   -> pack.phrase==EN
+[fr] pack.phrases | 624 CE / 2 AH | L0
+   EN: 624 CE / 2 AH
+   fr: 624 CE / 2 AH
+   -> pack.phrase==EN
+[ms] pack.phrases | 624 CE / 2 AH | L0
+   EN: 624 CE / 2 AH
+   ms: 624 CE / 2 AH
+   -> pack.phrase==EN
+[sw] pack.phrases | 624 CE / 2 AH | L0
+   EN: 624 CE / 2 AH
+   sw: 624 CE / 2 AH
+   -> pack.phrase==EN
+[fr] pack.phrases | 625 CE / 3 AH | L0
+   EN: 625 CE / 3 AH
+   fr: 625 CE / 3 AH
+   -> pack.phrase==EN
+[ms] pack.phrases | 625 CE / 3 AH | L0
+   EN: 625 CE / 3 AH
+   ms: 625 CE / 3 AH
+   -> pack.phrase==EN
+[sw] pack.phrases | 625 CE / 3 AH | L0
+   EN: 625 CE / 3 AH
+   sw: 625 CE / 3 AH
+   -> pack.phrase==EN
+[es] pack.phrases | 625 CE / 3 AH | L0
+   EN: 625 CE / 3 AH
+   es: 625 CE / 3 AH
+   -> pack.phrase==EN
+[fr] pack.phrases | 627 CE / 5 AH | L0
+   EN: 627 CE / 5 AH
+   fr: 627 CE / 5 AH
+   -> pack.phrase==EN
+[sw] pack.phrases | 627 CE / 5 AH | L0
+   EN: 627 CE / 5 AH
+   sw: 627 CE / 5 AH
+   -> pack.phrase==EN
+[es] pack.phrases | 627 CE / 5 AH | L0
+   EN: 627 CE / 5 AH
+   es: 627 CE / 5 AH
+   -> pack.phrase==EN
+[fr] pack.phrases | 628 CE / 6 AH | L0
+   EN: 628 CE / 6 AH
+   fr: 628 CE / 6 AH
+   -> pack.phrase==EN
+[sw] pack.phrases | 628 CE / 6 AH | L0
+   EN: 628 CE / 6 AH
+   sw: 628 CE / 6 AH
+   -> pack.phrase==EN
+[es] pack.phrases | 628 CE / 6 AH | L0
+   EN: 628 CE / 6 AH
+   es: 628 CE / 6 AH
+   -> pack.phrase==EN
+[fr] pack.phrases | 630 CE / 8 AH | L0
+   EN: 630 CE / 8 AH
+   fr: 630 CE / 8 AH
+   -> pack.phrase==EN
+[sw] pack.phrases | 630 CE / 8 AH | L0
+   EN: 630 CE / 8 AH
+   sw: 630 CE / 8 AH
+   -> pack.phrase==EN
+[es] pack.phrases | 630 CE / 8 AH | L0
+   EN: 630 CE / 8 AH
+   es: 630 CE / 8 AH
+   -> pack.phrase==EN
+[fr] pack.phrases | 631 CE / 9 AH | L0
+   EN: 631 CE / 9 AH
+   fr: 631 CE / 9 AH
+   -> pack.phrase==EN
+[sw] pack.phrases | 631 CE / 9 AH | L0
+   EN: 631 CE / 9 AH
+   sw: 631 CE / 9 AH
+   -> pack.phrase==EN
+[fr] pack.phrases | 632 CE / 10 AH | L0
+   EN: 632 CE / 10 AH
+   fr: 632 CE / 10 AH
+   -> pack.phrase==EN
+[sw] pack.phrases | 632 CE / 10 AH | L0
+   EN: 632 CE / 10 AH
+   sw: 632 CE / 10 AH
+   -> pack.phrase==EN
+[es] pack.phrases | 632 CE / 10 AH | L0
+   EN: 632 CE / 10 AH
+   es: 632 CE / 10 AH
+   -> pack.phrase==EN
+[fr] pack.phrases | 632 CE / 11 AH | L0
+   EN: 632 CE / 11 AH
+   fr: 632 CE / 11 AH
+   -> pack.phrase==EN
+[sw] pack.phrases | 632 CE / 11 AH | L0
+   EN: 632 CE / 11 AH
+   sw: 632 CE / 11 AH
+   -> pack.phrase==EN
+[es] pack.phrases | 632 CE / 11 AH | L0
+   EN: 632 CE / 11 AH
+   es: 632 CE / 11 AH
+   -> pack.phrase==EN
+[sw] pack.phrases | 2 AH / 624 CE | L0
+   EN: 2 AH / 624 CE
+   sw: 2 AH / 624 CE
+   -> pack.phrase==EN
+[es] pack.phrases | 2 AH / 624 CE | L0
+   EN: 2 AH / 624 CE
+   es: 2 AH / 624 CE
+   -> pack.phrase==EN
+[ms] pack.phrases | 3 AH / 625 CE | L0
+   EN: 3 AH / 625 CE
+   ms: 3 AH / 625 CE
+   -> pack.phrase==EN
+[sw] pack.phrases | 3 AH / 625 CE | L0
+   EN: 3 AH / 625 CE
+   sw: 3 AH / 625 CE
+   -> pack.phrase==EN
+[es] pack.phrases | 3 AH / 625 CE | L0
+   EN: 3 AH / 625 CE
+   es: 3 AH / 625 CE
+   -> pack.phrase==EN
+[sw] pack.phrases | 5 AH / 627 CE | L0
+   EN: 5 AH / 627 CE
+   sw: 5 AH / 627 CE
+   -> pack.phrase==EN
+[es] pack.phrases | 5 AH / 627 CE | L0
+   EN: 5 AH / 627 CE
+   es: 5 AH / 627 CE
+   -> pack.phrase==EN
+[sw] pack.phrases | 6 AH / 628 CE | L0
+   EN: 6 AH / 628 CE
+   sw: 6 AH / 628 CE
+   -> pack.phrase==EN
+[es] pack.phrases | 6 AH / 628 CE | L0
+   EN: 6 AH / 628 CE
+   es: 6 AH / 628 CE
+   -> pack.phrase==EN
+[fr] pack.phrases | 7 AH / 629 CE | L0
+   EN: 7 AH / 629 CE
+   fr: 7 AH / 629 CE
+   -> pack.phrase==EN
+[sw] pack.phrases | 7 AH / 629 CE | L0
+   EN: 7 AH / 629 CE
+   sw: 7 AH / 629 CE
+   -> pack.phrase==EN
+[es] pack.phrases | 7 AH / 629 CE | L0
+   EN: 7 AH / 629 CE
+   es: 7 AH / 629 CE
+   -> pack.phrase==EN
+[sw] pack.phrases | 8 AH / 630 CE | L0
+   EN: 8 AH / 630 CE
+   sw: 8 AH / 630 CE
+   -> pack.phrase==EN
+[es] pack.phrases | 8 AH / 630 CE | L0
+   EN: 8 AH / 630 CE
+   es: 8 AH / 630 CE
+   -> pack.phrase==EN
+[fr] pack.phrases | 9 AH / 631 CE | L0
+   EN: 9 AH / 631 CE
+   fr: 9 AH / 631 CE
+   -> pack.phrase==EN
+[sw] pack.phrases | 9 AH / 631 CE | L0
+   EN: 9 AH / 631 CE
+   sw: 9 AH / 631 CE
+   -> pack.phrase==EN
+[es] pack.phrases | 9 AH / 631 CE | L0
+   EN: 9 AH / 631 CE
+   es: 9 AH / 631 CE
+   -> pack.phrase==EN
+[de] pack.phrases | Expedition | L0
+   EN: Expedition
+   de: Expedition
+   -> pack.phrase==EN
+[fr] pack.phrases | Seerah | L0
+   EN: Seerah
+   fr: Seerah
+   -> pack.phrase==EN
+[id] pack.phrases | Seerah | L0
+   EN: Seerah
+   id: Seerah
+   -> pack.phrase==EN
+[ms] pack.phrases | Seerah | L0
+   EN: Seerah
+   ms: Seerah
+   -> pack.phrase==EN
+[sw] pack.phrases | Seerah | L0
+   EN: Seerah
+   sw: Seerah
+   -> pack.phrase==EN
+[es] pack.phrases | Seerah | L0
+   EN: Seerah
+   es: Seerah
+   -> pack.phrase==EN
+[de] pack.phrases | Seerah | L0
+   EN: Seerah
+   de: Seerah
+   -> pack.phrase==EN
+[fr] pack.phrases | Nabi | L0
+   EN: Nabi
+   fr: Nabi
+   -> pack.phrase==EN
+[id] pack.phrases | Nabi | L0
+   EN: Nabi
+   id: Nabi
+   -> pack.phrase==EN
+[ms] pack.phrases | Nabi | L0
+   EN: Nabi
+   ms: Nabi
+   -> pack.phrase==EN
+[de] pack.phrases | Nabi | L0
+   EN: Nabi
+   de: Nabi
+   -> pack.phrase==EN
+[id] pack.phrases | Rasul | L0
+   EN: Rasul
+   id: Rasul
+   -> pack.phrase==EN
+[ms] pack.phrases | Rasul | L0
+   EN: Rasul
+   ms: Rasul
+   -> pack.phrase==EN
+[sw] pack.phrases | Rasul | L0
+   EN: Rasul
+   sw: Rasul
+   -> pack.phrase==EN
+[de] pack.phrases | Rasul | L0
+   EN: Rasul
+   de: Rasul
+   -> pack.phrase==EN
+[fr] pack.phrases | Wahy | L0
+   EN: Wahy
+   fr: Wahy
+   -> pack.phrase==EN
+[ms] pack.phrases | Wahy | L0
+   EN: Wahy
+   ms: Wahy
+   -> pack.phrase==EN
+[sw] pack.phrases | Wahy | L0
+   EN: Wahy
+   sw: Wahy
+   -> pack.phrase==EN
+[es] pack.phrases | Wahy | L0
+   EN: Wahy
+   es: Wahy
+   -> pack.phrase==EN
+[de] pack.phrases | Wahy | L0
+   EN: Wahy
+   de: Wahy
+   -> pack.phrase==EN
+[fr] pack.phrases | Sahabah | L0
+   EN: Sahabah
+   fr: Sahabah
+   -> pack.phrase==EN
+[ms] pack.phrases | Sahabah | L0
+   EN: Sahabah
+   ms: Sahabah
+   -> pack.phrase==EN
+[es] pack.phrases | Sahabah | L0
+   EN: Sahabah
+   es: Sahabah
+   -> pack.phrase==EN
+[id] pack.phrases | Masjid | L0
+   EN: Masjid
+   id: Masjid
+   -> pack.phrase==EN
+[ms] pack.phrases | Masjid | L0
+   EN: Masjid
+   ms: Masjid
+   -> pack.phrase==EN
+[sw] pack.phrases | Masjid | L0
+   EN: Masjid
+   sw: Masjid
+   -> pack.phrase==EN
+[id] pack.phrases | Sunnah | L0
+   EN: Sunnah
+   id: Sunnah
+   -> pack.phrase==EN
+[ms] pack.phrases | Sunnah | L0
+   EN: Sunnah
+   ms: Sunnah
+   -> pack.phrase==EN
+[sw] pack.phrases | Sunnah | L0
+   EN: Sunnah
+   sw: Sunnah
+   -> pack.phrase==EN
+[fr] pack.phrases | Hadith | L0
+   EN: Hadith
+   fr: Hadith
+   -> pack.phrase==EN
+[de] pack.phrases | Hadith | L0
+   EN: Hadith
+   de: Hadith
+   -> pack.phrase==EN
+[fr] pack.phrases | Islam | L0
+   EN: Islam
+   fr: Islam
+   -> pack.phrase==EN
+[id] pack.phrases | Islam | L0
+   EN: Islam
+   id: Islam
+   -> pack.phrase==EN
+[ms] pack.phrases | Islam | L0
+   EN: Islam
+   ms: Islam
+   -> pack.phrase==EN
+[de] pack.phrases | Islam | L0
+   EN: Islam
+   de: Islam
+   -> pack.phrase==EN
+[fr] pack.phrases | Religion | L0
+   EN: Religion
+   fr: Religion
+   -> pack.phrase==EN
+[de] pack.phrases | Religion | L0
+   EN: Religion
+   de: Religion
+   -> pack.phrase==EN
+[fr] pack.phrases | Iman | L0
+   EN: Iman
+   fr: Iman
+   -> pack.phrase==EN
+[id] pack.phrases | Iman | L0
+   EN: Iman
+   id: Iman
+   -> pack.phrase==EN
+[ms] pack.phrases | Iman | L0
+   EN: Iman
+   ms: Iman
+   -> pack.phrase==EN
+[de] pack.phrases | Iman | L0
+   EN: Iman
+   de: Iman
+   -> pack.phrase==EN
+[fr] pack.phrases | Shahada | L0
+   EN: Shahada
+   fr: Shahada
+   -> pack.phrase==EN
+[ms] pack.phrases | Shahada | L0
+   EN: Shahada
+   ms: Shahada
+   -> pack.phrase==EN
+[sw] pack.phrases | Shahada | L0
+   EN: Shahada
+   sw: Shahada
+   -> pack.phrase==EN
+[es] pack.phrases | Shahada | L0
+   EN: Shahada
+   es: Shahada
+   -> pack.phrase==EN
+[de] pack.phrases | Shahada | L0
+   EN: Shahada
+   de: Shahada
+   -> pack.phrase==EN
+[sw] pack.phrases | Abu Bakr al-Siddiq ؓ | L0
+   EN: Abu Bakr al-Siddiq ؓ
+   sw: Abu Bakr al-Siddiq ؓ
+   -> pack.phrase==EN
+[es] pack.phrases | Abu Bakr al-Siddiq ؓ | L0
+   EN: Abu Bakr al-Siddiq ؓ
+   es: Abu Bakr al-Siddiq ؓ
+   -> pack.phrase==EN
+[de] pack.phrases | Abu Bakr al-Siddiq ؓ | L0
+   EN: Abu Bakr al-Siddiq ؓ
+   de: Abu Bakr al-Siddiq ؓ
+   -> pack.phrase==EN
+[ms] pack.phrases | Umar ibn al-Khattab ؓ | L0
+   EN: Umar ibn al-Khattab ؓ
+   ms: Umar ibn al-Khattab ؓ
+   -> pack.phrase==EN
+[sw] pack.phrases | Umar ibn al-Khattab ؓ | L0
+   EN: Umar ibn al-Khattab ؓ
+   sw: Umar ibn al-Khattab ؓ
+   -> pack.phrase==EN
+[es] pack.phrases | Umar ibn al-Khattab ؓ | L0
+   EN: Umar ibn al-Khattab ؓ
+   es: Umar ibn al-Khattab ؓ
+   -> pack.phrase==EN
+[de] pack.phrases | Umar ibn al-Khattab ؓ | L0
+   EN: Umar ibn al-Khattab ؓ
+   de: Umar ibn al-Khattab ؓ
+   -> pack.phrase==EN
+[sw] pack.phrases | Uthman ibn Affan ؓ | L0
+   EN: Uthman ibn Affan ؓ
+   sw: Uthman ibn Affan ؓ
+   -> pack.phrase==EN
+[es] pack.phrases | Uthman ibn Affan ؓ | L0
+   EN: Uthman ibn Affan ؓ
+   es: Uthman ibn Affan ؓ
+   -> pack.phrase==EN
+[de] pack.phrases | Uthman ibn Affan ؓ | L0
+   EN: Uthman ibn Affan ؓ
+   de: Uthman ibn Affan ؓ
+   -> pack.phrase==EN
+[fr] pack.phrases | Ali ibn Abi Talib ؓ | L0
+   EN: Ali ibn Abi Talib ؓ
+   fr: Ali ibn Abi Talib ؓ
+   -> pack.phrase==EN
+[sw] pack.phrases | Ali ibn Abi Talib ؓ | L0
+   EN: Ali ibn Abi Talib ؓ
+   sw: Ali ibn Abi Talib ؓ
+   -> pack.phrase==EN
+[es] pack.phrases | Ali ibn Abi Talib ؓ | L0
+   EN: Ali ibn Abi Talib ؓ
+   es: Ali ibn Abi Talib ؓ
+   -> pack.phrase==EN
+[de] pack.phrases | Ali ibn Abi Talib ؓ | L0
+   EN: Ali ibn Abi Talib ؓ
+   de: Ali ibn Abi Talib ؓ
+   -> pack.phrase==EN
+[fr] pack.phrases | Talha ibn Ubaydullah ؓ | L0
+   EN: Talha ibn Ubaydullah ؓ
+   fr: Talha ibn Ubaydullah ؓ
+   -> pack.phrase==EN
+[sw] pack.phrases | Talha ibn Ubaydullah ؓ | L0
+   EN: Talha ibn Ubaydullah ؓ
+   sw: Talha ibn Ubaydullah ؓ
+   -> pack.phrase==EN
+[es] pack.phrases | Talha ibn Ubaydullah ؓ | L0
+   EN: Talha ibn Ubaydullah ؓ
+   es: Talha ibn Ubaydullah ؓ
+   -> pack.phrase==EN
+[de] pack.phrases | Talha ibn Ubaydullah ؓ | L0
+   EN: Talha ibn Ubaydullah ؓ
+   de: Talha ibn Ubaydullah ؓ
+   -> pack.phrase==EN
+[fr] pack.phrases | al-Zubayr ibn al-Awwam ؓ | L0
+   EN: al-Zubayr ibn al-Awwam ؓ
+   fr: al-Zubayr ibn al-Awwam ؓ
+   -> pack.phrase==EN
+[ms] pack.phrases | al-Zubayr ibn al-Awwam ؓ | L0
+   EN: al-Zubayr ibn al-Awwam ؓ
+   ms: al-Zubayr ibn al-Awwam ؓ
+   -> pack.phrase==EN
+[sw] pack.phrases | al-Zubayr ibn al-Awwam ؓ | L0
+   EN: al-Zubayr ibn al-Awwam ؓ
+   sw: al-Zubayr ibn al-Awwam ؓ
+   -> pack.phrase==EN
+[es] pack.phrases | al-Zubayr ibn al-Awwam ؓ | L0
+   EN: al-Zubayr ibn al-Awwam ؓ
+   es: al-Zubayr ibn al-Awwam ؓ
+   -> pack.phrase==EN
+[de] pack.phrases | al-Zubayr ibn al-Awwam ؓ | L0
+   EN: al-Zubayr ibn al-Awwam ؓ
+   de: al-Zubayr ibn al-Awwam ؓ
+   -> pack.phrase==EN
+[fr] pack.phrases | Abdur Rahman ibn Awf ؓ | L0
+   EN: Abdur Rahman ibn Awf ؓ
+   fr: Abdur Rahman ibn Awf ؓ
+   -> pack.phrase==EN
+[ms] pack.phrases | Abdur Rahman ibn Awf ؓ | L0
+   EN: Abdur Rahman ibn Awf ؓ
+   ms: Abdur Rahman ibn Awf ؓ
+   -> pack.phrase==EN
+[sw] pack.phrases | Abdur Rahman ibn Awf ؓ | L0
+   EN: Abdur Rahman ibn Awf ؓ
+   sw: Abdur Rahman ibn Awf ؓ
+   -> pack.phrase==EN
+[es] pack.phrases | Abdur Rahman ibn Awf ؓ | L0
+   EN: Abdur Rahman ibn Awf ؓ
+   es: Abdur Rahman ibn Awf ؓ
+   -> pack.phrase==EN
+[de] pack.phrases | Abdur Rahman ibn Awf ؓ | L0
+   EN: Abdur Rahman ibn Awf ؓ
+   de: Abdur Rahman ibn Awf ؓ
+   -> pack.phrase==EN
+[fr] pack.phrases | Sa'd ibn Abi Waqqas ؓ | L0
+   EN: Sa'd ibn Abi Waqqas ؓ
+   fr: Sa'd ibn Abi Waqqas ؓ
+   -> pack.phrase==EN
+[ms] pack.phrases | Sa'd ibn Abi Waqqas ؓ | L0
+   EN: Sa'd ibn Abi Waqqas ؓ
+   ms: Sa'd ibn Abi Waqqas ؓ
+   -> pack.phrase==EN
+[sw] pack.phrases | Sa'd ibn Abi Waqqas ؓ | L0
+   EN: Sa'd ibn Abi Waqqas ؓ
+   sw: Sa'd ibn Abi Waqqas ؓ
+   -> pack.phrase==EN
+[es] pack.phrases | Sa'd ibn Abi Waqqas ؓ | L0
+   EN: Sa'd ibn Abi Waqqas ؓ
+   es: Sa'd ibn Abi Waqqas ؓ
+   -> pack.phrase==EN
+[de] pack.phrases | Sa'd ibn Abi Waqqas ؓ | L0
+   EN: Sa'd ibn Abi Waqqas ؓ
+   de: Sa'd ibn Abi Waqqas ؓ
+   -> pack.phrase==EN
+[es] pack.phrases | Said ibn Zayd ؓ | L0
+   EN: Said ibn Zayd ؓ
+   es: Said ibn Zayd ؓ
+   -> pack.phrase==EN
+[ms] pack.phrases | Abu Ubayda ibn al-Jarrah ؓ | L0
+   EN: Abu Ubayda ibn al-Jarrah ؓ
+   ms: Abu Ubayda ibn al-Jarrah ؓ
+   -> pack.phrase==EN
+[sw] pack.phrases | Abu Ubayda ibn al-Jarrah ؓ | L0
+   EN: Abu Ubayda ibn al-Jarrah ؓ
+   sw: Abu Ubayda ibn al-Jarrah ؓ
+   -> pack.phrase==EN
+[es] pack.phrases | Abu Ubayda ibn al-Jarrah ؓ | L0
+   EN: Abu Ubayda ibn al-Jarrah ؓ
+   es: Abu Ubayda ibn al-Jarrah ؓ
+   -> pack.phrase==EN
+[de] pack.phrases | Abu Ubayda ibn al-Jarrah ؓ | L0
+   EN: Abu Ubayda ibn al-Jarrah ؓ
+   de: Abu Ubayda ibn al-Jarrah ؓ
+   -> pack.phrase==EN
+[fr] pack.phrases | Khadijah bint Khuwaylid ؓ | L0
+   EN: Khadijah bint Khuwaylid ؓ
+   fr: Khadijah bint Khuwaylid ؓ
+   -> pack.phrase==EN
+[zh] pack.phrases | Khadijah bint Khuwaylid ؓ | L0
+   EN: Khadijah bint Khuwaylid ؓ
+   zh: Khadijah bint Khuwaylid ؓ
+   -> pack.phrase==EN
+[es] pack.phrases | Khadijah bint Khuwaylid ؓ | L0
+   EN: Khadijah bint Khuwaylid ؓ
+   es: Khadijah bint Khuwaylid ؓ
+   -> pack.phrase==EN
+[de] pack.phrases | Khadijah bint Khuwaylid ؓ | L0
+   EN: Khadijah bint Khuwaylid ؓ
+   de: Khadijah bint Khuwaylid ؓ
+   -> pack.phrase==EN
+[es] pack.phrases | Aishah bint Abi Bakr ؓ | L0
+   EN: Aishah bint Abi Bakr ؓ
+   es: Aishah bint Abi Bakr ؓ
+   -> pack.phrase==EN
+[de] pack.phrases | Aishah bint Abi Bakr ؓ | L0
+   EN: Aishah bint Abi Bakr ؓ
+   de: Aishah bint Abi Bakr ؓ
+   -> pack.phrase==EN
+[fr] pack.phrases | Fatimah al-Zahra ؓ | L0
+   EN: Fatimah al-Zahra ؓ
+   fr: Fatimah al-Zahra ؓ
+   -> pack.phrase==EN
+[id] pack.phrases | Fatimah al-Zahra ؓ | L0
+   EN: Fatimah al-Zahra ؓ
+   id: Fatimah al-Zahra ؓ
+   -> pack.phrase==EN
+[ms] pack.phrases | Fatimah al-Zahra ؓ | L0
+   EN: Fatimah al-Zahra ؓ
+   ms: Fatimah al-Zahra ؓ
+   -> pack.phrase==EN
+[sw] pack.phrases | Fatimah al-Zahra ؓ | L0
+   EN: Fatimah al-Zahra ؓ
+   sw: Fatimah al-Zahra ؓ
+   -> pack.phrase==EN
+[de] pack.phrases | Fatimah al-Zahra ؓ | L0
+   EN: Fatimah al-Zahra ؓ
+   de: Fatimah al-Zahra ؓ
+   -> pack.phrase==EN
+[fr] pack.phrases | Hamzah ibn Abd al-Muttalib ؓ | L0
+   EN: Hamzah ibn Abd al-Muttalib ؓ
+   fr: Hamzah ibn Abd al-Muttalib ؓ
+   -> pack.phrase==EN
+[ms] pack.phrases | Hamzah ibn Abd al-Muttalib ؓ | L0
+   EN: Hamzah ibn Abd al-Muttalib ؓ
+   ms: Hamzah ibn Abd al-Muttalib ؓ
+   -> pack.phrase==EN
+[sw] pack.phrases | Hamzah ibn Abd al-Muttalib ؓ | L0
+   EN: Hamzah ibn Abd al-Muttalib ؓ
+   sw: Hamzah ibn Abd al-Muttalib ؓ
+   -> pack.phrase==EN
+[es] pack.phrases | Hamzah ibn Abd al-Muttalib ؓ | L0
+   EN: Hamzah ibn Abd al-Muttalib ؓ
+   es: Hamzah ibn Abd al-Muttalib ؓ
+   -> pack.phrase==EN
+[de] pack.phrases | Hamzah ibn Abd al-Muttalib ؓ | L0
+   EN: Hamzah ibn Abd al-Muttalib ؓ
+   de: Hamzah ibn Abd al-Muttalib ؓ
+   -> pack.phrase==EN
+[fr] pack.phrases | Al-Abbas ibn Abd al-Muttalib ؓ | L0
+   EN: Al-Abbas ibn Abd al-Muttalib ؓ
+   fr: Al-Abbas ibn Abd al-Muttalib ؓ
+   -> pack.phrase==EN
+[ms] pack.phrases | Al-Abbas ibn Abd al-Muttalib ؓ | L0
+   EN: Al-Abbas ibn Abd al-Muttalib ؓ
+   ms: Al-Abbas ibn Abd al-Muttalib ؓ
+   -> pack.phrase==EN
+[sw] pack.phrases | Al-Abbas ibn Abd al-Muttalib ؓ | L0
+   EN: Al-Abbas ibn Abd al-Muttalib ؓ
+   sw: Al-Abbas ibn Abd al-Muttalib ؓ
+   -> pack.phrase==EN
+[es] pack.phrases | Al-Abbas ibn Abd al-Muttalib ؓ | L0
+   EN: Al-Abbas ibn Abd al-Muttalib ؓ
+   es: Al-Abbas ibn Abd al-Muttalib ؓ
+   -> pack.phrase==EN
+[de] pack.phrases | Al-Abbas ibn Abd al-Muttalib ؓ | L0
+   EN: Al-Abbas ibn Abd al-Muttalib ؓ
+   de: Al-Abbas ibn Abd al-Muttalib ؓ
+   -> pack.phrase==EN
+[fr] pack.phrases | Bilal ibn Rabah ؓ | L0
+   EN: Bilal ibn Rabah ؓ
+   fr: Bilal ibn Rabah ؓ
+   -> pack.phrase==EN
+[ms] pack.phrases | Bilal ibn Rabah ؓ | L0
+   EN: Bilal ibn Rabah ؓ
+   ms: Bilal ibn Rabah ؓ
+   -> pack.phrase==EN
+[sw] pack.phrases | Bilal ibn Rabah ؓ | L0
+   EN: Bilal ibn Rabah ؓ
+   sw: Bilal ibn Rabah ؓ
+   -> pack.phrase==EN
+[es] pack.phrases | Bilal ibn Rabah ؓ | L0
+   EN: Bilal ibn Rabah ؓ
+   es: Bilal ibn Rabah ؓ
+   -> pack.phrase==EN
+[de] pack.phrases | Bilal ibn Rabah ؓ | L0
+   EN: Bilal ibn Rabah ؓ
+   de: Bilal ibn Rabah ؓ
+   -> pack.phrase==EN
+[tr] pack.phrases | Bilal ibn Rabah ؓ | L0
+   EN: Bilal ibn Rabah ؓ
+   tr: Bilal ibn Rabah ؓ
+   -> pack.phrase==EN
+[fr] pack.phrases | Sumayya bint Khayyat ؓ | L0
+   EN: Sumayya bint Khayyat ؓ
+   fr: Sumayya bint Khayyat ؓ
+   -> pack.phrase==EN
+[zh] pack.phrases | Sumayya bint Khayyat ؓ | L0
+   EN: Sumayya bint Khayyat ؓ
+   zh: Sumayya bint Khayyat ؓ
+   -> pack.phrase==EN
+[sw] pack.phrases | Sumayya bint Khayyat ؓ | L0
+   EN: Sumayya bint Khayyat ؓ
+   sw: Sumayya bint Khayyat ؓ
+   -> pack.phrase==EN
+[es] pack.phrases | Sumayya bint Khayyat ؓ | L0
+   EN: Sumayya bint Khayyat ؓ
+   es: Sumayya bint Khayyat ؓ
+   -> pack.phrase==EN
+[de] pack.phrases | Sumayya bint Khayyat ؓ | L0
+   EN: Sumayya bint Khayyat ؓ
+   de: Sumayya bint Khayyat ؓ
+   -> pack.phrase==EN
+[fr] pack.phrases | Mus'ab ibn Umayr ؓ | L0
+   EN: Mus'ab ibn Umayr ؓ
+   fr: Mus'ab ibn Umayr ؓ
+   -> pack.phrase==EN
+[sw] pack.phrases | Mus'ab ibn Umayr ؓ | L0
+   EN: Mus'ab ibn Umayr ؓ
+   sw: Mus'ab ibn Umayr ؓ
+   -> pack.phrase==EN
+[es] pack.phrases | Mus'ab ibn Umayr ؓ | L0
+   EN: Mus'ab ibn Umayr ؓ
+   es: Mus'ab ibn Umayr ؓ
+   -> pack.phrase==EN
+[de] pack.phrases | Mus'ab ibn Umayr ؓ | L0
+   EN: Mus'ab ibn Umayr ؓ
+   de: Mus'ab ibn Umayr ؓ
+   -> pack.phrase==EN
+[fr] salah._p | Qibla | L318
+   EN: Qibla
+   fr: Qibla
+   -> hand
+[de] salah._p | Qibla | L318
+   EN: Qibla
+   de: Qibla
+   -> hand
+[fr] salah._p | Latitude | L686
+   EN: Latitude
+   fr: Latitude
+   -> hand
+[fr] salah._p | Longitude | L702
+   EN: Longitude
+   fr: Longitude
+   -> hand
+[es] salah._p | Duha | L886
+   EN: Duha
+   es: Duha
+   -> hand
+[de] salah._p | Duha | L886
+   EN: Duha
+   de: Duha
+   -> hand
+[fr] salah._p | Asr | L998
+   EN: Asr
+   fr: Asr
+   -> hand
+[es] salah._p | Asr | L998
+   EN: Asr
+   es: Asr
+   -> hand
+[de] salah._p | Asr | L998
+   EN: Asr
+   de: Asr
+   -> hand
+[ms] salah._p | Maghrib | L1014
+   EN: Maghrib
+   ms: Maghrib
+   -> hand
+[es] salah._p | Isha | L1030
+   EN: Isha
+   es: Isha
+   -> hand
+[fr] salah._p | Actions | L1286
+   EN: Actions
+   fr: Actions
+   -> hand
+[fr] salah._p | Latitude, longitude | L1366
+   EN: Latitude, longitude
+   fr: Latitude, longitude
+   -> hand
+[fr] salah.morePhrases | Adhan | L473
+   EN: Adhan
+   fr: Adhan
+   -> hand
+[es] salah.morePhrases | Adhan | L473
+   EN: Adhan
+   es: Adhan
+   -> hand
+[de] salah.morePhrases | Adhan | L473
+   EN: Adhan
+   de: Adhan
+   -> hand
+[id] salah.morePhrases | Umm al-Qura (Makkah) | L571
+   EN: Umm al-Qura (Makkah)
+   id: Umm al-Qura (Makkah)
+   -> hand
+[ms] salah.morePhrases | Umm al-Qura (Makkah) | L571
+   EN: Umm al-Qura (Makkah)
+   ms: Umm al-Qura (Makkah)
+   -> hand
+[ms] salah.morePhrases | Diyanet (Turkiye) | L619
+   EN: Diyanet (Turkiye)
+   ms: Diyanet (Turkiye)
+   -> hand
+[id] salah.morePhrases | JAKIM (Malaysia) | L635
+   EN: JAKIM (Malaysia)
+   id: JAKIM (Malaysia)
+   -> hand
+[ms] salah.morePhrases | JAKIM (Malaysia) | L635
+   EN: JAKIM (Malaysia)
+   ms: JAKIM (Malaysia)
+   -> hand
+[sw] salah.morePhrases | JAKIM (Malaysia) | L635
+   EN: JAKIM (Malaysia)
+   sw: JAKIM (Malaysia)
+   -> hand
+[de] salah.morePhrases | JAKIM (Malaysia) | L635
+   EN: JAKIM (Malaysia)
+   de: JAKIM (Malaysia)
+   -> hand
+[id] salah.morePhrases | Kemenag (Indonesia) | L667
+   EN: Kemenag (Indonesia)
+   id: Kemenag (Indonesia)
+   -> hand
+[ms] salah.morePhrases | Kemenag (Indonesia) | L667
+   EN: Kemenag (Indonesia)
+   ms: Kemenag (Indonesia)
+   -> hand
+[sw] salah.morePhrases | Kemenag (Indonesia) | L667
+   EN: Kemenag (Indonesia)
+   sw: Kemenag (Indonesia)
+   -> hand
+[es] salah.morePhrases | Kemenag (Indonesia) | L667
+   EN: Kemenag (Indonesia)
+   es: Kemenag (Indonesia)
+   -> hand
+[id] salah.morePhrases | Hanafi | L763
+   EN: Hanafi
+   id: Hanafi
+   -> hand
+[ms] salah.morePhrases | Hanafi | L763
+   EN: Hanafi
+   ms: Hanafi
+   -> hand
+[sw] salah.morePhrases | Hanafi | L763
+   EN: Hanafi
+   sw: Hanafi
+   -> hand
+[de] salah.morePhrases | Hanafi | L763
+   EN: Hanafi
+   de: Hanafi
+   -> hand
+[fr] salah.morePhrases | Notifications | L1763
+   EN: Notifications
+   fr: Notifications
+   -> hand
+[fr] salah.extraPhrases | Sahih Muslim | L1265
+   EN: Sahih Muslim
+   fr: Sahih Muslim
+   -> hand
+[id] salah.extraPhrases | Sahih Muslim | L1265
+   EN: Sahih Muslim
+   id: Sahih Muslim
+   -> hand
+[ms] salah.extraPhrases | Sahih Muslim | L1265
+   EN: Sahih Muslim
+   ms: Sahih Muslim
+   -> hand
+[zh] salah.extraPhrases | Sahih Muslim | L1265
+   EN: Sahih Muslim
+   zh: Sahih Muslim
+   -> hand
+[ru] salah.extraPhrases | Sahih Muslim | L1265
+   EN: Sahih Muslim
+   ru: Sahih Muslim
+   -> hand
+[sw] salah.extraPhrases | Sahih Muslim | L1265
+   EN: Sahih Muslim
+   sw: Sahih Muslim
+   -> hand
+[es] salah.extraPhrases | Sahih Muslim | L1265
+   EN: Sahih Muslim
+   es: Sahih Muslim
+   -> hand
+[de] salah.extraPhrases | Sahih Muslim | L1265
+   EN: Sahih Muslim
+   de: Sahih Muslim
+   -> hand
+[tr] salah.extraPhrases | Sahih Muslim | L1265
+   EN: Sahih Muslim
+   tr: Sahih Muslim
+   -> hand
+[hi] salah.extraPhrases | Sahih Muslim | L1265
+   EN: Sahih Muslim
+   hi: Sahih Muslim
+   -> hand
+[ur] salah.extraPhrases | Sahih Muslim | L1265
+   EN: Sahih Muslim
+   ur: Sahih Muslim
+   -> hand
+[bn] salah.extraPhrases | Sahih Muslim | L1265
+   EN: Sahih Muslim
+   bn: Sahih Muslim
+   -> hand
+[fa] salah.extraPhrases | Sahih Muslim | L1265
+   EN: Sahih Muslim
+   fa: Sahih Muslim
+   -> hand
+[fr] salah.extraPhrases | Sunan Ibn Majah | L1426
+   EN: Sunan Ibn Majah
+   fr: Sunan Ibn Majah
+   -> hand
+[ms] salah.extraPhrases | Sunan Ibn Majah | L1426
+   EN: Sunan Ibn Majah
+   ms: Sunan Ibn Majah
+   -> hand
+[sw] salah.extraPhrases | Sunan Ibn Majah | L1426
+   EN: Sunan Ibn Majah
+   sw: Sunan Ibn Majah
+   -> hand
+[es] salah.extraPhrases | Sunan Ibn Majah | L1426
+   EN: Sunan Ibn Majah
+   es: Sunan Ibn Majah
+   -> hand
+[de] salah.extraPhrases | Sunan Ibn Majah | L1426
+   EN: Sunan Ibn Majah
+   de: Sunan Ibn Majah
+   -> hand
+[fr] salah.extraPhrases | Sahih Muslim 963a | L1947
+   EN: Sahih Muslim 963a
+   fr: Sahih Muslim 963a
+   -> hand
+[id] salah.extraPhrases | Sahih Muslim 963a | L1947
+   EN: Sahih Muslim 963a
+   id: Sahih Muslim 963a
+   -> hand
+[ms] salah.extraPhrases | Sahih Muslim 963a | L1947
+   EN: Sahih Muslim 963a
+   ms: Sahih Muslim 963a
+   -> hand
+[zh] salah.extraPhrases | Sahih Muslim 963a | L1947
+   EN: Sahih Muslim 963a
+   zh: Sahih Muslim 963a
+   -> hand
+[ru] salah.extraPhrases | Sahih Muslim 963a | L1947
+   EN: Sahih Muslim 963a
+   ru: Sahih Muslim 963a
+   -> hand
+[sw] salah.extraPhrases | Sahih Muslim 963a | L1947
+   EN: Sahih Muslim 963a
+   sw: Sahih Muslim 963a
+   -> hand
+[es] salah.extraPhrases | Sahih Muslim 963a | L1947
+   EN: Sahih Muslim 963a
+   es: Sahih Muslim 963a
+   -> hand
+[de] salah.extraPhrases | Sahih Muslim 963a | L1947
+   EN: Sahih Muslim 963a
+   de: Sahih Muslim 963a
+   -> hand
+[tr] salah.extraPhrases | Sahih Muslim 963a | L1947
+   EN: Sahih Muslim 963a
+   tr: Sahih Muslim 963a
+   -> hand
+[hi] salah.extraPhrases | Sahih Muslim 963a | L1947
+   EN: Sahih Muslim 963a
+   hi: Sahih Muslim 963a
+   -> hand
+[ur] salah.extraPhrases | Sahih Muslim 963a | L1947
+   EN: Sahih Muslim 963a
+   ur: Sahih Muslim 963a
+   -> hand
+[bn] salah.extraPhrases | Sahih Muslim 963a | L1947
+   EN: Sahih Muslim 963a
+   bn: Sahih Muslim 963a
+   -> hand
+[fa] salah.extraPhrases | Sahih Muslim 963a | L1947
+   EN: Sahih Muslim 963a
+   fa: Sahih Muslim 963a
+   -> hand
+[fr] salah.extraPhrases | Sahih Muslim 920a | L1963
+   EN: Sahih Muslim 920a
+   fr: Sahih Muslim 920a
+   -> hand
+[id] salah.extraPhrases | Sahih Muslim 920a | L1963
+   EN: Sahih Muslim 920a
+   id: Sahih Muslim 920a
+   -> hand
+[ms] salah.extraPhrases | Sahih Muslim 920a | L1963
+   EN: Sahih Muslim 920a
+   ms: Sahih Muslim 920a
+   -> hand
+[zh] salah.extraPhrases | Sahih Muslim 920a | L1963
+   EN: Sahih Muslim 920a
+   zh: Sahih Muslim 920a
+   -> hand
+[ru] salah.extraPhrases | Sahih Muslim 920a | L1963
+   EN: Sahih Muslim 920a
+   ru: Sahih Muslim 920a
+   -> hand
+[sw] salah.extraPhrases | Sahih Muslim 920a | L1963
+   EN: Sahih Muslim 920a
+   sw: Sahih Muslim 920a
+   -> hand
+[es] salah.extraPhrases | Sahih Muslim 920a | L1963
+   EN: Sahih Muslim 920a
+   es: Sahih Muslim 920a
+   -> hand
+[de] salah.extraPhrases | Sahih Muslim 920a | L1963
+   EN: Sahih Muslim 920a
+   de: Sahih Muslim 920a
+   -> hand
+[tr] salah.extraPhrases | Sahih Muslim 920a | L1963
+   EN: Sahih Muslim 920a
+   tr: Sahih Muslim 920a
+   -> hand
+[hi] salah.extraPhrases | Sahih Muslim 920a | L1963
+   EN: Sahih Muslim 920a
+   hi: Sahih Muslim 920a
+   -> hand
+[ur] salah.extraPhrases | Sahih Muslim 920a | L1963
+   EN: Sahih Muslim 920a
+   ur: Sahih Muslim 920a
+   -> hand
+[bn] salah.extraPhrases | Sahih Muslim 920a | L1963
+   EN: Sahih Muslim 920a
+   bn: Sahih Muslim 920a
+   -> hand
+[fa] salah.extraPhrases | Sahih Muslim 920a | L1963
+   EN: Sahih Muslim 920a
+   fa: Sahih Muslim 920a
+   -> hand
+[fr] salah.extraPhrases | 1 minute | L2238
+   EN: 1 minute
+   fr: 1 minute
+   -> hand
+[fr] salah.extraPhrases | Sahih Muslim 2733 | L2433
+   EN: Sahih Muslim 2733
+   fr: Sahih Muslim 2733
+   -> hand
+[id] salah.extraPhrases | Sahih Muslim 2733 | L2433
+   EN: Sahih Muslim 2733
+   id: Sahih Muslim 2733
+   -> hand
+[ms] salah.extraPhrases | Sahih Muslim 2733 | L2433
+   EN: Sahih Muslim 2733
+   ms: Sahih Muslim 2733
+   -> hand
+[zh] salah.extraPhrases | Sahih Muslim 2733 | L2433
+   EN: Sahih Muslim 2733
+   zh: Sahih Muslim 2733
+   -> hand
+[ru] salah.extraPhrases | Sahih Muslim 2733 | L2433
+   EN: Sahih Muslim 2733
+   ru: Sahih Muslim 2733
+   -> hand
+[sw] salah.extraPhrases | Sahih Muslim 2733 | L2433
+   EN: Sahih Muslim 2733
+   sw: Sahih Muslim 2733
+   -> hand
+[es] salah.extraPhrases | Sahih Muslim 2733 | L2433
+   EN: Sahih Muslim 2733
+   es: Sahih Muslim 2733
+   -> hand
+[de] salah.extraPhrases | Sahih Muslim 2733 | L2433
+   EN: Sahih Muslim 2733
+   de: Sahih Muslim 2733
+   -> hand
+[tr] salah.extraPhrases | Sahih Muslim 2733 | L2433
+   EN: Sahih Muslim 2733
+   tr: Sahih Muslim 2733
+   -> hand
+[hi] salah.extraPhrases | Sahih Muslim 2733 | L2433
+   EN: Sahih Muslim 2733
+   hi: Sahih Muslim 2733
+   -> hand
+[ur] salah.extraPhrases | Sahih Muslim 2733 | L2433
+   EN: Sahih Muslim 2733
+   ur: Sahih Muslim 2733
+   -> hand
+[bn] salah.extraPhrases | Sahih Muslim 2733 | L2433
+   EN: Sahih Muslim 2733
+   bn: Sahih Muslim 2733
+   -> hand
+[fa] salah.extraPhrases | Sahih Muslim 2733 | L2433
+   EN: Sahih Muslim 2733
+   fa: Sahih Muslim 2733
+   -> hand
+[fr] salah.extraPhrases | Sahih Muslim 1631 | L2481
+   EN: Sahih Muslim 1631
+   fr: Sahih Muslim 1631
+   -> hand
+[id] salah.extraPhrases | Sahih Muslim 1631 | L2481
+   EN: Sahih Muslim 1631
+   id: Sahih Muslim 1631
+   -> hand
+[ms] salah.extraPhrases | Sahih Muslim 1631 | L2481
+   EN: Sahih Muslim 1631
+   ms: Sahih Muslim 1631
+   -> hand
+[zh] salah.extraPhrases | Sahih Muslim 1631 | L2481
+   EN: Sahih Muslim 1631
+   zh: Sahih Muslim 1631
+   -> hand
+[ru] salah.extraPhrases | Sahih Muslim 1631 | L2481
+   EN: Sahih Muslim 1631
+   ru: Sahih Muslim 1631
+   -> hand
+[sw] salah.extraPhrases | Sahih Muslim 1631 | L2481
+   EN: Sahih Muslim 1631
+   sw: Sahih Muslim 1631
+   -> hand
+[es] salah.extraPhrases | Sahih Muslim 1631 | L2481
+   EN: Sahih Muslim 1631
+   es: Sahih Muslim 1631
+   -> hand
+[de] salah.extraPhrases | Sahih Muslim 1631 | L2481
+   EN: Sahih Muslim 1631
+   de: Sahih Muslim 1631
+   -> hand
+[tr] salah.extraPhrases | Sahih Muslim 1631 | L2481
+   EN: Sahih Muslim 1631
+   tr: Sahih Muslim 1631
+   -> hand
+[hi] salah.extraPhrases | Sahih Muslim 1631 | L2481
+   EN: Sahih Muslim 1631
+   hi: Sahih Muslim 1631
+   -> hand
+[ur] salah.extraPhrases | Sahih Muslim 1631 | L2481
+   EN: Sahih Muslim 1631
+   ur: Sahih Muslim 1631
+   -> hand
+[bn] salah.extraPhrases | Sahih Muslim 1631 | L2481
+   EN: Sahih Muslim 1631
+   bn: Sahih Muslim 1631
+   -> hand
+[fa] salah.extraPhrases | Sahih Muslim 1631 | L2481
+   EN: Sahih Muslim 1631
+   fa: Sahih Muslim 1631
+   -> hand
+[id] salah.extraPhrases | Edit | L2757
+   EN: Edit
+   id: Edit
+   -> hand
+[ms] salah.extraPhrases | Edit | L2757
+   EN: Edit
+   ms: Edit
+   -> hand
+[de] salah.extraPhrases | Name | L2773
+   EN: Name
+   de: Name
+   -> hand
+[fr] salah.extraPhrases | Adhan 1 | L3134
+   EN: Adhan 1
+   fr: Adhan 1
+   -> hand
+[es] salah.extraPhrases | Adhan 1 | L3134
+   EN: Adhan 1
+   es: Adhan 1
+   -> hand
+[de] salah.extraPhrases | Adhan 1 | L3134
+   EN: Adhan 1
+   de: Adhan 1
+   -> hand
+[fr] salah.extraPhrases | Adhan 2 | L3150
+   EN: Adhan 2
+   fr: Adhan 2
+   -> hand
+[es] salah.extraPhrases | Adhan 2 | L3150
+   EN: Adhan 2
+   es: Adhan 2
+   -> hand
+[de] salah.extraPhrases | Adhan 2 | L3150
+   EN: Adhan 2
+   de: Adhan 2
+   -> hand
+[fr] salah.extraPhrases | Adhan 3 | L3166
+   EN: Adhan 3
+   fr: Adhan 3
+   -> hand
+[es] salah.extraPhrases | Adhan 3 | L3166
+   EN: Adhan 3
+   es: Adhan 3
+   -> hand
+[de] salah.extraPhrases | Adhan 3 | L3166
+   EN: Adhan 3
+   de: Adhan 3
+   -> hand
+[fr] salah.extraPhrases | Vibration | L3950
+   EN: Vibration
+   fr: Vibration
+   -> hand
+[de] salah.extraPhrases | Vibration | L3950
+   EN: Vibration
+   de: Vibration
+   -> hand
+[fr] salah.templates | _minWord | L0
+   EN: minutes
+   fr: minutes
+   -> hand
+[fr] salah.templates | _verWord | L0
+   EN: Version
+   fr: Version
+   -> hand
+[de] salah.templates | _verWord | L0
+   EN: Version
+   de: Version
+   -> hand
+[fr] salah.templates | _mWord | L0
+   EN: M
+   fr: M
+   -> hand
+[es] salah.templates | _mWord | L0
+   EN: M
+   es: M
+   -> hand
+[fr] salah.templates | _hWord | L0
+   EN: h
+   fr: h
+   -> hand
+[es] salah.templates | _hWord | L0
+   EN: h
+   es: h
+   -> hand
+[id] salah.templates | _minShort | L0
+   EN: m
+   id: m
+   -> hand
+[ms] salah.templates | _minShort | L0
+   EN: m
+   ms: m
+   -> hand
+[de] salah.templates | _inTpl | L0
+   EN: in {t}
+   de: in {t}
+   -> hand
+[fr] salah.templates | _prayerNames.Fajr | L0
+   EN: Fajr
+   fr: Fajr
+   -> hand
+[es] salah.templates | _prayerNames.Fajr | L0
+   EN: Fajr
+   es: Fajr
+   -> hand
+[fr] salah.templates | _prayerNames.Dhuhr | L0
+   EN: Dhuhr
+   fr: Dhuhr
+   -> hand
+[es] salah.templates | _prayerNames.Dhuhr | L0
+   EN: Dhuhr
+   es: Dhuhr
+   -> hand
+[de] salah.templates | _prayerNames.Dhuhr | L0
+   EN: Dhuhr
+   de: Dhuhr
+   -> hand
+[fr] salah.templates | _prayerNames.Asr | L0
+   EN: Asr
+   fr: Asr
+   -> hand
+[es] salah.templates | _prayerNames.Asr | L0
+   EN: Asr
+   es: Asr
+   -> hand
+[de] salah.templates | _prayerNames.Asr | L0
+   EN: Asr
+   de: Asr
+   -> hand
+[fr] salah.templates | _prayerNames.Maghrib | L0
+   EN: Maghrib
+   fr: Maghrib
+   -> hand
+[ms] salah.templates | _prayerNames.Maghrib | L0
+   EN: Maghrib
+   ms: Maghrib
+   -> hand
+[es] salah.templates | _prayerNames.Maghrib | L0
+   EN: Maghrib
+   es: Maghrib
+   -> hand
+[de] salah.templates | _prayerNames.Maghrib | L0
+   EN: Maghrib
+   de: Maghrib
+   -> hand
+[fr] salah.templates | _prayerNames.Isha | L0
+   EN: Isha
+   fr: Isha
+   -> hand
+[sw] salah.templates | _prayerNames.Isha | L0
+   EN: Isha
+   sw: Isha
+   -> hand
+[es] salah.templates | _prayerNames.Isha | L0
+   EN: Isha
+   es: Isha
+   -> hand
+[de] salah.templates | _prayerNames.Isha | L0
+   EN: Isha
+   de: Isha
+   -> hand
+[fr] salah.templates | _units[0] | L0
+   EN: h
+   fr: h
+   -> hand
+[es] salah.templates | _units[0] | L0
+   EN: h
+   es: h
+   -> hand
+[id] salah.templates | _units[1] | L0
+   EN: m
+   id: m
+   -> hand
+[ms] salah.templates | _units[1] | L0
+   EN: m
+   ms: m
+   -> hand
+[fr] salah.templates | _units[2] | L0
+   EN: s
+   fr: s
+   -> hand
+[ms] salah.templates | _units[2] | L0
+   EN: s
+   ms: s
+   -> hand
+[es] salah.templates | _units[2] | L0
+   EN: s
+   es: s
+   -> hand
+[id] salah.templates | _hijriMonth[0] | L1538
+   EN: Muharram
+   id: Muharram
+   -> hand
+[ms] salah.templates | _hijriMonth[0] | L1538
+   EN: Muharram
+   ms: Muharram
+   -> hand
+[sw] salah.templates | _hijriMonth[0] | L1538
+   EN: Muharram
+   sw: Muharram
+   -> hand
+[fr] salah.templates | _hijriMonth[1] | L1538
+   EN: Safar
+   fr: Safar
+   -> hand
+[id] salah.templates | _hijriMonth[1] | L1538
+   EN: Safar
+   id: Safar
+   -> hand
+[ms] salah.templates | _hijriMonth[1] | L1538
+   EN: Safar
+   ms: Safar
+   -> hand
+[sw] salah.templates | _hijriMonth[1] | L1538
+   EN: Safar
+   sw: Safar
+   -> hand
+[fr] salah.templates | _hijriMonth[6] | L1538
+   EN: Rajab
+   fr: Rajab
+   -> hand
+[id] salah.templates | _hijriMonth[6] | L1538
+   EN: Rajab
+   id: Rajab
+   -> hand
+[sw] salah.templates | _hijriMonth[6] | L1538
+   EN: Rajab
+   sw: Rajab
+   -> hand
+[fr] salah.templates | _hijriMonth[8] | L1538
+   EN: Ramadan
+   fr: Ramadan
+   -> hand
+[id] salah.templates | _hijriMonth[8] | L1538
+   EN: Ramadan
+   id: Ramadan
+   -> hand
+[ms] salah.templates | _hijriMonth[8] | L1538
+   EN: Ramadan
+   ms: Ramadan
+   -> hand
+[sw] salah.templates | _hijriMonth[9] | L1538
+   EN: Shawwal
+   sw: Shawwal
+   -> hand
+[id] quran_strings | bySurah | L0
+   EN: Surah
+   id: Surah
+   -> hand
+[ms] quran_strings | bySurah | L0
+   EN: Surah
+   ms: Surah
+   -> hand
+[fr] quran_strings | byJuz | L0
+   EN: Juz
+   fr: Juz
+   -> hand
+[id] quran_strings | byJuz | L0
+   EN: Juz
+   id: Juz
+   -> hand
+[fr] quran_strings | tafsir | L0
+   EN: Tafsir
+   fr: Tafsir
+   -> hand
+[id] quran_strings | tafsir | L0
+   EN: Tafsir
+   id: Tafsir
+   -> hand
+[ms] quran_strings | tafsir | L0
+   EN: Tafsir
+   ms: Tafsir
+   -> hand
+[es] quran_strings | tafsir | L0
+   EN: Tafsir
+   es: Tafsir
+   -> hand
+[de] quran_strings | tafsir | L0
+   EN: Tafsir
+   de: Tafsir
+   -> hand
+[fr] quran_strings | hasanatNote | L0
+   EN: +{n} hasanat, in shaa Allah
+   fr: +{n} hasanat, in shaa Allah
+   -> hand
+[fr] quran_strings | hasanat | L0
+   EN: Hasanat
+   fr: Hasanat
+   -> hand
+[id] quran_strings | hasanat | L0
+   EN: Hasanat
+   id: Hasanat
+   -> hand
+[ms] quran_strings | hasanat | L0
+   EN: Hasanat
+   ms: Hasanat
+   -> hand
+[es] quran_strings | hasanat | L0
+   EN: Hasanat
+   es: Hasanat
+   -> hand
+[de] quran_strings | hasanat | L0
+   EN: Hasanat
+   de: Hasanat
+   -> hand
+[fr] quran_strings | pages | L0
+   EN: Pages
+   fr: Pages
+   -> hand
+[fr] quran_strings | juz | L0
+   EN: Juz
+   fr: Juz
+   -> hand
+[id] quran_strings | juz | L0
+   EN: Juz
+   id: Juz
+   -> hand
+[fr] dua_taxonomy | guidance | L103
+   EN: Guidance
+   fr: Guidance
+   -> hand
+[sw] dua_taxonomy | istikhara | L126
+   EN: Istikhara
+   sw: Istikhara
+   -> hand
+[es] dua_taxonomy | istikhara | L126
+   EN: Istikhara
+   es: Istikhara
+   -> hand
+[de] dua_taxonomy | istikhara | L126
+   EN: Istikhara
+   de: Istikhara
+   -> hand
+[fr] dua_taxonomy | laylat_al_qadr | L137
+   EN: Laylat al-Qadr
+   fr: Laylat al-Qadr
+   -> hand
+[es] dua_taxonomy | laylat_al_qadr | L137
+   EN: Laylat al-Qadr
+   es: Laylat al-Qadr
+   -> hand
+[de] dua_taxonomy | laylat_al_qadr | L137
+   EN: Laylat al-Qadr
+   de: Laylat al-Qadr
+   -> hand
+[fr] dua_taxonomy | protection | L94
+   EN: Protection
+   fr: Protection
+   -> hand
+[fr] dua_taxonomy | talbiyah | L139
+   EN: Talbiyah
+   fr: Talbiyah
+   -> hand
+[id] dua_taxonomy | talbiyah | L139
+   EN: Talbiyah
+   id: Talbiyah
+   -> hand
+[es] dua_taxonomy | talbiyah | L139
+   EN: Talbiyah
+   es: Talbiyah
+   -> hand
+[id] dua_taxonomy | wudu | L28
+   EN: Wudu
+   id: Wudu
+   -> hand
+[sw] facts.facts | facts#12.category | L0
+   EN: Da'wah
+   sw: Da'wah
+   -> hand
+[es] facts.facts | facts#12.category | L0
+   EN: Da'wah
+   es: Da'wah
+   -> hand
+[de] facts.facts | facts#12.category | L0
+   EN: Da'wah
+   de: Da'wah
+   -> hand
+[fr] facts.facts | facts#41.category | L0
+   EN: Leadership
+   fr: Leadership
+   -> hand
+[id] facts.miracles | miracles#4.type | L0
+   EN: Miʿraj
+   id: Miʿraj
+   -> hand
+[ms] facts.miracles | miracles#4.type | L0
+   EN: Miʿraj
+   ms: Miʿraj
+   -> hand
+[de] facts.miracles | miracles#4.type | L0
+   EN: Miʿraj
+   de: Miʿraj
+   -> hand
+[ms] parts_data | PartModel:69.subtitle | L100
+   EN: Islam Goes Global
+   ms: Islam Goes Global
+   -> pack.phrase==EN
+[de] reference_data | WifeEntry@L78.name | L78
+   EN: Khadijah bint Khuwaylid
+   de: Khadijah bint Khuwaylid
+   -> pack.phrase==EN
+[fr] reference_data | WifeEntry@L79.name | L79
+   EN: Sawdah bint Zam'ah
+   fr: Sawdah bint Zam'ah
+   -> pack.phrase==EN
+[es] reference_data | WifeEntry@L79.name | L79
+   EN: Sawdah bint Zam'ah
+   es: Sawdah bint Zam'ah
+   -> pack.phrase==EN
+[de] reference_data | WifeEntry@L79.name | L79
+   EN: Sawdah bint Zam'ah
+   de: Sawdah bint Zam'ah
+   -> pack.phrase==EN
+[tr] reference_data | WifeEntry@L79.name | L79
+   EN: Sawdah bint Zam'ah
+   tr: Sawdah bint Zam'ah
+   -> pack.phrase==EN
+[es] reference_data | WifeEntry@L80.name | L80
+   EN: Aishah bint Abi Bakr
+   es: Aishah bint Abi Bakr
+   -> pack.phrase==EN
+[de] reference_data | WifeEntry@L80.name | L80
+   EN: Aishah bint Abi Bakr
+   de: Aishah bint Abi Bakr
+   -> pack.phrase==EN
+[de] reference_data | WifeEntry@L81.name | L81
+   EN: Hafsah bint Umar
+   de: Hafsah bint Umar
+   -> pack.phrase==EN
+[fr] reference_data | WifeEntry@L82.name | L82
+   EN: Zaynab bint Khuzaymah
+   fr: Zaynab bint Khuzaymah
+   -> pack.phrase==EN
+[de] reference_data | WifeEntry@L82.name | L82
+   EN: Zaynab bint Khuzaymah
+   de: Zaynab bint Khuzaymah
+   -> pack.phrase==EN
+[sw] reference_data | WifeEntry@L83.name | L83
+   EN: Umm Salamah
+   sw: Umm Salamah
+   -> pack.phrase==EN
+[de] reference_data | WifeEntry@L83.name | L83
+   EN: Umm Salamah
+   de: Umm Salamah
+   -> pack.phrase==EN
+[fr] reference_data | WifeEntry@L84.name | L84
+   EN: Zaynab bint Jahsh
+   fr: Zaynab bint Jahsh
+   -> pack.phrase==EN
+[es] reference_data | WifeEntry@L84.name | L84
+   EN: Zaynab bint Jahsh
+   es: Zaynab bint Jahsh
+   -> pack.phrase==EN
+[de] reference_data | WifeEntry@L84.name | L84
+   EN: Zaynab bint Jahsh
+   de: Zaynab bint Jahsh
+   -> pack.phrase==EN
+[es] reference_data | WifeEntry@L85.name | L85
+   EN: Juwayriyah bint al-Harith
+   es: Juwayriyah bint al-Harith
+   -> pack.phrase==EN
+[de] reference_data | WifeEntry@L85.name | L85
+   EN: Juwayriyah bint al-Harith
+   de: Juwayriyah bint al-Harith
+   -> pack.phrase==EN
+[fr] reference_data | WifeEntry@L86.name | L86
+   EN: Umm Habibah
+   fr: Umm Habibah
+   -> pack.phrase==EN
+[sw] reference_data | WifeEntry@L86.name | L86
+   EN: Umm Habibah
+   sw: Umm Habibah
+   -> pack.phrase==EN
+[de] reference_data | WifeEntry@L86.name | L86
+   EN: Umm Habibah
+   de: Umm Habibah
+   -> pack.phrase==EN
+[fr] reference_data | WifeEntry@L87.name | L87
+   EN: Safiyyah bint Huyayy
+   fr: Safiyyah bint Huyayy
+   -> pack.phrase==EN
+[es] reference_data | WifeEntry@L87.name | L87
+   EN: Safiyyah bint Huyayy
+   es: Safiyyah bint Huyayy
+   -> pack.phrase==EN
+[de] reference_data | WifeEntry@L87.name | L87
+   EN: Safiyyah bint Huyayy
+   de: Safiyyah bint Huyayy
+   -> pack.phrase==EN
+[es] reference_data | WifeEntry@L88.name | L88
+   EN: Maymunah bint al-Harith
+   es: Maymunah bint al-Harith
+   -> pack.phrase==EN
+[de] reference_data | WifeEntry@L88.name | L88
+   EN: Maymunah bint al-Harith
+   de: Maymunah bint al-Harith
+   -> pack.phrase==EN
+[id] reference_data | ChildEntry@L106.name | L106
+   EN: Al-Qasim
+   id: Al-Qasim
+   -> pack.phrase==EN
+[ms] reference_data | ChildEntry@L106.name | L106
+   EN: Al-Qasim
+   ms: Al-Qasim
+   -> pack.phrase==EN
+[sw] reference_data | ChildEntry@L106.name | L106
+   EN: Al-Qasim
+   sw: Al-Qasim
+   -> pack.phrase==EN
+[es] reference_data | ChildEntry@L106.name | L106
+   EN: Al-Qasim
+   es: Al-Qasim
+   -> pack.phrase==EN
+[de] reference_data | ChildEntry@L106.name | L106
+   EN: Al-Qasim
+   de: Al-Qasim
+   -> pack.phrase==EN
+[id] reference_data | ChildEntry@L106.mother | L106
+   EN: Khadijah
+   id: Khadijah
+   -> pack.phrase==EN
+[ms] reference_data | ChildEntry@L106.mother | L106
+   EN: Khadijah
+   ms: Khadijah
+   -> pack.phrase==EN
+[sw] reference_data | ChildEntry@L106.mother | L106
+   EN: Khadijah
+   sw: Khadijah
+   -> pack.phrase==EN
+[fr] reference_data | ChildEntry@L107.name | L107
+   EN: Zaynab
+   fr: Zaynab
+   -> pack.phrase==EN
+[sw] reference_data | ChildEntry@L107.name | L107
+   EN: Zaynab
+   sw: Zaynab
+   -> pack.phrase==EN
+[de] reference_data | ChildEntry@L107.name | L107
+   EN: Zaynab
+   de: Zaynab
+   -> pack.phrase==EN
+[id] reference_data | ChildEntry@L107.mother | L107
+   EN: Khadijah
+   id: Khadijah
+   -> pack.phrase==EN
+[ms] reference_data | ChildEntry@L107.mother | L107
+   EN: Khadijah
+   ms: Khadijah
+   -> pack.phrase==EN
+[sw] reference_data | ChildEntry@L107.mother | L107
+   EN: Khadijah
+   sw: Khadijah
+   -> pack.phrase==EN
+[fr] reference_data | ChildEntry@L108.name | L108
+   EN: Ruqayyah
+   fr: Ruqayyah
+   -> pack.phrase==EN
+[id] reference_data | ChildEntry@L108.name | L108
+   EN: Ruqayyah
+   id: Ruqayyah
+   -> pack.phrase==EN
+[ms] reference_data | ChildEntry@L108.name | L108
+   EN: Ruqayyah
+   ms: Ruqayyah
+   -> pack.phrase==EN
+[sw] reference_data | ChildEntry@L108.name | L108
+   EN: Ruqayyah
+   sw: Ruqayyah
+   -> pack.phrase==EN
+[es] reference_data | ChildEntry@L108.name | L108
+   EN: Ruqayyah
+   es: Ruqayyah
+   -> pack.phrase==EN
+[de] reference_data | ChildEntry@L108.name | L108
+   EN: Ruqayyah
+   de: Ruqayyah
+   -> pack.phrase==EN
+[id] reference_data | ChildEntry@L108.mother | L108
+   EN: Khadijah
+   id: Khadijah
+   -> pack.phrase==EN
+[ms] reference_data | ChildEntry@L108.mother | L108
+   EN: Khadijah
+   ms: Khadijah
+   -> pack.phrase==EN
+[sw] reference_data | ChildEntry@L108.mother | L108
+   EN: Khadijah
+   sw: Khadijah
+   -> pack.phrase==EN
+[sw] reference_data | ChildEntry@L109.name | L109
+   EN: Umm Kulthum
+   sw: Umm Kulthum
+   -> pack.phrase==EN
+[es] reference_data | ChildEntry@L109.name | L109
+   EN: Umm Kulthum
+   es: Umm Kulthum
+   -> pack.phrase==EN
+[de] reference_data | ChildEntry@L109.name | L109
+   EN: Umm Kulthum
+   de: Umm Kulthum
+   -> pack.phrase==EN
+[id] reference_data | ChildEntry@L109.mother | L109
+   EN: Khadijah
+   id: Khadijah
+   -> pack.phrase==EN
+[ms] reference_data | ChildEntry@L109.mother | L109
+   EN: Khadijah
+   ms: Khadijah
+   -> pack.phrase==EN
+[sw] reference_data | ChildEntry@L109.mother | L109
+   EN: Khadijah
+   sw: Khadijah
+   -> pack.phrase==EN
+[ms] reference_data | ChildEntry@L110.name | L110
+   EN: Fatimah
+   ms: Fatimah
+   -> pack.phrase==EN
+[sw] reference_data | ChildEntry@L110.name | L110
+   EN: Fatimah
+   sw: Fatimah
+   -> pack.phrase==EN
+[id] reference_data | ChildEntry@L110.mother | L110
+   EN: Khadijah
+   id: Khadijah
+   -> pack.phrase==EN
+[ms] reference_data | ChildEntry@L110.mother | L110
+   EN: Khadijah
+   ms: Khadijah
+   -> pack.phrase==EN
+[sw] reference_data | ChildEntry@L110.mother | L110
+   EN: Khadijah
+   sw: Khadijah
+   -> pack.phrase==EN
+[id] reference_data | ChildEntry@L111.name | L111
+   EN: Abdullah
+   id: Abdullah
+   -> pack.phrase==EN
+[ms] reference_data | ChildEntry@L111.name | L111
+   EN: Abdullah
+   ms: Abdullah
+   -> pack.phrase==EN
+[sw] reference_data | ChildEntry@L111.name | L111
+   EN: Abdullah
+   sw: Abdullah
+   -> pack.phrase==EN
+[de] reference_data | ChildEntry@L111.name | L111
+   EN: Abdullah
+   de: Abdullah
+   -> pack.phrase==EN
+[tr] reference_data | ChildEntry@L111.name | L111
+   EN: Abdullah
+   tr: Abdullah
+   -> pack.phrase==EN
+[id] reference_data | ChildEntry@L111.mother | L111
+   EN: Khadijah
+   id: Khadijah
+   -> pack.phrase==EN
+[ms] reference_data | ChildEntry@L111.mother | L111
+   EN: Khadijah
+   ms: Khadijah
+   -> pack.phrase==EN
+[sw] reference_data | ChildEntry@L111.mother | L111
+   EN: Khadijah
+   sw: Khadijah
+   -> pack.phrase==EN
+[fr] reference_data | ChildEntry@L112.name | L112
+   EN: Ibrahim
+   fr: Ibrahim
+   -> pack.phrase==EN
+[id] reference_data | ChildEntry@L112.name | L112
+   EN: Ibrahim
+   id: Ibrahim
+   -> pack.phrase==EN
+[ms] reference_data | ChildEntry@L112.name | L112
+   EN: Ibrahim
+   ms: Ibrahim
+   -> pack.phrase==EN
+[sw] reference_data | ChildEntry@L112.name | L112
+   EN: Ibrahim
+   sw: Ibrahim
+   -> pack.phrase==EN
+[es] reference_data | ChildEntry@L112.name | L112
+   EN: Ibrahim
+   es: Ibrahim
+   -> pack.phrase==EN
+[de] reference_data | ChildEntry@L112.name | L112
+   EN: Ibrahim
+   de: Ibrahim
+   -> pack.phrase==EN
+[fr] reference_data | ChildEntry@L112.mother | L112
+   EN: Mariyah al-Qibtiyyah
+   fr: Mariyah al-Qibtiyyah
+   -> pack.phrase==EN
+[id] reference_data | ChildEntry@L112.mother | L112
+   EN: Mariyah al-Qibtiyyah
+   id: Mariyah al-Qibtiyyah
+   -> pack.phrase==EN
+[ms] reference_data | ChildEntry@L112.mother | L112
+   EN: Mariyah al-Qibtiyyah
+   ms: Mariyah al-Qibtiyyah
+   -> pack.phrase==EN
+[sw] reference_data | ChildEntry@L112.mother | L112
+   EN: Mariyah al-Qibtiyyah
+   sw: Mariyah al-Qibtiyyah
+   -> pack.phrase==EN
+[es] reference_data | ChildEntry@L112.mother | L112
+   EN: Mariyah al-Qibtiyyah
+   es: Mariyah al-Qibtiyyah
+   -> pack.phrase==EN
+[de] reference_data | ChildEntry@L112.mother | L112
+   EN: Mariyah al-Qibtiyyah
+   de: Mariyah al-Qibtiyyah
+   -> pack.phrase==EN
+[tr] reference_data | ChildEntry@L112.mother | L112
+   EN: Mariyah al-Qibtiyyah
+   tr: Mariyah al-Qibtiyyah
+   -> pack.phrase==EN
+[fr] reference_data | TimelineEvent@L130.date | L130
+   EN: 570 CE
+   fr: 570 CE
+   -> pack.phrase==EN
+[ms] reference_data | TimelineEvent@L130.date | L130
+   EN: 570 CE
+   ms: 570 CE
+   -> pack.phrase==EN
+[sw] reference_data | TimelineEvent@L130.date | L130
+   EN: 570 CE
+   sw: 570 CE
+   -> pack.phrase==EN
+[bn] reference_data | TimelineEvent@L130.date | L130
+   EN: 570 CE
+   bn: 570 CE
+   -> pack.phrase==EN
+[fr] reference_data | TimelineEvent@L131.date | L131
+   EN: 576 CE
+   fr: 576 CE
+   -> pack.phrase==EN
+[ms] reference_data | TimelineEvent@L131.date | L131
+   EN: 576 CE
+   ms: 576 CE
+   -> pack.phrase==EN
+[sw] reference_data | TimelineEvent@L131.date | L131
+   EN: 576 CE
+   sw: 576 CE
+   -> pack.phrase==EN
+[bn] reference_data | TimelineEvent@L131.date | L131
+   EN: 576 CE
+   bn: 576 CE
+   -> pack.phrase==EN
+[fr] reference_data | TimelineEvent@L132.date | L132
+   EN: 595 CE
+   fr: 595 CE
+   -> pack.phrase==EN
+[ms] reference_data | TimelineEvent@L132.date | L132
+   EN: 595 CE
+   ms: 595 CE
+   -> pack.phrase==EN
+[sw] reference_data | TimelineEvent@L132.date | L132
+   EN: 595 CE
+   sw: 595 CE
+   -> pack.phrase==EN
+[bn] reference_data | TimelineEvent@L132.date | L132
+   EN: 595 CE
+   bn: 595 CE
+   -> pack.phrase==EN
+[fr] reference_data | TimelineEvent@L133.date | L133
+   EN: 610 CE
+   fr: 610 CE
+   -> pack.phrase==EN
+[ms] reference_data | TimelineEvent@L133.date | L133
+   EN: 610 CE
+   ms: 610 CE
+   -> pack.phrase==EN
+[sw] reference_data | TimelineEvent@L133.date | L133
+   EN: 610 CE
+   sw: 610 CE
+   -> pack.phrase==EN
+[bn] reference_data | TimelineEvent@L133.date | L133
+   EN: 610 CE
+   bn: 610 CE
+   -> pack.phrase==EN
+[fr] reference_data | TimelineEvent@L134.date | L134
+   EN: 613 CE
+   fr: 613 CE
+   -> pack.phrase==EN
+[ms] reference_data | TimelineEvent@L134.date | L134
+   EN: 613 CE
+   ms: 613 CE
+   -> pack.phrase==EN
+[sw] reference_data | TimelineEvent@L134.date | L134
+   EN: 613 CE
+   sw: 613 CE
+   -> pack.phrase==EN
+[bn] reference_data | TimelineEvent@L134.date | L134
+   EN: 613 CE
+   bn: 613 CE
+   -> pack.phrase==EN
+[fr] reference_data | TimelineEvent@L135.date | L135
+   EN: 615 CE
+   fr: 615 CE
+   -> pack.phrase==EN
+[ms] reference_data | TimelineEvent@L135.date | L135
+   EN: 615 CE
+   ms: 615 CE
+   -> pack.phrase==EN
+[sw] reference_data | TimelineEvent@L135.date | L135
+   EN: 615 CE
+   sw: 615 CE
+   -> pack.phrase==EN
+[bn] reference_data | TimelineEvent@L135.date | L135
+   EN: 615 CE
+   bn: 615 CE
+   -> pack.phrase==EN
+[fr] reference_data | TimelineEvent@L136.date | L136
+   EN: 619 CE
+   fr: 619 CE
+   -> pack.phrase==EN
+[ms] reference_data | TimelineEvent@L136.date | L136
+   EN: 619 CE
+   ms: 619 CE
+   -> pack.phrase==EN
+[sw] reference_data | TimelineEvent@L136.date | L136
+   EN: 619 CE
+   sw: 619 CE
+   -> pack.phrase==EN
+[bn] reference_data | TimelineEvent@L136.date | L136
+   EN: 619 CE
+   bn: 619 CE
+   -> pack.phrase==EN
+[ms] reference_data | TimelineEvent@L137.date | L137
+   EN: 620–621 CE
+   ms: 620–621 CE
+   -> pack.phrase==EN
+[fr] reference_data | TimelineEvent@L138.date | L138
+   EN: 622 CE / 1 AH
+   fr: 622 CE / 1 AH
+   -> pack.phrase==EN
+[sw] reference_data | TimelineEvent@L138.date | L138
+   EN: 622 CE / 1 AH
+   sw: 622 CE / 1 AH
+   -> pack.phrase==EN
+[fr] reference_data | TimelineEvent@L139.date | L139
+   EN: 624 CE / 2 AH
+   fr: 624 CE / 2 AH
+   -> pack.phrase==EN
+[ms] reference_data | TimelineEvent@L139.date | L139
+   EN: 624 CE / 2 AH
+   ms: 624 CE / 2 AH
+   -> pack.phrase==EN
+[sw] reference_data | TimelineEvent@L139.date | L139
+   EN: 624 CE / 2 AH
+   sw: 624 CE / 2 AH
+   -> pack.phrase==EN
+[fr] reference_data | TimelineEvent@L140.date | L140
+   EN: 625 CE / 3 AH
+   fr: 625 CE / 3 AH
+   -> pack.phrase==EN
+[ms] reference_data | TimelineEvent@L140.date | L140
+   EN: 625 CE / 3 AH
+   ms: 625 CE / 3 AH
+   -> pack.phrase==EN
+[sw] reference_data | TimelineEvent@L140.date | L140
+   EN: 625 CE / 3 AH
+   sw: 625 CE / 3 AH
+   -> pack.phrase==EN
+[es] reference_data | TimelineEvent@L140.date | L140
+   EN: 625 CE / 3 AH
+   es: 625 CE / 3 AH
+   -> pack.phrase==EN
+[fr] reference_data | TimelineEvent@L141.date | L141
+   EN: 627 CE / 5 AH
+   fr: 627 CE / 5 AH
+   -> pack.phrase==EN
+[sw] reference_data | TimelineEvent@L141.date | L141
+   EN: 627 CE / 5 AH
+   sw: 627 CE / 5 AH
+   -> pack.phrase==EN
+[es] reference_data | TimelineEvent@L141.date | L141
+   EN: 627 CE / 5 AH
+   es: 627 CE / 5 AH
+   -> pack.phrase==EN
+[fr] reference_data | TimelineEvent@L142.date | L142
+   EN: 628 CE / 6 AH
+   fr: 628 CE / 6 AH
+   -> pack.phrase==EN
+[sw] reference_data | TimelineEvent@L142.date | L142
+   EN: 628 CE / 6 AH
+   sw: 628 CE / 6 AH
+   -> pack.phrase==EN
+[es] reference_data | TimelineEvent@L142.date | L142
+   EN: 628 CE / 6 AH
+   es: 628 CE / 6 AH
+   -> pack.phrase==EN
+[fr] reference_data | TimelineEvent@L143.date | L143
+   EN: 630 CE / 8 AH
+   fr: 630 CE / 8 AH
+   -> pack.phrase==EN
+[sw] reference_data | TimelineEvent@L143.date | L143
+   EN: 630 CE / 8 AH
+   sw: 630 CE / 8 AH
+   -> pack.phrase==EN
+[es] reference_data | TimelineEvent@L143.date | L143
+   EN: 630 CE / 8 AH
+   es: 630 CE / 8 AH
+   -> pack.phrase==EN
+[fr] reference_data | TimelineEvent@L144.date | L144
+   EN: 630 CE / 8 AH
+   fr: 630 CE / 8 AH
+   -> pack.phrase==EN
+[sw] reference_data | TimelineEvent@L144.date | L144
+   EN: 630 CE / 8 AH
+   sw: 630 CE / 8 AH
+   -> pack.phrase==EN
+[es] reference_data | TimelineEvent@L144.date | L144
+   EN: 630 CE / 8 AH
+   es: 630 CE / 8 AH
+   -> pack.phrase==EN
+[fr] reference_data | TimelineEvent@L145.date | L145
+   EN: 631 CE / 9 AH
+   fr: 631 CE / 9 AH
+   -> pack.phrase==EN
+[sw] reference_data | TimelineEvent@L145.date | L145
+   EN: 631 CE / 9 AH
+   sw: 631 CE / 9 AH
+   -> pack.phrase==EN
+[fr] reference_data | TimelineEvent@L146.date | L146
+   EN: 632 CE / 10 AH
+   fr: 632 CE / 10 AH
+   -> pack.phrase==EN
+[sw] reference_data | TimelineEvent@L146.date | L146
+   EN: 632 CE / 10 AH
+   sw: 632 CE / 10 AH
+   -> pack.phrase==EN
+[es] reference_data | TimelineEvent@L146.date | L146
+   EN: 632 CE / 10 AH
+   es: 632 CE / 10 AH
+   -> pack.phrase==EN
+[fr] reference_data | TimelineEvent@L147.date | L147
+   EN: 632 CE / 11 AH
+   fr: 632 CE / 11 AH
+   -> pack.phrase==EN
+[sw] reference_data | TimelineEvent@L147.date | L147
+   EN: 632 CE / 11 AH
+   sw: 632 CE / 11 AH
+   -> pack.phrase==EN
+[es] reference_data | TimelineEvent@L147.date | L147
+   EN: 632 CE / 11 AH
+   es: 632 CE / 11 AH
+   -> pack.phrase==EN
+[sw] reference_data | BattleEvent@L181.date | L181
+   EN: 2 AH / 624 CE
+   sw: 2 AH / 624 CE
+   -> pack.phrase==EN
+[es] reference_data | BattleEvent@L181.date | L181
+   EN: 2 AH / 624 CE
+   es: 2 AH / 624 CE
+   -> pack.phrase==EN
+[ms] reference_data | BattleEvent@L182.date | L182
+   EN: 3 AH / 625 CE
+   ms: 3 AH / 625 CE
+   -> pack.phrase==EN
+[sw] reference_data | BattleEvent@L182.date | L182
+   EN: 3 AH / 625 CE
+   sw: 3 AH / 625 CE
+   -> pack.phrase==EN
+[es] reference_data | BattleEvent@L182.date | L182
+   EN: 3 AH / 625 CE
+   es: 3 AH / 625 CE
+   -> pack.phrase==EN
+[sw] reference_data | BattleEvent@L183.date | L183
+   EN: 5 AH / 627 CE
+   sw: 5 AH / 627 CE
+   -> pack.phrase==EN
+[es] reference_data | BattleEvent@L183.date | L183
+   EN: 5 AH / 627 CE
+   es: 5 AH / 627 CE
+   -> pack.phrase==EN
+[sw] reference_data | BattleEvent@L184.date | L184
+   EN: 6 AH / 628 CE
+   sw: 6 AH / 628 CE
+   -> pack.phrase==EN
+[es] reference_data | BattleEvent@L184.date | L184
+   EN: 6 AH / 628 CE
+   es: 6 AH / 628 CE
+   -> pack.phrase==EN
+[fr] reference_data | BattleEvent@L185.date | L185
+   EN: 7 AH / 629 CE
+   fr: 7 AH / 629 CE
+   -> pack.phrase==EN
+[sw] reference_data | BattleEvent@L185.date | L185
+   EN: 7 AH / 629 CE
+   sw: 7 AH / 629 CE
+   -> pack.phrase==EN
+[es] reference_data | BattleEvent@L185.date | L185
+   EN: 7 AH / 629 CE
+   es: 7 AH / 629 CE
+   -> pack.phrase==EN
+[fr] reference_data | BattleEvent@L186.date | L186
+   EN: 7 AH / 629 CE
+   fr: 7 AH / 629 CE
+   -> pack.phrase==EN
+[sw] reference_data | BattleEvent@L186.date | L186
+   EN: 7 AH / 629 CE
+   sw: 7 AH / 629 CE
+   -> pack.phrase==EN
+[es] reference_data | BattleEvent@L186.date | L186
+   EN: 7 AH / 629 CE
+   es: 7 AH / 629 CE
+   -> pack.phrase==EN
+[sw] reference_data | BattleEvent@L187.date | L187
+   EN: 8 AH / 630 CE
+   sw: 8 AH / 630 CE
+   -> pack.phrase==EN
+[es] reference_data | BattleEvent@L187.date | L187
+   EN: 8 AH / 630 CE
+   es: 8 AH / 630 CE
+   -> pack.phrase==EN
+[sw] reference_data | BattleEvent@L188.date | L188
+   EN: 8 AH / 630 CE
+   sw: 8 AH / 630 CE
+   -> pack.phrase==EN
+[es] reference_data | BattleEvent@L188.date | L188
+   EN: 8 AH / 630 CE
+   es: 8 AH / 630 CE
+   -> pack.phrase==EN
+[fr] reference_data | BattleEvent@L189.date | L189
+   EN: 9 AH / 631 CE
+   fr: 9 AH / 631 CE
+   -> pack.phrase==EN
+[sw] reference_data | BattleEvent@L189.date | L189
+   EN: 9 AH / 631 CE
+   sw: 9 AH / 631 CE
+   -> pack.phrase==EN
+[es] reference_data | BattleEvent@L189.date | L189
+   EN: 9 AH / 631 CE
+   es: 9 AH / 631 CE
+   -> pack.phrase==EN
+[de] reference_data | BattleEvent@L189.type | L189
+   EN: Expedition
+   de: Expedition
+   -> pack.phrase==EN
+[sw] reference_data | MiracleEntry@L216.source | L216
+   EN: Qur'an
+   sw: Qur'an
+   -> pack.phrase==EN
+[sw] reference_data | MiracleEntry@L217.source | L217
+   EN: Qur'an
+   sw: Qur'an
+   -> pack.phrase==EN
+[sw] reference_data | MiracleEntry@L218.source | L218
+   EN: Qur'an
+   sw: Qur'an
+   -> pack.phrase==EN
+[ms] reference_data | MiracleEntry@L219.source | L219
+   EN: Sahih al-Bukhari
+   ms: Sahih al-Bukhari
+   -> pack.phrase==EN
+[sw] reference_data | MiracleEntry@L219.source | L219
+   EN: Sahih al-Bukhari
+   sw: Sahih al-Bukhari
+   -> pack.phrase==EN
+[de] reference_data | MiracleEntry@L219.source | L219
+   EN: Sahih al-Bukhari
+   de: Sahih al-Bukhari
+   -> pack.phrase==EN
+[ms] reference_data | MiracleEntry@L220.source | L220
+   EN: Sahih al-Bukhari
+   ms: Sahih al-Bukhari
+   -> pack.phrase==EN
+[sw] reference_data | MiracleEntry@L220.source | L220
+   EN: Sahih al-Bukhari
+   sw: Sahih al-Bukhari
+   -> pack.phrase==EN
+[de] reference_data | MiracleEntry@L220.source | L220
+   EN: Sahih al-Bukhari
+   de: Sahih al-Bukhari
+   -> pack.phrase==EN
+[ms] reference_data | MiracleEntry@L221.source | L221
+   EN: Sahih al-Bukhari
+   ms: Sahih al-Bukhari
+   -> pack.phrase==EN
+[sw] reference_data | MiracleEntry@L221.source | L221
+   EN: Sahih al-Bukhari
+   sw: Sahih al-Bukhari
+   -> pack.phrase==EN
+[de] reference_data | MiracleEntry@L221.source | L221
+   EN: Sahih al-Bukhari
+   de: Sahih al-Bukhari
+   -> pack.phrase==EN
+[ms] reference_data | MiracleEntry@L222.source | L222
+   EN: Sahih al-Bukhari
+   ms: Sahih al-Bukhari
+   -> pack.phrase==EN
+[sw] reference_data | MiracleEntry@L222.source | L222
+   EN: Sahih al-Bukhari
+   sw: Sahih al-Bukhari
+   -> pack.phrase==EN
+[de] reference_data | MiracleEntry@L222.source | L222
+   EN: Sahih al-Bukhari
+   de: Sahih al-Bukhari
+   -> pack.phrase==EN
+[ms] reference_data | MiracleEntry@L223.source | L223
+   EN: Sahih Muslim
+   ms: Sahih Muslim
+   -> pack.phrase==EN
+[sw] reference_data | MiracleEntry@L223.source | L223
+   EN: Sahih Muslim
+   sw: Sahih Muslim
+   -> pack.phrase==EN
+[de] reference_data | MiracleEntry@L223.source | L223
+   EN: Sahih Muslim
+   de: Sahih Muslim
+   -> pack.phrase==EN
+[ms] reference_data | MiracleEntry@L224.source | L224
+   EN: Sahih Muslim
+   ms: Sahih Muslim
+   -> pack.phrase==EN
+[sw] reference_data | MiracleEntry@L224.source | L224
+   EN: Sahih Muslim
+   sw: Sahih Muslim
+   -> pack.phrase==EN
+[de] reference_data | MiracleEntry@L224.source | L224
+   EN: Sahih Muslim
+   de: Sahih Muslim
+   -> pack.phrase==EN
+[sw] reference_data | MiracleEntry@L225.source | L225
+   EN: Qur'an
+   sw: Qur'an
+   -> pack.phrase==EN
+[fr] reference_data | TermEntry@L263.category | L263
+   EN: Religion
+   fr: Religion
+   -> pack.phrase==EN
+[de] reference_data | TermEntry@L263.category | L263
+   EN: Religion
+   de: Religion
+   -> pack.phrase==EN
+[fr] reference_data | TermEntry@L264.category | L264
+   EN: Religion
+   fr: Religion
+   -> pack.phrase==EN
+[de] reference_data | TermEntry@L264.category | L264
+   EN: Religion
+   de: Religion
+   -> pack.phrase==EN
+[fr] reference_data | TermEntry@L266.category | L266
+   EN: Religion
+   fr: Religion
+   -> pack.phrase==EN
+[de] reference_data | TermEntry@L266.category | L266
+   EN: Religion
+   de: Religion
+   -> pack.phrase==EN
+[sw] reference_data | PersonEntry@L302.name | L302
+   EN: Abu Bakr al-Siddiq ؓ
+   sw: Abu Bakr al-Siddiq ؓ
+   -> pack.phrase==EN
+[es] reference_data | PersonEntry@L302.name | L302
+   EN: Abu Bakr al-Siddiq ؓ
+   es: Abu Bakr al-Siddiq ؓ
+   -> pack.phrase==EN
+[de] reference_data | PersonEntry@L302.name | L302
+   EN: Abu Bakr al-Siddiq ؓ
+   de: Abu Bakr al-Siddiq ؓ
+   -> pack.phrase==EN
+[ms] reference_data | PersonEntry@L303.name | L303
+   EN: Umar ibn al-Khattab ؓ
+   ms: Umar ibn al-Khattab ؓ
+   -> pack.phrase==EN
+[sw] reference_data | PersonEntry@L303.name | L303
+   EN: Umar ibn al-Khattab ؓ
+   sw: Umar ibn al-Khattab ؓ
+   -> pack.phrase==EN
+[es] reference_data | PersonEntry@L303.name | L303
+   EN: Umar ibn al-Khattab ؓ
+   es: Umar ibn al-Khattab ؓ
+   -> pack.phrase==EN
+[de] reference_data | PersonEntry@L303.name | L303
+   EN: Umar ibn al-Khattab ؓ
+   de: Umar ibn al-Khattab ؓ
+   -> pack.phrase==EN
+[sw] reference_data | PersonEntry@L304.name | L304
+   EN: Uthman ibn Affan ؓ
+   sw: Uthman ibn Affan ؓ
+   -> pack.phrase==EN
+[es] reference_data | PersonEntry@L304.name | L304
+   EN: Uthman ibn Affan ؓ
+   es: Uthman ibn Affan ؓ
+   -> pack.phrase==EN
+[de] reference_data | PersonEntry@L304.name | L304
+   EN: Uthman ibn Affan ؓ
+   de: Uthman ibn Affan ؓ
+   -> pack.phrase==EN
+[fr] reference_data | PersonEntry@L305.name | L305
+   EN: Ali ibn Abi Talib ؓ
+   fr: Ali ibn Abi Talib ؓ
+   -> pack.phrase==EN
+[sw] reference_data | PersonEntry@L305.name | L305
+   EN: Ali ibn Abi Talib ؓ
+   sw: Ali ibn Abi Talib ؓ
+   -> pack.phrase==EN
+[es] reference_data | PersonEntry@L305.name | L305
+   EN: Ali ibn Abi Talib ؓ
+   es: Ali ibn Abi Talib ؓ
+   -> pack.phrase==EN
+[de] reference_data | PersonEntry@L305.name | L305
+   EN: Ali ibn Abi Talib ؓ
+   de: Ali ibn Abi Talib ؓ
+   -> pack.phrase==EN
+[fr] reference_data | PersonEntry@L306.name | L306
+   EN: Talha ibn Ubaydullah ؓ
+   fr: Talha ibn Ubaydullah ؓ
+   -> pack.phrase==EN
+[sw] reference_data | PersonEntry@L306.name | L306
+   EN: Talha ibn Ubaydullah ؓ
+   sw: Talha ibn Ubaydullah ؓ
+   -> pack.phrase==EN
+[es] reference_data | PersonEntry@L306.name | L306
+   EN: Talha ibn Ubaydullah ؓ
+   es: Talha ibn Ubaydullah ؓ
+   -> pack.phrase==EN
+[de] reference_data | PersonEntry@L306.name | L306
+   EN: Talha ibn Ubaydullah ؓ
+   de: Talha ibn Ubaydullah ؓ
+   -> pack.phrase==EN
+[fr] reference_data | PersonEntry@L307.name | L307
+   EN: al-Zubayr ibn al-Awwam ؓ
+   fr: al-Zubayr ibn al-Awwam ؓ
+   -> pack.phrase==EN
+[ms] reference_data | PersonEntry@L307.name | L307
+   EN: al-Zubayr ibn al-Awwam ؓ
+   ms: al-Zubayr ibn al-Awwam ؓ
+   -> pack.phrase==EN
+[sw] reference_data | PersonEntry@L307.name | L307
+   EN: al-Zubayr ibn al-Awwam ؓ
+   sw: al-Zubayr ibn al-Awwam ؓ
+   -> pack.phrase==EN
+[es] reference_data | PersonEntry@L307.name | L307
+   EN: al-Zubayr ibn al-Awwam ؓ
+   es: al-Zubayr ibn al-Awwam ؓ
+   -> pack.phrase==EN
+[de] reference_data | PersonEntry@L307.name | L307
+   EN: al-Zubayr ibn al-Awwam ؓ
+   de: al-Zubayr ibn al-Awwam ؓ
+   -> pack.phrase==EN
+[fr] reference_data | PersonEntry@L308.name | L308
+   EN: Abdur Rahman ibn Awf ؓ
+   fr: Abdur Rahman ibn Awf ؓ
+   -> pack.phrase==EN
+[ms] reference_data | PersonEntry@L308.name | L308
+   EN: Abdur Rahman ibn Awf ؓ
+   ms: Abdur Rahman ibn Awf ؓ
+   -> pack.phrase==EN
+[sw] reference_data | PersonEntry@L308.name | L308
+   EN: Abdur Rahman ibn Awf ؓ
+   sw: Abdur Rahman ibn Awf ؓ
+   -> pack.phrase==EN
+[es] reference_data | PersonEntry@L308.name | L308
+   EN: Abdur Rahman ibn Awf ؓ
+   es: Abdur Rahman ibn Awf ؓ
+   -> pack.phrase==EN
+[de] reference_data | PersonEntry@L308.name | L308
+   EN: Abdur Rahman ibn Awf ؓ
+   de: Abdur Rahman ibn Awf ؓ
+   -> pack.phrase==EN
+[fr] reference_data | PersonEntry@L309.name | L309
+   EN: Sa'd ibn Abi Waqqas ؓ
+   fr: Sa'd ibn Abi Waqqas ؓ
+   -> pack.phrase==EN
+[ms] reference_data | PersonEntry@L309.name | L309
+   EN: Sa'd ibn Abi Waqqas ؓ
+   ms: Sa'd ibn Abi Waqqas ؓ
+   -> pack.phrase==EN
+[sw] reference_data | PersonEntry@L309.name | L309
+   EN: Sa'd ibn Abi Waqqas ؓ
+   sw: Sa'd ibn Abi Waqqas ؓ
+   -> pack.phrase==EN
+[es] reference_data | PersonEntry@L309.name | L309
+   EN: Sa'd ibn Abi Waqqas ؓ
+   es: Sa'd ibn Abi Waqqas ؓ
+   -> pack.phrase==EN
+[de] reference_data | PersonEntry@L309.name | L309
+   EN: Sa'd ibn Abi Waqqas ؓ
+   de: Sa'd ibn Abi Waqqas ؓ
+   -> pack.phrase==EN
+[es] reference_data | PersonEntry@L310.name | L310
+   EN: Said ibn Zayd ؓ
+   es: Said ibn Zayd ؓ
+   -> pack.phrase==EN
+[ms] reference_data | PersonEntry@L311.name | L311
+   EN: Abu Ubayda ibn al-Jarrah ؓ
+   ms: Abu Ubayda ibn al-Jarrah ؓ
+   -> pack.phrase==EN
+[sw] reference_data | PersonEntry@L311.name | L311
+   EN: Abu Ubayda ibn al-Jarrah ؓ
+   sw: Abu Ubayda ibn al-Jarrah ؓ
+   -> pack.phrase==EN
+[es] reference_data | PersonEntry@L311.name | L311
+   EN: Abu Ubayda ibn al-Jarrah ؓ
+   es: Abu Ubayda ibn al-Jarrah ؓ
+   -> pack.phrase==EN
+[de] reference_data | PersonEntry@L311.name | L311
+   EN: Abu Ubayda ibn al-Jarrah ؓ
+   de: Abu Ubayda ibn al-Jarrah ؓ
+   -> pack.phrase==EN
+[fr] reference_data | PersonEntry@L312.name | L312
+   EN: Khadijah bint Khuwaylid ؓ
+   fr: Khadijah bint Khuwaylid ؓ
+   -> pack.phrase==EN
+[zh] reference_data | PersonEntry@L312.name | L312
+   EN: Khadijah bint Khuwaylid ؓ
+   zh: Khadijah bint Khuwaylid ؓ
+   -> pack.phrase==EN
+[es] reference_data | PersonEntry@L312.name | L312
+   EN: Khadijah bint Khuwaylid ؓ
+   es: Khadijah bint Khuwaylid ؓ
+   -> pack.phrase==EN
+[de] reference_data | PersonEntry@L312.name | L312
+   EN: Khadijah bint Khuwaylid ؓ
+   de: Khadijah bint Khuwaylid ؓ
+   -> pack.phrase==EN
+[es] reference_data | PersonEntry@L313.name | L313
+   EN: Aishah bint Abi Bakr ؓ
+   es: Aishah bint Abi Bakr ؓ
+   -> pack.phrase==EN
+[de] reference_data | PersonEntry@L313.name | L313
+   EN: Aishah bint Abi Bakr ؓ
+   de: Aishah bint Abi Bakr ؓ
+   -> pack.phrase==EN
+[fr] reference_data | PersonEntry@L314.name | L314
+   EN: Fatimah al-Zahra ؓ
+   fr: Fatimah al-Zahra ؓ
+   -> pack.phrase==EN
+[id] reference_data | PersonEntry@L314.name | L314
+   EN: Fatimah al-Zahra ؓ
+   id: Fatimah al-Zahra ؓ
+   -> pack.phrase==EN
+[ms] reference_data | PersonEntry@L314.name | L314
+   EN: Fatimah al-Zahra ؓ
+   ms: Fatimah al-Zahra ؓ
+   -> pack.phrase==EN
+[sw] reference_data | PersonEntry@L314.name | L314
+   EN: Fatimah al-Zahra ؓ
+   sw: Fatimah al-Zahra ؓ
+   -> pack.phrase==EN
+[de] reference_data | PersonEntry@L314.name | L314
+   EN: Fatimah al-Zahra ؓ
+   de: Fatimah al-Zahra ؓ
+   -> pack.phrase==EN
+[fr] reference_data | PersonEntry@L315.name | L315
+   EN: Hamzah ibn Abd al-Muttalib ؓ
+   fr: Hamzah ibn Abd al-Muttalib ؓ
+   -> pack.phrase==EN
+[ms] reference_data | PersonEntry@L315.name | L315
+   EN: Hamzah ibn Abd al-Muttalib ؓ
+   ms: Hamzah ibn Abd al-Muttalib ؓ
+   -> pack.phrase==EN
+[sw] reference_data | PersonEntry@L315.name | L315
+   EN: Hamzah ibn Abd al-Muttalib ؓ
+   sw: Hamzah ibn Abd al-Muttalib ؓ
+   -> pack.phrase==EN
+[es] reference_data | PersonEntry@L315.name | L315
+   EN: Hamzah ibn Abd al-Muttalib ؓ
+   es: Hamzah ibn Abd al-Muttalib ؓ
+   -> pack.phrase==EN
+[de] reference_data | PersonEntry@L315.name | L315
+   EN: Hamzah ibn Abd al-Muttalib ؓ
+   de: Hamzah ibn Abd al-Muttalib ؓ
+   -> pack.phrase==EN
+[fr] reference_data | PersonEntry@L316.name | L316
+   EN: Al-Abbas ibn Abd al-Muttalib ؓ
+   fr: Al-Abbas ibn Abd al-Muttalib ؓ
+   -> pack.phrase==EN
+[ms] reference_data | PersonEntry@L316.name | L316
+   EN: Al-Abbas ibn Abd al-Muttalib ؓ
+   ms: Al-Abbas ibn Abd al-Muttalib ؓ
+   -> pack.phrase==EN
+[sw] reference_data | PersonEntry@L316.name | L316
+   EN: Al-Abbas ibn Abd al-Muttalib ؓ
+   sw: Al-Abbas ibn Abd al-Muttalib ؓ
+   -> pack.phrase==EN
+[es] reference_data | PersonEntry@L316.name | L316
+   EN: Al-Abbas ibn Abd al-Muttalib ؓ
+   es: Al-Abbas ibn Abd al-Muttalib ؓ
+   -> pack.phrase==EN
+[de] reference_data | PersonEntry@L316.name | L316
+   EN: Al-Abbas ibn Abd al-Muttalib ؓ
+   de: Al-Abbas ibn Abd al-Muttalib ؓ
+   -> pack.phrase==EN
+[fr] reference_data | PersonEntry@L317.name | L317
+   EN: Bilal ibn Rabah ؓ
+   fr: Bilal ibn Rabah ؓ
+   -> pack.phrase==EN
+[ms] reference_data | PersonEntry@L317.name | L317
+   EN: Bilal ibn Rabah ؓ
+   ms: Bilal ibn Rabah ؓ
+   -> pack.phrase==EN
+[sw] reference_data | PersonEntry@L317.name | L317
+   EN: Bilal ibn Rabah ؓ
+   sw: Bilal ibn Rabah ؓ
+   -> pack.phrase==EN
+[es] reference_data | PersonEntry@L317.name | L317
+   EN: Bilal ibn Rabah ؓ
+   es: Bilal ibn Rabah ؓ
+   -> pack.phrase==EN
+[de] reference_data | PersonEntry@L317.name | L317
+   EN: Bilal ibn Rabah ؓ
+   de: Bilal ibn Rabah ؓ
+   -> pack.phrase==EN
+[tr] reference_data | PersonEntry@L317.name | L317
+   EN: Bilal ibn Rabah ؓ
+   tr: Bilal ibn Rabah ؓ
+   -> pack.phrase==EN
+[fr] reference_data | PersonEntry@L318.name | L318
+   EN: Sumayya bint Khayyat ؓ
+   fr: Sumayya bint Khayyat ؓ
+   -> pack.phrase==EN
+[zh] reference_data | PersonEntry@L318.name | L318
+   EN: Sumayya bint Khayyat ؓ
+   zh: Sumayya bint Khayyat ؓ
+   -> pack.phrase==EN
+[sw] reference_data | PersonEntry@L318.name | L318
+   EN: Sumayya bint Khayyat ؓ
+   sw: Sumayya bint Khayyat ؓ
+   -> pack.phrase==EN
+[es] reference_data | PersonEntry@L318.name | L318
+   EN: Sumayya bint Khayyat ؓ
+   es: Sumayya bint Khayyat ؓ
+   -> pack.phrase==EN
+[de] reference_data | PersonEntry@L318.name | L318
+   EN: Sumayya bint Khayyat ؓ
+   de: Sumayya bint Khayyat ؓ
+   -> pack.phrase==EN
+[fr] reference_data | PersonEntry@L319.name | L319
+   EN: Mus'ab ibn Umayr ؓ
+   fr: Mus'ab ibn Umayr ؓ
+   -> pack.phrase==EN
+[sw] reference_data | PersonEntry@L319.name | L319
+   EN: Mus'ab ibn Umayr ؓ
+   sw: Mus'ab ibn Umayr ؓ
+   -> pack.phrase==EN
+[es] reference_data | PersonEntry@L319.name | L319
+   EN: Mus'ab ibn Umayr ؓ
+   es: Mus'ab ibn Umayr ؓ
+   -> pack.phrase==EN
+[de] reference_data | PersonEntry@L319.name | L319
+   EN: Mus'ab ibn Umayr ؓ
+   de: Mus'ab ibn Umayr ؓ
+   -> pack.phrase==EN
+[ms] reference_data | PersonEntry@L320.name | L320
+   EN: Abu Sufyan ibn Harb ؓ
+   ms: Abu Sufyan ibn Harb ؓ
+   -> pack.phrase==EN
+[sw] reference_data | PersonEntry@L320.name | L320
+   EN: Abu Sufyan ibn Harb ؓ
+   sw: Abu Sufyan ibn Harb ؓ
+   -> pack.phrase==EN
+[es] reference_data | PersonEntry@L320.name | L320
+   EN: Abu Sufyan ibn Harb ؓ
+   es: Abu Sufyan ibn Harb ؓ
+   -> pack.phrase==EN
+[de] reference_data | PersonEntry@L320.name | L320
+   EN: Abu Sufyan ibn Harb ؓ
+   de: Abu Sufyan ibn Harb ؓ
+   -> pack.phrase==EN
+[fr] reference_data | PersonEntry@L321.name | L321
+   EN: Khalid ibn al-Walid ؓ
+   fr: Khalid ibn al-Walid ؓ
+   -> pack.phrase==EN
+[ms] reference_data | PersonEntry@L321.name | L321
+   EN: Khalid ibn al-Walid ؓ
+   ms: Khalid ibn al-Walid ؓ
+   -> pack.phrase==EN
+[sw] reference_data | PersonEntry@L321.name | L321
+   EN: Khalid ibn al-Walid ؓ
+   sw: Khalid ibn al-Walid ؓ
+   -> pack.phrase==EN
+[es] reference_data | PersonEntry@L321.name | L321
+   EN: Khalid ibn al-Walid ؓ
+   es: Khalid ibn al-Walid ؓ
+   -> pack.phrase==EN
+[de] reference_data | PersonEntry@L321.name | L321
+   EN: Khalid ibn al-Walid ؓ
+   de: Khalid ibn al-Walid ؓ
+   -> pack.phrase==EN
+[id] reference_data | PlaceEntry@L348.name | L348
+   EN: Makkah al-Mukarramah
+   id: Makkah al-Mukarramah
+   -> pack.phrase==EN
+[ms] reference_data | PlaceEntry@L348.name | L348
+   EN: Makkah al-Mukarramah
+   ms: Makkah al-Mukarramah
+   -> pack.phrase==EN
+[sw] reference_data | PlaceEntry@L348.name | L348
+   EN: Makkah al-Mukarramah
+   sw: Makkah al-Mukarramah
+   -> pack.phrase==EN
+[id] reference_data | PlaceEntry@L349.name | L349
+   EN: Madinah al-Munawwarah
+   id: Madinah al-Munawwarah
+   -> pack.phrase==EN
+[ms] reference_data | PlaceEntry@L349.name | L349
+   EN: Madinah al-Munawwarah
+   ms: Madinah al-Munawwarah
+   -> pack.phrase==EN
+[ms] reference_data | PlaceEntry@L350.name | L350
+   EN: Al-Masjid al-Haram
+   ms: Al-Masjid al-Haram
+   -> pack.phrase==EN
+[sw] reference_data | PlaceEntry@L350.name | L350
+   EN: Al-Masjid al-Haram
+   sw: Al-Masjid al-Haram
+   -> pack.phrase==EN
+[es] reference_data | PlaceEntry@L350.name | L350
+   EN: Al-Masjid al-Haram
+   es: Al-Masjid al-Haram
+   -> pack.phrase==EN
+[de] reference_data | PlaceEntry@L350.name | L350
+   EN: Al-Masjid al-Haram
+   de: Al-Masjid al-Haram
+   -> pack.phrase==EN
+[id] reference_data | PlaceEntry@L351.name | L351
+   EN: Al-Masjid al-Nabawi
+   id: Al-Masjid al-Nabawi
+   -> pack.phrase==EN
+[ms] reference_data | PlaceEntry@L351.name | L351
+   EN: Al-Masjid al-Nabawi
+   ms: Al-Masjid al-Nabawi
+   -> pack.phrase==EN
+[sw] reference_data | PlaceEntry@L351.name | L351
+   EN: Al-Masjid al-Nabawi
+   sw: Al-Masjid al-Nabawi
+   -> pack.phrase==EN
+[es] reference_data | PlaceEntry@L351.name | L351
+   EN: Al-Masjid al-Nabawi
+   es: Al-Masjid al-Nabawi
+   -> pack.phrase==EN
+[de] reference_data | PlaceEntry@L351.name | L351
+   EN: Al-Masjid al-Nabawi
+   de: Al-Masjid al-Nabawi
+   -> pack.phrase==EN
+[fr] reference_data | PlaceEntry@L355.name | L355
+   EN: Badr
+   fr: Badr
+   -> pack.phrase==EN
+[sw] reference_data | PlaceEntry@L355.name | L355
+   EN: Badr
+   sw: Badr
+   -> pack.phrase==EN
+[es] reference_data | PlaceEntry@L355.name | L355
+   EN: Badr
+   es: Badr
+   -> pack.phrase==EN
+[de] reference_data | PlaceEntry@L355.name | L355
+   EN: Badr
+   de: Badr
+   -> pack.phrase==EN
+[id] reference_data | PlaceEntry@L356.name | L356
+   EN: Uhud
+   id: Uhud
+   -> pack.phrase==EN
+[ms] reference_data | PlaceEntry@L356.name | L356
+   EN: Uhud
+   ms: Uhud
+   -> pack.phrase==EN
+[sw] reference_data | PlaceEntry@L356.name | L356
+   EN: Uhud
+   sw: Uhud
+   -> pack.phrase==EN
+[es] reference_data | PlaceEntry@L356.name | L356
+   EN: Uhud
+   es: Uhud
+   -> pack.phrase==EN
+[de] reference_data | PlaceEntry@L356.name | L356
+   EN: Uhud
+   de: Uhud
+   -> pack.phrase==EN
+[tr] reference_data | PlaceEntry@L356.name | L356
+   EN: Uhud
+   tr: Uhud
+   -> pack.phrase==EN
+[fr] reference_data | PlaceEntry@L358.name | L358
+   EN: Hudaybiyyah
+   fr: Hudaybiyyah
+   -> pack.phrase==EN
+[id] reference_data | PlaceEntry@L358.name | L358
+   EN: Hudaybiyyah
+   id: Hudaybiyyah
+   -> pack.phrase==EN
+[ms] reference_data | PlaceEntry@L358.name | L358
+   EN: Hudaybiyyah
+   ms: Hudaybiyyah
+   -> pack.phrase==EN
+[sw] reference_data | PlaceEntry@L358.name | L358
+   EN: Hudaybiyyah
+   sw: Hudaybiyyah
+   -> pack.phrase==EN
+[es] reference_data | PlaceEntry@L358.name | L358
+   EN: Hudaybiyyah
+   es: Hudaybiyyah
+   -> pack.phrase==EN
+[de] reference_data | PlaceEntry@L358.name | L358
+   EN: Hudaybiyyah
+   de: Hudaybiyyah
+   -> pack.phrase==EN
+[fr] reference_data | PlaceEntry@L359.name | L359
+   EN: Khaybar
+   fr: Khaybar
+   -> pack.phrase==EN
+[ms] reference_data | PlaceEntry@L359.name | L359
+   EN: Khaybar
+   ms: Khaybar
+   -> pack.phrase==EN
+[sw] reference_data | PlaceEntry@L359.name | L359
+   EN: Khaybar
+   sw: Khaybar
+   -> pack.phrase==EN
+[de] reference_data | PlaceEntry@L359.name | L359
+   EN: Khaybar
+   de: Khaybar
+   -> pack.phrase==EN
+[ms] reference_data | PlaceEntry@L360.name | L360
+   EN: Ta'if
+   ms: Ta'if
+   -> pack.phrase==EN
+[sw] reference_data | PlaceEntry@L360.name | L360
+   EN: Ta'if
+   sw: Ta'if
+   -> pack.phrase==EN
+[tr] reference_data | PlaceEntry@L360.name | L360
+   EN: Ta'if
+   tr: Ta'if
+   -> pack.phrase==EN
+[ms] reference_data | PlaceEntry@L361.name | L361
+   EN: Abyssinia (Ethiopia)
+   ms: Abyssinia (Ethiopia)
+   -> pack.phrase==EN
+[sw] reference_data | PlaceEntry@L361.name | L361
+   EN: Abyssinia (Ethiopia)
+   sw: Abyssinia (Ethiopia)
+   -> pack.phrase==EN
+[ms] reference_data | PlaceEntry@L362.name | L362
+   EN: Jerusalem (Al-Quds)
+   ms: Jerusalem (Al-Quds)
+   -> pack.phrase==EN
+[sw] reference_data | PlaceEntry@L362.name | L362
+   EN: Jerusalem (Al-Quds)
+   sw: Jerusalem (Al-Quds)
+   -> pack.phrase==EN
+[de] reference_data | PlaceEntry@L362.name | L362
+   EN: Jerusalem (Al-Quds)
+   de: Jerusalem (Al-Quds)
+   -> pack.phrase==EN

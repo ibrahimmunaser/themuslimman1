@@ -1,0 +1,5093 @@
+{
+ "same_en_different_translation": [
+  {
+   "en": "home",
+   "lang": "ar",
+   "variants": {
+    "الرئيسية": [
+     "app_strings:navHome"
+    ],
+    "المنزل": [
+     "dua_taxonomy:home"
+    ]
+   }
+  },
+  {
+   "en": "home",
+   "lang": "fr",
+   "variants": {
+    "Accueil": [
+     "app_strings:navHome"
+    ],
+    "Maison": [
+     "dua_taxonomy:home"
+    ]
+   }
+  },
+  {
+   "en": "home",
+   "lang": "de",
+   "variants": {
+    "Heim": [
+     "app_strings:navHome"
+    ],
+    "Zuhause": [
+     "dua_taxonomy:home"
+    ]
+   }
+  },
+  {
+   "en": "home",
+   "lang": "bn",
+   "variants": {
+    "বাড়ি": [
+     "app_strings:navHome"
+    ],
+    "ঘর": [
+     "dua_taxonomy:home"
+    ]
+   }
+  },
+  {
+   "en": "home",
+   "lang": "fa",
+   "variants": {
+    "صفحه اصلی": [
+     "app_strings:navHome"
+    ],
+    "خانه": [
+     "dua_taxonomy:home"
+    ]
+   }
+  },
+  {
+   "en": "back",
+   "lang": "ms",
+   "variants": {
+    "belakang": [
+     "app_strings:back"
+    ],
+    "Kembali": [
+     "salah.extraPhrases:(phrase)"
+    ]
+   }
+  },
+  {
+   "en": "back",
+   "lang": "sw",
+   "variants": {
+    "Nyuma": [
+     "app_strings:back"
+    ],
+    "Rudi": [
+     "salah.extraPhrases:(phrase)"
+    ]
+   }
+  },
+  {
+   "en": "back",
+   "lang": "ur",
+   "variants": {
+    "پیچھے": [
+     "app_strings:back"
+    ],
+    "واپس": [
+     "salah.extraPhrases:(phrase)"
+    ]
+   }
+  },
+  {
+   "en": "back",
+   "lang": "bn",
+   "variants": {
+    "ব্যাক": [
+     "app_strings:back"
+    ],
+    "পেছনে": [
+     "salah.extraPhrases:(phrase)"
+    ]
+   }
+  },
+  {
+   "en": "back",
+   "lang": "fa",
+   "variants": {
+    "برگشت": [
+     "app_strings:back"
+    ],
+    "بازگشت": [
+     "salah.extraPhrases:(phrase)"
+    ]
+   }
+  },
+  {
+   "en": "cancel",
+   "lang": "id",
+   "variants": {
+    "Membatalkan": [
+     "app_strings:cancel"
+    ],
+    "Batal": [
+     "salah.extraPhrases:(phrase)",
+     "quran_strings:cancel"
+    ]
+   }
+  },
+  {
+   "en": "cancel",
+   "lang": "de",
+   "variants": {
+    "Stornieren": [
+     "app_strings:cancel"
+    ],
+    "Abbrechen": [
+     "salah.extraPhrases:(phrase)",
+     "quran_strings:cancel"
+    ]
+   }
+  },
+  {
+   "en": "cancel",
+   "lang": "tr",
+   "variants": {
+    "İptal etmek": [
+     "app_strings:cancel"
+    ],
+    "İptal": [
+     "salah.extraPhrases:(phrase)",
+     "quran_strings:cancel"
+    ]
+   }
+  },
+  {
+   "en": "cancel",
+   "lang": "hi",
+   "variants": {
+    "रद्द करना": [
+     "app_strings:cancel"
+    ],
+    "रद्द करें": [
+     "salah.extraPhrases:(phrase)",
+     "quran_strings:cancel"
+    ]
+   }
+  },
+  {
+   "en": "cancel",
+   "lang": "ur",
+   "variants": {
+    "منسوخ کریں۔": [
+     "app_strings:cancel"
+    ],
+    "منسوخ کریں": [
+     "salah.extraPhrases:(phrase)"
+    ],
+    "منسوخ": [
+     "quran_strings:cancel"
+    ]
+   }
+  },
+  {
+   "en": "cancel",
+   "lang": "bn",
+   "variants": {
+    "বাতিল করুন": [
+     "app_strings:cancel"
+    ],
+    "বাতিল": [
+     "salah.extraPhrases:(phrase)",
+     "quran_strings:cancel"
+    ]
+   }
+  },
+  {
+   "en": "cancel",
+   "lang": "fa",
+   "variants": {
+    "لغو کنید": [
+     "app_strings:cancel"
+    ],
+    "لغو": [
+     "salah.extraPhrases:(phrase)",
+     "quran_strings:cancel"
+    ]
+   }
+  },
+  {
+   "en": "save",
+   "lang": "id",
+   "variants": {
+    "Menyimpan": [
+     "app_strings:save"
+    ],
+    "Simpan": [
+     "salah.extraPhrases:(phrase)",
+     "quran_strings:save"
+    ]
+   }
+  },
+  {
+   "en": "save",
+   "lang": "ms",
+   "variants": {
+    "Jimat": [
+     "app_strings:save"
+    ],
+    "Simpan": [
+     "salah.extraPhrases:(phrase)",
+     "quran_strings:save"
+    ]
+   }
+  },
+  {
+   "en": "save",
+   "lang": "zh",
+   "variants": {
+    "节省": [
+     "app_strings:save"
+    ],
+    "保存": [
+     "salah.extraPhrases:(phrase)",
+     "quran_strings:save"
+    ]
+   }
+  },
+  {
+   "en": "save",
+   "lang": "ru",
+   "variants": {
+    "Сохранять": [
+     "app_strings:save"
+    ],
+    "Сохранить": [
+     "salah.extraPhrases:(phrase)",
+     "quran_strings:save"
+    ]
+   }
+  },
+  {
+   "en": "save",
+   "lang": "es",
+   "variants": {
+    "Ahorrar": [
+     "app_strings:save"
+    ],
+    "Guardar": [
+     "salah.extraPhrases:(phrase)",
+     "quran_strings:save"
+    ]
+   }
+  },
+  {
+   "en": "save",
+   "lang": "tr",
+   "variants": {
+    "Kaydetmek": [
+     "app_strings:save"
+    ],
+    "Kaydet": [
+     "salah.extraPhrases:(phrase)",
+     "quran_strings:save"
+    ]
+   }
+  },
+  {
+   "en": "save",
+   "lang": "hi",
+   "variants": {
+    "बचाना": [
+     "app_strings:save"
+    ],
+    "सहेजें": [
+     "salah.extraPhrases:(phrase)",
+     "quran_strings:save"
+    ]
+   }
+  },
+  {
+   "en": "save",
+   "lang": "ur",
+   "variants": {
+    "محفوظ کریں۔": [
+     "app_strings:save"
+    ],
+    "محفوظ کریں": [
+     "salah.extraPhrases:(phrase)",
+     "quran_strings:save"
+    ]
+   }
+  },
+  {
+   "en": "save",
+   "lang": "bn",
+   "variants": {
+    "সংরক্ষণ করুন": [
+     "app_strings:save",
+     "salah.extraPhrases:(phrase)"
+    ],
+    "সংরক্ষণ": [
+     "quran_strings:save"
+    ]
+   }
+  },
+  {
+   "en": "save",
+   "lang": "fa",
+   "variants": {
+    "ذخیره کنید": [
+     "app_strings:save"
+    ],
+    "ذخیره": [
+     "salah.extraPhrases:(phrase)",
+     "quran_strings:save"
+    ]
+   }
+  },
+  {
+   "en": "done",
+   "lang": "zh",
+   "variants": {
+    "完毕": [
+     "app_strings:done"
+    ],
+    "完成": [
+     "salah.extraPhrases:(phrase)"
+    ]
+   }
+  },
+  {
+   "en": "done",
+   "lang": "ru",
+   "variants": {
+    "Сделанный": [
+     "app_strings:done"
+    ],
+    "Готово": [
+     "salah.extraPhrases:(phrase)"
+    ]
+   }
+  },
+  {
+   "en": "done",
+   "lang": "es",
+   "variants": {
+    "Hecho": [
+     "app_strings:done"
+    ],
+    "Listo": [
+     "salah.extraPhrases:(phrase)"
+    ]
+   }
+  },
+  {
+   "en": "done",
+   "lang": "de",
+   "variants": {
+    "Erledigt": [
+     "app_strings:done"
+    ],
+    "Fertig": [
+     "salah.extraPhrases:(phrase)"
+    ]
+   }
+  },
+  {
+   "en": "done",
+   "lang": "tr",
+   "variants": {
+    "Tamamlamak": [
+     "app_strings:done"
+    ],
+    "Bitti": [
+     "salah.extraPhrases:(phrase)"
+    ]
+   }
+  },
+  {
+   "en": "done",
+   "lang": "bn",
+   "variants": {
+    "সম্পন্ন": [
+     "app_strings:done"
+    ],
+    "শেষ": [
+     "salah.extraPhrases:(phrase)"
+    ]
+   }
+  },
+  {
+   "en": "done",
+   "lang": "fa",
+   "variants": {
+    "انجام شد": [
+     "app_strings:done"
+    ],
+    "تمام": [
+     "salah.extraPhrases:(phrase)"
+    ]
+   }
+  },
+  {
+   "en": "edit",
+   "lang": "id",
+   "variants": {
+    "Sunting": [
+     "app_strings:edit"
+    ],
+    "Edit": [
+     "salah.extraPhrases:(phrase)"
+    ]
+   }
+  },
+  {
+   "en": "edit",
+   "lang": "ms",
+   "variants": {
+    "Sunting": [
+     "app_strings:edit"
+    ],
+    "Edit": [
+     "salah.extraPhrases:(phrase)"
+    ]
+   }
+  },
+  {
+   "en": "edit",
+   "lang": "ru",
+   "variants": {
+    "Редактировать": [
+     "app_strings:edit"
+    ],
+    "Изменить": [
+     "salah.extraPhrases:(phrase)"
+    ]
+   }
+  },
+  {
+   "en": "edit",
+   "lang": "tr",
+   "variants": {
+    "Düzenlemek": [
+     "app_strings:edit"
+    ],
+    "Düzenle": [
+     "salah.extraPhrases:(phrase)"
+    ]
+   }
+  },
+  {
+   "en": "edit",
+   "lang": "hi",
+   "variants": {
+    "संपादन करना": [
+     "app_strings:edit"
+    ],
+    "संपादित करें": [
+     "salah.extraPhrases:(phrase)"
+    ]
+   }
+  },
+  {
+   "en": "edit",
+   "lang": "ur",
+   "variants": {
+    "ترمیم کریں۔": [
+     "app_strings:edit"
+    ],
+    "ترمیم کریں": [
+     "salah.extraPhrases:(phrase)"
+    ]
+   }
+  },
+  {
+   "en": "edit",
+   "lang": "fa",
+   "variants": {
+    "ویرایش کنید": [
+     "app_strings:edit"
+    ],
+    "ویرایش": [
+     "salah.extraPhrases:(phrase)"
+    ]
+   }
+  },
+  {
+   "en": "retry",
+   "lang": "id",
+   "variants": {
+    "Mencoba kembali": [
+     "app_strings:retry"
+    ],
+    "Coba lagi": [
+     "quran_strings:retry"
+    ]
+   }
+  },
+  {
+   "en": "retry",
+   "lang": "ms",
+   "variants": {
+    "Cuba semula": [
+     "app_strings:retry"
+    ],
+    "Cuba lagi": [
+     "quran_strings:retry"
+    ]
+   }
+  },
+  {
+   "en": "retry",
+   "lang": "ru",
+   "variants": {
+    "Повторить попытку": [
+     "app_strings:retry"
+    ],
+    "Повторить": [
+     "quran_strings:retry"
+    ]
+   }
+  },
+  {
+   "en": "retry",
+   "lang": "es",
+   "variants": {
+    "Rever": [
+     "app_strings:retry"
+    ],
+    "Reintentar": [
+     "quran_strings:retry"
+    ]
+   }
+  },
+  {
+   "en": "retry",
+   "lang": "de",
+   "variants": {
+    "Wiederholen": [
+     "app_strings:retry"
+    ],
+    "Erneut versuchen": [
+     "quran_strings:retry"
+    ]
+   }
+  },
+  {
+   "en": "retry",
+   "lang": "tr",
+   "variants": {
+    "Yeniden dene": [
+     "app_strings:retry"
+    ],
+    "Tekrar dene": [
+     "quran_strings:retry"
+    ]
+   }
+  },
+  {
+   "en": "retry",
+   "lang": "hi",
+   "variants": {
+    "पुन: प्रयास करें": [
+     "app_strings:retry"
+    ],
+    "फिर कोशिश करें": [
+     "quran_strings:retry"
+    ]
+   }
+  },
+  {
+   "en": "retry",
+   "lang": "ur",
+   "variants": {
+    "دوبارہ کوشش کریں۔": [
+     "app_strings:retry"
+    ],
+    "دوبارہ کوشش کریں": [
+     "quran_strings:retry"
+    ]
+   }
+  },
+  {
+   "en": "retry",
+   "lang": "fa",
+   "variants": {
+    "دوباره امتحان کنید": [
+     "app_strings:retry"
+    ],
+    "تلاش دوباره": [
+     "quran_strings:retry"
+    ]
+   }
+  },
+  {
+   "en": "continue learning",
+   "lang": "id",
+   "variants": {
+    "Lanjutkan belajar": [
+     "app_strings:continueLearning"
+    ],
+    "Lanjutkan Belajar": [
+     "app_strings:continueLearningTitle"
+    ]
+   }
+  },
+  {
+   "en": "continue learning",
+   "lang": "ms",
+   "variants": {
+    "Teruskan belajar": [
+     "app_strings:continueLearning"
+    ],
+    "Teruskan Belajar": [
+     "app_strings:continueLearningTitle"
+    ]
+   }
+  },
+  {
+   "en": "continue learning",
+   "lang": "sw",
+   "variants": {
+    "Endelea kujifunza": [
+     "app_strings:continueLearning"
+    ],
+    "Endelea Kujifunza": [
+     "app_strings:continueLearningTitle"
+    ]
+   }
+  },
+  {
+   "en": "continue learning",
+   "lang": "tr",
+   "variants": {
+    "Öğrenmeye devam et": [
+     "app_strings:continueLearning"
+    ],
+    "Öğrenmeye Devam Et": [
+     "app_strings:continueLearningTitle"
+    ]
+   }
+  },
+  {
+   "en": "go back",
+   "lang": "ms",
+   "variants": {
+    "Pergi Balik": [
+     "app_strings:goBack"
+    ],
+    "Kembali": [
+     "salah._p:(phrase)"
+    ]
+   }
+  },
+  {
+   "en": "go back",
+   "lang": "zh",
+   "variants": {
+    "回去": [
+     "app_strings:goBack"
+    ],
+    "返回": [
+     "salah._p:(phrase)"
+    ]
+   }
+  },
+  {
+   "en": "go back",
+   "lang": "ru",
+   "variants": {
+    "Возвращаться": [
+     "app_strings:goBack"
+    ],
+    "Назад": [
+     "salah._p:(phrase)"
+    ]
+   }
+  },
+  {
+   "en": "go back",
+   "lang": "sw",
+   "variants": {
+    "Rudi Nyuma": [
+     "app_strings:goBack"
+    ],
+    "Rudi nyuma": [
+     "salah._p:(phrase)"
+    ]
+   }
+  },
+  {
+   "en": "go back",
+   "lang": "de",
+   "variants": {
+    "Geh zurück": [
+     "app_strings:goBack"
+    ],
+    "Zurück": [
+     "salah._p:(phrase)"
+    ]
+   }
+  },
+  {
+   "en": "go back",
+   "lang": "tr",
+   "variants": {
+    "Geri gitmek": [
+     "app_strings:goBack"
+    ],
+    "Geri dön": [
+     "salah._p:(phrase)"
+    ]
+   }
+  },
+  {
+   "en": "go back",
+   "lang": "hi",
+   "variants": {
+    "वापस जाओ": [
+     "app_strings:goBack"
+    ],
+    "वापस जाएँ": [
+     "salah._p:(phrase)"
+    ]
+   }
+  },
+  {
+   "en": "go back",
+   "lang": "ur",
+   "variants": {
+    "واپس جاؤ": [
+     "app_strings:goBack"
+    ],
+    "واپس": [
+     "salah._p:(phrase)"
+    ]
+   }
+  },
+  {
+   "en": "go back",
+   "lang": "fa",
+   "variants": {
+    "به عقب برگرد": [
+     "app_strings:goBack"
+    ],
+    "بازگشت": [
+     "salah._p:(phrase)"
+    ]
+   }
+  },
+  {
+   "en": "next",
+   "lang": "id",
+   "variants": {
+    "Berikutnya": [
+     "app_strings:next",
+     "quran_strings:next"
+    ],
+    "Lanjut": [
+     "salah.extraPhrases:(phrase)"
+    ]
+   }
+  },
+  {
+   "en": "next",
+   "lang": "zh",
+   "variants": {
+    "下一个": [
+     "app_strings:next",
+     "quran_strings:next"
+    ],
+    "下一步": [
+     "salah.extraPhrases:(phrase)"
+    ]
+   }
+  },
+  {
+   "en": "next",
+   "lang": "ru",
+   "variants": {
+    "Следующий": [
+     "app_strings:next"
+    ],
+    "Далее": [
+     "salah.extraPhrases:(phrase)",
+     "quran_strings:next"
+    ]
+   }
+  },
+  {
+   "en": "next",
+   "lang": "sw",
+   "variants": {
+    "Inayofuata": [
+     "app_strings:next",
+     "quran_strings:next"
+    ],
+    "Ifuatayo": [
+     "salah.extraPhrases:(phrase)"
+    ]
+   }
+  },
+  {
+   "en": "next",
+   "lang": "es",
+   "variants": {
+    "Próximo": [
+     "app_strings:next"
+    ],
+    "Siguiente": [
+     "salah.extraPhrases:(phrase)",
+     "quran_strings:next"
+    ]
+   }
+  },
+  {
+   "en": "next",
+   "lang": "de",
+   "variants": {
+    "Nächste": [
+     "app_strings:next"
+    ],
+    "Weiter": [
+     "salah.extraPhrases:(phrase)",
+     "quran_strings:next"
+    ]
+   }
+  },
+  {
+   "en": "next",
+   "lang": "tr",
+   "variants": {
+    "Sonraki": [
+     "app_strings:next",
+     "quran_strings:next"
+    ],
+    "İleri": [
+     "salah.extraPhrases:(phrase)"
+    ]
+   }
+  },
+  {
+   "en": "next",
+   "lang": "hi",
+   "variants": {
+    "अगला": [
+     "app_strings:next",
+     "quran_strings:next"
+    ],
+    "आगे": [
+     "salah.extraPhrases:(phrase)"
+    ]
+   }
+  },
+  {
+   "en": "next",
+   "lang": "ur",
+   "variants": {
+    "اگلا": [
+     "app_strings:next",
+     "quran_strings:next"
+    ],
+    "آگے": [
+     "salah.extraPhrases:(phrase)"
+    ]
+   }
+  },
+  {
+   "en": "next",
+   "lang": "bn",
+   "variants": {
+    "পরবর্তী": [
+     "app_strings:next",
+     "salah.extraPhrases:(phrase)"
+    ],
+    "পরের": [
+     "quran_strings:next"
+    ]
+   }
+  },
+  {
+   "en": "parts",
+   "lang": "ar",
+   "variants": {
+    "جزء": [
+     "app_strings:(phrase)"
+    ],
+    "الأجزاء": [
+     "app_strings:partsLabel"
+    ]
+   }
+  },
+  {
+   "en": "parts",
+   "lang": "fr",
+   "variants": {
+    "parties": [
+     "app_strings:(phrase)"
+    ],
+    "Parties": [
+     "app_strings:partsLabel"
+    ]
+   }
+  },
+  {
+   "en": "parts",
+   "lang": "id",
+   "variants": {
+    "bagian": [
+     "app_strings:(phrase)"
+    ],
+    "Bagian": [
+     "app_strings:partsLabel"
+    ]
+   }
+  },
+  {
+   "en": "parts",
+   "lang": "ru",
+   "variants": {
+    "части": [
+     "app_strings:(phrase)"
+    ],
+    "Части": [
+     "app_strings:partsLabel"
+    ]
+   }
+  },
+  {
+   "en": "parts",
+   "lang": "sw",
+   "variants": {
+    "sehemu": [
+     "app_strings:(phrase)"
+    ],
+    "Sehemu": [
+     "app_strings:partsLabel"
+    ]
+   }
+  },
+  {
+   "en": "parts",
+   "lang": "es",
+   "variants": {
+    "regiones": [
+     "app_strings:(phrase)"
+    ],
+    "Regiones": [
+     "app_strings:partsLabel"
+    ]
+   }
+  },
+  {
+   "en": "parts",
+   "lang": "tr",
+   "variants": {
+    "parçalar": [
+     "app_strings:(phrase)"
+    ],
+    "Parçalar": [
+     "app_strings:partsLabel"
+    ]
+   }
+  },
+  {
+   "en": "sign in",
+   "lang": "ar",
+   "variants": {
+    "تسجيل الدخول": [
+     "app_strings:signIn",
+     "app_strings:welcomeReturning"
+    ],
+    "سجّل الدخول": [
+     "app_strings:signInLower"
+    ]
+   }
+  },
+  {
+   "en": "sign in",
+   "lang": "id",
+   "variants": {
+    "Masuk": [
+     "app_strings:signIn",
+     "app_strings:signInLower"
+    ],
+    "Kembali?": [
+     "app_strings:welcomeReturning"
+    ]
+   }
+  },
+  {
+   "en": "sign in",
+   "lang": "ms",
+   "variants": {
+    "Log Masuk": [
+     "app_strings:signIn"
+    ],
+    "Kembali?": [
+     "app_strings:welcomeReturning"
+    ],
+    "Log masuk": [
+     "app_strings:signInLower"
+    ]
+   }
+  },
+  {
+   "en": "sign in",
+   "lang": "zh",
+   "variants": {
+    "登入": [
+     "app_strings:signIn",
+     "app_strings:signInLower"
+    ],
+    "回来了？": [
+     "app_strings:welcomeReturning"
+    ]
+   }
+  },
+  {
+   "en": "sign in",
+   "lang": "ru",
+   "variants": {
+    "Войти": [
+     "app_strings:signIn",
+     "app_strings:signInLower"
+    ],
+    "Возвращаешься?": [
+     "app_strings:welcomeReturning"
+    ]
+   }
+  },
+  {
+   "en": "sign in",
+   "lang": "sw",
+   "variants": {
+    "Ingia": [
+     "app_strings:signIn",
+     "app_strings:signInLower"
+    ],
+    "Unarudi?": [
+     "app_strings:welcomeReturning"
+    ]
+   }
+  },
+  {
+   "en": "sign in",
+   "lang": "es",
+   "variants": {
+    "Iniciar sesión": [
+     "app_strings:signIn",
+     "app_strings:signInLower"
+    ],
+    "¿Volviendo?": [
+     "app_strings:welcomeReturning"
+    ]
+   }
+  },
+  {
+   "en": "sign in",
+   "lang": "de",
+   "variants": {
+    "Anmelden": [
+     "app_strings:signIn"
+    ],
+    "Rückkehr?": [
+     "app_strings:welcomeReturning"
+    ],
+    "anmelden": [
+     "app_strings:signInLower"
+    ]
+   }
+  },
+  {
+   "en": "sign in",
+   "lang": "tr",
+   "variants": {
+    "Oturum aç": [
+     "app_strings:signIn",
+     "app_strings:signInLower"
+    ],
+    "Geri mi dönüyorsun?": [
+     "app_strings:welcomeReturning"
+    ]
+   }
+  },
+  {
+   "en": "sign in",
+   "lang": "hi",
+   "variants": {
+    "दाखिल करना": [
+     "app_strings:signIn",
+     "app_strings:signInLower"
+    ],
+    "लौट रहे हैं?": [
+     "app_strings:welcomeReturning"
+    ]
+   }
+  },
+  {
+   "en": "sign in",
+   "lang": "ur",
+   "variants": {
+    "سائن ان کریں۔": [
+     "app_strings:signIn",
+     "app_strings:signInLower"
+    ],
+    "لوٹ رہے ہیں؟": [
+     "app_strings:welcomeReturning"
+    ]
+   }
+  },
+  {
+   "en": "sign in",
+   "lang": "bn",
+   "variants": {
+    "সাইন ইন করুন": [
+     "app_strings:signIn",
+     "app_strings:signInLower"
+    ],
+    "ফিরছেন?": [
+     "app_strings:welcomeReturning"
+    ]
+   }
+  },
+  {
+   "en": "sign in",
+   "lang": "fa",
+   "variants": {
+    "وارد شوید": [
+     "app_strings:signIn",
+     "app_strings:signInLower"
+    ],
+    "بازگشت؟": [
+     "app_strings:welcomeReturning"
+    ]
+   }
+  },
+  {
+   "en": "pick up where you left off",
+   "lang": "fr",
+   "variants": {
+    "Reprenez où vous vous êtes arrêté": [
+     "app_strings:featureTrackProgressDetail"
+    ],
+    "Reprenez là où vous vous étiez arrêté": [
+     "app_strings:pickUpWhereLeftOff"
+    ]
+   }
+  },
+  {
+   "en": "choose your plan",
+   "lang": "id",
+   "variants": {
+    "Pilih paket Anda": [
+     "app_strings:choosePlan"
+    ],
+    "Pilih Paket Anda": [
+     "app_strings:chooseYourPlan"
+    ]
+   }
+  },
+  {
+   "en": "choose your plan",
+   "lang": "ms",
+   "variants": {
+    "Pilih rancangan anda": [
+     "app_strings:choosePlan"
+    ],
+    "Pilih Pelan Anda": [
+     "app_strings:chooseYourPlan"
+    ]
+   }
+  },
+  {
+   "en": "choose your plan",
+   "lang": "sw",
+   "variants": {
+    "Chagua mpango wako": [
+     "app_strings:choosePlan"
+    ],
+    "Chagua Mpango Wako": [
+     "app_strings:chooseYourPlan"
+    ]
+   }
+  },
+  {
+   "en": "choose your plan",
+   "lang": "tr",
+   "variants": {
+    "Planınızı seçin": [
+     "app_strings:choosePlan"
+    ],
+    "Planınızı Seçin": [
+     "app_strings:chooseYourPlan"
+    ]
+   }
+  },
+  {
+   "en": "choose your plan",
+   "lang": "fa",
+   "variants": {
+    "طرح خود را انتخاب کنید": [
+     "app_strings:choosePlan"
+    ],
+    "برنامه خود را انتخاب کنید": [
+     "app_strings:chooseYourPlan"
+    ]
+   }
+  },
+  {
+   "en": "reading notes & briefings",
+   "lang": "ar",
+   "variants": {
+    "ملاحظات قراءة وموجزات": [
+     "app_strings:includedNotes"
+    ],
+    "ملاحظات قرائية وموجزات": [
+     "app_strings:includedReadingNotes"
+    ]
+   }
+  },
+  {
+   "en": "cancel anytime",
+   "lang": "ar",
+   "variants": {
+    "يمكن الإلغاء في أي وقت": [
+     "app_strings:includedLifetime"
+    ],
+    "إلغاء في أي وقت": [
+     "app_strings:cancelAnytime"
+    ]
+   }
+  },
+  {
+   "en": "cancel anytime",
+   "lang": "fr",
+   "variants": {
+    "Annulez à tout moment": [
+     "app_strings:includedLifetime"
+    ],
+    "Annuler à tout moment": [
+     "app_strings:cancelAnytime"
+    ]
+   }
+  },
+  {
+   "en": "cancel anytime",
+   "lang": "id",
+   "variants": {
+    "Opsi akses seumur hidup tersedia": [
+     "app_strings:includedLifetime"
+    ],
+    "Batalkan kapan saja": [
+     "app_strings:cancelAnytime"
+    ]
+   }
+  },
+  {
+   "en": "cancel anytime",
+   "lang": "ms",
+   "variants": {
+    "Pilihan akses seumur hidup tersedia": [
+     "app_strings:includedLifetime"
+    ],
+    "Batalkan bila-bila masa": [
+     "app_strings:cancelAnytime"
+    ]
+   }
+  },
+  {
+   "en": "cancel anytime",
+   "lang": "zh",
+   "variants": {
+    "提供终身访问选项": [
+     "app_strings:includedLifetime"
+    ],
+    "随时取消": [
+     "app_strings:cancelAnytime"
+    ]
+   }
+  },
+  {
+   "en": "cancel anytime",
+   "lang": "ru",
+   "variants": {
+    "Доступен вариант пожизненного доступа": [
+     "app_strings:includedLifetime"
+    ],
+    "Отменить в любое время": [
+     "app_strings:cancelAnytime"
+    ]
+   }
+  },
+  {
+   "en": "cancel anytime",
+   "lang": "sw",
+   "variants": {
+    "Chaguo la ufikiaji wa maisha yote linapatikana": [
+     "app_strings:includedLifetime"
+    ],
+    "Ghairi wakati wowote": [
+     "app_strings:cancelAnytime"
+    ]
+   }
+  },
+  {
+   "en": "cancel anytime",
+   "lang": "es",
+   "variants": {
+    "Opción de acceso de por vida disponible": [
+     "app_strings:includedLifetime"
+    ],
+    "Cancelar en cualquier momento": [
+     "app_strings:cancelAnytime"
+    ]
+   }
+  },
+  {
+   "en": "cancel anytime",
+   "lang": "de",
+   "variants": {
+    "Lebenslange Zugriffsoption verfügbar": [
+     "app_strings:includedLifetime"
+    ],
+    "Jederzeit kündbar": [
+     "app_strings:cancelAnytime"
+    ]
+   }
+  },
+  {
+   "en": "cancel anytime",
+   "lang": "tr",
+   "variants": {
+    "Ömür boyu erişim seçeneği mevcut": [
+     "app_strings:includedLifetime"
+    ],
+    "İstediğiniz zaman iptal edin": [
+     "app_strings:cancelAnytime"
+    ]
+   }
+  },
+  {
+   "en": "cancel anytime",
+   "lang": "hi",
+   "variants": {
+    "लाइफटाइम एक्सेस विकल्प उपलब्ध है": [
+     "app_strings:includedLifetime"
+    ],
+    "किसी भी समय रद्द करें": [
+     "app_strings:cancelAnytime"
+    ]
+   }
+  },
+  {
+   "en": "cancel anytime",
+   "lang": "ur",
+   "variants": {
+    "لائف ٹائم رسائی کا آپشن دستیاب ہے۔": [
+     "app_strings:includedLifetime"
+    ],
+    "کسی بھی وقت منسوخ کریں۔": [
+     "app_strings:cancelAnytime"
+    ]
+   }
+  },
+  {
+   "en": "cancel anytime",
+   "lang": "bn",
+   "variants": {
+    "লাইফটাইম অ্যাক্সেস বিকল্প উপলব্ধ": [
+     "app_strings:includedLifetime"
+    ],
+    "যেকোনো সময় বাতিল করুন": [
+     "app_strings:cancelAnytime"
+    ]
+   }
+  },
+  {
+   "en": "cancel anytime",
+   "lang": "fa",
+   "variants": {
+    "گزینه دسترسی مادام العمر در دسترس است": [
+     "app_strings:includedLifetime"
+    ],
+    "هر زمان خواستید لغو کنید": [
+     "app_strings:cancelAnytime"
+    ]
+   }
+  },
+  {
+   "en": "15 languages",
+   "lang": "ar",
+   "variants": {
+    "١٥ لغة": [
+     "app_strings:benefit15Languages"
+    ],
+    "15 لغة": [
+     "salah.extraPhrases:(phrase)"
+    ]
+   }
+  },
+  {
+   "en": "15 languages",
+   "lang": "id",
+   "variants": {
+    "15 bahasa": [
+     "app_strings:benefit15Languages"
+    ],
+    "15 Bahasa": [
+     "salah.extraPhrases:(phrase)"
+    ]
+   }
+  },
+  {
+   "en": "15 languages",
+   "lang": "ms",
+   "variants": {
+    "15 bahasa": [
+     "app_strings:benefit15Languages"
+    ],
+    "15 Bahasa": [
+     "salah.extraPhrases:(phrase)"
+    ]
+   }
+  },
+  {
+   "en": "15 languages",
+   "lang": "zh",
+   "variants": {
+    "15种语言": [
+     "app_strings:benefit15Languages"
+    ],
+    "15 种语言": [
+     "salah.extraPhrases:(phrase)"
+    ]
+   }
+  },
+  {
+   "en": "15 languages",
+   "lang": "tr",
+   "variants": {
+    "15 dil": [
+     "app_strings:benefit15Languages"
+    ],
+    "15 Dil": [
+     "salah.extraPhrases:(phrase)"
+    ]
+   }
+  },
+  {
+   "en": "15 languages",
+   "lang": "hi",
+   "variants": {
+    "15 भाषाएं": [
+     "app_strings:benefit15Languages"
+    ],
+    "15 भाषाएँ": [
+     "salah.extraPhrases:(phrase)"
+    ]
+   }
+  },
+  {
+   "en": "15 languages",
+   "lang": "bn",
+   "variants": {
+    "১৫টি ভাষা": [
+     "app_strings:benefit15Languages"
+    ],
+    "15টি ভাষা": [
+     "salah.extraPhrases:(phrase)"
+    ]
+   }
+  },
+  {
+   "en": "15 languages",
+   "lang": "fa",
+   "variants": {
+    "۱۵ زبان": [
+     "app_strings:benefit15Languages"
+    ],
+    "15 زبان": [
+     "salah.extraPhrases:(phrase)"
+    ]
+   }
+  },
+  {
+   "en": "lifetime access",
+   "lang": "id",
+   "variants": {
+    "Akses selamanya": [
+     "app_strings:lifetimeAccessCaption"
+    ],
+    "Akses seumur hidup": [
+     "app_strings:lifetimeAccessTitle"
+    ]
+   }
+  },
+  {
+   "en": "lifetime access",
+   "lang": "ms",
+   "variants": {
+    "Akses sepanjang hayat": [
+     "app_strings:lifetimeAccessCaption"
+    ],
+    "Akses seumur hidup": [
+     "app_strings:lifetimeAccessTitle"
+    ]
+   }
+  },
+  {
+   "en": "lifetime access",
+   "lang": "ru",
+   "variants": {
+    "Доступ навсегда": [
+     "app_strings:lifetimeAccessCaption"
+    ],
+    "Пожизненный доступ": [
+     "app_strings:lifetimeAccessTitle"
+    ]
+   }
+  },
+  {
+   "en": "lifetime access",
+   "lang": "de",
+   "variants": {
+    "Lebenslanger Zugang": [
+     "app_strings:lifetimeAccessCaption"
+    ],
+    "Lebenslanger Zugriff": [
+     "app_strings:lifetimeAccessTitle"
+    ]
+   }
+  },
+  {
+   "en": "lifetime access",
+   "lang": "hi",
+   "variants": {
+    "जीवनभर एक्सेस": [
+     "app_strings:lifetimeAccessCaption"
+    ],
+    "आजीवन पहुंच": [
+     "app_strings:lifetimeAccessTitle"
+    ]
+   }
+  },
+  {
+   "en": "lifetime access",
+   "lang": "ur",
+   "variants": {
+    "تاحیات رسائی": [
+     "app_strings:lifetimeAccessCaption"
+    ],
+    "زندگی بھر رسائی": [
+     "app_strings:lifetimeAccessTitle"
+    ]
+   }
+  },
+  {
+   "en": "lifetime access",
+   "lang": "bn",
+   "variants": {
+    "লাইফটাইম অ্যাক্সেস": [
+     "app_strings:lifetimeAccessCaption"
+    ],
+    "আজীবন অ্যাক্সেস": [
+     "app_strings:lifetimeAccessTitle"
+    ]
+   }
+  },
+  {
+   "en": "lifetime access",
+   "lang": "fa",
+   "variants": {
+    "دسترسی مادام‌العمر": [
+     "app_strings:lifetimeAccessCaption"
+    ],
+    "دسترسی مادام العمر": [
+     "app_strings:lifetimeAccessTitle"
+    ]
+   }
+  },
+  {
+   "en": "check your internet connection, then tap retry. if this keeps happening, contact support@themuslimman.com.",
+   "lang": "ar",
+   "variants": {
+    "تحقق من اتصالك بالإنترنت، ثم اضغط إعادة المحاولة. إذا استمرت المشكلة، تواصل مع support@themuslimman.com.": [
+     "app_strings:checkConnectionRetrySupport"
+    ],
+    "تحقق من اتصالك بالإنترنت، ثم اضغط على إعادة المحاولة. إذا استمرت المشكلة، تواصل مع support@themuslimman.com.": [
+     "app_strings:checkConnectionRetry"
+    ]
+   }
+  },
+  {
+   "en": "not now",
+   "lang": "zh",
+   "variants": {
+    "暂时不要": [
+     "app_strings:notNow"
+    ],
+    "暂不": [
+     "salah._p:(phrase)"
+    ]
+   }
+  },
+  {
+   "en": "not now",
+   "lang": "sw",
+   "variants": {
+    "Sio sasa": [
+     "app_strings:notNow"
+    ],
+    "Si sasa": [
+     "salah._p:(phrase)"
+    ]
+   }
+  },
+  {
+   "en": "not now",
+   "lang": "bn",
+   "variants": {
+    "এখন নয়": [
+     "app_strings:notNow"
+    ],
+    "এখন না": [
+     "salah._p:(phrase)"
+    ]
+   }
+  },
+  {
+   "en": "not now",
+   "lang": "fa",
+   "variants": {
+    "حالا نه": [
+     "app_strings:notNow"
+    ],
+    "الان نه": [
+     "salah._p:(phrase)"
+    ]
+   }
+  },
+  {
+   "en": "privacy policy",
+   "lang": "fr",
+   "variants": {
+    "politique de confidentialité": [
+     "app_strings:privacyPolicy",
+     "app_strings:privacyPolicyTitle"
+    ],
+    "Politique de confidentialité": [
+     "salah._p:(phrase)"
+    ]
+   }
+  },
+  {
+   "en": "privacy policy",
+   "lang": "ru",
+   "variants": {
+    "политика конфиденциальности": [
+     "app_strings:privacyPolicy",
+     "app_strings:privacyPolicyTitle"
+    ],
+    "Политика конфиденциальности": [
+     "salah._p:(phrase)"
+    ]
+   }
+  },
+  {
+   "en": "privacy policy",
+   "lang": "es",
+   "variants": {
+    "política de privacidad": [
+     "app_strings:privacyPolicy",
+     "app_strings:privacyPolicyTitle"
+    ],
+    "Política de privacidad": [
+     "salah._p:(phrase)"
+    ]
+   }
+  },
+  {
+   "en": "privacy policy",
+   "lang": "de",
+   "variants": {
+    "Datenschutzrichtlinie": [
+     "app_strings:privacyPolicy",
+     "app_strings:privacyPolicyTitle"
+    ],
+    "Datenschutz": [
+     "salah._p:(phrase)"
+    ]
+   }
+  },
+  {
+   "en": "privacy policy",
+   "lang": "ur",
+   "variants": {
+    "رازداری کی پالیسی": [
+     "app_strings:privacyPolicy",
+     "app_strings:privacyPolicyTitle"
+    ],
+    "پرائیویسی پالیسی": [
+     "salah._p:(phrase)"
+    ]
+   }
+  },
+  {
+   "en": "privacy policy",
+   "lang": "fa",
+   "variants": {
+    "سیاست حفظ حریم خصوصی": [
+     "app_strings:privacyPolicy",
+     "app_strings:privacyPolicyTitle"
+    ],
+    "سیاست حریم خصوصی": [
+     "salah._p:(phrase)"
+    ]
+   }
+  },
+  {
+   "en": "got it",
+   "lang": "fr",
+   "variants": {
+    "J'ai compris": [
+     "app_strings:gotIt"
+    ],
+    "Compris": [
+     "salah._p:(phrase)"
+    ]
+   }
+  },
+  {
+   "en": "got it",
+   "lang": "ms",
+   "variants": {
+    "faham": [
+     "app_strings:gotIt"
+    ],
+    "Faham": [
+     "salah._p:(phrase)"
+    ]
+   }
+  },
+  {
+   "en": "got it",
+   "lang": "sw",
+   "variants": {
+    "Nimeipata": [
+     "app_strings:gotIt"
+    ],
+    "Nimeelewa": [
+     "salah._p:(phrase)"
+    ]
+   }
+  },
+  {
+   "en": "got it",
+   "lang": "es",
+   "variants": {
+    "Entiendo": [
+     "app_strings:gotIt"
+    ],
+    "Entendido": [
+     "salah._p:(phrase)"
+    ]
+   }
+  },
+  {
+   "en": "got it",
+   "lang": "de",
+   "variants": {
+    "Habe es": [
+     "app_strings:gotIt"
+    ],
+    "Verstanden": [
+     "salah._p:(phrase)"
+    ]
+   }
+  },
+  {
+   "en": "continue",
+   "lang": "ar",
+   "variants": {
+    "استمر": [
+     "app_strings:continueLabel"
+    ],
+    "متابعة": [
+     "salah._p:(phrase)"
+    ]
+   }
+  },
+  {
+   "en": "continue",
+   "lang": "id",
+   "variants": {
+    "Melanjutkan": [
+     "app_strings:continueLabel"
+    ],
+    "Lanjutkan": [
+     "salah._p:(phrase)"
+    ]
+   }
+  },
+  {
+   "en": "continue",
+   "lang": "ms",
+   "variants": {
+    "teruskan": [
+     "app_strings:continueLabel"
+    ],
+    "Teruskan": [
+     "salah._p:(phrase)"
+    ]
+   }
+  },
+  {
+   "en": "continue",
+   "lang": "ru",
+   "variants": {
+    "Продолжать": [
+     "app_strings:continueLabel"
+    ],
+    "Продолжить": [
+     "salah._p:(phrase)"
+    ]
+   }
+  },
+  {
+   "en": "continue",
+   "lang": "de",
+   "variants": {
+    "Weitermachen": [
+     "app_strings:continueLabel"
+    ],
+    "Weiter": [
+     "salah._p:(phrase)"
+    ]
+   }
+  },
+  {
+   "en": "continue",
+   "lang": "tr",
+   "variants": {
+    "Devam etmek": [
+     "app_strings:continueLabel"
+    ],
+    "Devam": [
+     "salah._p:(phrase)"
+    ]
+   }
+  },
+  {
+   "en": "continue",
+   "lang": "hi",
+   "variants": {
+    "जारी रखना": [
+     "app_strings:continueLabel"
+    ],
+    "जारी रखें": [
+     "salah._p:(phrase)"
+    ]
+   }
+  },
+  {
+   "en": "continue",
+   "lang": "fa",
+   "variants": {
+    "ادامه دهید": [
+     "app_strings:continueLabel"
+    ],
+    "ادامه": [
+     "salah._p:(phrase)"
+    ]
+   }
+  },
+  {
+   "en": "quick access",
+   "lang": "id",
+   "variants": {
+    "Akses Cepat": [
+     "app_strings:quickAccess"
+    ],
+    "Akses cepat": [
+     "quran_strings:quickAccess"
+    ]
+   }
+  },
+  {
+   "en": "quick access",
+   "lang": "ms",
+   "variants": {
+    "Akses Pantas": [
+     "app_strings:quickAccess"
+    ],
+    "Akses pantas": [
+     "quran_strings:quickAccess"
+    ]
+   }
+  },
+  {
+   "en": "quick access",
+   "lang": "sw",
+   "variants": {
+    "Ufikiaji wa Haraka": [
+     "app_strings:quickAccess"
+    ],
+    "Njia ya haraka": [
+     "quran_strings:quickAccess"
+    ]
+   }
+  },
+  {
+   "en": "quick access",
+   "lang": "tr",
+   "variants": {
+    "Hızlı Erişim": [
+     "app_strings:quickAccess"
+    ],
+    "Hızlı erişim": [
+     "quran_strings:quickAccess"
+    ]
+   }
+  },
+  {
+   "en": "audio lesson",
+   "lang": "ar",
+   "variants": {
+    "درس صوتي": [
+     "app_strings:audioLesson"
+    ],
+    "الدرس الصوتي": [
+     "app_strings:audioLessonTitle"
+    ]
+   }
+  },
+  {
+   "en": "audio lesson",
+   "lang": "id",
+   "variants": {
+    "Pelajaran audio": [
+     "app_strings:audioLesson"
+    ],
+    "Pelajaran Audio": [
+     "app_strings:audioLessonTitle"
+    ]
+   }
+  },
+  {
+   "en": "audio lesson",
+   "lang": "ms",
+   "variants": {
+    "Pelajaran audio": [
+     "app_strings:audioLesson"
+    ],
+    "Pelajaran Audio": [
+     "app_strings:audioLessonTitle"
+    ]
+   }
+  },
+  {
+   "en": "audio lesson",
+   "lang": "zh",
+   "variants": {
+    "音频课": [
+     "app_strings:audioLesson"
+    ],
+    "音频课程": [
+     "app_strings:audioLessonTitle"
+    ]
+   }
+  },
+  {
+   "en": "audio lesson",
+   "lang": "sw",
+   "variants": {
+    "Somo la sauti": [
+     "app_strings:audioLesson"
+    ],
+    "Somo la Sauti": [
+     "app_strings:audioLessonTitle"
+    ]
+   }
+  },
+  {
+   "en": "audio lesson",
+   "lang": "es",
+   "variants": {
+    "lección de audio": [
+     "app_strings:audioLesson"
+    ],
+    "Lección de audio": [
+     "app_strings:audioLessonTitle"
+    ]
+   }
+  },
+  {
+   "en": "audio lesson",
+   "lang": "tr",
+   "variants": {
+    "Ses dersi": [
+     "app_strings:audioLesson"
+    ],
+    "Sesli Ders": [
+     "app_strings:audioLessonTitle"
+    ]
+   }
+  },
+  {
+   "en": "answer",
+   "lang": "ar",
+   "variants": {
+    "الإجابة": [
+     "app_strings:answer"
+    ],
+    "إجابة": [
+     "salah.morePhrases:(phrase)"
+    ]
+   }
+  },
+  {
+   "en": "answer",
+   "lang": "fr",
+   "variants": {
+    "RÉPONDRE": [
+     "app_strings:answer"
+    ],
+    "Répondre": [
+     "salah.morePhrases:(phrase)"
+    ]
+   }
+  },
+  {
+   "en": "answer",
+   "lang": "id",
+   "variants": {
+    "MENJAWAB": [
+     "app_strings:answer"
+    ],
+    "Jawab": [
+     "salah.morePhrases:(phrase)"
+    ]
+   }
+  },
+  {
+   "en": "answer",
+   "lang": "ms",
+   "variants": {
+    "JAWAPAN": [
+     "app_strings:answer"
+    ],
+    "Jawab": [
+     "salah.morePhrases:(phrase)"
+    ]
+   }
+  },
+  {
+   "en": "answer",
+   "lang": "zh",
+   "variants": {
+    "回答": [
+     "app_strings:answer"
+    ],
+    "接听": [
+     "salah.morePhrases:(phrase)"
+    ]
+   }
+  },
+  {
+   "en": "answer",
+   "lang": "ru",
+   "variants": {
+    "ОТВЕЧАТЬ": [
+     "app_strings:answer"
+    ],
+    "Ответить": [
+     "salah.morePhrases:(phrase)"
+    ]
+   }
+  },
+  {
+   "en": "answer",
+   "lang": "sw",
+   "variants": {
+    "JIBU": [
+     "app_strings:answer"
+    ],
+    "Jibu": [
+     "salah.morePhrases:(phrase)"
+    ]
+   }
+  },
+  {
+   "en": "answer",
+   "lang": "es",
+   "variants": {
+    "RESPUESTA": [
+     "app_strings:answer"
+    ],
+    "Responder": [
+     "salah.morePhrases:(phrase)"
+    ]
+   }
+  },
+  {
+   "en": "answer",
+   "lang": "de",
+   "variants": {
+    "ANTWORT": [
+     "app_strings:answer"
+    ],
+    "Annehmen": [
+     "salah.morePhrases:(phrase)"
+    ]
+   }
+  },
+  {
+   "en": "answer",
+   "lang": "tr",
+   "variants": {
+    "CEVAP": [
+     "app_strings:answer"
+    ],
+    "Cevapla": [
+     "salah.morePhrases:(phrase)"
+    ]
+   }
+  },
+  {
+   "en": "answer",
+   "lang": "hi",
+   "variants": {
+    "उत्तर": [
+     "app_strings:answer"
+    ],
+    "जवाब दें": [
+     "salah.morePhrases:(phrase)"
+    ]
+   }
+  },
+  {
+   "en": "answer",
+   "lang": "ur",
+   "variants": {
+    "جواب": [
+     "app_strings:answer"
+    ],
+    "جواب دیں": [
+     "salah.morePhrases:(phrase)"
+    ]
+   }
+  },
+  {
+   "en": "answer",
+   "lang": "bn",
+   "variants": {
+    "উত্তর": [
+     "app_strings:answer"
+    ],
+    "উত্তর দিন": [
+     "salah.morePhrases:(phrase)"
+    ]
+   }
+  },
+  {
+   "en": "answer",
+   "lang": "fa",
+   "variants": {
+    "پاسخ دهید": [
+     "app_strings:answer"
+    ],
+    "پاسخ": [
+     "salah.morePhrases:(phrase)"
+    ]
+   }
+  },
+  {
+   "en": "all",
+   "lang": "fr",
+   "variants": {
+    "Tous": [
+     "app_strings:all"
+    ],
+    "Total": [
+     "quran_strings:allTime"
+    ]
+   }
+  },
+  {
+   "en": "all",
+   "lang": "id",
+   "variants": {
+    "Semua": [
+     "app_strings:all"
+    ],
+    "Total": [
+     "quran_strings:allTime"
+    ]
+   }
+  },
+  {
+   "en": "all",
+   "lang": "ru",
+   "variants": {
+    "Все": [
+     "app_strings:all"
+    ],
+    "Всего": [
+     "quran_strings:allTime"
+    ]
+   }
+  },
+  {
+   "en": "all",
+   "lang": "sw",
+   "variants": {
+    "Wote": [
+     "app_strings:all"
+    ],
+    "Yote": [
+     "quran_strings:allTime"
+    ]
+   }
+  },
+  {
+   "en": "all",
+   "lang": "es",
+   "variants": {
+    "Todo": [
+     "app_strings:all"
+    ],
+    "Total": [
+     "quran_strings:allTime"
+    ]
+   }
+  },
+  {
+   "en": "all",
+   "lang": "de",
+   "variants": {
+    "Alle": [
+     "app_strings:all"
+    ],
+    "Gesamt": [
+     "quran_strings:allTime"
+    ]
+   }
+  },
+  {
+   "en": "all",
+   "lang": "tr",
+   "variants": {
+    "Tüm": [
+     "app_strings:all"
+    ],
+    "Tümü": [
+     "quran_strings:allTime"
+    ]
+   }
+  },
+  {
+   "en": "all",
+   "lang": "hi",
+   "variants": {
+    "सभी": [
+     "app_strings:all"
+    ],
+    "कुल": [
+     "quran_strings:allTime"
+    ]
+   }
+  },
+  {
+   "en": "all",
+   "lang": "ur",
+   "variants": {
+    "تمام": [
+     "app_strings:all"
+    ],
+    "ہمیشہ": [
+     "quran_strings:allTime"
+    ]
+   }
+  },
+  {
+   "en": "all",
+   "lang": "bn",
+   "variants": {
+    "সব": [
+     "app_strings:all"
+    ],
+    "মোট": [
+     "quran_strings:allTime"
+    ]
+   }
+  },
+  {
+   "en": "certificate",
+   "lang": "fa",
+   "variants": {
+    "گواهی": [
+     "app_strings:certificate",
+     "app_strings:certificateTitle"
+    ],
+    "گواهینامه": [
+     "app_strings:faqCatCertificate"
+    ]
+   }
+  },
+  {
+   "en": "mosque",
+   "lang": "ar",
+   "variants": {
+    "مسجد": [
+     "app_strings:avatarMosque"
+    ],
+    "المسجد": [
+     "dua_taxonomy:mosque"
+    ]
+   }
+  },
+  {
+   "en": "mosque",
+   "lang": "ms",
+   "variants": {
+    "masjid": [
+     "app_strings:avatarMosque"
+    ],
+    "Masjid": [
+     "dua_taxonomy:mosque"
+    ]
+   }
+  },
+  {
+   "en": "favorites",
+   "lang": "fr",
+   "variants": {
+    "Favoris": [
+     "app_strings:favorites"
+    ],
+    "Préférés": [
+     "quran_strings:favorites"
+    ]
+   }
+  },
+  {
+   "en": "favorites",
+   "lang": "bn",
+   "variants": {
+    "প্রিয়": [
+     "app_strings:favorites"
+    ],
+    "পছন্দের": [
+     "quran_strings:favorites"
+    ]
+   }
+  },
+  {
+   "en": "favorites",
+   "lang": "fa",
+   "variants": {
+    "موردعلاقه‌ها": [
+     "app_strings:favorites"
+    ],
+    "علاقه‌مندی‌ها": [
+     "quran_strings:favorites"
+    ]
+   }
+  },
+  {
+   "en": "turn on",
+   "lang": "ar",
+   "variants": {
+    "تشغيل": [
+     "salah._p:(phrase)"
+    ],
+    "تفعيل": [
+     "salah.extraPhrases:(phrase)"
+    ]
+   }
+  },
+  {
+   "en": "turn on",
+   "lang": "id",
+   "variants": {
+    "Aktifkan": [
+     "salah._p:(phrase)"
+    ],
+    "Nyalakan": [
+     "salah.extraPhrases:(phrase)"
+    ]
+   }
+  },
+  {
+   "en": "turn on",
+   "lang": "fa",
+   "variants": {
+    "روشن کردن": [
+     "salah._p:(phrase)"
+    ],
+    "روشن کنید": [
+     "salah.extraPhrases:(phrase)"
+    ]
+   }
+  },
+  {
+   "en": "prayer times are calculated from your coordinates, so the closer the location, the more accurate the times.",
+   "lang": "fr",
+   "variants": {
+    "Les horaires sont calculés à partir de vos coordonnées : plus la position est précise, plus les horaires le sont.": [
+     "salah._p:(phrase)"
+    ],
+    "Les horaires de prière sont calculés à partir de vos coordonnées : plus le lieu est précis, plus les horaires le sont.": [
+     "salah.extraPhrases:(phrase)"
+    ]
+   }
+  },
+  {
+   "en": "prayer times are calculated from your coordinates, so the closer the location, the more accurate the times.",
+   "lang": "id",
+   "variants": {
+    "Waktu salat dihitung dari koordinat Anda, semakin dekat lokasinya semakin akurat waktunya.": [
+     "salah._p:(phrase)"
+    ],
+    "Waktu salat dihitung dari koordinat Anda; semakin tepat lokasi, semakin akurat waktunya.": [
+     "salah.extraPhrases:(phrase)"
+    ]
+   }
+  },
+  {
+   "en": "prayer times are calculated from your coordinates, so the closer the location, the more accurate the times.",
+   "lang": "ms",
+   "variants": {
+    "Waktu solat dikira daripada koordinat anda; semakin hampir lokasi, semakin tepat waktunya.": [
+     "salah._p:(phrase)"
+    ],
+    "Waktu solat dikira daripada koordinat anda; semakin tepat lokasi, semakin tepat waktunya.": [
+     "salah.extraPhrases:(phrase)"
+    ]
+   }
+  },
+  {
+   "en": "prayer times are calculated from your coordinates, so the closer the location, the more accurate the times.",
+   "lang": "ru",
+   "variants": {
+    "Время молитв рассчитывается по вашим координатам: чем точнее местоположение, тем точнее время.": [
+     "salah._p:(phrase)"
+    ],
+    "Время молитв считается по вашим координатам: чем точнее место, тем точнее время.": [
+     "salah.extraPhrases:(phrase)"
+    ]
+   }
+  },
+  {
+   "en": "prayer times are calculated from your coordinates, so the closer the location, the more accurate the times.",
+   "lang": "sw",
+   "variants": {
+    "Nyakati za swala hukokotolewa kwa viwianishi vyako; eneo likiwa sahihi zaidi, nyakati huwa sahihi zaidi.": [
+     "salah._p:(phrase)"
+    ],
+    "Nyakati za swala huhesabiwa kutoka kuratibu zako; kadiri mahali palivyo sahihi, ndivyo nyakati zinavyokuwa sahihi.": [
+     "salah.extraPhrases:(phrase)"
+    ]
+   }
+  },
+  {
+   "en": "prayer times are calculated from your coordinates, so the closer the location, the more accurate the times.",
+   "lang": "es",
+   "variants": {
+    "Los horarios se calculan con tus coordenadas: cuanto más precisa la ubicación, más precisos los horarios.": [
+     "salah._p:(phrase)"
+    ],
+    "Los horarios se calculan con tus coordenadas: cuanto más precisa la ubicación, más exactos los horarios.": [
+     "salah.extraPhrases:(phrase)"
+    ]
+   }
+  },
+  {
+   "en": "prayer times are calculated from your coordinates, so the closer the location, the more accurate the times.",
+   "lang": "de",
+   "variants": {
+    "Die Gebetszeiten werden aus deinen Koordinaten berechnet – je genauer der Standort, desto genauer die Zeiten.": [
+     "salah._p:(phrase)"
+    ],
+    "Die Gebetszeiten werden aus deinen Koordinaten berechnet: je genauer der Ort, desto genauer die Zeiten.": [
+     "salah.extraPhrases:(phrase)"
+    ]
+   }
+  },
+  {
+   "en": "prayer times are calculated from your coordinates, so the closer the location, the more accurate the times.",
+   "lang": "hi",
+   "variants": {
+    "नमाज़ समय आपके निर्देशांकों से गणना किए जाते हैं; स्थान जितना सटीक, समय उतना सटीक।": [
+     "salah._p:(phrase)"
+    ],
+    "नमाज़ के समय आपके निर्देशांक से निकलते हैं; स्थान जितना सही, समय उतना सही।": [
+     "salah.extraPhrases:(phrase)"
+    ]
+   }
+  },
+  {
+   "en": "prayer times are calculated from your coordinates, so the closer the location, the more accurate the times.",
+   "lang": "ur",
+   "variants": {
+    "نماز کے اوقات آپ کے کوآرڈینیٹس سے نکالے جاتے ہیں، مقام جتنا درست ہو اوقات اتنے درست ہوں گے۔": [
+     "salah._p:(phrase)"
+    ],
+    "نماز کے اوقات آپ کے نقاط سے حساب ہوتے ہیں، مقام جتنا درست ہو اوقات اتنے درست۔": [
+     "salah.extraPhrases:(phrase)"
+    ]
+   }
+  },
+  {
+   "en": "prayer times are calculated from your coordinates, so the closer the location, the more accurate the times.",
+   "lang": "bn",
+   "variants": {
+    "নামাজের সময় আপনার স্থানাঙ্ক থেকে গণনা করা হয়; অবস্থান যত নিখুঁত, সময় তত নিখুঁত।": [
+     "salah._p:(phrase)"
+    ],
+    "নামাজের সময় আপনার স্থানাঙ্ক থেকে হিসাব হয়; অবস্থান যত সঠিক, সময় তত সঠিক।": [
+     "salah.extraPhrases:(phrase)"
+    ]
+   }
+  },
+  {
+   "en": "prayer times are calculated from your coordinates, so the closer the location, the more accurate the times.",
+   "lang": "fa",
+   "variants": {
+    "اوقات نماز از مختصات شما محاسبه می‌شود؛ هرچه موقعیت دقیق‌تر باشد زمان‌ها دقیق‌ترند.": [
+     "salah._p:(phrase)"
+    ],
+    "اوقات نماز از مختصات شما حساب می‌شود؛ مکان دقیق‌تر، وقت دقیق‌تر.": [
+     "salah.extraPhrases:(phrase)"
+    ]
+   }
+  },
+  {
+   "en": "fajr",
+   "lang": "fr",
+   "variants": {
+    "Fadjr": [
+     "salah._p:(phrase)"
+    ],
+    "Fajr": [
+     "salah.templates:_prayerNames.Fajr"
+    ]
+   }
+  },
+  {
+   "en": "fajr",
+   "lang": "es",
+   "variants": {
+    "Fayr": [
+     "salah._p:(phrase)"
+    ],
+    "Fajr": [
+     "salah.templates:_prayerNames.Fajr"
+    ]
+   }
+  },
+  {
+   "en": "dhuhr",
+   "lang": "fr",
+   "variants": {
+    "Dhor": [
+     "salah._p:(phrase)"
+    ],
+    "Dhuhr": [
+     "salah.templates:_prayerNames.Dhuhr"
+    ]
+   }
+  },
+  {
+   "en": "dhuhr",
+   "lang": "es",
+   "variants": {
+    "Zuhur": [
+     "salah._p:(phrase)"
+    ],
+    "Dhuhr": [
+     "salah.templates:_prayerNames.Dhuhr"
+    ]
+   }
+  },
+  {
+   "en": "dhuhr",
+   "lang": "de",
+   "variants": {
+    "Zuhr": [
+     "salah._p:(phrase)"
+    ],
+    "Dhuhr": [
+     "salah.templates:_prayerNames.Dhuhr"
+    ]
+   }
+  },
+  {
+   "en": "asr",
+   "lang": "hi",
+   "variants": {
+    "अस्र": [
+     "salah._p:(phrase)"
+    ],
+    "असर": [
+     "salah.templates:_prayerNames.Asr"
+    ]
+   }
+  },
+  {
+   "en": "maghrib",
+   "lang": "fr",
+   "variants": {
+    "Maghreb": [
+     "salah._p:(phrase)"
+    ],
+    "Maghrib": [
+     "salah.templates:_prayerNames.Maghrib"
+    ]
+   }
+  },
+  {
+   "en": "maghrib",
+   "lang": "es",
+   "variants": {
+    "Magrib": [
+     "salah._p:(phrase)"
+    ],
+    "Maghrib": [
+     "salah.templates:_prayerNames.Maghrib"
+    ]
+   }
+  },
+  {
+   "en": "maghrib",
+   "lang": "de",
+   "variants": {
+    "Maghreb": [
+     "salah._p:(phrase)"
+    ],
+    "Maghrib": [
+     "salah.templates:_prayerNames.Maghrib"
+    ]
+   }
+  },
+  {
+   "en": "isha",
+   "lang": "fr",
+   "variants": {
+    "Icha": [
+     "salah._p:(phrase)"
+    ],
+    "Isha": [
+     "salah.templates:_prayerNames.Isha"
+    ]
+   }
+  },
+  {
+   "en": "isha",
+   "lang": "sw",
+   "variants": {
+    "Ishaa": [
+     "salah._p:(phrase)"
+    ],
+    "Isha": [
+     "salah.templates:_prayerNames.Isha"
+    ]
+   }
+  },
+  {
+   "en": "isha",
+   "lang": "de",
+   "variants": {
+    "Ischa": [
+     "salah._p:(phrase)"
+    ],
+    "Isha": [
+     "salah.templates:_prayerNames.Isha"
+    ]
+   }
+  },
+  {
+   "en": "isha",
+   "lang": "bn",
+   "variants": {
+    "ইশা": [
+     "salah._p:(phrase)"
+    ],
+    "এশা": [
+     "salah.templates:_prayerNames.Isha"
+    ]
+   }
+  },
+  {
+   "en": "notifications are not permitted",
+   "lang": "zh",
+   "variants": {
+    "未允许通知": [
+     "salah.morePhrases:(phrase)"
+    ],
+    "尚未获得通知权限": [
+     "salah.extraPhrases:(phrase)"
+    ]
+   }
+  },
+  {
+   "en": "notifications are not permitted",
+   "lang": "tr",
+   "variants": {
+    "Bildirimlere izin verilmedi": [
+     "salah.morePhrases:(phrase)"
+    ],
+    "Bildirimlere izin verilmiyor": [
+     "salah.extraPhrases:(phrase)"
+    ]
+   }
+  },
+  {
+   "en": "notifications are not permitted",
+   "lang": "ur",
+   "variants": {
+    "نوٹیفیکیشن کی اجازت نہیں ہے": [
+     "salah.morePhrases:(phrase)"
+    ],
+    "اطلاعات کی اجازت نہیں ہے": [
+     "salah.extraPhrases:(phrase)"
+    ]
+   }
+  },
+  {
+   "en": "notifications are not permitted",
+   "lang": "bn",
+   "variants": {
+    "বিজ্ঞপ্তির অনুমতি নেই": [
+     "salah.morePhrases:(phrase)"
+    ],
+    "নোটিফিকেশনের অনুমতি নেই": [
+     "salah.extraPhrases:(phrase)"
+    ]
+   }
+  },
+  {
+   "en": "adhan",
+   "lang": "ar",
+   "variants": {
+    "أذان": [
+     "salah.morePhrases:(phrase)"
+    ],
+    "الأذان": [
+     "dua_taxonomy:adhan"
+    ]
+   }
+  },
+  {
+   "en": "adhan",
+   "lang": "fr",
+   "variants": {
+    "Adhan": [
+     "salah.morePhrases:(phrase)"
+    ],
+    "Appel à la prière (Adhan)": [
+     "dua_taxonomy:adhan"
+    ]
+   }
+  },
+  {
+   "en": "adhan",
+   "lang": "id",
+   "variants": {
+    "Azan": [
+     "salah.morePhrases:(phrase)"
+    ],
+    "Adzan": [
+     "dua_taxonomy:adhan"
+    ]
+   }
+  },
+  {
+   "en": "adhan",
+   "lang": "zh",
+   "variants": {
+    "宣礼": [
+     "salah.morePhrases:(phrase)"
+    ],
+    "宣礼（Adhan）": [
+     "dua_taxonomy:adhan"
+    ]
+   }
+  },
+  {
+   "en": "adhan",
+   "lang": "es",
+   "variants": {
+    "Adhan": [
+     "salah.morePhrases:(phrase)"
+    ],
+    "Llamada a la oración (Adhan)": [
+     "dua_taxonomy:adhan"
+    ]
+   }
+  },
+  {
+   "en": "adhan",
+   "lang": "de",
+   "variants": {
+    "Adhan": [
+     "salah.morePhrases:(phrase)"
+    ],
+    "Gebetsruf (Adhan)": [
+     "dua_taxonomy:adhan"
+    ]
+   }
+  },
+  {
+   "en": "apple's own picker — this app never learns which apps you chose, only how many.",
+   "lang": "fr",
+   "variants": {
+    "Sélecteur d'Apple — cette appli ne sait jamais quelles applis vous avez choisies, seulement combien.": [
+     "salah.morePhrases:(phrase)"
+    ],
+    "Le sélecteur d'Apple — cette appli ne sait jamais quelles applis vous avez choisies, seulement combien.": [
+     "salah.extraPhrases:(phrase)"
+    ]
+   }
+  },
+  {
+   "en": "apple's own picker — this app never learns which apps you chose, only how many.",
+   "lang": "zh",
+   "variants": {
+    "Apple 自带的选择器——本应用不会知道您选了哪些应用，只知道数量。": [
+     "salah.morePhrases:(phrase)"
+    ],
+    "苹果自带的选择器——本应用永远不会知道您选了哪些应用，只知道数量。": [
+     "salah.extraPhrases:(phrase)"
+    ]
+   }
+  },
+  {
+   "en": "apple's own picker — this app never learns which apps you chose, only how many.",
+   "lang": "ru",
+   "variants": {
+    "Собственный выбор Apple — приложение никогда не узнает, какие именно приложения вы выбрали, только их количество.": [
+     "salah.morePhrases:(phrase)"
+    ],
+    "Собственный выбор Apple — приложение никогда не узнаёт, какие именно приложения вы выбрали, только их количество.": [
+     "salah.extraPhrases:(phrase)"
+    ]
+   }
+  },
+  {
+   "en": "apple's own picker — this app never learns which apps you chose, only how many.",
+   "lang": "sw",
+   "variants": {
+    "Kichaguzi cha Apple chenyewe — programu hii haijui ulichagua programu zipi, idadi tu.": [
+     "salah.morePhrases:(phrase)"
+    ],
+    "Kichaguzi cha Apple chenyewe — programu hii haijui ni programu zipi ulizochagua, ila idadi tu.": [
+     "salah.extraPhrases:(phrase)"
+    ]
+   }
+  },
+  {
+   "en": "apple's own picker — this app never learns which apps you chose, only how many.",
+   "lang": "tr",
+   "variants": {
+    "Apple'ın kendi seçicisi — bu uygulama hangi uygulamaları seçtiğinizi değil, yalnızca kaç tane seçtiğinizi öğrenir.": [
+     "salah.morePhrases:(phrase)"
+    ],
+    "Apple'ın kendi seçicisi — bu uygulama hangi uygulamaları seçtiğinizi asla öğrenmez, yalnızca kaç tane olduğunu.": [
+     "salah.extraPhrases:(phrase)"
+    ]
+   }
+  },
+  {
+   "en": "apple's own picker — this app never learns which apps you chose, only how many.",
+   "lang": "hi",
+   "variants": {
+    "Apple का अपना पिकर — यह ऐप कभी नहीं जानता कि आपने कौन से ऐप चुने, केवल कितने चुने।": [
+     "salah.morePhrases:(phrase)"
+    ],
+    "Apple का अपना पिकर — यह ऐप कभी नहीं जानता कि आपने कौन-से ऐप चुने, केवल कितने।": [
+     "salah.extraPhrases:(phrase)"
+    ]
+   }
+  },
+  {
+   "en": "apple's own picker — this app never learns which apps you chose, only how many.",
+   "lang": "ur",
+   "variants": {
+    "ایپل کا اپنا انتخاب کنندہ — یہ ایپ کبھی نہیں جانتی کہ آپ نے کون سی ایپس چنیں، صرف تعداد جانتی ہے۔": [
+     "salah.morePhrases:(phrase)"
+    ],
+    "ایپل کا اپنا انتخاب کار — یہ ایپ کبھی نہیں جانتی کہ آپ نے کون سی ایپس چنیں، صرف تعداد۔": [
+     "salah.extraPhrases:(phrase)"
+    ]
+   }
+  },
+  {
+   "en": "apple's own picker — this app never learns which apps you chose, only how many.",
+   "lang": "bn",
+   "variants": {
+    "অ্যাপলের নিজস্ব পিকার — এই অ্যাপ কখনো জানে না আপনি কোন অ্যাপ বেছেছেন, শুধু কতগুলো।": [
+     "salah.morePhrases:(phrase)"
+    ],
+    "অ্যাপলের নিজস্ব পিকার — এই অ্যাপ কখনো জানে না আপনি কোন অ্যাপগুলো বেছেছেন, শুধু কতগুলো।": [
+     "salah.extraPhrases:(phrase)"
+    ]
+   }
+  },
+  {
+   "en": "apple's own picker — this app never learns which apps you chose, only how many.",
+   "lang": "fa",
+   "variants": {
+    "انتخابگر خود اپل — این برنامه هرگز نمی‌داند کدام برنامه‌ها را انتخاب کرده‌اید، فقط تعداد را می‌داند.": [
+     "salah.morePhrases:(phrase)"
+    ],
+    "انتخابگر خود اپل — این برنامه هرگز نمی‌داند کدام برنامه‌ها را انتخاب کرده‌اید، فقط تعداد آن‌ها را.": [
+     "salah.extraPhrases:(phrase)"
+    ]
+   }
+  },
+  {
+   "en": "o allah, forgive him, have mercy on him, grant him well-being, and pardon him.",
+   "lang": "ar",
+   "variants": {
+    "اللهم اغفر له وارحمه وعافه واعف عنه": [
+     "salah.extraPhrases:(phrase)"
+    ],
+    "اللَّهُمَّ اغْفِرْ لَهُ وَارْحَمْهُ، وَعَافِهِ وَاعْفُ عَنْهُ": [
+     "dua_entries:occasion_for_the_deceased"
+    ]
+   }
+  },
+  {
+   "en": "o allah, forgive him, have mercy on him, grant him well-being, and pardon him.",
+   "lang": "fr",
+   "variants": {
+    "Ô Allah, pardonne-lui, fais-lui miséricorde, accorde-lui le bien-être, et absous-le.": [
+     "salah.extraPhrases:(phrase)"
+    ],
+    "Ô Allah, pardonne-lui, fais-lui miséricorde, accorde-lui le salut et passe sur lui.": [
+     "dua_entries:occasion_for_the_deceased"
+    ]
+   }
+  },
+  {
+   "en": "o allah, forgive him, have mercy on him, grant him well-being, and pardon him.",
+   "lang": "id",
+   "variants": {
+    "Ya Allah, ampunilah dia, rahmatilah dia, berilah dia kesejahteraan, dan maafkanlah dia.": [
+     "salah.extraPhrases:(phrase)"
+    ],
+    "Ya Allah, ampunilah dia, rahmatilah dia, selamatkanlah dia, dan maafkanlah dia.": [
+     "dua_entries:occasion_for_the_deceased"
+    ]
+   }
+  },
+  {
+   "en": "o allah, forgive him, have mercy on him, grant him well-being, and pardon him.",
+   "lang": "ms",
+   "variants": {
+    "Ya Allah, ampunilah dia, rahmatilah dia, kurniakanlah dia kesejahteraan, dan maafkanlah dia.": [
+     "salah.extraPhrases:(phrase)"
+    ],
+    "Ya Allah, ampunilahnya, rahmatilahnya, sejahterakanlahnya, dan maafkanlahnya.": [
+     "dua_entries:occasion_for_the_deceased"
+    ]
+   }
+  },
+  {
+   "en": "o allah, forgive him, have mercy on him, grant him well-being, and pardon him.",
+   "lang": "zh",
+   "variants": {
+    "真主啊，求你饶恕他、怜悯他、赐他平安、宽恕他。": [
+     "salah.extraPhrases:(phrase)"
+    ],
+    "真主啊，求你饶恕他，慈悯他，使他平安，并宽恕他。": [
+     "dua_entries:occasion_for_the_deceased"
+    ]
+   }
+  },
+  {
+   "en": "o allah, forgive him, have mercy on him, grant him well-being, and pardon him.",
+   "lang": "ru",
+   "variants": {
+    "О Аллах, прости его, помилуй его, даруй ему благополучие и прости его.": [
+     "salah.extraPhrases:(phrase)"
+    ],
+    "О Аллах, прости его, помилуй его, даруй ему благополучие и извини его.": [
+     "dua_entries:occasion_for_the_deceased"
+    ]
+   }
+  },
+  {
+   "en": "o allah, forgive him, have mercy on him, grant him well-being, and pardon him.",
+   "lang": "sw",
+   "variants": {
+    "Ee Mwenyezi Mungu, msamehe, mrehemu, mpe afya njema, na msamehe.": [
+     "salah.extraPhrases:(phrase)"
+    ],
+    "Ee Mwenyezi Mungu, mughufirie, mrehemu, mpe afya, na umsamehe.": [
+     "dua_entries:occasion_for_the_deceased"
+    ]
+   }
+  },
+  {
+   "en": "o allah, forgive him, have mercy on him, grant him well-being, and pardon him.",
+   "lang": "de",
+   "variants": {
+    "O Allah, vergib ihm, erbarme dich seiner, schenke ihm Wohlergehen und verzeihe ihm.": [
+     "salah.extraPhrases:(phrase)"
+    ],
+    "O Allah, vergib ihm, erbarme Dich seiner, schenke ihm Wohlergehen und verzeih ihm.": [
+     "dua_entries:occasion_for_the_deceased"
+    ]
+   }
+  },
+  {
+   "en": "o allah, forgive him, have mercy on him, grant him well-being, and pardon him.",
+   "lang": "hi",
+   "variants": {
+    "हे अल्लाह, उसे बख़्श दे, उस पर रहम फ़रमा, उसे आफ़ियत दे और उसे माफ़ कर दे": [
+     "salah.extraPhrases:(phrase)"
+    ],
+    "हे अल्लाह, उसे माफ कर, उस पर रहम कर, उसे आफ़ियत दे और उससे दरगुज़र कर।": [
+     "dua_entries:occasion_for_the_deceased"
+    ]
+   }
+  },
+  {
+   "en": "o allah, forgive him, have mercy on him, grant him well-being, and pardon him.",
+   "lang": "ur",
+   "variants": {
+    "اے اللہ، اسے بخش دے، اس پر رحم فرما، اسے عافیت دے اور اسے معاف فرما": [
+     "salah.extraPhrases:(phrase)"
+    ],
+    "اے اللہ، اسے بخش دے، اس پر رحم فرما، اسے عافیت دے اور اس سے درگزر فرما۔": [
+     "dua_entries:occasion_for_the_deceased"
+    ]
+   }
+  },
+  {
+   "en": "o allah, forgive him, have mercy on him, grant him well-being, and pardon him.",
+   "lang": "bn",
+   "variants": {
+    "হে আল্লাহ, তাকে ক্ষমা করো, তার প্রতি রহম করো, তাকে সুস্থতা দান করো এবং তাকে মাফ করো": [
+     "salah.extraPhrases:(phrase)"
+    ],
+    "হে আল্লাহ, তাকে ক্ষমা করুন, তার প্রতি রহম করুন, তাকে সুস্থতা দিন এবং তাকে মাফ করুন।": [
+     "dua_entries:occasion_for_the_deceased"
+    ]
+   }
+  },
+  {
+   "en": "o allah, forgive him, have mercy on him, grant him well-being, and pardon him.",
+   "lang": "fa",
+   "variants": {
+    "خدایا، او را بیامرز، بر او رحم کن، به او عافیت ده و او را ببخش": [
+     "salah.extraPhrases:(phrase)"
+    ],
+    "خداوندا، او را بیامرز، به او رحم کن، عافیتش ده و از او درگذر.": [
+     "dua_entries:occasion_for_the_deceased"
+    ]
+   }
+  },
+  {
+   "en": "sahih muslim",
+   "lang": "fr",
+   "variants": {
+    "Sahih Muslim": [
+     "salah.extraPhrases:(phrase)"
+    ],
+    "Sahih Musulman": [
+     "reference_data:MiracleEntry@L223.source",
+     "reference_data:MiracleEntry@L224.source"
+    ]
+   }
+  },
+  {
+   "en": "sahih muslim",
+   "lang": "id",
+   "variants": {
+    "Sahih Muslim": [
+     "salah.extraPhrases:(phrase)"
+    ],
+    "Shahih Muslim": [
+     "reference_data:MiracleEntry@L223.source",
+     "reference_data:MiracleEntry@L224.source"
+    ]
+   }
+  },
+  {
+   "en": "sahih muslim",
+   "lang": "zh",
+   "variants": {
+    "Sahih Muslim": [
+     "salah.extraPhrases:(phrase)"
+    ],
+    "穆斯林圣训": [
+     "reference_data:MiracleEntry@L223.source",
+     "reference_data:MiracleEntry@L224.source"
+    ]
+   }
+  },
+  {
+   "en": "sahih muslim",
+   "lang": "ru",
+   "variants": {
+    "Sahih Muslim": [
+     "salah.extraPhrases:(phrase)"
+    ],
+    "Сахих Муслим": [
+     "reference_data:MiracleEntry@L223.source",
+     "reference_data:MiracleEntry@L224.source"
+    ]
+   }
+  },
+  {
+   "en": "sahih muslim",
+   "lang": "es",
+   "variants": {
+    "Sahih Muslim": [
+     "salah.extraPhrases:(phrase)"
+    ],
+    "Sahih musulmán": [
+     "reference_data:MiracleEntry@L223.source",
+     "reference_data:MiracleEntry@L224.source"
+    ]
+   }
+  },
+  {
+   "en": "sahih muslim",
+   "lang": "tr",
+   "variants": {
+    "Sahih Muslim": [
+     "salah.extraPhrases:(phrase)"
+    ],
+    "Sahih Müslim": [
+     "reference_data:MiracleEntry@L223.source",
+     "reference_data:MiracleEntry@L224.source"
+    ]
+   }
+  },
+  {
+   "en": "sahih muslim",
+   "lang": "hi",
+   "variants": {
+    "Sahih Muslim": [
+     "salah.extraPhrases:(phrase)"
+    ],
+    "सही मुस्लिम": [
+     "reference_data:MiracleEntry@L223.source",
+     "reference_data:MiracleEntry@L224.source"
+    ]
+   }
+  },
+  {
+   "en": "sahih muslim",
+   "lang": "ur",
+   "variants": {
+    "Sahih Muslim": [
+     "salah.extraPhrases:(phrase)"
+    ],
+    "صحیح مسلم": [
+     "reference_data:MiracleEntry@L223.source",
+     "reference_data:MiracleEntry@L224.source"
+    ]
+   }
+  },
+  {
+   "en": "sahih muslim",
+   "lang": "bn",
+   "variants": {
+    "Sahih Muslim": [
+     "salah.extraPhrases:(phrase)"
+    ],
+    "সহীহ মুসলিম": [
+     "reference_data:MiracleEntry@L223.source",
+     "reference_data:MiracleEntry@L224.source"
+    ]
+   }
+  },
+  {
+   "en": "sahih muslim",
+   "lang": "fa",
+   "variants": {
+    "Sahih Muslim": [
+     "salah.extraPhrases:(phrase)"
+    ],
+    "صحیح مسلم": [
+     "reference_data:MiracleEntry@L223.source",
+     "reference_data:MiracleEntry@L224.source"
+    ]
+   }
+  },
+  {
+   "en": "m",
+   "lang": "ar",
+   "variants": {
+    "مليون": [
+     "salah.templates:_mWord"
+    ],
+    "د": [
+     "salah.templates:_minShort",
+     "salah.templates:_units[1]"
+    ]
+   }
+  },
+  {
+   "en": "m",
+   "lang": "fr",
+   "variants": {
+    "M": [
+     "salah.templates:_mWord"
+    ],
+    "min": [
+     "salah.templates:_minShort",
+     "salah.templates:_units[1]"
+    ]
+   }
+  },
+  {
+   "en": "m",
+   "lang": "id",
+   "variants": {
+    "jt": [
+     "salah.templates:_mWord"
+    ],
+    "m": [
+     "salah.templates:_minShort",
+     "salah.templates:_units[1]"
+    ]
+   }
+  },
+  {
+   "en": "m",
+   "lang": "ms",
+   "variants": {
+    "j": [
+     "salah.templates:_mWord"
+    ],
+    "m": [
+     "salah.templates:_minShort",
+     "salah.templates:_units[1]"
+    ]
+   }
+  },
+  {
+   "en": "m",
+   "lang": "zh",
+   "variants": {
+    "百万": [
+     "salah.templates:_mWord"
+    ],
+    "分": [
+     "salah.templates:_minShort",
+     "salah.templates:_units[1]"
+    ]
+   }
+  },
+  {
+   "en": "m",
+   "lang": "ru",
+   "variants": {
+    "млн": [
+     "salah.templates:_mWord"
+    ],
+    "мин": [
+     "salah.templates:_minShort",
+     "salah.templates:_units[1]"
+    ]
+   }
+  },
+  {
+   "en": "m",
+   "lang": "sw",
+   "variants": {
+    "mil.": [
+     "salah.templates:_mWord"
+    ],
+    "dak": [
+     "salah.templates:_minShort",
+     "salah.templates:_units[1]"
+    ]
+   }
+  },
+  {
+   "en": "m",
+   "lang": "es",
+   "variants": {
+    "M": [
+     "salah.templates:_mWord"
+    ],
+    "min": [
+     "salah.templates:_minShort",
+     "salah.templates:_units[1]"
+    ]
+   }
+  },
+  {
+   "en": "m",
+   "lang": "de",
+   "variants": {
+    "Mio.": [
+     "salah.templates:_mWord"
+    ],
+    "Min": [
+     "salah.templates:_minShort",
+     "salah.templates:_units[1]"
+    ]
+   }
+  },
+  {
+   "en": "m",
+   "lang": "tr",
+   "variants": {
+    "Mn": [
+     "salah.templates:_mWord"
+    ],
+    "dk": [
+     "salah.templates:_minShort",
+     "salah.templates:_units[1]"
+    ]
+   }
+  },
+  {
+   "en": "m",
+   "lang": "hi",
+   "variants": {
+    "मि.": [
+     "salah.templates:_mWord"
+    ],
+    "मि": [
+     "salah.templates:_minShort",
+     "salah.templates:_units[1]"
+    ]
+   }
+  },
+  {
+   "en": "m",
+   "lang": "ur",
+   "variants": {
+    "ملین": [
+     "salah.templates:_mWord"
+    ],
+    "منٹ": [
+     "salah.templates:_minShort",
+     "salah.templates:_units[1]"
+    ]
+   }
+  },
+  {
+   "en": "m",
+   "lang": "bn",
+   "variants": {
+    "মি.": [
+     "salah.templates:_mWord"
+    ],
+    "মি": [
+     "salah.templates:_minShort",
+     "salah.templates:_units[1]"
+    ]
+   }
+  },
+  {
+   "en": "m",
+   "lang": "fa",
+   "variants": {
+    "میلیون": [
+     "salah.templates:_mWord"
+    ],
+    "دقیقه": [
+     "salah.templates:_minShort",
+     "salah.templates:_units[1]"
+    ]
+   }
+  },
+  {
+   "en": "daily life",
+   "lang": "ar",
+   "variants": {
+    "الحياة اليومية": [
+     "dua_taxonomy:daily_life"
+    ],
+    "حياته اليومية": [
+     "facts.facts:facts#2.category"
+    ]
+   }
+  },
+  {
+   "en": "daily life",
+   "lang": "ms",
+   "variants": {
+    "Kehidupan Seharian": [
+     "dua_taxonomy:daily_life"
+    ],
+    "Kehidupan Harian": [
+     "facts.facts:facts#2.category"
+    ]
+   }
+  },
+  {
+   "en": "daily life",
+   "lang": "es",
+   "variants": {
+    "Vida Diaria": [
+     "dua_taxonomy:daily_life"
+    ],
+    "Vida diaria": [
+     "facts.facts:facts#2.category"
+    ]
+   }
+  },
+  {
+   "en": "daily life",
+   "lang": "tr",
+   "variants": {
+    "Günlük Hayat": [
+     "dua_taxonomy:daily_life"
+    ],
+    "Günlük Yaşam": [
+     "facts.facts:facts#2.category"
+    ]
+   }
+  },
+  {
+   "en": "daily life",
+   "lang": "ur",
+   "variants": {
+    "روزمرہ زندگی": [
+     "dua_taxonomy:daily_life"
+    ],
+    "روزمرہ کی زندگی": [
+     "facts.facts:facts#2.category"
+    ]
+   }
+  },
+  {
+   "en": "seeking forgiveness",
+   "lang": "ar",
+   "variants": {
+    "طلب المغفرة": [
+     "dua_taxonomy:seeking_forgiveness"
+    ],
+    "الاستغفار": [
+     "dua_taxonomy:seeking_forgiveness_after_salah"
+    ]
+   }
+  },
+  {
+   "en": "seeking forgiveness",
+   "lang": "hi",
+   "variants": {
+    "क्षमा की तलाश": [
+     "dua_taxonomy:seeking_forgiveness"
+    ],
+    "क्षमा माँगना": [
+     "dua_taxonomy:seeking_forgiveness_after_salah"
+    ]
+   }
+  },
+  {
+   "en": "seeking forgiveness",
+   "lang": "ur",
+   "variants": {
+    "مغفرت طلب کرنا": [
+     "dua_taxonomy:seeking_forgiveness"
+    ],
+    "استغفار": [
+     "dua_taxonomy:seeking_forgiveness_after_salah"
+    ]
+   }
+  },
+  {
+   "en": "seeking forgiveness",
+   "lang": "fa",
+   "variants": {
+    "جستن آمرزش": [
+     "dua_taxonomy:seeking_forgiveness"
+    ],
+    "طلب آمرزش": [
+     "dua_taxonomy:seeking_forgiveness_after_salah"
+    ]
+   }
+  },
+  {
+   "en": "there is no god but allah alone, with no partner. his is the dominion and his is the praise, and he has power over all things.",
+   "lang": "ru",
+   "variants": {
+    "Нет бога, кроме одного Аллаха, у Которого нет сотоварища. Ему власть и хвала, и Он властен над всякой вещью.": [
+     "dua_entries:occasion_arafah"
+    ],
+    "Нет бога, кроме одного Аллаха, у Которого нет сотоварища. Ему принадлежит власть и хвала, и Он властен над всякой вещью.": [
+     "dua_entries:dhikr_oneness_hundred"
+    ]
+   }
+  },
+  {
+   "en": "there is no god but allah alone, with no partner. his is the dominion and his is the praise, and he has power over all things.",
+   "lang": "tr",
+   "variants": {
+    "Allah'tan başka ilah yoktur, O tektir, ortağı yoktur. Mülk ve hamd O'nundur, O her şeye gücü yetendir.": [
+     "dua_entries:occasion_arafah"
+    ],
+    "Allah'tan başka ilah yoktur, O tektir, ortağı yoktur. Mülk O'nundur, hamd O'nadır ve O her şeye gücü yetendir.": [
+     "dua_entries:dhikr_oneness_hundred"
+    ]
+   }
+  }
+ ],
+ "different_en_same_translation": [
+  {
+   "lang": "ar",
+   "value": "القرآن",
+   "keys": [
+    [
+     "duaSourceQuran",
+     "Qur’an"
+    ],
+    [
+     "navQuran",
+     "Quran"
+    ]
+   ]
+  },
+  {
+   "lang": "ar",
+   "value": "المراجع",
+   "keys": [
+    [
+     "navReference",
+     "Reference"
+    ],
+    [
+     "reference",
+     "Reference"
+    ],
+    [
+     "references",
+     "References"
+    ]
+   ]
+  },
+  {
+   "lang": "ar",
+   "value": "رجوع",
+   "keys": [
+    [
+     "back",
+     "Back"
+    ],
+    [
+     "goBack",
+     "Go Back"
+    ]
+   ]
+  },
+  {
+   "lang": "ar",
+   "value": "حسنًا",
+   "keys": [
+    [
+     "gotIt",
+     "Got it"
+    ],
+    [
+     "ok",
+     "OK"
+    ]
+   ]
+  },
+  {
+   "lang": "ar",
+   "value": "التالي",
+   "keys": [
+    [
+     "next",
+     "Next"
+    ],
+    [
+     "upNext",
+     "Up next"
+    ]
+   ]
+  },
+  {
+   "lang": "ar",
+   "value": "تسجيل الدخول",
+   "keys": [
+    [
+     "signIn",
+     "Sign In"
+    ],
+    [
+     "welcomeReturning",
+     "Sign in"
+    ]
+   ]
+  },
+  {
+   "lang": "ar",
+   "value": "اختر خطتك",
+   "keys": [
+    [
+     "choosePlan",
+     "Choose your plan"
+    ],
+    [
+     "chooseYourPlan",
+     "Choose Your Plan"
+    ]
+   ]
+  },
+  {
+   "lang": "ar",
+   "value": "دفعة واحدة",
+   "keys": [
+    [
+     "onceSuffix",
+     "once"
+    ],
+    [
+     "oneTime",
+     "one-time"
+    ],
+    [
+     "oneTimePayment",
+     "One-time payment"
+    ],
+    [
+     "payOnce",
+     "pay once"
+    ]
+   ]
+  },
+  {
+   "lang": "fr",
+   "value": "Accueil",
+   "keys": [
+    [
+     "goHome",
+     "Go Home"
+    ],
+    [
+     "navHome",
+     "Home"
+    ]
+   ]
+  },
+  {
+   "lang": "fr",
+   "value": "Coran",
+   "keys": [
+    [
+     "duaSourceQuran",
+     "Qur’an"
+    ],
+    [
+     "navQuran",
+     "Quran"
+    ]
+   ]
+  },
+  {
+   "lang": "fr",
+   "value": "Retour",
+   "keys": [
+    [
+     "back",
+     "Back"
+    ],
+    [
+     "goBack",
+     "Go Back"
+    ]
+   ]
+  },
+  {
+   "lang": "fr",
+   "value": "Terminé",
+   "keys": [
+    [
+     "completed",
+     "Completed"
+    ],
+    [
+     "done",
+     "Done"
+    ]
+   ]
+  },
+  {
+   "lang": "fr",
+   "value": "Réessayer",
+   "keys": [
+    [
+     "retry",
+     "Retry"
+    ],
+    [
+     "tryAgain",
+     "Try Again"
+    ]
+   ]
+  },
+  {
+   "lang": "fr",
+   "value": "Se connecter",
+   "keys": [
+    [
+     "signIn",
+     "Sign In"
+    ],
+    [
+     "signInLower",
+     "Sign in"
+    ],
+    [
+     "welcomeReturning",
+     "Sign in"
+    ]
+   ]
+  },
+  {
+   "lang": "fr",
+   "value": "Choisissez votre formule",
+   "keys": [
+    [
+     "choosePlan",
+     "Choose your plan"
+    ],
+    [
+     "chooseYourPlan",
+     "Choose Your Plan"
+    ]
+   ]
+  },
+  {
+   "lang": "fr",
+   "value": "une fois",
+   "keys": [
+    [
+     "onceSuffix",
+     "once"
+    ],
+    [
+     "oneTime",
+     "one-time"
+    ]
+   ]
+  },
+  {
+   "lang": "fr",
+   "value": "Leçon audio",
+   "keys": [
+    [
+     "audioLesson",
+     "Audio lesson"
+    ],
+    [
+     "audioLessonTitle",
+     "Audio Lesson"
+    ]
+   ]
+  },
+  {
+   "lang": "id",
+   "value": "Referensi",
+   "keys": [
+    [
+     "navReference",
+     "Reference"
+    ],
+    [
+     "reference",
+     "Reference"
+    ],
+    [
+     "references",
+     "References"
+    ]
+   ]
+  },
+  {
+   "lang": "id",
+   "value": "Kembali",
+   "keys": [
+    [
+     "back",
+     "Back"
+    ],
+    [
+     "goBack",
+     "Go Back"
+    ]
+   ]
+  },
+  {
+   "lang": "id",
+   "value": "Selesai",
+   "keys": [
+    [
+     "completed",
+     "Completed"
+    ],
+    [
+     "done",
+     "Done"
+    ]
+   ]
+  },
+  {
+   "lang": "id",
+   "value": "Berikutnya",
+   "keys": [
+    [
+     "next",
+     "Next"
+    ],
+    [
+     "upNext",
+     "Up next"
+    ]
+   ]
+  },
+  {
+   "lang": "id",
+   "value": "Bagian {n}",
+   "keys": [
+    [
+     "nPartsSuffix",
+     "{n} parts"
+    ],
+    [
+     "partN",
+     "Part {n}"
+    ]
+   ]
+  },
+  {
+   "lang": "id",
+   "value": "Masuk",
+   "keys": [
+    [
+     "signIn",
+     "Sign In"
+    ],
+    [
+     "signInLower",
+     "Sign in"
+    ]
+   ]
+  },
+  {
+   "lang": "id",
+   "value": "Opsi akses seumur hidup tersedia",
+   "keys": [
+    [
+     "includedLifetime",
+     "Cancel anytime"
+    ],
+    [
+     "includedLifetimeOption",
+     "Lifetime access option available"
+    ]
+   ]
+  },
+  {
+   "lang": "id",
+   "value": "Peta Pikiran",
+   "keys": [
+    [
+     "mindmap",
+     "Mind Map"
+    ],
+    [
+     "mindmaps",
+     "Mindmaps"
+    ]
+   ]
+  },
+  {
+   "lang": "id",
+   "value": "Kuis",
+   "keys": [
+    [
+     "quiz",
+     "Quiz"
+    ],
+    [
+     "quizzes",
+     "Quizzes"
+    ],
+    [
+     "quizzesLabel",
+     "Quizzes"
+    ]
+   ]
+  },
+  {
+   "lang": "ms",
+   "value": "Al-Quran",
+   "keys": [
+    [
+     "duaSourceQuran",
+     "Qur’an"
+    ],
+    [
+     "navQuran",
+     "Quran"
+    ]
+   ]
+  },
+  {
+   "lang": "ms",
+   "value": "Rujukan",
+   "keys": [
+    [
+     "navReference",
+     "Reference"
+    ],
+    [
+     "reference",
+     "Reference"
+    ],
+    [
+     "references",
+     "References"
+    ]
+   ]
+  },
+  {
+   "lang": "ms",
+   "value": "Selesai",
+   "keys": [
+    [
+     "completed",
+     "Completed"
+    ],
+    [
+     "done",
+     "Done"
+    ]
+   ]
+  },
+  {
+   "lang": "ms",
+   "value": "Seterusnya",
+   "keys": [
+    [
+     "next",
+     "Next"
+    ],
+    [
+     "upNext",
+     "Up next"
+    ]
+   ]
+  },
+  {
+   "lang": "ms",
+   "value": "bahagian",
+   "keys": [
+    [
+     "parts",
+     "parts"
+    ],
+    [
+     "partsLabel",
+     "Parts"
+    ]
+   ]
+  },
+  {
+   "lang": "ms",
+   "value": "Bahagian {n}",
+   "keys": [
+    [
+     "nPartsSuffix",
+     "{n} parts"
+    ],
+    [
+     "partN",
+     "Part {n}"
+    ]
+   ]
+  },
+  {
+   "lang": "ms",
+   "value": "Pilihan akses seumur hidup tersedia",
+   "keys": [
+    [
+     "includedLifetime",
+     "Cancel anytime"
+    ],
+    [
+     "includedLifetimeOption",
+     "Lifetime access option available"
+    ]
+   ]
+  },
+  {
+   "lang": "ms",
+   "value": "Kuiz",
+   "keys": [
+    [
+     "quiz",
+     "Quiz"
+    ],
+    [
+     "quizzes",
+     "Quizzes"
+    ],
+    [
+     "quizzesLabel",
+     "Quizzes"
+    ]
+   ]
+  },
+  {
+   "lang": "zh",
+   "value": "古兰经",
+   "keys": [
+    [
+     "duaSourceQuran",
+     "Qur’an"
+    ],
+    [
+     "navQuran",
+     "Quran"
+    ]
+   ]
+  },
+  {
+   "lang": "zh",
+   "value": "恢复购买",
+   "keys": [
+    [
+     "restorePurchases",
+     "Restore Purchases"
+    ],
+    [
+     "welcomeRestore",
+     "Restore purchase"
+    ]
+   ]
+  },
+  {
+   "lang": "zh",
+   "value": "选择您的计划",
+   "keys": [
+    [
+     "choosePlan",
+     "Choose your plan"
+    ],
+    [
+     "chooseYourPlan",
+     "Choose Your Plan"
+    ]
+   ]
+  },
+  {
+   "lang": "zh",
+   "value": "提供终身访问选项",
+   "keys": [
+    [
+     "includedLifetime",
+     "Cancel anytime"
+    ],
+    [
+     "includedLifetimeOption",
+     "Lifetime access option available"
+    ]
+   ]
+  },
+  {
+   "lang": "zh",
+   "value": "思维导图",
+   "keys": [
+    [
+     "mindmap",
+     "Mind Map"
+    ],
+    [
+     "mindmaps",
+     "Mindmaps"
+    ]
+   ]
+  },
+  {
+   "lang": "ru",
+   "value": "Коран",
+   "keys": [
+    [
+     "duaSourceQuran",
+     "Qur’an"
+    ],
+    [
+     "navQuran",
+     "Quran"
+    ]
+   ]
+  },
+  {
+   "lang": "ru",
+   "value": "Войти",
+   "keys": [
+    [
+     "signIn",
+     "Sign In"
+    ],
+    [
+     "signInLower",
+     "Sign in"
+    ]
+   ]
+  },
+  {
+   "lang": "ru",
+   "value": "Практика и обзор",
+   "keys": [
+    [
+     "featurePracticeReview",
+     "Practice and review"
+    ],
+    [
+     "practiceReview",
+     "Practice & Review"
+    ]
+   ]
+  },
+  {
+   "lang": "ru",
+   "value": "Выберите свой план",
+   "keys": [
+    [
+     "choosePlan",
+     "Choose your plan"
+    ],
+    [
+     "chooseYourPlan",
+     "Choose Your Plan"
+    ]
+   ]
+  },
+  {
+   "lang": "ru",
+   "value": "Доступен вариант пожизненного доступа",
+   "keys": [
+    [
+     "includedLifetime",
+     "Cancel anytime"
+    ],
+    [
+     "includedLifetimeOption",
+     "Lifetime access option available"
+    ]
+   ]
+  },
+  {
+   "lang": "ru",
+   "value": "Аудио урок",
+   "keys": [
+    [
+     "audioLesson",
+     "Audio lesson"
+    ],
+    [
+     "audioLessonTitle",
+     "Audio Lesson"
+    ]
+   ]
+  },
+  {
+   "lang": "sw",
+   "value": "Imekamilika",
+   "keys": [
+    [
+     "completed",
+     "Completed"
+    ],
+    [
+     "done",
+     "Done"
+    ]
+   ]
+  },
+  {
+   "lang": "sw",
+   "value": "Inayofuata",
+   "keys": [
+    [
+     "next",
+     "Next"
+    ],
+    [
+     "upNext",
+     "Up next"
+    ]
+   ]
+  },
+  {
+   "lang": "sw",
+   "value": "Ingia",
+   "keys": [
+    [
+     "signIn",
+     "Sign In"
+    ],
+    [
+     "signInLower",
+     "Sign in"
+    ]
+   ]
+  },
+  {
+   "lang": "sw",
+   "value": "Chaguo la ufikiaji wa maisha yote linapatikana",
+   "keys": [
+    [
+     "includedLifetime",
+     "Cancel anytime"
+    ],
+    [
+     "includedLifetimeOption",
+     "Lifetime access option available"
+    ]
+   ]
+  },
+  {
+   "lang": "sw",
+   "value": "mara moja",
+   "keys": [
+    [
+     "onceSuffix",
+     "once"
+    ],
+    [
+     "oneTime",
+     "one-time"
+    ]
+   ]
+  },
+  {
+   "lang": "sw",
+   "value": "Maswali",
+   "keys": [
+    [
+     "quiz",
+     "Quiz"
+    ],
+    [
+     "quizzes",
+     "Quizzes"
+    ],
+    [
+     "quizzesLabel",
+     "Quizzes"
+    ]
+   ]
+  },
+  {
+   "lang": "sw",
+   "value": "Muhtasari",
+   "keys": [
+    [
+     "briefing",
+     "Briefing"
+    ],
+    [
+     "briefings",
+     "Briefings"
+    ]
+   ]
+  },
+  {
+   "lang": "es",
+   "value": "Corán",
+   "keys": [
+    [
+     "duaSourceQuran",
+     "Qur’an"
+    ],
+    [
+     "navQuran",
+     "Quran"
+    ]
+   ]
+  },
+  {
+   "lang": "es",
+   "value": "Iniciar sesión",
+   "keys": [
+    [
+     "signIn",
+     "Sign In"
+    ],
+    [
+     "signInLower",
+     "Sign in"
+    ]
+   ]
+  },
+  {
+   "lang": "es",
+   "value": "Elige tu plan",
+   "keys": [
+    [
+     "choosePlan",
+     "Choose your plan"
+    ],
+    [
+     "chooseYourPlan",
+     "Choose Your Plan"
+    ]
+   ]
+  },
+  {
+   "lang": "es",
+   "value": "¿Qué está incluido?",
+   "keys": [
+    [
+     "faqWhatIncludedQ",
+     "What is included?"
+    ],
+    [
+     "whatsIncluded",
+     "What's included"
+    ]
+   ]
+  },
+  {
+   "lang": "es",
+   "value": "Opción de acceso de por vida disponible",
+   "keys": [
+    [
+     "includedLifetime",
+     "Cancel anytime"
+    ],
+    [
+     "includedLifetimeOption",
+     "Lifetime access option available"
+    ]
+   ]
+  },
+  {
+   "lang": "de",
+   "value": "Koran",
+   "keys": [
+    [
+     "duaSourceQuran",
+     "Qur’an"
+    ],
+    [
+     "navQuran",
+     "Quran"
+    ]
+   ]
+  },
+  {
+   "lang": "de",
+   "value": "Teile",
+   "keys": [
+    [
+     "parts",
+     "parts"
+    ],
+    [
+     "partsLabel",
+     "Parts"
+    ]
+   ]
+  },
+  {
+   "lang": "de",
+   "value": "Üben und wiederholen",
+   "keys": [
+    [
+     "featurePracticeReview",
+     "Practice and review"
+    ],
+    [
+     "practiceReview",
+     "Practice & Review"
+    ]
+   ]
+  },
+  {
+   "lang": "de",
+   "value": "Wählen Sie Ihren Plan",
+   "keys": [
+    [
+     "choosePlan",
+     "Choose your plan"
+    ],
+    [
+     "chooseYourPlan",
+     "Choose Your Plan"
+    ]
+   ]
+  },
+  {
+   "lang": "de",
+   "value": "Lebenslange Zugriffsoption verfügbar",
+   "keys": [
+    [
+     "includedLifetime",
+     "Cancel anytime"
+    ],
+    [
+     "includedLifetimeOption",
+     "Lifetime access option available"
+    ]
+   ]
+  },
+  {
+   "lang": "de",
+   "value": "einmalig",
+   "keys": [
+    [
+     "onceSuffix",
+     "once"
+    ],
+    [
+     "oneTime",
+     "one-time"
+    ]
+   ]
+  },
+  {
+   "lang": "de",
+   "value": "Audio-Lektion",
+   "keys": [
+    [
+     "audioLesson",
+     "Audio lesson"
+    ],
+    [
+     "audioLessonTitle",
+     "Audio Lesson"
+    ]
+   ]
+  },
+  {
+   "lang": "tr",
+   "value": "Kaynaklar",
+   "keys": [
+    [
+     "navResources",
+     "Resources"
+    ],
+    [
+     "references",
+     "References"
+    ],
+    [
+     "resources",
+     "Resources"
+    ]
+   ]
+  },
+  {
+   "lang": "tr",
+   "value": "Oturum aç",
+   "keys": [
+    [
+     "signIn",
+     "Sign In"
+    ],
+    [
+     "signInLower",
+     "Sign in"
+    ]
+   ]
+  },
+  {
+   "lang": "tr",
+   "value": "Ömür boyu erişim seçeneği mevcut",
+   "keys": [
+    [
+     "includedLifetime",
+     "Cancel anytime"
+    ],
+    [
+     "includedLifetimeOption",
+     "Lifetime access option available"
+    ]
+   ]
+  },
+  {
+   "lang": "hi",
+   "value": "क़ुरआन",
+   "keys": [
+    [
+     "duaSourceQuran",
+     "Qur’an"
+    ],
+    [
+     "navQuran",
+     "Quran"
+    ]
+   ]
+  },
+  {
+   "lang": "hi",
+   "value": "संदर्भ",
+   "keys": [
+    [
+     "navReference",
+     "Reference"
+    ],
+    [
+     "reference",
+     "Reference"
+    ],
+    [
+     "references",
+     "References"
+    ]
+   ]
+  },
+  {
+   "lang": "hi",
+   "value": "पार्ट्स",
+   "keys": [
+    [
+     "parts",
+     "parts"
+    ],
+    [
+     "partsLabel",
+     "Parts"
+    ]
+   ]
+  },
+  {
+   "lang": "hi",
+   "value": "दाखिल करना",
+   "keys": [
+    [
+     "signIn",
+     "Sign In"
+    ],
+    [
+     "signInLower",
+     "Sign in"
+    ]
+   ]
+  },
+  {
+   "lang": "hi",
+   "value": "अपनी योजना चुनें",
+   "keys": [
+    [
+     "choosePlan",
+     "Choose your plan"
+    ],
+    [
+     "chooseYourPlan",
+     "Choose Your Plan"
+    ]
+   ]
+  },
+  {
+   "lang": "hi",
+   "value": "लाइफटाइम एक्सेस विकल्प उपलब्ध है",
+   "keys": [
+    [
+     "includedLifetime",
+     "Cancel anytime"
+    ],
+    [
+     "includedLifetimeOption",
+     "Lifetime access option available"
+    ]
+   ]
+  },
+  {
+   "lang": "hi",
+   "value": "त्वरित पहुँच",
+   "keys": [
+    [
+     "instantAccess",
+     "Instant access"
+    ],
+    [
+     "quickAccess",
+     "Quick Access"
+    ]
+   ]
+  },
+  {
+   "lang": "hi",
+   "value": "ऑडियो पाठ",
+   "keys": [
+    [
+     "audioLesson",
+     "Audio lesson"
+    ],
+    [
+     "audioLessonTitle",
+     "Audio Lesson"
+    ]
+   ]
+  },
+  {
+   "lang": "hi",
+   "value": "प्रश्नोत्तरी",
+   "keys": [
+    [
+     "quiz",
+     "Quiz"
+    ],
+    [
+     "quizzes",
+     "Quizzes"
+    ],
+    [
+     "quizzesLabel",
+     "Quizzes"
+    ]
+   ]
+  },
+  {
+   "lang": "hi",
+   "value": "वार्ता",
+   "keys": [
+    [
+     "briefing",
+     "Briefing"
+    ],
+    [
+     "briefings",
+     "Briefings"
+    ]
+   ]
+  },
+  {
+   "lang": "ur",
+   "value": "قرآن",
+   "keys": [
+    [
+     "duaSourceQuran",
+     "Qur’an"
+    ],
+    [
+     "navQuran",
+     "Quran"
+    ]
+   ]
+  },
+  {
+   "lang": "ur",
+   "value": "دوبارہ کوشش کریں۔",
+   "keys": [
+    [
+     "retry",
+     "Retry"
+    ],
+    [
+     "tryAgain",
+     "Try Again"
+    ]
+   ]
+  },
+  {
+   "lang": "ur",
+   "value": "حصے",
+   "keys": [
+    [
+     "parts",
+     "parts"
+    ],
+    [
+     "partsLabel",
+     "Parts"
+    ]
+   ]
+  },
+  {
+   "lang": "ur",
+   "value": "سائن ان کریں۔",
+   "keys": [
+    [
+     "signIn",
+     "Sign In"
+    ],
+    [
+     "signInLower",
+     "Sign in"
+    ]
+   ]
+  },
+  {
+   "lang": "ur",
+   "value": "اپنا منصوبہ منتخب کریں۔",
+   "keys": [
+    [
+     "choosePlan",
+     "Choose your plan"
+    ],
+    [
+     "chooseYourPlan",
+     "Choose Your Plan"
+    ]
+   ]
+  },
+  {
+   "lang": "ur",
+   "value": "لائف ٹائم رسائی کا آپشن دستیاب ہے۔",
+   "keys": [
+    [
+     "includedLifetime",
+     "Cancel anytime"
+    ],
+    [
+     "includedLifetimeOption",
+     "Lifetime access option available"
+    ]
+   ]
+  },
+  {
+   "lang": "ur",
+   "value": "فوری رسائی",
+   "keys": [
+    [
+     "instantAccess",
+     "Instant access"
+    ],
+    [
+     "quickAccess",
+     "Quick Access"
+    ]
+   ]
+  },
+  {
+   "lang": "ur",
+   "value": "آڈیو سبق",
+   "keys": [
+    [
+     "audioLesson",
+     "Audio lesson"
+    ],
+    [
+     "audioLessonTitle",
+     "Audio Lesson"
+    ]
+   ]
+  },
+  {
+   "lang": "ur",
+   "value": "بریفنگ",
+   "keys": [
+    [
+     "briefing",
+     "Briefing"
+    ],
+    [
+     "briefings",
+     "Briefings"
+    ]
+   ]
+  },
+  {
+   "lang": "bn",
+   "value": "কুরআন",
+   "keys": [
+    [
+     "duaSourceQuran",
+     "Qur’an"
+    ],
+    [
+     "navQuran",
+     "Quran"
+    ]
+   ]
+  },
+  {
+   "lang": "bn",
+   "value": "সম্পন্ন",
+   "keys": [
+    [
+     "completed",
+     "Completed"
+    ],
+    [
+     "done",
+     "Done"
+    ]
+   ]
+  },
+  {
+   "lang": "bn",
+   "value": "আবার চেষ্টা করুন",
+   "keys": [
+    [
+     "retry",
+     "Retry"
+    ],
+    [
+     "tryAgain",
+     "Try Again"
+    ]
+   ]
+  },
+  {
+   "lang": "bn",
+   "value": "পরবর্তী",
+   "keys": [
+    [
+     "next",
+     "Next"
+    ],
+    [
+     "upNext",
+     "Up next"
+    ]
+   ]
+  },
+  {
+   "lang": "bn",
+   "value": "অংশ",
+   "keys": [
+    [
+     "parts",
+     "parts"
+    ],
+    [
+     "partsLabel",
+     "Parts"
+    ]
+   ]
+  },
+  {
+   "lang": "bn",
+   "value": "সাইন ইন করুন",
+   "keys": [
+    [
+     "signIn",
+     "Sign In"
+    ],
+    [
+     "signInLower",
+     "Sign in"
+    ]
+   ]
+  },
+  {
+   "lang": "bn",
+   "value": "অনুশীলন এবং পর্যালোচনা",
+   "keys": [
+    [
+     "featurePracticeReview",
+     "Practice and review"
+    ],
+    [
+     "practiceReview",
+     "Practice & Review"
+    ]
+   ]
+  },
+  {
+   "lang": "bn",
+   "value": "আপনার পরিকল্পনা চয়ন করুন",
+   "keys": [
+    [
+     "choosePlan",
+     "Choose your plan"
+    ],
+    [
+     "chooseYourPlan",
+     "Choose Your Plan"
+    ]
+   ]
+  },
+  {
+   "lang": "bn",
+   "value": "লাইফটাইম অ্যাক্সেস বিকল্প উপলব্ধ",
+   "keys": [
+    [
+     "includedLifetime",
+     "Cancel anytime"
+    ],
+    [
+     "includedLifetimeOption",
+     "Lifetime access option available"
+    ]
+   ]
+  },
+  {
+   "lang": "bn",
+   "value": "অডিও পাঠ",
+   "keys": [
+    [
+     "audioLesson",
+     "Audio lesson"
+    ],
+    [
+     "audioLessonTitle",
+     "Audio Lesson"
+    ]
+   ]
+  },
+  {
+   "lang": "bn",
+   "value": "কুইজ",
+   "keys": [
+    [
+     "quiz",
+     "Quiz"
+    ],
+    [
+     "quizzes",
+     "Quizzes"
+    ],
+    [
+     "quizzesLabel",
+     "Quizzes"
+    ]
+   ]
+  },
+  {
+   "lang": "bn",
+   "value": "ব্রিফিং",
+   "keys": [
+    [
+     "briefing",
+     "Briefing"
+    ],
+    [
+     "briefings",
+     "Briefings"
+    ]
+   ]
+  },
+  {
+   "lang": "fa",
+   "value": "قرآن",
+   "keys": [
+    [
+     "duaSourceQuran",
+     "Qur’an"
+    ],
+    [
+     "navQuran",
+     "Quran"
+    ]
+   ]
+  },
+  {
+   "lang": "fa",
+   "value": "منابع",
+   "keys": [
+    [
+     "navResources",
+     "Resources"
+    ],
+    [
+     "references",
+     "References"
+    ],
+    [
+     "resources",
+     "Resources"
+    ]
+   ]
+  },
+  {
+   "lang": "fa",
+   "value": "دوباره امتحان کنید",
+   "keys": [
+    [
+     "retry",
+     "Retry"
+    ],
+    [
+     "tryAgain",
+     "Try Again"
+    ]
+   ]
+  },
+  {
+   "lang": "fa",
+   "value": "بعدی",
+   "keys": [
+    [
+     "next",
+     "Next"
+    ],
+    [
+     "upNext",
+     "Up next"
+    ]
+   ]
+  },
+  {
+   "lang": "fa",
+   "value": "قطعات",
+   "keys": [
+    [
+     "parts",
+     "parts"
+    ],
+    [
+     "partsLabel",
+     "Parts"
+    ]
+   ]
+  },
+  {
+   "lang": "fa",
+   "value": "وارد شوید",
+   "keys": [
+    [
+     "signIn",
+     "Sign In"
+    ],
+    [
+     "signInLower",
+     "Sign in"
+    ]
+   ]
+  },
+  {
+   "lang": "fa",
+   "value": "تمرین و مرور",
+   "keys": [
+    [
+     "featurePracticeReview",
+     "Practice and review"
+    ],
+    [
+     "practiceReview",
+     "Practice & Review"
+    ]
+   ]
+  },
+  {
+   "lang": "fa",
+   "value": "گزینه دسترسی مادام العمر در دسترس است",
+   "keys": [
+    [
+     "includedLifetime",
+     "Cancel anytime"
+    ],
+    [
+     "includedLifetimeOption",
+     "Lifetime access option available"
+    ]
+   ]
+  },
+  {
+   "lang": "fa",
+   "value": "درس صوتی",
+   "keys": [
+    [
+     "audioLesson",
+     "Audio lesson"
+    ],
+    [
+     "audioLessonTitle",
+     "Audio Lesson"
+    ]
+   ]
+  }
+ ]
+}

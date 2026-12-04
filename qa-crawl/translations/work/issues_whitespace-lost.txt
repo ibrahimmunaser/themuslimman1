@@ -1,0 +1,256 @@
+whitespace-lost: 63
+by lang: {'fr': 3, 'id': 5, 'ms': 5, 'zh': 5, 'ru': 5, 'sw': 5, 'es': 5, 'de': 5, 'tr': 5, 'hi': 5, 'ur': 5, 'bn': 5, 'fa': 5}
+by source: {'app_strings': 63}
+
+[fr] app_strings | byContinuingYouAgreeToOur | L1272
+   EN: By continuing you agree to our 
+   fr: En continuant, vous acceptez notre
+   -> English source has significant leading/trailing whitespace ('By '…'ur ') that the translation dropped; strings are concatenated in code
+[id] app_strings | byContinuingYouAgreeToOur | L1272
+   EN: By continuing you agree to our 
+   id: Dengan melanjutkan, Anda menyetujui kami
+   -> English source has significant leading/trailing whitespace ('By '…'ur ') that the translation dropped; strings are concatenated in code
+[ms] app_strings | byContinuingYouAgreeToOur | L1272
+   EN: By continuing you agree to our 
+   ms: Dengan meneruskan anda bersetuju dengan kami
+   -> English source has significant leading/trailing whitespace ('By '…'ur ') that the translation dropped; strings are concatenated in code
+[zh] app_strings | byContinuingYouAgreeToOur | L1272
+   EN: By continuing you agree to our 
+   zh: 继续即表示您同意我们的
+   -> English source has significant leading/trailing whitespace ('By '…'ur ') that the translation dropped; strings are concatenated in code
+[ru] app_strings | byContinuingYouAgreeToOur | L1272
+   EN: By continuing you agree to our 
+   ru: Продолжая, вы соглашаетесь с нашими
+   -> English source has significant leading/trailing whitespace ('By '…'ur ') that the translation dropped; strings are concatenated in code
+[sw] app_strings | byContinuingYouAgreeToOur | L1272
+   EN: By continuing you agree to our 
+   sw: Kwa kuendelea unakubali yetu
+   -> English source has significant leading/trailing whitespace ('By '…'ur ') that the translation dropped; strings are concatenated in code
+[es] app_strings | byContinuingYouAgreeToOur | L1272
+   EN: By continuing you agree to our 
+   es: Al continuar aceptas nuestra
+   -> English source has significant leading/trailing whitespace ('By '…'ur ') that the translation dropped; strings are concatenated in code
+[de] app_strings | byContinuingYouAgreeToOur | L1272
+   EN: By continuing you agree to our 
+   de: Indem Sie fortfahren, stimmen Sie unserem zu
+   -> English source has significant leading/trailing whitespace ('By '…'ur ') that the translation dropped; strings are concatenated in code
+[tr] app_strings | byContinuingYouAgreeToOur | L1272
+   EN: By continuing you agree to our 
+   tr: Devam ederek şunları kabul etmiş olursunuz:
+   -> English source has significant leading/trailing whitespace ('By '…'ur ') that the translation dropped; strings are concatenated in code
+[hi] app_strings | byContinuingYouAgreeToOur | L1272
+   EN: By continuing you agree to our 
+   hi: जारी रखकर आप हमारी बात से सहमत हैं
+   -> English source has significant leading/trailing whitespace ('By '…'ur ') that the translation dropped; strings are concatenated in code
+[ur] app_strings | byContinuingYouAgreeToOur | L1272
+   EN: By continuing you agree to our 
+   ur: جاری رکھ کر آپ ہماری بات سے اتفاق کرتے ہیں۔
+   -> English source has significant leading/trailing whitespace ('By '…'ur ') that the translation dropped; strings are concatenated in code
+[bn] app_strings | byContinuingYouAgreeToOur | L1272
+   EN: By continuing you agree to our 
+   bn: চালিয়ে যাওয়ার মাধ্যমে আপনি আমাদের সাথে সম্মত হন
+   -> English source has significant leading/trailing whitespace ('By '…'ur ') that the translation dropped; strings are concatenated in code
+[fa] app_strings | byContinuingYouAgreeToOur | L1272
+   EN: By continuing you agree to our 
+   fa: با ادامه دادن با ما موافقت می کنید
+   -> English source has significant leading/trailing whitespace ('By '…'ur ') that the translation dropped; strings are concatenated in code
+[fr] app_strings | andConnector | L1277
+   EN:  and 
+   fr: et
+   -> English source has significant leading/trailing whitespace (' an'…'nd ') that the translation dropped; strings are concatenated in code
+[id] app_strings | andConnector | L1277
+   EN:  and 
+   id: Dan
+   -> English source has significant leading/trailing whitespace (' an'…'nd ') that the translation dropped; strings are concatenated in code
+[ms] app_strings | andConnector | L1277
+   EN:  and 
+   ms: dan
+   -> English source has significant leading/trailing whitespace (' an'…'nd ') that the translation dropped; strings are concatenated in code
+[zh] app_strings | andConnector | L1277
+   EN:  and 
+   zh: 和
+   -> English source has significant leading/trailing whitespace (' an'…'nd ') that the translation dropped; strings are concatenated in code
+[ru] app_strings | andConnector | L1277
+   EN:  and 
+   ru: и
+   -> English source has significant leading/trailing whitespace (' an'…'nd ') that the translation dropped; strings are concatenated in code
+[sw] app_strings | andConnector | L1277
+   EN:  and 
+   sw: na
+   -> English source has significant leading/trailing whitespace (' an'…'nd ') that the translation dropped; strings are concatenated in code
+[es] app_strings | andConnector | L1277
+   EN:  and 
+   es: y
+   -> English source has significant leading/trailing whitespace (' an'…'nd ') that the translation dropped; strings are concatenated in code
+[de] app_strings | andConnector | L1277
+   EN:  and 
+   de: Und
+   -> English source has significant leading/trailing whitespace (' an'…'nd ') that the translation dropped; strings are concatenated in code
+[tr] app_strings | andConnector | L1277
+   EN:  and 
+   tr: Ve
+   -> English source has significant leading/trailing whitespace (' an'…'nd ') that the translation dropped; strings are concatenated in code
+[hi] app_strings | andConnector | L1277
+   EN:  and 
+   hi: और
+   -> English source has significant leading/trailing whitespace (' an'…'nd ') that the translation dropped; strings are concatenated in code
+[ur] app_strings | andConnector | L1277
+   EN:  and 
+   ur: اور
+   -> English source has significant leading/trailing whitespace (' an'…'nd ') that the translation dropped; strings are concatenated in code
+[bn] app_strings | andConnector | L1277
+   EN:  and 
+   bn: এবং
+   -> English source has significant leading/trailing whitespace (' an'…'nd ') that the translation dropped; strings are concatenated in code
+[fa] app_strings | andConnector | L1277
+   EN:  and 
+   fa: و
+   -> English source has significant leading/trailing whitespace (' an'…'nd ') that the translation dropped; strings are concatenated in code
+[fr] app_strings | appStoreCancelNote | L3226
+   EN: \n\nIf you subscribed through the App Store, this does NOT cancel Apple billing — please also cancel it in Settings > [your name] > Subscriptions on this device.
+   fr: Si vous vous êtes abonné via l'App Store, cela n'annule PAS la facturation Apple. Veuillez également l'annuler dans Paramètres > [votre nom] > Abonnements sur cet appareil.
+   -> English source has significant leading/trailing whitespace ('\n\nI'…'ce.') that the translation dropped; strings are concatenated in code
+[id] app_strings | appStoreCancelNote | L3226
+   EN: \n\nIf you subscribed through the App Store, this does NOT cancel Apple billing — please also cancel it in Settings > [your name] > Subscriptions on this device.
+   id: Jika Anda berlangganan melalui App Store, tindakan ini TIDAK membatalkan penagihan Apple — harap batalkan juga di Pengaturan > [nama Anda] > Langganan di perangkat ini.
+   -> English source has significant leading/trailing whitespace ('\n\nI'…'ce.') that the translation dropped; strings are concatenated in code
+[ms] app_strings | appStoreCancelNote | L3226
+   EN: \n\nIf you subscribed through the App Store, this does NOT cancel Apple billing — please also cancel it in Settings > [your name] > Subscriptions on this device.
+   ms: Jika anda melanggan melalui App Store, ini TIDAK membatalkan pengebilan Apple — sila batalkan juga dalam Tetapan > [nama anda] > Langganan pada peranti ini.
+   -> English source has significant leading/trailing whitespace ('\n\nI'…'ce.') that the translation dropped; strings are concatenated in code
+[zh] app_strings | appStoreCancelNote | L3226
+   EN: \n\nIf you subscribed through the App Store, this does NOT cancel Apple billing — please also cancel it in Settings > [your name] > Subscriptions on this device.
+   zh: 如果您通过 App Store 订阅，这不会取消 Apple 计费 - 还请在此设备上的“设置”>“[您的姓名]”>“订阅”中取消它。
+   -> English source has significant leading/trailing whitespace ('\n\nI'…'ce.') that the translation dropped; strings are concatenated in code
+[ru] app_strings | appStoreCancelNote | L3226
+   EN: \n\nIf you subscribed through the App Store, this does NOT cancel Apple billing — please also cancel it in Settings > [your name] > Subscriptions on this device.
+   ru: Если вы оформили подписку через App Store, это НЕ отменяет выставление счетов Apple — отмените ее также в «Настройки» > [ваше имя] > «Подписки» на этом устройстве.
+   -> English source has significant leading/trailing whitespace ('\n\nI'…'ce.') that the translation dropped; strings are concatenated in code
+[sw] app_strings | appStoreCancelNote | L3226
+   EN: \n\nIf you subscribed through the App Store, this does NOT cancel Apple billing — please also cancel it in Settings > [your name] > Subscriptions on this device.
+   sw: Iwapo ulijiandikisha kupitia Duka la Programu, hii HAITAghairi malipo ya Apple - tafadhali pia ghairi katika Mipangilio > [jina lako] > Usajili kwenye kifaa hiki.
+   -> English source has significant leading/trailing whitespace ('\n\nI'…'ce.') that the translation dropped; strings are concatenated in code
+[es] app_strings | appStoreCancelNote | L3226
+   EN: \n\nIf you subscribed through the App Store, this does NOT cancel Apple billing — please also cancel it in Settings > [your name] > Subscriptions on this device.
+   es: Si se suscribió a través de App Store, esto NO cancela la facturación de Apple; cancélela también en Configuración > [su nombre] > Suscripciones en este dispositivo.
+   -> English source has significant leading/trailing whitespace ('\n\nI'…'ce.') that the translation dropped; strings are concatenated in code
+[de] app_strings | appStoreCancelNote | L3226
+   EN: \n\nIf you subscribed through the App Store, this does NOT cancel Apple billing — please also cancel it in Settings > [your name] > Subscriptions on this device.
+   de: Wenn Sie Ihr Abonnement über den App Store abgeschlossen haben, wird dadurch die Apple-Abrechnung NICHT gekündigt. Bitte kündigen Sie sie auch unter „Einstellungen“ > „[Ihr Name]“ > „Abonnements“ auf diesem Gerät.
+   -> English source has significant leading/trailing whitespace ('\n\nI'…'ce.') that the translation dropped; strings are concatenated in code
+[tr] app_strings | appStoreCancelNote | L3226
+   EN: \n\nIf you subscribed through the App Store, this does NOT cancel Apple billing — please also cancel it in Settings > [your name] > Subscriptions on this device.
+   tr: App Store üzerinden abone olduysanız bu, Apple faturalandırmasını iptal etmez; lütfen bu cihazdaki Ayarlar > [adınız] > Abonelikler bölümünden de iptal edin.
+   -> English source has significant leading/trailing whitespace ('\n\nI'…'ce.') that the translation dropped; strings are concatenated in code
+[hi] app_strings | appStoreCancelNote | L3226
+   EN: \n\nIf you subscribed through the App Store, this does NOT cancel Apple billing — please also cancel it in Settings > [your name] > Subscriptions on this device.
+   hi: यदि आपने ऐप स्टोर के माध्यम से सदस्यता ली है, तो यह ऐप्पल बिलिंग को रद्द नहीं करता है - कृपया इसे इस डिवाइस पर सेटिंग्स> [आपका नाम]> सदस्यता में भी रद्द करें।
+   -> English source has significant leading/trailing whitespace ('\n\nI'…'ce.') that the translation dropped; strings are concatenated in code
+[ur] app_strings | appStoreCancelNote | L3226
+   EN: \n\nIf you subscribed through the App Store, this does NOT cancel Apple billing — please also cancel it in Settings > [your name] > Subscriptions on this device.
+   ur: اگر آپ نے ایپ اسٹور کے ذریعے سبسکرائب کیا ہے، تو یہ ایپل بلنگ کو منسوخ نہیں کرتا ہے — براہ کرم اسے سیٹنگز > [آپ کا نام] > اس ڈیوائس پر سبسکرپشنز میں بھی منسوخ کریں۔
+   -> English source has significant leading/trailing whitespace ('\n\nI'…'ce.') that the translation dropped; strings are concatenated in code
+[bn] app_strings | appStoreCancelNote | L3226
+   EN: \n\nIf you subscribed through the App Store, this does NOT cancel Apple billing — please also cancel it in Settings > [your name] > Subscriptions on this device.
+   bn: আপনি যদি অ্যাপ স্টোরের মাধ্যমে সাবস্ক্রাইব করে থাকেন, তাহলে এটি অ্যাপল বিলিং বাতিল করে না — অনুগ্রহ করে সেটিংস > [আপনার নাম] > এই ডিভাইসে সদস্যতা থেকেও এটি বাতিল করুন।
+   -> English source has significant leading/trailing whitespace ('\n\nI'…'ce.') that the translation dropped; strings are concatenated in code
+[fa] app_strings | appStoreCancelNote | L3226
+   EN: \n\nIf you subscribed through the App Store, this does NOT cancel Apple billing — please also cancel it in Settings > [your name] > Subscriptions on this device.
+   fa: اگر از طریق App Store مشترک شده‌اید، این صورت‌حساب اپل را لغو نمی‌کند - لطفاً آن را در تنظیمات > [نام شما] > اشتراک‌ها در این دستگاه نیز لغو کنید.
+   -> English source has significant leading/trailing whitespace ('\n\nI'…'ce.') that the translation dropped; strings are concatenated in code
+[id] app_strings | subLegalCompact | L3382
+   EN: Monthly plans are auto-renewing subscriptions that renew unless cancelled 24h before the period ends. Manage or cancel in your App Store or Google Play account settings. 
+   id: Paket bulanan adalah langganan yang diperpanjang secara otomatis yang diperpanjang kecuali dibatalkan 24 jam sebelum periode berakhir. Paket seumur hidup adalah pembelian satu kali. Kelola atau batalkan di pengaturan akun App Store atau Google Play Anda.
+   -> English source has significant leading/trailing whitespace ('Mon'…'s. ') that the translation dropped; strings are concatenated in code
+[ms] app_strings | subLegalCompact | L3382
+   EN: Monthly plans are auto-renewing subscriptions that renew unless cancelled 24h before the period ends. Manage or cancel in your App Store or Google Play account settings. 
+   ms: Pelan bulanan ialah langganan pembaharuan automatik yang diperbaharui melainkan dibatalkan 24 jam sebelum tempoh tamat. Pelan seumur hidup adalah pembelian sekali sahaja. Urus atau batalkan dalam tetapan akaun App Store atau Google Play anda.
+   -> English source has significant leading/trailing whitespace ('Mon'…'s. ') that the translation dropped; strings are concatenated in code
+[zh] app_strings | subLegalCompact | L3382
+   EN: Monthly plans are auto-renewing subscriptions that renew unless cancelled 24h before the period ends. Manage or cancel in your App Store or Google Play account settings. 
+   zh: 每月计划是自动续订订阅，除非在期限结束前 24 小时取消，否则会续订。终身计划是一次性购买。在您的 App Store 或 Google Play 帐户设置中管理或取消。
+   -> English source has significant leading/trailing whitespace ('Mon'…'s. ') that the translation dropped; strings are concatenated in code
+[ru] app_strings | subLegalCompact | L3382
+   EN: Monthly plans are auto-renewing subscriptions that renew unless cancelled 24h before the period ends. Manage or cancel in your App Store or Google Play account settings. 
+   ru: Ежемесячные планы — это подписки с автоматическим продлением, которые продлеваются, если их не отменить за 24 часа до окончания периода. Пожизненные планы — это единоразовые покупки. Управляйте или отменяйте настройки своей учетной записи App Store или Google Play.
+   -> English source has significant leading/trailing whitespace ('Mon'…'s. ') that the translation dropped; strings are concatenated in code
+[sw] app_strings | subLegalCompact | L3382
+   EN: Monthly plans are auto-renewing subscriptions that renew unless cancelled 24h before the period ends. Manage or cancel in your App Store or Google Play account settings. 
+   sw: Mipango ya kila mwezi ni usajili unaosasishwa kiotomatiki ambao husasishwa isipokuwa kama umeghairiwa saa 24 kabla ya muda kuisha. Mipango ya maisha yote ni ununuzi wa mara moja. Dhibiti au ghairi katika Hifadhi yako ya Programu au mipangilio ya akaunti ya Google Play.
+   -> English source has significant leading/trailing whitespace ('Mon'…'s. ') that the translation dropped; strings are concatenated in code
+[es] app_strings | subLegalCompact | L3382
+   EN: Monthly plans are auto-renewing subscriptions that renew unless cancelled 24h before the period ends. Manage or cancel in your App Store or Google Play account settings. 
+   es: Los planes mensuales son suscripciones que se renuevan automáticamente a menos que se cancelen 24 horas antes de que finalice el período. Los planes de por vida son compras únicas. Administra o cancela en la configuración de tu cuenta de App Store o Google Play.
+   -> English source has significant leading/trailing whitespace ('Mon'…'s. ') that the translation dropped; strings are concatenated in code
+[de] app_strings | subLegalCompact | L3382
+   EN: Monthly plans are auto-renewing subscriptions that renew unless cancelled 24h before the period ends. Manage or cancel in your App Store or Google Play account settings. 
+   de: Bei Monatsplänen handelt es sich um Abonnements mit automatischer Verlängerung, die verlängert werden, sofern sie nicht 24 Stunden vor Ablauf des Zeitraums gekündigt werden. Lifetime-Pläne sind einmalige Käufe. Verwalten oder kündigen Sie in Ihren App Store- oder Google Play-Kontoeinstellungen.
+   -> English source has significant leading/trailing whitespace ('Mon'…'s. ') that the translation dropped; strings are concatenated in code
+[tr] app_strings | subLegalCompact | L3382
+   EN: Monthly plans are auto-renewing subscriptions that renew unless cancelled 24h before the period ends. Manage or cancel in your App Store or Google Play account settings. 
+   tr: Aylık planlar, dönem bitiminden 24 saat önce iptal edilmediği sürece yenilenen, otomatik olarak yenilenen aboneliklerdir. Ömür boyu planlar tek seferlik satın alımlardır. App Store veya Google Play hesap ayarlarınızdan yönetin veya iptal edin.
+   -> English source has significant leading/trailing whitespace ('Mon'…'s. ') that the translation dropped; strings are concatenated in code
+[hi] app_strings | subLegalCompact | L3382
+   EN: Monthly plans are auto-renewing subscriptions that renew unless cancelled 24h before the period ends. Manage or cancel in your App Store or Google Play account settings. 
+   hi: मासिक योजनाएँ स्वतः-नवीनीकरण सदस्यताएँ हैं जो अवधि समाप्त होने से 24 घंटे पहले रद्द होने तक नवीनीकृत होती हैं। लाइफटाइम योजनाएं एक बार की खरीदारी हैं। अपने ऐप स्टोर या Google Play खाता सेटिंग में प्रबंधित करें या रद्द करें।
+   -> English source has significant leading/trailing whitespace ('Mon'…'s. ') that the translation dropped; strings are concatenated in code
+[ur] app_strings | subLegalCompact | L3382
+   EN: Monthly plans are auto-renewing subscriptions that renew unless cancelled 24h before the period ends. Manage or cancel in your App Store or Google Play account settings. 
+   ur: ماہانہ منصوبے خودکار تجدید ہونے والی سبسکرپشنز ہیں جن کی تجدید ہو جاتی ہے جب تک کہ مدت ختم ہونے سے 24 گھنٹے پہلے منسوخ نہ ہو جائے۔ زندگی بھر کے منصوبے ایک بار کی خریداری ہیں۔ اپنے ایپ اسٹور یا Google Play اکاؤنٹ کی ترتیبات میں نظم کریں یا منسوخ کریں۔
+   -> English source has significant leading/trailing whitespace ('Mon'…'s. ') that the translation dropped; strings are concatenated in code
+[bn] app_strings | subLegalCompact | L3382
+   EN: Monthly plans are auto-renewing subscriptions that renew unless cancelled 24h before the period ends. Manage or cancel in your App Store or Google Play account settings. 
+   bn: মাসিক প্ল্যান হল স্বয়ংক্রিয়ভাবে পুনর্নবীকরণ করা সাবস্ক্রিপশন যা মেয়াদ শেষ হওয়ার 24 ঘন্টা আগে বাতিল না হলে পুনর্নবীকরণ করা হয়। লাইফটাইম প্ল্যান হল এককালীন কেনাকাটা। আপনার অ্যাপ স্টোর বা Google Play অ্যাকাউন্ট সেটিংসে পরিচালনা বা বাতিল করুন।
+   -> English source has significant leading/trailing whitespace ('Mon'…'s. ') that the translation dropped; strings are concatenated in code
+[fa] app_strings | subLegalCompact | L3382
+   EN: Monthly plans are auto-renewing subscriptions that renew unless cancelled 24h before the period ends. Manage or cancel in your App Store or Google Play account settings. 
+   fa: طرح‌های ماهانه اشتراک‌هایی هستند که به‌طور خودکار تمدید می‌شوند، مگر اینکه ۲۴ ساعت قبل از پایان دوره لغو شوند. برنامه های مادام العمر خریدهای یکباره هستند. در App Store یا تنظیمات حساب Google Play خود را مدیریت یا لغو کنید.
+   -> English source has significant leading/trailing whitespace ('Mon'…'s. ') that the translation dropped; strings are concatenated in code
+[id] app_strings | subLegalFull | L3390
+   EN: Monthly is an auto-renewing 1-month subscription that renews unless cancelled at least 24 hours before the end of the current period. Manage or cancel a subscription in your App Store or Google Play account settings. Payment will be charged to your store account upon purchase confirmation. 
+   id: Bulanan adalah langganan 1 bulan yang diperpanjang secara otomatis yang diperpanjang kecuali dibatalkan setidaknya 24 jam sebelum akhir periode berjalan. Seumur hidup adalah pembelian satu kali dan tidak dapat diperbarui. Kelola atau batalkan langganan di pengaturan akun App Store atau Google Play A
+   -> English source has significant leading/trailing whitespace ('Mon'…'n. ') that the translation dropped; strings are concatenated in code
+[ms] app_strings | subLegalFull | L3390
+   EN: Monthly is an auto-renewing 1-month subscription that renews unless cancelled at least 24 hours before the end of the current period. Manage or cancel a subscription in your App Store or Google Play account settings. Payment will be charged to your store account upon purchase confirmation. 
+   ms: Bulanan ialah langganan 1 bulan yang diperbaharui secara automatik yang diperbaharui melainkan dibatalkan sekurang-kurangnya 24 jam sebelum tamat tempoh semasa. Seumur hidup ialah pembelian sekali sahaja, tidak diperbaharui. Urus atau batalkan langganan dalam tetapan akaun App Store atau Google Play
+   -> English source has significant leading/trailing whitespace ('Mon'…'n. ') that the translation dropped; strings are concatenated in code
+[zh] app_strings | subLegalFull | L3390
+   EN: Monthly is an auto-renewing 1-month subscription that renews unless cancelled at least 24 hours before the end of the current period. Manage or cancel a subscription in your App Store or Google Play account settings. Payment will be charged to your store account upon purchase confirmation. 
+   zh: 按月订阅是自动续订 1 个月的订阅，除非在当前期间结束前至少 24 小时取消，否则会续订。终身购买是一次性的、不可续订的。在 App Store 或 Google Play 帐户设置中管理或取消订阅。确认购买后，付款将从您的商店帐户中扣除。
+   -> English source has significant leading/trailing whitespace ('Mon'…'n. ') that the translation dropped; strings are concatenated in code
+[ru] app_strings | subLegalFull | L3390
+   EN: Monthly is an auto-renewing 1-month subscription that renews unless cancelled at least 24 hours before the end of the current period. Manage or cancel a subscription in your App Store or Google Play account settings. Payment will be charged to your store account upon purchase confirmation. 
+   ru: Ежемесячно — это автоматически продлеваемая подписка на 1 месяц, которая продлевается, если ее не отменить по крайней мере за 24 часа до окончания текущего периода. Пожизненная подписка — это единоразовая покупка, не продлеваемая. Управляйте подпиской или отменяйте ее в настройках учетной записи App
+   -> English source has significant leading/trailing whitespace ('Mon'…'n. ') that the translation dropped; strings are concatenated in code
+[sw] app_strings | subLegalFull | L3390
+   EN: Monthly is an auto-renewing 1-month subscription that renews unless cancelled at least 24 hours before the end of the current period. Manage or cancel a subscription in your App Store or Google Play account settings. Payment will be charged to your store account upon purchase confirmation. 
+   sw: Usajili wa kila mwezi ni wa kusasisha kiotomatiki usajili wa mwezi 1 ambao husasishwa isipokuwa kama umeghairiwa angalau saa 24 kabla ya mwisho wa kipindi cha sasa. Maisha yote ni ununuzi wa mara moja, usiofanya upya. Dhibiti au ghairi usajili katika Hifadhi yako ya Programu au mipangilio ya akaunti
+   -> English source has significant leading/trailing whitespace ('Mon'…'n. ') that the translation dropped; strings are concatenated in code
+[es] app_strings | subLegalFull | L3390
+   EN: Monthly is an auto-renewing 1-month subscription that renews unless cancelled at least 24 hours before the end of the current period. Manage or cancel a subscription in your App Store or Google Play account settings. Payment will be charged to your store account upon purchase confirmation. 
+   es: Mensual es una suscripción de 1 mes que se renueva automáticamente a menos que se cancele al menos 24 horas antes del final del período actual. Lifetime es una compra única y no renovable. Administre o cancele una suscripción en la configuración de su cuenta de App Store o Google Play. El pago se ca
+   -> English source has significant leading/trailing whitespace ('Mon'…'n. ') that the translation dropped; strings are concatenated in code
+[de] app_strings | subLegalFull | L3390
+   EN: Monthly is an auto-renewing 1-month subscription that renews unless cancelled at least 24 hours before the end of the current period. Manage or cancel a subscription in your App Store or Google Play account settings. Payment will be charged to your store account upon purchase confirmation. 
+   de: Bei „Monatlich“ handelt es sich um ein 1-Monats-Abonnement mit automatischer Verlängerung, das verlängert wird, sofern es nicht mindestens 24 Stunden vor dem Ende des aktuellen Zeitraums gekündigt wird. Lifetime ist ein einmaliger, nicht verlängerbarer Kauf. Verwalten oder kündigen Sie ein Abonnemen
+   -> English source has significant leading/trailing whitespace ('Mon'…'n. ') that the translation dropped; strings are concatenated in code
+[tr] app_strings | subLegalFull | L3390
+   EN: Monthly is an auto-renewing 1-month subscription that renews unless cancelled at least 24 hours before the end of the current period. Manage or cancel a subscription in your App Store or Google Play account settings. Payment will be charged to your store account upon purchase confirmation. 
+   tr: Aylık, cari dönemin bitiminden en az 24 saat önce iptal edilmediği sürece yenilenen, otomatik olarak yenilenen 1 aylık bir aboneliktir. Ömür boyu, tek seferlik, yenilenmeyen bir satın alma işlemidir. App Store veya Google Play hesap ayarlarınızdan bir aboneliği yönetin veya iptal edin. Ödeme, satın 
+   -> English source has significant leading/trailing whitespace ('Mon'…'n. ') that the translation dropped; strings are concatenated in code
+[hi] app_strings | subLegalFull | L3390
+   EN: Monthly is an auto-renewing 1-month subscription that renews unless cancelled at least 24 hours before the end of the current period. Manage or cancel a subscription in your App Store or Google Play account settings. Payment will be charged to your store account upon purchase confirmation. 
+   hi: मासिक एक स्वतः-नवीनीकरण 1-महीने की सदस्यता है जो वर्तमान अवधि के अंत से कम से कम 24 घंटे पहले रद्द होने तक नवीनीकृत होती है। लाइफटाइम एक बार की, गैर-नवीकरणीय खरीदारी है। अपने ऐप स्टोर या Google Play खाता सेटिंग में सदस्यता प्रबंधित करें या रद्द करें। खरीदारी की पुष्टि होने पर भुगतान आपके स्टोर खाते 
+   -> English source has significant leading/trailing whitespace ('Mon'…'n. ') that the translation dropped; strings are concatenated in code
+[ur] app_strings | subLegalFull | L3390
+   EN: Monthly is an auto-renewing 1-month subscription that renews unless cancelled at least 24 hours before the end of the current period. Manage or cancel a subscription in your App Store or Google Play account settings. Payment will be charged to your store account upon purchase confirmation. 
+   ur: ماہانہ ایک خودکار تجدید 1 ماہ کی رکنیت ہے جو موجودہ مدت کے اختتام سے کم از کم 24 گھنٹے قبل منسوخ ہونے تک تجدید ہوتی ہے۔ لائف ٹائم ایک بار، غیر تجدید خریداری ہے۔ اپنے ایپ اسٹور یا گوگل پلے اکاؤنٹ کی ترتیبات میں سبسکرپشن کا نظم کریں یا منسوخ کریں۔ خریداری کی تصدیق پر ادائیگی آپ کے اسٹور اکاؤنٹ سے وصول
+   -> English source has significant leading/trailing whitespace ('Mon'…'n. ') that the translation dropped; strings are concatenated in code
+[bn] app_strings | subLegalFull | L3390
+   EN: Monthly is an auto-renewing 1-month subscription that renews unless cancelled at least 24 hours before the end of the current period. Manage or cancel a subscription in your App Store or Google Play account settings. Payment will be charged to your store account upon purchase confirmation. 
+   bn: মাসিক হল একটি স্বয়ংক্রিয়ভাবে পুনর্নবীকরণ করা 1 মাসের সাবস্ক্রিপশন যা বর্তমান মেয়াদ শেষ হওয়ার কমপক্ষে 24 ঘন্টা আগে বাতিল না হলে পুনর্নবীকরণ হয়। লাইফটাইম হল এককালীন, নবায়ন না করা কেনাকাটা। আপনার অ্যাপ স্টোর বা Google Play অ্যাকাউন্ট সেটিংসে একটি সদস্যতা পরিচালনা বা বাতিল করুন। ক্রয় নিশ্চিতকরণের
+   -> English source has significant leading/trailing whitespace ('Mon'…'n. ') that the translation dropped; strings are concatenated in code
+[fa] app_strings | subLegalFull | L3390
+   EN: Monthly is an auto-renewing 1-month subscription that renews unless cancelled at least 24 hours before the end of the current period. Manage or cancel a subscription in your App Store or Google Play account settings. Payment will be charged to your store account upon purchase confirmation. 
+   fa: ماهانه یک اشتراک 1 ماهه با تمدید خودکار است که تمدید می شود مگر اینکه حداقل 24 ساعت قبل از پایان دوره فعلی لغو شود. مادام العمر یک خرید یکباره و بدون تمدید است. اشتراک را در تنظیمات حساب Google Play یا App Store خود مدیریت یا لغو کنید. پس از تایید خرید، پرداخت به حساب فروشگاه شما واریز خواهد شد.
+   -> English source has significant leading/trailing whitespace ('Mon'…'n. ') that the translation dropped; strings are concatenated in code

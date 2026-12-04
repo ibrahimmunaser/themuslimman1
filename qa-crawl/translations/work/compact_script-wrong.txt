@@ -1,0 +1,107 @@
+script-wrong: 21 keys
+app_strings | welcomeTitleLine1 | EN='Complete Seerah'
+    zh: 'Complete Seerah'  <no CJK letters at all (scripts: {'LATIN': 14})>
+    ru: 'Complete Seerah'  <no CYRILLIC letters at all (scripts: {'LATIN': 14})>
+    hi: 'Complete Seerah'  <no DEVANAGARI letters at all (scripts: {'LATIN': 14})>
+    ur: 'Complete Seerah'  <no ARABIC letters at all (scripts: {'LATIN': 14})>
+    bn: 'Complete Seerah'  <no BENGALI letters at all (scripts: {'LATIN': 14})>
+    fa: 'Complete Seerah'  <no ARABIC letters at all (scripts: {'LATIN': 14})>
+app_strings | guest | EN='Guest'
+    zh: 'Guest'  <no CJK letters at all (scripts: {'LATIN': 5})>
+    ru: 'Guest'  <no CYRILLIC letters at all (scripts: {'LATIN': 5})>
+    hi: 'Guest'  <no DEVANAGARI letters at all (scripts: {'LATIN': 5})>
+    ur: 'Guest'  <no ARABIC letters at all (scripts: {'LATIN': 5})>
+    bn: 'Guest'  <no BENGALI letters at all (scripts: {'LATIN': 5})>
+    fa: 'Guest'  <no ARABIC letters at all (scripts: {'LATIN': 5})>
+app_strings | theMuslimMan | EN='The Muslim Man'
+    zh: 'The Muslim Man'  <no CJK letters at all (scripts: {'LATIN': 12})>
+    ru: 'The Muslim Man'  <no CYRILLIC letters at all (scripts: {'LATIN': 12})>
+    hi: 'The Muslim Man'  <no DEVANAGARI letters at all (scripts: {'LATIN': 12})>
+    ur: 'The Muslim Man'  <no ARABIC letters at all (scripts: {'LATIN': 12})>
+    bn: 'The Muslim Man'  <no BENGALI letters at all (scripts: {'LATIN': 12})>
+    fa: 'The Muslim Man'  <no ARABIC letters at all (scripts: {'LATIN': 12})>
+salah.extraPhrases | Sahih Muslim | EN='Sahih Muslim'
+    zh: 'Sahih Muslim'  <no CJK letters at all (scripts: {'LATIN': 11})>
+    ru: 'Sahih Muslim'  <no CYRILLIC letters at all (scripts: {'LATIN': 11})>
+    hi: 'Sahih Muslim'  <no DEVANAGARI letters at all (scripts: {'LATIN': 11})>
+    ur: 'Sahih Muslim'  <no ARABIC letters at all (scripts: {'LATIN': 11})>
+    bn: 'Sahih Muslim'  <no BENGALI letters at all (scripts: {'LATIN': 11})>
+    fa: 'Sahih Muslim'  <no ARABIC letters at all (scripts: {'LATIN': 11})>
+salah.extraPhrases | Sahih Muslim 963a | EN='Sahih Muslim 963a'
+    zh: 'Sahih Muslim 963a'  <no CJK letters at all (scripts: {'LATIN': 12})>
+    ru: 'Sahih Muslim 963a'  <no CYRILLIC letters at all (scripts: {'LATIN': 12})>
+    hi: 'Sahih Muslim 963a'  <no DEVANAGARI letters at all (scripts: {'LATIN': 12})>
+    ur: 'Sahih Muslim 963a'  <no ARABIC letters at all (scripts: {'LATIN': 12})>
+    bn: 'Sahih Muslim 963a'  <no BENGALI letters at all (scripts: {'LATIN': 12})>
+    fa: 'Sahih Muslim 963a'  <no ARABIC letters at all (scripts: {'LATIN': 12})>
+salah.extraPhrases | Sahih Muslim 920a | EN='Sahih Muslim 920a'
+    zh: 'Sahih Muslim 920a'  <no CJK letters at all (scripts: {'LATIN': 12})>
+    ru: 'Sahih Muslim 920a'  <no CYRILLIC letters at all (scripts: {'LATIN': 12})>
+    hi: 'Sahih Muslim 920a'  <no DEVANAGARI letters at all (scripts: {'LATIN': 12})>
+    ur: 'Sahih Muslim 920a'  <no ARABIC letters at all (scripts: {'LATIN': 12})>
+    bn: 'Sahih Muslim 920a'  <no BENGALI letters at all (scripts: {'LATIN': 12})>
+    fa: 'Sahih Muslim 920a'  <no ARABIC letters at all (scripts: {'LATIN': 12})>
+salah.extraPhrases | Remind me to make du'a | EN="Remind me to make du'a"
+    zh: 'Tumezee kuomba dua'  <no CJK letters at all (scripts: {'LATIN': 16})>
+salah.extraPhrases | Sahih Muslim 2733 | EN='Sahih Muslim 2733'
+    zh: 'Sahih Muslim 2733'  <no CJK letters at all (scripts: {'LATIN': 11})>
+    ru: 'Sahih Muslim 2733'  <no CYRILLIC letters at all (scripts: {'LATIN': 11})>
+    hi: 'Sahih Muslim 2733'  <no DEVANAGARI letters at all (scripts: {'LATIN': 11})>
+    ur: 'Sahih Muslim 2733'  <no ARABIC letters at all (scripts: {'LATIN': 11})>
+    bn: 'Sahih Muslim 2733'  <no BENGALI letters at all (scripts: {'LATIN': 11})>
+    fa: 'Sahih Muslim 2733'  <no ARABIC letters at all (scripts: {'LATIN': 11})>
+salah.extraPhrases | Sahih Muslim 1631 | EN='Sahih Muslim 1631'
+    zh: 'Sahih Muslim 1631'  <no CJK letters at all (scripts: {'LATIN': 11})>
+    ru: 'Sahih Muslim 1631'  <no CYRILLIC letters at all (scripts: {'LATIN': 11})>
+    hi: 'Sahih Muslim 1631'  <no DEVANAGARI letters at all (scripts: {'LATIN': 11})>
+    ur: 'Sahih Muslim 1631'  <no ARABIC letters at all (scripts: {'LATIN': 11})>
+    bn: 'Sahih Muslim 1631'  <no BENGALI letters at all (scripts: {'LATIN': 11})>
+    fa: 'Sahih Muslim 1631'  <no ARABIC letters at all (scripts: {'LATIN': 11})>
+salah.templates | _hijriMonth[0] | EN='Muharram'
+    ar: '(Arabic month name)'  <no ARABIC letters at all (scripts: {'LATIN': 15})>
+    ur: '(Arabic month name)'  <no ARABIC letters at all (scripts: {'LATIN': 15})>
+    fa: '(Arabic month name)'  <no ARABIC letters at all (scripts: {'LATIN': 15})>
+salah.templates | _hijriMonth[1] | EN='Safar'
+    ar: '(Arabic month name)'  <no ARABIC letters at all (scripts: {'LATIN': 15})>
+    ur: '(Arabic month name)'  <no ARABIC letters at all (scripts: {'LATIN': 15})>
+    fa: '(Arabic month name)'  <no ARABIC letters at all (scripts: {'LATIN': 15})>
+salah.templates | _hijriMonth[2] | EN="Rabi' al-Awwal"
+    ar: '(Arabic month name)'  <no ARABIC letters at all (scripts: {'LATIN': 15})>
+    ur: '(Arabic month name)'  <no ARABIC letters at all (scripts: {'LATIN': 15})>
+    fa: '(Arabic month name)'  <no ARABIC letters at all (scripts: {'LATIN': 15})>
+salah.templates | _hijriMonth[3] | EN="Rabi' al-Thani"
+    ar: '(Arabic month name)'  <no ARABIC letters at all (scripts: {'LATIN': 15})>
+    ur: '(Arabic month name)'  <no ARABIC letters at all (scripts: {'LATIN': 15})>
+    fa: '(Arabic month name)'  <no ARABIC letters at all (scripts: {'LATIN': 15})>
+salah.templates | _hijriMonth[4] | EN='Jumada al-Awwal'
+    ar: '(Arabic month name)'  <no ARABIC letters at all (scripts: {'LATIN': 15})>
+    ur: '(Arabic month name)'  <no ARABIC letters at all (scripts: {'LATIN': 15})>
+    fa: '(Arabic month name)'  <no ARABIC letters at all (scripts: {'LATIN': 15})>
+salah.templates | _hijriMonth[5] | EN='Jumada al-Thani'
+    ar: '(Arabic month name)'  <no ARABIC letters at all (scripts: {'LATIN': 15})>
+    ur: '(Arabic month name)'  <no ARABIC letters at all (scripts: {'LATIN': 15})>
+    fa: '(Arabic month name)'  <no ARABIC letters at all (scripts: {'LATIN': 15})>
+salah.templates | _hijriMonth[6] | EN='Rajab'
+    ar: '(Arabic month name)'  <no ARABIC letters at all (scripts: {'LATIN': 15})>
+    ur: '(Arabic month name)'  <no ARABIC letters at all (scripts: {'LATIN': 15})>
+    fa: '(Arabic month name)'  <no ARABIC letters at all (scripts: {'LATIN': 15})>
+salah.templates | _hijriMonth[7] | EN="Sha'aban"
+    ar: '(Arabic month name)'  <no ARABIC letters at all (scripts: {'LATIN': 15})>
+    ur: '(Arabic month name)'  <no ARABIC letters at all (scripts: {'LATIN': 15})>
+    fa: '(Arabic month name)'  <no ARABIC letters at all (scripts: {'LATIN': 15})>
+salah.templates | _hijriMonth[8] | EN='Ramadan'
+    ar: '(Arabic month name)'  <no ARABIC letters at all (scripts: {'LATIN': 15})>
+    ur: '(Arabic month name)'  <no ARABIC letters at all (scripts: {'LATIN': 15})>
+    fa: '(Arabic month name)'  <no ARABIC letters at all (scripts: {'LATIN': 15})>
+salah.templates | _hijriMonth[9] | EN='Shawwal'
+    ar: '(Arabic month name)'  <no ARABIC letters at all (scripts: {'LATIN': 15})>
+    ur: '(Arabic month name)'  <no ARABIC letters at all (scripts: {'LATIN': 15})>
+    fa: '(Arabic month name)'  <no ARABIC letters at all (scripts: {'LATIN': 15})>
+salah.templates | _hijriMonth[10] | EN="Dhu al-Qa'da"
+    ar: '(Arabic month name)'  <no ARABIC letters at all (scripts: {'LATIN': 15})>
+    ur: '(Arabic month name)'  <no ARABIC letters at all (scripts: {'LATIN': 15})>
+    fa: '(Arabic month name)'  <no ARABIC letters at all (scripts: {'LATIN': 15})>
+salah.templates | _hijriMonth[11] | EN='Dhu al-Hijjah'
+    ar: '(Arabic month name)'  <no ARABIC letters at all (scripts: {'LATIN': 15})>
+    ur: '(Arabic month name)'  <no ARABIC letters at all (scripts: {'LATIN': 15})>
+    fa: '(Arabic month name)'  <no ARABIC letters at all (scripts: {'LATIN': 15})>

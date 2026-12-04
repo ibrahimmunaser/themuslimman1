@@ -68,6 +68,10 @@ class _FullQuranScreenState extends State<FullQuranScreen> {
 
   static const int _atTawbah = 9;
 
+  /// Saved Arabic size. Set at the start of [build] so the lazy list can
+  /// read it without calling Provider there. Full Quran has no translation.
+  QuranReadingMetrics _metrics = const QuranReadingMetrics();
+
   Future<void>? _initFuture;
   List<SurahMeta>? _metas;
   List<_QuranItem>? _items;
@@ -101,6 +105,10 @@ class _FullQuranScreenState extends State<FullQuranScreen> {
   /// rebuilds and disposed with the screen.
   final Map<String, LongPressGestureRecognizer> _verseRecognizers = {};
 
+  /// Tap recognizer for each ayah marker. A text marker, not a widget,
+  /// so the number stays on the last word when the line wraps.
+  final Map<String, TapGestureRecognizer> _markerRecognizers = {};
+
   /// Verses already counted today, as "surah:verse". Tapping the gold
   /// verse marker adds to this set. Scrolling does not.
   final Set<String> _countedToday = {};
@@ -132,6 +140,9 @@ class _FullQuranScreenState extends State<FullQuranScreen> {
     _highlightTimer?.cancel();
     _positionsListener.itemPositions.removeListener(_onPositionsChanged);
     for (final recognizer in _verseRecognizers.values) {
+      recognizer.dispose();
+    }
+    for (final recognizer in _markerRecognizers.values) {
       recognizer.dispose();
     }
     _saveDebounce?.cancel();
@@ -403,6 +414,19 @@ class _FullQuranScreenState extends State<FullQuranScreen> {
     );
   }
 
+  /// Tap the ayah number to count it. The number is drawn as text so it
+  /// cannot swap places with the words around it.
+  TapGestureRecognizer _markerRecognizer(
+    SurahContent content,
+    QuranVerse verse,
+  ) {
+    final key = '${content.meta.number}:${verse.numberInSurah}';
+    return _markerRecognizers.putIfAbsent(
+      key,
+      () => TapGestureRecognizer()..onTap = () => _toggleVerse(content, verse),
+    );
+  }
+
   /// Tap counts the verse. Tap the check again and it comes back off.
   Future<void> _toggleVerse(SurahContent content, QuranVerse verse) async {
     final key = '${content.meta.number}:${verse.numberInSurah}';
@@ -629,7 +653,7 @@ class _FullQuranScreenState extends State<FullQuranScreen> {
         actions: [
           IconButton(
             icon: const Icon(Icons.text_fields),
-            tooltip: qc(context, 'fontTitle'),
+            tooltip: qc(context, 'textSizeTitle'),
             onPressed: () => showQuranFontPicker(context),
           ),
           if (_countedToday.isNotEmpty)
@@ -733,17 +757,6 @@ class _FullQuranScreenState extends State<FullQuranScreen> {
                     fontSize: 13,
                   ),
                 ),
-                if (!widget.glance)
-                  TextButton.icon(
-                    key: ValueKey('go-to-ayah-header-${meta.number}'),
-                    onPressed: () => _askForAyah(meta.number),
-                    icon: const Icon(Icons.tag, size: 18),
-                    label: Text(qc(context, 'goToAyah')),
-                    style: TextButton.styleFrom(
-                      foregroundColor: AppColors.textPrimary,
-                      minimumSize: const Size(48, 40),
-                    ),
-                  ),
                 if (_chapterHasSelections(meta.number))
                   TextButton(
                     onPressed: () => _confirmClearChapter(meta),
@@ -762,8 +775,7 @@ class _FullQuranScreenState extends State<FullQuranScreen> {
                 style: quranTextStyle(
                   quranFont,
                   TextStyle(
-                    fontSize: 24,
-                    height: 1.8,
+                    fontSize: _metrics.arabic(24),
                     color: AppColors.textPrimary,
                     fontWeight: FontWeight.w600,
                   ),
@@ -822,67 +834,79 @@ class _FullQuranScreenState extends State<FullQuranScreen> {
     final chunk = verses.sublist(item.chunkStart, end);
 
     return Padding(
-      padding: const EdgeInsets.symmetric(vertical: 6),
-      child: Directionality(
+      // Same inset on the left and the right, so a centered line is even.
+      padding: const EdgeInsets.fromLTRB(8, 6, 8, 6),
+      child: Text.rich(
+        TextSpan(
+          children: [
+            for (final verse in chunk) ..._verseSpans(item, content, verse),
+          ],
+        ),
         textDirection: TextDirection.rtl,
-        child: Text.rich(
-          TextSpan(
-            children: [
-              for (final verse in chunk) ...[
-                TextSpan(
-                  text: _verseText(item.surah, verse),
-                  recognizer: _recognizerFor(content, verse),
-                  style: _highlightSurah == item.surah &&
-                          _highlightVerse == verse.numberInSurah
-                      ? TextStyle(
-                          backgroundColor: AppColors.gold.withValues(alpha: 0.45),
-                        )
-                      : null,
-                ),
-                WidgetSpan(
-                  alignment: PlaceholderAlignment.middle,
-                  child: _VerseMarker(
-                    key: _highlightSurah == item.surah &&
-                            _highlightVerse == verse.numberInSurah
-                        ? _highlightKey
-                        : null,
-                    number: _arabicNumber(verse.numberInSurah),
-                    counted: _countedToday.contains(
-                          '${item.surah}:${verse.numberInSurah}',
-                        ) ||
-                        (widget.glance &&
-                            _glanceCounted &&
-                            item.surah == 1 &&
-                            verse.numberInSurah == 1),
-                    highlighted: (_highlightSurah == item.surah &&
-                            _highlightVerse == verse.numberInSurah) ||
-                        (widget.glance &&
-                            !_glanceCounted &&
-                            item.surah == 1 &&
-                            verse.numberInSurah == 1),
-                    onTap: widget.glance
-                        ? () {}
-                        : () => _toggleVerse(content, verse),
-                    onLongPress: () =>
-                        _showVersePopup(content, verse.numberInSurah),
-                  ),
-                ),
-              ],
-            ],
-          ),
-          textAlign: TextAlign.justify,
-          style: quranTextStyle(
-            quranFont,
-            TextStyle(
-              fontSize: 26,
-              height: 2.0,
-              color: AppColors.textPrimary,
-              fontWeight: FontWeight.w500,
-            ),
+        textAlign: TextAlign.center,
+        style: quranTextStyle(
+          quranFont,
+          TextStyle(
+            fontSize: _metrics.arabic(26),
+            height: 1.85,
+            color: AppColors.textPrimary,
+            fontWeight: FontWeight.w500,
           ),
         ),
       ),
     );
+  }
+
+  /// One ayah and its number. The number is text glued to the last word,
+  /// so a wrap keeps them together and the numbers stay in order.
+  List<InlineSpan> _verseSpans(
+    _QuranItem item,
+    SurahContent content,
+    QuranVerse verse,
+  ) {
+    final highlighted = (_highlightSurah == item.surah &&
+            _highlightVerse == verse.numberInSurah) ||
+        (widget.glance &&
+            !_glanceCounted &&
+            item.surah == 1 &&
+            verse.numberInSurah == 1);
+    final counted = _countedToday.contains(
+          '${item.surah}:${verse.numberInSurah}',
+        ) ||
+        (widget.glance &&
+            _glanceCounted &&
+            item.surah == 1 &&
+            verse.numberInSurah == 1);
+    final words = _verseText(item.surah, verse).trimRight();
+    return [
+      TextSpan(
+        // Word joiner: the marker cannot be left behind on the previous line.
+        text: '$words\u2060',
+        recognizer: _recognizerFor(content, verse),
+        style: highlighted
+            ? TextStyle(
+                backgroundColor: AppColors.gold.withValues(alpha: 0.45),
+              )
+            : null,
+      ),
+      TextSpan(
+        text: '\uFD3F${_arabicNumber(verse.numberInSurah)}\uFD3E',
+        recognizer: widget.glance ? null : _markerRecognizer(content, verse),
+        style: TextStyle(
+          color: counted ? AppColors.onGold : AppColors.gold,
+          backgroundColor: counted ? AppColors.gold : null,
+          fontWeight: FontWeight.w700,
+          fontSize: _metrics.arabic(highlighted ? 22 : 16),
+        ),
+      ),
+      if (highlighted)
+        WidgetSpan(
+          alignment: PlaceholderAlignment.middle,
+          child: SizedBox(key: _highlightKey, width: 1, height: 1),
+        ),
+      // A real space, so the next ayah may start on the following line.
+      const TextSpan(text: ' '),
+    ];
   }
 }
 
@@ -981,69 +1005,6 @@ class _ClearAllDialogState extends State<_ClearAllDialog> {
 }
 
 /// Gold verse number inside the flowing text. Tap it to count the verse.
-/// Tap the check to take it back off. Hold it to open the verse card.
-class _VerseMarker extends StatelessWidget {
-  final String number;
-  final bool counted;
-  final bool highlighted;
-  final VoidCallback onTap;
-  final VoidCallback onLongPress;
-
-  const _VerseMarker({
-    super.key,
-    required this.number,
-    required this.counted,
-    this.highlighted = false,
-    required this.onTap,
-    required this.onLongPress,
-  });
-
-  @override
-  Widget build(BuildContext context) {
-    return GestureDetector(
-      onTap: onTap,
-      onLongPress: onLongPress,
-      child: Padding(
-        padding: const EdgeInsets.symmetric(horizontal: 3),
-        child: counted
-            ? Container(
-                width: 22,
-                height: 22,
-                alignment: Alignment.center,
-                decoration: BoxDecoration(
-                  shape: BoxShape.circle,
-                  color: AppColors.gold,
-                ),
-                child: Icon(Icons.check, size: 14, color: AppColors.onGold),
-              )
-            : DecoratedBox(
-                decoration: BoxDecoration(
-                  shape: BoxShape.circle,
-                  boxShadow: highlighted
-                      ? [
-                          BoxShadow(
-                            color: AppColors.gold.withValues(alpha: 0.85),
-                            blurRadius: 12,
-                            spreadRadius: 2,
-                          ),
-                        ]
-                      : null,
-                ),
-                child: Text(
-                  '\uFD3F$number\uFD3E',
-                  style: TextStyle(
-                    color: AppColors.gold,
-                    fontWeight: FontWeight.w700,
-                    fontSize: highlighted ? 22 : 16,
-                  ),
-                ),
-              ),
-      ),
-    );
-  }
-}
-
-/// Verse-by-verse popup opened by holding a verse in the continuous
 /// scroll. Shows one verse at a time (Arabic, transliteration,
 /// translation) with instant Previous/Next navigation, without leaving
 /// the Full Quran page.
@@ -1165,6 +1126,7 @@ class _VersePopupState extends State<_VersePopup> {
     final verse = _content.verses[_index];
     final quranFont = watchQuranFont(context);
     final isQuranStart = meta.number == 1 && _index == 0;
+    final metrics = watchQuranReadingMetrics(context);
     final isQuranEnd =
         meta.number == _lastSurah && _index == _content.verses.length - 1;
 
@@ -1240,8 +1202,7 @@ class _VersePopupState extends State<_VersePopup> {
                           style: quranTextStyle(
                             quranFont,
                             TextStyle(
-                              fontSize: 22,
-                              height: 1.8,
+                              fontSize: metrics.arabic(22),
                               color: AppColors.surface,
                               fontWeight: FontWeight.w600,
                             ),
@@ -1256,8 +1217,7 @@ class _VersePopupState extends State<_VersePopup> {
                         style: quranTextStyle(
                           quranFont,
                           TextStyle(
-                            fontSize: 24,
-                            height: 1.9,
+                            fontSize: metrics.arabic(24),
                             color: AppColors.surface,
                             fontWeight: FontWeight.w500,
                           ),
@@ -1278,9 +1238,12 @@ class _VersePopupState extends State<_VersePopup> {
                       const SizedBox(height: 10),
                       Text(
                         verse.translation,
+                        textDirection: quranTranslationDirection(
+                          quranLang(context),
+                        ),
+                        textAlign: TextAlign.start,
                         style: TextStyle(
-                          fontSize: 15,
-                          height: 1.5,
+                          fontSize: metrics.translation(15),
                           color: AppColors.surface,
                         ),
                       ),

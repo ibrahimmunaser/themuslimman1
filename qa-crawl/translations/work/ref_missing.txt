@@ -1,0 +1,11 @@
+== ar
+  TimelineEvent.date: 18  e.g. 570 CE (L130) | 576 CE (L131) | 595 CE (L132) | 610 CE (L133) | 613 CE (L134) | 615 CE (L135)
+  BattleEvent.date: 9  e.g. 2 AH / 624 CE (L181) | 3 AH / 625 CE (L182) | 5 AH / 627 CE (L183) | 6 AH / 628 CE (L184) | 7 AH / 629 CE (L185) | 7 AH / 629 CE (L186)
+  TermEntry.arabic: 20  e.g. سيرة (L251) | نبي (L252) | رسول (L253) | وحي (L254) | صحابة (L255) | هجرة (L256)
+  TermEntry.transliteration: 20  e.g. Seerah (L251) | Nabi (L252) | Rasul (L253) | Wahy (L254) | Sahabah (L255) | Hijrah (L256)
+== id
+  TermEntry.arabic: 20  e.g. سيرة (L251) | نبي (L252) | رسول (L253) | وحي (L254) | صحابة (L255) | هجرة (L256)
+== zh
+  TermEntry.arabic: 20  e.g. سيرة (L251) | نبي (L252) | رسول (L253) | وحي (L254) | صحابة (L255) | هجرة (L256)
+== fr
+  TermEntry.arabic: 20  e.g. سيرة (L251) | نبي (L252) | رسول (L253) | وحي (L254) | صحابة (L255) | هجرة (L256)

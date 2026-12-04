@@ -1,0 +1,7 @@
+﻿[fa] app_strings | scoreOutOfCorrect | EN='{score} out of {total} correct' | 'XPHSOREX از {total} درست است {score}' XPHSOREX
+[ru] app_strings | passedWithPct | EN='You passed with {pct}%' | 'Вы прошли с XPPCTX% {pct}' XPPCTX
+[es] app_strings | passedWithPct | EN='You passed with {pct}%' | 'Pasaste con XPPHPCTX% {pct}' XPPHPCTX
+[ur] app_strings | slideN | EN='Slide {n}' | 'سلائیڈ ایکس پی ایچ این ایکس {n}' ایکس پی ایچ این ایکس
+[ru] app_strings | resourceTypesStat | EN='{n} resource types • {parts} parts each' | 'Типы ресурсов {n} • XPPARTSX является частью каждого {parts}' XPPARTSX
+[ru] app_strings | unlockFullProgressBody | EN='Get access to all {parts} parts across {eras} eras. Videos, reading, f' | 'Получите доступ ко всем частям XPPARTSX всех эпох {eras}. Видео, чтение, карточки и виктор' XPPARTSX
+[bn] facts.facts | facts#125.clean_fact | EN='The Prophet ﷺ and Aisha رضي الله عنها would perform ghusl together fro' | 'নবী ﷺ এবং আয়েশা XRadiallahxa এক পাত্র থেকে একসাথে গোসল করতেন।' XRadiallahxa

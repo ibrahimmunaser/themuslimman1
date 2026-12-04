@@ -1,0 +1,487 @@
+parts parsed from parts_data.dart: 100
+median briefing length ratio vs English: {'en': 1.0, 'ar': 0.68, 'fr': 1.08, 'id': 1.05, 'ms': 1.04, 'zh': 0.38, 'ru': 0.99, 'sw': 0.99, 'es': 1.06, 'de': 1.13, 'tr': 0.98, 'hi': 0.97, 'ur': 0.9, 'bn': 0.96, 'fa': 0.81}
+median key-facts length ratio vs English(server): {'en': 1.0, 'ar': 0.68, 'fr': 1.08, 'id': 1.06, 'ms': 1.05, 'zh': 0.33, 'ru': 0.92, 'sw': 0.97, 'es': 1.05, 'de': 1.1, 'tr': 0.93, 'hi': 0.96, 'ur': 0.86, 'bn': 0.92, 'fa': 0.76}
+gate stats: {'checked': 3960, 'refused': 3960, 'leak': 0, 'missing': 0, 'other': 0}
+mobile grade of a PERFECT attempt (graded against English quiz, as /api/mobile-progress/track does):
+   en {'parts': 100, 'min': 100, 'median': 100.0, 'max': 100, 'parts_below_80': 0, 'parts_at_0': 0}
+   ar {'parts': 100, 'min': 0, 'median': 0.0, 'max': 15, 'parts_below_80': 100, 'parts_at_0': 99}
+   fr {'parts': 100, 'min': 0, 'median': 8.0, 'max': 71, 'parts_below_80': 100, 'parts_at_0': 37}
+   id {'parts': 100, 'min': 0, 'median': 9.0, 'max': 58, 'parts_below_80': 100, 'parts_at_0': 26}
+   ms {'parts': 100, 'min': 0, 'median': 16.0, 'max': 64, 'parts_below_80': 100, 'parts_at_0': 16}
+   zh {'parts': 100, 'min': 0, 'median': 0.0, 'max': 15, 'parts_below_80': 100, 'parts_at_0': 92}
+   ru {'parts': 100, 'min': 0, 'median': 0.0, 'max': 15, 'parts_below_80': 100, 'parts_at_0': 97}
+   sw {'parts': 100, 'min': 0, 'median': 8.0, 'max': 67, 'parts_below_80': 100, 'parts_at_0': 26}
+   es {'parts': 100, 'min': 0, 'median': 15.0, 'max': 58, 'parts_below_80': 100, 'parts_at_0': 15}
+   de {'parts': 100, 'min': 0, 'median': 20.0, 'max': 67, 'parts_below_80': 100, 'parts_at_0': 9}
+   tr {'parts': 100, 'min': 0, 'median': 0.0, 'max': 25, 'parts_below_80': 100, 'parts_at_0': 66}
+   hi {'parts': 100, 'min': 0, 'median': 0.0, 'max': 15, 'parts_below_80': 100, 'parts_at_0': 95}
+   ur {'parts': 100, 'min': 0, 'median': 0.0, 'max': 15, 'parts_below_80': 100, 'parts_at_0': 96}
+   bn {'parts': 100, 'min': 0, 'median': 0.0, 'max': 15, 'parts_below_80': 100, 'parts_at_0': 97}
+   fa {'parts': 100, 'min': 0, 'median': 0.0, 'max': 15, 'parts_below_80': 100, 'parts_at_0': 96}
+answer position histogram: {'en': {0: 335, 1: 518, 2: 490, 3: 20}, 'ar': {0: 335, 1: 518, 2: 490, 3: 20}, 'fr': {0: 335, 1: 518, 2: 490, 3: 20}, 'id': {0: 335, 1: 518, 2: 490, 3: 20}, 'ms': {0: 335, 1: 518, 2: 490, 3: 20}, 'zh': {0: 335, 1: 518, 2: 490, 3: 20}, 'ru': {0: 335, 1: 518, 2: 490, 3: 20}, 'sw': {0: 335, 1: 518, 2: 491, 3: 19}, 'es': {0: 335, 1: 518, 2: 490, 3: 20}, 'de': {0: 335, 1: 518, 2: 490, 3: 20}, 'tr': {0: 335, 1: 518, 2: 490, 3: 20}, 'hi': {0: 335, 1: 518, 2: 490, 3: 20}, 'ur': {0: 335, 1: 518, 2: 490, 3: 20}, 'bn': {0: 335, 1: 518, 2: 490, 3: 20}, 'fa': {0: 335, 1: 518, 2: 490, 3: 20}}
+
+STATUS COUNTS
+  title                  {'PASS': 1494, 'FAIL': 6}
+  subtitle               {'PASS': 1499, 'FAIL': 1}
+  lesson                 {'PASS': 1044, 'FAIL': 456}
+  key_facts              {'PASS': 1454, 'FAIL': 46}
+  quiz                   {'PASS': 1141, 'FAIL': 359}
+  flashcards             {'PASS': 1324, 'FAIL': 176}
+  live_matches_source    {'BLOCKED': 1485, 'FAIL': 15}
+  media_video            {'BLOCKED': 1485, 'PASS': 15}
+  media_audio            {'BLOCKED': 1485, 'PASS': 15}
+  media_thumbnail        {'BLOCKED': 1485, 'PASS': 15}
+  media_slides           {'BLOCKED': 1485, 'PASS': 15}
+  media_infographic      {'BLOCKED': 1485, 'PASS': 15}
+  media_mindmap          {'BLOCKED': 1485, 'PASS': 15}
+  access                 {'PASS': 1500}
+
+ISSUES BY TYPE (2834 total)
+
+### lesson_glued_lines  x882  sev=['Low']
+   combos: 882 | id:73, ms:72, zh:73, ru:75, sw:73, es:76, de:73, tr:73, hi:72, ur:74, bn:74, fa:74
+   id/zh/de -> 73 parts ([2, 3, 4, 5, 6, 8, 9, 10] ... [97, 99, 100])
+   ms -> 72 parts ([2, 4, 5, 6, 8, 9, 10, 11] ... [97, 99, 100])
+   ru -> 75 parts ([2, 3, 4, 5, 6, 8, 9, 11] ... [97, 99, 100])
+   sw -> 73 parts ([2, 3, 4, 5, 6, 8, 9, 10] ... [97, 99, 100])
+   es -> 76 parts ([2, 3, 4, 5, 6, 8, 9, 10] ... [97, 99, 100])
+   tr -> 73 parts ([2, 3, 4, 5, 6, 8, 9, 10] ... [97, 99, 100])
+   hi -> 72 parts ([2, 3, 4, 5, 6, 8, 9, 10] ... [97, 99, 100])
+   ur -> 74 parts ([2, 3, 4, 5, 6, 8, 9, 10] ... [97, 99, 100])
+   bn -> 74 parts ([2, 3, 4, 5, 6, 8, 9, 10] ... [97, 99, 100])
+   fa -> 74 parts ([2, 3, 4, 5, 6, 8, 9, 10] ... [97, 99, 100])
+      e.g. [id p2] 4 line break(s) lost (162 lines vs en 166) e.g. "nū Ghaṭafān (termasuk 'Abs dan Dhubyān) || Ilyas bin Muḍar | Tamim, Hudh"
+      e.g. [id p3] 2 line break(s) lost (101 lines vs en 103) e.g. 'ahah, yang terkait dengan “insiden Gajah”.- Bantuan Persia mengakhiri keku'
+      e.g. [id p4] 1 line break(s) lost (88 lines vs en 89) e.g. 'i bawah pemerintahan Raja Qabaz ibn Firuz.- **Pertempuran Dhu Qar**: Pertemp'
+      e.g. [ms p2] 4 line break(s) lost (162 lines vs en 166) e.g. 'nū Ghaṭafān (termasuk ‘Abs dan Dhubyān) || Ilyās ibn Muḍar | Tamīm, Hudh'
+      e.g. [zh p2] 4 line break(s) lost (162 lines vs en 166) e.g. ' Hawāzin、Banū Ghaṭafān（包括‘Abs 和 Dhubyān）||伊利亚斯·伊本·穆达尔 | Ilyas ibn Muḍar '
+      e.g. [ru p2] 4 line break(s) lost (162 lines vs en 166) e.g. 'н, Бану Гатафан (включая Абс и Дхубьян) || Ильяс ибн Мудар | Тамим, Худх'
+      e.g. [sw p2] 4 line break(s) lost (162 lines vs en 166) e.g. "nu Ghaṭafān (pamoja na ‘Abs na Dhubyān) || Ilyas ibn Mu'ar | Tamim, Hudh"
+
+### quiz_options_identical_to_english  x287  sev=['Info']
+   combos: 287 | ar:1, fr:42, id:18, ms:48, zh:3, ru:3, sw:46, es:41, de:69, tr:4, hi:3, ur:3, bn:3, fa:3
+   ar -> parts [68]
+   fr -> parts [2, 3, 4, 5, 6, 7, 8, 11, 12, 13, 14, 15, 18, 19, 20, 21, 22, 23, 24, 25, 26, 43, 51, 72, 76, 77, 79, 81, 82, 83, 84, 85, 86, 89, 90, 91, 92, 93, 95, 97, 99, 100]
+   id -> parts [7, 8, 11, 12, 21, 34, 35, 36, 54, 55, 56, 59, 61, 68, 78, 79, 82, 96]
+   ms -> 48 parts ([2, 3, 4, 5, 6, 7, 8, 11] ... [85, 87, 96])
+   zh/ru/hi/ur/bn/fa -> parts [12, 21, 68]
+   sw -> 46 parts ([3, 4, 5, 6, 7, 8, 11, 12] ... [78, 88, 96])
+   es -> parts [4, 5, 6, 11, 12, 13, 15, 18, 21, 22, 27, 28, 30, 32, 35, 36, 38, 39, 43, 48, 50, 51, 52, 53, 54, 55, 56, 57, 58, 61, 62, 64, 68, 70, 79, 83, 84, 86, 88, 91, 96]
+   de -> 69 parts ([2, 3, 4, 5, 6, 7, 8, 10] ... [95, 97, 100])
+   tr -> parts [12, 21, 68, 77]
+      e.g. [ar p68] 2 question(s) whose 4 options are identical to English (may be names/numbers)
+      e.g. [fr p2] 3 question(s) whose 4 options are identical to English (may be names/numbers)
+      e.g. [fr p3] 2 question(s) whose 4 options are identical to English (may be names/numbers)
+      e.g. [id p7] 2 question(s) whose 4 options are identical to English (may be names/numbers)
+      e.g. [ms p2] 3 question(s) whose 4 options are identical to English (may be names/numbers)
+      e.g. [zh p12] 1 question(s) whose 4 options are identical to English (may be names/numbers)
+      e.g. [ru p12] 1 question(s) whose 4 options are identical to English (may be names/numbers)
+
+### quiz_answers_same_position  x195  sev=['Medium']
+   combos: 195 | en:13, ar:13, fr:13, id:13, ms:13, zh:13, ru:13, sw:13, es:13, de:13, tr:13, hi:13, ur:13, bn:13, fa:13
+   en/ar/fr/id/ms/zh/ru/sw/es/de/tr/hi/ur/bn/fa -> parts [5, 10, 11, 14, 16, 21, 28, 65, 74, 76, 84, 96, 98]
+      e.g. [en p5] all 13 answers at index 0
+      e.g. [en p10] all 14 answers at index 0
+      e.g. [en p11] all 14 answers at index 0
+      e.g. [ar p5] all 13 answers at index 0
+      e.g. [fr p5] all 13 answers at index 0
+      e.g. [id p5] all 13 answers at index 0
+      e.g. [ms p5] all 13 answers at index 0
+
+### lesson_markup_zero_width  x194  sev=['Low']
+   combos: 194 | id:13, ms:12, zh:16, ru:31, sw:2, es:19, de:13, tr:19, hi:13, ur:19, bn:11, fa:26
+   id -> parts [8, 17, 35, 36, 38, 41, 59, 61, 67, 81, 89, 93, 94]
+   ms -> parts [7, 17, 26, 35, 38, 53, 57, 59, 84, 89, 91, 94]
+   zh -> parts [2, 4, 7, 12, 22, 34, 35, 37, 52, 67, 68, 81, 85, 91, 94, 95]
+   ru -> parts [1, 3, 5, 8, 10, 11, 12, 13, 20, 21, 42, 45, 53, 60, 61, 66, 69, 72, 73, 76, 77, 78, 80, 81, 84, 86, 91, 92, 93, 96, 98]
+   sw -> parts [84, 94]
+   es -> parts [6, 12, 20, 25, 26, 32, 37, 39, 43, 45, 49, 50, 54, 58, 59, 60, 63, 72, 94]
+   de -> parts [11, 14, 19, 24, 25, 55, 58, 68, 72, 84, 85, 94, 97]
+   tr -> parts [1, 3, 5, 8, 22, 34, 38, 44, 45, 54, 62, 66, 67, 69, 73, 78, 84, 86, 99]
+   hi -> parts [3, 8, 9, 10, 19, 41, 46, 53, 54, 58, 70, 87, 99]
+   ur -> parts [9, 22, 26, 39, 40, 41, 42, 44, 46, 48, 56, 60, 62, 64, 65, 81, 89, 96, 100]
+   bn -> parts [10, 36, 47, 51, 53, 55, 58, 59, 68, 95, 98]
+   fa -> parts [10, 11, 12, 13, 17, 19, 22, 30, 34, 36, 37, 41, 45, 57, 58, 59, 61, 65, 68, 72, 82, 84, 88, 89, 93, 100]
+      e.g. [id p8] 2x e.g. 'an yang umum terjadi: Di \u200b\u200bantara agama-agama yang '
+      e.g. [id p17] 4x e.g. 'ayr ibn al-ʿAwwām.\n\nUmat \u200b\u200b\u200b\u200bMuslim awal bertemu se'
+      e.g. [id p35] 2x e.g. ' Allah.\n- Metodologi: Di \u200b\u200bYathrib, dipandu oleh As'
+      e.g. [ms p7] 2x e.g. 'mengada-adakan kedustaan \u200b\u200bterhadap Allah, dan keba'
+      e.g. [zh p2] 2x e.g. 's ibn Muḍar Tamīm、Hudhayl\u200b\u200b、Banū Asad、Kinanah |\n|基纳'
+      e.g. [ru p1] 2x e.g. 'о биография представлена \u200b\u200bкак «самое яркое и полно'
+      e.g. [sw p84] 2x e.g. "     |\n| Suwa' | Hudhayl \u200b\u200b| Haijabainishwa | Amr b"
+
+### lesson_markup_heading_no_space  x186  sev=['Medium']
+   combos: 186 | id:27, zh:12, ru:1, sw:31, es:29, tr:28, hi:14, ur:30, bn:7, fa:7
+   id -> parts [14, 15, 34, 35, 36, 43, 45, 53, 57, 58, 60, 63, 65, 74, 77, 78, 79, 83, 84, 85, 88, 89, 90, 91, 93, 97, 100]
+   zh -> parts [33, 34, 36, 45, 60, 63, 82, 83, 84, 87, 93, 95]
+   ru -> parts [31]
+   sw -> parts [8, 14, 15, 17, 30, 34, 36, 39, 40, 43, 45, 46, 58, 60, 62, 63, 65, 74, 76, 78, 79, 83, 84, 85, 88, 89, 90, 91, 93, 97, 98]
+   es -> parts [8, 14, 15, 17, 30, 34, 36, 43, 45, 46, 58, 60, 62, 63, 65, 74, 77, 78, 79, 83, 84, 85, 88, 89, 90, 91, 93, 97, 98]
+   tr -> parts [8, 14, 15, 17, 30, 34, 36, 43, 45, 46, 58, 60, 62, 63, 65, 74, 78, 79, 83, 84, 85, 88, 89, 90, 91, 93, 97, 98]
+   hi -> parts [5, 7, 8, 10, 25, 54, 64, 73, 76, 80, 81, 84, 86, 87]
+   ur -> parts [1, 12, 17, 26, 30, 34, 37, 39, 40, 44, 46, 47, 49, 50, 59, 60, 61, 63, 64, 69, 75, 77, 78, 79, 80, 83, 86, 95, 96, 98]
+   bn -> parts [35, 39, 46, 47, 49, 59, 96]
+   fa -> parts [6, 38, 40, 48, 56, 84, 96]
+      e.g. [id p14] 1x e.g. 'tidak pernah terlihat.”\n\n##IV. Kebajikan Sosial dan K'
+      e.g. [id p15] 1x e.g. 'ggal tak lama kemudian.\n\n##IV. Dimulainya Kembali Wah'
+      e.g. [id p34] 3x e.g. 'u diturunkan kepadanya.\n\n##IV. Wahyu dan Kejadian Pen'
+      e.g. [zh p33] 1x e.g. '#先知十一年大事简报\n\n＃＃ 概述\n\n今年有两大进展：'
+      e.g. [ru p31] 1x e.g. 'и милосердие Пророка ﷺ.\n\n###Приют и неожиданная встреч'
+      e.g. [sw p8] 2x e.g. 'hazitavaliwa tena.\n\n---\n\n##II. Dini Nyingine katika B'
+      e.g. [es p8] 2x e.g. ' volverían a usar.\n\n---\n\n##II. Otras religiones en la'
+
+### lesson_mistranslation  x158  sev=['High', 'Low', 'Medium']
+   combos: 143 | id:2, zh:8, sw:1, es:6, de:25, tr:1, hi:86, ur:7, fa:7
+   id -> parts [34, 88]
+   zh -> parts [15, 16, 17, 18, 26, 47, 89, 95]
+   sw -> parts [88]
+   es -> parts [15, 16, 18, 26, 47, 89]
+   de -> parts [5, 39, 44, 48, 51, 52, 53, 55, 60, 61, 62, 66, 67, 68, 69, 78, 80, 82, 84, 85, 87, 88, 89, 95, 99]
+   tr -> parts [78]
+   hi -> 86 parts ([1, 3, 5, 6, 7, 8, 9, 10] ... [97, 99, 100])
+   ur -> parts [15, 16, 26, 34, 68, 88, 93]
+   fa -> parts [15, 16, 17, 47, 62, 68, 93]
+      e.g. [id p34] 'callers to Islam' rendered as telephone callers; 1x e.g. 'Tuhanku,” dan menerima perintah tersebut. Seorang penelepon kemudian mengumumkan bahwa shalat lima '
+      e.g. [id p88] 'callers to Islam' rendered as telephone callers; 1x e.g. '- Menerima delegasi.\n- Mengirim utusan, guru, dan penelepon ke seluruh Arab.\n\nPeriode ini meredam p'
+      e.g. [zh p15] 'revelation' rendered as 启示录 (the Book of Revelation); 4x e.g. '# 启示录的开始：早期事件的综合\n\n## 课程概述\n\n这些注释总结了《古兰经》启示开始时的'
+      e.g. [sw p88] 'callers to Islam' rendered as telephone callers; 1x e.g. ':\n- Kupokea wajumbe.\n- Kutuma wajumbe, walimu, na wapigaji simu kote Uarabuni.\n\nKipindi hiki kilishinda'
+      e.g. [es p15] 'revelation' (wahy) rendered as 'Apocalipsis' (the Apocalypse); 1x e.g. '# El inicio del Apocalipsis: una síntesis de los primeros acontecim'
+      e.g. [de p5] Hijri year 'A.H.' rendered as 'n. Chr.' (AD); 5x e.g. 'und wurde nach der Schlacht von Yarmuk im Jahr 13 n. Chr. effektiv eingeschränkt.\n- Der letzte gh'
+      e.g. [tr p78] 'Isra' rendered as Israel; 1x e.g. ' Takviye kuvvetlerinin engellenmesi: Peygamber ﷺ, İsrail Dağı üzerinden yürüdü ve ar-Raji vadisi'
+
+### quiz_placeholder_token  x145  sev=['High', 'Medium']
+   combos: 145 | en:24, id:21, ms:5, zh:24, ru:1, sw:22, es:19, de:5, tr:3, hi:21
+   en/zh -> parts [38, 40, 42, 44, 46, 48, 49, 51, 52, 53, 54, 57, 59, 64, 65, 66, 68, 72, 75, 77, 79, 81, 83, 85]
+   id -> parts [38, 42, 44, 46, 48, 52, 54, 57, 64, 65, 66, 68, 72, 75, 77, 79, 81, 83, 85, 87, 99]
+   ms/de -> parts [38, 40, 46, 65, 81]
+   ru -> parts [38]
+   sw -> parts [38, 40, 42, 44, 46, 48, 49, 51, 52, 53, 54, 57, 59, 64, 65, 66, 68, 72, 77, 81, 83, 85]
+   es -> parts [38, 40, 42, 46, 48, 49, 52, 53, 57, 64, 65, 66, 72, 75, 77, 79, 81, 83, 85]
+   tr -> parts [38, 65, 81]
+   hi -> parts [38, 40, 42, 44, 46, 48, 49, 51, 52, 53, 54, 57, 59, 65, 66, 68, 72, 77, 81, 83, 85]
+      e.g. [en p38] 39x ['[R]', '[pbuh]']
+      e.g. [en p40] 5x ['[R]', '[pbuh]']
+      e.g. [en p42] 8x ['[pbuh]']
+      e.g. [id p38] 8x ['[R]', '[SAW]', '[saw]']
+      e.g. [ms p38] 22x ['[R]']
+      e.g. [zh p38] 38x ['[R]', '[pbuh]']
+      e.g. [ru p38] 12x ['[R]']
+
+### flashcards_placeholder_token  x144  sev=['High', 'Medium']
+   combos: 144 | en:24, id:15, ms:8, zh:24, ru:1, sw:22, es:14, de:8, tr:8, hi:20
+   en/zh -> parts [38, 40, 46, 48, 49, 51, 52, 53, 54, 55, 57, 59, 64, 65, 66, 68, 72, 75, 77, 78, 79, 81, 83, 85]
+   id -> parts [38, 40, 46, 64, 65, 66, 68, 72, 78, 79, 81, 83, 85, 87, 99]
+   ms/de/tr -> parts [38, 40, 46, 65, 78, 79, 81, 83]
+   ru -> parts [38]
+   sw -> parts [38, 40, 46, 49, 51, 52, 53, 54, 55, 57, 59, 64, 65, 66, 68, 72, 77, 78, 79, 81, 83, 85]
+   es -> parts [38, 40, 46, 57, 59, 65, 72, 75, 77, 78, 79, 81, 83, 85]
+   hi -> parts [38, 40, 46, 49, 52, 53, 54, 55, 57, 59, 64, 65, 66, 72, 77, 78, 79, 81, 83, 85]
+      e.g. [en p38] 104x ['[R]', '[pbuh]']
+      e.g. [en p40] 20x ['[R]', '[pbuh]']
+      e.g. [en p46] 37x ['[R]', '[pbuh]']
+      e.g. [id p38] 18x ['[R]', '[SAW]', '[saw]']
+      e.g. [ms p38] 50x ['[R]']
+      e.g. [zh p38] 104x ['[R]', '[pbuh]']
+      e.g. [ru p38] 2x ['[R]']
+
+### lesson_placeholder_token  x115  sev=['High', 'Medium']
+   combos: 115 | en:11, fr:11, id:19, ms:12, zh:10, ru:5, sw:11, es:11, de:11, tr:10, hi:3, fa:1
+   en/fr/sw/es/de -> parts [37, 38, 40, 43, 45, 46, 65, 78, 79, 80, 82]
+   id -> parts [21, 23, 24, 25, 29, 37, 38, 40, 44, 45, 46, 58, 65, 78, 79, 80, 82, 96, 100]
+   ms -> parts [24, 37, 38, 40, 43, 45, 46, 65, 78, 79, 80, 82]
+   zh/tr -> parts [37, 38, 40, 43, 45, 46, 78, 79, 80, 82]
+   ru -> parts [37, 38, 45, 46, 78]
+   hi -> parts [37, 38, 43]
+   fa -> parts [46]
+      e.g. [en p37] 11x ['[R]'] e.g. ' was finalized, the Prophet ﷺ, Abu Bakr [R], and Ali ibn Abi'
+      e.g. [en p38] 36x ['[R]'] e.g. ' a careful departure: Ali ibn Abi Talib [R] slept in his bed'
+      e.g. [en p40] 6x ['[R]'] e.g. 'rily in the home of Abu Ayyub al-Ansari [R], the Prophet ﷺ u'
+      e.g. [fr p37] 11x ['[R]'] e.g. 'était finalisé, le Prophète ﷺ, Abū Bakr [R] et ʿAlī ibn Abī '
+      e.g. [id p21] 1x ['XSawsx'] e.g. 'a yang mengajarinya.’” (16:103) || Nabi XSawsx | Dia tidak b'
+      e.g. [ms p24] 1x ['[saw]'] e.g. " dengar dan apa yang datang kepada 'Īsa [saw] datang dari su"
+      e.g. [zh p37] 11x ['[R]'] e.g. '并阻止报复。当这一阴谋最终确定时，先知 ﷺ、阿布·伯克尔 (Abu Bakr) [R] 和阿里·伊本·阿比·塔利布 (A'
+
+### lesson_length_rule_script_effect  x100  sev=['Info']
+   combos: 100 | zh:100
+   zh -> 100 parts ([1, 2, 3, 4, 5, 6, 7, 8] ... [98, 99, 100])
+      e.g. [zh p1] 32% (median 38%)
+      e.g. [zh p2] 45% (median 38%)
+      e.g. [zh p3] 40% (median 38%)
+
+### lesson_markup_broken_bold  x75  sev=['Low']
+   combos: 75 | id:2, ms:2, sw:4, de:1, tr:1, hi:2, ur:20, bn:23, fa:20
+   id -> parts [8, 22]
+   ms -> parts [8, 30]
+   sw -> parts [68, 85, 86, 95]
+   de/tr -> parts [8]
+   hi -> parts [77, 100]
+   ur -> parts [5, 8, 24, 27, 30, 43, 44, 67, 68, 69, 71, 75, 81, 82, 88, 89, 91, 94, 99, 100]
+   bn -> parts [6, 24, 26, 27, 35, 42, 43, 44, 52, 58, 59, 69, 73, 75, 77, 81, 82, 83, 85, 88, 94, 99, 100]
+   fa -> parts [2, 3, 8, 9, 10, 16, 24, 27, 34, 37, 48, 54, 58, 60, 69, 71, 73, 82, 83, 95]
+      e.g. [id p8] 3x e.g. '- Ritual yang dilestarikan: Mereka terus mengakui kesucian Rumah Suci (Kaabah), '
+      e.g. [id p22] 1x e.g. 'Terlepas dari martabat pribadi Nabi, reputasi kejujurannya, dan perlindungan yan'
+      e.g. [ms p8] 2x e.g. '- Ritual terpelihara: Mereka terus mengenali kesucian Baitullah (Kaabah), melaku'
+      e.g. [sw p68] 1x e.g. '- **Abu Baṣīr**: Muislamu kutoka Makka ambaye, baada ya kurejeshwa chini ya mkat'
+      e.g. [de p8] 1x e.g. 'Der zentrale theologische Fehler der arabischen Götzendiener war der „Schirk“ (P'
+      e.g. [tr p8] 1x e.g. "Bu putperestler, hac (**hac**) ve **Kabe'yi tavaf etmek (**tavaf**) gibi İbrahim"
+      e.g. [hi p77] 1x e.g. "- **अल-अदबा'*: पैगंबर की ﷺ शी-ऊंटनी, जिस पर उन्होंने वापसी के दौरान सलामा का सम्"
+
+### lesson_markup_fullwidth_markdown  x63  sev=['Medium']
+   combos: 63 | zh:60, ru:3
+   zh -> 60 parts ([3, 5, 6, 7, 8, 9, 10, 11] ... [96, 97, 98])
+   ru -> parts [10, 65, 99]
+      e.g. [zh p3] 1x e.g. '治轨迹，了解与 Seerah 相关的关键事件。\n\n＃＃ 概述\n\n- 在伊斯兰教出现之前，阿拉伯半岛主要有'
+      e.g. [zh p5] 1x e.g. '# 关于叙利亚地理前伊斯兰统治的简报\n\n＃＃ 执行摘要\n\n- 拜占庭统治者雇佣阿拉伯部落作为边'
+      e.g. [zh p6] 1x e.g. '# 前伊斯兰麦加的统治和监护权\n\n＃＃ 执行摘要\n\n概述据报道的麦加权力继承，重点关注神'
+      e.g. [ru p10] 1x e.g. 'ою и сдержанным в гневе.\n— Хотя этот идеал не всегда'
+
+### facts_placeholder_token  x46  sev=['Medium']
+   combos: 46 | en:7, fr:7, id:7, ms:7, sw:7, es:1, de:5, tr:5
+   en/fr/id/ms/sw -> parts [65, 77, 78, 79, 81, 83, 85]
+   es -> parts [65]
+   de/tr -> parts [65, 78, 79, 81, 83]
+      e.g. [en p65] 1x ['[r]'] e.g. 'hah left behind: ‘Ā’ishah bint Abī Bakr [r] accompanied the '
+      e.g. [en p77] 5x ['[pbuh]'] e.g. 'he camels taken: The Messenger of Allāh [pbuh] had sent his '
+      e.g. [en p78] 6x ['[pbuh]', '[r]'] e.g. ': An attempt to assassinate the Prophet [pbuh] by poisoning '
+      e.g. [fr p65] 1x ['[r]'] e.g. 'ssée en arrière: ‘Ā’ishah bint Abī Bakr [r] accompagna le Pr'
+      e.g. [id p65] 1x ['[r]'] e.g. 'shah tertinggal: ‘Ā’ishah bint Abī Bakr [r] menyertai Nabi ﷺ'
+      e.g. [ms p65] 1x ['[r]'] e.g. 'ah ditinggalkan: ‘Ā’ishah bint Abī Bakr [r] menemani Nabi ﷺ.'
+      e.g. [sw p65] 1x ['[r]'] e.g. 'Ā’ishah kuachwa: ‘Ā’ishah bint Abī Bakr [r] alimfuatana na N'
+
+### quiz_answers_skewed  x30  sev=['Low']
+   combos: 30 | en:2, ar:2, fr:2, id:2, ms:2, zh:2, ru:2, sw:2, es:2, de:2, tr:2, hi:2, ur:2, bn:2, fa:2
+   en/ar/fr/id/ms/zh/ru/sw/es/de/tr/hi/ur/bn/fa -> parts [19, 52]
+      e.g. [en p19] position counts {0: 2, 1: 12, 2: 1}
+      e.g. [en p52] position counts {0: 1, 1: 3, 2: 10}
+      e.g. [ar p19] position counts {0: 2, 1: 12, 2: 1}
+      e.g. [fr p19] position counts {0: 2, 1: 12, 2: 1}
+      e.g. [id p19] position counts {0: 2, 1: 12, 2: 1}
+      e.g. [ms p19] position counts {0: 2, 1: 12, 2: 1}
+      e.g. [zh p19] position counts {0: 2, 1: 12, 2: 1}
+
+### quiz_mistranslation  x28  sev=['High', 'Medium']
+   combos: 27 | zh:5, es:1, de:12, hi:5, ur:2, fa:2
+   zh -> parts [15, 16, 18, 24, 34]
+   es -> parts [18]
+   de -> parts [5, 44, 51, 60, 61, 66, 67, 69, 78, 85, 88, 89]
+   hi -> parts [18, 24, 34, 39, 40]
+   ur -> parts [18, 34]
+   fa -> parts [16, 21]
+      e.g. [zh p15] 'revelation' rendered as 启示录 (the Book of Revelation); 1x e.g. '{"question_number": 4, "question": "根据两部圣训中阿伊莎的记载，启示录的开始是如何到来的？", "options": ["以真实梦想的形式", "通过'
+      e.g. [zh p16] 'revelation' rendered as 启示录 (the Book of Revelation); 1x e.g. 'rect_answer": "他感觉它几乎被压碎了", "explanation": "报告称，由于启示录的重量，同伴感到自己的大腿几乎被压碎。", "tags": ["companio'
+      e.g. [zh p18] 'revelation' rendered as 启示录 (the Book of Revelation); 2x e.g. 'question_number": 5, "question": "根据早期的西拉报道，吉普莉尔在《启示录》早期教导了先知什么？", "options": ["仅禁食", "只做慈善",'
+      e.g. [es p18] 'revelation' (wahy) rendered as 'Apocalipsis' (the Apocalypse); 2x e.g. '¿qué le enseñó Jibril al Profeta al principio del Apocalipsis?", "options": ["solo ayuno", "solo cari'
+      e.g. [de p5] Hijri year 'A.H.' rendered as 'n. Chr.' (AD); 1x e.g. 'iese Rolle bis zur Schlacht von Yarmuk im Jahr 13 n. Chr. behielten.", "tags": ["Ghassanids", "Ya'
+      e.g. [hi p18] 'Isra' rendered as Israel; 9x e.g. '_Q1"}, {"question_number": 2, "question": "पाठ अल-इज़राइल के समक्ष पैगंबर की प्रार्थना के बारे मे'
+      e.g. [ur p18] 'Isra' rendered as Israel; 4x e.g. 'ارے میں متن کیا کہتا ہے؟", "options": ["اس نے بنی اسرائیل سے پہلے نماز نہیں پڑھی", "وہ صرف جمعہ ک'
+
+### lesson_heading_fused_with_body  x24  sev=['Medium']
+   combos: 24 | id:2, ms:2, zh:2, ru:2, sw:2, es:2, de:2, tr:2, hi:2, ur:2, bn:2, fa:2
+   id/ms/zh/ru/sw/es/de/tr/hi/ur/bn/fa -> parts [18, 98]
+      e.g. [id p18] 1 heading line(s) of [1134] chars e.g. '## Ringkasan EksekutifPelajaran ini menguraikan poin-poin penting mengenai fase awal dakwah Islam di Makkah. H'
+      e.g. [id p98] 1 heading line(s) of [858] chars e.g. '## Ringkasan EksekutifEkspedisi Usāmah ibn Zayd merupakan upaya strategis dan politik yang dimulai pada hari-h'
+      e.g. [ms p18] 1 heading line(s) of [1134] chars e.g. '## Ringkasan EksekutifPelajaran ini menggariskan perkara penting mengenai fasa terawal seruan Islam di Makkah.'
+      e.g. [zh p18] 1 heading line(s) of [342] chars e.g. '＃＃ 执行摘要本课概述了有关麦加伊斯兰召唤最早阶段的要点。它强调了两个相互关联的发展：从一开始就将祈祷（Aṣ-Ṣalāh）确立为崇拜的中心行为，以及先知使命从安静的、基于个人的呼吁发展到公开宣告。报告表明，在夜行（al-'
+      e.g. [ru p18] 1 heading line(s) of [1222] chars e.g. '## Управляющее резюмеВ этом уроке излагаются ключевые моменты, касающиеся самого раннего этапа исламского приз'
+      e.g. [sw p18] 1 heading line(s) of [1122] chars e.g. '## Muhtasari MtendajiSomo hili linaelezea mambo muhimu kuhusiana na awamu ya mwanzo kabisa ya wito wa Kiislamu'
+      e.g. [es p18] 1 heading line(s) of [1267] chars e.g. '## Resumen ejecutivoEsta lección describe puntos clave sobre la fase más temprana del llamado islámico en La M'
+
+### flashcards_mistranslation  x23  sev=['High', 'Medium']
+   combos: 23 | id:2, zh:2, sw:1, de:11, hi:3, ur:2, fa:2
+   id -> parts [16, 88]
+   zh -> parts [15, 34]
+   sw -> parts [88]
+   de -> parts [39, 44, 61, 66, 67, 69, 78, 80, 81, 88, 98]
+   hi -> parts [18, 38, 88]
+   ur -> parts [34, 88]
+   fa -> parts [15, 16]
+      e.g. [id p16] 'angel' rendered as 'bidadari' (nymph/houri); 1x e.g. 'imiliki Jibril ketika Nabi melihatnya dalam wujud bidadari? Enam ratus sayap. Apa yang terjadi den'
+      e.g. [id p88] 'callers to Islam' rendered as telephone callers; 1x e.g. ' menerima delegasi, mengirim utusan, dan menunjuk penelepon dan guru. Siapa yang menanggapi syair p'
+      e.g. [zh p15] 'revelation' rendered as 启示录 (the Book of Revelation); 2x e.g. '瓦拉卡去世后，启示发生了什么？ 启示录暂停了一段时间。 先知从山洞回来后说了些什么？ “掩护我，掩护我。” 根据贾比尔'
+      e.g. [sw p88] 'callers to Islam' rendered as telephone callers; 1x e.g. 'f? Alipokea wajumbe, alituma wajumbe, na kuwateua wapiga simu na walimu. Nani alijibu katika ubeti kw'
+      e.g. [de p39] Hijri year 'A.H.' rendered as 'n. Chr.' (AD); 3x e.g. "um Vertrag von al-Hudaybiyah in Dhul-Qa'dah von 6 n. Chr. Von wann bis wann hat sich die dritte P"
+      e.g. [hi p18] 'Isra' rendered as Israel; 1x e.g. 'े संबंध में क्या सिखाया? वुज़ू कैसे करें. क्या अल-इज़राइल-वल-मिराज की रात को पाँच दैनिक प्रार्थना'
+      e.g. [ur p34] 'Isra' rendered as Israel; 1x e.g. 'کے سفر کا قصہ قرآن کے کس حصے میں آیا ہے؟ سورہ بنی اسرائیل کی ابتدائی آیت میں۔ خبروں کے مطابق رات '
+
+### live_differs_from_source  x16  sev=['Low']
+   combos: 15 | en:1, ar:1, fr:1, id:1, ms:1, zh:1, ru:1, sw:1, es:1, de:1, tr:1, hi:1, ur:1, bn:1, fa:1
+   en/ar/fr/id/ms/zh/ru/sw/es/de/tr/hi/ur/bn/fa -> parts [15]
+      e.g. [en p15] statementOfFactsText: live 1826 chars vs repo 1075 chars
+      e.g. [ar p15] statementOfFactsText: live 1115 chars vs repo 718 chars
+      e.g. [fr p15] statementOfFactsText: live 1957 chars vs repo 1199 chars
+      e.g. [id p15] briefingText: live 6708 chars vs repo 6719 chars
+      e.g. [ms p15] statementOfFactsText: live 1856 chars vs repo 1197 chars
+      e.g. [zh p15] statementOfFactsText: live 693 chars vs repo 355 chars
+      e.g. [ru p15] statementOfFactsText: live 1659 chars vs repo 1019 chars
+
+### quiz_empty_option  x15  sev=['High']
+   combos: 6 | tr:2, bn:4
+   tr -> parts [28, 31]
+   bn -> parts [46, 76, 83, 84]
+      e.g. [tr p28] Q8 options ["Önce Muhammed'i yerine yatırdı, sonra onu hareket ettirdi", "Muhammed'i her gece Mekke'den gönderdi.", "Muhammed'i sabaha kadar Kâbe'de tuttu.", '']
+      e.g. [tr p28] Q9 options ['Kutsal aylarda', '', '', '']
+      e.g. [tr p28] Q10 options ['Ebu Cehil', '', '', '']
+      e.g. [bn p46] Q3 options ['তিনি আবু হুদাইফার সাহসিকতার প্রশংসা করেন', '', 'তিনি তরবারি দিয়ে রসূলের চাচার মুখে আঘাত করার ধারণাকে অস্বীকার করেন', 'তিনি আবু হুযায়ফাকে যুদ্ধের ময়দান ত্যাগ করার নির্দেশ দেন']
+
+### lesson_proper_nouns_low_recall  x13  sev=['Info']
+   combos: 13 | ms:1, tr:12
+   ms -> parts [9]
+   tr -> parts [17, 18, 23, 24, 25, 26, 37, 40, 68, 92, 94, 96]
+      e.g. [ms p9] expected ['Muhammad', 'Union', 'Pre-Islamic', 'Society', 'Rajab', 'Lineage']; not found ['Union', 'Pre-Islamic', 'Society', 'Rajab', 'Lineage']
+      e.g. [tr p17] expected ['Makkan', 'Makkah', 'Call', 'Phase', 'Quraysh', 'Stage', 'Madinan', 'Hereafter', 'Prophetic', 'Zayd', 'Qur’an', 'Madinah']; not found ['Makkan', 'Makkah', 'Call', 'Phase', 'Quraysh', 'Stage', 'Madinan', 'Hereafter', 'Prophetic', 'Zayd', 'Qur’an', 'Madinah']
+      e.g. [tr p18] expected ['Makkah', 'Quraysh', 'Allah', 'Prayer', 'Journey', 'Call', 'Establishment', 'Jibrīl', 'Prophet’s']; not found ['Makkah', 'Quraysh', 'Prayer', 'Journey', 'Call', 'Establishment', 'Jibrīl', 'Prophet’s']
+
+### flashcards_empty_side  x13  sev=['High']
+   combos: 7 | id:1, tr:6
+   id -> parts [10]
+   tr -> parts [28, 29, 32, 35, 52, 53]
+      e.g. [id p10] easy deck ids ['Part_10__16', 'Part_10__4']
+      e.g. [id p10] medium deck ids ['Part_10__16', 'Part_10__4', 'Part_10__22']
+      e.g. [id p10] full deck ids ['Part_10__16', 'Part_10__4', 'Part_10__22', 'Part_10__6', 'Part_10__9']
+      e.g. [tr p28] full deck ids ['Part_28__7', 'Part_28__6']
+
+### quiz_duplicate_options  x11  sev=['High']
+   combos: 6 | zh:3, sw:1, tr:1, bn:1
+   zh -> parts [3, 15, 19]
+   sw -> parts [20]
+   tr -> parts [28]
+   bn -> parts [46]
+      e.g. [zh p3] Q10 (Part_03__Q10): ['古兰经', '考萨古兰经', '古莱什古兰经', '古兰经']
+      e.g. [zh p15] Q13 (Part_15__Q13): ['杜哈章', '古兰经', '古兰经', '玛利亚古兰经']
+      e.g. [zh p19] Q2 (Part_19__Q2): ['法蒂赫章', 'Sūrah ash-Shuʿarā’', '古兰经', '古兰经']
+      e.g. [sw p20] Q7 (Part_20__Q7): ['Kwamba alikuwa mshairi', 'Kwamba alikuwa wazimu', 'Kwamba alikuwa mchawi', 'Kwamba alikuwa mchawi']
+      e.g. [tr p28] Q9 (Part_28__Q9): ['Kutsal aylarda', '', '', '']
+      e.g. [bn p46] Q7 (Part_46__Q7): ['উমর ইবনুল খাতাব', '', "সা'দ ইবনে মুয়াদ", '']
+
+### lesson_heading_closer_to_neighbour_title  x9  sev=['Info']
+   combos: 9 | ar:1, fr:1, ms:1, zh:1, tr:1, ur:1, bn:1, fa:2
+   ar/tr/ur/bn -> parts [55]
+   fr/ms -> parts [47]
+   zh -> parts [10]
+   fa -> parts [46, 47]
+      e.g. [ar p55] title 'توزيع القوات في أحد' scores 0.53; part 54 title 'الاستعدادات لغزوة أحد' scores 1.00 against heading 'الاستعدادات الاستراتيجية وتموضع القوات لغزوة أحد'
+      e.g. [fr p47] title 'Les lendemains de Badr' scores 0.45; part 45 title 'La bataille de Badr' scores 1.00 against heading 'Les suites de la bataille de Badr : événements et conséquences'
+      e.g. [ms p47] title 'Kesudahan Badar' scores 0.38; part 45 title 'Perang Badar' scores 1.00 against heading 'Akibat Perang Badar: Peristiwa dan Akibat'
+      e.g. [zh p10] title '伊斯兰教出现之前的社会经济世界' scores 0.43; part 9 title '前伊斯兰阿拉伯社会' scores 0.88 against heading '前伊斯兰阿拉伯半岛的社会经济和伦理景观'
+      e.g. [tr p55] title "Uhud'daki Kuvvet Mevzuatı" scores 0.52; part 54 title 'Uhud Savaşı hazırlıkları' scores 0.91 against heading 'Uhud Savaşı İçin Stratejik Hazırlıklar ve Kuvvet Mevkileri'
+      e.g. [ur p55] title 'احد میں زبردستی ڈسپوزیشن' scores 0.09; part 54 title 'جنگ احد کی تیاریاں' scores 0.81 against heading 'جنگ احد کے لیے سٹریٹیجک تیاریاں اور قوت کا انتظام'
+      e.g. [bn p55] title 'উহুদে ফোর্স ডিসপোজিশন' scores 0.22; part 54 title 'উহুদ যুদ্ধের প্রস্তুতি' scores 0.94 against heading 'উহুদ যুদ্ধের জন্য কৌশলগত প্রস্তুতি এবং শক্তি ব্যবস্থা'
+
+### lesson_broken_table  x7  sev=['Medium']
+   combos: 7 | sw:7
+   sw -> parts [2, 6, 34, 45, 47, 53, 56]
+      e.g. [sw p2] 1 table separator row(s) replaced by '>>' -> table renders as raw pipes
+      e.g. [sw p6] 1 table separator row(s) replaced by '>>' -> table renders as raw pipes
+      e.g. [sw p34] 1 table separator row(s) replaced by '>>' -> table renders as raw pipes
+
+### flashcards_markup_mojibake  x7  sev=['Medium']
+   combos: 7 | fr:5, sw:2
+   fr -> parts [56, 57, 58, 59, 60]
+   sw -> parts [78, 79]
+      e.g. [fr p56] 12x e.g. '": "Qui Hanzala ibn Abî ʿ�\\u001amir atteignit-il au'
+      e.g. [fr p57] 4x e.g. "t Khâlid ibn al-Walîd man�\\u001cuvra-t-il après l'a"
+      e.g. [fr p58] 5x e.g. 'fosses creusées par Abû ʿ�\\u001amir al-Fâsiq comme '
+      e.g. [sw p78] 3x e.g. 'ale Khaybar?", "side2": "�Ali ibn Abi Ṭālib [r].", '
+
+### quiz_explanation_missing  x7  sev=['Low']
+   combos: 2 | ms:1, tr:1
+   ms -> parts [99]
+   tr -> parts [28]
+      e.g. [ms p99] Q3
+      e.g. [ms p99] Q15
+      e.g. [tr p28] Q9
+
+### flashcards_duplicate_front  x7  sev=['Low']
+   combos: 4 | zh:1, ru:1, tr:2
+   zh -> parts [90]
+   ru -> parts [44]
+   tr -> parts [32, 82]
+      e.g. [zh p90] medium deck has 1 duplicate fronts
+      e.g. [zh p90] full deck has 1 duplicate fronts
+      e.g. [ru p44] medium deck has 1 duplicate fronts
+      e.g. [tr p32] medium deck has 5 duplicate fronts
+
+### lesson_honorific_dropped  x6  sev=['Low']
+   combos: 6 | ur:2, fa:4
+   ur -> parts [88, 92]
+   fa -> parts [26, 88, 92, 99]
+      e.g. [ur p88] ﷺ 4 vs en 10
+      e.g. [ur p92] ﷺ 2 vs en 5
+      e.g. [fa p26] ﷺ 9 vs en 20
+
+### title_wrong_script  x5  sev=['Low']
+   combos: 5 | zh:5
+   zh -> parts [70, 73, 85, 86, 90]
+      e.g. [zh p70] '与埃及的通信：Muqawqas' (only 43% of letters are han script)
+      e.g. [zh p73] '与 al-Bahrayn 的通信' (only 31% of letters are han script)
+      e.g. [zh p85] "胡奈因 (Hunayn) 和塔伊夫 (Ta'if) 之战" (only 47% of letters are han script)
+
+### quiz_correct_answer_ambiguous  x5  sev=['High']
+   combos: 4 | zh:1, sw:1, tr:1, bn:1
+   zh -> parts [3]
+   sw -> parts [20]
+   tr -> parts [28]
+   bn -> parts [46]
+      e.g. [zh p3] Q10 matches 2 options
+      e.g. [sw p20] Q7 matches 2 options
+      e.g. [tr p28] Q11 matches 2 options
+      e.g. [bn p46] Q7 matches 2 options
+
+### quiz_empty_question  x5  sev=['High']
+   combos: 1 | tr:1
+   tr -> parts [28]
+      e.g. [tr p28] Q9
+      e.g. [tr p28] Q10
+      e.g. [tr p28] Q11
+
+### lesson_structure_mismatch  x3  sev=['Medium']
+   combos: 3 | id:1, sw:1, ur:1
+   id/sw -> parts [84]
+   ur -> parts [97]
+      e.g. [id p84] block similarity 0.60; headings 16 vs en 16; blocks 90 vs en 99
+      e.g. [sw p84] block similarity 0.68; headings 16 vs en 16; blocks 90 vs en 99
+      e.g. [ur p97] block similarity 0.52; headings 9 vs en 9; blocks 60 vs en 67
+
+### lesson_truncated  x3  sev=['High']
+   combos: 3 | zh:1, tr:1, bn:1
+   zh -> parts [75]
+   tr -> parts [31]
+   bn -> parts [90]
+      e.g. [zh p75] tail 'h al-Umam al-Islāmiyyah | Muḥāḍarāt Tārīkh al-Umam al-Islāmiyyah | 1/146 | 1/146'
+      e.g. [tr p31] tail '\n\n\n\n\n\n\n---\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n---\n\n## Önemli Şartlar\n\n\n\n---\n\n## Temel Çıkarımlar'
+      e.g. [bn p90] tail 'রতে সাহায্য করেছিল এবং আঞ্চলিক জোটগুলির বৃহত্তর পুনর্বিন্যাস করতে অবদান রেখেছিল৷'
+
+### title_placeholder_token  x1  sev=['High']
+   combos: 1 | id:1
+   id -> parts [100]
+      e.g. [id p100] 'Rumah Tangga Nabi XSawsx' (English 'The Household of the Prophet ﷺ')
+
+### title_honorific_dropped  x1  sev=['Low']
+   combos: 1 | id:1
+   id -> parts [100]
+      e.g. [id p100] 'Rumah Tangga Nabi XSawsx' vs en 'The Household of the Prophet ﷺ'
+
+### subtitle_missing_translation  x1  sev=['Low']
+   combos: 1 | ms:1
+   ms -> parts [69]
+      e.g. [ms p69] 'Islam Goes Global'
+
+### lesson_numbers_missing  x1  sev=['Info']
+   combos: 1 | ar:1
+   ar -> parts [85]
+      e.g. [ar p85] en ['000', '10', '110', '12', '24', '25', '26', '40']; missing ['000', '10', '110', '12', '24', '40']
+
+### lesson_length_outlier  x1  sev=['Medium']
+   combos: 1 | tr:1
+   tr -> parts [31]
+      e.g. [tr p31] 4413 vs en 7846 chars = 56%; tr median 98%
+
+### lesson_empty_sections  x1  sev=['High']
+   combos: 1 | tr:1
+   tr -> parts [31]
+      e.g. [tr p31] 2 empty sections e.g. ['## Önemli Şartlar', '## Temel Çıkarımlar']; 4413 chars vs en 7846
+
+### quiz_answer_key_differs_from_english  x1  sev=['High']
+   combos: 1 | sw:1
+   sw -> parts [20]
+      e.g. [sw p20] Q7 (Part_20__Q7): correct option index 2 ('Kwamba alikuwa mchawi') but English index 3 ('That he was a sorcerer')

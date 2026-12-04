@@ -1,0 +1,154 @@
+== p1 PROD en: 9 lines, 892 chars
+   In classical Arabic usage, the term “ʿArab” is connected to the deserts and open, barren lands with little water and vegetation.
+   The Arabian Peninsula is bounded on the west by the Red Sea and the Sinai region.
+   The Arabian Peninsula is bounded on the east by the Arabian Gulf.
+   The Arabian Peninsula is bounded on the south by the Arabian Sea (an extension of the Indian Ocean).
+   The Arabian Peninsula is bounded on the north by the lands of ash-Shām (greater Syria) and part of Iraq.
+   The total area of the Arabian Peninsula is generally estimated at around a million to a million and a quarter square miles.
+   Internally, most of the lands of the Arabian Peninsula consist of deserts and sandy regions.
+   The Arabian Peninsula was connected by land and sea routes to surrounding regions.
+   The coasts and caravan routes of the Arabian Peninsula linked it with nearby lands and distant markets alike.
+== p1 PROD id: 8 lines, 827 chars
+   Dalam penggunaan bahasa Arab klasik, istilah “ʿArab” dikaitkan dengan gurun dan tanah terbuka dan tandus dengan sedikit air dan tumbuh-tumbuhan.
+   Jazirah Arab di sebelah barat dibatasi oleh Laut Merah dan wilayah Sinai.
+   Jazirah Arab di sebelah timur dibatasi oleh Teluk Arab.
+   Jazirah Arab di selatan dibatasi oleh Laut Arab (perpanjangan dari Samudera Hindia).
+   Jazirah Arab di utara dibatasi oleh wilayah Ash-Shām (Suriah Raya) dan sebagian Irak.
+   Luas total Jazirah Arab umumnya diperkirakan sekitar satu juta hingga satu juta seperempat mil persegi.
+   Secara internal, sebagian besar wilayah Jazirah Arab terdiri dari gurun dan daerah berpasir.
+   Jazirah Arab terhubung melalui jalur darat dan laut dengan wilayah sekitarnya.Pesisir dan rute karavan di Semenanjung Arab menghubungkannya dengan dar
+== p1 PROD ar: 9 lines, 635 chars
+   يرتبط لفظ «عرب» في الاستعمال العربي الفصيح بالصحاري والأراضي المكشوفة القاحلة قليلة الماء والنبات.
+   تحدّ شبه الجزيرة العربية من الغرب البحر الأحمر ومنطقة سيناء.
+   تحدّ شبه الجزيرة العربية من الشرق الخليج العربي.
+   تحدّ شبه الجزيرة العربية من الجنوب بحر العرب (امتداد للمحيط الهندي).
+   تحدّ شبه الجزيرة العربية من الشمال بلاد الشام وجزء من العراق.
+   تُقدَّر المساحة الإجمالية لشبه الجزيرة العربية عموماً بنحو مليون إلى مليون وربع ميل مربّع.
+   داخلياً، معظم أراضي شبه الجزيرة صحارٍ ومناطق رملية.
+   اتّصلت شبه الجزيرة العربية بطرق برية وبحرية بالمناطق المحيطة.
+   ربطت سواحل شبه الجزيرة وطرق قوافلها بينها وبين البلاد القريبة والأسواق البعيدة على السواء.
+== p1 HEAD en: 6 lines, 1126 chars
+   Why the setting matters: Studying the Sīrah of the Prophet Muhammad ﷺ alongside its historical setting helps clarify the call from shirk to tawḥīd.
+   The name and the land: In classical Arabic usage, “ʿArab” is connected to the deserts and open, barren lands with little water and vegetation, and mos
+   Boundaries: The Arabian Peninsula is bounded on the west by the Red Sea and the Sinai region, on the east by the Arabian Gulf, on the south by the Ara
+   Area: The total area of the Arabian Peninsula is generally estimated at around a million to a million and a quarter square miles.
+   Terrain and autonomy: The Peninsula’s deserts and harsh terrain limited foreign control and supported local autonomy.
+   Crossroads: Its position at the crossroads of the old world, with land and sea routes along the coasts and caravan roads, enabled trade, cultural cont
+== p1 HEAD id: 6 lines, 1085 chars
+   Mengapa latar penting: Mengkaji Sīrah Nabi Muhammad ﷺ bersama latar sejarahnya membantu memperjelas seruan dari syirik kepada tauḥīd.
+   Nama dan negeri: Dalam pemakaian bahasa Arab klasik, “ʿArab” terkait dengan gurun dan tanah terbuka yang tandus dengan sedikit air dan tumbuhan, dan s
+   Batas-batas: Jazirah Arab berbatas di barat dengan Laut Merah dan kawasan Sinai, di timur dengan Teluk Arab, di selatan dengan Laut Arab (perpanjangan
+   Luas: Luas total Jazirah Arab umumnya diperkirakan sekitar satu juta hingga satu juta seperempat mil persegi.
+   Medan dan otonomi: Gurun dan medan keras Semenanjung itu membatasi kendali asing dan menopang otonomi setempat.
+   Persimpangan: Posisinya di persimpangan dunia lama, dengan jalur darat dan laut di sepanjang pesisir serta jalan kafilah, memungkinkan perdagangan, ko
+== p1 HEAD ar: 6 lines, 855 chars
+   لماذا يهمّ السياق: دراسة سيرة النبي محمد ﷺ إلى جانب سياقها التاريخي تُعين على تبيين الدعوة من الشرك إلى التوحيد.
+   الاسم والأرض: في الاستعمال العربي الكلاسيكي، يرتبط «عرب» بالصحارى والأراضي المفتوحة الجرداء القليلة الماء والنبات، ومعظم شبه الجزيرة العربية صحارٍ ومن
+   الحدود: تحدّ شبه الجزيرة العربية من الغرب البحر الأحمر ومنطقة سيناء، ومن الشرق الخليج العربي، ومن الجنوب بحر العرب (امتداد المحيط الهندي)، ومن الشمال 
+   المساحة: تُقدَّر المساحة الإجمالية لشبه الجزيرة العربية عمومًا بنحو مليون إلى مليون وربع ميل مربع.
+   التضاريس والاستقلال: حدّت صحارى شبه الجزيرة وتضاريسها القاسية من السيطرة الأجنبية ودعمت الاستقلال المحلي.
+   ملتقى الطرق: مكّن موقعها عند ملتقى العالم القديم، بطرق البر والبحر على السواحل وطرق القوافل، من التجارة والاحتكاك الثقافي وانتقال الأفكار الدينية، ورب
+== p1 APP revised en: 6 lines, 1126 chars
+   Why the setting matters: Studying the Sīrah of the Prophet Muhammad ﷺ alongside its historical setting helps clarify the call from shirk to tawḥīd.
+   The name and the land: In classical Arabic usage, “ʿArab” is connected to the deserts and open, barren lands with little water and vegetation, and mos
+   Boundaries: The Arabian Peninsula is bounded on the west by the Red Sea and the Sinai region, on the east by the Arabian Gulf, on the south by the Ara
+   Area: The total area of the Arabian Peninsula is generally estimated at around a million to a million and a quarter square miles.
+   Terrain and autonomy: The Peninsula’s deserts and harsh terrain limited foreign control and supported local autonomy.
+   Crossroads: Its position at the crossroads of the old world, with land and sea routes along the coasts and caravan roads, enabled trade, cultural cont
+== p15 PROD en: 25 lines, 1826 chars
+   He approached the age of forty.
+   He would leave Makkah with simple provisions of food and water and head toward the surrounding hills and ravines.
+   The Cave of Hira is on Mount al-Nur, outside Makkah.
+   According to early seerah accounts, his most frequent retreat was the Cave of Hira on Mount al-Nur, outside Makkah.
+   He would spend successive nights in the Cave of Hira.
+   He would return to Khadijah to replenish his provisions.
+   He especially did this during the month of Ramadan.
+   According to the report of Aishah in the two Sahihs, the beginning of revelation came in the form of true dreams.
+   According to the report of Aishah in the two Sahihs, he would retreat to the Cave of Hira for a number of nights at a time with his provisions.
+   According to the report of Aishah in the two Sahihs, he would return to Khadijah to take more provisions.
+   He returned from the cave and came to Khadijah.
+   He said, “Cover me, cover me.”
+   Khadijah then took him to her cousin Waraqah ibn Nawfal.
+   Waraqah ibn Nawfal had embraced the Christian faith.
+== p15 PROD id: 23 lines, 1868 chars
+   Dia mendekati usia empat puluh.
+   Dia akan meninggalkan Makkah dengan bekal makanan dan air sederhana dan menuju ke bukit dan jurang di sekitarnya.
+   Gua Hira terletak di Gunung al-Nur, di luar Makkah.
+   Menurut catatan seerah awal, tempat peristirahatannya yang paling sering adalah Gua Hira di Gunung al-Nur, di luar Makkah.
+   Dia menghabiskan malam-malam berturut-turut di Gua Hira.
+   Dia akan kembali ke Khadijah untuk mengisi kembali perbekalannya.
+   Hal ini terutama dilakukannya saat bulan Ramadhan.
+   Menurut riwayat Aisyah dalam dua Shahih, awal mula turunnya wahyu berupa mimpi yang nyata.
+   Menurut riwayat Aisyah dalam dua Sahih, beliau akan mengasingkan diri ke Gua Hira selama beberapa malam sekaligus dengan bekalnya.Menurut riwayat Aisy
+   Dia kembali dari gua dan mendatangi Khadijah.
+   Dia berkata, “Lindungi aku, lindungi aku.”
+   Khadijah kemudian membawanya menemui sepupunya Waraqah bin Naufal.
+   Waraqah bin Naufal telah memeluk agama Nasrani.
+   Waraqah ibn Naufal akan menulis dari Injil dalam bahasa Arab.
+== p15 PROD ar: 25 lines, 1115 chars
+   اقترب من سن الأربعين.
+   كان يخرج من مكة بزاد يسير من طعام وماء ويتجه إلى الجبال والشعاب المحيطة.
+   غار حراء في جبل النور خارج مكة.
+   بحسب روايات السيرة المبكرة كان أكثر معتزلاته غار حراء في جبل النور خارج مكة.
+   كان يقضي ليالي متتابعة في غار حراء.
+   وكان يرجع إلى خديجة ليزوّد زاده.
+   وكان يفعل ذلك خاصة في شهر رمضان.
+   بحسب رواية عائشة في الصحيحين كان بدء الوحي الرؤيا الصادقة.
+   بحسب رواية عائشة في الصحيحين كان يتحنث في غار حراء ليالي ذوات عدد وزاده معه.
+   بحسب رواية عائشة في الصحيحين كان يرجع إلى خديجة فيتزوّد لمثلها.
+   رجع من الغار فأتى خديجة.
+   قال: «زملوني زملوني».
+   ثم أخذته خديجة إلى ابن عمها ورقة بن نوفل.
+   كان ورقة بن نوفل قد تنصر.
+== p15 HEAD en: 10 lines, 1075 chars
+   Age of forty: As he approached forty, seclusion became beloved to him. It prepared him for prophethood and turned his heart toward his Lord.
+   Cave of Hira: His usual retreat was the Cave of Hira on Mount al-Nur, outside Makkah.
+   Retreats in Hira: He stayed for successive nights, especially in Ramadan, returning to Khadijah to replenish his provisions.
+   True dreams: The beginning of revelation came as true dreams, as clear as the break of dawn.
+   First revelation: In the cave the angel commanded “Read” three times, then recited the opening of Surah al-‘Alaq.
+   Khadijah’s support: He returned trembling and said, “Cover me, cover me.” She reassured him and took him to Waraqah.
+   Waraqah’s testimony: Waraqah named the visitor the Namus sent to Musa, and said the Prophet’s people would drive him out.
+   The pause: Revelation then ceased for a time, and that pause grieved him.
+   Public call: After the pause, the opening of Surah al-Muddaththir told him to arise and warn.
+   Surah al-Duha: When he was mocked for missing the night prayer, Allah revealed Surah al-Duha to reassure him.
+== p15 HEAD id: 10 lines, 1190 chars
+   Usia empat puluh: Ketika dia mendekati usia empat puluh, menyendiri menjadi dicintainya. Hal itu mempersiapkannya bagi kenabian dan mengarahkan hatiny
+   Gua Hira: Tempat menyendirinya yang biasa adalah Gua Hira di Gunung al-Nur, di luar Makkah.
+   Khalwat di Hira: Dia tinggal selama malam-malam berturut-turut, terutama pada Ramadan, kembali kepada Khadijah untuk mengisi kembali bekalnya.
+   Mimpi yang benar: Awal wahyu datang sebagai mimpi yang benar, sejelas terbitnya fajar.
+   Wahyu pertama: Di dalam gua malaikat memerintahkan “Bacalah” tiga kali, lalu membacakan pembukaan Surah al-‘Alaq.
+   Dukungan Khadijah: Dia kembali dalam keadaan gemetar dan berkata, “Selimutilah aku, selimutilah aku.” Khadijah menenangkannya dan membawanya kepada Wa
+   Kesaksian Waraqah: Waraqah menamai pengunjung itu Namus yang diutus kepada Musa, dan mengatakan bahwa kaum Nabi akan mengusirnya.
+   Jeda: Wahyu kemudian terhenti untuk suatu waktu, dan jeda itu mendukakannya.
+   Seruan terbuka: Setelah jeda, pembukaan Surah al-Muddaththir menyuruhnya bangkit dan memberi peringatan.
+   Surah al-Duha: Ketika dia diejek karena tertinggal salat malam, Allah menurunkan Surah al-Duha untuk menenangkannya.
+== p15 HEAD ar: 10 lines, 718 chars
+   سن الأربعين: كلما اقترب من الأربعين، صار الخلاء محبوبًا إليه. هيّأه ذلك للنبوة ووجّه قلبه إلى ربه.
+   غار حراء: كان معتاده غار حراء في جبل النور، خارج مكة.
+   الخلوات في حراء: كان يمكث ليالي متوالية، ولا سيما في رمضان، ويعود إلى خديجة ليتزود.
+   الرؤيا الصادقة: كان بدء الوحي رؤيا صادقة، واضحة كفلق الصبح.
+   الوحي الأول: في الغار أمره الملك «اقرأ» ثلاث مرات، ثم تلا فاتحة سورة العلق.
+   مساندة خديجة: عاد يرتجف وقال: «زمّلوني، زمّلوني». طمأنته وأخذته إلى ورقة.
+   شهادة ورقة: سمّى ورقة الزائر الناموس الذي أُرسل إلى موسى، وقال إن قوم النبي سيخرجونه.
+   الفترة: ثم فتر الوحي زمنًا، فحزنه تلك الفترة.
+   الدعوة العلنية: بعد الفترة، أمرته فاتحة سورة المدثر أن يقوم فينذر.
+   سورة الضحى: لما سُخر منه لتركه صلاة الليل، أنزل الله سورة الضحى ليطمئنه.
+== p15 APP revised en: 10 lines, 1075 chars
+   Age of forty: As he approached forty, seclusion became beloved to him. It prepared him for prophethood and turned his heart toward his Lord.
+   Cave of Hira: His usual retreat was the Cave of Hira on Mount al-Nur, outside Makkah.
+   Retreats in Hira: He stayed for successive nights, especially in Ramadan, returning to Khadijah to replenish his provisions.
+   True dreams: The beginning of revelation came as true dreams, as clear as the break of dawn.
+   First revelation: In the cave the angel commanded “Read” three times, then recited the opening of Surah al-‘Alaq.
+   Khadijah’s support: He returned trembling and said, “Cover me, cover me.” She reassured him and took him to Waraqah.
+   Waraqah’s testimony: Waraqah named the visitor the Namus sent to Musa, and said the Prophet’s people would drive him out.
+   The pause: Revelation then ceased for a time, and that pause grieved him.
+   Public call: After the pause, the opening of Surah al-Muddaththir told him to arise and warn.
+   Surah al-Duha: When he was mocked for missing the night prayer, Allah revealed Surah al-Duha to reassure him.
+
+PROD fact line counts per language (sum over 100 parts): {'en': 4506, 'ar': 4506, 'fr': 4506, 'id': 4120, 'ms': 4120, 'zh': 4120, 'ru': 4120, 'sw': 4120, 'es': 4120, 'de': 4120, 'tr': 4109, 'hi': 4120, 'ur': 4120, 'bn': 4120, 'fa': 4120}
+PROD HEAD en == app revised for 0 parts
+PROD en duplicate fact lines: 0
+
+HEAD fact line counts per language (sum over 100 parts): {'en': 1072, 'ar': 1072, 'fr': 1072, 'id': 1072, 'ms': 1072, 'zh': 1072, 'ru': 1072, 'sw': 1072, 'es': 1072, 'de': 1072, 'tr': 1072, 'hi': 1072, 'ur': 1072, 'bn': 1072, 'fa': 1072}
+HEAD HEAD en == app revised for 100 parts
+HEAD en duplicate fact lines: 0

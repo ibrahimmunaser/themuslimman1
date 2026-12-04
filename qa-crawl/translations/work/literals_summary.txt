@@ -1,0 +1,71 @@
+literal candidates: 2747
+  NOT-IN-TABLE                     ui_ctx=False 1335
+  NOT-IN-TABLE                     ui_ctx=True  887
+  IN-TABLE-BUT-CHECK-CALLSITE      ui_ctx=False 266
+  TRANSLATED                       ui_ctx=True  187
+  IN-TABLE-BUT-CHECK-CALLSITE      ui_ctx=True  46
+  TRANSLATED                       ui_ctx=False 26
+
+per file NOT-IN-TABLE:
+   349 lib/core/data/parts_data.dart
+   298 lib/features/dua_library/data/content/personal_needs_content.dart
+   245 lib/features/reference/data/reference_data.dart
+   208 lib/core/data/parts_titles_fr.dart
+   208 lib/features/dua_library/data/content/occasions_content.dart
+   174 lib/features/dua_library/data/content/daily_life_content.dart
+   165 lib/features/dua_library/data/content/salah_remembrance_content.dart
+   119 lib/features/dua_library/data/dua_taxonomy.dart
+    59 lib/features/profile/screens/legal_text_screen.dart
+    42 lib/features/salah/screens/debug_prayer_screen.dart
+    39 lib/features/dua_library/data/content/morning_evening_content.dart
+    38 lib/features/salah/models/dua.dart
+    38 lib/features/salah/screens/diagnostics_screen.dart
+    34 lib/features/reference/screens/reference_detail_screen.dart
+    31 lib/features/dua_library/data/content/after_salah_content.dart
+    25 lib/features/salah/utils/app_strings.dart
+    14 lib/features/salah/utils/quran_l10n.dart
+    11 lib/features/salah/models/prayer_settings.dart
+     9 lib/features/course/widgets/prophet_facts_section.dart
+     9 lib/features/salah/screens/dua_reminders_screen.dart
+     8 lib/features/salah/services/local_notification_service.dart
+     7 lib/features/salah/screens/quran_hub_screen.dart
+     5 lib/features/onboarding/screens/dua_feature_intro_screen.dart
+     5 lib/features/profile/screens/profile_screen.dart
+     5 lib/features/salah/services/city_database.dart
+     5 lib/features/salah/services/quran_api_service.dart
+     4 lib/core/error_reporter.dart
+     4 lib/features/salah/screens/home_screen.dart
+     4 lib/features/salah/state/app_controller.dart
+     4 lib/features/tour/app_tour.dart
+     3 lib/core/providers/part_provider.dart
+     3 lib/features/dua_library/models/dua_library_models.dart
+     3 lib/features/dua_library/screens/dua_entry_detail_screen.dart
+     3 lib/features/salah/screens/settings_screen.dart
+     2 lib/core/widgets/subscription_legal_text.dart
+     2 lib/features/auth/screens/signup_screen.dart
+     2 lib/features/certificate/screens/certificate_screen.dart
+     2 lib/features/course/widgets/video_tab.dart
+     2 lib/features/dashboard/screens/dashboard_screen.dart
+     2 lib/features/onboarding/screens/intro_screen.dart
+     2 lib/features/salah/config/app_config.dart
+     2 lib/features/salah/screens/manual_location_screen.dart
+     2 lib/features/salah/screens/privacy_policy_screen.dart
+     2 lib/features/salah/services/beep_player.dart
+     2 lib/features/salah/services/prayer_time_service.dart
+     2 lib/features/salah/services/tafsir_service.dart
+     2 lib/features/salah/services/timezone_service.dart
+     2 lib/features/salah/utils/athan_sound_picker.dart
+     2 lib/features/salah/utils/formatting.dart
+     2 lib/main.dart
+     1 lib/core/models/part_model.dart
+     1 lib/core/network/cookie_helper_native.dart
+     1 lib/core/widgets/animated_splash.dart
+     1 lib/features/course/data/revised_key_facts.dart
+     1 lib/features/course/screens/course_screen.dart
+     1 lib/features/salah/guard_main.dart
+     1 lib/features/salah/salah_section.dart
+     1 lib/features/salah/screens/app_guard_screen.dart
+     1 lib/features/salah/screens/full_quran_screen.dart
+     1 lib/features/salah/screens/qibla_screen.dart
+     1 lib/features/salah/screens/surah_reader_screen.dart
+     1 lib/features/salah/services/ios_alarmkit_service.dart

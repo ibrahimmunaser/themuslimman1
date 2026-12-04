@@ -1,0 +1,1 @@
+{"path": "/api/assets/signed-url?key=slides-presented/Part%2016/Part_16_Slide_001_watermarked.png&partNumber=16", "status": 401, "headers": {"content-type": "application/json", "cache-control": "private, no-store", "x-vercel-cache": "MISS"}, "body": "{\"error\":\"Authentication required\"}", "fetched_at": 1796057392.900347}

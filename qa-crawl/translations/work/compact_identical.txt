@@ -1,0 +1,256 @@
+identical: 61 keys
+salah._p | Qibla | EN='Qibla'
+    fr: 'Qibla'  <hand>
+    de: 'Qibla'  <hand>
+salah._p | Latitude | EN='Latitude'
+    fr: 'Latitude'  <hand>
+salah._p | Longitude | EN='Longitude'
+    fr: 'Longitude'  <hand>
+salah._p | Duha | EN='Duha'
+    es: 'Duha'  <hand>
+    de: 'Duha'  <hand>
+salah._p | Asr | EN='Asr'
+    fr: 'Asr'  <hand>
+    es: 'Asr'  <hand>
+    de: 'Asr'  <hand>
+salah._p | Maghrib | EN='Maghrib'
+    ms: 'Maghrib'  <hand>
+salah._p | Isha | EN='Isha'
+    es: 'Isha'  <hand>
+salah._p | Actions | EN='Actions'
+    fr: 'Actions'  <hand>
+salah._p | Latitude, longitude | EN='Latitude, longitude'
+    fr: 'Latitude, longitude'  <hand>
+salah.morePhrases | Adhan | EN='Adhan'
+    fr: 'Adhan'  <hand>
+    es: 'Adhan'  <hand>
+    de: 'Adhan'  <hand>
+salah.morePhrases | Umm al-Qura (Makkah) | EN='Umm al-Qura (Makkah)'
+    id: 'Umm al-Qura (Makkah)'  <hand>
+    ms: 'Umm al-Qura (Makkah)'  <hand>
+salah.morePhrases | Diyanet (Turkiye) | EN='Diyanet (Turkiye)'
+    ms: 'Diyanet (Turkiye)'  <hand>
+salah.morePhrases | JAKIM (Malaysia) | EN='JAKIM (Malaysia)'
+    id: 'JAKIM (Malaysia)'  <hand>
+    ms: 'JAKIM (Malaysia)'  <hand>
+    sw: 'JAKIM (Malaysia)'  <hand>
+    de: 'JAKIM (Malaysia)'  <hand>
+salah.morePhrases | Kemenag (Indonesia) | EN='Kemenag (Indonesia)'
+    id: 'Kemenag (Indonesia)'  <hand>
+    ms: 'Kemenag (Indonesia)'  <hand>
+    sw: 'Kemenag (Indonesia)'  <hand>
+    es: 'Kemenag (Indonesia)'  <hand>
+salah.morePhrases | Hanafi | EN='Hanafi'
+    id: 'Hanafi'  <hand>
+    ms: 'Hanafi'  <hand>
+    sw: 'Hanafi'  <hand>
+    de: 'Hanafi'  <hand>
+salah.morePhrases | Notifications | EN='Notifications'
+    fr: 'Notifications'  <hand>
+salah.extraPhrases | Sahih Muslim | EN='Sahih Muslim'
+    fr: 'Sahih Muslim'  <hand>
+    id: 'Sahih Muslim'  <hand>
+    ms: 'Sahih Muslim'  <hand>
+    zh: 'Sahih Muslim'  <hand>
+    ru: 'Sahih Muslim'  <hand>
+    sw: 'Sahih Muslim'  <hand>
+    es: 'Sahih Muslim'  <hand>
+    de: 'Sahih Muslim'  <hand>
+    tr: 'Sahih Muslim'  <hand>
+    hi: 'Sahih Muslim'  <hand>
+    ur: 'Sahih Muslim'  <hand>
+    bn: 'Sahih Muslim'  <hand>
+    fa: 'Sahih Muslim'  <hand>
+salah.extraPhrases | Sunan Ibn Majah | EN='Sunan Ibn Majah'
+    fr: 'Sunan Ibn Majah'  <hand>
+    ms: 'Sunan Ibn Majah'  <hand>
+    sw: 'Sunan Ibn Majah'  <hand>
+    es: 'Sunan Ibn Majah'  <hand>
+    de: 'Sunan Ibn Majah'  <hand>
+salah.extraPhrases | Sahih Muslim 963a | EN='Sahih Muslim 963a'
+    fr: 'Sahih Muslim 963a'  <hand>
+    id: 'Sahih Muslim 963a'  <hand>
+    ms: 'Sahih Muslim 963a'  <hand>
+    zh: 'Sahih Muslim 963a'  <hand>
+    ru: 'Sahih Muslim 963a'  <hand>
+    sw: 'Sahih Muslim 963a'  <hand>
+    es: 'Sahih Muslim 963a'  <hand>
+    de: 'Sahih Muslim 963a'  <hand>
+    tr: 'Sahih Muslim 963a'  <hand>
+    hi: 'Sahih Muslim 963a'  <hand>
+    ur: 'Sahih Muslim 963a'  <hand>
+    bn: 'Sahih Muslim 963a'  <hand>
+    fa: 'Sahih Muslim 963a'  <hand>
+salah.extraPhrases | Sahih Muslim 920a | EN='Sahih Muslim 920a'
+    fr: 'Sahih Muslim 920a'  <hand>
+    id: 'Sahih Muslim 920a'  <hand>
+    ms: 'Sahih Muslim 920a'  <hand>
+    zh: 'Sahih Muslim 920a'  <hand>
+    ru: 'Sahih Muslim 920a'  <hand>
+    sw: 'Sahih Muslim 920a'  <hand>
+    es: 'Sahih Muslim 920a'  <hand>
+    de: 'Sahih Muslim 920a'  <hand>
+    tr: 'Sahih Muslim 920a'  <hand>
+    hi: 'Sahih Muslim 920a'  <hand>
+    ur: 'Sahih Muslim 920a'  <hand>
+    bn: 'Sahih Muslim 920a'  <hand>
+    fa: 'Sahih Muslim 920a'  <hand>
+salah.extraPhrases | 1 minute | EN='1 minute'
+    fr: '1 minute'  <hand>
+salah.extraPhrases | Sahih Muslim 2733 | EN='Sahih Muslim 2733'
+    fr: 'Sahih Muslim 2733'  <hand>
+    id: 'Sahih Muslim 2733'  <hand>
+    ms: 'Sahih Muslim 2733'  <hand>
+    zh: 'Sahih Muslim 2733'  <hand>
+    ru: 'Sahih Muslim 2733'  <hand>
+    sw: 'Sahih Muslim 2733'  <hand>
+    es: 'Sahih Muslim 2733'  <hand>
+    de: 'Sahih Muslim 2733'  <hand>
+    tr: 'Sahih Muslim 2733'  <hand>
+    hi: 'Sahih Muslim 2733'  <hand>
+    ur: 'Sahih Muslim 2733'  <hand>
+    bn: 'Sahih Muslim 2733'  <hand>
+    fa: 'Sahih Muslim 2733'  <hand>
+salah.extraPhrases | Sahih Muslim 1631 | EN='Sahih Muslim 1631'
+    fr: 'Sahih Muslim 1631'  <hand>
+    id: 'Sahih Muslim 1631'  <hand>
+    ms: 'Sahih Muslim 1631'  <hand>
+    zh: 'Sahih Muslim 1631'  <hand>
+    ru: 'Sahih Muslim 1631'  <hand>
+    sw: 'Sahih Muslim 1631'  <hand>
+    es: 'Sahih Muslim 1631'  <hand>
+    de: 'Sahih Muslim 1631'  <hand>
+    tr: 'Sahih Muslim 1631'  <hand>
+    hi: 'Sahih Muslim 1631'  <hand>
+    ur: 'Sahih Muslim 1631'  <hand>
+    bn: 'Sahih Muslim 1631'  <hand>
+    fa: 'Sahih Muslim 1631'  <hand>
+salah.extraPhrases | Edit | EN='Edit'
+    id: 'Edit'  <hand>
+    ms: 'Edit'  <hand>
+salah.extraPhrases | Name | EN='Name'
+    de: 'Name'  <hand>
+salah.extraPhrases | Adhan 1 | EN='Adhan 1'
+    fr: 'Adhan 1'  <hand>
+    es: 'Adhan 1'  <hand>
+    de: 'Adhan 1'  <hand>
+salah.extraPhrases | Adhan 2 | EN='Adhan 2'
+    fr: 'Adhan 2'  <hand>
+    es: 'Adhan 2'  <hand>
+    de: 'Adhan 2'  <hand>
+salah.extraPhrases | Adhan 3 | EN='Adhan 3'
+    fr: 'Adhan 3'  <hand>
+    es: 'Adhan 3'  <hand>
+    de: 'Adhan 3'  <hand>
+salah.extraPhrases | Vibration | EN='Vibration'
+    fr: 'Vibration'  <hand>
+    de: 'Vibration'  <hand>
+salah.templates | _minWord | EN='minutes'
+    fr: 'minutes'  <hand>
+salah.templates | _verWord | EN='Version'
+    fr: 'Version'  <hand>
+    de: 'Version'  <hand>
+salah.templates | _mWord | EN='M'
+    fr: 'M'  <hand>
+    es: 'M'  <hand>
+salah.templates | _hWord | EN='h'
+    fr: 'h'  <hand>
+    es: 'h'  <hand>
+salah.templates | _minShort | EN='m'
+    id: 'm'  <hand>
+    ms: 'm'  <hand>
+salah.templates | _inTpl | EN='in {t}'
+    de: 'in {t}'  <hand>
+salah.templates | _prayerNames.Fajr | EN='Fajr'
+    fr: 'Fajr'  <hand>
+    es: 'Fajr'  <hand>
+salah.templates | _prayerNames.Dhuhr | EN='Dhuhr'
+    fr: 'Dhuhr'  <hand>
+    es: 'Dhuhr'  <hand>
+    de: 'Dhuhr'  <hand>
+salah.templates | _prayerNames.Asr | EN='Asr'
+    fr: 'Asr'  <hand>
+    es: 'Asr'  <hand>
+    de: 'Asr'  <hand>
+salah.templates | _prayerNames.Maghrib | EN='Maghrib'
+    fr: 'Maghrib'  <hand>
+    ms: 'Maghrib'  <hand>
+    es: 'Maghrib'  <hand>
+    de: 'Maghrib'  <hand>
+salah.templates | _prayerNames.Isha | EN='Isha'
+    fr: 'Isha'  <hand>
+    sw: 'Isha'  <hand>
+    es: 'Isha'  <hand>
+    de: 'Isha'  <hand>
+salah.templates | _units[0] | EN='h'
+    fr: 'h'  <hand>
+    es: 'h'  <hand>
+salah.templates | _units[1] | EN='m'
+    id: 'm'  <hand>
+    ms: 'm'  <hand>
+salah.templates | _units[2] | EN='s'
+    fr: 's'  <hand>
+    ms: 's'  <hand>
+    es: 's'  <hand>
+salah.templates | _hijriMonth[0] | EN='Muharram'
+    id: 'Muharram'  <hand>
+    ms: 'Muharram'  <hand>
+    sw: 'Muharram'  <hand>
+salah.templates | _hijriMonth[1] | EN='Safar'
+    fr: 'Safar'  <hand>
+    id: 'Safar'  <hand>
+    ms: 'Safar'  <hand>
+    sw: 'Safar'  <hand>
+salah.templates | _hijriMonth[6] | EN='Rajab'
+    fr: 'Rajab'  <hand>
+    id: 'Rajab'  <hand>
+    sw: 'Rajab'  <hand>
+salah.templates | _hijriMonth[8] | EN='Ramadan'
+    fr: 'Ramadan'  <hand>
+    id: 'Ramadan'  <hand>
+    ms: 'Ramadan'  <hand>
+salah.templates | _hijriMonth[9] | EN='Shawwal'
+    sw: 'Shawwal'  <hand>
+quran_strings | bySurah | EN='Surah'
+    id: 'Surah'  <hand>
+    ms: 'Surah'  <hand>
+quran_strings | byJuz | EN='Juz'
+    fr: 'Juz'  <hand>
+    id: 'Juz'  <hand>
+quran_strings | tafsir | EN='Tafsir'
+    fr: 'Tafsir'  <hand>
+    id: 'Tafsir'  <hand>
+    ms: 'Tafsir'  <hand>
+    es: 'Tafsir'  <hand>
+    de: 'Tafsir'  <hand>
+quran_strings | hasanatNote | EN='+{n} hasanat, in shaa Allah'
+    fr: '+{n} hasanat, in shaa Allah'  <hand>
+quran_strings | hasanat | EN='Hasanat'
+    fr: 'Hasanat'  <hand>
+    id: 'Hasanat'  <hand>
+    ms: 'Hasanat'  <hand>
+    es: 'Hasanat'  <hand>
+    de: 'Hasanat'  <hand>
+quran_strings | pages | EN='Pages'
+    fr: 'Pages'  <hand>
+quran_strings | juz | EN='Juz'
+    fr: 'Juz'  <hand>
+    id: 'Juz'  <hand>
+dua_taxonomy | guidance | EN='Guidance'
+    fr: 'Guidance'  <hand>
+dua_taxonomy | istikhara | EN='Istikhara'
+    sw: 'Istikhara'  <hand>
+    es: 'Istikhara'  <hand>
+    de: 'Istikhara'  <hand>
+dua_taxonomy | laylat_al_qadr | EN='Laylat al-Qadr'
+    fr: 'Laylat al-Qadr'  <hand>
+    es: 'Laylat al-Qadr'  <hand>
+    de: 'Laylat al-Qadr'  <hand>
+dua_taxonomy | protection | EN='Protection'
+    fr: 'Protection'  <hand>
+dua_taxonomy | talbiyah | EN='Talbiyah'
+    fr: 'Talbiyah'  <hand>
+    id: 'Talbiyah'  <hand>
+    es: 'Talbiyah'  <hand>
+dua_taxonomy | wudu | EN='Wudu'
+    id: 'Wudu'  <hand>

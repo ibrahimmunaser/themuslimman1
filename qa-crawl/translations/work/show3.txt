@@ -1,0 +1,48 @@
+## facts.facts | facts#33.clean_fact (L0)
+  en [hand]: 'The Prophet ﷺ allowed Abyssinians to display spear-play in the mosque and shielded Aisha رضي الله عنها as she watched.'
+  ar [hand]: 'أذن النبي ﷺ للحبشة باللعب بالحراب في المسجد وستر عائشة وهي تنظر.'
+  fr [hand]: "Le Prophète ﷺ a permis aux Abyssins de jouer avec la lance dans la mosquée et a protégé Aisha رضي الله عنها pendant qu'elle regardait."
+  id [hand]: 'Nabi ﷺ mengizinkan penduduk Abyssinia untuk menampilkan permainan tombak di masjid dan melindungi Aisha رضي الله عنها saat dia menonton.'
+  ms [hand]: 'Nabi ﷺ membenarkan orang Habsyah mempamerkan permainan lembing di masjid dan melindungi Aisha رضي الله عنها ketika dia menonton.'
+  zh [hand]: '先知 ﷺ 允许阿比西尼亚人在清真寺内表演矛术，并在艾莎观看时保护她。'
+  ru [hand]: 'Пророк ﷺ позволил абиссинцам устроить игру на копьях в мечети и прикрыл Аишу رضي الله عنها, пока она наблюдала.'
+  sw [hand]: 'Mtume ﷺ aliwaruhusu Wahabeshi kuonyesha mchezo wa mikuki msikitini na akamkinga Aisha رضي الله عنها huku akitazama.'
+  es [hand]: 'El Profeta ﷺ permitió a los abisinios exhibir juegos de lanzas en la mezquita y protegió a Aisha رضي الله عنها mientras observaba.'
+  de [hand]: 'Der Prophet ﷺ erlaubte den Abessiniern, in der Moschee Speerspiele zu zeigen, und schützte Aisha رضي الله عنها, während sie zusah.'
+  tr [hand]: "Peygamber ﷺ, Habeşlilerin camide mızrak oyunu sergilemelerine izin verdi ve onu izlerken Aisha رضي الله عنها'yı korudu."
+  hi [hand]: 'पैगंबर ﷺ ने एबिसिनियों को मस्जिद में भाला-खेल प्रदर्शित करने की अनुमति दी और आयशा رضي الله عنها को उसके देखते ही ढाल दिया।'
+  ur [hand]: 'پیغمبر ﷺ نے حبشیوں کو مسجد میں نیزہ بازی کا مظاہرہ کرنے کی اجازت دی اور عائشہ رضی اللہ عنہا کو دیکھتے ہی ان کی حفاظت کی۔'
+  bn [hand]: 'নবী ﷺ আবিসিনিয়ানদের মসজিদে বর্শা খেলা প্রদর্শনের অনুমতি দিয়েছিলেন এবং আয়েশা رضي الله عنهa দেখার সাথে সাথে তাকে রক্ষা করেছিলেন।'
+  fa [hand]: 'پیامبر ﷺ به حبشی\u200cها اجازه داد تا در مسجد نیزه\u200cبازی کنند و عایشه رضي الله عنهA را در حین تماشا سپر کرد.'
+## facts.facts | facts#125.clean_fact (L0)
+  en [hand]: 'The Prophet ﷺ and Aisha رضي الله عنها would perform ghusl together from one vessel.'
+  ar [hand]: 'كان النبي ﷺ وعائشة رضي الله عنها يغتسلان من إناء واحد.'
+  fr [hand]: "Le Prophète ﷺ et Aïcha رضي الله عنها effectuaient ensemble le ghusl à partir d'un même récipient."
+  id [hand]: 'Nabi ﷺ dan Aisha رضي الله عنها akan mandi bersama dari satu wadah.'
+  ms [hand]: 'Nabi ﷺ dan Aisyah رضي الله عنها akan mandi bersama dari satu bejana.'
+  zh [hand]: '先知 ﷺ 和艾莎 رضي الله عنهâ 将在一艘船上一起进行大净。'
+  ru [hand]: 'Пророк ﷺ и Аиша رضي الله عنها совершали полное омовение вместе из одного сосуда.'
+  sw [hand]: 'Mtume ﷺ na Aisha رضي الله عنها wangefanya ghusl pamoja kutoka kwenye chombo kimoja.'
+  es [hand]: 'El Profeta ﷺ y Aisha رضي الله عنها realizaban ghusl juntos desde un solo recipiente.'
+  de [hand]: 'Der Prophet ﷺ und Aisha رضي الله عنها würden Ghusl gemeinsam von einem Gefäß aus durchführen.'
+  tr [hand]: 'Peygamber ﷺ ve Aisha رضي الله عنها bir tekneden birlikte gusül ederlerdi.'
+  hi [hand]: 'पैगंबर ﷺ और आयशा رضي الله عنها एक बर्तन से एक साथ ग़ुस्ल करेंगे।'
+  ur [hand]: 'نبی کریم صلی اللہ علیہ وسلم اور عائشہ رضی اللہ عنہا ایک ہی برتن سے غسل کرتے تھے۔'
+  bn [hand]: 'নবী ﷺ এবং আয়েশা XRadiallahxa এক পাত্র থেকে একসাথে গোসল করতেন।'
+  fa [hand]: 'پیامبر ﷺ و عایشه رضي الله عنهa با هم از یک ظرف غسل می کردند.'
+## facts.facts | facts#222.clean_fact (L0)
+  en [hand]: "the Prophet ﷺ stood for a passing Jewish funeral and said, 'Is it not a soul?'"
+  ar [hand]: 'قام النبي ﷺ لجنازة يهودي وقال: «أليست نفسًا؟»'
+  fr [hand]: "le Prophète ﷺ représentait un enterrement juif passager et dit : « N'est-ce pas une âme ?"
+  id [hand]: "Nabi ﷺ berdiri di depan pemakaman Yahudi dan berkata, 'Bukankah itu jiwa?'"
+  ms [hand]: "Nabi ﷺ berdiri untuk pengebumian Yahudi yang lalu dan berkata, 'Bukankah itu roh?'"
+  zh [hand]: '先知 ﷺ 站在路过的犹太葬礼上说道：“这不是灵魂吗？”'
+  ru [hand]: 'Пророк ﷺ стоял на проходящих еврейских похоронах и сказал: «Разве это не душа?»'
+  sw [hand]: "Mtume ﷺ alisimama kwa ajili ya mazishi ya Kiyahudi yaliyokuwa yakipita na akasema, 'Je, si roho?'"
+  es [hand]: "El Profeta ﷺ se paró en un funeral judío que pasaba y dijo: '¿No es un alma?'"
+  de [hand]: 'Der Prophet ﷺ stand vor einer vorbeiziehenden jüdischen Beerdigung und sagte: „Ist es nicht eine Seele?“'
+  tr [hand]: "Peygamber ﷺ, geçmekte olan bir Yahudi cenazesinin yanında durdu ve şöyle dedi: 'Bu bir ruh değil mi?'"
+  hi [hand]: "पैगंबर ﷺ एक गुजरते हुए यहूदी अंतिम संस्कार के लिए खड़े हुए और कहा, 'क्या यह एक आत्मा नहीं है?'"
+  ur [hand]: "پیغمبر ﷺ ایک گزرتے ہوئے یہودی کے جنازے کے لیے کھڑے ہوئے اور فرمایا، 'کیا یہ روح نہیں ہے؟'"
+  bn [hand]: "নবী ﷺ একটি ক্ষণস্থায়ী ইহুদি অন্ত্যেষ্টিক্রিয়ার জন্য দাঁড়িয়ে বললেন, 'এটা কি আত্মা নয়?'"
+  fa [hand]: 'پیامبر ﷺ برای تشییع جنازه یهودی در حال گذر ایستاد و گفت: "آیا روح نیست؟"'

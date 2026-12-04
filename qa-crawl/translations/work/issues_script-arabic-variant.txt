@@ -1,0 +1,80 @@
+script-arabic-variant: 19
+by lang: {'ur': 8, 'fa': 11}
+by source: {'app_strings': 2, 'pack.phrases': 4, 'salah.morePhrases': 2, 'salah.templates': 1, 'facts.facts': 6, 'facts.prophecies': 1, 'parts_data': 3}
+
+[ur] app_strings | tipListenGoBody | L2306
+   EN: Use the audio version while commuting or doing other tasks to reinforce what you learned.
+   ur: جو کچھ آپ نے سیکھا ہے اسے تقویت دینے کے لیے سفر کرتے وقت یا دوسرے کام کرتے وقت آڈیو ورژن استعمال کریں۔
+   -> Persian-only letter ژ in Urdu
+[ur] app_strings | versionLabel | L3239
+   EN: Version {v}
+   ur: ورژن {v}
+   -> Persian-only letter ژ in Urdu
+[fa] pack.phrases | Pre-Islamic Arabian Society | L0
+   EN: Pre-Islamic Arabian Society
+   fa: جامعه عرب جاهليت
+   -> Arabic-form letters (ي ك ى ة) in fa: ي×1
+[fa] pack.phrases | The Conversions of Hamzah and Umar رضي الله عنهما | L0
+   EN: The Conversions of Hamzah and Umar رضي الله عنهما
+   fa: تبدیل حمزه و عمر رضي الله عنهما
+   -> Arabic-form letters (ي ك ى ة) in fa: ي×1
+[fa] pack.phrases | The Farewell Pilgrimage | L0
+   EN: The Farewell Pilgrimage
+   fa: حجة الوداع
+   -> Arabic-form letters (ي ك ى ة) in fa: ة×1
+[ur] pack.phrases | The strategic deliberation before Uhud — the Prophet's vision, the deb | L0
+   EN: The strategic deliberation before Uhud — the Prophet's vision, the debate over fighting inside or outside Madinah, and the formation of the Muslim army.
+   ur: احد سے پہلے تزویراتی غور و خوض - پیغمبر کا وژن، مدینہ کے اندر یا باہر لڑائی پر بحث، اور مسلم فوج کی تشکیل۔
+   -> Persian-only letter ژ in Urdu
+[ur] salah.morePhrases | Version unavailable | L505
+   EN: Version unavailable
+   ur: ورژن دستیاب نہیں
+   -> Persian-only letter ژ in Urdu
+[ur] salah.morePhrases | View online version | L1859
+   EN: View online version
+   ur: آن لائن ورژن دیکھیں
+   -> Persian-only letter ژ in Urdu
+[ur] salah.templates | _verWord | L0
+   EN: Version
+   ur: ورژن
+   -> Persian-only letter ژ in Urdu
+[fa] facts.facts | facts#33.clean_fact | L0
+   EN: The Prophet ﷺ allowed Abyssinians to display spear-play in the mosque and shielded Aisha رضي الله عنها as she watched.
+   fa: پیامبر ﷺ به حبشی‌ها اجازه داد تا در مسجد نیزه‌بازی کنند و عایشه رضي الله عنهA را در حین تماشا سپر کرد.
+   -> Arabic-form letters (ي ك ى ة) in fa: ي×1
+[fa] facts.facts | facts#82.clean_fact | L0
+   EN: Aisha رضي الله عنها said she played with dolls in the presence of the Prophet ﷺ and he allowed it.
+   fa: عایشه رضي الله عنهa گفت که در حضور پیامبر ﷺ با عروسک ها بازی کرد و او اجازه داد.
+   -> Arabic-form letters (ي ك ى ة) in fa: ي×1
+[fa] facts.facts | facts#86.clean_fact | L0
+   EN: Aisha رضي الله عنها said the Prophet ﷺ remembered Allah in all of his times.
+   fa: عایشه رضي الله عنهA گفت که پیامبر ﷺ در تمام دوران خود خدا را یاد می کرد.
+   -> Arabic-form letters (ي ك ى ة) in fa: ي×1
+[fa] facts.facts | facts#125.clean_fact | L0
+   EN: The Prophet ﷺ and Aisha رضي الله عنها would perform ghusl together from one vessel.
+   fa: پیامبر ﷺ و عایشه رضي الله عنهa با هم از یک ظرف غسل می کردند.
+   -> Arabic-form letters (ي ك ى ة) in fa: ي×1
+[fa] facts.facts | facts#126.clean_fact | L0
+   EN: Jibril عليه السلام reviewed the Qur’an with the Prophet ﷺ every night in Ramadan.
+   fa: جبرئیل عليه السلام هر شب در ماه رمضان با پیامبر ﷺ قرآن را مرور می کرد.
+   -> Arabic-form letters (ي ك ى ة) in fa: ي×1
+[ur] facts.facts | facts#165.clean_fact | L0
+   EN: The Prophet ﷺ drank a light date infusion (nabidh) but discarded it by the third day to avoid fermentation.
+   ur: پیغمبر ﷺ نے ہلکی کھجور کا انفیوژن (نابید) پیا لیکن ابال سے بچنے کے لیے اسے تیسرے دن تک ضائع کر دیا۔
+   -> Persian-only letter ژ in Urdu
+[ur] facts.prophecies | prophecies#21.fulfillment | L0
+   EN: Former desert regions now compete in skyscrapers and luxury towers.
+   ur: سابقہ ​​صحرائی علاقے اب فلک بوس عمارتوں اور لگژری ٹاورز میں مقابلہ کرتے ہیں۔
+   -> Persian-only letter ژ in Urdu
+[fa] parts_data | PartModel:9.title | L28
+   EN: Pre-Islamic Arabian Society
+   fa: جامعه عرب جاهليت
+   -> Arabic-form letters (ي ك ى ة) in fa: ي×1
+[fa] parts_data | PartModel:26.title | L51
+   EN: The Conversions of Hamzah and Umar رضي الله عنهما
+   fa: تبدیل حمزه و عمر رضي الله عنهما
+   -> Arabic-form letters (ي ك ى ة) in fa: ي×1
+[fa] parts_data | PartModel:97.title | L130
+   EN: The Farewell Pilgrimage
+   fa: حجة الوداع
+   -> Arabic-form letters (ي ك ى ة) in fa: ة×1

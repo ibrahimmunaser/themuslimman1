@@ -1,0 +1,190 @@
+issue type                                     sev              prod   head  per-language combos (prod)
+facts_differ_from_app_english_revision         Low              1386      0  ar:99 fr:99 id:99 ms:99 zh:99 ru:99 sw:99 es:99 de:99 tr:99 hi:99 ur:99 bn:99 fa:99
+facts_glued_lines                              Medium           1151      0  id:96 ms:96 zh:96 ru:96 sw:96 es:96 de:96 tr:95 hi:96 ur:96 bn:96 fa:96
+lesson_glued_lines                             Low               882    882  id:73 ms:72 zh:73 ru:75 sw:73 es:76 de:73 tr:73 hi:72 ur:74 bn:74 fa:74
+quiz_options_identical_to_english              Info              287    287  ar:1 fr:42 id:18 ms:48 zh:3 ru:3 sw:46 es:41 de:69 tr:4 hi:3 ur:3 bn:3 fa:3
+quiz_answers_same_position                     Medium            195    195  en:13 ar:13 fr:13 id:13 ms:13 zh:13 ru:13 sw:13 es:13 de:13 tr:13 hi:13 ur:13 bn:13 fa:13
+lesson_markup_zero_width                       Low               194    194  id:13 ms:12 zh:16 ru:31 sw:2 es:19 de:13 tr:19 hi:13 ur:19 bn:11 fa:26
+facts_placeholder_token                        Medium            192     46  en:28 fr:17 id:19 ms:9 zh:28 sw:24 es:21 de:9 tr:9 hi:28
+lesson_markup_heading_no_space                 Medium            186    186  id:27 zh:12 ru:1 sw:31 es:29 tr:28 hi:14 ur:30 bn:7 fa:7
+lesson_mistranslation                          High/Low/Medium    171    143  id:30 zh:8 sw:1 es:6 de:25 tr:1 hi:86 ur:7 fa:7
+quiz_placeholder_token                         High/Medium       145    145  en:24 id:21 ms:5 zh:24 ru:1 sw:22 es:19 de:5 tr:3 hi:21
+flashcards_placeholder_token                   High/Medium       144    144  en:24 id:15 ms:8 zh:24 ru:1 sw:22 es:14 de:8 tr:8 hi:20
+lesson_placeholder_token                       High/Medium       115    115  en:11 fr:11 id:19 ms:12 zh:10 ru:5 sw:11 es:11 de:11 tr:10 hi:3 fa:1
+facts_markup_zero_width                        Low               106      0  id:12 ms:12 zh:9 ru:14 sw:3 es:8 de:8 tr:4 hi:7 ur:7 bn:8 fa:14
+lesson_length_rule_script_effect               Info              100    100  zh:100
+facts_en_server_differs_from_app_revision      Low               100      0  en:100
+lesson_markup_broken_bold                      Low                75     75  id:2 ms:2 sw:4 de:1 tr:1 hi:2 ur:20 bn:23 fa:20
+lesson_markup_fullwidth_markdown               Medium             63     63  zh:60 ru:3
+quiz_answers_skewed                            Low                30     30  en:2 ar:2 fr:2 id:2 ms:2 zh:2 ru:2 sw:2 es:2 de:2 tr:2 hi:2 ur:2 bn:2 fa:2
+facts_mistranslation                           High/Medium        29      0  id:2 zh:2 sw:1 es:1 de:15 hi:5 ur:1 fa:2
+quiz_mistranslation                            High/Medium        27     27  zh:5 es:1 de:12 hi:5 ur:2 fa:2
+facts_tiny_lines                               Low                25      0  ar:3 zh:22
+lesson_heading_fused_with_body                 Medium             24     24  id:2 ms:2 zh:2 ru:2 sw:2 es:2 de:2 tr:2 hi:2 ur:2 bn:2 fa:2
+flashcards_mistranslation                      High/Medium        23     23  id:2 zh:2 sw:1 de:11 hi:3 ur:2 fa:2
+lesson_proper_nouns_low_recall                 Info               13     13  ms:1 tr:12
+lesson_heading_closer_to_neighbour_title       Info                9      9  ar:1 fr:1 ms:1 zh:1 tr:1 ur:1 bn:1 fa:2
+flashcards_markup_mojibake                     Medium              7      7  fr:5 sw:2
+lesson_broken_table                            Medium              7      7  sw:7
+flashcards_empty_side                          High                7      7  id:1 tr:6
+quiz_empty_option                              High                6      6  tr:2 bn:4
+lesson_honorific_dropped                       Low                 6      6  ur:2 fa:4
+quiz_duplicate_options                         High                6      6  zh:3 sw:1 tr:1 bn:1
+title_wrong_script                             Low                 5      5  zh:5
+quiz_correct_answer_ambiguous                  High                4      4  zh:1 sw:1 tr:1 bn:1
+flashcards_duplicate_front                     Low                 4      4  zh:1 ru:1 tr:2
+facts_markup_mojibake                          Medium              3      0  sw:3
+lesson_truncated                               High                3      3  zh:1 tr:1 bn:1
+lesson_structure_mismatch                      Medium              3      3  id:1 sw:1 ur:1
+quiz_explanation_missing                       Low                 2      2  ms:1 tr:1
+lesson_numbers_missing                         Info                1      1  ar:1
+lesson_empty_sections                          High                1      1  tr:1
+quiz_answer_key_differs_from_english           High                1      1  sw:1
+title_honorific_dropped                        Low                 1      1  id:1
+title_placeholder_token                        High                1      1  id:1
+lesson_length_outlier                          Medium              1      1  tr:1
+facts_count_mismatch                           Medium              1      0  tr:1
+subtitle_missing_translation                   Low                 1      1  ms:1
+quiz_empty_question                            High                1      1  tr:1
+live_differs_from_source                       Low                 0     15  
+
+STATUS COUNTS prod vs head
+ prod: {'title': {'PASS': 1494, 'FAIL': 6}, 'subtitle': {'PASS': 1499, 'FAIL': 1}, 'lesson': {'PASS': 1039, 'FAIL': 461}, 'key_facts': {'PASS': 301, 'FAIL': 1199}, 'quiz': {'PASS': 1141, 'FAIL': 359}, 'flashcards': {'PASS': 1324, 'FAIL': 176}}
+ head: {'title': {'PASS': 1494, 'FAIL': 6}, 'subtitle': {'PASS': 1499, 'FAIL': 1}, 'lesson': {'PASS': 1044, 'FAIL': 456}, 'key_facts': {'PASS': 1454, 'FAIL': 46}, 'quiz': {'PASS': 1141, 'FAIL': 359}, 'flashcards': {'PASS': 1324, 'FAIL': 176}}
+
+== examples lesson_glued_lines (prod) ==
+  [id p2] 4 line break(s) lost (162 lines vs en 166) e.g. "nū Ghaṭafān (termasuk 'Abs dan Dhubyān) || Ilyas bin Muḍar | Tamim, Hudh"
+  [id p3] 2 line break(s) lost (101 lines vs en 103) e.g. 'ahah, yang terkait dengan “insiden Gajah”.- Bantuan Persia mengakhiri keku'
+  [ms p2] 4 line break(s) lost (162 lines vs en 166) e.g. 'nū Ghaṭafān (termasuk ‘Abs dan Dhubyān) || Ilyās ibn Muḍar | Tamīm, Hudh'
+  [ms p4] 1 line break(s) lost (88 lines vs en 89) e.g. 'at sokongan di bawah Raja Qabaz ibn Firuz.- **Pertempuran Dhu Qar**: Pertemp'
+  [zh p2] 4 line break(s) lost (162 lines vs en 166) e.g. ' Hawāzin、Banū Ghaṭafān（包括‘Abs 和 Dhubyān）||伊利亚斯·伊本·穆达尔 | Ilyas ibn Muḍar '
+  [zh p3] 2 line break(s) lost (101 lines vs en 103) e.g. '哈 (Abraha) 领导下的第二次阿比西尼亚占领奠定了基础，这与“大象事件”有关。- 波斯的援助结束了阿比西尼亚的统治，此后也门成为波斯的一个省。'
+  [ru p2] 4 line break(s) lost (162 lines vs en 166) e.g. 'н, Бану Гатафан (включая Абс и Дхубьян) || Ильяс ибн Мудар | Тамим, Худх'
+  [ru p3] 2 line break(s) lost (101 lines vs en 103) e.g. 'брахи, связанной с «инцидентом со слоном».- Персидская помощь положила кон'
+  [sw p2] 4 line break(s) lost (162 lines vs en 166) e.g. "nu Ghaṭafān (pamoja na ‘Abs na Dhubyān) || Ilyas ibn Mu'ar | Tamim, Hudh"
+  [sw p3] 2 line break(s) lost (101 lines vs en 103) e.g. 'i.\n\n### Enzi ya Wafalme wa Sheba (650 K.K. - 115 K.K.)\n\n- Utawala: Jina lim'
+  [es p2] 4 line break(s) lost (162 lines vs en 166) e.g. 'anū Ghaṭafān (incluidos ‘Abs y Dhubyān) || Ilyās ibn Muḍar | Tamīm, Hudh'
+  [es p3] 2 line break(s) lost (101 lines vs en 103) e.g. 'ha, vinculada al “incidente del Elefante”.- La ayuda persa puso fin al dom'
+  [de p2] 4 line break(s) lost (162 lines vs en 166) e.g. 'ṭafān (einschließlich ‚Abs und Dhubyān) || Ilyās ibn Muḍar | Tamīm, Hudh'
+  [de p3] 2 line break(s) lost (101 lines vs en 103) e.g. '„Vorfall mit dem Elefanten“ verbunden war.- Persische Hilfe beendete die a'
+  [tr p2] 4 line break(s) lost (162 lines vs en 166) e.g. ", Banū Ghaṭafān ('Abs ve Dhubyān dahil) || İlyas ibn Muḍar | Tamīm, Hudh"
+  [tr p3] 2 line break(s) lost (101 lines vs en 103) e.g. 'ılı ikinci Habeş işgaline zemin hazırladı.- Perslerin yardımı ile Habeş ha'
+  [hi p2] 4 line break(s) lost (162 lines vs en 166) e.g. "़िन, बनी ग़ाफ़ान ('अब्स और धुबयान सहित) || इलियास इब्न मुदार | तमीम, हुद"
+  [hi p3] 2 line break(s) lost (101 lines vs en 103) e.g. 'तैयार किया, जो "हाथी की घटना" से जुड़ा था।- फ़ारसी सहायता ने एबिसिनियाई शा'
+  [ur p2] 4 line break(s) lost (162 lines vs en 166) e.g. ' جس میں نصر بن ربیعہ کی اولاد بھی شامل ہے۔- جزیرہ نما عرب اور عراق کے درمی'
+  [ur p3] 2 line break(s) lost (101 lines vs en 103) e.g. 'طے کیں، جس کا تعلق "ہاتھی کے واقعے" سے ہے۔- فارس کی مدد سے حبشی حکومت کا خ'
+  [bn p2] 4 line break(s) lost (162 lines vs en 166) e.g. "যিন, বনু গাতাফান ('আবস এবং ধুবিয়ান সহ) || ইলিয়াস ইবনে মুদার | তামিম, হ"
+  [bn p3] 2 line break(s) lost (101 lines vs en 103) e.g. ' তৈরি করেছিল, যা "হাতির ঘটনার" সাথে যুক্ত।- পারস্য সহায়তা আবিসিনিয়ার শাস'
+  [fa p2] 4 line break(s) lost (162 lines vs en 166) e.g. ' حوازین، بنو غطافان (شامل عبس و ذوبیان) || الیاس بن محار | تمیم، هذیل، ب'
+  [fa p3] 2 line break(s) lost (101 lines vs en 103) e.g. 'رهه فراهم کرد که به "حادثه فیل" مرتبط است.- کمک فارس به حکومت حبشه پایان د'
+
+== examples lesson_heading_fused_with_body (prod) ==
+  [id p18] 1 heading line(s) of [1134] chars e.g. '## Ringkasan EksekutifPelajaran ini menguraikan poin-poin penting mengenai fase awal dakwah Islam di Makkah. H'
+  [id p98] 1 heading line(s) of [858] chars e.g. '## Ringkasan EksekutifEkspedisi Usāmah ibn Zayd merupakan upaya strategis dan politik yang dimulai pada hari-h'
+  [ms p18] 1 heading line(s) of [1134] chars e.g. '## Ringkasan EksekutifPelajaran ini menggariskan perkara penting mengenai fasa terawal seruan Islam di Makkah.'
+  [ms p98] 1 heading line(s) of [839] chars e.g. '## Ringkasan EksekutifEkspedisi Usamah ibn Zayd adalah usaha strategik dan politik yang dimulakan pada hari-ha'
+  [zh p18] 1 heading line(s) of [342] chars e.g. '＃＃ 执行摘要本课概述了有关麦加伊斯兰召唤最早阶段的要点。它强调了两个相互关联的发展：从一开始就将祈祷（Aṣ-Ṣalāh）确立为崇拜的中心行为，以及先知使命从安静的、基于个人的呼吁发展到公开宣告。报告表明，在夜行（al-'
+  [zh p98] 1 heading line(s) of [285] chars e.g. '＃＃ 执行摘要乌萨玛·本·扎伊德的远征是先知穆罕默德·ﷺ 的最后几天发起的一项战略和政治任务，并在艾布·伯克尔·希迪克 (Abū Bakr al-Ṣiddīq) 哈里发时期开始执行。计划于迁徙后第十一年的萨法尔举行，其目'
+  [ru p18] 1 heading line(s) of [1222] chars e.g. '## Управляющее резюмеВ этом уроке излагаются ключевые моменты, касающиеся самого раннего этапа исламского приз'
+  [ru p98] 1 heading line(s) of [812] chars e.g. '## Управляющее резюмеЭкспедиция Усамы ибн Зайда была стратегическим и политическим предприятием, начатым в пос'
+  [sw p18] 1 heading line(s) of [1122] chars e.g. '## Muhtasari MtendajiSomo hili linaelezea mambo muhimu kuhusiana na awamu ya mwanzo kabisa ya wito wa Kiislamu'
+  [sw p98] 1 heading line(s) of [846] chars e.g. '## Muhtasari MtendajiMsafara wa Usamah ibn Zayd ulikuwa ni shughuli ya kimkakati na ya kisiasa iliyoanzishwa k'
+  [es p18] 1 heading line(s) of [1267] chars e.g. '## Resumen ejecutivoEsta lección describe puntos clave sobre la fase más temprana del llamado islámico en La M'
+  [es p98] 1 heading line(s) of [862] chars e.g. '## Resumen ejecutivoLa expedición de Usāmah ibn Zayd fue una empresa estratégica y política iniciada en los úl'
+  [de p18] 1 heading line(s) of [1343] chars e.g. '## ZusammenfassungIn dieser Lektion werden wichtige Punkte zur frühesten Phase des islamischen Rufs in Mekka d'
+  [de p98] 1 heading line(s) of [931] chars e.g. '## ZusammenfassungDie Expedition von Usāmah ibn Zayd war ein strategisches und politisches Unterfangen, das in'
+  [tr p18] 1 heading line(s) of [1150] chars e.g. "## Yönetici ÖzetiBu ders Mekke'deki İslami davetin ilk aşamasına ilişkin önemli noktaları özetlemektedir. Birb"
+  [tr p98] 1 heading line(s) of [839] chars e.g. "## Yönetici ÖzetiUsāmah ibn Zeyd'in seferi, Hz. Muhammed ﷺ'in son günlerinde başlatılan ve Ebû Bekir el-Ṣiddīq"
+  [hi p18] 1 heading line(s) of [1176] chars e.g. '## कार्यकारी सारांशयह पाठ मक्का में इस्लामी आह्वान के प्रारंभिक चरण के संबंध में मुख्य बिंदुओं को रेखांकित करत'
+  [hi p98] 1 heading line(s) of [797] chars e.g. '## कार्यकारी सारांशउसामा इब्न ज़ायद का अभियान एक रणनीतिक और राजनीतिक उपक्रम था जो पैगंबर मुहम्मद ﷺ के अंतिम दि'
+  [ur p18] 1 heading line(s) of [1063] chars e.g. '## ایگزیکٹو خلاصہاس سبق میں مکہ مکرمہ میں اسلامی دعوت کے ابتدائی مرحلے کے حوالے سے اہم نکات بیان کیے گئے ہیں۔ '
+  [ur p98] 1 heading line(s) of [747] chars e.g. '## ایگزیکٹو خلاصہاسامہ بن زید کی مہم ایک تزویراتی اور سیاسی اقدام تھا جو پیغمبر اسلام ﷺ کے آخری ایام میں شروع '
+  [bn p18] 1 heading line(s) of [1187] chars e.g. '## নির্বাহী সারাংশএই পাঠটি মক্কায় ইসলামী দাওয়াতের প্রাথমিক পর্যায়ের মূল বিষয়গুলির রূপরেখা তুলে ধরেছে। এটি '
+  [bn p98] 1 heading line(s) of [804] chars e.g. '## নির্বাহী সারাংশউসামা ইবনে জায়েদের অভিযান ছিল একটি কৌশলগত এবং রাজনৈতিক উদ্যোগ যা নবী মুহাম্মদ ﷺ-এর শেষ দিনে'
+  [fa p18] 1 heading line(s) of [869] chars e.g. '## خلاصه اجراییاین درس نکات کلیدی را در مورد اولین مرحله دعوت اسلامی در مکه بیان می کند. این دو تحول به هم پیو'
+  [fa p98] 1 heading line(s) of [610] chars e.g. '## خلاصه اجراییغزوه اسامه بن زید یک اقدام راهبردی و سیاسی بود که در روزهای پایانی پیامبر اکرم (ص) آغاز شد و در'
+
+== examples lesson_empty_sections (prod) ==
+  [tr p31] 2 empty sections e.g. ['## Önemli Şartlar', '## Temel Çıkarımlar']; 4413 chars vs en 7846
+
+== examples lesson_truncated (prod) ==
+  [zh p75] tail 'h al-Umam al-Islāmiyyah | Muḥāḍarāt Tārīkh al-Umam al-Islāmiyyah | 1/146 | 1/146'
+  [tr p31] tail '\n\n\n\n\n\n\n---\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n---\n\n## Önemli Şartlar\n\n\n\n---\n\n## Temel Çıkarımlar'
+  [bn p90] tail 'রতে সাহায্য করেছিল এবং আঞ্চলিক জোটগুলির বৃহত্তর পুনর্বিন্যাস করতে অবদান রেখেছিল৷'
+
+== examples facts_wrong_language (prod) ==
+
+== examples facts_length_outlier (prod) ==
+
+== examples lesson_structure_mismatch (prod) ==
+  [id p84] block similarity 0.60; headings 16 vs en 16; blocks 90 vs en 99
+  [sw p84] block similarity 0.68; headings 16 vs en 16; blocks 90 vs en 99
+  [ur p97] block similarity 0.52; headings 9 vs en 9; blocks 60 vs en 67
+
+== examples lesson_numbers_missing (prod) ==
+  [ar p85] en ['000', '10', '110', '12', '24', '25', '26', '40']; missing ['000', '10', '110', '12', '24', '40']
+
+== mistranslation classes (prod), combos per language ==
+  de | Hijri year 'A.H.' rendered as 'n. Chr.' (AD) | 29 parts: [5, 39, 44, 48, 51, 52, 53, 55, 60, 61, 62, 66, 67, 68, 69, 78, 80, 81, 82, 84, 85, 87, 88, 89, 90, 91, 95, 98, 99]
+  es | 'revelation' (wahy) rendered as 'Apocalipsis' (the Apocalypse) | 6 parts: [15, 16, 18, 26, 47, 89]
+  fa | 'revelation' rendered as مکاشفه (Book of Revelation / mystical unveiling) instead of وحی | 8 parts: [15, 16, 17, 21, 47, 62, 68, 93]
+  hi | 'Hijrah' rendered as 'हिजड़ा' (hijra = eunuch, a slur) instead of हिजरत | 21 parts: [17, 23, 24, 27, 32, 33, 35, 36, 37, 38, 39, 43, 50, 52, 82, 86, 87, 92, 94, 95, 97]
+  hi | 'Isra' rendered as Israel | 3 parts: [18, 34, 78]
+  hi | 'Key Takeaways' rendered as 'snatching the key' | 77 parts: [1, 3, 5, 6, 7, 8, 9, 10, 11, 12, 13, 15, 16, 17, 20, 21, 22, 23, 25, 27, 28, 29, 30, 31, 33, 34, 35, 36, 37, 38, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49]
+  hi | 'callers to Islam' rendered as telephone callers | 3 parts: [40, 62, 88]
+  id | 'angel' rendered as 'bidadari' (nymph/houri) | 2 parts: [15, 16]
+  id | 'callers to Islam' rendered as telephone callers | 3 parts: [34, 40, 88]
+  id | 'seclusion' rendered as 'khitan' (circumcision) | 1 parts: [15]
+  id | Roman numeral III rendered as 'AKU AKU AKU' (I I I) | 29 parts: [8, 14, 15, 17, 30, 34, 36, 43, 45, 46, 58, 60, 62, 63, 65, 74, 77, 78, 79, 83, 84, 85, 88, 89, 90, 91, 93, 97, 98]
+  sw | 'callers to Islam' rendered as telephone callers | 1 parts: [88]
+  tr | 'Isra' rendered as Israel | 1 parts: [78]
+  ur | 'Isra' rendered as Israel | 2 parts: [18, 34]
+  ur | 'callers to Islam' rendered as telephone callers | 2 parts: [34, 88]
+  ur | 'revelation' rendered as مکاشفہ (Book of Revelation / mystical unveiling) instead of وحی | 5 parts: [15, 16, 26, 68, 93]
+  zh | 'Isra' (Night Journey) rendered as 以色列 (Israel) | 2 parts: [18, 34]
+  zh | 'revelation' rendered as 启示录 (the Book of Revelation) | 9 parts: [15, 16, 17, 18, 24, 26, 47, 89, 95]
+
+== placeholder tokens (prod) by token ==
+  XSawsx id: 9 parts [21, 25, 29, 44, 58, 87, 96, 99, 100]
+  [AS] sw: 1 parts [72]
+  [R] de: 7 parts [37, 38, 40, 43, 44, 45, 46]
+  [R] en: 7 parts [37, 38, 40, 43, 44, 45, 46]
+  [R] es: 7 parts [37, 38, 40, 43, 44, 45, 46]
+  [R] fa: 1 parts [46]
+  [R] fr: 7 parts [37, 38, 40, 43, 44, 45, 46]
+  [R] hi: 4 parts [37, 38, 43, 44]
+  [R] id: 6 parts [37, 38, 40, 44, 45, 46]
+  [R] ms: 7 parts [37, 38, 40, 43, 44, 45, 46]
+  [R] ru: 4 parts [37, 38, 45, 46]
+  [R] sw: 7 parts [37, 38, 40, 43, 44, 45, 46]
+  [R] tr: 7 parts [37, 38, 40, 43, 44, 45, 46]
+  [R] zh: 7 parts [37, 38, 40, 43, 44, 45, 46]
+  [SAW] id: 17 parts [38, 40, 42, 44, 46, 52, 54, 63, 64, 65, 66, 68, 72, 77, 81, 83, 85]
+  [SAW] sw: 27 parts [38, 40, 42, 44, 46, 48, 49, 51, 52, 53, 54, 55, 57, 59, 60, 63, 64, 65, 66, 68, 72, 77, 78, 79, 81, 83, 85]
+  [as] de: 1 parts [65]
+  [as] en: 1 parts [65]
+  [as] es: 1 parts [65]
+  [as] fr: 1 parts [65]
+  [as] id: 1 parts [65]
+  [as] ms: 1 parts [65]
+  [as] sw: 1 parts [65]
+  [pbuh] en: 28 parts [38, 40, 42, 44, 46, 48, 49, 51, 52, 53, 54, 55, 57, 59, 60, 63, 64, 65, 66, 68, 72, 75, 77, 78, 79, 81, 83, 85]
+  [pbuh] es: 13 parts [42, 44, 53, 59, 60, 64, 66, 72, 75, 77, 81, 83, 85]
+  [pbuh] fr: 10 parts [42, 44, 46, 48, 49, 51, 52, 53, 54, 55]
+  [pbuh] hi: 28 parts [38, 40, 42, 44, 46, 48, 49, 51, 52, 53, 54, 55, 57, 59, 60, 63, 64, 65, 66, 68, 72, 75, 77, 78, 79, 81, 83, 85]
+  [pbuh] sw: 1 parts [72]
+  [pbuh] zh: 28 parts [38, 40, 42, 44, 46, 48, 49, 51, 52, 53, 54, 55, 57, 59, 60, 63, 64, 65, 66, 68, 72, 75, 77, 78, 79, 81, 83, 85]
+  [r] de: 7 parts [65, 78, 79, 80, 81, 82, 83]
+  [r] en: 7 parts [65, 78, 79, 80, 81, 82, 83]
+  [r] es: 7 parts [65, 78, 79, 80, 81, 82, 83]
+  [r] fr: 7 parts [65, 78, 79, 80, 81, 82, 83]
+  [r] hi: 1 parts [81]
+  [r] id: 7 parts [65, 78, 79, 80, 81, 82, 83]
+  [r] ms: 7 parts [65, 78, 79, 80, 81, 82, 83]
+  [r] ru: 1 parts [78]
+  [r] sw: 7 parts [65, 78, 79, 80, 81, 82, 83]
+  [r] tr: 8 parts [38, 65, 78, 79, 80, 81, 82, 83]
+  [r] zh: 7 parts [65, 78, 79, 80, 81, 82, 83]
+  [saw] es: 23 parts [38, 40, 42, 44, 46, 48, 49, 52, 53, 55, 57, 60, 63, 65, 66, 72, 75, 77, 78, 79, 81, 83, 85]
+  [saw] id: 21 parts [23, 24, 38, 40, 42, 44, 46, 48, 57, 63, 64, 65, 66, 68, 72, 75, 78, 79, 81, 83, 85]
+  [saw] ms: 1 parts [24]

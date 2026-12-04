@@ -1,0 +1,1 @@
+{"path": "/api/media/video/16", "status": 410, "headers": {"content-type": "text/plain;charset=UTF-8", "cache-control": "public, max-age=0, must-revalidate", "x-vercel-cache": "MISS"}, "body": "Deprecated: use the direct R2 public URL returned by getPartAssetUrls()", "fetched_at": 1796057393.402335}

@@ -20,6 +20,14 @@ String quranLang(BuildContext context) =>
 String qc(BuildContext context, String key, [Map<String, Object>? args]) =>
     tq(quranLang(context), key, args);
 
+/// Arabic, Urdu, and Persian read right to left. Every other app language
+/// reads left to right. The Quran Arabic itself is always right to left.
+bool quranLangIsRtl(String lang) =>
+    lang == 'ar' || lang == 'ur' || lang == 'fa';
+
+TextDirection quranTranslationDirection(String lang) =>
+    quranLangIsRtl(lang) ? TextDirection.rtl : TextDirection.ltr;
+
 /// Surah title: Arabic name for Arabic, transliterated name otherwise.
 String surahTitle(SurahMeta meta, String lang) {
   if (lang == 'ar' || lang == 'ur' || lang == 'fa') return meta.arabicName;

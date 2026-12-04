@@ -1,0 +1,357 @@
+rows 82 by lang {'fa': 15, 'ur': 17, 'hi': 17, 'bn': 17, 'zh': 7, 'ar': 9}
+  ar Latin word next to number (English fallback or brand)   1
+  ar digit glued to Latin letters (identifier/reference)     2
+  ar e-mail / URL                                            1
+  ar time / ratio / reference n:n                            5
+  bn Latin word next to number (English fallback or brand)   7
+  bn digit glued to Latin letters (identifier/reference)     2
+  bn e-mail / URL                                            1
+  bn percent                                                 4
+  bn time / ratio / reference n:n                            5
+  fa Latin word next to number (English fallback or brand)   7
+  fa digit glued to Latin letters (identifier/reference)     2
+  fa e-mail / URL                                            1
+  fa percent                                                 2
+  fa time / ratio / reference n:n                            5
+  hi Latin word next to number (English fallback or brand)   7
+  hi digit glued to Latin letters (identifier/reference)     2
+  hi e-mail / URL                                            1
+  hi percent                                                 4
+  hi time / ratio / reference n:n                            5
+  ur Latin word next to number (English fallback or brand)   7
+  ur digit glued to Latin letters (identifier/reference)     2
+  ur e-mail / URL                                            1
+  ur percent                                                 4
+  ur time / ratio / reference n:n                            5
+  zh Latin word next to number (English fallback or brand)   2
+  zh e-mail / URL                                            1
+  zh percent                                                 4
+
+[fa] app_strings | lockedNavBody | FALLBACK-EN
+    stored  : Pick a plan to unlock Lessons, Resources, Reference, and Progress — The First Revelation (Part 15) stays free either way.
+    rendered: Pick a plan to unlock Lessons, Resources, Reference, and Progress — The First Revelation (Part ۱۵) stays free either way.
+    risk: Latin word next to number (English fallback or brand)
+[ur] app_strings | lockedNavBody | FALLBACK-EN
+    stored  : Pick a plan to unlock Lessons, Resources, Reference, and Progress — The First Revelation (Part 15) stays free either way.
+    rendered: Pick a plan to unlock Lessons, Resources, Reference, and Progress — The First Revelation (Part ۱۵) stays free either way.
+    risk: Latin word next to number (English fallback or brand)
+[hi] app_strings | lockedNavBody | FALLBACK-EN
+    stored  : Pick a plan to unlock Lessons, Resources, Reference, and Progress — The First Revelation (Part 15) stays free either way.
+    rendered: Pick a plan to unlock Lessons, Resources, Reference, and Progress — The First Revelation (Part १५) stays free either way.
+    risk: Latin word next to number (English fallback or brand)
+[bn] app_strings | lockedNavBody | FALLBACK-EN
+    stored  : Pick a plan to unlock Lessons, Resources, Reference, and Progress — The First Revelation (Part 15) stays free either way.
+    rendered: Pick a plan to unlock Lessons, Resources, Reference, and Progress — The First Revelation (Part ১৫) stays free either way.
+    risk: Latin word next to number (English fallback or brand)
+[zh] app_strings | lockedNavBody | FALLBACK-EN
+    stored  : Pick a plan to unlock Lessons, Resources, Reference, and Progress — The First Revelation (Part 15) stays free either way.
+    rendered: Pick a plan to unlock Lessons, Resources, Reference, and Progress — The First Revelation (Part 十五) stays free either way.
+    risk: Latin word next to number (English fallback or brand)
+[ur] app_strings | need80ToPass | pack.ui
+    stored  : پاس کرنے کے لیے %80 درکار ہے — دوبارہ کوشش کریں!
+    rendered: پاس کرنے کے لیے %۸۰ درکار ہے — دوبارہ کوشش کریں!
+    risk: percent
+[hi] app_strings | need80ToPass | pack.ui
+    stored  : उत्तीर्ण होने के लिए 80% अंक चाहिए - पुनः प्रयास करें!
+    rendered: उत्तीर्ण होने के लिए ८०% अंक चाहिए - पुनः प्रयास करें!
+    risk: percent
+[bn] app_strings | need80ToPass | pack.ui
+    stored  : পাস করতে 80% প্রয়োজন — আবার চেষ্টা করুন!
+    rendered: পাস করতে ৮০% প্রয়োজন — আবার চেষ্টা করুন!
+    risk: percent
+[zh] app_strings | need80ToPass | pack.ui
+    stored  : 需要 80% 才能通过——再试一次！
+    rendered: 需要 八十% 才能通过——再试一次！
+    risk: percent
+[fa] app_strings | tipTestYourselfBody | pack.ui
+    stored  : در مسابقه شرکت کنید تا ببینید واقعاً چه چیزی را حفظ کرده اید. 80%+ را هدف بگیرید.
+    rendered: در مسابقه شرکت کنید تا ببینید واقعاً چه چیزی را حفظ کرده اید. ۸۰%+ را هدف بگیرید.
+    risk: percent
+[ur] app_strings | tipTestYourselfBody | pack.ui
+    stored  : یہ دیکھنے کے لیے کوئز لیں کہ آپ نے واقعی کیا برقرار رکھا ہے۔ 80%+ کا ہدف بنائیں۔
+    rendered: یہ دیکھنے کے لیے کوئز لیں کہ آپ نے واقعی کیا برقرار رکھا ہے۔ ۸۰%+ کا ہدف بنائیں۔
+    risk: percent
+[hi] app_strings | tipTestYourselfBody | pack.ui
+    stored  : आपने वास्तव में क्या बरकरार रखा है यह देखने के लिए प्रश्नोत्तरी में भाग लें। 80%+ का लक्ष्य रखें।
+    rendered: आपने वास्तव में क्या बरकरार रखा है यह देखने के लिए प्रश्नोत्तरी में भाग लें। ८०%+ का लक्ष्य रखें।
+    risk: percent
+[bn] app_strings | tipTestYourselfBody | pack.ui
+    stored  : আপনি সত্যিই কি ধরে রেখেছেন তা দেখতে কুইজটি নিন। 80%+ এর জন্য লক্ষ্য রাখুন।
+    rendered: আপনি সত্যিই কি ধরে রেখেছেন তা দেখতে কুইজটি নিন। ৮০%+ এর জন্য লক্ষ্য রাখুন।
+    risk: percent
+[zh] app_strings | tipTestYourselfBody | pack.ui
+    stored  : 做个测验看看你真正记住了什么。目标是80%以上。
+    rendered: 做个测验看看你真正记住了什么。目标是八十%以上。
+    risk: percent
+[fa] app_strings | passQuizForNParts | pack.ui
+    stored  : آزمون (+80%) برای {req}+ از بخش‌های {n} را بگذرانید
+    rendered: آزمون (+۸۰%) برای {req}+ از بخش‌های {n} را بگذرانید
+    risk: percent
+[ur] app_strings | passQuizForNParts | pack.ui
+    stored  : {n} حصوں کے {req}+ کے لیے کوئز (80%+) پاس کریں۔
+    rendered: {n} حصوں کے {req}+ کے لیے کوئز (۸۰%+) پاس کریں۔
+    risk: percent
+[hi] app_strings | passQuizForNParts | pack.ui
+    stored  : {n} भागों के {req}+ के लिए क्विज़ (80%+) पास करें
+    rendered: {n} भागों के {req}+ के लिए क्विज़ (८०%+) पास करें
+    risk: percent
+[bn] app_strings | passQuizForNParts | pack.ui
+    stored  : {n} অংশগুলির {req}+ এর জন্য কুইজ (80%+) পাস করুন
+    rendered: {n} অংশগুলির {req}+ এর জন্য কুইজ (৮০%+) পাস করুন
+    risk: percent
+[zh] app_strings | passQuizForNParts | pack.ui
+    stored  : 通过 {req}+ 的 {n} 部件测验 (80%+)
+    rendered: 通过 {req}+ 的 {n} 部件测验 (八十%+)
+    risk: percent
+[fa] app_strings | atLeast8Chars | FALLBACK-EN
+    stored  : At least 8 characters
+    rendered: At least ۸ characters
+    risk: Latin word next to number (English fallback or brand)
+[ur] app_strings | atLeast8Chars | FALLBACK-EN
+    stored  : At least 8 characters
+    rendered: At least ۸ characters
+    risk: Latin word next to number (English fallback or brand)
+[hi] app_strings | atLeast8Chars | FALLBACK-EN
+    stored  : At least 8 characters
+    rendered: At least ८ characters
+    risk: Latin word next to number (English fallback or brand)
+[bn] app_strings | atLeast8Chars | FALLBACK-EN
+    stored  : At least 8 characters
+    rendered: At least ৮ characters
+    risk: Latin word next to number (English fallback or brand)
+[zh] app_strings | atLeast8Chars | FALLBACK-EN
+    stored  : At least 8 characters
+    rendered: At least 八 characters
+    risk: Latin word next to number (English fallback or brand)
+[ur] app_strings | faqACertHow | hand
+    stored  : اپنے پلان کے تمام ضروری اسباق مکمل کریں۔ Complete پلان والے صارفین کو تمام کوئز میں کم از کم 70% حاصل کرنا بھی ضروری ہے۔ اس کے بعد آپ کا سرٹیفکیٹ "سرٹیفکیٹ" سیک
+    rendered: اپنے پلان کے تمام ضروری اسباق مکمل کریں۔ Complete پلان والے صارفین کو تمام کوئز میں کم از کم ۷۰% حاصل کرنا بھی ضروری ہے۔ اس کے بعد آپ کا سرٹیفکیٹ "سرٹیفکیٹ" سیک
+    risk: percent
+[hi] app_strings | faqACertHow | hand
+    stored  : अपने प्लान के सभी आवश्यक पाठ पूरे करें। Complete प्लान वाले उपयोगकर्ताओं को सभी क्विज़ में कम से कम 70% अंक लाना भी ज़रूरी है। इसके बाद आपका प्रमाणपत्र "प्रमाणप
+    rendered: अपने प्लान के सभी आवश्यक पाठ पूरे करें। Complete प्लान वाले उपयोगकर्ताओं को सभी क्विज़ में कम से कम ७०% अंक लाना भी ज़रूरी है। इसके बाद आपका प्रमाणपत्र "प्रमाणप
+    risk: percent
+[bn] app_strings | faqACertHow | hand
+    stored  : আপনার প্ল্যানের সকল আবশ্যক পাঠ সম্পন্ন করুন। Complete প্ল্যানের ব্যবহারকারীদের সকল কুইজে কমপক্ষে ৭০% নম্বর পেতে হবে। এরপর আপনার সার্টিফিকেট "সার্টিফিকেট" সেকশনে
+    rendered: আপনার প্ল্যানের সকল আবশ্যক পাঠ সম্পন্ন করুন। Complete প্ল্যানের ব্যবহারকারীদের সকল কুইজে কমপক্ষে ৭০% নম্বর পেতে হবে। এরপর আপনার সার্টিফিকেট "সার্টিফিকেট" সেকশনে
+    risk: percent
+[zh] app_strings | faqACertHow | hand
+    stored  : 完成您所在方案中的所有必修课程。Complete 用户还须在所有测验中取得至少 70% 的成绩，之后即可在「证书」板块领取证书。
+    rendered: 完成您所在方案中的所有必修课程。Complete 用户还须在所有测验中取得至少 七十% 的成绩，之后即可在「证书」板块领取证书。
+    risk: percent
+[ar] app_strings | refundAnswerIos | hand
+    stored  : نعم. تتم عمليات استرداد الأموال عبر آبل — اطلب استردادًا عبر reportaproblem.apple.com أو من خلال الإعدادات > [اسمك] > الاشتراكات على جهازك، وذلك عادةً خلال ٩٠ ي
+    rendered: نعم. تتم عمليات استرداد الأموال عبر آبل — اطلب استردادًا عبر reportaproblem.apple.com أو من خلال الإعدادات > [اسمك] > الاشتراكات على جهازك، وذلك عادةً خلال ٩٠ ي
+    risk: e-mail / URL
+[fa] app_strings | refundAnswerIos | pack.ui
+    stored  : بله. خریدها از طریق Apple بازپرداخت می‌شوند — در reportaproblem.apple.com یا از طریق Settings > [نام شما] > اشتراک‌ها در دستگاه خود، معمولاً ظرف ۹۰ روز پس از خر
+    rendered: بله. خریدها از طریق Apple بازپرداخت می‌شوند — در reportaproblem.apple.com یا از طریق Settings > [نام شما] > اشتراک‌ها در دستگاه خود، معمولاً ظرف ۹۰ روز پس از خر
+    risk: e-mail / URL
+[ur] app_strings | refundAnswerIos | pack.ui
+    stored  : جی ہاں خریداریوں کو Apple کے ذریعے ریفنڈ کیا جاتا ہے — ایک کی درخواست reportaproblem.apple.com پر یا سیٹنگز > [آپ کا نام] > آپ کے آلے پر سبسکرپشنز کے ذریعے کریں
+    rendered: جی ہاں خریداریوں کو Apple کے ذریعے ریفنڈ کیا جاتا ہے — ایک کی درخواست reportaproblem.apple.com پر یا سیٹنگز > [آپ کا نام] > آپ کے آلے پر سبسکرپشنز کے ذریعے کریں
+    risk: e-mail / URL
+[hi] app_strings | refundAnswerIos | pack.ui
+    stored  : हाँ। खरीदारी को Apple के माध्यम से वापस कर दिया जाता है - एक अनुरोध रिपोर्टaproblem.apple.com पर या सेटिंग्स> [आपका नाम]> अपने डिवाइस पर सदस्यता के माध्यम से, आ
+    rendered: हाँ। खरीदारी को Apple के माध्यम से वापस कर दिया जाता है - एक अनुरोध रिपोर्टaproblem.apple.com पर या सेटिंग्स> [आपका नाम]> अपने डिवाइस पर सदस्यता के माध्यम से, आ
+    risk: e-mail / URL
+[bn] app_strings | refundAnswerIos | pack.ui
+    stored  : হ্যাঁ। অ্যাপলের মাধ্যমে কেনাকাটা ফেরত দেওয়া হয় — reportaproblem.apple.com এ অথবা সেটিংস > [আপনার নাম] > আপনার ডিভাইসে সাবস্ক্রিপশনের মাধ্যমে একটি অনুরোধ করুন,
+    rendered: হ্যাঁ। অ্যাপলের মাধ্যমে কেনাকাটা ফেরত দেওয়া হয় — reportaproblem.apple.com এ অথবা সেটিংস > [আপনার নাম] > আপনার ডিভাইসে সাবস্ক্রিপশনের মাধ্যমে একটি অনুরোধ করুন,
+    risk: e-mail / URL
+[zh] app_strings | refundAnswerIos | pack.ui
+    stored  : 是的。购买的商品可通过 Apple 进行退款 — 请在reportaproblem.apple.com 上申请退款，或者通过设备上的“设置”>“[您的姓名]”>“订阅”进行申请，通常在购买后 90 天内进行。如果您有任何问题，我们也很乐意为您提供帮助 - 只需联系我们即可。
+    rendered: 是的。购买的商品可通过 Apple 进行退款 — 请在reportaproblem.apple.com 上申请退款，或者通过设备上的“设置”>“[您的姓名]”>“订阅”进行申请，通常在购买后 九十 天内进行。如果您有任何问题，我们也很乐意为您提供帮助 - 只需联系我们即可。
+    risk: e-mail / URL
+[ar] salah.morePhrases | Tap to allow prominent prayer alarms (iOS 26+) | hand
+    stored  : اضغط للسماح بمنبّهات الصلاة البارزة (iOS 26+)
+    rendered: اضغط للسماح بمنبّهات الصلاة البارزة (iOS ٢٦+)
+    risk: Latin word next to number (English fallback or brand)
+[fa] salah.morePhrases | Tap to allow prominent prayer alarms (iOS 26+) | hand
+    stored  : برای اجازهٔ آلارم‌های برجستهٔ نماز بزنید (iOS 26+)
+    rendered: برای اجازهٔ آلارم‌های برجستهٔ نماز بزنید (iOS ۲۶+)
+    risk: Latin word next to number (English fallback or brand)
+[ur] salah.morePhrases | Tap to allow prominent prayer alarms (iOS 26+) | hand
+    stored  : نمایاں نماز الارم کی اجازت کے لیے ٹیپ کریں (iOS 26+)
+    rendered: نمایاں نماز الارم کی اجازت کے لیے ٹیپ کریں (iOS ۲۶+)
+    risk: Latin word next to number (English fallback or brand)
+[hi] salah.morePhrases | Tap to allow prominent prayer alarms (iOS 26+) | hand
+    stored  : प्रमुख नमाज़ अलार्म की अनुमति के लिए टैप करें (iOS 26+)
+    rendered: प्रमुख नमाज़ अलार्म की अनुमति के लिए टैप करें (iOS २६+)
+    risk: Latin word next to number (English fallback or brand)
+[bn] salah.morePhrases | Tap to allow prominent prayer alarms (iOS 26+) | hand
+    stored  : স্পষ্ট নামাজের অ্যালার্মের অনুমতি দিতে চাপুন (iOS 26+)
+    rendered: স্পষ্ট নামাজের অ্যালার্মের অনুমতি দিতে চাপুন (iOS ২৬+)
+    risk: Latin word next to number (English fallback or brand)
+[ar] salah.extraPhrases | Qur'an 14:41 | hand
+    stored  : القرآن 14:41
+    rendered: القرآن ١٤:٤١
+    risk: time / ratio / reference n:n
+[fa] salah.extraPhrases | Qur'an 14:41 | hand
+    stored  : قرآن 14:41
+    rendered: قرآن ۱۴:۴۱
+    risk: time / ratio / reference n:n
+[ur] salah.extraPhrases | Qur'an 14:41 | hand
+    stored  : قرآن 14:41
+    rendered: قرآن ۱۴:۴۱
+    risk: time / ratio / reference n:n
+[hi] salah.extraPhrases | Qur'an 14:41 | hand
+    stored  : क़ुरआन 14:41
+    rendered: क़ुरआन १४:४१
+    risk: time / ratio / reference n:n
+[bn] salah.extraPhrases | Qur'an 14:41 | hand
+    stored  : কুরআন 14:41
+    rendered: কুরআন ১৪:৪১
+    risk: time / ratio / reference n:n
+[ar] salah.extraPhrases | Qur'an 2:201 | hand
+    stored  : القرآن 2:201
+    rendered: القرآن ٢:٢٠١
+    risk: time / ratio / reference n:n
+[fa] salah.extraPhrases | Qur'an 2:201 | hand
+    stored  : قرآن 2:201
+    rendered: قرآن ۲:۲۰۱
+    risk: time / ratio / reference n:n
+[ur] salah.extraPhrases | Qur'an 2:201 | hand
+    stored  : قرآن 2:201
+    rendered: قرآن ۲:۲۰۱
+    risk: time / ratio / reference n:n
+[hi] salah.extraPhrases | Qur'an 2:201 | hand
+    stored  : क़ुरआन 2:201
+    rendered: क़ुरआन २:२०१
+    risk: time / ratio / reference n:n
+[bn] salah.extraPhrases | Qur'an 2:201 | hand
+    stored  : কুরআন 2:201
+    rendered: কুরআন ২:২০১
+    risk: time / ratio / reference n:n
+[ar] salah.extraPhrases | Qur'an 25:74 | hand
+    stored  : القرآن 25:74
+    rendered: القرآن ٢٥:٧٤
+    risk: time / ratio / reference n:n
+[fa] salah.extraPhrases | Qur'an 25:74 | hand
+    stored  : قرآن 25:74
+    rendered: قرآن ۲۵:۷۴
+    risk: time / ratio / reference n:n
+[ur] salah.extraPhrases | Qur'an 25:74 | hand
+    stored  : قرآن 25:74
+    rendered: قرآن ۲۵:۷۴
+    risk: time / ratio / reference n:n
+[hi] salah.extraPhrases | Qur'an 25:74 | hand
+    stored  : क़ुरआन 25:74
+    rendered: क़ुरआन २५:७४
+    risk: time / ratio / reference n:n
+[bn] salah.extraPhrases | Qur'an 25:74 | hand
+    stored  : কুরআন 25:74
+    rendered: কুরআন ২৫:৭৪
+    risk: time / ratio / reference n:n
+[ar] salah.extraPhrases | Sahih Muslim 963a | hand
+    stored  : صحيح مسلم 963a
+    rendered: صحيح مسلم ٩٦٣a
+    risk: digit glued to Latin letters (identifier/reference)
+[fa] salah.extraPhrases | Sahih Muslim 963a | hand
+    stored  : Sahih Muslim 963a
+    rendered: Sahih Muslim ۹۶۳a
+    risk: digit glued to Latin letters (identifier/reference); Latin word next to number (English fallback or brand)
+[ur] salah.extraPhrases | Sahih Muslim 963a | hand
+    stored  : Sahih Muslim 963a
+    rendered: Sahih Muslim ۹۶۳a
+    risk: digit glued to Latin letters (identifier/reference); Latin word next to number (English fallback or brand)
+[hi] salah.extraPhrases | Sahih Muslim 963a | hand
+    stored  : Sahih Muslim 963a
+    rendered: Sahih Muslim ९६३a
+    risk: digit glued to Latin letters (identifier/reference); Latin word next to number (English fallback or brand)
+[bn] salah.extraPhrases | Sahih Muslim 963a | hand
+    stored  : Sahih Muslim 963a
+    rendered: Sahih Muslim ৯৬৩a
+    risk: digit glued to Latin letters (identifier/reference); Latin word next to number (English fallback or brand)
+[ar] salah.extraPhrases | Sahih Muslim 920a | hand
+    stored  : صحيح مسلم 920a
+    rendered: صحيح مسلم ٩٢٠a
+    risk: digit glued to Latin letters (identifier/reference)
+[fa] salah.extraPhrases | Sahih Muslim 920a | hand
+    stored  : Sahih Muslim 920a
+    rendered: Sahih Muslim ۹۲۰a
+    risk: digit glued to Latin letters (identifier/reference); Latin word next to number (English fallback or brand)
+[ur] salah.extraPhrases | Sahih Muslim 920a | hand
+    stored  : Sahih Muslim 920a
+    rendered: Sahih Muslim ۹۲۰a
+    risk: digit glued to Latin letters (identifier/reference); Latin word next to number (English fallback or brand)
+[hi] salah.extraPhrases | Sahih Muslim 920a | hand
+    stored  : Sahih Muslim 920a
+    rendered: Sahih Muslim ९२०a
+    risk: digit glued to Latin letters (identifier/reference); Latin word next to number (English fallback or brand)
+[bn] salah.extraPhrases | Sahih Muslim 920a | hand
+    stored  : Sahih Muslim 920a
+    rendered: Sahih Muslim ৯২০a
+    risk: digit glued to Latin letters (identifier/reference); Latin word next to number (English fallback or brand)
+[ar] salah.extraPhrases | Qur'an 17:24 | hand
+    stored  : القرآن 17:24
+    rendered: القرآن ١٧:٢٤
+    risk: time / ratio / reference n:n
+[fa] salah.extraPhrases | Qur'an 17:24 | hand
+    stored  : قرآن 17:24
+    rendered: قرآن ۱۷:۲۴
+    risk: time / ratio / reference n:n
+[ur] salah.extraPhrases | Qur'an 17:24 | hand
+    stored  : قرآن 17:24
+    rendered: قرآن ۱۷:۲۴
+    risk: time / ratio / reference n:n
+[hi] salah.extraPhrases | Qur'an 17:24 | hand
+    stored  : क़ुरआन 17:24
+    rendered: क़ुरआन १७:२४
+    risk: time / ratio / reference n:n
+[bn] salah.extraPhrases | Qur'an 17:24 | hand
+    stored  : কুরআন 17:24
+    rendered: কুরআন ১৭:২৪
+    risk: time / ratio / reference n:n
+[fa] salah.extraPhrases | Sahih Muslim 2733 | hand
+    stored  : Sahih Muslim 2733
+    rendered: Sahih Muslim ۲۷۳۳
+    risk: Latin word next to number (English fallback or brand)
+[ur] salah.extraPhrases | Sahih Muslim 2733 | hand
+    stored  : Sahih Muslim 2733
+    rendered: Sahih Muslim ۲۷۳۳
+    risk: Latin word next to number (English fallback or brand)
+[hi] salah.extraPhrases | Sahih Muslim 2733 | hand
+    stored  : Sahih Muslim 2733
+    rendered: Sahih Muslim २७३३
+    risk: Latin word next to number (English fallback or brand)
+[bn] salah.extraPhrases | Sahih Muslim 2733 | hand
+    stored  : Sahih Muslim 2733
+    rendered: Sahih Muslim ২৭৩৩
+    risk: Latin word next to number (English fallback or brand)
+[fa] salah.extraPhrases | Sahih Muslim 1631 | hand
+    stored  : Sahih Muslim 1631
+    rendered: Sahih Muslim ۱۶۳۱
+    risk: Latin word next to number (English fallback or brand)
+[ur] salah.extraPhrases | Sahih Muslim 1631 | hand
+    stored  : Sahih Muslim 1631
+    rendered: Sahih Muslim ۱۶۳۱
+    risk: Latin word next to number (English fallback or brand)
+[hi] salah.extraPhrases | Sahih Muslim 1631 | hand
+    stored  : Sahih Muslim 1631
+    rendered: Sahih Muslim १६३१
+    risk: Latin word next to number (English fallback or brand)
+[bn] salah.extraPhrases | Sahih Muslim 1631 | hand
+    stored  : Sahih Muslim 1631
+    rendered: Sahih Muslim ১৬৩১
+    risk: Latin word next to number (English fallback or brand)
+[ar] salah.extraPhrases | Qur'an 59:10 | hand
+    stored  : القرآن 59:10
+    rendered: القرآن ٥٩:١٠
+    risk: time / ratio / reference n:n
+[fa] salah.extraPhrases | Qur'an 59:10 | hand
+    stored  : قرآن 59:10
+    rendered: قرآن ۵۹:۱۰
+    risk: time / ratio / reference n:n
+[ur] salah.extraPhrases | Qur'an 59:10 | hand
+    stored  : قرآن 59:10
+    rendered: قرآن ۵۹:۱۰
+    risk: time / ratio / reference n:n
+[hi] salah.extraPhrases | Qur'an 59:10 | hand
+    stored  : क़ुरआन 59:10
+    rendered: क़ुरआन ५९:१०
+    risk: time / ratio / reference n:n
+[bn] salah.extraPhrases | Qur'an 59:10 | hand
+    stored  : কুরআন 59:10
+    rendered: কুরআন ৫৯:১০
+    risk: time / ratio / reference n:n

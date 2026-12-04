@@ -1,0 +1,45 @@
+app_strings keys: 629  dup keys: []
+packs: bn ui=503 ph=727, de ui=503 ph=727, es ui=503 ph=727, fa ui=503 ph=727, fr ui=503 ph=727, hi ui=503 ph=727, id ui=503 ph=727, ms ui=503 ph=727, ru ui=503 ph=727, sw ui=503 ph=727, tr ui=503 ph=727, ur ui=503 ph=727, zh ui=503 ph=727
+_p: 94 entries, wrong-length lists: 0 [], dups: []
+morePhrases: 117 entries, wrong-length lists: 0 [], dups: []
+notifPhrases: 7 entries, wrong-length lists: 0 [], dups: []
+extraPhrases: 247 entries, wrong-length lists: 0 [], dups: []
+more._minWord: 14
+more._verWord: 14
+more._guardedTpl: 14
+more._selectedTpl: 14
+more._snoozeTpl: 14
+more._duaForTpl: 14
+more._duaCountTpl: 14
+more._enteredTpl: 14
+more._returnTpl: 14
+more._openTpl: 14
+more._kWord: 14
+more._mWord: 14
+more._hWord: 14
+more._minShort: 14
+more.used: 14
+more.tpl: 14
+more._prayerNames: 5
+extra._batteryTpl: 14
+extra._permStatusTpl: 14
+extra._egWord: 14
+extra._guardTpl: 14
+extra._noMatchTpl: 14
+extra._compass: 14
+base._hijriOther: 9
+base._ah: 5
+base._ampm: 9
+base._units: 14
+base._inTpl: 14
+base._didTpl: 14
+base._kmTpl: 14
+base._bearTpl: 14
+quran keys 59; lens: {'en': 59, 'ar': 59, 'fr': 59, 'es': 59, 'de': 59, 'tr': 59, 'ur': 59, 'id': 59, 'ms': 59, 'hi': 59, 'bn': 59, 'fa': 59, 'ru': 59, 'zh': 59, 'sw': 59}
+surah names: {'zh': 114, 'ru': 114, 'hi': 114, 'bn': 114}
+taxonomy labels 120, nodes 120, dups []
+composed wording 14 relation 16
+dua entries 95 (cited 61)
+facts: {'facts': 300, 'facts-ar': 300, 'facts-fr': 300, 'miracles': 50, 'miracles-ar': 50, 'miracles-fr': 50, 'prophecies': 50, 'prophecies-ar': 50, 'prophecies-fr': 50}
+facts i18n: {'bn': 487, 'de': 487, 'es': 487, 'fa': 487, 'hi': 487, 'id': 487, 'ms': 487, 'ru': 487, 'sw': 487, 'tr': 487, 'ur': 487, 'zh': 487}
+parts ctors 108, reference ctors 118, fr titles 100, fr eras 8

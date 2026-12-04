@@ -1,0 +1,69 @@
+script-foreign: 18 keys
+pack.phrases | The Conversions of Hamzah and Umar رضي الله عنهما | EN='The Conversions of Hamzah and Umar رضي الله عنهما'
+    ru: 'Обращение Хамзы и Умара رضي الله عنهما'  <ARABIC letters inside ru text>
+    hi: 'हमज़ा और उमर رضي الله عنهما का रूपांतरण'  <ARABIC letters inside hi text>
+    bn: 'হামজাহ এবং উমর رضي الله عنهMA এর ধর্মান্তর'  <ARABIC letters inside bn text>
+pack.phrases | The campaign against Banu al-Mustaliq becomes the backdrop f | EN='The campaign against Banu al-Mustaliq becomes the backdrop f'
+    hi: 'बानू अल-मुस्तलिक के खिलाफ अभियान दो परिभाषित संकटों की पृष्ठभूमि बन जा'  <ARABIC letters inside hi text>
+    bn: 'বনু আল-মুস্তালিকের বিরুদ্ধে অভিযান দুটি সংজ্ঞায়িত সংকটের পটভূমিতে পরি'  <ARABIC letters inside bn text>
+pack.phrases | The Muslim army marches on the fortified Jewish strongholds  | EN='The Muslim army marches on the fortified Jewish strongholds '
+    ru: 'Мусульманская армия идет на укрепленные еврейские крепости Хайбар. Рол'  <ARABIC letters inside ru text>
+    hi: 'मुस्लिम सेना ने ख़ैबर के गढ़वाले यहूदी गढ़ों पर मार्च किया। अली رضي ال'  <ARABIC letters inside hi text>
+    bn: 'মুসলিম সেনারা খায়বারে ইহুদিদের দুর্গের দিকে অগ্রসর হয়। আলী رضي الله '  <ARABIC letters inside bn text>
+pack.phrases | The consequences of Khaybar — the agricultural arrangements, | EN='The consequences of Khaybar — the agricultural arrangements,'
+    ru: 'Последствия Хайбара — земледельческие мероприятия, возвращение эмигран'  <ARABIC letters inside ru text>
+    hi: 'ख़ैबर के परिणाम - कृषि व्यवस्था, एबिसिनिया से प्रवासियों की वापसी, और '  <ARABIC letters inside hi text>
+    bn: 'খায়বারের পরিণতি - কৃষি ব্যবস্থা, আবিসিনিয়া থেকে হিজরতকারীদের প্রত্যা'  <ARABIC letters inside bn text>
+pack.phrases | Abu Bakr leads the Hajj. Ali رضي الله عنه proclaims the vers | EN='Abu Bakr leads the Hajj. Ali رضي الله عنه proclaims the vers'
+    ru: 'Абу Бакр возглавляет хадж. Али رضي الله عنه провозглашает аяты Бараа —'  <ARABIC letters inside ru text>
+    hi: 'अबू बक्र हज का नेतृत्व करते हैं। अली رضي الله عنه बराह की आयतों की घोष'  <ARABIC letters inside hi text>
+    bn: 'হজের ইমামতি করেন আবু বকর। আলী رضي الله عنه বারাহর আয়াত ঘোষণা করেন - এ'  <ARABIC letters inside bn text>
+pack.phrases | The illness, the final visits to companions' graves, the las | EN="The illness, the final visits to companions' graves, the las"
+    hi: 'बीमारी, साथियों की कब्रों की अंतिम यात्रा, अंतिम उपदेश, आयशा رضي الله '  <ARABIC letters inside hi text>
+    bn: 'অসুস্থতা, সাহাবাদের কবর জিয়ারত, শেষ খুতবা, আয়েশা رضي الله عنها-এর কো'  <ARABIC letters inside bn text>
+dua_entries | after_salah_tasbih_tahmid_takbir | EN='If anyone extols Allah after every prayer thirty-three times'
+    bn: '‘‘যে ব্যক্তি প্রত্যেক ফরয সালাত বাদ ৩৩ বার সুবহানাল্লাহ, ৩৩ বার আলহামদ'  <CJK letters inside bn text>
+facts.facts | facts#33.clean_fact | EN='The Prophet ﷺ allowed Abyssinians to display spear-play in t'
+    ru: 'Пророк ﷺ позволил абиссинцам устроить игру на копьях в мечети и прикры'  <ARABIC letters inside ru text>
+    hi: 'पैगंबर ﷺ ने एबिसिनियों को मस्जिद में भाला-खेल प्रदर्शित करने की अनुमति'  <ARABIC letters inside hi text>
+    bn: 'নবী ﷺ আবিসিনিয়ানদের মসজিদে বর্শা খেলা প্রদর্শনের অনুমতি দিয়েছিলেন এব'  <ARABIC letters inside bn text>
+facts.facts | facts#82.clean_fact | EN='Aisha رضي الله عنها said she played with dolls in the presen'
+    zh: '艾莎·رضي الله عنهā 说她在先知 ﷺ 面前玩洋娃娃，他允许了。'  <ARABIC letters inside zh text>
+    ru: 'Аиша رضي الله عنها сказала, что играла в куклы в присутствии Пророка ﷺ'  <ARABIC letters inside ru text>
+    hi: 'आयशा رضي الله عنها ने कहा कि वह पैगंबर ﷺ की उपस्थिति में गुड़ियों के स'  <ARABIC letters inside hi text>
+    bn: 'আয়েশা رضي الله عنهA বলেছেন যে তিনি নবী ﷺ এর উপস্থিতিতে পুতুল নিয়ে খে'  <ARABIC letters inside bn text>
+facts.facts | facts#86.clean_fact | EN='Aisha رضي الله عنها said the Prophet ﷺ remembered Allah in a'
+    zh: '艾莎·رضي الله عنهA 说，先知 ﷺ 在他的所有时代都记得安拉。'  <ARABIC letters inside zh text>
+    ru: 'Аиша رضي الله عنها сказала, что Пророк ﷺ помнил Аллаха во все времена.'  <ARABIC letters inside ru text>
+    hi: 'आयशा رضي الله عنها ने कहा कि पैगंबर ﷺ ने अपने सभी समय में अल्लाह को या'  <ARABIC letters inside hi text>
+facts.facts | facts#125.clean_fact | EN='The Prophet ﷺ and Aisha رضي الله عنها would perform ghusl to'
+    zh: '先知 ﷺ 和艾莎 رضي الله عنهâ 将在一艘船上一起进行大净。'  <ARABIC letters inside zh text>
+    ru: 'Пророк ﷺ и Аиша رضي الله عنها совершали полное омовение вместе из одно'  <ARABIC letters inside ru text>
+    hi: 'पैगंबर ﷺ और आयशा رضي الله عنها एक बर्तन से एक साथ ग़ुस्ल करेंगे।'  <ARABIC letters inside hi text>
+facts.facts | facts#126.clean_fact | EN='Jibril عليه السلام reviewed the Qur’an with the Prophet ﷺ ev'
+    zh: '斋月期间，Jibril عليه السلام 每天晚上都会与先知 ﷺ 一起复习《古兰经》。'  <ARABIC letters inside zh text>
+    ru: 'Джибриль عليه السلام просматривал Коран вместе с Пророком ﷺ каждую ноч'  <ARABIC letters inside ru text>
+    hi: 'जिब्रील عليه السلام ने रमज़ान में हर रात पैगंबर ﷺ के साथ कुरान की समीक'  <ARABIC letters inside hi text>
+    bn: 'জিব্রিল عليه السلام রমজানের প্রতি রাতে নবী ﷺ এর সাথে কুরআন পর্যালোচনা '  <ARABIC letters inside bn text>
+parts_data | PartModel:26.title | EN='The Conversions of Hamzah and Umar رضي الله عنهما'
+    ru: 'Обращение Хамзы и Умара رضي الله عنهما'  <ARABIC letters inside ru text>
+    hi: 'हमज़ा और उमर رضي الله عنهما का रूपांतरण'  <ARABIC letters inside hi text>
+    bn: 'হামজাহ এবং উমর رضي الله عنهMA এর ধর্মান্তর'  <ARABIC letters inside bn text>
+parts_data | PartModel:65.description | EN='The campaign against Banu al-Mustaliq becomes the backdrop f'
+    hi: 'बानू अल-मुस्तलिक के खिलाफ अभियान दो परिभाषित संकटों की पृष्ठभूमि बन जा'  <ARABIC letters inside hi text>
+    bn: 'বনু আল-মুস্তালিকের বিরুদ্ধে অভিযান দুটি সংজ্ঞায়িত সংকটের পটভূমিতে পরি'  <ARABIC letters inside bn text>
+parts_data | PartModel:78.description | EN='The Muslim army marches on the fortified Jewish strongholds '
+    ru: 'Мусульманская армия идет на укрепленные еврейские крепости Хайбар. Рол'  <ARABIC letters inside ru text>
+    hi: 'मुस्लिम सेना ने ख़ैबर के गढ़वाले यहूदी गढ़ों पर मार्च किया। अली رضي ال'  <ARABIC letters inside hi text>
+    bn: 'মুসলিম সেনারা খায়বারে ইহুদিদের দুর্গের দিকে অগ্রসর হয়। আলী رضي الله '  <ARABIC letters inside bn text>
+parts_data | PartModel:80.description | EN='The consequences of Khaybar — the agricultural arrangements,'
+    ru: 'Последствия Хайбара — земледельческие мероприятия, возвращение эмигран'  <ARABIC letters inside ru text>
+    hi: 'ख़ैबर के परिणाम - कृषि व्यवस्था, एबिसिनिया से प्रवासियों की वापसी, और '  <ARABIC letters inside hi text>
+    bn: 'খায়বারের পরিণতি - কৃষি ব্যবস্থা, আবিসিনিয়া থেকে হিজরতকারীদের প্রত্যা'  <ARABIC letters inside bn text>
+parts_data | PartModel:92.description | EN='Abu Bakr leads the Hajj. Ali رضي الله عنه proclaims the vers'
+    ru: 'Абу Бакр возглавляет хадж. Али رضي الله عنه провозглашает аяты Бараа —'  <ARABIC letters inside ru text>
+    hi: 'अबू बक्र हज का नेतृत्व करते हैं। अली رضي الله عنه बराह की आयतों की घोष'  <ARABIC letters inside hi text>
+    bn: 'হজের ইমামতি করেন আবু বকর। আলী رضي الله عنه বারাহর আয়াত ঘোষণা করেন - এ'  <ARABIC letters inside bn text>
+parts_data | PartModel:99.description | EN="The illness, the final visits to companions' graves, the las"
+    hi: 'बीमारी, साथियों की कब्रों की अंतिम यात्रा, अंतिम उपदेश, आयशा رضي الله '  <ARABIC letters inside hi text>
+    bn: 'অসুস্থতা, সাহাবাদের কবর জিয়ারত, শেষ খুতবা, আয়েশা رضي الله عنها-এর কো'  <ARABIC letters inside bn text>

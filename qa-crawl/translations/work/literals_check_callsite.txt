@@ -1,0 +1,364 @@
+
+### lib/features/dashboard/screens/dashboard_screen.dart  [auto Text]
+  246  $                              | $minutes minutes
+
+### lib/features/dua_library/data/content/occasions_content.dart  [PLAIN Text]
+  205    citedDua                     | O Allah, forgive him, have mercy on him, grant him well-being, and pardon him.
+
+### lib/features/dua_library/data/content/personal_needs_content.dart  [PLAIN Text]
+  616    citedDua:source              | Qur'an 25:74
+
+### lib/features/dua_library/data/dua_taxonomy.dart  [PLAIN Text]
+  131 u  DuaCategory:title            | Adhan
+
+### lib/features/dua_library/screens/dua_search_screen.dart  [auto Text]
+   49 u  InputDecoration:hintText     | Search du’as…
+
+### lib/features/onboarding/screens/intro_screen.dart  [auto Text]
+  140 u  _FeaturePage:title           | Prayer Times & Adhan
+  142 u  _FeaturePage:description     | Accurate prayer times for your location, the call to prayer when it's time, reminders, and Qibla direction — all built in.
+  150 u  _FeaturePage:title           | The Full Quran
+  152 u  _FeaturePage:description     | Read the Quran in Arabic with translation and audio recitation, right inside the app.
+  171 u  _FeaturePage:title           | The Seerah, Part by Part
+  173 u  _FeaturePage:description     | Walk through the life of the Prophet Muhammad ﷺ — video, audio, text, quizzes, and more.
+  180 u  _FeaturePage:title           | 15 Languages
+  182 u  _FeaturePage:description     | Salah, Quran, and the Seerah are all available in 15 languages, including Arabic, Urdu, French, and more.
+
+### lib/features/reference/data/reference_data.dart  [PLAIN Text]
+  223    MiracleEntry:source          | Sahih Muslim
+  224    MiracleEntry:source          | Sahih Muslim
+
+### lib/features/salah/guard_main.dart  [PLAIN Text]
+  134                                 | Prayer
+  135                                 | This app
+  197    setState                     | Prayer
+  201    setState                     | This app
+  299    PrayerCallScene:supportingLi | Preparing your reminder…
+  300  $ PrayerCallScene:supportingLi | $_blockedAppLabel will stay closed until you answer or decline.
+
+### lib/features/salah/models/dua.dart  [PLAIN Text]
+   16    morning                      | Before Dhuhr
+   16    morning                      | 40 minutes before Dhuhr
+   19    afternoon                    | Before Asr
+   19    afternoon                    | 40 minutes before Asr
+   24    beforeMaghrib                | Before Maghrib
+   25    beforeMaghrib                | 40 minutes before Maghrib — a blessed time for du'a
+   29    evening                      | Before Isha
+   29    evening                      | 40 minutes before Isha
+   32    lastThird                    | Last third of the night
+   32    lastThird                    | When du'a is most likely answered
+   49    fajr                         | Fajr
+   50    dhuhr                        | Dhuhr
+   51    asr                          | Asr
+   52    maghrib                      | Maghrib
+   53    isha                         | Isha
+   54    lastThird                    | Last third of the night
+  181    suggested                    | Suggested duas
+  181    suggested                    | Shows the suggested duas on the card.
+  186    ownWords                     | My own words
+  187    ownWords                     | Shows only their name, so you can make du'a in your own words.
+  207    mother                       | Mother
+  208    father                       | Father
+  209    grandmother                  | Grandmother
+  210    grandfather                  | Grandfather
+  211    sister                       | Sister
+  212    brother                      | Brother
+  213    wife                         | Wife
+  214    husband                      | Husband
+  215    daughter                     | Daughter
+  216    son                          | Son
+  217    aunt                         | Aunt
+  218    uncle                        | Uncle
+  219    niece                        | Niece
+  220    nephew                       | Nephew
+  221    cousin                       | Cousin
+  222    friend                       | Friend
+  223    other                        | Someone else
+  350    DuaText:translation          | O Allah, grant her guidance, piety, chastity, and contentment.
+  351    DuaText:translation          | O Allah, grant him guidance, piety, chastity, and contentment.
+  353    DuaText:source               | Sahih Muslim
+  368    DuaText:translation          | O Allah, grant her good in this world and good in the Hereafter, and protect her from the punishment of the Fire.
+  370    DuaText:translation          | O Allah, grant him good in this world and good in the Hereafter, and protect him from the punishment of the Fire.
+  373    DuaText:source               | Qur'an 2:201
+  388    DuaText:translation          | O Allah, I ask You for her well-being in this world and the Hereafter.
+  390    DuaText:translation          | O Allah, I ask You for his well-being in this world and the Hereafter.
+  392    DuaText:source               | Sunan Ibn Majah
+  405    DuaText:translation          | O Allah, make her a comfort to the eyes, and make her among the righteous.
+  407    DuaText:translation          | O Allah, make him a comfort to the eyes, and make him among the righteous.
+  409    DuaText:source               | Qur'an 25:74
+  425    DuaText:translation          | O Allah, forgive my mother and have mercy on her.
+  426    DuaText:source               | Sahih Muslim 963a
+  432    DuaText:translation          | O Allah, forgive my father and have mercy on him.
+  433    DuaText:source               | Sahih Muslim 963a
+  439    DuaText:translation          | O Allah, forgive my brother and have mercy on him.
+  440    DuaText:source               | Sahih Muslim 963a
+  446    DuaText:translation          | O Allah, forgive my sister and have mercy on her.
+  447    DuaText:source               | Sahih Muslim 963a
+  453    DuaText:translation          | O Allah, forgive my husband and have mercy on him.
+  454    DuaText:source               | Sahih Muslim 963a
+  460    DuaText:translation          | O Allah, forgive my wife and have mercy on her.
+  461    DuaText:source               | Sahih Muslim 963a
+  467    DuaText:translation          | O Allah, forgive my son and have mercy on him.
+  468    DuaText:source               | Sahih Muslim 963a
+  474    DuaText:translation          | O Allah, forgive my daughter and have mercy on her.
+  475    DuaText:source               | Sahih Muslim 963a
+  481    DuaText:translation          | O Allah, forgive my grandfather and have mercy on him.
+  483    DuaText:source               | Sahih Muslim 963a
+  489    DuaText:translation          | O Allah, forgive my grandmother and have mercy on her.
+  491    DuaText:source               | Sahih Muslim 963a
+  497    DuaText:translation          | O Allah, forgive my aunt and have mercy on her.
+  498    DuaText:source               | Sahih Muslim 963a
+  504    DuaText:translation          | O Allah, forgive my uncle and have mercy on him.
+  505    DuaText:source               | Sahih Muslim 963a
+  515    DuaText:translation          | O Allah, forgive my niece and have mercy on her.
+  516    DuaText:source               | Sahih Muslim 963a
+  522    DuaText:translation          | O Allah, forgive my nephew and have mercy on him.
+  523    DuaText:source               | Sahih Muslim 963a
+  530    DuaText:translation          | O Allah, forgive my cousin and have mercy on her.
+  531    DuaText:source               | Sahih Muslim 963a
+  536    DuaText:translation          | O Allah, forgive my cousin and have mercy on him.
+  537    DuaText:source               | Sahih Muslim 963a
+  544    DuaText:translation          | O Allah, forgive my friend and have mercy on her.
+  545    DuaText:source               | Sahih Muslim 963a
+  550    DuaText:translation          | O Allah, forgive my friend and have mercy on him.
+  551    DuaText:source               | Sahih Muslim 963a
+  558    DuaText:translation          | O Allah, forgive her and have mercy on her.
+  559    DuaText:source               | Sahih Muslim 963a
+  564    DuaText:translation          | O Allah, forgive him and have mercy on him.
+  565    DuaText:source               | Sahih Muslim 963a
+  592    DuaText:translation          | O Allah, admit her into Paradise, and protect her from the punishment of the grave and the punishment of the Fire.
+  594    DuaText:translation          | O Allah, admit him into Paradise, and protect him from the punishment of the grave and the punishment of the Fire.
+  596    DuaText:source               | Sahih Muslim 963a
+  609    DuaText:translation          | O Allah, make her grave spacious and illuminate it for her.
+  610    DuaText:translation          | O Allah, make his grave spacious and illuminate it for him.
+  611    DuaText:source               | Sahih Muslim 920a
+  624    DuaText:translation          | O Allah, raise her rank among the rightly guided.
+  625    DuaText:translation          | O Allah, raise his rank among the rightly guided.
+  626    DuaText:source               | Sahih Muslim 920a
+  722    DuaText:translation          | Our Lord, forgive me, my parents, and the believers on the Day the account is established.
+  724    DuaText:source               | Qur'an 14:41
+  752    DuaText:translation          | My Lord, have mercy on them as they raised me when I was small.
+  753    DuaText:source               | Qur'an 17:24
+
+### lib/features/salah/models/prayer_alert_mode.dart  [PLAIN Text]
+   45                                 | Call Screen
+   46                                 | Vibration
+   47                                 | Adhan
+   48                                 | Beep
+   49                                 | Silent
+   56                                 | Silent
+   57                                 | Beep only
+   58                                 | Adhan only
+   59                                 | Full screen, silent
+   60                                 | Full screen, vibrate
+   61                                 | Full screen, adhan
+
+### lib/features/salah/models/prayer_settings.dart  [PLAIN Text]
+   15    isna                         | North America (ISNA)
+   16    muslimWorldLeague            | Muslim World League
+   17    ummAlQura                    | Umm al-Qura (Makkah)
+   18    karachi                      | Karachi (Univ. of Islamic Sciences)
+   19    egyptian                     | Egyptian General Authority
+   20    diyanet                      | Diyanet (Turkiye)
+   21    jakim                        | JAKIM (Malaysia)
+   22    muis                         | MUIS (Singapore)
+   23    kemenag                      | Kemenag (Indonesia)
+   24    tunisia                      | Tunisia Ministry of Religious Affairs
+   25    algeria                      | Algeria Ministry of Religious Affairs
+   26    russia                       | Spiritual Administration of Muslims of Russia
+   27    custom                       | Custom Sunni Angles
+   36    standard                     | Standard (Shafi'i, Maliki, Hanbali)
+   37    hanafi                       | Hanafi
+   46    middleOfTheNight             | Middle of the night
+   47    seventhOfTheNight            | One seventh of the night
+   48    twilightAngle                | Twilight angle
+   83    wikimediaCc0                 | Adhan 1
+   88    aaqibAzeez                   | Adhan 2
+   92    adhan3                       | Adhan 3
+  115    device                       | Device location
+  116    manualCity                   | Manual city
+  117    manualCoordinates            | Manual coordinates
+
+### lib/features/salah/models/salah_prayer.dart  [PLAIN Text]
+    3    fajr                         | Fajr
+    4    dhuhr                        | Dhuhr
+    5    asr                          | Asr
+    6    maghrib                      | Maghrib
+    7    isha                         | Isha
+
+### lib/features/salah/screens/debug_prayer_screen.dart  [auto Text]
+   90 u  _DebugSection:title          | Location
+   99 u  _DebugSection:title          | Calculation
+
+### lib/features/salah/screens/dua_card_screen.dart  [auto Text]
+  439 u  _AmeenButton:label           | Ameen — next
+  440 u  _AmeenButton:label           | Ameen
+
+### lib/features/salah/screens/dua_reminders_screen.dart  [auto Text]
+   59 u  IconButton:tooltip           | Settings
+  105 u  IconButton:tooltip           | Remove
+  134    _SectionHeader               | Reminders
+  272    _SectionHeader               | Reminders
+  300 u  IconButton:tooltip           | Remove
+  328    _SectionHeader               | Dua experience
+  559 u  _HadithEntry:title           | An angel makes dua for you
+  561 u  _HadithEntry:text            | When you make dua for a fellow Muslim in their absence, an angel says, "Ameen, and may you receive the same."
+  563    _HadithEntry:source          | Sahih Muslim 2733
+  566 u  _HadithEntry:title           | A righteous child's dua
+  568 u  _HadithEntry:text            | When a person dies, their deeds end except for three: ongoing charity, beneficial knowledge, and a righteous child who prays for them.
+  571    _HadithEntry:source          | Sahih Muslim 1631
+  574 u  _HadithEntry:title           | A dua for your parents and believers
+  576 u  _HadithEntry:text            | Our Lord, forgive me, my parents, and the believers on the Day of Reckoning.
+  578    _HadithEntry:source          | Qur'an 14:41
+  581 u  _HadithEntry:title           | A dua for those who came before us
+  583 u  _HadithEntry:text            | Our Lord, forgive us and our fellow believers who preceded us in faith.
+  585    _HadithEntry:source          | Qur'an 59:10
+
+### lib/features/salah/screens/home_screen.dart  [auto Text]
+  349                                 | Duha
+  350                                 | Qiyam
+
+### lib/features/salah/screens/incoming_salah_screen.dart  [auto Text]
+  337    PrayerCallScene:prayerLabel  | Duha
+  339    PrayerCallScene:prayerLabel  | Qiyam
+
+### lib/features/salah/screens/manual_location_screen.dart  [auto Text]
+  374  $                              | ${(population / 1000000).toStringAsFixed(1)}M
+  376  $                              | ${(population / 1000).round()}K
+
+### lib/features/salah/screens/privacy_policy_screen.dart  [auto Text]
+   19                                 | Your location stays on your device
+   20                                 | Your coordinates are used only to calculate prayer times locally on your device. They are never uploaded to any server owned by this app, and there ar
+   25                                 | City search
+   26                                 | City search works from an offline database bundled with the app. If you choose "Search online", your search text is sent to your platform's geocoding 
+   32                                 | Notifications
+   33                                 | All prayer reminders are local notifications scheduled on your device. No push-notification service is used.
+   37                                 | Prayer completion
+   38                                 | If you record that you completed a prayer, that record is stored only on your device.
+   42                                 | Analytics and ads
+   43                                 | This app contains no analytics, no tracking, and no advertising.
+
+### lib/features/salah/screens/qibla_screen.dart  [auto Text]
+   90                                 | NNE
+   91                                 | NE
+   92                                 | ENE
+   94                                 | ESE
+   95                                 | SE
+   96                                 | SSE
+   98                                 | SSW
+   99                                 | SW
+  100                                 | WSW
+  102                                 | WNW
+  103                                 | NW
+  104                                 | NNW
+
+### lib/features/salah/screens/quran_hub_screen.dart  [auto Text]
+  567  $                              | ${(n / 1000000).toStringAsFixed(1)}M
+  568  $                              | ${(n / 1000).toStringAsFixed(1)}K
+  574  $                              | ${(seconds / 3600).toStringAsFixed(1)}h
+  576  $                              | ${(seconds / 60).ceil()}m
+
+### lib/features/salah/screens/settings_screen.dart  [auto Text]
+   34                                 | Prominent prayer alarms are enabled
+   36                                 | Permission denied — tap Open Settings below
+   38                                 | Tap to allow prominent prayer alarms (iOS 26+)
+   40    :default                     | AlarmKit unavailable on this device
+  171    _SectionHeader               | Location
+  233    _SectionHeader               | Calculation
+  243 u  ListTile:title               | Calculation Method
+  259 u  ListTile:title               | Asr Method
+  275 u  ListTile:title               | High-latitude rule
+  316    _SectionHeader               | Match my local masjid
+  373    _SectionHeader               | Reminders
+  418 u  ListTile:title               | Snooze duration
+  421 u$ ListTile:labelOf             | $v minutes
+  500    _SectionHeader               | Display
+  551    _SectionHeader               | Today
+  629    _SectionHeader               | Actions
+  760    _SectionHeader               | About
+  985    _SectionHeader               | Guard apps during prayer time
+ 1051 u  _PermissionTile:title        | Usage access
+ 1052 u  _PermissionTile:subtitle     | Lets App Guard see which app you just opened
+ 1062 u  _PermissionTile:title        | Display over other apps
+ 1063 u  _PermissionTile:subtitle     | Lets App Guard show the guard screen on top
+ 1271    _SectionHeader               | Guard apps during prayer time
+
+### lib/features/salah/services/local_notification_service.dart  [PLAIN Text]
+  226                                 | Du'a for loved ones
+
+### lib/features/salah/utils/app_strings.dart  [PLAIN Text]
+   16                                 | Allah Is Calling
+   21                                 | Salah
+   24                                 | Allah Is Calling
+   28                                 | Allah is calling\nyou to prayer.
+   31                                 | Allah Is Calling
+   34  $                              | $prayerName has entered
+   39                                 | Come to prayer. Come to success.
+   40                                 | Prayer is better than sleep.
+   42                                 | Pause the dunya. Stand before your Lord.
+   44                                 | Do not let the day pass without answering.
+   46                                 | The sun has set. Return to your Lord.
+   48                                 | End your day standing before Allah.
+   68                                 | Your Salah Reminder
+   70  $                              | Return for $prayerName.
+   75                                 | You have not answered yet
+   78  $                              | $prayerName time is still open.
+   83                                 | Open the app to refresh salah reminders
+   85                                 | Your upcoming salah reminders need to be refreshed.
+   88                                 | Duha time
+   90                                 | The Duha window is open until just before Dhuhr.
+   91                                 | Qiyam time
+   93                                 | The last third of the night has begun — a blessed time to pray and make dua.
+   98                                 | Pray Now
+   99                                 | Answer
+  100                                 | Decline
+  103                                 | Dismiss
+  106                                 | May Allah accept your salah.
+  109  $                              | We will remind you again in $minutes minutes, in shaa Allah.
+  113                                 | Salah reminder
+  114                                 | Your salah reminder.
+  118  $                              | Did you complete $prayerName?
+  119                                 | Yes
+  120                                 | Not Yet
+  123                                 | Full-screen salah reminders
+  125                                 | To make prayer reminders feel like an incoming call, Android requires one additional permission.\n\nWithout it, you’ll still receive normal notification
+  131                                 | Keep reminders reliable
+  133                                 | To keep salah reminders reliable, allow background activity and disable battery restrictions for this app.
+  137                                 | Turn on Prayer Alarms
+  139                                 | iOS lets this app ring a system-level Prayer Alarm at salah time — the strongest, most attention-getting alert this phone allows, even when it’s locke
+  144                                 | Prayer Alarms are off
+  146                                 | Turn on Prayer Alarms so salah time rings through, even locked.
+  147                                 | Prayer Alarms are disabled
+  149                                 | Allow Prayer Alarms in Settings so salah time rings through, even locked.
+  154                                 | Use current location for accurate salah times?
+  155                                 | Search your city
+  156                                 | Enter coordinates manually
+  159                                 | Qibla Finder
+  160                                 | You are facing the Qibla
+  161                                 | Rotate until the arrow points up
+  163                                 | Compass not available on this device. Use the bearing below with a physical compass.
+  166                                 | Set your location to find the Qibla direction.
+  168                                 | If the reading seems off, move your phone in a figure-8 motion to calibrate the compass.
+  172  $                              | Qibla is $degrees° $compassPoint of true North
+  174  $                              | $km km to the Kaaba, Makkah
+  177                                 | Quran
+  187                                 | Today
+  217                                 | Prayer times are estimates. Please verify with your local masjid.
+  221                                 | This is a test reminder. Your salah reminders are working.
+
+### lib/features/salah/utils/formatting.dart  [PLAIN Text]
+   33  $                              | ${minutes}m
+
+### lib/features/tour/app_tour.dart  [auto Text]
+   35 u  TourStep:title               | Salah
+   36 u  TourStep:body                | This tab shows today's prayers, the next prayer, and the adhan.
+   41 u  TourStep:title               | Settings
+   42 u  TourStep:body                | Adhan sound, each prayer's alert, and the calculation method are in here.
+   47 u  TourStep:title               | Qibla
+   48 u  TourStep:body                | Opens the compass, pointed toward the Kaaba.
+   54 u  TourStep:body                | Each row is one prayer. The symbol on the end chooses that prayer's alert.
+   59 u  TourStep:title               | Quran
+   60 u  TourStep:body                | Read and listen here. Tap a verse number to count it, and your progress stays on this tab.
+   66 u  TourStep:body                | Add the people you love and get a reminder to make du'a for them.
+   72 u  TourStep:body                | The life of the Prophet, part by part: video, audio, text, and quizzes.
+   78 u  TourStep:body                | Language, theme, and your account live here. You can replay this tour anytime.

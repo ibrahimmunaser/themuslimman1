@@ -1,0 +1,2192 @@
+rtl-latin-embedded: 547
+by lang: {'ur': 182, 'fa': 202, 'ar': 163}
+by source: {'app_strings': 87, 'pack.phrases': 17, 'salah.morePhrases': 26, 'salah.extraPhrases': 31, 'salah.templates': 36, 'facts.facts': 5, 'facts.headings': 3, 'surah_names': 342}
+
+[ur] app_strings | welcomeTitleLine1 | L400
+   EN: Complete Seerah
+   ur: Complete Seerah
+   -> Latin run(s) inside RTL string: Complete, Seerah
+[fa] app_strings | welcomeTitleLine1 | L400
+   EN: Complete Seerah
+   fa: Complete Seerah
+   -> Latin run(s) inside RTL string: Complete, Seerah
+[ur] app_strings | faqCancelAnytimeA | L992
+   EN: Existing monthly subscriptions can still be canceled anytime from your App Store or Google Play settings. New purchases are lifetime only.
+   ur: موجودہ ماہانہ سبسکرپشنز اب بھی آپ کے App Store یا Google Play کی ترتیبات سے کسی بھی وقت منسوخ کی جا سکتی ہیں۔ نئی خریداریاں صرف زندگی بھر کی ہیں۔
+   -> Latin run(s) inside RTL string: App, Google, Play, Store
+[fa] app_strings | faqCancelAnytimeA | L992
+   EN: Existing monthly subscriptions can still be canceled anytime from your App Store or Google Play settings. New purchases are lifetime only.
+   fa: اشتراک‌های ماهانه موجود همچنان می‌توانند در هر زمان از App Store یا تنظیمات Google Play شما لغو شوند. خریدهای جدید فقط مادام العمر هستند.
+   -> Latin run(s) inside RTL string: App, Google, Play, Store
+[ar] app_strings | checkConnectionRetrySupport | L1030
+   EN: Check your internet connection, then tap Retry. If this keeps happening, contact support@themuslimman.com.
+   ar: تحقق من اتصالك بالإنترنت، ثم اضغط إعادة المحاولة. إذا استمرت المشكلة، تواصل مع support@themuslimman.com.
+   -> Latin run(s) inside RTL string: com, support, themuslimman
+[ur] app_strings | checkConnectionRetrySupport | L1030
+   EN: Check your internet connection, then tap Retry. If this keeps happening, contact support@themuslimman.com.
+   ur: اپنا انٹرنیٹ کنکشن چیک کریں، پھر دوبارہ کوشش پر ٹیپ کریں۔ اگر ایسا ہوتا رہتا ہے تو support@themuslimman.com سے رابطہ کریں۔
+   -> Latin run(s) inside RTL string: com, support, themuslimman
+[fa] app_strings | checkConnectionRetrySupport | L1030
+   EN: Check your internet connection, then tap Retry. If this keeps happening, contact support@themuslimman.com.
+   fa: اتصال اینترنت خود را بررسی کنید، سپس روی امتحان مجدد ضربه بزنید. اگر این اتفاق افتاد، با support@themuslimman.com تماس بگیرید.
+   -> Latin run(s) inside RTL string: com, support, themuslimman
+[ar] app_strings | checkConnectionRetry | L1043
+   EN: Check your internet connection, then tap Retry. If this keeps happening, contact support@themuslimman.com.
+   ar: تحقق من اتصالك بالإنترنت، ثم اضغط على إعادة المحاولة. إذا استمرت المشكلة، تواصل مع support@themuslimman.com.
+   -> Latin run(s) inside RTL string: com, support, themuslimman
+[ur] app_strings | checkConnectionRetry | L1043
+   EN: Check your internet connection, then tap Retry. If this keeps happening, contact support@themuslimman.com.
+   ur: اپنا انٹرنیٹ کنکشن چیک کریں، پھر دوبارہ کوشش پر ٹیپ کریں۔ اگر ایسا ہوتا رہتا ہے تو support@themuslimman.com سے رابطہ کریں۔
+   -> Latin run(s) inside RTL string: com, support, themuslimman
+[fa] app_strings | checkConnectionRetry | L1043
+   EN: Check your internet connection, then tap Retry. If this keeps happening, contact support@themuslimman.com.
+   fa: اتصال اینترنت خود را بررسی کنید، سپس روی امتحان مجدد ضربه بزنید. اگر این اتفاق افتاد، با support@themuslimman.com تماس بگیرید.
+   -> Latin run(s) inside RTL string: com, support, themuslimman
+[ur] app_strings | signInToSeerah | L1053
+   EN: Sign in to Seerah
+   ur: Seerah میں سائن ان کریں۔
+   -> Latin run(s) inside RTL string: Seerah
+[ur] app_strings | purchaseConfirmedCreateAccount | L1234
+   EN: Your purchase is confirmed. Create an account so you can sign in on Android, iOS, and the website.
+   ur: آپ کی خریداری کی تصدیق ہو گئی ہے۔ ایک اکاؤنٹ بنائیں تاکہ آپ Android، iOS اور ویب سائٹ پر سائن ان کر سکیں۔
+   -> Latin run(s) inside RTL string: Android, iOS
+[fa] app_strings | purchaseConfirmedCreateAccount | L1234
+   EN: Your purchase is confirmed. Create an account so you can sign in on Android, iOS, and the website.
+   fa: خرید شما تایید شد یک حساب کاربری ایجاد کنید تا بتوانید در اندروید، iOS و وب سایت وارد شوید.
+   -> Latin run(s) inside RTL string: iOS
+[ur] app_strings | agreeTermsPrefix | L1265
+   EN: By continuing you agree to our Terms of Use (EULA) and Privacy Policy.
+   ur: جاری رکھ کر آپ ہماری استعمال کی شرائط (EULA) اور رازداری کی پالیسی سے اتفاق کرتے ہیں۔
+   -> Latin run(s) inside RTL string: EULA
+[fa] app_strings | agreeTermsPrefix | L1265
+   EN: By continuing you agree to our Terms of Use (EULA) and Privacy Policy.
+   fa: با ادامه، با شرایط استفاده (EULA) و خط مشی رازداری ما موافقت می کنید.
+   -> Latin run(s) inside RTL string: EULA
+[ur] app_strings | termsOfUse | L1278
+   EN: Terms of Use (EULA)
+   ur: استعمال کی شرائط (EULA)
+   -> Latin run(s) inside RTL string: EULA
+[fa] app_strings | termsOfUse | L1278
+   EN: Terms of Use (EULA)
+   fa: شرایط استفاده (EULA)
+   -> Latin run(s) inside RTL string: EULA
+[fa] app_strings | allErasOfSeerah | L1459
+   EN: All {n} eras of the Seerah
+   fa: تمام دوره های {n} از Seerah
+   -> Latin run(s) inside RTL string: Seerah
+[fa] app_strings | continueFullCourse | L1661
+   EN: Continue the full {n}-part course
+   fa: دوره کامل {n}-part را ادامه دهید
+   -> Latin run(s) inside RTL string: part
+[fa] app_strings | requiresFullAccessBody | L1703
+   EN: This part requires full access.\nUnlock all {n} parts of the Seerah course with a monthly subscription.
+   fa: این قسمت نیاز به دسترسی کامل دارد.\nقفل تمام قسمت های {n} دوره Seerah را با دسترسی مادام العمر باز کنید.
+   -> Latin run(s) inside RTL string: Seerah
+[fa] app_strings | scoreOutOfCorrect | L1892
+   EN: {score} out of {total} correct
+   fa: XPHSOREX از {total} درست است {score}
+   -> Latin run(s) inside RTL string: XPHSOREX
+[ur] app_strings | completeSeerahOfProphet | L2420
+   EN: The Complete Seerah of the Prophet ﷺ
+   ur: نبی ﷺ کا Complete Seerah
+   -> Latin run(s) inside RTL string: Complete, Seerah
+[fa] app_strings | completeSeerahOfProphet | L2420
+   EN: The Complete Seerah of the Prophet ﷺ
+   fa: Complete Seerah پیامبر ﷺ
+   -> Latin run(s) inside RTL string: Complete, Seerah
+[ur] app_strings | completedCourseShareText | L2470
+   EN: I completed The Complete Seerah of the Prophet ﷺ course! 🎓
+   ur: میں نے نبی ﷺ کورس کا Complete Seerah مکمل کیا! 🎓
+   -> Latin run(s) inside RTL string: Complete, Seerah
+[fa] app_strings | completedCourseShareText | L2470
+   EN: I completed The Complete Seerah of the Prophet ﷺ course! 🎓
+   fa: من دوره Complete Seerah of the Prophet ﷺ را به پایان رساندم! 🎓
+   -> Latin run(s) inside RTL string: Complete, Prophet, Seerah, of, the
+[ur] app_strings | guest | L2482
+   EN: Guest
+   ur: Guest
+   -> Latin run(s) inside RTL string: Guest
+[fa] app_strings | guest | L2482
+   EN: Guest
+   fa: Guest
+   -> Latin run(s) inside RTL string: Guest
+[ar] app_strings | billedViaAppStore | L2602
+   EN: Billed through the App Store — see Settings for the exact amount.
+   ar: تتم الفوترة عبر App Store — راجع الإعدادات لمعرفة المبلغ بالضبط.
+   -> Latin run(s) inside RTL string: App, Store
+[ar] app_strings | billedViaPlayStore | L2607
+   EN: Billed through Google Play — see your subscriptions for the exact amount.
+   ar: تتم الفوترة عبر Google Play — راجع اشتراكاتك لمعرفة المبلغ بالضبط.
+   -> Latin run(s) inside RTL string: Google, Play
+[ur] app_strings | faqQIncludes | L2782
+   EN: What does Complete Seerah Early Access include?
+   ur: Complete Seerah ابتدائی رسائی میں کیا شامل ہے؟
+   -> Latin run(s) inside RTL string: Complete, Seerah
+[fa] app_strings | faqQIncludes | L2782
+   EN: What does Complete Seerah Early Access include?
+   fa: دسترسی زودهنگام Complete Seerah شامل چه موارد است؟
+   -> Latin run(s) inside RTL string: Complete, Seerah
+[ur] app_strings | faqACertHow | L3011
+   EN: Complete all required lessons in your plan. Complete users must also pass all quizzes with at least 70%. Your certificate will then be available in the Certificate section.
+   ur: اپنے پلان کے تمام ضروری اسباق مکمل کریں۔ Complete پلان والے صارفین کو تمام کوئز میں کم از کم 70% حاصل کرنا بھی ضروری ہے۔ اس کے بعد آپ کا سرٹیفکیٹ "سرٹیفکیٹ" سیکشن میں دستیاب ہوگا۔
+   -> Latin run(s) inside RTL string: Complete
+[fa] app_strings | faqACertHow | L3011
+   EN: Complete all required lessons in your plan. Complete users must also pass all quizzes with at least 70%. Your certificate will then be available in the Certificate section.
+   fa: تمام درس‌های لازم در طرح خود را تکمیل کنید. کاربران طرح Complete باید همچنین در تمام کوئیزها حداقل ۷۰٪ کسب کنند. سپس گواهینامه شما در بخش «گواهینامه» در دسترس خواهد بود.
+   -> Latin run(s) inside RTL string: Complete
+[ar] app_strings | faqACertOfficial | L3059
+   EN: Yes, it's an official certificate of completion from The Muslim Man showing you've completed Complete Seerah.
+   ar: نعم، هي شهادة إتمام رسمية من The Muslim Man تُثبت أنك أكملت دورة السيرة النبوية الكاملة.
+   -> Latin run(s) inside RTL string: Man, Muslim, The
+[ur] app_strings | faqACertOfficial | L3059
+   EN: Yes, it's an official certificate of completion from The Muslim Man showing you've completed Complete Seerah.
+   ur: جی ہاں، یہ The Muslim Man کی طرف سے جاری ایک باضابطہ تکمیلی سرٹیفکیٹ ہے، جو ظاہر کرتا ہے کہ آپ نے Complete Seerah مکمل کر لیا ہے۔
+   -> Latin run(s) inside RTL string: Complete, Man, Muslim, Seerah, The
+[fa] app_strings | faqACertOfficial | L3059
+   EN: Yes, it's an official certificate of completion from The Muslim Man showing you've completed Complete Seerah.
+   fa: بله، این یک گواهینامه رسمی اتمام دوره از طرف The Muslim Man است که نشان می‌دهد شما Complete Seerah را به پایان رسانده‌اید.
+   -> Latin run(s) inside RTL string: Complete, Man, Muslim, Seerah, The
+[fa] app_strings | appStoreCancelNote | L3226
+   EN: \n\nIf you subscribed through the App Store, this does NOT cancel Apple billing — please also cancel it in Settings > [your name] > Subscriptions on this device.
+   fa: اگر از طریق App Store مشترک شده‌اید، این صورت‌حساب اپل را لغو نمی‌کند - لطفاً آن را در تنظیمات > [نام شما] > اشتراک‌ها در این دستگاه نیز لغو کنید.
+   -> Latin run(s) inside RTL string: App, Store
+[ar] app_strings | appleSubscriptionBody | L3249
+   EN: Subscriptions purchased through the App Store are managed through your Apple ID.\n\nOn your device: Settings → [Your Name] → Subscriptions.
+   ar: يتم إدارة الاشتراكات المشتراة عبر متجر آبل من خلال حساب Apple ID الخاص بك.\n\nعلى جهازك: الإعدادات ← [اسمك] ← الاشتراكات.
+   -> Latin run(s) inside RTL string: Apple, ID
+[ur] app_strings | appleSubscriptionBody | L3249
+   EN: Subscriptions purchased through the App Store are managed through your Apple ID.\n\nOn your device: Settings → [Your Name] → Subscriptions.
+   ur: ایپ اسٹور کے ذریعے خریدی گئی سبسکرپشنز کا نظم آپ کی Apple ID کے ذریعے کیا جاتا ہے۔\n\nآپ کے آلے پر: سیٹنگز → [آپ کا نام] → سبسکرپشنز۔
+   -> Latin run(s) inside RTL string: Apple, ID
+[fa] app_strings | appleSubscriptionBody | L3249
+   EN: Subscriptions purchased through the App Store are managed through your Apple ID.\n\nOn your device: Settings → [Your Name] → Subscriptions.
+   fa: اشتراک های خریداری شده از طریق اپ استور از طریق Apple ID شما مدیریت می شوند.\n\nدر دستگاه شما: تنظیمات → [نام شما] → اشتراک ها.
+   -> Latin run(s) inside RTL string: Apple, ID
+[ar] app_strings | couldNotOpenPlayStore | L3263
+   EN: Could not open the Play Store. Open the Play Store app and check Menu → Payments & subscriptions → Subscriptions instead.
+   ar: تعذّر فتح متجر Play. افتح تطبيق متجر Play وتحقق من القائمة ← الدفعات والاشتراكات ← الاشتراكات.
+   -> Latin run(s) inside RTL string: Play
+[ur] app_strings | couldNotOpenPlayStore | L3263
+   EN: Could not open the Play Store. Open the Play Store app and check Menu → Payments & subscriptions → Subscriptions instead.
+   ur: Play Store نہیں کھول سکا۔ پلے اسٹور ایپ کھولیں اور اس کے بجائے مینو → ادائیگیاں اور سبسکرپشنز → سبسکرپشنز کو چیک کریں۔
+   -> Latin run(s) inside RTL string: Play, Store
+[fa] app_strings | couldNotOpenPlayStore | L3263
+   EN: Could not open the Play Store. Open the Play Store app and check Menu → Payments & subscriptions → Subscriptions instead.
+   fa: فروشگاه Play باز نشد. برنامه Play Store را باز کنید و منو → پرداخت ها و اشتراک ها → اشتراک ها را علامت بزنید.
+   -> Latin run(s) inside RTL string: Play, Store
+[ur] app_strings | termsOfUseTitle | L3377
+   EN: Terms of Use (EULA)
+   ur: استعمال کی شرائط (EULA)
+   -> Latin run(s) inside RTL string: EULA
+[fa] app_strings | termsOfUseTitle | L3377
+   EN: Terms of Use (EULA)
+   fa: شرایط استفاده (EULA)
+   -> Latin run(s) inside RTL string: EULA
+[ur] app_strings | subLegalCompact | L3382
+   EN: Monthly plans are auto-renewing subscriptions that renew unless cancelled 24h before the period ends. Manage or cancel in your App Store or Google Play account settings. 
+   ur: ماہانہ منصوبے خودکار تجدید ہونے والی سبسکرپشنز ہیں جن کی تجدید ہو جاتی ہے جب تک کہ مدت ختم ہونے سے 24 گھنٹے پہلے منسوخ نہ ہو جائے۔ زندگی بھر کے منصوبے ایک بار کی خریداری ہیں۔ اپنے ایپ اسٹور یا Google Play اکاؤنٹ کی ترتیبات میں نظم کریں یا منسوخ کریں۔
+   -> Latin run(s) inside RTL string: Google, Play
+[fa] app_strings | subLegalCompact | L3382
+   EN: Monthly plans are auto-renewing subscriptions that renew unless cancelled 24h before the period ends. Manage or cancel in your App Store or Google Play account settings. 
+   fa: طرح‌های ماهانه اشتراک‌هایی هستند که به‌طور خودکار تمدید می‌شوند، مگر اینکه ۲۴ ساعت قبل از پایان دوره لغو شوند. برنامه های مادام العمر خریدهای یکباره هستند. در App Store یا تنظیمات حساب Google Play خود را مدیریت یا لغو کنید.
+   -> Latin run(s) inside RTL string: App, Google, Play, Store
+[fa] app_strings | subLegalFull | L3390
+   EN: Monthly is an auto-renewing 1-month subscription that renews unless cancelled at least 24 hours before the end of the current period. Manage or cancel a subscription in your App Store or Google Play account settings. Payment will be charged to your store account upon purchase confirmation. 
+   fa: ماهانه یک اشتراک 1 ماهه با تمدید خودکار است که تمدید می شود مگر اینکه حداقل 24 ساعت قبل از پایان دوره فعلی لغو شود. مادام العمر یک خرید یکباره و بدون تمدید است. اشتراک را در تنظیمات حساب Google Play یا App Store خود مدیریت یا لغو کنید. پس از تایید خرید، پرداخت به حساب فروشگاه شما واریز خواهد شد.
+   -> Latin run(s) inside RTL string: App, Google, Play, Store
+[ar] app_strings | iapStoreUnavailableDevice | L3459
+   EN: Store billing is unavailable on this device right now. Please try again, or contact support@themuslimman.com if this continues.
+   ar: خدمة الفوترة غير متوفرة على هذا الجهاز حاليًا. حاول مرة أخرى، أو تواصل مع support@themuslimman.com إذا استمرت المشكلة.
+   -> Latin run(s) inside RTL string: com, support, themuslimman
+[ur] app_strings | iapStoreUnavailableDevice | L3459
+   EN: Store billing is unavailable on this device right now. Please try again, or contact support@themuslimman.com if this continues.
+   ur: اسٹور بلنگ اس وقت اس ڈیوائس پر دستیاب نہیں ہے۔ براہ کرم دوبارہ کوشش کریں، یا اگر یہ جاری رہتا ہے تو support@themuslimman.com سے رابطہ کریں۔
+   -> Latin run(s) inside RTL string: com, support, themuslimman
+[fa] app_strings | iapStoreUnavailableDevice | L3459
+   EN: Store billing is unavailable on this device right now. Please try again, or contact support@themuslimman.com if this continues.
+   fa: صورت‌حساب فروشگاه در حال حاضر در این دستگاه در دسترس نیست. لطفاً دوباره امتحان کنید، یا در صورت ادامه با support@themuslimman.com تماس بگیرید.
+   -> Latin run(s) inside RTL string: com, support, themuslimman
+[ar] app_strings | iapCouldNotLoadPlans | L3467
+   EN: We could not load plans from the store. Please check your connection and tap Retry, or contact support@themuslimman.com if this continues.
+   ar: تعذّر تحميل الخطط من المتجر. تحقق من اتصالك واضغط على إعادة المحاولة، أو تواصل مع support@themuslimman.com إذا استمرت المشكلة.
+   -> Latin run(s) inside RTL string: com, support, themuslimman
+[ur] app_strings | iapCouldNotLoadPlans | L3467
+   EN: We could not load plans from the store. Please check your connection and tap Retry, or contact support@themuslimman.com if this continues.
+   ur: ہم اسٹور سے منصوبے لوڈ نہیں کر سکے۔ براہ کرم اپنا کنکشن چیک کریں اور دوبارہ کوشش پر ٹیپ کریں، یا اگر یہ جاری رہتا ہے تو support@themuslimman.com سے رابطہ کریں۔
+   -> Latin run(s) inside RTL string: com, support, themuslimman
+[fa] app_strings | iapCouldNotLoadPlans | L3467
+   EN: We could not load plans from the store. Please check your connection and tap Retry, or contact support@themuslimman.com if this continues.
+   fa: ما نتوانستیم طرح ها را از فروشگاه بارگیری کنیم. لطفاً اتصال خود را بررسی کنید و روی «امتحان مجدد» ضربه بزنید، یا در صورت ادامه با support@themuslimman.com تماس بگیرید.
+   -> Latin run(s) inside RTL string: com, support, themuslimman
+[ar] app_strings | iapPlanTempUnavailable | L3475
+   EN: This plan is temporarily unavailable. Please tap Retry, or contact support@themuslimman.com if this continues.
+   ar: هذه الخطة غير متوفرة مؤقتًا. اضغط على إعادة المحاولة، أو تواصل مع support@themuslimman.com إذا استمرت المشكلة.
+   -> Latin run(s) inside RTL string: com, support, themuslimman
+[ur] app_strings | iapPlanTempUnavailable | L3475
+   EN: This plan is temporarily unavailable. Please tap Retry, or contact support@themuslimman.com if this continues.
+   ur: یہ منصوبہ عارضی طور پر دستیاب نہیں ہے۔ براہ کرم دوبارہ کوشش پر ٹیپ کریں، یا اگر یہ جاری رہتا ہے تو support@themuslimman.com سے رابطہ کریں۔
+   -> Latin run(s) inside RTL string: com, support, themuslimman
+[fa] app_strings | iapPlanTempUnavailable | L3475
+   EN: This plan is temporarily unavailable. Please tap Retry, or contact support@themuslimman.com if this continues.
+   fa: این طرح به طور موقت در دسترس نیست. لطفاً روی «تلاش مجدد» ضربه بزنید، یا در صورت ادامه با support@themuslimman.com تماس بگیرید.
+   -> Latin run(s) inside RTL string: com, support, themuslimman
+[ar] app_strings | iapVerifyFailedRestoreIos | L3533
+   EN: Purchase verification failed. Tap Restore Purchases to try again, or contact support@themuslimman.com.
+   ar: فشل التحقق من الشراء. اضغط على استرجاع المشتريات للمحاولة مرة أخرى، أو تواصل مع support@themuslimman.com.
+   -> Latin run(s) inside RTL string: com, support, themuslimman
+[ur] app_strings | iapVerifyFailedRestoreIos | L3533
+   EN: Purchase verification failed. Tap Restore Purchases to try again, or contact support@themuslimman.com.
+   ur: خریداری کی توثیق ناکام ہو گئی۔ دوبارہ کوشش کرنے کے لیے خریداریوں کو بحال کریں پر ٹیپ کریں، یا support@themuslimman.com سے رابطہ کریں۔
+   -> Latin run(s) inside RTL string: com, support, themuslimman
+[fa] app_strings | iapVerifyFailedRestoreIos | L3533
+   EN: Purchase verification failed. Tap Restore Purchases to try again, or contact support@themuslimman.com.
+   fa: تأیید خرید انجام نشد. روی Restore Purchases ضربه بزنید تا دوباره امتحان کنید یا با support@themuslimman.com تماس بگیرید.
+   -> Latin run(s) inside RTL string: Purchases, Restore, com, support, themuslimman
+[ar] app_strings | iapVerifyFailedRetry | L3541
+   EN: Purchase verification failed. Please try again or contact support@themuslimman.com
+   ar: فشل التحقق من الشراء. حاول مرة أخرى أو تواصل مع support@themuslimman.com
+   -> Latin run(s) inside RTL string: com, support, themuslimman
+[ur] app_strings | iapVerifyFailedRetry | L3541
+   EN: Purchase verification failed. Please try again or contact support@themuslimman.com
+   ur: خریداری کی توثیق ناکام ہو گئی۔ براہ کرم دوبارہ کوشش کریں یا support@themuslimman.com سے رابطہ کریں۔
+   -> Latin run(s) inside RTL string: com, support, themuslimman
+[fa] app_strings | iapVerifyFailedRetry | L3541
+   EN: Purchase verification failed. Please try again or contact support@themuslimman.com
+   fa: تأیید خرید انجام نشد. لطفاً دوباره امتحان کنید یا با support@themuslimman.com تماس بگیرید
+   -> Latin run(s) inside RTL string: com, support, themuslimman
+[ar] app_strings | iapCouldNotVerifyRestoreIos | L3549
+   EN: Could not verify your purchase. Tap Restore Purchases to try again, or contact support@themuslimman.com
+   ar: تعذّر التحقق من شرائك. اضغط على استرجاع المشتريات للمحاولة مرة أخرى، أو تواصل مع support@themuslimman.com
+   -> Latin run(s) inside RTL string: com, support, themuslimman
+[ur] app_strings | iapCouldNotVerifyRestoreIos | L3549
+   EN: Could not verify your purchase. Tap Restore Purchases to try again, or contact support@themuslimman.com
+   ur: آپ کی خریداری کی تصدیق نہیں ہو سکی۔ دوبارہ کوشش کرنے کے لیے خریداریوں کو بحال کریں پر ٹیپ کریں، یا support@themuslimman.com سے رابطہ کریں۔
+   -> Latin run(s) inside RTL string: com, support, themuslimman
+[fa] app_strings | iapCouldNotVerifyRestoreIos | L3549
+   EN: Could not verify your purchase. Tap Restore Purchases to try again, or contact support@themuslimman.com
+   fa: خرید شما تأیید نشد. روی Restore Purchases ضربه بزنید تا دوباره امتحان کنید یا با support@themuslimman.com تماس بگیرید
+   -> Latin run(s) inside RTL string: Purchases, Restore, com, support, themuslimman
+[ar] app_strings | iapCouldNotVerifyContact | L3557
+   EN: Could not verify your purchase. Please contact support@themuslimman.com
+   ar: تعذّر التحقق من شرائك. يرجى التواصل مع support@themuslimman.com
+   -> Latin run(s) inside RTL string: com, support, themuslimman
+[ur] app_strings | iapCouldNotVerifyContact | L3557
+   EN: Could not verify your purchase. Please contact support@themuslimman.com
+   ur: آپ کی خریداری کی تصدیق نہیں ہو سکی۔ براہ کرم support@themuslimman.com سے رابطہ کریں۔
+   -> Latin run(s) inside RTL string: com, support, themuslimman
+[fa] app_strings | iapCouldNotVerifyContact | L3557
+   EN: Could not verify your purchase. Please contact support@themuslimman.com
+   fa: خرید شما تأیید نشد. لطفا با support@themuslimman.com تماس بگیرید
+   -> Latin run(s) inside RTL string: com, support, themuslimman
+[fa] app_strings | iapSessionExpiredRestore | L3564
+   EN: Your session expired. Please close and reopen the app, then try Restore Purchases.
+   fa: جلسه شما منقضی شد لطفاً برنامه را ببندید و دوباره باز کنید، سپس Restore Purchases را امتحان کنید.
+   -> Latin run(s) inside RTL string: Purchases, Restore
+[ar] app_strings | iapAlreadyLinkedAccount | L3572
+   EN: This purchase is already linked to an account. If you previously created an account (email/password), please Sign In to restore it — otherwise contact support@themuslimman.com if you need help.
+   ar: هذا الشراء مرتبط بالفعل بحساب. إذا كنت قد أنشأت حسابًا مسبقًا (بريد إلكتروني/كلمة مرور)، يرجى تسجيل الدخول لاسترجاعه — وإلا تواصل مع support@themuslimman.com إذا احتجت مساعدة.
+   -> Latin run(s) inside RTL string: com, support, themuslimman
+[ur] app_strings | iapAlreadyLinkedAccount | L3572
+   EN: This purchase is already linked to an account. If you previously created an account (email/password), please Sign In to restore it — otherwise contact support@themuslimman.com if you need help.
+   ur: یہ خریداری پہلے سے ہی ایک اکاؤنٹ سے منسلک ہے۔ اگر آپ نے پہلے ایک اکاؤنٹ (ای میل/ پاس ورڈ) بنایا ہے، تو براہ کرم اسے بحال کرنے کے لیے سائن ان کریں — بصورت دیگر اگر آپ کو مدد کی ضرورت ہو تو support@themuslimman.com سے رابطہ کریں۔
+   -> Latin run(s) inside RTL string: com, support, themuslimman
+[fa] app_strings | iapAlreadyLinkedAccount | L3572
+   EN: This purchase is already linked to an account. If you previously created an account (email/password), please Sign In to restore it — otherwise contact support@themuslimman.com if you need help.
+   fa: این خرید قبلاً به یک حساب مرتبط است. اگر قبلاً یک حساب (ایمیل/رمز عبور) ایجاد کرده‌اید، لطفاً برای بازیابی آن وارد شوید - در غیر این صورت در صورت نیاز به کمک با support@themuslimman.com تماس بگیرید.
+   -> Latin run(s) inside RTL string: com, support, themuslimman
+[ar] app_strings | iapCouldNotVerifyStore | L3580
+   EN: We could not verify this purchase with the store. Please try Restore Purchases, or contact support@themuslimman.com.
+   ar: تعذّر التحقق من هذا الشراء مع المتجر. حاول استرجاع المشتريات، أو تواصل مع support@themuslimman.com.
+   -> Latin run(s) inside RTL string: com, support, themuslimman
+[ur] app_strings | iapCouldNotVerifyStore | L3580
+   EN: We could not verify this purchase with the store. Please try Restore Purchases, or contact support@themuslimman.com.
+   ur: ہم اسٹور کے ساتھ اس خریداری کی تصدیق نہیں کر سکے۔ براہ کرم خریداریوں کو بحال کرنے کی کوشش کریں، یا support@themuslimman.com سے رابطہ کریں۔
+   -> Latin run(s) inside RTL string: com, support, themuslimman
+[fa] app_strings | iapCouldNotVerifyStore | L3580
+   EN: We could not verify this purchase with the store. Please try Restore Purchases, or contact support@themuslimman.com.
+   fa: ما نتوانستیم این خرید را با فروشگاه تأیید کنیم. لطفاً Restore Purchases را امتحان کنید یا با support@themuslimman.com تماس بگیرید.
+   -> Latin run(s) inside RTL string: Purchases, Restore, com, support, themuslimman
+[ar] app_strings | iapAccessNotConfirmed | L3593
+   EN: Purchase was recorded but access could not be confirmed. Please contact support@themuslimman.com
+   ar: تم تسجيل الشراء ولكن تعذّر تأكيد الوصول. يرجى التواصل مع support@themuslimman.com
+   -> Latin run(s) inside RTL string: com, support, themuslimman
+[ur] app_strings | iapAccessNotConfirmed | L3593
+   EN: Purchase was recorded but access could not be confirmed. Please contact support@themuslimman.com
+   ur: خریداری ریکارڈ کی گئی لیکن رسائی کی تصدیق نہیں ہو سکی۔ براہ کرم support@themuslimman.com سے رابطہ کریں۔
+   -> Latin run(s) inside RTL string: com, support, themuslimman
+[fa] app_strings | iapAccessNotConfirmed | L3593
+   EN: Purchase was recorded but access could not be confirmed. Please contact support@themuslimman.com
+   fa: خرید ثبت شد اما دسترسی تأیید نشد. لطفا با support@themuslimman.com تماس بگیرید
+   -> Latin run(s) inside RTL string: com, support, themuslimman
+[fa] app_strings | refundableGooglePlay | L3606
+   EN: Refundable via Google Play
+   fa: قابل استرداد از طریق Google Play
+   -> Latin run(s) inside RTL string: Google, Play
+[ar] app_strings | refundAnswerIos | L3616
+   EN: Yes. Purchases are refunded through Apple — request one at reportaproblem.apple.com or via Settings > [your name] > Subscriptions on your device, generally within 90 days of purchase. We're also happy to help if you have any issues — just reach out.
+   ar: نعم. تتم عمليات استرداد الأموال عبر آبل — اطلب استردادًا عبر reportaproblem.apple.com أو من خلال الإعدادات > [اسمك] > الاشتراكات على جهازك، وذلك عادةً خلال ٩٠ يومًا من الشراء. نحن أيضًا سعداء بمساعدتك في أي مشكلة — فقط تواصل معنا.
+   -> Latin run(s) inside RTL string: apple, com, reportaproblem
+[ur] app_strings | refundAnswerIos | L3616
+   EN: Yes. Purchases are refunded through Apple — request one at reportaproblem.apple.com or via Settings > [your name] > Subscriptions on your device, generally within 90 days of purchase. We're also happy to help if you have any issues — just reach out.
+   ur: جی ہاں خریداریوں کو Apple کے ذریعے ریفنڈ کیا جاتا ہے — ایک کی درخواست reportaproblem.apple.com پر یا سیٹنگز > [آپ کا نام] > آپ کے آلے پر سبسکرپشنز کے ذریعے کریں، عام طور پر خریداری کے 90 دنوں کے اندر۔ اگر آپ کو کوئی مسئلہ درپیش ہے تو ہمیں مدد کرنے میں بھی خوشی ہے — بس رابطہ کریں۔
+   -> Latin run(s) inside RTL string: Apple, apple, com, reportaproblem
+[fa] app_strings | refundAnswerIos | L3616
+   EN: Yes. Purchases are refunded through Apple — request one at reportaproblem.apple.com or via Settings > [your name] > Subscriptions on your device, generally within 90 days of purchase. We're also happy to help if you have any issues — just reach out.
+   fa: بله. خریدها از طریق Apple بازپرداخت می‌شوند — در reportaproblem.apple.com یا از طریق Settings > [نام شما] > اشتراک‌ها در دستگاه خود، معمولاً ظرف ۹۰ روز پس از خرید، یکی را درخواست کنید. ما همچنین خوشحالیم که در صورت داشتن هر گونه مشکل به شما کمک کنیم - فقط تماس بگیرید.
+   -> Latin run(s) inside RTL string: Apple, Settings, apple, com, reportaproblem
+[ur] app_strings | refundAnswerAndroid | L3622
+   EN: Yes. Purchases are refunded through Google Play — request one from the Google Play app under Menu > Payments & subscriptions within 48 hours, or contact Google Play support after that. We're also happy to help if you have any issues — just reach out.
+   ur: جی ہاں خریداریاں Google Play کے ذریعے واپس کی جاتی ہیں — مینو > ادائیگیاں اور سبسکرپشنز کے تحت 48 گھنٹوں کے اندر Google Play ایپ سے ایک کی درخواست کریں، یا اس کے بعد Google Play سپورٹ سے رابطہ کریں۔ اگر آپ کو کوئی مسئلہ درپیش ہے تو ہمیں مدد کرنے میں بھی خوشی ہے — بس رابطہ کریں۔
+   -> Latin run(s) inside RTL string: Google, Play
+[fa] app_strings | refundAnswerAndroid | L3622
+   EN: Yes. Purchases are refunded through Google Play — request one from the Google Play app under Menu > Payments & subscriptions within 48 hours, or contact Google Play support after that. We're also happy to help if you have any issues — just reach out.
+   fa: بله. خریدها از طریق Google Play بازپرداخت می‌شوند — از برنامه Google Play در منو > پرداخت‌ها و اشتراک‌ها ظرف 48 ساعت یکی درخواست کنید یا پس از آن با پشتیبانی Google Play تماس بگیرید. ما همچنین خوشحالیم که در صورت داشتن هر گونه مشکل به شما کمک کنیم - فقط تماس بگیرید.
+   -> Latin run(s) inside RTL string: Google, Play
+[ur] app_strings | theMuslimMan | L3691
+   EN: The Muslim Man
+   ur: The Muslim Man
+   -> Latin run(s) inside RTL string: Man, Muslim, The
+[fa] app_strings | theMuslimMan | L3691
+   EN: The Muslim Man
+   fa: The Muslim Man
+   -> Latin run(s) inside RTL string: Man, Muslim, The
+[fa] pack.phrases | sectionNotYetAvailable | L0
+   EN: sectionNotYetAvailable
+   fa: بخش NotYetAvailable
+   -> Latin run(s) inside RTL string: NotYetAvailable
+[ur] pack.phrases | hadChildrenWithProphet | L0
+   EN: hadChildrenWithProphet
+   ur: hadChildren WithProphet
+   -> Latin run(s) inside RTL string: WithProphet, hadChildren
+[ur] pack.phrases | rayhanaNote | L0
+   EN: rayhanaNote
+   ur: rayhanaNote
+   -> Latin run(s) inside RTL string: rayhanaNote
+[fa] pack.phrases | rayhanaNote | L0
+   EN: rayhanaNote
+   fa: rayhanaNote
+   -> Latin run(s) inside RTL string: rayhanaNote
+[fa] pack.phrases | timelineOfSeerah | L0
+   EN: timelineOfSeerah
+   fa: جدول زمانیOfSeerah
+   -> Latin run(s) inside RTL string: OfSeerah
+[fa] pack.phrases | searchPeopleEllipsis | L0
+   EN: searchPeopleEllipsis
+   fa: SearchPeopleEllipsis
+   -> Latin run(s) inside RTL string: SearchPeopleEllipsis
+[fa] pack.phrases | clearSearch | L0
+   EN: clearSearch
+   fa: clearSearch
+   -> Latin run(s) inside RTL string: clearSearch
+[fa] pack.phrases | battlesExpeditions | L0
+   EN: battlesExpeditions
+   fa: battlesExpeditions
+   -> Latin run(s) inside RTL string: battlesExpeditions
+[ur] pack.phrases | sourceVerificationBody | L0
+   EN: sourceVerificationBody
+   ur: source VerificationBody
+   -> Latin run(s) inside RTL string: VerificationBody, source
+[fa] pack.phrases | sourceVerificationBody | L0
+   EN: sourceVerificationBody
+   fa: sourceVerificationBody
+   -> Latin run(s) inside RTL string: sourceVerificationBody
+[fa] pack.phrases | searchTermsEllipsis | L0
+   EN: searchTermsEllipsis
+   fa: SearchTermsEllipsis
+   -> Latin run(s) inside RTL string: SearchTermsEllipsis
+[fa] pack.phrases | keyCitiesRoutes | L0
+   EN: keyCitiesRoutes
+   fa: keyCitiesRoutes
+   -> Latin run(s) inside RTL string: keyCitiesRoutes
+[fa] pack.phrases | prophetLineageAndTribes | L0
+   EN: prophetLineageAndTribes
+   fa: prophetLineageAndTribes
+   -> Latin run(s) inside RTL string: prophetLineageAndTribes
+[fa] pack.phrases | prophetLineageSummary | L0
+   EN: prophetLineageSummary
+   fa: prophetLineageSummary
+   -> Latin run(s) inside RTL string: prophetLineageSummary
+[ur] pack.phrases | qurayshClansMakkah | L0
+   EN: qurayshClansMakkah
+   ur: qurayshClansMakkah
+   -> Latin run(s) inside RTL string: qurayshClansMakkah
+[ur] pack.phrases | ... → Ibrahim ؑ | L0
+   EN: ... → Ibrahim ؑ
+   ur: ... → Ibrahim ؑ
+   -> Latin run(s) inside RTL string: Ibrahim
+[fa] pack.phrases | ... → Ibrahim ؑ | L0
+   EN: ... → Ibrahim ؑ
+   fa: ... → Ibrahim ؑ
+   -> Latin run(s) inside RTL string: Ibrahim
+[ar] salah.morePhrases | Tap to allow prominent prayer alarms (iOS 26+) | L41
+   EN: Tap to allow prominent prayer alarms (iOS 26+)
+   ar: اضغط للسماح بمنبّهات الصلاة البارزة (iOS 26+)
+   -> Latin run(s) inside RTL string: iOS
+[ur] salah.morePhrases | Tap to allow prominent prayer alarms (iOS 26+) | L41
+   EN: Tap to allow prominent prayer alarms (iOS 26+)
+   ur: نمایاں نماز الارم کی اجازت کے لیے ٹیپ کریں (iOS 26+)
+   -> Latin run(s) inside RTL string: iOS
+[fa] salah.morePhrases | Tap to allow prominent prayer alarms (iOS 26+) | L41
+   EN: Tap to allow prominent prayer alarms (iOS 26+)
+   fa: برای اجازهٔ آلارم‌های برجستهٔ نماز بزنید (iOS 26+)
+   -> Latin run(s) inside RTL string: iOS
+[ar] salah.morePhrases | AlarmKit unavailable on this device | L57
+   EN: AlarmKit unavailable on this device
+   ar: AlarmKit غير متاح على هذا الجهاز
+   -> Latin run(s) inside RTL string: AlarmKit
+[ur] salah.morePhrases | AlarmKit unavailable on this device | L57
+   EN: AlarmKit unavailable on this device
+   ur: اس ڈیوائس پر AlarmKit دستیاب نہیں
+   -> Latin run(s) inside RTL string: AlarmKit
+[fa] salah.morePhrases | AlarmKit unavailable on this device | L57
+   EN: AlarmKit unavailable on this device
+   fa: AlarmKit در این دستگاه موجود نیست
+   -> Latin run(s) inside RTL string: AlarmKit
+[ar] salah.morePhrases | Prayer alarms (AlarmKit) | L185
+   EN: Prayer alarms (AlarmKit)
+   ar: منبّهات الصلاة (AlarmKit)
+   -> Latin run(s) inside RTL string: AlarmKit
+[ur] salah.morePhrases | Prayer alarms (AlarmKit) | L185
+   EN: Prayer alarms (AlarmKit)
+   ur: نماز الارم (AlarmKit)
+   -> Latin run(s) inside RTL string: AlarmKit
+[fa] salah.morePhrases | Prayer alarms (AlarmKit) | L185
+   EN: Prayer alarms (AlarmKit)
+   fa: آلارم نماز (AlarmKit)
+   -> Latin run(s) inside RTL string: AlarmKit
+[ar] salah.morePhrases | North America (ISNA) | L539
+   EN: North America (ISNA)
+   ar: أمريكا الشمالية (ISNA)
+   -> Latin run(s) inside RTL string: ISNA
+[ur] salah.morePhrases | North America (ISNA) | L539
+   EN: North America (ISNA)
+   ur: شمالی امریکہ (ISNA)
+   -> Latin run(s) inside RTL string: ISNA
+[fa] salah.morePhrases | North America (ISNA) | L539
+   EN: North America (ISNA)
+   fa: آمریکای شمالی (ISNA)
+   -> Latin run(s) inside RTL string: ISNA
+[ur] salah.morePhrases | Lets App Guard see which app you just opened | L1021
+   EN: Lets App Guard see which app you just opened
+   ur: App Guard کو دیکھنے دیتا ہے کہ آپ نے ابھی کون سی ایپ کھولی
+   -> Latin run(s) inside RTL string: App, Guard
+[fa] salah.morePhrases | Lets App Guard see which app you just opened | L1021
+   EN: Lets App Guard see which app you just opened
+   fa: به App Guard اجازه می‌دهد ببیند همین الان کدام برنامه را باز کرده‌اید
+   -> Latin run(s) inside RTL string: App, Guard
+[ur] salah.morePhrases | Lets App Guard show the guard screen on top | L1053
+   EN: Lets App Guard show the guard screen on top
+   ur: App Guard کو گارڈ اسکرین سب سے اوپر دکھانے دیتا ہے
+   -> Latin run(s) inside RTL string: App, Guard
+[fa] salah.morePhrases | Lets App Guard show the guard screen on top | L1053
+   EN: Lets App Guard show the guard screen on top
+   fa: به App Guard اجازه می‌دهد صفحهٔ محافظ را روی بقیه نشان دهد
+   -> Latin run(s) inside RTL string: App, Guard
+[fa] salah.morePhrases | Screen Time access needed | L1277
+   EN: Screen Time access needed
+   fa: دسترسی به Screen Time لازم است
+   -> Latin run(s) inside RTL string: Screen, Time
+[ur] salah.morePhrases | Screen Time access is required to turn on App Guard. | L1309
+   EN: Screen Time access is required to turn on App Guard.
+   ur: App Guard آن کرنے کے لیے اسکرین ٹائم تک رسائی ضروری ہے۔
+   -> Latin run(s) inside RTL string: App, Guard
+[fa] salah.morePhrases | Screen Time access is required to turn on App Guard. | L1309
+   EN: Screen Time access is required to turn on App Guard.
+   fa: برای روشن کردن App Guard دسترسی به Screen Time لازم است.
+   -> Latin run(s) inside RTL string: App, Guard, Screen, Time
+[ar] salah.morePhrases | Apple's own picker — this app never learns which apps you chose, only  | L1341
+   EN: Apple's own picker — this app never learns which apps you chose, only how many.
+   ar: أداة اختيار Apple نفسها — لا يعرف هذا التطبيق أبدًا أي التطبيقات اخترت، بل عددها فقط.
+   -> Latin run(s) inside RTL string: Apple
+[ar] salah.morePhrases | iOS lets this app ring a system-level Prayer Alarm at salah time — the | L1617
+   EN: iOS lets this app ring a system-level Prayer Alarm at salah time — the strongest, most attention-getting alert this phone allows, even when it’s locked.\n\nWithout it, salah reminders still arrive, but only as a banner you have to notice and tap yourself.
+   ar: يتيح iOS لهذا التطبيق إطلاق منبّه صلاة على مستوى النظام وقت الصلاة — أقوى تنبيه يسمح به هاتفك وأكثره لفتًا للانتباه، حتى وهو مقفل.\n\nبدونه تصل التذكيرات لكن كشريط عليك ملاحظته والضغط عليه بنفسك.
+   -> Latin run(s) inside RTL string: iOS
+[ur] salah.morePhrases | iOS lets this app ring a system-level Prayer Alarm at salah time — the | L1617
+   EN: iOS lets this app ring a system-level Prayer Alarm at salah time — the strongest, most attention-getting alert this phone allows, even when it’s locked.\n\nWithout it, salah reminders still arrive, but only as a banner you have to notice and tap yourself.
+   ur: iOS اس ایپ کو نماز کے وقت سسٹم سطح کا نماز الارم بجانے دیتا ہے — اس فون کی اجازت والا سب سے مضبوط الرٹ، لاک ہونے پر بھی۔\n\nاس کے بغیر یاد دہانیاں آتی ہیں مگر صرف بینر کی صورت میں جسے آپ کو خود دیکھ کر ٹیپ کرنا پڑتا ہے۔
+   -> Latin run(s) inside RTL string: iOS
+[fa] salah.morePhrases | iOS lets this app ring a system-level Prayer Alarm at salah time — the | L1617
+   EN: iOS lets this app ring a system-level Prayer Alarm at salah time — the strongest, most attention-getting alert this phone allows, even when it’s locked.\n\nWithout it, salah reminders still arrive, but only as a banner you have to notice and tap yourself.
+   fa: iOS به این برنامه اجازه می‌دهد در وقت نماز آلارم نماز در سطح سیستم به صدا درآورد — قوی‌ترین هشداری که این گوشی اجازه می‌دهد، حتی در حالت قفل.\n\nبدون آن، یادآورها می‌رسند اما فقط به‌صورت بنری که باید خودتان ببینید و بزنید.
+   -> Latin run(s) inside RTL string: iOS
+[ar] salah.morePhrases | City search works from an offline database bundled with the app. If yo | L1747
+   EN: City search works from an offline database bundled with the app. If you choose "Search online", your search text is sent to your platform's geocoding service (Google on Android, Apple on iOS) to find coordinates. Successful results are cached on your device.
+   ar: يعمل البحث عن المدن من قاعدة بيانات غير متصلة مضمّنة في التطبيق. إذا اخترت «البحث عبر الإنترنت» يُرسل نص بحثك إلى خدمة الترميز الجغرافي في منصتك (Google على أندرويد، Apple على iOS) لإيجاد الإحداثيات. تُخزَّن النتائج الناجحة مؤقتًا على جهازك.
+   -> Latin run(s) inside RTL string: Apple, Google, iOS
+[ur] salah.morePhrases | City search works from an offline database bundled with the app. If yo | L1747
+   EN: City search works from an offline database bundled with the app. If you choose "Search online", your search text is sent to your platform's geocoding service (Google on Android, Apple on iOS) to find coordinates. Successful results are cached on your device.
+   ur: شہر کی تلاش ایپ میں شامل آف لائن ڈیٹا بیس سے چلتی ہے۔ اگر آپ «آن لائن تلاش کریں» چنیں تو آپ کا متن نقاط ڈھونڈنے کے لیے آپ کے پلیٹ فارم کی جیوکوڈنگ سروس (اینڈرائیڈ پر گوگل، iOS پر ایپل) کو بھیجا جاتا ہے۔ کامیاب نتائج آپ کی ڈیوائس پر محفوظ ہوتے ہیں۔
+   -> Latin run(s) inside RTL string: iOS
+[fa] salah.morePhrases | City search works from an offline database bundled with the app. If yo | L1747
+   EN: City search works from an offline database bundled with the app. If you choose "Search online", your search text is sent to your platform's geocoding service (Google on Android, Apple on iOS) to find coordinates. Successful results are cached on your device.
+   fa: جستجوی شهر از یک پایگاه‌داده آفلاین همراه برنامه استفاده می‌کند. اگر «جستجوی آنلاین» را انتخاب کنید، متن جستجو برای یافتن مختصات به سرویس جغرافیایی پلتفرمتان (گوگل در اندروید، اپل در iOS) ارسال می‌شود. نتایج موفق روی دستگاه ذخیره می‌شوند.
+   -> Latin run(s) inside RTL string: iOS
+[ar] salah.extraPhrases | Test AlarmKit in ~1 minute | L263
+   EN: Test AlarmKit in ~1 minute
+   ar: اختبار AlarmKit بعد دقيقة تقريبًا
+   -> Latin run(s) inside RTL string: AlarmKit
+[ur] salah.extraPhrases | Test AlarmKit in ~1 minute | L263
+   EN: Test AlarmKit in ~1 minute
+   ur: ~1 منٹ میں AlarmKit ٹیسٹ کریں
+   -> Latin run(s) inside RTL string: AlarmKit
+[fa] salah.extraPhrases | Test AlarmKit in ~1 minute | L263
+   EN: Test AlarmKit in ~1 minute
+   fa: آزمایش AlarmKit در ~۱ دقیقه
+   -> Latin run(s) inside RTL string: AlarmKit
+[ar] salah.extraPhrases | AlarmKit test scheduled (~1 min). Lock the phone or switch apps to ver | L295
+   EN: AlarmKit test scheduled (~1 min). Lock the phone or switch apps to verify.
+   ar: تمت جدولة اختبار AlarmKit (~دقيقة). اقفل الهاتف أو بدّل التطبيق للتحقق.
+   -> Latin run(s) inside RTL string: AlarmKit
+[ur] salah.extraPhrases | AlarmKit test scheduled (~1 min). Lock the phone or switch apps to ver | L295
+   EN: AlarmKit test scheduled (~1 min). Lock the phone or switch apps to verify.
+   ur: AlarmKit ٹیسٹ شیڈول ہو گیا (~1 منٹ)۔ تصدیق کے لیے فون لاک کریں یا ایپ بدلیں۔
+   -> Latin run(s) inside RTL string: AlarmKit
+[fa] salah.extraPhrases | AlarmKit test scheduled (~1 min). Lock the phone or switch apps to ver | L295
+   EN: AlarmKit test scheduled (~1 min). Lock the phone or switch apps to verify.
+   fa: آزمایش AlarmKit زمان‌بندی شد (~۱ دقیقه). برای بررسی گوشی را قفل کنید یا برنامه را عوض کنید.
+   -> Latin run(s) inside RTL string: AlarmKit
+[ar] salah.extraPhrases | Could not schedule AlarmKit test. Check alarm permission. | L311
+   EN: Could not schedule AlarmKit test. Check alarm permission.
+   ar: تعذّرت جدولة اختبار AlarmKit. تحقق من إذن المنبّه.
+   -> Latin run(s) inside RTL string: AlarmKit
+[ur] salah.extraPhrases | Could not schedule AlarmKit test. Check alarm permission. | L311
+   EN: Could not schedule AlarmKit test. Check alarm permission.
+   ur: AlarmKit ٹیسٹ شیڈول نہیں ہو سکا۔ الارم کی اجازت چیک کریں۔
+   -> Latin run(s) inside RTL string: AlarmKit
+[fa] salah.extraPhrases | Could not schedule AlarmKit test. Check alarm permission. | L311
+   EN: Could not schedule AlarmKit test. Check alarm permission.
+   fa: آزمایش AlarmKit زمان‌بندی نشد. اجازهٔ آلارم را بررسی کنید.
+   -> Latin run(s) inside RTL string: AlarmKit
+[ar] salah.extraPhrases | Apple's own picker — this app never learns which apps you chose, only  | L375
+   EN: Apple's own picker — this app never learns which apps you chose, only how many.
+   ar: أداة اختيار Apple نفسها — لا يعرف هذا التطبيق أبدًا أي التطبيقات اخترت، بل عددها فقط.
+   -> Latin run(s) inside RTL string: Apple
+[ar] salah.extraPhrases | Unknown timezone. Use an IANA name like "America/New_York", or leave i | L424
+   EN: Unknown timezone. Use an IANA name like "America/New_York", or leave it blank to detect it from the coordinates.
+   ar: منطقة زمنية غير معروفة. استخدم اسم IANA مثل "America/New_York" أو اتركه فارغًا للكشف عنه من الإحداثيات.
+   -> Latin run(s) inside RTL string: America, IANA, New, York
+[ur] salah.extraPhrases | Unknown timezone. Use an IANA name like "America/New_York", or leave i | L424
+   EN: Unknown timezone. Use an IANA name like "America/New_York", or leave it blank to detect it from the coordinates.
+   ur: نامعلوم ٹائم زون۔ "America/New_York" جیسا IANA نام استعمال کریں یا کوآرڈینیٹس سے خود پتا لگانے کے لیے خالی چھوڑ دیں۔
+   -> Latin run(s) inside RTL string: America, IANA, New, York
+[fa] salah.extraPhrases | Unknown timezone. Use an IANA name like "America/New_York", or leave i | L424
+   EN: Unknown timezone. Use an IANA name like "America/New_York", or leave it blank to detect it from the coordinates.
+   fa: منطقهٔ زمانی ناشناخته. از نام IANA مانند "America/New_York" استفاده کنید یا برای تشخیص از روی مختصات خالی بگذارید.
+   -> Latin run(s) inside RTL string: America, IANA, New, York
+[ar] salah.extraPhrases | Try "Springfield, Illinois" or "Detroit USA". Works offline. | L440
+   EN: Try "Springfield, Illinois" or "Detroit USA". Works offline.
+   ar: جرّب "Springfield, Illinois" أو "Detroit USA". يعمل دون اتصال.
+   -> Latin run(s) inside RTL string: Detroit, Illinois, Springfield, USA
+[ur] salah.extraPhrases | Try "Springfield, Illinois" or "Detroit USA". Works offline. | L440
+   EN: Try "Springfield, Illinois" or "Detroit USA". Works offline.
+   ur: "Springfield, Illinois" یا "Detroit USA" آزمائیں۔ آف لائن کام کرتا ہے۔
+   -> Latin run(s) inside RTL string: Detroit, Illinois, Springfield, USA
+[fa] salah.extraPhrases | Try "Springfield, Illinois" or "Detroit USA". Works offline. | L440
+   EN: Try "Springfield, Illinois" or "Detroit USA". Works offline.
+   fa: "Springfield, Illinois" یا "Detroit USA" را امتحان کنید. آفلاین کار می‌کند.
+   -> Latin run(s) inside RTL string: Detroit, Illinois, Springfield, USA
+[ar] salah.extraPhrases | Welcome to The Muslim Man | L490
+   EN: Welcome to The Muslim Man
+   ar: مرحبًا بك في The Muslim Man
+   -> Latin run(s) inside RTL string: Man, Muslim, The
+[ur] salah.extraPhrases | Welcome to The Muslim Man | L490
+   EN: Welcome to The Muslim Man
+   ur: The Muslim Man میں خوش آمدید
+   -> Latin run(s) inside RTL string: Man, Muslim, The
+[fa] salah.extraPhrases | Welcome to The Muslim Man | L490
+   EN: Welcome to The Muslim Man
+   fa: به The Muslim Man خوش آمدید
+   -> Latin run(s) inside RTL string: Man, Muslim, The
+[ur] salah.extraPhrases | Sahih Muslim | L1265
+   EN: Sahih Muslim
+   ur: Sahih Muslim
+   -> Latin run(s) inside RTL string: Muslim, Sahih
+[fa] salah.extraPhrases | Sahih Muslim | L1265
+   EN: Sahih Muslim
+   fa: Sahih Muslim
+   -> Latin run(s) inside RTL string: Muslim, Sahih
+[ar] salah.extraPhrases | Sahih Muslim 963a | L1947
+   EN: Sahih Muslim 963a
+   ar: صحيح مسلم 963a
+   -> Latin run(s) inside RTL string: a
+[ur] salah.extraPhrases | Sahih Muslim 963a | L1947
+   EN: Sahih Muslim 963a
+   ur: Sahih Muslim 963a
+   -> Latin run(s) inside RTL string: Muslim, Sahih, a
+[fa] salah.extraPhrases | Sahih Muslim 963a | L1947
+   EN: Sahih Muslim 963a
+   fa: Sahih Muslim 963a
+   -> Latin run(s) inside RTL string: Muslim, Sahih, a
+[ar] salah.extraPhrases | Sahih Muslim 920a | L1963
+   EN: Sahih Muslim 920a
+   ar: صحيح مسلم 920a
+   -> Latin run(s) inside RTL string: a
+[ur] salah.extraPhrases | Sahih Muslim 920a | L1963
+   EN: Sahih Muslim 920a
+   ur: Sahih Muslim 920a
+   -> Latin run(s) inside RTL string: Muslim, Sahih, a
+[fa] salah.extraPhrases | Sahih Muslim 920a | L1963
+   EN: Sahih Muslim 920a
+   fa: Sahih Muslim 920a
+   -> Latin run(s) inside RTL string: Muslim, Sahih, a
+[ur] salah.extraPhrases | Sahih Muslim 2733 | L2433
+   EN: Sahih Muslim 2733
+   ur: Sahih Muslim 2733
+   -> Latin run(s) inside RTL string: Muslim, Sahih
+[fa] salah.extraPhrases | Sahih Muslim 2733 | L2433
+   EN: Sahih Muslim 2733
+   fa: Sahih Muslim 2733
+   -> Latin run(s) inside RTL string: Muslim, Sahih
+[ur] salah.extraPhrases | Sahih Muslim 1631 | L2481
+   EN: Sahih Muslim 1631
+   ur: Sahih Muslim 1631
+   -> Latin run(s) inside RTL string: Muslim, Sahih
+[fa] salah.extraPhrases | Sahih Muslim 1631 | L2481
+   EN: Sahih Muslim 1631
+   fa: Sahih Muslim 1631
+   -> Latin run(s) inside RTL string: Muslim, Sahih
+[ar] salah.templates | _hijriMonth[0] | L1538
+   EN: Muharram
+   ar: (Arabic month name)
+   -> Latin run(s) inside RTL string: Arabic, month, name
+[ur] salah.templates | _hijriMonth[0] | L1538
+   EN: Muharram
+   ur: (Arabic month name)
+   -> Latin run(s) inside RTL string: Arabic, month, name
+[fa] salah.templates | _hijriMonth[0] | L1538
+   EN: Muharram
+   fa: (Arabic month name)
+   -> Latin run(s) inside RTL string: Arabic, month, name
+[ar] salah.templates | _hijriMonth[1] | L1538
+   EN: Safar
+   ar: (Arabic month name)
+   -> Latin run(s) inside RTL string: Arabic, month, name
+[ur] salah.templates | _hijriMonth[1] | L1538
+   EN: Safar
+   ur: (Arabic month name)
+   -> Latin run(s) inside RTL string: Arabic, month, name
+[fa] salah.templates | _hijriMonth[1] | L1538
+   EN: Safar
+   fa: (Arabic month name)
+   -> Latin run(s) inside RTL string: Arabic, month, name
+[ar] salah.templates | _hijriMonth[2] | L1538
+   EN: Rabi' al-Awwal
+   ar: (Arabic month name)
+   -> Latin run(s) inside RTL string: Arabic, month, name
+[ur] salah.templates | _hijriMonth[2] | L1538
+   EN: Rabi' al-Awwal
+   ur: (Arabic month name)
+   -> Latin run(s) inside RTL string: Arabic, month, name
+[fa] salah.templates | _hijriMonth[2] | L1538
+   EN: Rabi' al-Awwal
+   fa: (Arabic month name)
+   -> Latin run(s) inside RTL string: Arabic, month, name
+[ar] salah.templates | _hijriMonth[3] | L1538
+   EN: Rabi' al-Thani
+   ar: (Arabic month name)
+   -> Latin run(s) inside RTL string: Arabic, month, name
+[ur] salah.templates | _hijriMonth[3] | L1538
+   EN: Rabi' al-Thani
+   ur: (Arabic month name)
+   -> Latin run(s) inside RTL string: Arabic, month, name
+[fa] salah.templates | _hijriMonth[3] | L1538
+   EN: Rabi' al-Thani
+   fa: (Arabic month name)
+   -> Latin run(s) inside RTL string: Arabic, month, name
+[ar] salah.templates | _hijriMonth[4] | L1538
+   EN: Jumada al-Awwal
+   ar: (Arabic month name)
+   -> Latin run(s) inside RTL string: Arabic, month, name
+[ur] salah.templates | _hijriMonth[4] | L1538
+   EN: Jumada al-Awwal
+   ur: (Arabic month name)
+   -> Latin run(s) inside RTL string: Arabic, month, name
+[fa] salah.templates | _hijriMonth[4] | L1538
+   EN: Jumada al-Awwal
+   fa: (Arabic month name)
+   -> Latin run(s) inside RTL string: Arabic, month, name
+[ar] salah.templates | _hijriMonth[5] | L1538
+   EN: Jumada al-Thani
+   ar: (Arabic month name)
+   -> Latin run(s) inside RTL string: Arabic, month, name
+[ur] salah.templates | _hijriMonth[5] | L1538
+   EN: Jumada al-Thani
+   ur: (Arabic month name)
+   -> Latin run(s) inside RTL string: Arabic, month, name
+[fa] salah.templates | _hijriMonth[5] | L1538
+   EN: Jumada al-Thani
+   fa: (Arabic month name)
+   -> Latin run(s) inside RTL string: Arabic, month, name
+[ar] salah.templates | _hijriMonth[6] | L1538
+   EN: Rajab
+   ar: (Arabic month name)
+   -> Latin run(s) inside RTL string: Arabic, month, name
+[ur] salah.templates | _hijriMonth[6] | L1538
+   EN: Rajab
+   ur: (Arabic month name)
+   -> Latin run(s) inside RTL string: Arabic, month, name
+[fa] salah.templates | _hijriMonth[6] | L1538
+   EN: Rajab
+   fa: (Arabic month name)
+   -> Latin run(s) inside RTL string: Arabic, month, name
+[ar] salah.templates | _hijriMonth[7] | L1538
+   EN: Sha'aban
+   ar: (Arabic month name)
+   -> Latin run(s) inside RTL string: Arabic, month, name
+[ur] salah.templates | _hijriMonth[7] | L1538
+   EN: Sha'aban
+   ur: (Arabic month name)
+   -> Latin run(s) inside RTL string: Arabic, month, name
+[fa] salah.templates | _hijriMonth[7] | L1538
+   EN: Sha'aban
+   fa: (Arabic month name)
+   -> Latin run(s) inside RTL string: Arabic, month, name
+[ar] salah.templates | _hijriMonth[8] | L1538
+   EN: Ramadan
+   ar: (Arabic month name)
+   -> Latin run(s) inside RTL string: Arabic, month, name
+[ur] salah.templates | _hijriMonth[8] | L1538
+   EN: Ramadan
+   ur: (Arabic month name)
+   -> Latin run(s) inside RTL string: Arabic, month, name
+[fa] salah.templates | _hijriMonth[8] | L1538
+   EN: Ramadan
+   fa: (Arabic month name)
+   -> Latin run(s) inside RTL string: Arabic, month, name
+[ar] salah.templates | _hijriMonth[9] | L1538
+   EN: Shawwal
+   ar: (Arabic month name)
+   -> Latin run(s) inside RTL string: Arabic, month, name
+[ur] salah.templates | _hijriMonth[9] | L1538
+   EN: Shawwal
+   ur: (Arabic month name)
+   -> Latin run(s) inside RTL string: Arabic, month, name
+[fa] salah.templates | _hijriMonth[9] | L1538
+   EN: Shawwal
+   fa: (Arabic month name)
+   -> Latin run(s) inside RTL string: Arabic, month, name
+[ar] salah.templates | _hijriMonth[10] | L1538
+   EN: Dhu al-Qa'da
+   ar: (Arabic month name)
+   -> Latin run(s) inside RTL string: Arabic, month, name
+[ur] salah.templates | _hijriMonth[10] | L1538
+   EN: Dhu al-Qa'da
+   ur: (Arabic month name)
+   -> Latin run(s) inside RTL string: Arabic, month, name
+[fa] salah.templates | _hijriMonth[10] | L1538
+   EN: Dhu al-Qa'da
+   fa: (Arabic month name)
+   -> Latin run(s) inside RTL string: Arabic, month, name
+[ar] salah.templates | _hijriMonth[11] | L1538
+   EN: Dhu al-Hijjah
+   ar: (Arabic month name)
+   -> Latin run(s) inside RTL string: Arabic, month, name
+[ur] salah.templates | _hijriMonth[11] | L1538
+   EN: Dhu al-Hijjah
+   ur: (Arabic month name)
+   -> Latin run(s) inside RTL string: Arabic, month, name
+[fa] salah.templates | _hijriMonth[11] | L1538
+   EN: Dhu al-Hijjah
+   fa: (Arabic month name)
+   -> Latin run(s) inside RTL string: Arabic, month, name
+[fa] facts.facts | facts#33.clean_fact | L0
+   EN: The Prophet ﷺ allowed Abyssinians to display spear-play in the mosque and shielded Aisha رضي الله عنها as she watched.
+   fa: پیامبر ﷺ به حبشی‌ها اجازه داد تا در مسجد نیزه‌بازی کنند و عایشه رضي الله عنهA را در حین تماشا سپر کرد.
+   -> Latin run(s) inside RTL string: A
+[fa] facts.facts | facts#82.clean_fact | L0
+   EN: Aisha رضي الله عنها said she played with dolls in the presence of the Prophet ﷺ and he allowed it.
+   fa: عایشه رضي الله عنهa گفت که در حضور پیامبر ﷺ با عروسک ها بازی کرد و او اجازه داد.
+   -> Latin run(s) inside RTL string: a
+[fa] facts.facts | facts#86.clean_fact | L0
+   EN: Aisha رضي الله عنها said the Prophet ﷺ remembered Allah in all of his times.
+   fa: عایشه رضي الله عنهA گفت که پیامبر ﷺ در تمام دوران خود خدا را یاد می کرد.
+   -> Latin run(s) inside RTL string: A
+[fa] facts.facts | facts#125.clean_fact | L0
+   EN: The Prophet ﷺ and Aisha رضي الله عنها would perform ghusl together from one vessel.
+   fa: پیامبر ﷺ و عایشه رضي الله عنهa با هم از یک ظرف غسل می کردند.
+   -> Latin run(s) inside RTL string: a
+[fa] facts.facts | facts#287.clean_fact | L0
+   EN: The Prophet ﷺ would change unpleasant names to good ones, such as renaming ‘Asiyah to Jamilah.
+   fa: پیامبر ﷺ نام‌های ناخوشایند را به نام‌های خوب تغییر می‌دهد، مانند تغییر نام Asiyah به جمیله.
+   -> Latin run(s) inside RTL string: Asiyah
+[ar] facts.headings | Did You Know? | L0
+   EN: Did You Know?
+   ar: (hardcoded in widget)
+   -> Latin run(s) inside RTL string: hardcoded, in, widget
+[ar] facts.headings | Miracles of the Prophet ﷺ | L0
+   EN: Miracles of the Prophet ﷺ
+   ar: (hardcoded in widget)
+   -> Latin run(s) inside RTL string: hardcoded, in, widget
+[ar] facts.headings | Prophecies of the Prophet ﷺ | L0
+   EN: Prophecies of the Prophet ﷺ
+   ar: (hardcoded in widget)
+   -> Latin run(s) inside RTL string: hardcoded, in, widget
+[ar] surah_names | surah 1 | L0
+   EN: (API englishName #1)
+   ar: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ur] surah_names | surah 1 | L0
+   EN: (API englishName #1)
+   ur: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[fa] surah_names | surah 1 | L0
+   EN: (API englishName #1)
+   fa: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ar] surah_names | surah 2 | L0
+   EN: (API englishName #2)
+   ar: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ur] surah_names | surah 2 | L0
+   EN: (API englishName #2)
+   ur: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[fa] surah_names | surah 2 | L0
+   EN: (API englishName #2)
+   fa: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ar] surah_names | surah 3 | L0
+   EN: (API englishName #3)
+   ar: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ur] surah_names | surah 3 | L0
+   EN: (API englishName #3)
+   ur: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[fa] surah_names | surah 3 | L0
+   EN: (API englishName #3)
+   fa: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ar] surah_names | surah 4 | L0
+   EN: (API englishName #4)
+   ar: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ur] surah_names | surah 4 | L0
+   EN: (API englishName #4)
+   ur: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[fa] surah_names | surah 4 | L0
+   EN: (API englishName #4)
+   fa: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ar] surah_names | surah 5 | L0
+   EN: (API englishName #5)
+   ar: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ur] surah_names | surah 5 | L0
+   EN: (API englishName #5)
+   ur: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[fa] surah_names | surah 5 | L0
+   EN: (API englishName #5)
+   fa: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ar] surah_names | surah 6 | L0
+   EN: (API englishName #6)
+   ar: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ur] surah_names | surah 6 | L0
+   EN: (API englishName #6)
+   ur: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[fa] surah_names | surah 6 | L0
+   EN: (API englishName #6)
+   fa: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ar] surah_names | surah 7 | L0
+   EN: (API englishName #7)
+   ar: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ur] surah_names | surah 7 | L0
+   EN: (API englishName #7)
+   ur: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[fa] surah_names | surah 7 | L0
+   EN: (API englishName #7)
+   fa: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ar] surah_names | surah 8 | L0
+   EN: (API englishName #8)
+   ar: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ur] surah_names | surah 8 | L0
+   EN: (API englishName #8)
+   ur: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[fa] surah_names | surah 8 | L0
+   EN: (API englishName #8)
+   fa: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ar] surah_names | surah 9 | L0
+   EN: (API englishName #9)
+   ar: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ur] surah_names | surah 9 | L0
+   EN: (API englishName #9)
+   ur: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[fa] surah_names | surah 9 | L0
+   EN: (API englishName #9)
+   fa: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ar] surah_names | surah 10 | L0
+   EN: (API englishName #10)
+   ar: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ur] surah_names | surah 10 | L0
+   EN: (API englishName #10)
+   ur: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[fa] surah_names | surah 10 | L0
+   EN: (API englishName #10)
+   fa: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ar] surah_names | surah 11 | L0
+   EN: (API englishName #11)
+   ar: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ur] surah_names | surah 11 | L0
+   EN: (API englishName #11)
+   ur: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[fa] surah_names | surah 11 | L0
+   EN: (API englishName #11)
+   fa: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ar] surah_names | surah 12 | L0
+   EN: (API englishName #12)
+   ar: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ur] surah_names | surah 12 | L0
+   EN: (API englishName #12)
+   ur: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[fa] surah_names | surah 12 | L0
+   EN: (API englishName #12)
+   fa: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ar] surah_names | surah 13 | L0
+   EN: (API englishName #13)
+   ar: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ur] surah_names | surah 13 | L0
+   EN: (API englishName #13)
+   ur: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[fa] surah_names | surah 13 | L0
+   EN: (API englishName #13)
+   fa: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ar] surah_names | surah 14 | L0
+   EN: (API englishName #14)
+   ar: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ur] surah_names | surah 14 | L0
+   EN: (API englishName #14)
+   ur: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[fa] surah_names | surah 14 | L0
+   EN: (API englishName #14)
+   fa: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ar] surah_names | surah 15 | L0
+   EN: (API englishName #15)
+   ar: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ur] surah_names | surah 15 | L0
+   EN: (API englishName #15)
+   ur: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[fa] surah_names | surah 15 | L0
+   EN: (API englishName #15)
+   fa: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ar] surah_names | surah 16 | L0
+   EN: (API englishName #16)
+   ar: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ur] surah_names | surah 16 | L0
+   EN: (API englishName #16)
+   ur: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[fa] surah_names | surah 16 | L0
+   EN: (API englishName #16)
+   fa: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ar] surah_names | surah 17 | L0
+   EN: (API englishName #17)
+   ar: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ur] surah_names | surah 17 | L0
+   EN: (API englishName #17)
+   ur: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[fa] surah_names | surah 17 | L0
+   EN: (API englishName #17)
+   fa: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ar] surah_names | surah 18 | L0
+   EN: (API englishName #18)
+   ar: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ur] surah_names | surah 18 | L0
+   EN: (API englishName #18)
+   ur: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[fa] surah_names | surah 18 | L0
+   EN: (API englishName #18)
+   fa: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ar] surah_names | surah 19 | L0
+   EN: (API englishName #19)
+   ar: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ur] surah_names | surah 19 | L0
+   EN: (API englishName #19)
+   ur: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[fa] surah_names | surah 19 | L0
+   EN: (API englishName #19)
+   fa: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ar] surah_names | surah 20 | L0
+   EN: (API englishName #20)
+   ar: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ur] surah_names | surah 20 | L0
+   EN: (API englishName #20)
+   ur: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[fa] surah_names | surah 20 | L0
+   EN: (API englishName #20)
+   fa: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ar] surah_names | surah 21 | L0
+   EN: (API englishName #21)
+   ar: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ur] surah_names | surah 21 | L0
+   EN: (API englishName #21)
+   ur: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[fa] surah_names | surah 21 | L0
+   EN: (API englishName #21)
+   fa: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ar] surah_names | surah 22 | L0
+   EN: (API englishName #22)
+   ar: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ur] surah_names | surah 22 | L0
+   EN: (API englishName #22)
+   ur: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[fa] surah_names | surah 22 | L0
+   EN: (API englishName #22)
+   fa: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ar] surah_names | surah 23 | L0
+   EN: (API englishName #23)
+   ar: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ur] surah_names | surah 23 | L0
+   EN: (API englishName #23)
+   ur: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[fa] surah_names | surah 23 | L0
+   EN: (API englishName #23)
+   fa: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ar] surah_names | surah 24 | L0
+   EN: (API englishName #24)
+   ar: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ur] surah_names | surah 24 | L0
+   EN: (API englishName #24)
+   ur: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[fa] surah_names | surah 24 | L0
+   EN: (API englishName #24)
+   fa: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ar] surah_names | surah 25 | L0
+   EN: (API englishName #25)
+   ar: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ur] surah_names | surah 25 | L0
+   EN: (API englishName #25)
+   ur: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[fa] surah_names | surah 25 | L0
+   EN: (API englishName #25)
+   fa: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ar] surah_names | surah 26 | L0
+   EN: (API englishName #26)
+   ar: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ur] surah_names | surah 26 | L0
+   EN: (API englishName #26)
+   ur: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[fa] surah_names | surah 26 | L0
+   EN: (API englishName #26)
+   fa: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ar] surah_names | surah 27 | L0
+   EN: (API englishName #27)
+   ar: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ur] surah_names | surah 27 | L0
+   EN: (API englishName #27)
+   ur: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[fa] surah_names | surah 27 | L0
+   EN: (API englishName #27)
+   fa: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ar] surah_names | surah 28 | L0
+   EN: (API englishName #28)
+   ar: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ur] surah_names | surah 28 | L0
+   EN: (API englishName #28)
+   ur: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[fa] surah_names | surah 28 | L0
+   EN: (API englishName #28)
+   fa: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ar] surah_names | surah 29 | L0
+   EN: (API englishName #29)
+   ar: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ur] surah_names | surah 29 | L0
+   EN: (API englishName #29)
+   ur: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[fa] surah_names | surah 29 | L0
+   EN: (API englishName #29)
+   fa: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ar] surah_names | surah 30 | L0
+   EN: (API englishName #30)
+   ar: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ur] surah_names | surah 30 | L0
+   EN: (API englishName #30)
+   ur: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[fa] surah_names | surah 30 | L0
+   EN: (API englishName #30)
+   fa: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ar] surah_names | surah 31 | L0
+   EN: (API englishName #31)
+   ar: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ur] surah_names | surah 31 | L0
+   EN: (API englishName #31)
+   ur: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[fa] surah_names | surah 31 | L0
+   EN: (API englishName #31)
+   fa: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ar] surah_names | surah 32 | L0
+   EN: (API englishName #32)
+   ar: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ur] surah_names | surah 32 | L0
+   EN: (API englishName #32)
+   ur: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[fa] surah_names | surah 32 | L0
+   EN: (API englishName #32)
+   fa: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ar] surah_names | surah 33 | L0
+   EN: (API englishName #33)
+   ar: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ur] surah_names | surah 33 | L0
+   EN: (API englishName #33)
+   ur: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[fa] surah_names | surah 33 | L0
+   EN: (API englishName #33)
+   fa: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ar] surah_names | surah 34 | L0
+   EN: (API englishName #34)
+   ar: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ur] surah_names | surah 34 | L0
+   EN: (API englishName #34)
+   ur: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[fa] surah_names | surah 34 | L0
+   EN: (API englishName #34)
+   fa: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ar] surah_names | surah 35 | L0
+   EN: (API englishName #35)
+   ar: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ur] surah_names | surah 35 | L0
+   EN: (API englishName #35)
+   ur: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[fa] surah_names | surah 35 | L0
+   EN: (API englishName #35)
+   fa: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ar] surah_names | surah 36 | L0
+   EN: (API englishName #36)
+   ar: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ur] surah_names | surah 36 | L0
+   EN: (API englishName #36)
+   ur: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[fa] surah_names | surah 36 | L0
+   EN: (API englishName #36)
+   fa: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ar] surah_names | surah 37 | L0
+   EN: (API englishName #37)
+   ar: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ur] surah_names | surah 37 | L0
+   EN: (API englishName #37)
+   ur: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[fa] surah_names | surah 37 | L0
+   EN: (API englishName #37)
+   fa: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ar] surah_names | surah 38 | L0
+   EN: (API englishName #38)
+   ar: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ur] surah_names | surah 38 | L0
+   EN: (API englishName #38)
+   ur: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[fa] surah_names | surah 38 | L0
+   EN: (API englishName #38)
+   fa: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ar] surah_names | surah 39 | L0
+   EN: (API englishName #39)
+   ar: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ur] surah_names | surah 39 | L0
+   EN: (API englishName #39)
+   ur: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[fa] surah_names | surah 39 | L0
+   EN: (API englishName #39)
+   fa: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ar] surah_names | surah 40 | L0
+   EN: (API englishName #40)
+   ar: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ur] surah_names | surah 40 | L0
+   EN: (API englishName #40)
+   ur: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[fa] surah_names | surah 40 | L0
+   EN: (API englishName #40)
+   fa: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ar] surah_names | surah 41 | L0
+   EN: (API englishName #41)
+   ar: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ur] surah_names | surah 41 | L0
+   EN: (API englishName #41)
+   ur: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[fa] surah_names | surah 41 | L0
+   EN: (API englishName #41)
+   fa: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ar] surah_names | surah 42 | L0
+   EN: (API englishName #42)
+   ar: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ur] surah_names | surah 42 | L0
+   EN: (API englishName #42)
+   ur: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[fa] surah_names | surah 42 | L0
+   EN: (API englishName #42)
+   fa: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ar] surah_names | surah 43 | L0
+   EN: (API englishName #43)
+   ar: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ur] surah_names | surah 43 | L0
+   EN: (API englishName #43)
+   ur: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[fa] surah_names | surah 43 | L0
+   EN: (API englishName #43)
+   fa: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ar] surah_names | surah 44 | L0
+   EN: (API englishName #44)
+   ar: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ur] surah_names | surah 44 | L0
+   EN: (API englishName #44)
+   ur: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[fa] surah_names | surah 44 | L0
+   EN: (API englishName #44)
+   fa: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ar] surah_names | surah 45 | L0
+   EN: (API englishName #45)
+   ar: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ur] surah_names | surah 45 | L0
+   EN: (API englishName #45)
+   ur: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[fa] surah_names | surah 45 | L0
+   EN: (API englishName #45)
+   fa: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ar] surah_names | surah 46 | L0
+   EN: (API englishName #46)
+   ar: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ur] surah_names | surah 46 | L0
+   EN: (API englishName #46)
+   ur: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[fa] surah_names | surah 46 | L0
+   EN: (API englishName #46)
+   fa: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ar] surah_names | surah 47 | L0
+   EN: (API englishName #47)
+   ar: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ur] surah_names | surah 47 | L0
+   EN: (API englishName #47)
+   ur: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[fa] surah_names | surah 47 | L0
+   EN: (API englishName #47)
+   fa: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ar] surah_names | surah 48 | L0
+   EN: (API englishName #48)
+   ar: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ur] surah_names | surah 48 | L0
+   EN: (API englishName #48)
+   ur: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[fa] surah_names | surah 48 | L0
+   EN: (API englishName #48)
+   fa: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ar] surah_names | surah 49 | L0
+   EN: (API englishName #49)
+   ar: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ur] surah_names | surah 49 | L0
+   EN: (API englishName #49)
+   ur: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[fa] surah_names | surah 49 | L0
+   EN: (API englishName #49)
+   fa: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ar] surah_names | surah 50 | L0
+   EN: (API englishName #50)
+   ar: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ur] surah_names | surah 50 | L0
+   EN: (API englishName #50)
+   ur: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[fa] surah_names | surah 50 | L0
+   EN: (API englishName #50)
+   fa: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ar] surah_names | surah 51 | L0
+   EN: (API englishName #51)
+   ar: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ur] surah_names | surah 51 | L0
+   EN: (API englishName #51)
+   ur: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[fa] surah_names | surah 51 | L0
+   EN: (API englishName #51)
+   fa: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ar] surah_names | surah 52 | L0
+   EN: (API englishName #52)
+   ar: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ur] surah_names | surah 52 | L0
+   EN: (API englishName #52)
+   ur: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[fa] surah_names | surah 52 | L0
+   EN: (API englishName #52)
+   fa: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ar] surah_names | surah 53 | L0
+   EN: (API englishName #53)
+   ar: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ur] surah_names | surah 53 | L0
+   EN: (API englishName #53)
+   ur: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[fa] surah_names | surah 53 | L0
+   EN: (API englishName #53)
+   fa: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ar] surah_names | surah 54 | L0
+   EN: (API englishName #54)
+   ar: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ur] surah_names | surah 54 | L0
+   EN: (API englishName #54)
+   ur: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[fa] surah_names | surah 54 | L0
+   EN: (API englishName #54)
+   fa: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ar] surah_names | surah 55 | L0
+   EN: (API englishName #55)
+   ar: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ur] surah_names | surah 55 | L0
+   EN: (API englishName #55)
+   ur: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[fa] surah_names | surah 55 | L0
+   EN: (API englishName #55)
+   fa: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ar] surah_names | surah 56 | L0
+   EN: (API englishName #56)
+   ar: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ur] surah_names | surah 56 | L0
+   EN: (API englishName #56)
+   ur: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[fa] surah_names | surah 56 | L0
+   EN: (API englishName #56)
+   fa: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ar] surah_names | surah 57 | L0
+   EN: (API englishName #57)
+   ar: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ur] surah_names | surah 57 | L0
+   EN: (API englishName #57)
+   ur: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[fa] surah_names | surah 57 | L0
+   EN: (API englishName #57)
+   fa: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ar] surah_names | surah 58 | L0
+   EN: (API englishName #58)
+   ar: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ur] surah_names | surah 58 | L0
+   EN: (API englishName #58)
+   ur: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[fa] surah_names | surah 58 | L0
+   EN: (API englishName #58)
+   fa: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ar] surah_names | surah 59 | L0
+   EN: (API englishName #59)
+   ar: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ur] surah_names | surah 59 | L0
+   EN: (API englishName #59)
+   ur: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[fa] surah_names | surah 59 | L0
+   EN: (API englishName #59)
+   fa: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ar] surah_names | surah 60 | L0
+   EN: (API englishName #60)
+   ar: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ur] surah_names | surah 60 | L0
+   EN: (API englishName #60)
+   ur: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[fa] surah_names | surah 60 | L0
+   EN: (API englishName #60)
+   fa: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ar] surah_names | surah 61 | L0
+   EN: (API englishName #61)
+   ar: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ur] surah_names | surah 61 | L0
+   EN: (API englishName #61)
+   ur: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[fa] surah_names | surah 61 | L0
+   EN: (API englishName #61)
+   fa: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ar] surah_names | surah 62 | L0
+   EN: (API englishName #62)
+   ar: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ur] surah_names | surah 62 | L0
+   EN: (API englishName #62)
+   ur: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[fa] surah_names | surah 62 | L0
+   EN: (API englishName #62)
+   fa: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ar] surah_names | surah 63 | L0
+   EN: (API englishName #63)
+   ar: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ur] surah_names | surah 63 | L0
+   EN: (API englishName #63)
+   ur: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[fa] surah_names | surah 63 | L0
+   EN: (API englishName #63)
+   fa: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ar] surah_names | surah 64 | L0
+   EN: (API englishName #64)
+   ar: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ur] surah_names | surah 64 | L0
+   EN: (API englishName #64)
+   ur: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[fa] surah_names | surah 64 | L0
+   EN: (API englishName #64)
+   fa: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ar] surah_names | surah 65 | L0
+   EN: (API englishName #65)
+   ar: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ur] surah_names | surah 65 | L0
+   EN: (API englishName #65)
+   ur: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[fa] surah_names | surah 65 | L0
+   EN: (API englishName #65)
+   fa: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ar] surah_names | surah 66 | L0
+   EN: (API englishName #66)
+   ar: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ur] surah_names | surah 66 | L0
+   EN: (API englishName #66)
+   ur: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[fa] surah_names | surah 66 | L0
+   EN: (API englishName #66)
+   fa: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ar] surah_names | surah 67 | L0
+   EN: (API englishName #67)
+   ar: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ur] surah_names | surah 67 | L0
+   EN: (API englishName #67)
+   ur: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[fa] surah_names | surah 67 | L0
+   EN: (API englishName #67)
+   fa: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ar] surah_names | surah 68 | L0
+   EN: (API englishName #68)
+   ar: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ur] surah_names | surah 68 | L0
+   EN: (API englishName #68)
+   ur: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[fa] surah_names | surah 68 | L0
+   EN: (API englishName #68)
+   fa: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ar] surah_names | surah 69 | L0
+   EN: (API englishName #69)
+   ar: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ur] surah_names | surah 69 | L0
+   EN: (API englishName #69)
+   ur: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[fa] surah_names | surah 69 | L0
+   EN: (API englishName #69)
+   fa: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ar] surah_names | surah 70 | L0
+   EN: (API englishName #70)
+   ar: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ur] surah_names | surah 70 | L0
+   EN: (API englishName #70)
+   ur: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[fa] surah_names | surah 70 | L0
+   EN: (API englishName #70)
+   fa: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ar] surah_names | surah 71 | L0
+   EN: (API englishName #71)
+   ar: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ur] surah_names | surah 71 | L0
+   EN: (API englishName #71)
+   ur: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[fa] surah_names | surah 71 | L0
+   EN: (API englishName #71)
+   fa: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ar] surah_names | surah 72 | L0
+   EN: (API englishName #72)
+   ar: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ur] surah_names | surah 72 | L0
+   EN: (API englishName #72)
+   ur: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[fa] surah_names | surah 72 | L0
+   EN: (API englishName #72)
+   fa: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ar] surah_names | surah 73 | L0
+   EN: (API englishName #73)
+   ar: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ur] surah_names | surah 73 | L0
+   EN: (API englishName #73)
+   ur: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[fa] surah_names | surah 73 | L0
+   EN: (API englishName #73)
+   fa: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ar] surah_names | surah 74 | L0
+   EN: (API englishName #74)
+   ar: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ur] surah_names | surah 74 | L0
+   EN: (API englishName #74)
+   ur: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[fa] surah_names | surah 74 | L0
+   EN: (API englishName #74)
+   fa: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ar] surah_names | surah 75 | L0
+   EN: (API englishName #75)
+   ar: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ur] surah_names | surah 75 | L0
+   EN: (API englishName #75)
+   ur: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[fa] surah_names | surah 75 | L0
+   EN: (API englishName #75)
+   fa: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ar] surah_names | surah 76 | L0
+   EN: (API englishName #76)
+   ar: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ur] surah_names | surah 76 | L0
+   EN: (API englishName #76)
+   ur: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[fa] surah_names | surah 76 | L0
+   EN: (API englishName #76)
+   fa: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ar] surah_names | surah 77 | L0
+   EN: (API englishName #77)
+   ar: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ur] surah_names | surah 77 | L0
+   EN: (API englishName #77)
+   ur: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[fa] surah_names | surah 77 | L0
+   EN: (API englishName #77)
+   fa: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ar] surah_names | surah 78 | L0
+   EN: (API englishName #78)
+   ar: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ur] surah_names | surah 78 | L0
+   EN: (API englishName #78)
+   ur: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[fa] surah_names | surah 78 | L0
+   EN: (API englishName #78)
+   fa: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ar] surah_names | surah 79 | L0
+   EN: (API englishName #79)
+   ar: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ur] surah_names | surah 79 | L0
+   EN: (API englishName #79)
+   ur: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[fa] surah_names | surah 79 | L0
+   EN: (API englishName #79)
+   fa: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ar] surah_names | surah 80 | L0
+   EN: (API englishName #80)
+   ar: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ur] surah_names | surah 80 | L0
+   EN: (API englishName #80)
+   ur: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[fa] surah_names | surah 80 | L0
+   EN: (API englishName #80)
+   fa: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ar] surah_names | surah 81 | L0
+   EN: (API englishName #81)
+   ar: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ur] surah_names | surah 81 | L0
+   EN: (API englishName #81)
+   ur: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[fa] surah_names | surah 81 | L0
+   EN: (API englishName #81)
+   fa: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ar] surah_names | surah 82 | L0
+   EN: (API englishName #82)
+   ar: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ur] surah_names | surah 82 | L0
+   EN: (API englishName #82)
+   ur: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[fa] surah_names | surah 82 | L0
+   EN: (API englishName #82)
+   fa: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ar] surah_names | surah 83 | L0
+   EN: (API englishName #83)
+   ar: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ur] surah_names | surah 83 | L0
+   EN: (API englishName #83)
+   ur: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[fa] surah_names | surah 83 | L0
+   EN: (API englishName #83)
+   fa: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ar] surah_names | surah 84 | L0
+   EN: (API englishName #84)
+   ar: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ur] surah_names | surah 84 | L0
+   EN: (API englishName #84)
+   ur: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[fa] surah_names | surah 84 | L0
+   EN: (API englishName #84)
+   fa: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ar] surah_names | surah 85 | L0
+   EN: (API englishName #85)
+   ar: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ur] surah_names | surah 85 | L0
+   EN: (API englishName #85)
+   ur: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[fa] surah_names | surah 85 | L0
+   EN: (API englishName #85)
+   fa: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ar] surah_names | surah 86 | L0
+   EN: (API englishName #86)
+   ar: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ur] surah_names | surah 86 | L0
+   EN: (API englishName #86)
+   ur: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[fa] surah_names | surah 86 | L0
+   EN: (API englishName #86)
+   fa: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ar] surah_names | surah 87 | L0
+   EN: (API englishName #87)
+   ar: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ur] surah_names | surah 87 | L0
+   EN: (API englishName #87)
+   ur: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[fa] surah_names | surah 87 | L0
+   EN: (API englishName #87)
+   fa: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ar] surah_names | surah 88 | L0
+   EN: (API englishName #88)
+   ar: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ur] surah_names | surah 88 | L0
+   EN: (API englishName #88)
+   ur: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[fa] surah_names | surah 88 | L0
+   EN: (API englishName #88)
+   fa: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ar] surah_names | surah 89 | L0
+   EN: (API englishName #89)
+   ar: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ur] surah_names | surah 89 | L0
+   EN: (API englishName #89)
+   ur: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[fa] surah_names | surah 89 | L0
+   EN: (API englishName #89)
+   fa: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ar] surah_names | surah 90 | L0
+   EN: (API englishName #90)
+   ar: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ur] surah_names | surah 90 | L0
+   EN: (API englishName #90)
+   ur: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[fa] surah_names | surah 90 | L0
+   EN: (API englishName #90)
+   fa: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ar] surah_names | surah 91 | L0
+   EN: (API englishName #91)
+   ar: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ur] surah_names | surah 91 | L0
+   EN: (API englishName #91)
+   ur: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[fa] surah_names | surah 91 | L0
+   EN: (API englishName #91)
+   fa: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ar] surah_names | surah 92 | L0
+   EN: (API englishName #92)
+   ar: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ur] surah_names | surah 92 | L0
+   EN: (API englishName #92)
+   ur: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[fa] surah_names | surah 92 | L0
+   EN: (API englishName #92)
+   fa: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ar] surah_names | surah 93 | L0
+   EN: (API englishName #93)
+   ar: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ur] surah_names | surah 93 | L0
+   EN: (API englishName #93)
+   ur: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[fa] surah_names | surah 93 | L0
+   EN: (API englishName #93)
+   fa: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ar] surah_names | surah 94 | L0
+   EN: (API englishName #94)
+   ar: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ur] surah_names | surah 94 | L0
+   EN: (API englishName #94)
+   ur: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[fa] surah_names | surah 94 | L0
+   EN: (API englishName #94)
+   fa: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ar] surah_names | surah 95 | L0
+   EN: (API englishName #95)
+   ar: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ur] surah_names | surah 95 | L0
+   EN: (API englishName #95)
+   ur: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[fa] surah_names | surah 95 | L0
+   EN: (API englishName #95)
+   fa: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ar] surah_names | surah 96 | L0
+   EN: (API englishName #96)
+   ar: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ur] surah_names | surah 96 | L0
+   EN: (API englishName #96)
+   ur: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[fa] surah_names | surah 96 | L0
+   EN: (API englishName #96)
+   fa: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ar] surah_names | surah 97 | L0
+   EN: (API englishName #97)
+   ar: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ur] surah_names | surah 97 | L0
+   EN: (API englishName #97)
+   ur: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[fa] surah_names | surah 97 | L0
+   EN: (API englishName #97)
+   fa: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ar] surah_names | surah 98 | L0
+   EN: (API englishName #98)
+   ar: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ur] surah_names | surah 98 | L0
+   EN: (API englishName #98)
+   ur: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[fa] surah_names | surah 98 | L0
+   EN: (API englishName #98)
+   fa: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ar] surah_names | surah 99 | L0
+   EN: (API englishName #99)
+   ar: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ur] surah_names | surah 99 | L0
+   EN: (API englishName #99)
+   ur: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[fa] surah_names | surah 99 | L0
+   EN: (API englishName #99)
+   fa: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ar] surah_names | surah 100 | L0
+   EN: (API englishName #100)
+   ar: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ur] surah_names | surah 100 | L0
+   EN: (API englishName #100)
+   ur: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[fa] surah_names | surah 100 | L0
+   EN: (API englishName #100)
+   fa: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ar] surah_names | surah 101 | L0
+   EN: (API englishName #101)
+   ar: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ur] surah_names | surah 101 | L0
+   EN: (API englishName #101)
+   ur: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[fa] surah_names | surah 101 | L0
+   EN: (API englishName #101)
+   fa: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ar] surah_names | surah 102 | L0
+   EN: (API englishName #102)
+   ar: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ur] surah_names | surah 102 | L0
+   EN: (API englishName #102)
+   ur: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[fa] surah_names | surah 102 | L0
+   EN: (API englishName #102)
+   fa: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ar] surah_names | surah 103 | L0
+   EN: (API englishName #103)
+   ar: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ur] surah_names | surah 103 | L0
+   EN: (API englishName #103)
+   ur: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[fa] surah_names | surah 103 | L0
+   EN: (API englishName #103)
+   fa: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ar] surah_names | surah 104 | L0
+   EN: (API englishName #104)
+   ar: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ur] surah_names | surah 104 | L0
+   EN: (API englishName #104)
+   ur: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[fa] surah_names | surah 104 | L0
+   EN: (API englishName #104)
+   fa: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ar] surah_names | surah 105 | L0
+   EN: (API englishName #105)
+   ar: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ur] surah_names | surah 105 | L0
+   EN: (API englishName #105)
+   ur: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[fa] surah_names | surah 105 | L0
+   EN: (API englishName #105)
+   fa: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ar] surah_names | surah 106 | L0
+   EN: (API englishName #106)
+   ar: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ur] surah_names | surah 106 | L0
+   EN: (API englishName #106)
+   ur: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[fa] surah_names | surah 106 | L0
+   EN: (API englishName #106)
+   fa: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ar] surah_names | surah 107 | L0
+   EN: (API englishName #107)
+   ar: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ur] surah_names | surah 107 | L0
+   EN: (API englishName #107)
+   ur: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[fa] surah_names | surah 107 | L0
+   EN: (API englishName #107)
+   fa: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ar] surah_names | surah 108 | L0
+   EN: (API englishName #108)
+   ar: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ur] surah_names | surah 108 | L0
+   EN: (API englishName #108)
+   ur: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[fa] surah_names | surah 108 | L0
+   EN: (API englishName #108)
+   fa: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ar] surah_names | surah 109 | L0
+   EN: (API englishName #109)
+   ar: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ur] surah_names | surah 109 | L0
+   EN: (API englishName #109)
+   ur: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[fa] surah_names | surah 109 | L0
+   EN: (API englishName #109)
+   fa: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ar] surah_names | surah 110 | L0
+   EN: (API englishName #110)
+   ar: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ur] surah_names | surah 110 | L0
+   EN: (API englishName #110)
+   ur: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[fa] surah_names | surah 110 | L0
+   EN: (API englishName #110)
+   fa: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ar] surah_names | surah 111 | L0
+   EN: (API englishName #111)
+   ar: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ur] surah_names | surah 111 | L0
+   EN: (API englishName #111)
+   ur: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[fa] surah_names | surah 111 | L0
+   EN: (API englishName #111)
+   fa: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ar] surah_names | surah 112 | L0
+   EN: (API englishName #112)
+   ar: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ur] surah_names | surah 112 | L0
+   EN: (API englishName #112)
+   ur: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[fa] surah_names | surah 112 | L0
+   EN: (API englishName #112)
+   fa: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ar] surah_names | surah 113 | L0
+   EN: (API englishName #113)
+   ar: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ur] surah_names | surah 113 | L0
+   EN: (API englishName #113)
+   ur: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[fa] surah_names | surah 113 | L0
+   EN: (API englishName #113)
+   fa: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ar] surah_names | surah 114 | L0
+   EN: (API englishName #114)
+   ar: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[ur] surah_names | surah 114 | L0
+   EN: (API englishName #114)
+   ur: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name
+[fa] surah_names | surah 114 | L0
+   EN: (API englishName #114)
+   fa: (Arabic name from API)
+   -> Latin run(s) inside RTL string: API, Arabic, from, name

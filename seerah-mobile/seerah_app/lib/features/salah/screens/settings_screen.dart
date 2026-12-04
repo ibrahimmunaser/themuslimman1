@@ -3,6 +3,7 @@ import 'dart:io';
 
 import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart' hide Text;
+import 'package:flutter/material.dart' as material;
 import 'package:seerah_app/core/widgets/localized_text.dart';
 import 'package:provider/provider.dart';
 
@@ -16,6 +17,8 @@ import '../models/salah_prayer.dart';
 import '../models/scheduled_reminder.dart';
 import '../state/app_controller.dart';
 import '../utils/app_strings.dart';
+import '../utils/quran_fonts.dart';
+import '../utils/quran_l10n.dart';
 import '../utils/athan_sound_picker.dart';
 import '../../../core/theme/app_colors.dart';
 import '../utils/app_theme.dart';
@@ -767,6 +770,22 @@ class _SettingsScreenState extends State<SettingsScreen> with RouteAware {
                                   ),
                                   child: Text(prayer.displayName),
                                 ),
+                              FilledButton.tonal(
+                                onPressed: () => _previewVoluntary('duha'),
+                                style: FilledButton.styleFrom(
+                                  backgroundColor: PrayerPalette.duha.accent.withValues(alpha: 0.28),
+                                  foregroundColor: PrayerPalette.duha.deep,
+                                ),
+                                child: const Text('Duha'),
+                              ),
+                              FilledButton.tonal(
+                                onPressed: () => _previewVoluntary('qiyam'),
+                                style: FilledButton.styleFrom(
+                                  backgroundColor: PrayerPalette.qiyam.accent.withValues(alpha: 0.28),
+                                  foregroundColor: PrayerPalette.qiyam.deep,
+                                ),
+                                child: const Text('Qiyam'),
+                              ),
                             ],
                           ),
                         ],
@@ -898,6 +917,19 @@ class _SettingsScreenState extends State<SettingsScreen> with RouteAware {
     await Navigator.of(context).push<IncomingSalahResult>(
       MaterialPageRoute(
         builder: (_) => IncomingSalahScreen(prayer: prayer, preview: true),
+        fullscreenDialog: true,
+      ),
+    );
+  }
+
+  Future<void> _previewVoluntary(String key) async {
+    await Navigator.of(context).push<IncomingSalahResult>(
+      MaterialPageRoute(
+        builder: (_) => IncomingSalahScreen(
+          prayer: key == 'duha' ? SalahPrayer.fajr : SalahPrayer.isha,
+          voluntaryKey: key,
+          preview: true,
+        ),
         fullscreenDialog: true,
       ),
     );

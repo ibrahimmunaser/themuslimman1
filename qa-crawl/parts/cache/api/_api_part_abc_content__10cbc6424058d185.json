@@ -1,0 +1,1 @@
+{"path": "/api/part/abc/content", "status": 400, "headers": {"content-type": "application/json", "cache-control": "public, max-age=0, must-revalidate", "x-vercel-cache": "MISS"}, "body": "{\"error\":\"Invalid part number\"}", "fetched_at": 1796057395.9819593}

@@ -1,0 +1,109 @@
+﻿
+>   ios-release:
+      name: iOS Release
+      max_build_duration: 60
+      instance_type: mac_mini_m2
+  
+      integrations:
+        app_store_connect: Codemagic
+  
+      environment:
+        flutter: stable
+        # 1.0.45 was the last build Apple received. Later builds used xcode: latest,
+        # which now tracks Xcode 27. That SDK requires the UIScene lifecycle this
+        # project has not adopted, so the IPA never reached App Store Connect.
+        xcode: 26.6
+        cocoapods: default
+        vars:
+          BUNDLE_ID: com.themuslimman.seerah
+          # Set to "1" only after Apple has approved Family Controls
+          # (Distribution) for Runner + all 3 Screen Time extension bundle IDs
+          # and the provisioning profile has been regenerated to include them
+          # — see seerah-mobile/seerah_app/IOS_SCREEN_TIME_SETUP.md. Left unset,
+          # this build is completely unaffected (App Guard stays iOS-disabled).
+          ENABLE_SCREEN_TIME_EXTENSIONS: ""
+        ios_signing:
+          provisioning_profiles:
+            - themuslimman_appstore
+          certificates:
+            - themuslimman certificate
+  
+      triggering:
+        events:
+          - push
+          - tag
+        branch_patterns:
+          - pattern: main
+            include: true
+        tag_patterns:
+          - pattern: 'v*'
+            include: true
+          - pattern: 'android-v*'
+            include: false
+  
+      scripts:
+        - name: Get Flutter packages
+          script: flutter pub get
+          working_directory: seerah-mobile/seerah_app
+  
+        - name: Add Screen Time extension targets (App Guard, opt-in)
+          script: |
+            set -euo pipefail
+            if [ "${ENABLE_SCREEN_TIME_EXTENSIONS:-}" = "1" ]; then
+              ruby ios/scripts/setup_screen_time_targets.rb
+            else
+              echo "ENABLE_SCREEN_TIME_EXTENSIONS not set to 1 — skipping (App Guard stays iOS-disabled)."
+            fi
+          working_directory: seerah-mobile/seerah_app
+  
+        - name: Install CocoaPods
+          script: find . -name "Podfile" -execdir pod install \;
+          working_directory: seerah-mobile/seerah_app
+  
+        - name: Set up code signing on Xcode project
+          script: |
+            cat > /Users/builder/export_options.plist << 'EOF'
+            <?xml version="1.0" encoding="UTF-8"?>
+            <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+            <plist version="1.0">
+            <dict>
+              <key>method</key>
+              <string>app-store-connect</string>
+              <key>uploadSymbols</key>
+              <true/>
+            </dict>
+            </plist>
+            EOF
+            xcode-project use-profiles \
+              --project ios/Runner.xcodeproj \
+              --archive-method app-store \
+              --export-options-plist /Users/builder/export_options.plist \
+              --code-signing-setup-verbose-logging
+          working_directory: seerah-mobile/seerah_app
+  
+        - name: Build IPA
+          script: |
+            flutter build ipa --release \
+              --export-options-plist=/Users/builder/export_options.plist
+          working_directory: seerah-mobile/seerah_app
+  
+      artifacts:
+        - seerah-mobile/seerah_app/build/ios/ipa/*.ipa
+  
+      publishing:
+        email:
+          recipients:
+            - builds@themuslimman.com   # ← change to your email
+          notify:
+            success: true
+            failure: true
+        app_store_connect:
+          auth: integration
+          submit_to_testflight: true
+          submit_to_app_store: true
+          cancel_previous_submissions: true
+          release_type: AFTER_APPROVAL
+          expire_build_submitted_for_review: true
+
+
+

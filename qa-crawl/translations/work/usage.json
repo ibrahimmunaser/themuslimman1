@@ -1,0 +1,8020 @@
+{
+ "file_info": {
+  "lib/core/app_log.dart": {
+   "hide_text": false,
+   "imports_localized_text": false,
+   "auto_translate": false,
+   "imports_material": false
+  },
+  "lib/core/app_splash.dart": {
+   "hide_text": false,
+   "imports_localized_text": false,
+   "auto_translate": false,
+   "imports_material": false
+  },
+  "lib/core/constants/app_constants.dart": {
+   "hide_text": false,
+   "imports_localized_text": false,
+   "auto_translate": false,
+   "imports_material": false
+  },
+  "lib/core/crash_guard.dart": {
+   "hide_text": false,
+   "imports_localized_text": false,
+   "auto_translate": false,
+   "imports_material": false
+  },
+  "lib/core/data/parts_data.dart": {
+   "hide_text": false,
+   "imports_localized_text": false,
+   "auto_translate": false,
+   "imports_material": false
+  },
+  "lib/core/data/parts_titles_fr.dart": {
+   "hide_text": false,
+   "imports_localized_text": false,
+   "auto_translate": false,
+   "imports_material": false
+  },
+  "lib/core/error_reporter.dart": {
+   "hide_text": false,
+   "imports_localized_text": false,
+   "auto_translate": false,
+   "imports_material": false
+  },
+  "lib/core/models/part_model.dart": {
+   "hide_text": false,
+   "imports_localized_text": false,
+   "auto_translate": false,
+   "imports_material": false
+  },
+  "lib/core/models/profile_model.dart": {
+   "hide_text": false,
+   "imports_localized_text": false,
+   "auto_translate": false,
+   "imports_material": false
+  },
+  "lib/core/models/user_model.dart": {
+   "hide_text": false,
+   "imports_localized_text": false,
+   "auto_translate": false,
+   "imports_material": false
+  },
+  "lib/core/network/api_client.dart": {
+   "hide_text": false,
+   "imports_localized_text": false,
+   "auto_translate": false,
+   "imports_material": false
+  },
+  "lib/core/network/cookie_helper.dart": {
+   "hide_text": false,
+   "imports_localized_text": false,
+   "auto_translate": false,
+   "imports_material": false
+  },
+  "lib/core/network/cookie_helper_native.dart": {
+   "hide_text": false,
+   "imports_localized_text": false,
+   "auto_translate": false,
+   "imports_material": false
+  },
+  "lib/core/network/cookie_helper_stub.dart": {
+   "hide_text": false,
+   "imports_localized_text": false,
+   "auto_translate": false,
+   "imports_material": false
+  },
+  "lib/core/providers/app_theme_provider.dart": {
+   "hide_text": false,
+   "imports_localized_text": false,
+   "auto_translate": false,
+   "imports_material": false
+  },
+  "lib/core/providers/auth_provider.dart": {
+   "hide_text": false,
+   "imports_localized_text": false,
+   "auto_translate": false,
+   "imports_material": false
+  },
+  "lib/core/providers/dua_feature_intro_provider.dart": {
+   "hide_text": false,
+   "imports_localized_text": false,
+   "auto_translate": false,
+   "imports_material": false
+  },
+  "lib/core/providers/iap_provider.dart": {
+   "hide_text": false,
+   "imports_localized_text": false,
+   "auto_translate": false,
+   "imports_material": false
+  },
+  "lib/core/providers/onboarding_provider.dart": {
+   "hide_text": false,
+   "imports_localized_text": false,
+   "auto_translate": false,
+   "imports_material": false
+  },
+  "lib/core/providers/part_provider.dart": {
+   "hide_text": false,
+   "imports_localized_text": false,
+   "auto_translate": false,
+   "imports_material": false
+  },
+  "lib/core/providers/profiles_provider.dart": {
+   "hide_text": false,
+   "imports_localized_text": false,
+   "auto_translate": false,
+   "imports_material": false
+  },
+  "lib/core/providers/progress_provider.dart": {
+   "hide_text": false,
+   "imports_localized_text": false,
+   "auto_translate": false,
+   "imports_material": false
+  },
+  "lib/core/providers/welcome_provider.dart": {
+   "hide_text": false,
+   "imports_localized_text": false,
+   "auto_translate": false,
+   "imports_material": false
+  },
+  "lib/core/router/app_router.dart": {
+   "hide_text": true,
+   "imports_localized_text": true,
+   "auto_translate": true,
+   "imports_material": true
+  },
+  "lib/core/router/safe_pop.dart": {
+   "hide_text": false,
+   "imports_localized_text": false,
+   "auto_translate": false,
+   "imports_material": false
+  },
+  "lib/core/sentry_filter.dart": {
+   "hide_text": false,
+   "imports_localized_text": false,
+   "auto_translate": false,
+   "imports_material": false
+  },
+  "lib/core/theme/app_colors.dart": {
+   "hide_text": false,
+   "imports_localized_text": false,
+   "auto_translate": false,
+   "imports_material": true
+  },
+  "lib/core/theme/app_theme.dart": {
+   "hide_text": false,
+   "imports_localized_text": false,
+   "auto_translate": false,
+   "imports_material": true
+  },
+  "lib/core/theme/theme_options.dart": {
+   "hide_text": false,
+   "imports_localized_text": false,
+   "auto_translate": false,
+   "imports_material": true
+  },
+  "lib/core/utils/refund_copy.dart": {
+   "hide_text": false,
+   "imports_localized_text": false,
+   "auto_translate": false,
+   "imports_material": false
+  },
+  "lib/core/utils/system_insets.dart": {
+   "hide_text": false,
+   "imports_localized_text": false,
+   "auto_translate": false,
+   "imports_material": true
+  },
+  "lib/core/utils/webview_nav_policy.dart": {
+   "hide_text": false,
+   "imports_localized_text": false,
+   "auto_translate": false,
+   "imports_material": false
+  },
+  "lib/core/widgets/adaptive_icons.dart": {
+   "hide_text": false,
+   "imports_localized_text": false,
+   "auto_translate": false,
+   "imports_material": true
+  },
+  "lib/core/widgets/animated_splash.dart": {
+   "hide_text": false,
+   "imports_localized_text": false,
+   "auto_translate": false,
+   "imports_material": true
+  },
+  "lib/core/widgets/app_logo.dart": {
+   "hide_text": false,
+   "imports_localized_text": false,
+   "auto_translate": false,
+   "imports_material": true
+  },
+  "lib/core/widgets/guest_website_access_sheet.dart": {
+   "hide_text": true,
+   "imports_localized_text": true,
+   "auto_translate": true,
+   "imports_material": true
+  },
+  "lib/core/widgets/legal_web_screen.dart": {
+   "hide_text": true,
+   "imports_localized_text": true,
+   "auto_translate": true,
+   "imports_material": true
+  },
+  "lib/core/widgets/localized_text.dart": {
+   "hide_text": true,
+   "imports_localized_text": false,
+   "auto_translate": false,
+   "imports_material": true
+  },
+  "lib/core/widgets/profile_avatar_button.dart": {
+   "hide_text": true,
+   "imports_localized_text": true,
+   "auto_translate": true,
+   "imports_material": true
+  },
+  "lib/core/widgets/subscription_legal_text.dart": {
+   "hide_text": true,
+   "imports_localized_text": false,
+   "auto_translate": false,
+   "imports_material": true
+  },
+  "lib/core/widgets/ui_kit.dart": {
+   "hide_text": true,
+   "imports_localized_text": true,
+   "auto_translate": true,
+   "imports_material": true
+  },
+  "lib/core/widgets/webview_error_overlay.dart": {
+   "hide_text": true,
+   "imports_localized_text": true,
+   "auto_translate": true,
+   "imports_material": true
+  },
+  "lib/features/auth/screens/login_screen.dart": {
+   "hide_text": true,
+   "imports_localized_text": true,
+   "auto_translate": true,
+   "imports_material": true
+  },
+  "lib/features/auth/screens/signup_screen.dart": {
+   "hide_text": true,
+   "imports_localized_text": true,
+   "auto_translate": true,
+   "imports_material": true
+  },
+  "lib/features/auth/widgets/auth_field.dart": {
+   "hide_text": false,
+   "imports_localized_text": false,
+   "auto_translate": false,
+   "imports_material": true
+  },
+  "lib/features/certificate/screens/certificate_screen.dart": {
+   "hide_text": true,
+   "imports_localized_text": true,
+   "auto_translate": true,
+   "imports_material": true
+  },
+  "lib/features/course/data/revised_key_facts.dart": {
+   "hide_text": false,
+   "imports_localized_text": false,
+   "auto_translate": false,
+   "imports_material": false
+  },
+  "lib/features/course/screens/course_screen.dart": {
+   "hide_text": true,
+   "imports_localized_text": true,
+   "auto_translate": true,
+   "imports_material": true
+  },
+  "lib/features/course/screens/part_screen.dart": {
+   "hide_text": true,
+   "imports_localized_text": true,
+   "auto_translate": true,
+   "imports_material": true
+  },
+  "lib/features/course/screens/seerah_hub_screen.dart": {
+   "hide_text": true,
+   "imports_localized_text": true,
+   "auto_translate": true,
+   "imports_material": true
+  },
+  "lib/features/course/widgets/audio_tab.dart": {
+   "hide_text": true,
+   "imports_localized_text": true,
+   "auto_translate": true,
+   "imports_material": true
+  },
+  "lib/features/course/widgets/continue_learning_card.dart": {
+   "hide_text": true,
+   "imports_localized_text": true,
+   "auto_translate": true,
+   "imports_material": true
+  },
+  "lib/features/course/widgets/flashcards_tab.dart": {
+   "hide_text": true,
+   "imports_localized_text": true,
+   "auto_translate": true,
+   "imports_material": true
+  },
+  "lib/features/course/widgets/infographics_tab.dart": {
+   "hide_text": true,
+   "imports_localized_text": true,
+   "auto_translate": true,
+   "imports_material": true
+  },
+  "lib/features/course/widgets/mindmap_tab.dart": {
+   "hide_text": true,
+   "imports_localized_text": true,
+   "auto_translate": true,
+   "imports_material": true
+  },
+  "lib/features/course/widgets/part_card.dart": {
+   "hide_text": true,
+   "imports_localized_text": true,
+   "auto_translate": true,
+   "imports_material": true
+  },
+  "lib/features/course/widgets/prophet_facts_section.dart": {
+   "hide_text": true,
+   "imports_localized_text": true,
+   "auto_translate": true,
+   "imports_material": true
+  },
+  "lib/features/course/widgets/quiz_tab.dart": {
+   "hide_text": true,
+   "imports_localized_text": true,
+   "auto_translate": true,
+   "imports_material": true
+  },
+  "lib/features/course/widgets/read_tab.dart": {
+   "hide_text": true,
+   "imports_localized_text": true,
+   "auto_translate": true,
+   "imports_material": true
+  },
+  "lib/features/course/widgets/seerah_welcome_intro.dart": {
+   "hide_text": true,
+   "imports_localized_text": true,
+   "auto_translate": true,
+   "imports_material": true
+  },
+  "lib/features/course/widgets/slides_tab.dart": {
+   "hide_text": true,
+   "imports_localized_text": true,
+   "auto_translate": true,
+   "imports_material": true
+  },
+  "lib/features/course/widgets/video_tab.dart": {
+   "hide_text": true,
+   "imports_localized_text": true,
+   "auto_translate": true,
+   "imports_material": true
+  },
+  "lib/features/course/widgets/visuals_tab.dart": {
+   "hide_text": true,
+   "imports_localized_text": true,
+   "auto_translate": true,
+   "imports_material": true
+  },
+  "lib/features/dashboard/screens/dashboard_screen.dart": {
+   "hide_text": true,
+   "imports_localized_text": true,
+   "auto_translate": true,
+   "imports_material": true
+  },
+  "lib/features/dua_library/data/content/after_salah_content.dart": {
+   "hide_text": false,
+   "imports_localized_text": false,
+   "auto_translate": false,
+   "imports_material": false
+  },
+  "lib/features/dua_library/data/content/cited_dua.dart": {
+   "hide_text": false,
+   "imports_localized_text": false,
+   "auto_translate": false,
+   "imports_material": false
+  },
+  "lib/features/dua_library/data/content/daily_life_content.dart": {
+   "hide_text": false,
+   "imports_localized_text": false,
+   "auto_translate": false,
+   "imports_material": false
+  },
+  "lib/features/dua_library/data/content/morning_evening_content.dart": {
+   "hide_text": false,
+   "imports_localized_text": false,
+   "auto_translate": false,
+   "imports_material": false
+  },
+  "lib/features/dua_library/data/content/occasions_content.dart": {
+   "hide_text": false,
+   "imports_localized_text": false,
+   "auto_translate": false,
+   "imports_material": false
+  },
+  "lib/features/dua_library/data/content/personal_needs_content.dart": {
+   "hide_text": false,
+   "imports_localized_text": false,
+   "auto_translate": false,
+   "imports_material": false
+  },
+  "lib/features/dua_library/data/content/salah_remembrance_content.dart": {
+   "hide_text": false,
+   "imports_localized_text": false,
+   "auto_translate": false,
+   "imports_material": false
+  },
+  "lib/features/dua_library/data/dua_entries.dart": {
+   "hide_text": false,
+   "imports_localized_text": false,
+   "auto_translate": false,
+   "imports_material": false
+  },
+  "lib/features/dua_library/data/dua_taxonomy.dart": {
+   "hide_text": false,
+   "imports_localized_text": false,
+   "auto_translate": false,
+   "imports_material": false
+  },
+  "lib/features/dua_library/models/dua_library_models.dart": {
+   "hide_text": false,
+   "imports_localized_text": false,
+   "auto_translate": false,
+   "imports_material": false
+  },
+  "lib/features/dua_library/providers/dua_favorites_provider.dart": {
+   "hide_text": false,
+   "imports_localized_text": false,
+   "auto_translate": false,
+   "imports_material": false
+  },
+  "lib/features/dua_library/screens/dua_category_screen.dart": {
+   "hide_text": false,
+   "imports_localized_text": false,
+   "auto_translate": false,
+   "imports_material": true
+  },
+  "lib/features/dua_library/screens/dua_entry_detail_screen.dart": {
+   "hide_text": false,
+   "imports_localized_text": false,
+   "auto_translate": false,
+   "imports_material": true
+  },
+  "lib/features/dua_library/screens/dua_library_home_screen.dart": {
+   "hide_text": false,
+   "imports_localized_text": false,
+   "auto_translate": false,
+   "imports_material": true
+  },
+  "lib/features/dua_library/screens/dua_search_screen.dart": {
+   "hide_text": true,
+   "imports_localized_text": true,
+   "auto_translate": true,
+   "imports_material": true
+  },
+  "lib/features/dua_library/screens/dua_sections_screen.dart": {
+   "hide_text": false,
+   "imports_localized_text": false,
+   "auto_translate": false,
+   "imports_material": true
+  },
+  "lib/features/dua_library/screens/dua_subcategory_screen.dart": {
+   "hide_text": false,
+   "imports_localized_text": false,
+   "auto_translate": false,
+   "imports_material": true
+  },
+  "lib/features/home/screens/landing_screen.dart": {
+   "hide_text": true,
+   "imports_localized_text": true,
+   "auto_translate": true,
+   "imports_material": true
+  },
+  "lib/features/home/screens/welcome_screen.dart": {
+   "hide_text": true,
+   "imports_localized_text": true,
+   "auto_translate": true,
+   "imports_material": true
+  },
+  "lib/features/onboarding/screens/dua_feature_intro_screen.dart": {
+   "hide_text": true,
+   "imports_localized_text": true,
+   "auto_translate": true,
+   "imports_material": true
+  },
+  "lib/features/onboarding/screens/intro_screen.dart": {
+   "hide_text": true,
+   "imports_localized_text": true,
+   "auto_translate": true,
+   "imports_material": true
+  },
+  "lib/features/pricing/screens/pricing_screen.dart": {
+   "hide_text": true,
+   "imports_localized_text": true,
+   "auto_translate": true,
+   "imports_material": true
+  },
+  "lib/features/profile/screens/account_screen.dart": {
+   "hide_text": true,
+   "imports_localized_text": true,
+   "auto_translate": true,
+   "imports_material": true
+  },
+  "lib/features/profile/screens/change_password_screen.dart": {
+   "hide_text": true,
+   "imports_localized_text": true,
+   "auto_translate": true,
+   "imports_material": true
+  },
+  "lib/features/profile/screens/contact_us_screen.dart": {
+   "hide_text": true,
+   "imports_localized_text": true,
+   "auto_translate": true,
+   "imports_material": true
+  },
+  "lib/features/profile/screens/help_faq_screen.dart": {
+   "hide_text": true,
+   "imports_localized_text": true,
+   "auto_translate": true,
+   "imports_material": true
+  },
+  "lib/features/profile/screens/legal_text_screen.dart": {
+   "hide_text": true,
+   "imports_localized_text": true,
+   "auto_translate": true,
+   "imports_material": true
+  },
+  "lib/features/profile/screens/profile_screen.dart": {
+   "hide_text": true,
+   "imports_localized_text": true,
+   "auto_translate": true,
+   "imports_material": true
+  },
+  "lib/features/profiles/screens/profiles_screen.dart": {
+   "hide_text": true,
+   "imports_localized_text": true,
+   "auto_translate": true,
+   "imports_material": true
+  },
+  "lib/features/progress/screens/progress_screen.dart": {
+   "hide_text": true,
+   "imports_localized_text": true,
+   "auto_translate": true,
+   "imports_material": true
+  },
+  "lib/features/quiz/screens/quiz_history_screen.dart": {
+   "hide_text": true,
+   "imports_localized_text": true,
+   "auto_translate": true,
+   "imports_material": true
+  },
+  "lib/features/reference/data/reference_data.dart": {
+   "hide_text": false,
+   "imports_localized_text": false,
+   "auto_translate": false,
+   "imports_material": true
+  },
+  "lib/features/reference/screens/reference_detail_screen.dart": {
+   "hide_text": true,
+   "imports_localized_text": true,
+   "auto_translate": true,
+   "imports_material": true
+  },
+  "lib/features/reference/screens/reference_screen.dart": {
+   "hide_text": true,
+   "imports_localized_text": true,
+   "auto_translate": true,
+   "imports_material": true
+  },
+  "lib/features/resources/screens/resources_screen.dart": {
+   "hide_text": true,
+   "imports_localized_text": true,
+   "auto_translate": true,
+   "imports_material": true
+  },
+  "lib/features/salah/config/app_config.dart": {
+   "hide_text": false,
+   "imports_localized_text": false,
+   "auto_translate": false,
+   "imports_material": false
+  },
+  "lib/features/salah/guard_main.dart": {
+   "hide_text": true,
+   "imports_localized_text": false,
+   "auto_translate": false,
+   "imports_material": true
+  },
+  "lib/features/salah/models/city.dart": {
+   "hide_text": false,
+   "imports_localized_text": false,
+   "auto_translate": false,
+   "imports_material": false
+  },
+  "lib/features/salah/models/dua.dart": {
+   "hide_text": false,
+   "imports_localized_text": false,
+   "auto_translate": false,
+   "imports_material": false
+  },
+  "lib/features/salah/models/prayer_alert_mode.dart": {
+   "hide_text": false,
+   "imports_localized_text": false,
+   "auto_translate": false,
+   "imports_material": false
+  },
+  "lib/features/salah/models/prayer_day_times.dart": {
+   "hide_text": false,
+   "imports_localized_text": false,
+   "auto_translate": false,
+   "imports_material": false
+  },
+  "lib/features/salah/models/prayer_response.dart": {
+   "hide_text": false,
+   "imports_localized_text": false,
+   "auto_translate": false,
+   "imports_material": false
+  },
+  "lib/features/salah/models/prayer_settings.dart": {
+   "hide_text": false,
+   "imports_localized_text": false,
+   "auto_translate": false,
+   "imports_material": false
+  },
+  "lib/features/salah/models/quran_models.dart": {
+   "hide_text": false,
+   "imports_localized_text": false,
+   "auto_translate": false,
+   "imports_material": false
+  },
+  "lib/features/salah/models/salah_prayer.dart": {
+   "hide_text": false,
+   "imports_localized_text": false,
+   "auto_translate": false,
+   "imports_material": false
+  },
+  "lib/features/salah/models/scheduled_reminder.dart": {
+   "hide_text": false,
+   "imports_localized_text": false,
+   "auto_translate": false,
+   "imports_material": false
+  },
+  "lib/features/salah/models/voluntary_prayer_times.dart": {
+   "hide_text": false,
+   "imports_localized_text": false,
+   "auto_translate": false,
+   "imports_material": false
+  },
+  "lib/features/salah/navigation.dart": {
+   "hide_text": false,
+   "imports_localized_text": false,
+   "auto_translate": false,
+   "imports_material": true
+  },
+  "lib/features/salah/quran_section.dart": {
+   "hide_text": false,
+   "imports_localized_text": false,
+   "auto_translate": false,
+   "imports_material": true
+  },
+  "lib/features/salah/repositories/prayer_settings_repository.dart": {
+   "hide_text": false,
+   "imports_localized_text": false,
+   "auto_translate": false,
+   "imports_material": false
+  },
+  "lib/features/salah/salah_section.dart": {
+   "hide_text": true,
+   "imports_localized_text": true,
+   "auto_translate": true,
+   "imports_material": true
+  },
+  "lib/features/salah/screens/app_guard_screen.dart": {
+   "hide_text": true,
+   "imports_localized_text": true,
+   "auto_translate": true,
+   "imports_material": true
+  },
+  "lib/features/salah/screens/debug_prayer_screen.dart": {
+   "hide_text": true,
+   "imports_localized_text": true,
+   "auto_translate": true,
+   "imports_material": true
+  },
+  "lib/features/salah/screens/diagnostics_screen.dart": {
+   "hide_text": true,
+   "imports_localized_text": true,
+   "auto_translate": true,
+   "imports_material": true
+  },
+  "lib/features/salah/screens/dua_card_screen.dart": {
+   "hide_text": true,
+   "imports_localized_text": true,
+   "auto_translate": true,
+   "imports_material": true
+  },
+  "lib/features/salah/screens/dua_reminders_screen.dart": {
+   "hide_text": true,
+   "imports_localized_text": true,
+   "auto_translate": true,
+   "imports_material": true
+  },
+  "lib/features/salah/screens/full_quran_screen.dart": {
+   "hide_text": true,
+   "imports_localized_text": true,
+   "auto_translate": true,
+   "imports_material": true
+  },
+  "lib/features/salah/screens/home_screen.dart": {
+   "hide_text": true,
+   "imports_localized_text": true,
+   "auto_translate": true,
+   "imports_material": true
+  },
+  "lib/features/salah/screens/incoming_salah_screen.dart": {
+   "hide_text": true,
+   "imports_localized_text": true,
+   "auto_translate": true,
+   "imports_material": true
+  },
+  "lib/features/salah/screens/juz_reader_screen.dart": {
+   "hide_text": true,
+   "imports_localized_text": true,
+   "auto_translate": true,
+   "imports_material": true
+  },
+  "lib/features/salah/screens/manual_location_screen.dart": {
+   "hide_text": true,
+   "imports_localized_text": true,
+   "auto_translate": true,
+   "imports_material": true
+  },
+  "lib/features/salah/screens/privacy_policy_screen.dart": {
+   "hide_text": true,
+   "imports_localized_text": true,
+   "auto_translate": true,
+   "imports_material": true
+  },
+  "lib/features/salah/screens/qibla_screen.dart": {
+   "hide_text": true,
+   "imports_localized_text": true,
+   "auto_translate": true,
+   "imports_material": true
+  },
+  "lib/features/salah/screens/quran_hub_screen.dart": {
+   "hide_text": true,
+   "imports_localized_text": true,
+   "auto_translate": true,
+   "imports_material": true
+  },
+  "lib/features/salah/screens/settings_screen.dart": {
+   "hide_text": true,
+   "imports_localized_text": true,
+   "auto_translate": true,
+   "imports_material": true
+  },
+  "lib/features/salah/screens/surah_reader_screen.dart": {
+   "hide_text": true,
+   "imports_localized_text": true,
+   "auto_translate": true,
+   "imports_material": true
+  },
+  "lib/features/salah/services/app_guard_service.dart": {
+   "hide_text": false,
+   "imports_localized_text": false,
+   "auto_translate": false,
+   "imports_material": false
+  },
+  "lib/features/salah/services/athan_player.dart": {
+   "hide_text": false,
+   "imports_localized_text": false,
+   "auto_translate": false,
+   "imports_material": false
+  },
+  "lib/features/salah/services/beep_player.dart": {
+   "hide_text": false,
+   "imports_localized_text": false,
+   "auto_translate": false,
+   "imports_material": false
+  },
+  "lib/features/salah/services/city_database.dart": {
+   "hide_text": false,
+   "imports_localized_text": false,
+   "auto_translate": false,
+   "imports_material": false
+  },
+  "lib/features/salah/services/decline_flow.dart": {
+   "hide_text": false,
+   "imports_localized_text": false,
+   "auto_translate": false,
+   "imports_material": false
+  },
+  "lib/features/salah/services/diagnostics_log.dart": {
+   "hide_text": false,
+   "imports_localized_text": false,
+   "auto_translate": false,
+   "imports_material": false
+  },
+  "lib/features/salah/services/geocoding_service.dart": {
+   "hide_text": false,
+   "imports_localized_text": false,
+   "auto_translate": false,
+   "imports_material": false
+  },
+  "lib/features/salah/services/incoming_call_alarm_service.dart": {
+   "hide_text": false,
+   "imports_localized_text": false,
+   "auto_translate": false,
+   "imports_material": false
+  },
+  "lib/features/salah/services/ios_alarmkit_service.dart": {
+   "hide_text": false,
+   "imports_localized_text": false,
+   "auto_translate": false,
+   "imports_material": false
+  },
+  "lib/features/salah/services/ios_app_guard_service.dart": {
+   "hide_text": false,
+   "imports_localized_text": false,
+   "auto_translate": false,
+   "imports_material": false
+  },
+  "lib/features/salah/services/ios_hybrid_notification_scheduler.dart": {
+   "hide_text": false,
+   "imports_localized_text": false,
+   "auto_translate": false,
+   "imports_material": false
+  },
+  "lib/features/salah/services/local_notification_service.dart": {
+   "hide_text": false,
+   "imports_localized_text": false,
+   "auto_translate": false,
+   "imports_material": false
+  },
+  "lib/features/salah/services/location_service.dart": {
+   "hide_text": false,
+   "imports_localized_text": false,
+   "auto_translate": false,
+   "imports_material": false
+  },
+  "lib/features/salah/services/notification_budget.dart": {
+   "hide_text": false,
+   "imports_localized_text": false,
+   "auto_translate": false,
+   "imports_material": false
+  },
+  "lib/features/salah/services/notification_reconciliation.dart": {
+   "hide_text": false,
+   "imports_localized_text": false,
+   "auto_translate": false,
+   "imports_material": false
+  },
+  "lib/features/salah/services/prayer_scheduler_service.dart": {
+   "hide_text": false,
+   "imports_localized_text": false,
+   "auto_translate": false,
+   "imports_material": false
+  },
+  "lib/features/salah/services/prayer_time_service.dart": {
+   "hide_text": false,
+   "imports_localized_text": false,
+   "auto_translate": false,
+   "imports_material": false
+  },
+  "lib/features/salah/services/quran_api_service.dart": {
+   "hide_text": false,
+   "imports_localized_text": false,
+   "auto_translate": false,
+   "imports_material": false
+  },
+  "lib/features/salah/services/quran_progress_service.dart": {
+   "hide_text": false,
+   "imports_localized_text": false,
+   "auto_translate": false,
+   "imports_material": false
+  },
+  "lib/features/salah/services/tafsir_service.dart": {
+   "hide_text": false,
+   "imports_localized_text": false,
+   "auto_translate": false,
+   "imports_material": false
+  },
+  "lib/features/salah/services/tafsir_translator.dart": {
+   "hide_text": false,
+   "imports_localized_text": false,
+   "auto_translate": false,
+   "imports_material": false
+  },
+  "lib/features/salah/services/timezone_service.dart": {
+   "hide_text": false,
+   "imports_localized_text": false,
+   "auto_translate": false,
+   "imports_material": false
+  },
+  "lib/features/salah/state/app_controller.dart": {
+   "hide_text": false,
+   "imports_localized_text": false,
+   "auto_translate": false,
+   "imports_material": true
+  },
+  "lib/features/salah/utils/app_strings.dart": {
+   "hide_text": false,
+   "imports_localized_text": false,
+   "auto_translate": false,
+   "imports_material": false
+  },
+  "lib/features/salah/utils/app_theme.dart": {
+   "hide_text": false,
+   "imports_localized_text": false,
+   "auto_translate": false,
+   "imports_material": true
+  },
+  "lib/features/salah/utils/athan_sound_picker.dart": {
+   "hide_text": true,
+   "imports_localized_text": true,
+   "auto_translate": true,
+   "imports_material": true
+  },
+  "lib/features/salah/utils/formatting.dart": {
+   "hide_text": false,
+   "imports_localized_text": false,
+   "auto_translate": false,
+   "imports_material": false
+  },
+  "lib/features/salah/utils/guard_app_presets.dart": {
+   "hide_text": false,
+   "imports_localized_text": false,
+   "auto_translate": false,
+   "imports_material": false
+  },
+  "lib/features/salah/utils/quran_fonts.dart": {
+   "hide_text": false,
+   "imports_localized_text": false,
+   "auto_translate": false,
+   "imports_material": true
+  },
+  "lib/features/salah/utils/quran_l10n.dart": {
+   "hide_text": false,
+   "imports_localized_text": false,
+   "auto_translate": false,
+   "imports_material": false
+  },
+  "lib/features/salah/utils/system_ui.dart": {
+   "hide_text": false,
+   "imports_localized_text": false,
+   "auto_translate": false,
+   "imports_material": true
+  },
+  "lib/features/salah/widgets/dua_animations.dart": {
+   "hide_text": false,
+   "imports_localized_text": false,
+   "auto_translate": false,
+   "imports_material": true
+  },
+  "lib/features/salah/widgets/location_feedback.dart": {
+   "hide_text": true,
+   "imports_localized_text": true,
+   "auto_translate": true,
+   "imports_material": true
+  },
+  "lib/features/salah/widgets/place_text.dart": {
+   "hide_text": true,
+   "imports_localized_text": true,
+   "auto_translate": true,
+   "imports_material": true
+  },
+  "lib/features/salah/widgets/prayer_alert_button.dart": {
+   "hide_text": true,
+   "imports_localized_text": false,
+   "auto_translate": false,
+   "imports_material": true
+  },
+  "lib/features/salah/widgets/prayer_call_scene.dart": {
+   "hide_text": true,
+   "imports_localized_text": true,
+   "auto_translate": true,
+   "imports_material": true
+  },
+  "lib/features/salah/widgets/prayer_completion.dart": {
+   "hide_text": true,
+   "imports_localized_text": true,
+   "auto_translate": true,
+   "imports_material": true
+  },
+  "lib/features/salah/widgets/prayer_times_list.dart": {
+   "hide_text": true,
+   "imports_localized_text": true,
+   "auto_translate": true,
+   "imports_material": true
+  },
+  "lib/features/shell/app_shell.dart": {
+   "hide_text": true,
+   "imports_localized_text": true,
+   "auto_translate": true,
+   "imports_material": true
+  },
+  "lib/features/tour/app_tour.dart": {
+   "hide_text": true,
+   "imports_localized_text": true,
+   "auto_translate": true,
+   "imports_material": true
+  },
+  "lib/l10n/app_strings.dart": {
+   "hide_text": false,
+   "imports_localized_text": false,
+   "auto_translate": false,
+   "imports_material": false
+  },
+  "lib/l10n/course_langs.dart": {
+   "hide_text": false,
+   "imports_localized_text": false,
+   "auto_translate": false,
+   "imports_material": false
+  },
+  "lib/l10n/course_numbers.dart": {
+   "hide_text": false,
+   "imports_localized_text": false,
+   "auto_translate": false,
+   "imports_material": false
+  },
+  "lib/l10n/course_packs.dart": {
+   "hide_text": false,
+   "imports_localized_text": false,
+   "auto_translate": false,
+   "imports_material": false
+  },
+  "lib/l10n/dua_composed_phrases.dart": {
+   "hide_text": false,
+   "imports_localized_text": false,
+   "auto_translate": false,
+   "imports_material": false
+  },
+  "lib/l10n/dua_taxonomy_strings.dart": {
+   "hide_text": false,
+   "imports_localized_text": false,
+   "auto_translate": false,
+   "imports_material": false
+  },
+  "lib/l10n/quran_strings.dart": {
+   "hide_text": false,
+   "imports_localized_text": false,
+   "auto_translate": false,
+   "imports_material": false
+  },
+  "lib/l10n/salah_phrases.dart": {
+   "hide_text": false,
+   "imports_localized_text": false,
+   "auto_translate": false,
+   "imports_material": false
+  },
+  "lib/l10n/salah_phrases_extra.dart": {
+   "hide_text": false,
+   "imports_localized_text": false,
+   "auto_translate": false,
+   "imports_material": false
+  },
+  "lib/l10n/salah_phrases_more.dart": {
+   "hide_text": false,
+   "imports_localized_text": false,
+   "auto_translate": false,
+   "imports_material": false
+  },
+  "lib/l10n/surah_names.dart": {
+   "hide_text": false,
+   "imports_localized_text": false,
+   "auto_translate": false,
+   "imports_material": false
+  },
+  "lib/l10n/translit_indic.dart": {
+   "hide_text": false,
+   "imports_localized_text": false,
+   "auto_translate": false,
+   "imports_material": false
+  },
+  "lib/main.dart": {
+   "hide_text": true,
+   "imports_localized_text": true,
+   "auto_translate": true,
+   "imports_material": true
+  }
+ },
+ "missing_keys": [],
+ "dead_app_keys": [
+  "navHome",
+  "navLessons",
+  "navResources",
+  "navReference",
+  "qiblaShort",
+  "nextPrayer",
+  "delete",
+  "clear",
+  "partsLabel",
+  "welcomeFormats",
+  "choosePlan",
+  "includedLifetime",
+  "alreadyLearningSignIn",
+  "oneLearnerPayOnce",
+  "oneLearnerCancelAnytime",
+  "payOnce",
+  "oneTimePayment",
+  "getFullAccess",
+  "benefitVideos",
+  "benefitFlashcards",
+  "benefit15Languages",
+  "watchPart1",
+  "refundInstantCancel",
+  "includedCancelAnytime",
+  "monthlyVsLifetime",
+  "lowerUpfrontCost",
+  "cancelFromStoreAccount",
+  "payOnceKeepForever",
+  "oneTime",
+  "bestLongTermValue",
+  "faqCancelAnytimeQ",
+  "faqCancelAnytimeA",
+  "faqMonthlyVsLifetimeQ",
+  "faqMonthlyVsLifetimeA",
+  "createAccountSyncDevices",
+  "agreeTermsPrefix",
+  "assalamAlaykum",
+  "dashboardIntro",
+  "dashboardFreeIntro",
+  "continueLearningTitle",
+  "pickUpWhereLeftOff",
+  "myProgress",
+  "unlockAllParts",
+  "unlockAllPartsBody",
+  "courseOverview",
+  "allErasOfSeerah",
+  "slidesPartN",
+  "infographicsPartN",
+  "mindmapPartN",
+  "partNotAvailable",
+  "fullVideoLecture",
+  "watchCompleteLesson",
+  "audioLesson",
+  "studyNotes",
+  "visualPresentation",
+  "visualSummary",
+  "visualOverviewConcepts",
+  "practiceReview",
+  "spacedRepetitionCards",
+  "reviewFlipCards",
+  "testYourKnowledge",
+  "mcqInstantFeedback",
+  "lifetimeAccessTitle",
+  "noSubscriptionNoRenewal",
+  "videoUnavailable",
+  "studyGuide",
+  "slideN",
+  "referenceLibrary",
+  "notFound",
+  "keyPeople",
+  "duaSourceQuran",
+  "duaSourceAuthenticHadith",
+  "duaSourceGeneralSuggested"
+ ],
+ "indirect_app_keys": [
+  {
+   "key": "themeBlackGold",
+   "files": [
+    "lib/core/theme/theme_options.dart"
+   ]
+  },
+  {
+   "key": "themeEmeraldNight",
+   "files": [
+    "lib/core/theme/theme_options.dart"
+   ]
+  },
+  {
+   "key": "themeMidnightBlue",
+   "files": [
+    "lib/core/theme/theme_options.dart"
+   ]
+  },
+  {
+   "key": "themeRoyalPlum",
+   "files": [
+    "lib/core/theme/theme_options.dart"
+   ]
+  },
+  {
+   "key": "themeWarmMocha",
+   "files": [
+    "lib/core/theme/theme_options.dart"
+   ]
+  },
+  {
+   "key": "themeIvoryForest",
+   "files": [
+    "lib/core/theme/theme_options.dart"
+   ]
+  },
+  {
+   "key": "themeSoftSage",
+   "files": [
+    "lib/core/theme/theme_options.dart"
+   ]
+  },
+  {
+   "key": "themeSandTerracotta",
+   "files": [
+    "lib/core/theme/theme_options.dart"
+   ]
+  },
+  {
+   "key": "themeObsidianSilver",
+   "files": [
+    "lib/core/theme/theme_options.dart"
+   ]
+  },
+  {
+   "key": "themeOceanTeal",
+   "files": [
+    "lib/core/theme/theme_options.dart"
+   ]
+  },
+  {
+   "key": "themeBurgundyRose",
+   "files": [
+    "lib/core/theme/theme_options.dart"
+   ]
+  },
+  {
+   "key": "themePearlSapphire",
+   "files": [
+    "lib/core/theme/theme_options.dart"
+   ]
+  },
+  {
+   "key": "themeBlushRosewood",
+   "files": [
+    "lib/core/theme/theme_options.dart"
+   ]
+  },
+  {
+   "key": "themeOliveLinen",
+   "files": [
+    "lib/core/theme/theme_options.dart"
+   ]
+  },
+  {
+   "key": "themeLavenderMist",
+   "files": [
+    "lib/core/theme/theme_options.dart"
+   ]
+  },
+  {
+   "key": "themePetalPink",
+   "files": [
+    "lib/core/theme/theme_options.dart"
+   ]
+  },
+  {
+   "key": "themePeachBloom",
+   "files": [
+    "lib/core/theme/theme_options.dart"
+   ]
+  },
+  {
+   "key": "parts",
+   "files": [
+    "lib/core/data/parts_data.dart",
+    "lib/features/course/screens/course_screen.dart",
+    "lib/features/progress/screens/progress_screen.dart",
+    "lib/features/resources/screens/resources_screen.dart"
+   ]
+  },
+  {
+   "key": "planMonthly",
+   "files": [
+    "lib/features/home/screens/landing_screen.dart",
+    "lib/features/pricing/screens/pricing_screen.dart"
+   ]
+  },
+  {
+   "key": "planLifetime",
+   "files": [
+    "lib/features/home/screens/landing_screen.dart",
+    "lib/features/pricing/screens/pricing_screen.dart"
+   ]
+  },
+  {
+   "key": "mostPopular",
+   "files": [
+    "lib/features/home/screens/landing_screen.dart",
+    "lib/features/pricing/screens/pricing_screen.dart"
+   ]
+  },
+  {
+   "key": "recommended",
+   "files": [
+    "lib/features/home/screens/landing_screen.dart",
+    "lib/features/pricing/screens/pricing_screen.dart"
+   ]
+  },
+  {
+   "key": "cancelAnytime",
+   "files": [
+    "lib/features/home/screens/landing_screen.dart",
+    "lib/features/pricing/screens/pricing_screen.dart"
+   ]
+  },
+  {
+   "key": "lifetimeAccessCaption",
+   "files": [
+    "lib/features/home/screens/landing_screen.dart",
+    "lib/features/pricing/screens/pricing_screen.dart"
+   ]
+  },
+  {
+   "key": "onceSuffix",
+   "files": [
+    "lib/features/home/screens/landing_screen.dart",
+    "lib/features/pricing/screens/pricing_screen.dart"
+   ]
+  },
+  {
+   "key": "verifyEmailFailedBody",
+   "files": [
+    "lib/features/auth/screens/signup_screen.dart"
+   ]
+  },
+  {
+   "key": "verifyEmailSentBody",
+   "files": [
+    "lib/features/auth/screens/signup_screen.dart"
+   ]
+  },
+  {
+   "key": "reference",
+   "files": [
+    "lib/features/course/widgets/prophet_facts_section.dart"
+   ]
+  },
+  {
+   "key": "quickAccess",
+   "files": [
+    "lib/features/salah/screens/quran_hub_screen.dart"
+   ]
+  },
+  {
+   "key": "briefing",
+   "files": [
+    "lib/features/course/screens/part_screen.dart",
+    "lib/features/course/widgets/read_tab.dart",
+    "lib/features/resources/screens/resources_screen.dart"
+   ]
+  },
+  {
+   "key": "videos",
+   "files": [
+    "lib/features/resources/screens/resources_screen.dart"
+   ]
+  },
+  {
+   "key": "watchFullVideoLesson",
+   "files": [
+    "lib/features/resources/screens/resources_screen.dart"
+   ]
+  },
+  {
+   "key": "audio",
+   "files": [
+    "lib/features/course/screens/part_screen.dart",
+    "lib/features/course/widgets/audio_tab.dart",
+    "lib/features/resources/screens/resources_screen.dart",
+    "lib/features/salah/utils/guard_app_presets.dart"
+   ]
+  },
+  {
+   "key": "listenEveryLessonGo",
+   "files": [
+    "lib/features/resources/screens/resources_screen.dart"
+   ]
+  },
+  {
+   "key": "briefings",
+   "files": [
+    "lib/features/resources/screens/resources_screen.dart"
+   ]
+  },
+  {
+   "key": "inDepthStudyNotes",
+   "files": [
+    "lib/features/resources/screens/resources_screen.dart"
+   ]
+  },
+  {
+   "key": "essentialFactsNumbered",
+   "files": [
+    "lib/features/resources/screens/resources_screen.dart"
+   ]
+  },
+  {
+   "key": "detailedSlideDecks",
+   "files": [
+    "lib/features/resources/screens/resources_screen.dart"
+   ]
+  },
+  {
+   "key": "visualSummaryEachPart",
+   "files": [
+    "lib/features/resources/screens/resources_screen.dart"
+   ]
+  },
+  {
+   "key": "mindmaps",
+   "files": [
+    "lib/features/resources/screens/resources_screen.dart"
+   ]
+  },
+  {
+   "key": "visualOverviewsConnecting",
+   "files": [
+    "lib/features/resources/screens/resources_screen.dart"
+   ]
+  },
+  {
+   "key": "spacedRepFlipCards",
+   "files": [
+    "lib/features/resources/screens/resources_screen.dart"
+   ]
+  },
+  {
+   "key": "quizzes",
+   "files": [
+    "lib/features/resources/screens/resources_screen.dart"
+   ]
+  },
+  {
+   "key": "testKnowledgeAfterLesson",
+   "files": [
+    "lib/features/resources/screens/resources_screen.dart"
+   ]
+  },
+  {
+   "key": "terms",
+   "files": [
+    "lib/core/widgets/legal_web_screen.dart",
+    "lib/features/profile/screens/profile_screen.dart"
+   ]
+  },
+  {
+   "key": "exitGuestMode",
+   "files": [
+    "lib/features/profile/screens/profile_screen.dart"
+   ]
+  },
+  {
+   "key": "exitGuestModeQuestion",
+   "files": [
+    "lib/features/profile/screens/profile_screen.dart"
+   ]
+  },
+  {
+   "key": "signOut",
+   "files": [
+    "lib/features/profile/screens/profile_screen.dart"
+   ]
+  },
+  {
+   "key": "signOutQuestion",
+   "files": [
+    "lib/features/profile/screens/profile_screen.dart"
+   ]
+  },
+  {
+   "key": "avatarBook",
+   "files": [
+    "lib/features/profiles/screens/profiles_screen.dart"
+   ]
+  },
+  {
+   "key": "avatarMoon",
+   "files": [
+    "lib/features/profiles/screens/profiles_screen.dart"
+   ]
+  },
+  {
+   "key": "avatarStar",
+   "files": [
+    "lib/features/profiles/screens/profiles_screen.dart"
+   ]
+  },
+  {
+   "key": "avatarFlower",
+   "files": [
+    "lib/features/profiles/screens/profiles_screen.dart"
+   ]
+  },
+  {
+   "key": "avatarMosque",
+   "files": [
+    "lib/features/profiles/screens/profiles_screen.dart"
+   ]
+  },
+  {
+   "key": "avatarLion",
+   "files": [
+    "lib/features/profiles/screens/profiles_screen.dart"
+   ]
+  },
+  {
+   "key": "avatarLeaf",
+   "files": [
+    "lib/features/profiles/screens/profiles_screen.dart"
+   ]
+  },
+  {
+   "key": "avatarTarget",
+   "files": [
+    "lib/features/profiles/screens/profiles_screen.dart"
+   ]
+  },
+  {
+   "key": "avatarTrophy",
+   "files": [
+    "lib/features/profiles/screens/profiles_screen.dart"
+   ]
+  },
+  {
+   "key": "avatarSparkle",
+   "files": [
+    "lib/features/profiles/screens/profiles_screen.dart"
+   ]
+  },
+  {
+   "key": "subLegalCompact",
+   "files": [
+    "lib/core/widgets/subscription_legal_text.dart"
+   ]
+  },
+  {
+   "key": "subLegalFull",
+   "files": [
+    "lib/core/widgets/subscription_legal_text.dart"
+   ]
+  }
+ ],
+ "dead_quran_keys": [
+  "hasanatCounted"
+ ],
+ "dynamic_calls": [
+  {
+   "fn": "t",
+   "file": "lib/core/widgets/subscription_legal_text.dart",
+   "line": 66,
+   "expr": "widget . compact ? subLegalCompact : subLegalFull"
+  },
+  {
+   "fn": "t",
+   "file": "lib/core/widgets/ui_kit.dart",
+   "line": 908,
+   "expr": "current . labelKey"
+  },
+  {
+   "fn": "t",
+   "file": "lib/core/widgets/ui_kit.dart",
+   "line": 1021,
+   "expr": "option . labelKey"
+  },
+  {
+   "fn": "tv",
+   "file": "lib/features/auth/screens/signup_screen.dart",
+   "line": 92,
+   "expr": "result . verificationEmailFailed ? verifyEmailFailedBody : verifyEmailSentBody"
+  },
+  {
+   "fn": "t",
+   "file": "lib/features/course/widgets/read_tab.dart",
+   "line": 173,
+   "expr": "k"
+  },
+  {
+   "fn": "t",
+   "file": "lib/features/home/screens/landing_screen.dart",
+   "line": 868,
+   "expr": "plan . nameKey"
+  },
+  {
+   "fn": "t",
+   "file": "lib/features/home/screens/landing_screen.dart",
+   "line": 888,
+   "expr": "plan . badgeKey !"
+  },
+  {
+   "fn": "t",
+   "file": "lib/features/home/screens/landing_screen.dart",
+   "line": 902,
+   "expr": "plan . descriptionKey"
+  },
+  {
+   "fn": "t",
+   "file": "lib/features/onboarding/screens/intro_screen.dart",
+   "line": 593,
+   "expr": "option . labelKey"
+  },
+  {
+   "fn": "t",
+   "file": "lib/features/pricing/screens/pricing_screen.dart",
+   "line": 817,
+   "expr": "plan . nameKey"
+  },
+  {
+   "fn": "t",
+   "file": "lib/features/pricing/screens/pricing_screen.dart",
+   "line": 837,
+   "expr": "plan . badgeKey !"
+  },
+  {
+   "fn": "t",
+   "file": "lib/features/pricing/screens/pricing_screen.dart",
+   "line": 851,
+   "expr": "plan . descriptionKey"
+  },
+  {
+   "fn": "t",
+   "file": "lib/features/profile/screens/legal_text_screen.dart",
+   "line": 44,
+   "expr": "titleKey"
+  },
+  {
+   "fn": "t",
+   "file": "lib/features/profile/screens/legal_text_screen.dart",
+   "line": 75,
+   "expr": "titleKey"
+  },
+  {
+   "fn": "t",
+   "file": "lib/features/profile/screens/profile_screen.dart",
+   "line": 48,
+   "expr": "titleKey"
+  },
+  {
+   "fn": "t",
+   "file": "lib/features/profile/screens/profile_screen.dart",
+   "line": 315,
+   "expr": "auth . isAnonymous ? exitGuestMode : signOut"
+  },
+  {
+   "fn": "t",
+   "file": "lib/features/profile/screens/profile_screen.dart",
+   "line": 454,
+   "expr": "isAnonymous ? exitGuestModeQuestion : signOutQuestion"
+  },
+  {
+   "fn": "t",
+   "file": "lib/features/profile/screens/profile_screen.dart",
+   "line": 469,
+   "expr": "isAnonymous ? exitGuestMode : signOut"
+  },
+  {
+   "fn": "t",
+   "file": "lib/features/profiles/screens/profiles_screen.dart",
+   "line": 233,
+   "expr": "labelKey"
+  },
+  {
+   "fn": "t",
+   "file": "lib/features/resources/screens/resources_screen.dart",
+   "line": 38,
+   "expr": "titleKey"
+  },
+  {
+   "fn": "t",
+   "file": "lib/features/resources/screens/resources_screen.dart",
+   "line": 39,
+   "expr": "descKey"
+  },
+  {
+   "fn": "qc",
+   "file": "lib/features/salah/utils/quran_fonts.dart",
+   "line": 88,
+   "expr": "v . descriptionKey"
+  },
+  {
+   "fn": "tq",
+   "file": "lib/features/salah/utils/quran_l10n.dart",
+   "line": 21,
+   "expr": "key"
+  },
+  {
+   "fn": "t",
+   "file": "lib/l10n/app_strings.dart",
+   "line": 4059,
+   "expr": "key"
+  }
+ ],
+ "fallback_rescue": [
+  {
+   "key": "navSeerah",
+   "line": 16,
+   "en": "Seerah",
+   "fallback_langs": [
+    "id",
+    "ms",
+    "sw",
+    "es",
+    "de"
+   ],
+   "en_in_salah_tables": false,
+   "used_in": [
+    {
+     "file": "lib/features/course/screens/seerah_hub_screen.dart",
+     "auto_translate_Text": true
+    },
+    {
+     "file": "lib/features/shell/app_shell.dart",
+     "auto_translate_Text": true
+    }
+   ],
+   "tv_only": false
+  },
+  {
+   "key": "navQuran",
+   "line": 17,
+   "en": "Quran",
+   "fallback_langs": [
+    "id",
+    "ms",
+    "zh",
+    "ru",
+    "sw",
+    "es",
+    "de",
+    "tr",
+    "hi",
+    "ur",
+    "bn",
+    "fa"
+   ],
+   "en_in_salah_tables": true,
+   "used_in": [
+    {
+     "file": "lib/features/shell/app_shell.dart",
+     "auto_translate_Text": true
+    }
+   ],
+   "tv_only": false
+  },
+  {
+   "key": "navSalah",
+   "line": 18,
+   "en": "Salah",
+   "fallback_langs": [
+    "id",
+    "ms",
+    "zh",
+    "ru",
+    "sw",
+    "es",
+    "de",
+    "tr",
+    "hi",
+    "ur",
+    "bn",
+    "fa"
+   ],
+   "en_in_salah_tables": true,
+   "used_in": [
+    {
+     "file": "lib/features/shell/app_shell.dart",
+     "auto_translate_Text": true
+    }
+   ],
+   "tv_only": false
+  },
+  {
+   "key": "qiblaShort",
+   "line": 23,
+   "en": "Qibla",
+   "fallback_langs": [
+    "fr",
+    "id",
+    "ms",
+    "zh",
+    "ru",
+    "sw",
+    "es",
+    "de",
+    "tr",
+    "hi",
+    "ur",
+    "bn",
+    "fa"
+   ],
+   "en_in_salah_tables": true,
+   "used_in": [],
+   "tv_only": false
+  },
+  {
+   "key": "continuePartNamed",
+   "line": 24,
+   "en": "Continue Part {n}: {title}",
+   "fallback_langs": [
+    "id",
+    "ms",
+    "zh",
+    "ru",
+    "sw",
+    "es",
+    "de",
+    "tr",
+    "hi",
+    "ur",
+    "bn",
+    "fa"
+   ],
+   "en_in_salah_tables": false,
+   "used_in": [
+    {
+     "file": "lib/features/dashboard/screens/dashboard_screen.dart",
+     "auto_translate_Text": true
+    }
+   ],
+   "tv_only": true
+  },
+  {
+   "key": "nextPrayer",
+   "line": 29,
+   "en": "Next prayer",
+   "fallback_langs": [
+    "id",
+    "ms",
+    "zh",
+    "ru",
+    "sw",
+    "es",
+    "de",
+    "tr",
+    "hi",
+    "ur",
+    "bn",
+    "fa"
+   ],
+   "en_in_salah_tables": false,
+   "used_in": [],
+   "tv_only": false
+  },
+  {
+   "key": "prayerTimesUnavailable",
+   "line": 34,
+   "en": "Set your location to see prayer times",
+   "fallback_langs": [
+    "id",
+    "ms",
+    "zh",
+    "ru",
+    "sw",
+    "es",
+    "de",
+    "tr",
+    "hi",
+    "ur",
+    "bn",
+    "fa"
+   ],
+   "en_in_salah_tables": false,
+   "used_in": [
+    {
+     "file": "lib/features/dashboard/screens/dashboard_screen.dart",
+     "auto_translate_Text": true
+    }
+   ],
+   "tv_only": false
+  },
+  {
+   "key": "nOfNCompleted",
+   "line": 39,
+   "en": "{done} of {total} parts completed",
+   "fallback_langs": [
+    "id",
+    "ms",
+    "zh",
+    "ru",
+    "sw",
+    "es",
+    "de",
+    "tr",
+    "hi",
+    "ur",
+    "bn",
+    "fa"
+   ],
+   "en_in_salah_tables": false,
+   "used_in": [
+    {
+     "file": "lib/features/course/screens/course_screen.dart",
+     "auto_translate_Text": true
+    }
+   ],
+   "tv_only": true
+  },
+  {
+   "key": "appearance",
+   "line": 48,
+   "en": "Appearance",
+   "fallback_langs": [
+    "id",
+    "ms",
+    "zh",
+    "ru",
+    "sw",
+    "es",
+    "de",
+    "tr",
+    "hi",
+    "ur",
+    "bn",
+    "fa"
+   ],
+   "en_in_salah_tables": false,
+   "used_in": [
+    {
+     "file": "lib/core/widgets/ui_kit.dart",
+     "auto_translate_Text": true
+    }
+   ],
+   "tv_only": false
+  },
+  {
+   "key": "ok",
+   "line": 344,
+   "en": "OK",
+   "fallback_langs": [
+    "ms",
+    "de"
+   ],
+   "en_in_salah_tables": false,
+   "used_in": [
+    {
+     "file": "lib/features/profile/screens/profile_screen.dart",
+     "auto_translate_Text": true
+    }
+   ],
+   "tv_only": false
+  },
+  {
+   "key": "welcomeTitleLine1",
+   "line": 400,
+   "en": "Complete Seerah",
+   "fallback_langs": [
+    "id",
+    "ms",
+    "zh",
+    "ru",
+    "sw",
+    "es",
+    "de",
+    "tr",
+    "hi",
+    "ur",
+    "bn",
+    "fa"
+   ],
+   "en_in_salah_tables": false,
+   "used_in": [
+    {
+     "file": "lib/features/dashboard/screens/dashboard_screen.dart",
+     "auto_translate_Text": true
+    },
+    {
+     "file": "lib/features/home/screens/welcome_screen.dart",
+     "auto_translate_Text": true
+    }
+   ],
+   "tv_only": false
+  },
+  {
+   "key": "welcomeTour",
+   "line": 435,
+   "en": "Welcome Tour",
+   "fallback_langs": [
+    "id",
+    "ms",
+    "zh",
+    "ru",
+    "sw",
+    "es",
+    "de",
+    "tr",
+    "hi",
+    "ur",
+    "bn",
+    "fa"
+   ],
+   "en_in_salah_tables": false,
+   "used_in": [
+    {
+     "file": "lib/features/profile/screens/profile_screen.dart",
+     "auto_translate_Text": true
+    }
+   ],
+   "tv_only": false
+  },
+  {
+   "key": "jazakAllahKhayran",
+   "line": 520,
+   "en": "JazakAllahu Khayran!",
+   "fallback_langs": [
+    "id",
+    "ms",
+    "sw",
+    "es",
+    "de"
+   ],
+   "en_in_salah_tables": false,
+   "used_in": [
+    {
+     "file": "lib/features/home/screens/landing_screen.dart",
+     "auto_translate_Text": true
+    },
+    {
+     "file": "lib/features/pricing/screens/pricing_screen.dart",
+     "auto_translate_Text": true
+    }
+   ],
+   "tv_only": false
+  },
+  {
+   "key": "alreadyLearningPrompt",
+   "line": 589,
+   "en": "Already learning on another device?",
+   "fallback_langs": [
+    "id",
+    "ms",
+    "zh",
+    "ru",
+    "sw",
+    "es",
+    "de",
+    "tr",
+    "hi",
+    "ur",
+    "bn",
+    "fa"
+   ],
+   "en_in_salah_tables": false,
+   "used_in": [
+    {
+     "file": "lib/features/home/screens/landing_screen.dart",
+     "auto_translate_Text": true
+    }
+   ],
+   "tv_only": false
+  },
+  {
+   "key": "oneTimePayment",
+   "line": 658,
+   "en": "One-time payment",
+   "fallback_langs": [
+    "id",
+    "ms",
+    "zh",
+    "ru",
+    "sw",
+    "es",
+    "de",
+    "tr",
+    "hi",
+    "ur",
+    "bn",
+    "fa"
+   ],
+   "en_in_salah_tables": false,
+   "used_in": [],
+   "tv_only": false
+  },
+  {
+   "key": "getFullAccess",
+   "line": 666,
+   "en": "Get Full Access",
+   "fallback_langs": [
+    "id",
+    "ms",
+    "zh",
+    "ru",
+    "sw",
+    "es",
+    "de",
+    "tr",
+    "hi",
+    "ur",
+    "bn",
+    "fa"
+   ],
+   "en_in_salah_tables": false,
+   "used_in": [],
+   "tv_only": false
+  },
+  {
+   "key": "includedCancelAnytime",
+   "line": 911,
+   "en": "Cancel anytime, no lock-in",
+   "fallback_langs": [
+    "id",
+    "ms",
+    "zh",
+    "ru",
+    "sw",
+    "es",
+    "de",
+    "tr",
+    "hi",
+    "ur",
+    "bn",
+    "fa"
+   ],
+   "en_in_salah_tables": false,
+   "used_in": [],
+   "tv_only": false
+  },
+  {
+   "key": "createAccountSyncDevices",
+   "line": 1160,
+   "en": "Create account to sync across devices (optional)",
+   "fallback_langs": [
+    "id",
+    "ms",
+    "zh",
+    "ru",
+    "sw",
+    "es",
+    "de",
+    "tr",
+    "hi",
+    "ur",
+    "bn",
+    "fa"
+   ],
+   "en_in_salah_tables": false,
+   "used_in": [],
+   "tv_only": false
+  },
+  {
+   "key": "forgotPasswordPrompt",
+   "line": 1325,
+   "en": "Enter your email and we'll send you a reset link",
+   "fallback_langs": [
+    "id",
+    "ms",
+    "zh",
+    "ru",
+    "sw",
+    "es",
+    "de",
+    "tr",
+    "hi",
+    "ur",
+    "bn",
+    "fa"
+   ],
+   "en_in_salah_tables": false,
+   "used_in": [
+    {
+     "file": "lib/features/auth/screens/login_screen.dart",
+     "auto_translate_Text": true
+    }
+   ],
+   "tv_only": false
+  },
+  {
+   "key": "sendResetLink",
+   "line": 1330,
+   "en": "Send Reset Link",
+   "fallback_langs": [
+    "id",
+    "ms",
+    "zh",
+    "ru",
+    "sw",
+    "es",
+    "de",
+    "tr",
+    "hi",
+    "ur",
+    "bn",
+    "fa"
+   ],
+   "en_in_salah_tables": false,
+   "used_in": [
+    {
+     "file": "lib/features/auth/screens/login_screen.dart",
+     "auto_translate_Text": true
+    }
+   ],
+   "tv_only": false
+  },
+  {
+   "key": "resetLinkSent",
+   "line": 1335,
+   "en": "If an account exists with this email, you'll receive a link to reset your password.",
+   "fallback_langs": [
+    "id",
+    "ms",
+    "zh",
+    "ru",
+    "sw",
+    "es",
+    "de",
+    "tr",
+    "hi",
+    "ur",
+    "bn",
+    "fa"
+   ],
+   "en_in_salah_tables": false,
+   "used_in": [
+    {
+     "file": "lib/features/auth/screens/login_screen.dart",
+     "auto_translate_Text": true
+    }
+   ],
+   "tv_only": false
+  },
+  {
+   "key": "resetLinkHint",
+   "line": 1343,
+   "en": "Check your spam folder, and make sure the email is correct.",
+   "fallback_langs": [
+    "id",
+    "ms",
+    "zh",
+    "ru",
+    "sw",
+    "es",
+    "de",
+    "tr",
+    "hi",
+    "ur",
+    "bn",
+    "fa"
+   ],
+   "en_in_salah_tables": false,
+   "used_in": [
+    {
+     "file": "lib/features/auth/screens/login_screen.dart",
+     "auto_translate_Text": true
+    }
+   ],
+   "tv_only": false
+  },
+  {
+   "key": "backToSignIn",
+   "line": 1348,
+   "en": "Back to Sign In",
+   "fallback_langs": [
+    "id",
+    "ms",
+    "zh",
+    "ru",
+    "sw",
+    "es",
+    "de",
+    "tr",
+    "hi",
+    "ur",
+    "bn",
+    "fa"
+   ],
+   "en_in_salah_tables": false,
+   "used_in": [
+    {
+     "file": "lib/features/auth/screens/login_screen.dart",
+     "auto_translate_Text": true
+    }
+   ],
+   "tv_only": false
+  },
+  {
+   "key": "resetEmailFailed",
+   "line": 1353,
+   "en": "Could not send the reset email. Please try again.",
+   "fallback_langs": [
+    "id",
+    "ms",
+    "zh",
+    "ru",
+    "sw",
+    "es",
+    "de",
+    "tr",
+    "hi",
+    "ur",
+    "bn",
+    "fa"
+   ],
+   "en_in_salah_tables": false,
+   "used_in": [
+    {
+     "file": "lib/features/auth/screens/login_screen.dart",
+     "auto_translate_Text": true
+    }
+   ],
+   "tv_only": false
+  },
+  {
+   "key": "assalamAlaykum",
+   "line": 1361,
+   "en": "As-salamu alaykum,",
+   "fallback_langs": [
+    "id",
+    "ms",
+    "sw",
+    "es",
+    "de"
+   ],
+   "en_in_salah_tables": false,
+   "used_in": [],
+   "tv_only": false
+  },
+  {
+   "key": "student",
+   "line": 1366,
+   "en": "Student",
+   "fallback_langs": [
+    "de"
+   ],
+   "en_in_salah_tables": false,
+   "used_in": [
+    {
+     "file": "lib/features/certificate/screens/certificate_screen.dart",
+     "auto_translate_Text": true
+    },
+    {
+     "file": "lib/features/profile/screens/profile_screen.dart",
+     "auto_translate_Text": true
+    }
+   ],
+   "tv_only": false
+  },
+  {
+   "key": "freePartStartDescription",
+   "line": 1378,
+   "en": "Begin with the First Revelation — the night in Cave Hira — then follow the Seerah as one connected story.",
+   "fallback_langs": [
+    "id",
+    "ms",
+    "zh",
+    "ru",
+    "sw",
+    "es",
+    "de",
+    "tr",
+    "hi",
+    "ur",
+    "bn",
+    "fa"
+   ],
+   "en_in_salah_tables": false,
+   "used_in": [
+    {
+     "file": "lib/features/course/widgets/continue_learning_card.dart",
+     "auto_translate_Text": true
+    }
+   ],
+   "tv_only": false
+  },
+  {
+   "key": "eras",
+   "line": 1386,
+   "en": "Eras",
+   "fallback_langs": [
+    "ms",
+    "es"
+   ],
+   "en_in_salah_tables": false,
+   "used_in": [
+    {
+     "file": "lib/features/progress/screens/progress_screen.dart",
+     "auto_translate_Text": true
+    }
+   ],
+   "tv_only": false
+  },
+  {
+   "key": "freeSample",
+   "line": 1406,
+   "en": "Free sample",
+   "fallback_langs": [
+    "id",
+    "ms",
+    "zh",
+    "ru",
+    "sw",
+    "es",
+    "de",
+    "tr",
+    "hi",
+    "ur",
+    "bn",
+    "fa"
+   ],
+   "en_in_salah_tables": false,
+   "used_in": [
+    {
+     "file": "lib/features/course/screens/seerah_hub_screen.dart",
+     "auto_translate_Text": true
+    }
+   ],
+   "tv_only": false
+  },
+  {
+   "key": "infographics",
+   "line": 1598,
+   "en": "Infographics",
+   "fallback_langs": [
+    "sw"
+   ],
+   "en_in_salah_tables": false,
+   "used_in": [
+    {
+     "file": "lib/features/course/widgets/visuals_tab.dart",
+     "auto_translate_Text": true
+    }
+   ],
+   "tv_only": false
+  },
+  {
+   "key": "flashcards",
+   "line": 1635,
+   "en": "Flashcards",
+   "fallback_langs": [
+    "sw"
+   ],
+   "en_in_salah_tables": false,
+   "used_in": [
+    {
+     "file": "lib/features/course/screens/part_screen.dart",
+     "auto_translate_Text": true
+    }
+   ],
+   "tv_only": false
+  },
+  {
+   "key": "quiz",
+   "line": 1650,
+   "en": "Quiz",
+   "fallback_langs": [
+    "de"
+   ],
+   "en_in_salah_tables": false,
+   "used_in": [
+    {
+     "file": "lib/features/course/screens/part_screen.dart",
+     "auto_translate_Text": true
+    }
+   ],
+   "tv_only": false
+  },
+  {
+   "key": "getTheFullCourse",
+   "line": 1687,
+   "en": "Get the full course",
+   "fallback_langs": [
+    "id",
+    "ms",
+    "zh",
+    "ru",
+    "sw",
+    "es",
+    "de",
+    "tr",
+    "hi",
+    "ur",
+    "bn",
+    "fa"
+   ],
+   "en_in_salah_tables": false,
+   "used_in": [
+    {
+     "file": "lib/features/course/screens/part_screen.dart",
+     "auto_translate_Text": true
+    }
+   ],
+   "tv_only": false
+  },
+  {
+   "key": "lockedNavBody",
+   "line": 1694,
+   "en": "Pick a plan to unlock Lessons, Resources, Reference, and Progress — The First Revelation (Part 15) stays free either way.",
+   "fallback_langs": [
+    "id",
+    "ms",
+    "zh",
+    "ru",
+    "sw",
+    "es",
+    "de",
+    "tr",
+    "hi",
+    "ur",
+    "bn",
+    "fa"
+   ],
+   "en_in_salah_tables": false,
+   "used_in": [
+    {
+     "file": "lib/features/shell/app_shell.dart",
+     "auto_translate_Text": true
+    }
+   ],
+   "tv_only": false
+  },
+  {
+   "key": "briefing",
+   "line": 1771,
+   "en": "Briefing",
+   "fallback_langs": [
+    "de"
+   ],
+   "en_in_salah_tables": false,
+   "used_in": [
+    {
+     "file": "lib/features/course/screens/part_screen.dart",
+     "auto_translate_Text": true
+    },
+    {
+     "file": "lib/features/course/widgets/read_tab.dart",
+     "auto_translate_Text": true
+    },
+    {
+     "file": "lib/features/resources/screens/resources_screen.dart",
+     "auto_translate_Text": true
+    }
+   ],
+   "tv_only": false
+  },
+  {
+   "key": "medium",
+   "line": 1824,
+   "en": "Medium",
+   "fallback_langs": [
+    "de"
+   ],
+   "en_in_salah_tables": false,
+   "used_in": [
+    {
+     "file": "lib/features/course/widgets/flashcards_tab.dart",
+     "auto_translate_Text": true
+    }
+   ],
+   "tv_only": false
+  },
+  {
+   "key": "question",
+   "line": 1828,
+   "en": "QUESTION",
+   "fallback_langs": [
+    "fr"
+   ],
+   "en_in_salah_tables": false,
+   "used_in": [
+    {
+     "file": "lib/features/course/widgets/flashcards_tab.dart",
+     "auto_translate_Text": true
+    }
+   ],
+   "tv_only": false
+  },
+  {
+   "key": "pause",
+   "line": 1960,
+   "en": "Pause",
+   "fallback_langs": [
+    "fr",
+    "de"
+   ],
+   "en_in_salah_tables": false,
+   "used_in": [
+    {
+     "file": "lib/features/course/widgets/audio_tab.dart",
+     "auto_translate_Text": true
+    }
+   ],
+   "tv_only": false
+  },
+  {
+   "key": "standard",
+   "line": 1985,
+   "en": "Standard",
+   "fallback_langs": [
+    "fr",
+    "ms",
+    "de"
+   ],
+   "en_in_salah_tables": false,
+   "used_in": [
+    {
+     "file": "lib/features/course/widgets/infographics_tab.dart",
+     "auto_translate_Text": true
+    }
+   ],
+   "tv_only": false
+  },
+  {
+   "key": "videos",
+   "line": 2005,
+   "en": "Videos",
+   "fallback_langs": [
+    "de"
+   ],
+   "en_in_salah_tables": false,
+   "used_in": [
+    {
+     "file": "lib/features/resources/screens/resources_screen.dart",
+     "auto_translate_Text": true
+    }
+   ],
+   "tv_only": false
+  },
+  {
+   "key": "audio",
+   "line": 2011,
+   "en": "Audio",
+   "fallback_langs": [
+    "fr",
+    "id",
+    "ms",
+    "es",
+    "de"
+   ],
+   "en_in_salah_tables": false,
+   "used_in": [
+    {
+     "file": "lib/features/course/screens/part_screen.dart",
+     "auto_translate_Text": true
+    },
+    {
+     "file": "lib/features/course/widgets/audio_tab.dart",
+     "auto_translate_Text": true
+    },
+    {
+     "file": "lib/features/resources/screens/resources_screen.dart",
+     "auto_translate_Text": true
+    },
+    {
+     "file": "lib/features/salah/utils/guard_app_presets.dart",
+     "auto_translate_Text": false
+    }
+   ],
+   "tv_only": false
+  },
+  {
+   "key": "briefings",
+   "line": 2017,
+   "en": "Briefings",
+   "fallback_langs": [
+    "fr",
+    "de"
+   ],
+   "en_in_salah_tables": false,
+   "used_in": [
+    {
+     "file": "lib/features/resources/screens/resources_screen.dart",
+     "auto_translate_Text": true
+    }
+   ],
+   "tv_only": false
+  },
+  {
+   "key": "mindmaps",
+   "line": 2038,
+   "en": "Mindmaps",
+   "fallback_langs": [
+    "sw",
+    "de"
+   ],
+   "en_in_salah_tables": false,
+   "used_in": [
+    {
+     "file": "lib/features/resources/screens/resources_screen.dart",
+     "auto_translate_Text": true
+    }
+   ],
+   "tv_only": false
+  },
+  {
+   "key": "guest",
+   "line": 2482,
+   "en": "Guest",
+   "fallback_langs": [
+    "fr",
+    "id",
+    "ms",
+    "zh",
+    "ru",
+    "sw",
+    "es",
+    "de",
+    "tr",
+    "hi",
+    "ur",
+    "bn",
+    "fa"
+   ],
+   "en_in_salah_tables": false,
+   "used_in": [
+    {
+     "file": "lib/features/profile/screens/profile_screen.dart",
+     "auto_translate_Text": true
+    }
+   ],
+   "tv_only": false
+  },
+  {
+   "key": "currentPassword",
+   "line": 2511,
+   "en": "Current password",
+   "fallback_langs": [
+    "id",
+    "ms",
+    "zh",
+    "ru",
+    "sw",
+    "es",
+    "de",
+    "tr",
+    "hi",
+    "ur",
+    "bn",
+    "fa"
+   ],
+   "en_in_salah_tables": false,
+   "used_in": [
+    {
+     "file": "lib/features/profile/screens/change_password_screen.dart",
+     "auto_translate_Text": true
+    }
+   ],
+   "tv_only": false
+  },
+  {
+   "key": "enterCurrentPassword",
+   "line": 2516,
+   "en": "Enter current password",
+   "fallback_langs": [
+    "id",
+    "ms",
+    "zh",
+    "ru",
+    "sw",
+    "es",
+    "de",
+    "tr",
+    "hi",
+    "ur",
+    "bn",
+    "fa"
+   ],
+   "en_in_salah_tables": false,
+   "used_in": [
+    {
+     "file": "lib/features/profile/screens/change_password_screen.dart",
+     "auto_translate_Text": true
+    }
+   ],
+   "tv_only": false
+  },
+  {
+   "key": "newPasswordField",
+   "line": 2521,
+   "en": "New password",
+   "fallback_langs": [
+    "id",
+    "ms",
+    "zh",
+    "ru",
+    "sw",
+    "es",
+    "de",
+    "tr",
+    "hi",
+    "ur",
+    "bn",
+    "fa"
+   ],
+   "en_in_salah_tables": false,
+   "used_in": [
+    {
+     "file": "lib/features/profile/screens/change_password_screen.dart",
+     "auto_translate_Text": true
+    }
+   ],
+   "tv_only": false
+  },
+  {
+   "key": "atLeast8Chars",
+   "line": 2526,
+   "en": "At least 8 characters",
+   "fallback_langs": [
+    "id",
+    "ms",
+    "zh",
+    "ru",
+    "sw",
+    "es",
+    "de",
+    "tr",
+    "hi",
+    "ur",
+    "bn",
+    "fa"
+   ],
+   "en_in_salah_tables": false,
+   "used_in": [
+    {
+     "file": "lib/features/profile/screens/change_password_screen.dart",
+     "auto_translate_Text": true
+    }
+   ],
+   "tv_only": false
+  },
+  {
+   "key": "confirmNewPassword",
+   "line": 2531,
+   "en": "Confirm new password",
+   "fallback_langs": [
+    "id",
+    "ms",
+    "zh",
+    "ru",
+    "sw",
+    "es",
+    "de",
+    "tr",
+    "hi",
+    "ur",
+    "bn",
+    "fa"
+   ],
+   "en_in_salah_tables": false,
+   "used_in": [
+    {
+     "file": "lib/features/profile/screens/change_password_screen.dart",
+     "auto_translate_Text": true
+    }
+   ],
+   "tv_only": false
+  },
+  {
+   "key": "reenterNewPassword",
+   "line": 2536,
+   "en": "Re-enter new password",
+   "fallback_langs": [
+    "id",
+    "ms",
+    "zh",
+    "ru",
+    "sw",
+    "es",
+    "de",
+    "tr",
+    "hi",
+    "ur",
+    "bn",
+    "fa"
+   ],
+   "en_in_salah_tables": false,
+   "used_in": [
+    {
+     "file": "lib/features/profile/screens/change_password_screen.dart",
+     "auto_translate_Text": true
+    }
+   ],
+   "tv_only": false
+  },
+  {
+   "key": "passwordsMatch",
+   "line": 2541,
+   "en": "Passwords match",
+   "fallback_langs": [
+    "id",
+    "ms",
+    "zh",
+    "ru",
+    "sw",
+    "es",
+    "de",
+    "tr",
+    "hi",
+    "ur",
+    "bn",
+    "fa"
+   ],
+   "en_in_salah_tables": false,
+   "used_in": [
+    {
+     "file": "lib/features/profile/screens/change_password_screen.dart",
+     "auto_translate_Text": true
+    }
+   ],
+   "tv_only": false
+  },
+  {
+   "key": "passwordsDontMatch",
+   "line": 2546,
+   "en": "Passwords don't match",
+   "fallback_langs": [
+    "id",
+    "ms",
+    "zh",
+    "ru",
+    "sw",
+    "es",
+    "de",
+    "tr",
+    "hi",
+    "ur",
+    "bn",
+    "fa"
+   ],
+   "en_in_salah_tables": false,
+   "used_in": [
+    {
+     "file": "lib/features/profile/screens/change_password_screen.dart",
+     "auto_translate_Text": true
+    }
+   ],
+   "tv_only": false
+  },
+  {
+   "key": "updatePasswordButton",
+   "line": 2551,
+   "en": "Update Password",
+   "fallback_langs": [
+    "id",
+    "ms",
+    "zh",
+    "ru",
+    "sw",
+    "es",
+    "de",
+    "tr",
+    "hi",
+    "ur",
+    "bn",
+    "fa"
+   ],
+   "en_in_salah_tables": false,
+   "used_in": [
+    {
+     "file": "lib/features/profile/screens/change_password_screen.dart",
+     "auto_translate_Text": true
+    }
+   ],
+   "tv_only": false
+  },
+  {
+   "key": "passwordUpdatedSuccess",
+   "line": 2556,
+   "en": "Password updated successfully.",
+   "fallback_langs": [
+    "id",
+    "ms",
+    "zh",
+    "ru",
+    "sw",
+    "es",
+    "de",
+    "tr",
+    "hi",
+    "ur",
+    "bn",
+    "fa"
+   ],
+   "en_in_salah_tables": false,
+   "used_in": [
+    {
+     "file": "lib/features/profile/screens/change_password_screen.dart",
+     "auto_translate_Text": true
+    }
+   ],
+   "tv_only": false
+  },
+  {
+   "key": "saving",
+   "line": 2561,
+   "en": "Saving…",
+   "fallback_langs": [
+    "id",
+    "ms",
+    "zh",
+    "ru",
+    "sw",
+    "es",
+    "de",
+    "tr",
+    "hi",
+    "ur",
+    "bn",
+    "fa"
+   ],
+   "en_in_salah_tables": false,
+   "used_in": [
+    {
+     "file": "lib/features/profile/screens/change_password_screen.dart",
+     "auto_translate_Text": true
+    }
+   ],
+   "tv_only": false
+  },
+  {
+   "key": "couldNotUpdatePassword",
+   "line": 2562,
+   "en": "Could not update password. Please try again.",
+   "fallback_langs": [
+    "id",
+    "ms",
+    "zh",
+    "ru",
+    "sw",
+    "es",
+    "de",
+    "tr",
+    "hi",
+    "ur",
+    "bn",
+    "fa"
+   ],
+   "en_in_salah_tables": false,
+   "used_in": [
+    {
+     "file": "lib/core/providers/auth_provider.dart",
+     "auto_translate_Text": false
+    }
+   ],
+   "tv_only": false
+  },
+  {
+   "key": "currentPlan",
+   "line": 2572,
+   "en": "Current Plan",
+   "fallback_langs": [
+    "id",
+    "ms",
+    "zh",
+    "ru",
+    "sw",
+    "es",
+    "de",
+    "tr",
+    "hi",
+    "ur",
+    "bn",
+    "fa"
+   ],
+   "en_in_salah_tables": false,
+   "used_in": [
+    {
+     "file": "lib/features/profile/screens/profile_screen.dart",
+     "auto_translate_Text": true
+    }
+   ],
+   "tv_only": false
+  },
+  {
+   "key": "individualPlan",
+   "line": 2577,
+   "en": "Individual Plan",
+   "fallback_langs": [
+    "id",
+    "ms",
+    "zh",
+    "ru",
+    "sw",
+    "es",
+    "de",
+    "tr",
+    "hi",
+    "ur",
+    "bn",
+    "fa"
+   ],
+   "en_in_salah_tables": false,
+   "used_in": [
+    {
+     "file": "lib/features/profile/screens/profile_screen.dart",
+     "auto_translate_Text": true
+    }
+   ],
+   "tv_only": false
+  },
+  {
+   "key": "familyPlan",
+   "line": 2582,
+   "en": "Family Plan",
+   "fallback_langs": [
+    "id",
+    "ms",
+    "zh",
+    "ru",
+    "sw",
+    "es",
+    "de",
+    "tr",
+    "hi",
+    "ur",
+    "bn",
+    "fa"
+   ],
+   "en_in_salah_tables": false,
+   "used_in": [
+    {
+     "file": "lib/features/profile/screens/profile_screen.dart",
+     "auto_translate_Text": true
+    }
+   ],
+   "tv_only": false
+  },
+  {
+   "key": "lifetimeAccess",
+   "line": 2587,
+   "en": "Lifetime access",
+   "fallback_langs": [
+    "id",
+    "ms",
+    "zh",
+    "ru",
+    "sw",
+    "es",
+    "de",
+    "tr",
+    "hi",
+    "ur",
+    "bn",
+    "fa"
+   ],
+   "en_in_salah_tables": false,
+   "used_in": [
+    {
+     "file": "lib/features/profile/screens/profile_screen.dart",
+     "auto_translate_Text": true
+    }
+   ],
+   "tv_only": false
+  },
+  {
+   "key": "renewsOn",
+   "line": 2592,
+   "en": "Renews {date}",
+   "fallback_langs": [
+    "id",
+    "ms",
+    "zh",
+    "ru",
+    "sw",
+    "es",
+    "de",
+    "tr",
+    "hi",
+    "ur",
+    "bn",
+    "fa"
+   ],
+   "en_in_salah_tables": false,
+   "used_in": [
+    {
+     "file": "lib/features/profile/screens/profile_screen.dart",
+     "auto_translate_Text": true
+    }
+   ],
+   "tv_only": true
+  },
+  {
+   "key": "cancelsOn",
+   "line": 2597,
+   "en": "Cancels {date}",
+   "fallback_langs": [
+    "id",
+    "ms",
+    "zh",
+    "ru",
+    "sw",
+    "es",
+    "de",
+    "tr",
+    "hi",
+    "ur",
+    "bn",
+    "fa"
+   ],
+   "en_in_salah_tables": false,
+   "used_in": [
+    {
+     "file": "lib/features/profile/screens/profile_screen.dart",
+     "auto_translate_Text": true
+    }
+   ],
+   "tv_only": true
+  },
+  {
+   "key": "billedViaAppStore",
+   "line": 2602,
+   "en": "Billed through the App Store — see Settings for the exact amount.",
+   "fallback_langs": [
+    "id",
+    "ms",
+    "zh",
+    "ru",
+    "sw",
+    "es",
+    "de",
+    "tr",
+    "hi",
+    "ur",
+    "bn",
+    "fa"
+   ],
+   "en_in_salah_tables": false,
+   "used_in": [
+    {
+     "file": "lib/features/profile/screens/profile_screen.dart",
+     "auto_translate_Text": true
+    }
+   ],
+   "tv_only": false
+  },
+  {
+   "key": "billedViaPlayStore",
+   "line": 2607,
+   "en": "Billed through Google Play — see your subscriptions for the exact amount.",
+   "fallback_langs": [
+    "id",
+    "ms",
+    "zh",
+    "ru",
+    "sw",
+    "es",
+    "de",
+    "tr",
+    "hi",
+    "ur",
+    "bn",
+    "fa"
+   ],
+   "en_in_salah_tables": false,
+   "used_in": [
+    {
+     "file": "lib/features/profile/screens/profile_screen.dart",
+     "auto_translate_Text": true
+    }
+   ],
+   "tv_only": false
+  },
+  {
+   "key": "accountSettings",
+   "line": 2614,
+   "en": "Account settings",
+   "fallback_langs": [
+    "id",
+    "ms",
+    "zh",
+    "ru",
+    "sw",
+    "es",
+    "de",
+    "tr",
+    "hi",
+    "ur",
+    "bn",
+    "fa"
+   ],
+   "en_in_salah_tables": false,
+   "used_in": [
+    {
+     "file": "lib/features/profiles/screens/profiles_screen.dart",
+     "auto_translate_Text": true
+    }
+   ],
+   "tv_only": false
+  },
+  {
+   "key": "exitGuestMode",
+   "line": 2619,
+   "en": "Exit Guest Mode",
+   "fallback_langs": [
+    "id",
+    "ms",
+    "zh",
+    "ru",
+    "sw",
+    "es",
+    "de",
+    "tr",
+    "hi",
+    "ur",
+    "bn",
+    "fa"
+   ],
+   "en_in_salah_tables": false,
+   "used_in": [
+    {
+     "file": "lib/features/profile/screens/profile_screen.dart",
+     "auto_translate_Text": true
+    }
+   ],
+   "tv_only": false
+  },
+  {
+   "key": "exitGuestModeQuestion",
+   "line": 2624,
+   "en": "Exit Guest Mode?",
+   "fallback_langs": [
+    "id",
+    "ms",
+    "zh",
+    "ru",
+    "sw",
+    "es",
+    "de",
+    "tr",
+    "hi",
+    "ur",
+    "bn",
+    "fa"
+   ],
+   "en_in_salah_tables": false,
+   "used_in": [
+    {
+     "file": "lib/features/profile/screens/profile_screen.dart",
+     "auto_translate_Text": true
+    }
+   ],
+   "tv_only": false
+  },
+  {
+   "key": "legal",
+   "line": 2641,
+   "en": "Legal",
+   "fallback_langs": [
+    "id",
+    "es",
+    "de"
+   ],
+   "en_in_salah_tables": false,
+   "used_in": [
+    {
+     "file": "lib/features/profile/screens/profile_screen.dart",
+     "auto_translate_Text": true
+    }
+   ],
+   "tv_only": false
+  },
+  {
+   "key": "faqQPayment",
+   "line": 2884,
+   "en": "What payment options are available?",
+   "fallback_langs": [
+    "id",
+    "ms",
+    "zh",
+    "ru",
+    "sw",
+    "es",
+    "de",
+    "tr",
+    "hi",
+    "ur",
+    "bn",
+    "fa"
+   ],
+   "en_in_salah_tables": false,
+   "used_in": [
+    {
+     "file": "lib/features/profile/screens/help_faq_screen.dart",
+     "auto_translate_Text": true
+    }
+   ],
+   "tv_only": false
+  },
+  {
+   "key": "faqAPayment",
+   "line": 2889,
+   "en": "You can view current pricing and manage your plan anytime from Billing & Subscription in your Account.",
+   "fallback_langs": [
+    "id",
+    "ms",
+    "zh",
+    "ru",
+    "sw",
+    "es",
+    "de",
+    "tr",
+    "hi",
+    "ur",
+    "bn",
+    "fa"
+   ],
+   "en_in_salah_tables": false,
+   "used_in": [
+    {
+     "file": "lib/features/profile/screens/help_faq_screen.dart",
+     "auto_translate_Text": true
+    }
+   ],
+   "tv_only": false
+  },
+  {
+   "key": "legalLastUpdated",
+   "line": 3186,
+   "en": "Last updated: {date}",
+   "fallback_langs": [
+    "id",
+    "ms",
+    "zh",
+    "ru",
+    "sw",
+    "es",
+    "de",
+    "tr",
+    "hi",
+    "ur",
+    "bn",
+    "fa"
+   ],
+   "en_in_salah_tables": false,
+   "used_in": [
+    {
+     "file": "lib/features/profile/screens/legal_text_screen.dart",
+     "auto_translate_Text": true
+    }
+   ],
+   "tv_only": true
+  },
+  {
+   "key": "versionLabel",
+   "line": 3239,
+   "en": "Version {v}",
+   "fallback_langs": [
+    "fr",
+    "de"
+   ],
+   "en_in_salah_tables": false,
+   "used_in": [
+    {
+     "file": "lib/features/profile/screens/profile_screen.dart",
+     "auto_translate_Text": true
+    }
+   ],
+   "tv_only": true
+  },
+  {
+   "key": "couldNotOpenEmailApp",
+   "line": 3257,
+   "en": "Could not open an email app. Please email us at {email}.",
+   "fallback_langs": [
+    "id",
+    "ms",
+    "zh",
+    "ru",
+    "sw",
+    "es",
+    "de",
+    "tr",
+    "hi",
+    "ur",
+    "bn",
+    "fa"
+   ],
+   "en_in_salah_tables": false,
+   "used_in": [
+    {
+     "file": "lib/features/profile/screens/contact_us_screen.dart",
+     "auto_translate_Text": true
+    }
+   ],
+   "tv_only": true
+  },
+  {
+   "key": "name",
+   "line": 3335,
+   "en": "Name",
+   "fallback_langs": [
+    "de"
+   ],
+   "en_in_salah_tables": true,
+   "used_in": [
+    {
+     "file": "lib/features/profiles/screens/profiles_screen.dart",
+     "auto_translate_Text": true
+    }
+   ],
+   "tv_only": false
+  },
+  {
+   "key": "avatarLion",
+   "line": 3361,
+   "en": "Lion",
+   "fallback_langs": [
+    "fr"
+   ],
+   "en_in_salah_tables": false,
+   "used_in": [
+    {
+     "file": "lib/features/profiles/screens/profiles_screen.dart",
+     "auto_translate_Text": true
+    }
+   ],
+   "tv_only": false
+  },
+  {
+   "key": "avatarTarget",
+   "line": 3363,
+   "en": "Target",
+   "fallback_langs": [
+    "id"
+   ],
+   "en_in_salah_tables": false,
+   "used_in": [
+    {
+     "file": "lib/features/profiles/screens/profiles_screen.dart",
+     "auto_translate_Text": true
+    }
+   ],
+   "tv_only": false
+  },
+  {
+   "key": "avatarSparkle",
+   "line": 3365,
+   "en": "Sparkle",
+   "fallback_langs": [
+    "sw"
+   ],
+   "en_in_salah_tables": false,
+   "used_in": [
+    {
+     "file": "lib/features/profiles/screens/profiles_screen.dart",
+     "auto_translate_Text": true
+    }
+   ],
+   "tv_only": false
+  },
+  {
+   "key": "theMuslimMan",
+   "line": 3691,
+   "en": "The Muslim Man",
+   "fallback_langs": [
+    "fr",
+    "id",
+    "ms",
+    "zh",
+    "ru",
+    "sw",
+    "es",
+    "de",
+    "tr",
+    "hi",
+    "ur",
+    "bn",
+    "fa"
+   ],
+   "en_in_salah_tables": false,
+   "used_in": [
+    {
+     "file": "lib/core/widgets/app_logo.dart",
+     "auto_translate_Text": false
+    }
+   ],
+   "tv_only": false
+  },
+  {
+   "key": "duaTabTitle",
+   "line": 3700,
+   "en": "Dua",
+   "fallback_langs": [
+    "sw",
+    "tr"
+   ],
+   "en_in_salah_tables": false,
+   "used_in": [
+    {
+     "file": "lib/features/dua_library/screens/dua_library_home_screen.dart",
+     "auto_translate_Text": false
+    },
+    {
+     "file": "lib/features/shell/app_shell.dart",
+     "auto_translate_Text": true
+    }
+   ],
+   "tv_only": false
+  },
+  {
+   "key": "markAsRead",
+   "line": 3954,
+   "en": "Mark as read",
+   "fallback_langs": [
+    "fr",
+    "id",
+    "ms",
+    "zh",
+    "ru",
+    "sw",
+    "es",
+    "de",
+    "tr",
+    "hi",
+    "ur",
+    "bn",
+    "fa"
+   ],
+   "en_in_salah_tables": false,
+   "used_in": [
+    {
+     "file": "lib/features/dua_library/screens/dua_entry_detail_screen.dart",
+     "auto_translate_Text": false
+    }
+   ],
+   "tv_only": false
+  },
+  {
+   "key": "tapToCount",
+   "line": 3958,
+   "en": "Tap to count",
+   "fallback_langs": [
+    "fr",
+    "id",
+    "ms",
+    "zh",
+    "ru",
+    "sw",
+    "es",
+    "de",
+    "tr",
+    "hi",
+    "ur",
+    "bn",
+    "fa"
+   ],
+   "en_in_salah_tables": false,
+   "used_in": [
+    {
+     "file": "lib/features/dua_library/screens/dua_entry_detail_screen.dart",
+     "auto_translate_Text": false
+    }
+   ],
+   "tv_only": false
+  },
+  {
+   "key": "duaSourceQuran",
+   "line": 3979,
+   "en": "Qur’an",
+   "fallback_langs": [
+    "sw"
+   ],
+   "en_in_salah_tables": false,
+   "used_in": [],
+   "tv_only": false
+  }
+ ],
+ "used_app": {
+  "sessionExpiredNotice": [
+   [
+    "t",
+    "lib/core/providers/auth_provider.dart",
+    342
+   ]
+  ],
+  "signInFailedSaveSession": [
+   [
+    "t",
+    "lib/core/providers/auth_provider.dart",
+    410
+   ]
+  ],
+  "signInInterrupted": [
+   [
+    "t",
+    "lib/core/providers/auth_provider.dart",
+    436
+   ]
+  ],
+  "loginFailedCredentials": [
+   [
+    "t",
+    "lib/core/providers/auth_provider.dart",
+    441
+   ],
+   [
+    "t",
+    "lib/core/providers/auth_provider.dart",
+    444
+   ]
+  ],
+  "couldNotStartCheckout": [
+   [
+    "t",
+    "lib/core/providers/auth_provider.dart",
+    551
+   ],
+   [
+    "t",
+    "lib/core/providers/auth_provider.dart",
+    572
+   ],
+   [
+    "t",
+    "lib/core/providers/iap_provider.dart",
+    463
+   ],
+   [
+    "t",
+    "lib/features/home/screens/landing_screen.dart",
+    164
+   ],
+   [
+    "t",
+    "lib/features/pricing/screens/pricing_screen.dart",
+    154
+   ]
+  ],
+  "accountCreatedSessionFail": [
+   [
+    "t",
+    "lib/core/providers/auth_provider.dart",
+    642
+   ]
+  ],
+  "accountUpgradeInterrupted": [
+   [
+    "t",
+    "lib/core/providers/auth_provider.dart",
+    664
+   ]
+  ],
+  "couldNotCreateAccount": [
+   [
+    "t",
+    "lib/core/providers/auth_provider.dart",
+    667
+   ]
+  ],
+  "couldNotDeleteAccountGeneric": [
+   [
+    "t",
+    "lib/core/providers/auth_provider.dart",
+    718
+   ]
+  ],
+  "couldNotSendVerificationEmail": [
+   [
+    "t",
+    "lib/core/providers/auth_provider.dart",
+    826
+   ]
+  ],
+  "couldNotUpdatePassword": [
+   [
+    "t",
+    "lib/core/providers/auth_provider.dart",
+    863
+   ]
+  ],
+  "somethingWentWrong": [
+   [
+    "t",
+    "lib/core/providers/auth_provider.dart",
+    888
+   ]
+  ],
+  "somethingWentWrongRetry": [
+   [
+    "t",
+    "lib/core/providers/auth_provider.dart",
+    891
+   ]
+  ],
+  "iapStoreUnavailableDevice": [
+   [
+    "t",
+    "lib/core/providers/iap_provider.dart",
+    176
+   ]
+  ],
+  "iapCouldNotLoadPlans": [
+   [
+    "t",
+    "lib/core/providers/iap_provider.dart",
+    182
+   ]
+  ],
+  "iapPlanTempUnavailable": [
+   [
+    "t",
+    "lib/core/providers/iap_provider.dart",
+    189
+   ]
+  ],
+  "iapPlanCouldNotLoad": [
+   [
+    "t",
+    "lib/core/providers/iap_provider.dart",
+    191
+   ]
+  ],
+  "iapLoadingPlans": [
+   [
+    "t",
+    "lib/core/providers/iap_provider.dart",
+    195
+   ]
+  ],
+  "iapStoreUnavailable": [
+   [
+    "t",
+    "lib/core/providers/iap_provider.dart",
+    196
+   ]
+  ],
+  "iapPlansLoadedCount": [
+   [
+    "tv",
+    "lib/core/providers/iap_provider.dart",
+    197
+   ]
+  ],
+  "iapNotAvailableDevice": [
+   [
+    "t",
+    "lib/core/providers/iap_provider.dart",
+    302
+   ]
+  ],
+  "iapFailedLoadProducts": [
+   [
+    "t",
+    "lib/core/providers/iap_provider.dart",
+    333
+   ]
+  ],
+  "iapCouldNotClaimPurchase": [
+   [
+    "t",
+    "lib/core/providers/iap_provider.dart",
+    412
+   ]
+  ],
+  "iapCouldNotStartPurchase": [
+   [
+    "t",
+    "lib/core/providers/iap_provider.dart",
+    525
+   ]
+  ],
+  "iapCouldNotRestore": [
+   [
+    "t",
+    "lib/core/providers/iap_provider.dart",
+    551
+   ],
+   [
+    "t",
+    "lib/core/providers/iap_provider.dart",
+    597
+   ]
+  ],
+  "iapPurchaseFailedRetry": [
+   [
+    "t",
+    "lib/core/providers/iap_provider.dart",
+    694
+   ]
+  ],
+  "iapVerifyFailedRestoreIos": [
+   [
+    "t",
+    "lib/core/providers/iap_provider.dart",
+    797
+   ]
+  ],
+  "iapVerifyFailedRetry": [
+   [
+    "t",
+    "lib/core/providers/iap_provider.dart",
+    798
+   ],
+   [
+    "t",
+    "lib/core/providers/iap_provider.dart",
+    879
+   ]
+  ],
+  "iapCouldNotVerifyRestoreIos": [
+   [
+    "t",
+    "lib/core/providers/iap_provider.dart",
+    864
+   ]
+  ],
+  "iapCouldNotVerifyContact": [
+   [
+    "t",
+    "lib/core/providers/iap_provider.dart",
+    865
+   ]
+  ],
+  "iapSessionExpiredRestore": [
+   [
+    "t",
+    "lib/core/providers/iap_provider.dart",
+    888
+   ]
+  ],
+  "iapAlreadyLinkedAccount": [
+   [
+    "t",
+    "lib/core/providers/iap_provider.dart",
+    891
+   ]
+  ],
+  "iapCouldNotVerifyStore": [
+   [
+    "t",
+    "lib/core/providers/iap_provider.dart",
+    894
+   ]
+  ],
+  "iapVerificationFailedGeneric": [
+   [
+    "t",
+    "lib/core/providers/iap_provider.dart",
+    945
+   ]
+  ],
+  "iapAccessNotConfirmed": [
+   [
+    "t",
+    "lib/core/providers/iap_provider.dart",
+    950
+   ]
+  ],
+  "stillSwitchingProfiles": [
+   [
+    "t",
+    "lib/core/providers/profiles_provider.dart",
+    59
+   ]
+  ],
+  "couldNotSwitchProfile": [
+   [
+    "t",
+    "lib/core/providers/profiles_provider.dart",
+    82
+   ]
+  ],
+  "stillAddingProfile": [
+   [
+    "t",
+    "lib/core/providers/profiles_provider.dart",
+    96
+   ]
+  ],
+  "couldNotCreateProfile": [
+   [
+    "t",
+    "lib/core/providers/profiles_provider.dart",
+    108
+   ]
+  ],
+  "couldNotCreateProfileRetry": [
+   [
+    "t",
+    "lib/core/providers/profiles_provider.dart",
+    112
+   ]
+  ],
+  "stillDeletingProfile": [
+   [
+    "t",
+    "lib/core/providers/profiles_provider.dart",
+    128
+   ]
+  ],
+  "couldNotDeleteProfile": [
+   [
+    "t",
+    "lib/core/providers/profiles_provider.dart",
+    155
+   ]
+  ],
+  "couldNotDeleteProfileRetry": [
+   [
+    "t",
+    "lib/core/providers/profiles_provider.dart",
+    158
+   ]
+  ],
+  "stillRenamingProfile": [
+   [
+    "t",
+    "lib/core/providers/profiles_provider.dart",
+    166
+   ]
+  ],
+  "couldNotRenameProfile": [
+   [
+    "t",
+    "lib/core/providers/profiles_provider.dart",
+    187
+   ]
+  ],
+  "couldNotRenameProfileRetry": [
+   [
+    "t",
+    "lib/core/providers/profiles_provider.dart",
+    190
+   ]
+  ],
+  "pageNotFound": [
+   [
+    "t",
+    "lib/core/router/app_router.dart",
+    381
+   ]
+  ],
+  "goHome": [
+   [
+    "t",
+    "lib/core/router/app_router.dart",
+    387
+   ]
+  ],
+  "refundableAppStore": [
+   [
+    "t",
+    "lib/core/utils/refund_copy.dart",
+    24
+   ]
+  ],
+  "refundableGooglePlay": [
+   [
+    "t",
+    "lib/core/utils/refund_copy.dart",
+    25
+   ]
+  ],
+  "refund7DayGuarantee": [
+   [
+    "t",
+    "lib/core/utils/refund_copy.dart",
+    26
+   ]
+  ],
+  "refundAnswerIos": [
+   [
+    "t",
+    "lib/core/utils/refund_copy.dart",
+    31
+   ]
+  ],
+  "refundAnswerAndroid": [
+   [
+    "t",
+    "lib/core/utils/refund_copy.dart",
+    32
+   ]
+  ],
+  "refundAnswerDefault": [
+   [
+    "t",
+    "lib/core/utils/refund_copy.dart",
+    33
+   ]
+  ],
+  "completeSeerahOfProphet": [
+   [
+    "t",
+    "lib/core/widgets/app_logo.dart",
+    33
+   ],
+   [
+    "t",
+    "lib/features/certificate/screens/certificate_screen.dart",
+    225
+   ]
+  ],
+  "theMuslimMan": [
+   [
+    "t",
+    "lib/core/widgets/app_logo.dart",
+    52
+   ]
+  ],
+  "websiteAccessPrompt": [
+   [
+    "t",
+    "lib/core/widgets/guest_website_access_sheet.dart",
+    24
+   ],
+   [
+    "t",
+    "lib/features/home/screens/welcome_screen.dart",
+    92
+   ]
+  ],
+  "createAccount": [
+   [
+    "t",
+    "lib/core/widgets/guest_website_access_sheet.dart",
+    44
+   ],
+   [
+    "t",
+    "lib/features/auth/screens/login_screen.dart",
+    82
+   ],
+   [
+    "t",
+    "lib/features/auth/screens/login_screen.dart",
+    307
+   ],
+   [
+    "t",
+    "lib/features/auth/screens/signup_screen.dart",
+    249
+   ],
+   [
+    "t",
+    "lib/features/home/screens/welcome_screen.dart",
+    104
+   ]
+  ],
+  "signIn": [
+   [
+    "t",
+    "lib/core/widgets/guest_website_access_sheet.dart",
+    57
+   ],
+   [
+    "t",
+    "lib/features/auth/screens/login_screen.dart",
+    86
+   ],
+   [
+    "t",
+    "lib/features/auth/screens/login_screen.dart",
+    296
+   ],
+   [
+    "t",
+    "lib/features/home/screens/landing_screen.dart",
+    724
+   ],
+   [
+    "t",
+    "lib/features/home/screens/welcome_screen.dart",
+    100
+   ],
+   [
+    "t",
+    "lib/features/profile/screens/account_screen.dart",
+    58
+   ]
+  ],
+  "notNow": [
+   [
+    "t",
+    "lib/core/widgets/guest_website_access_sheet.dart",
+    65
+   ],
+   [
+    "t",
+    "lib/features/home/screens/welcome_screen.dart",
+    96
+   ]
+  ],
+  "privacyPolicyTitle": [
+   [
+    "t",
+    "lib/core/widgets/legal_web_screen.dart",
+    47
+   ],
+   [
+    "t",
+    "lib/core/widgets/subscription_legal_text.dart",
+    77
+   ],
+   [
+    "t",
+    "lib/features/profile/screens/profile_screen.dart",
+    253
+   ],
+   [
+    "t",
+    "lib/features/profile/screens/profile_screen.dart",
+    441
+   ]
+  ],
+  "termsOfUseTitle": [
+   [
+    "t",
+    "lib/core/widgets/legal_web_screen.dart",
+    48
+   ],
+   [
+    "t",
+    "lib/core/widgets/subscription_legal_text.dart",
+    83
+   ],
+   [
+    "t",
+    "lib/features/profile/screens/profile_screen.dart",
+    267
+   ],
+   [
+    "t",
+    "lib/features/profile/screens/profile_screen.dart",
+    442
+   ]
+  ],
+  "back": [
+   [
+    "t",
+    "lib/core/widgets/legal_web_screen.dart",
+    129
+   ],
+   [
+    "t",
+    "lib/features/auth/screens/login_screen.dart",
+    187
+   ],
+   [
+    "t",
+    "lib/features/auth/screens/login_screen.dart",
+    428
+   ],
+   [
+    "t",
+    "lib/features/certificate/screens/certificate_screen.dart",
+    111
+   ],
+   [
+    "t",
+    "lib/features/course/screens/course_screen.dart",
+    51
+   ],
+   [
+    "t",
+    "lib/features/course/screens/part_screen.dart",
+    306
+   ],
+   [
+    "t",
+    "lib/features/course/screens/part_screen.dart",
+    548
+   ],
+   [
+    "t",
+    "lib/features/course/screens/part_screen.dart",
+    984
+   ],
+   [
+    "t",
+    "lib/features/home/screens/landing_screen.dart",
+    356
+   ],
+   [
+    "t",
+    "lib/features/onboarding/screens/intro_screen.dart",
+    205
+   ],
+   [
+    "t",
+    "lib/features/profile/screens/change_password_screen.dart",
+    91
+   ],
+   [
+    "t",
+    "lib/features/profile/screens/contact_us_screen.dart",
+    32
+   ],
+   [
+    "t",
+    "lib/features/profile/screens/help_faq_screen.dart",
+    68
+   ],
+   [
+    "t",
+    "lib/features/profile/screens/legal_text_screen.dart",
+    41
+   ],
+   [
+    "t",
+    "lib/features/profile/screens/profile_screen.dart",
+    1318
+   ],
+   [
+    "t",
+    "lib/features/progress/screens/progress_screen.dart",
+    35
+   ],
+   [
+    "t",
+    "lib/features/quiz/screens/quiz_history_screen.dart",
+    37
+   ],
+   [
+    "t",
+    "lib/features/reference/screens/reference_screen.dart",
+    26
+   ],
+   [
+    "t",
+    "lib/features/resources/screens/resources_screen.dart",
+    155
+   ],
+   [
+    "t",
+    "lib/features/resources/screens/resources_screen.dart",
+    161
+   ]
+  ],
+  "profile": [
+   [
+    "t",
+    "lib/core/widgets/profile_avatar_button.dart",
+    24
+   ]
+  ],
+  "searchEllipsis": [
+   [
+    "t",
+    "lib/core/widgets/ui_kit.dart",
+    370
+   ]
+  ],
+  "clearSearch": [
+   [
+    "t",
+    "lib/core/widgets/ui_kit.dart",
+    383
+   ],
+   [
+    "t",
+    "lib/features/reference/screens/reference_detail_screen.dart",
+    319
+   ],
+   [
+    "t",
+    "lib/features/reference/screens/reference_detail_screen.dart",
+    584
+   ]
+  ],
+  "verifyingPurchaseBody": [
+   [
+    "t",
+    "lib/core/widgets/ui_kit.dart",
+    519
+   ]
+  ],
+  "pendingPurchasesPlural": [
+   [
+    "tv",
+    "lib/core/widgets/ui_kit.dart",
+    558
+   ]
+  ],
+  "pendingPurchaseSingular": [
+   [
+    "t",
+    "lib/core/widgets/ui_kit.dart",
+    559
+   ]
+  ],
+  "claim": [
+   [
+    "t",
+    "lib/core/widgets/ui_kit.dart",
+    594
+   ]
+  ],
+  "offlineBannerBody": [
+   [
+    "t",
+    "lib/core/widgets/ui_kit.dart",
+    631
+   ]
+  ],
+  "language": [
+   [
+    "t",
+    "lib/core/widgets/ui_kit.dart",
+    659
+   ],
+   [
+    "t",
+    "lib/core/widgets/ui_kit.dart",
+    659
+   ],
+   [
+    "t",
+    "lib/core/widgets/ui_kit.dart",
+    753
+   ],
+   [
+    "t",
+    "lib/core/widgets/ui_kit.dart",
+    831
+   ]
+  ],
+  "appearance": [
+   [
+    "t",
+    "lib/core/widgets/ui_kit.dart",
+    881
+   ],
+   [
+    "t",
+    "lib/core/widgets/ui_kit.dart",
+    960
+   ]
+  ],
+  "couldntLoadPage": [
+   [
+    "t",
+    "lib/core/widgets/webview_error_overlay.dart",
+    38
+   ]
+  ],
+  "retry": [
+   [
+    "t",
+    "lib/core/widgets/webview_error_overlay.dart",
+    46
+   ],
+   [
+    "t",
+    "lib/features/course/widgets/audio_tab.dart",
+    225
+   ],
+   [
+    "t",
+    "lib/features/course/widgets/flashcards_tab.dart",
+    75
+   ],
+   [
+    "t",
+    "lib/features/course/widgets/infographics_tab.dart",
+    193
+   ],
+   [
+    "t",
+    "lib/features/course/widgets/infographics_tab.dart",
+    230
+   ],
+   [
+    "t",
+    "lib/features/course/widgets/mindmap_tab.dart",
+    108
+   ],
+   [
+    "t",
+    "lib/features/course/widgets/quiz_tab.dart",
+    125
+   ],
+   [
+    "t",
+    "lib/features/course/widgets/read_tab.dart",
+    500
+   ],
+   [
+    "t",
+    "lib/features/course/widgets/slides_tab.dart",
+    62
+   ],
+   [
+    "t",
+    "lib/features/course/widgets/video_tab.dart",
+    38
+   ],
+   [
+    "t",
+    "lib/features/course/widgets/video_tab.dart",
+    46
+   ],
+   [
+    "t",
+    "lib/features/course/widgets/video_tab.dart",
+    448
+   ],
+   [
+    "t",
+    "lib/features/home/screens/landing_screen.dart",
+    1130
+   ],
+   [
+    "t",
+    "lib/features/pricing/screens/pricing_screen.dart",
+    1001
+   ],
+   [
+    "t",
+    "lib/features/profiles/screens/profiles_screen.dart",
+    89
+   ]
+  ],
+  "purchaseOnThisDevice": [
+   [
+    "t",
+    "lib/features/auth/screens/login_screen.dart",
+    73
+   ]
+  ],
+  "guestHasAccessWarning": [
+   [
+    "t",
+    "lib/features/auth/screens/login_screen.dart",
+    74
+   ]
+  ],
+  "cancel": [
+   [
+    "t",
+    "lib/features/auth/screens/login_screen.dart",
+    78
+   ],
+   [
+    "t",
+    "lib/features/profile/screens/profile_screen.dart",
+    464
+   ],
+   [
+    "t",
+    "lib/features/profile/screens/profile_screen.dart",
+    531
+   ],
+   [
+    "t",
+    "lib/features/profiles/screens/profiles_screen.dart",
+    281
+   ],
+   [
+    "t",
+    "lib/features/profiles/screens/profiles_screen.dart",
+    599
+   ],
+   [
+    "t",
+    "lib/features/shell/app_shell.dart",
+    270
+   ]
+  ],
+  "signInToSeerah": [
+   [
+    "t",
+    "lib/features/auth/screens/login_screen.dart",
+    211
+   ]
+  ],
+  "signInLinkPurchase": [
+   [
+    "t",
+    "lib/features/auth/screens/login_screen.dart",
+    217
+   ]
+  ],
+  "email": [
+   [
+    "t",
+    "lib/features/auth/screens/login_screen.dart",
+    225
+   ],
+   [
+    "t",
+    "lib/features/auth/screens/login_screen.dart",
+    473
+   ],
+   [
+    "t",
+    "lib/features/auth/screens/signup_screen.dart",
+    195
+   ]
+  ],
+  "enterValidEmail": [
+   [
+    "t",
+    "lib/features/auth/screens/login_screen.dart",
+    229
+   ],
+   [
+    "t",
+    "lib/features/auth/screens/login_screen.dart",
+    479
+   ],
+   [
+    "t",
+    "lib/features/auth/screens/signup_screen.dart",
+    198
+   ]
+  ],
+  "password": [
+   [
+    "t",
+    "lib/features/auth/screens/login_screen.dart",
+    234
+   ],
+   [
+    "t",
+    "lib/features/auth/screens/signup_screen.dart",
+    202
+   ]
+  ],
+  "passwordMinChars": [
+   [
+    "t",
+    "lib/features/auth/screens/login_screen.dart",
+    240
+   ],
+   [
+    "t",
+    "lib/features/auth/screens/signup_screen.dart",
+    207
+   ]
+  ],
+  "forgotPassword": [
+   [
+    "t",
+    "lib/features/auth/screens/login_screen.dart",
+    249
+   ]
+  ],
+  "viewPlansNoAccount": [
+   [
+    "t",
+    "lib/features/auth/screens/login_screen.dart",
+    320
+   ]
+  ],
+  "resetEmailFailed": [
+   [
+    "t",
+    "lib/features/auth/screens/login_screen.dart",
+    392
+   ],
+   [
+    "t",
+    "lib/features/auth/screens/login_screen.dart",
+    398
+   ]
+  ],
+  "checkYourEmail": [
+   [
+    "t",
+    "lib/features/auth/screens/login_screen.dart",
+    438
+   ],
+   [
+    "t",
+    "lib/features/auth/screens/signup_screen.dart",
+    90
+   ]
+  ],
+  "forgotPasswordTitle": [
+   [
+    "t",
+    "lib/features/auth/screens/login_screen.dart",
+    439
+   ]
+  ],
+  "resetLinkSent": [
+   [
+    "t",
+    "lib/features/auth/screens/login_screen.dart",
+    446
+   ]
+  ],
+  "forgotPasswordPrompt": [
+   [
+    "t",
+    "lib/features/auth/screens/login_screen.dart",
+    447
+   ]
+  ],
+  "resetLinkHint": [
+   [
+    "t",
+    "lib/features/auth/screens/login_screen.dart",
+    454
+   ]
+  ],
+  "backToSignIn": [
+   [
+    "t",
+    "lib/features/auth/screens/login_screen.dart",
+    469
+   ]
+  ],
+  "sendResetLink": [
+   [
+    "t",
+    "lib/features/auth/screens/login_screen.dart",
+    511
+   ]
+  ],
+  "couldntSendVerification": [
+   [
+    "t",
+    "lib/features/auth/screens/signup_screen.dart",
+    89
+   ]
+  ],
+  "gotIt": [
+   [
+    "t",
+    "lib/features/auth/screens/signup_screen.dart",
+    103
+   ]
+  ],
+  "close": [
+   [
+    "t",
+    "lib/features/auth/screens/signup_screen.dart",
+    156
+   ]
+  ],
+  "createYourAccount": [
+   [
+    "t",
+    "lib/features/auth/screens/signup_screen.dart",
+    168
+   ]
+  ],
+  "saveYourProgress": [
+   [
+    "t",
+    "lib/features/auth/screens/signup_screen.dart",
+    168
+   ]
+  ],
+  "familyPlanConfirmedBody": [
+   [
+    "t",
+    "lib/features/auth/screens/signup_screen.dart",
+    176
+   ]
+  ],
+  "purchaseConfirmedCreateAccount": [
+   [
+    "t",
+    "lib/features/auth/screens/signup_screen.dart",
+    177
+   ]
+  ],
+  "createAccountAnyDevice": [
+   [
+    "t",
+    "lib/features/auth/screens/signup_screen.dart",
+    178
+   ]
+  ],
+  "fullName": [
+   [
+    "t",
+    "lib/features/auth/screens/signup_screen.dart",
+    188
+   ]
+  ],
+  "enterYourName": [
+   [
+    "t",
+    "lib/features/auth/screens/signup_screen.dart",
+    191
+   ]
+  ],
+  "signInInstead": [
+   [
+    "t",
+    "lib/features/auth/screens/signup_screen.dart",
+    235
+   ]
+  ],
+  "skipForNow": [
+   [
+    "t",
+    "lib/features/auth/screens/signup_screen.dart",
+    265
+   ]
+  ],
+  "alreadyHaveAccount": [
+   [
+    "t",
+    "lib/features/auth/screens/signup_screen.dart",
+    277
+   ]
+  ],
+  "signInLower": [
+   [
+    "t",
+    "lib/features/auth/screens/signup_screen.dart",
+    282
+   ]
+  ],
+  "byContinuingYouAgreeToOur": [
+   [
+    "t",
+    "lib/features/auth/screens/signup_screen.dart",
+    337
+   ]
+  ],
+  "termsOfUse": [
+   [
+    "t",
+    "lib/features/auth/screens/signup_screen.dart",
+    339
+   ]
+  ],
+  "andConnector": [
+   [
+    "t",
+    "lib/features/auth/screens/signup_screen.dart",
+    343
+   ]
+  ],
+  "privacyPolicy": [
+   [
+    "t",
+    "lib/features/auth/screens/signup_screen.dart",
+    345
+   ]
+  ],
+  "showPassword": [
+   [
+    "t",
+    "lib/features/auth/widgets/auth_field.dart",
+    60
+   ]
+  ],
+  "hidePassword": [
+   [
+    "t",
+    "lib/features/auth/widgets/auth_field.dart",
+    60
+   ]
+  ],
+  "completedCourseShareText": [
+   [
+    "t",
+    "lib/features/certificate/screens/certificate_screen.dart",
+    71
+   ]
+  ],
+  "myCertificateSubject": [
+   [
+    "t",
+    "lib/features/certificate/screens/certificate_screen.dart",
+    72
+   ]
+  ],
+  "couldNotShareCertificate": [
+   [
+    "t",
+    "lib/features/certificate/screens/certificate_screen.dart",
+    82
+   ]
+  ],
+  "certificateTitle": [
+   [
+    "t",
+    "lib/features/certificate/screens/certificate_screen.dart",
+    108
+   ]
+  ],
+  "failedToLoadProgress": [
+   [
+    "t",
+    "lib/features/certificate/screens/certificate_screen.dart",
+    127
+   ],
+   [
+    "t",
+    "lib/features/quiz/screens/quiz_history_screen.dart",
+    52
+   ]
+  ],
+  "certOfCompletion": [
+   [
+    "t",
+    "lib/features/certificate/screens/certificate_screen.dart",
+    211
+   ]
+  ],
+  "certLocked": [
+   [
+    "t",
+    "lib/features/certificate/screens/certificate_screen.dart",
+    212
+   ]
+  ],
+  "student": [
+   [
+    "t",
+    "lib/features/certificate/screens/certificate_screen.dart",
+    238
+   ],
+   [
+    "t",
+    "lib/features/profile/screens/profile_screen.dart",
+    666
+   ]
+  ],
+  "hasSuccessfullyCompleted": [
+   [
+    "tv",
+    "lib/features/certificate/screens/certificate_screen.dart",
+    248
+   ]
+  ],
+  "preparingEllipsis": [
+   [
+    "t",
+    "lib/features/certificate/screens/certificate_screen.dart",
+    278
+   ]
+  ],
+  "shareCertificate": [
+   [
+    "t",
+    "lib/features/certificate/screens/certificate_screen.dart",
+    278
+   ]
+  ],
+  "requirements": [
+   [
+    "t",
+    "lib/features/certificate/screens/certificate_screen.dart",
+    295
+   ]
+  ],
+  "studyAllParts": [
+   [
+    "tv",
+    "lib/features/certificate/screens/certificate_screen.dart",
+    306
+   ]
+  ],
+  "passQuizForNParts": [
+   [
+    "tv",
+    "lib/features/certificate/screens/certificate_screen.dart",
+    319
+   ]
+  ],
+  "keepStudyingBody": [
+   [
+    "t",
+    "lib/features/certificate/screens/certificate_screen.dart",
+    345
+   ]
+  ],
+  "continueLearning": [
+   [
+    "t",
+    "lib/features/certificate/screens/certificate_screen.dart",
+    371
+   ]
+  ],
+  "lessons": [
+   [
+    "t",
+    "lib/features/course/screens/course_screen.dart",
+    55
+   ],
+   [
+    "t",
+    "lib/features/course/screens/seerah_hub_screen.dart",
+    47
+   ]
+  ],
+  "searchPartsEllipsis": [
+   [
+    "t",
+    "lib/features/course/screens/course_screen.dart",
+    70
+   ]
+  ],
+  "nOfNCompleted": [
+   [
+    "tv",
+    "lib/features/course/screens/course_screen.dart",
+    111
+   ]
+  ],
+  "noPartsFound": [
+   [
+    "t",
+    "lib/features/course/screens/course_screen.dart",
+    162
+   ]
+  ],
+  "tryDifferentSearch": [
+   [
+    "t",
+    "lib/features/course/screens/course_screen.dart",
+    163
+   ]
+  ],
+  "nPartsSuffix": [
+   [
+    "tv",
+    "lib/features/course/screens/course_screen.dart",
+    256
+   ],
+   [
+    "tv",
+    "lib/features/profiles/screens/profiles_screen.dart",
+    409
+   ]
+  ],
+  "watchPartN": [
+   [
+    "tv",
+    "lib/features/course/screens/part_screen.dart",
+    87
+   ],
+   [
+    "tv",
+    "lib/features/course/screens/part_screen.dart",
+    384
+   ]
+  ],
+  "briefingPartN": [
+   [
+    "tv",
+    "lib/features/course/screens/part_screen.dart",
+    93
+   ]
+  ],
+  "keyFactsPartN": [
+   [
+    "tv",
+    "lib/features/course/screens/part_screen.dart",
+    99
+   ]
+  ],
+  "readPartN": [
+   [
+    "tv",
+    "lib/features/course/screens/part_screen.dart",
+    105
+   ],
+   [
+    "tv",
+    "lib/features/course/screens/part_screen.dart",
+    429
+   ]
+  ],
+  "flashcardsPartN": [
+   [
+    "tv",
+    "lib/features/course/screens/part_screen.dart",
+    111
+   ],
+   [
+    "tv",
+    "lib/features/course/screens/part_screen.dart",
+    451
+   ]
+  ],
+  "quizPartN": [
+   [
+    "tv",
+    "lib/features/course/screens/part_screen.dart",
+    117
+   ],
+   [
+    "tv",
+    "lib/features/course/screens/part_screen.dart",
+    464
+   ]
+  ],
+  "visuals": [
+   [
+    "t",
+    "lib/features/course/screens/part_screen.dart",
+    123
+   ],
+   [
+    "t",
+    "lib/features/course/screens/part_screen.dart",
+    129
+   ],
+   [
+    "t",
+    "lib/features/course/screens/part_screen.dart",
+    150
+   ],
+   [
+    "t",
+    "lib/features/course/screens/part_screen.dart",
+    436
+   ],
+   [
+    "t",
+    "lib/features/course/screens/part_screen.dart",
+    440
+   ]
+  ],
+  "audioPartN": [
+   [
+    "tv",
+    "lib/features/course/screens/part_screen.dart",
+    135
+   ]
+  ],
+  "assetNotAvailableGeneric": [
+   [
+    "tv",
+    "lib/features/course/screens/part_screen.dart",
+    213
+   ]
+  ],
+  "partN": [
+   [
+    "tv",
+    "lib/features/course/screens/part_screen.dart",
+    323
+   ],
+   [
+    "tv",
+    "lib/features/course/screens/part_screen.dart",
+    987
+   ],
+   [
+    "tv",
+    "lib/features/course/screens/part_screen.dart",
+    1325
+   ],
+   [
+    "tv",
+    "lib/features/course/screens/part_screen.dart",
+    1367
+   ]
+  ],
+  "watch": [
+   [
+    "t",
+    "lib/features/course/screens/part_screen.dart",
+    380
+   ]
+  ],
+  "listen": [
+   [
+    "t",
+    "lib/features/course/screens/part_screen.dart",
+    391
+   ]
+  ],
+  "listenPartN": [
+   [
+    "tv",
+    "lib/features/course/screens/part_screen.dart",
+    398
+   ],
+   [
+    "tv",
+    "lib/features/course/screens/part_screen.dart",
+    410
+   ]
+  ],
+  "read": [
+   [
+    "t",
+    "lib/features/course/screens/part_screen.dart",
+    425
+   ]
+  ],
+  "flashcards": [
+   [
+    "t",
+    "lib/features/course/screens/part_screen.dart",
+    447
+   ]
+  ],
+  "quiz": [
+   [
+    "t",
+    "lib/features/course/screens/part_screen.dart",
+    460
+   ]
+  ],
+  "requiresFullAccessBody": [
+   [
+    "tv",
+    "lib/features/course/screens/part_screen.dart",
+    1029
+   ]
+  ],
+  "viewPlans": [
+   [
+    "t",
+    "lib/features/course/screens/part_screen.dart",
+    1059
+   ],
+   [
+    "t",
+    "lib/features/progress/screens/progress_screen.dart",
+    580
+   ],
+   [
+    "t",
+    "lib/features/shell/app_shell.dart",
+    287
+   ]
+  ],
+  "goBack": [
+   [
+    "t",
+    "lib/features/course/screens/part_screen.dart",
+    1073
+   ]
+  ],
+  "unlockFullAccessBodyPlain": [
+   [
+    "t",
+    "lib/features/course/screens/part_screen.dart",
+    1101
+   ]
+  ],
+  "unlockFullAccessBody": [
+   [
+    "tWithStorePrice",
+    "lib/features/course/screens/part_screen.dart",
+    1102
+   ]
+  ],
+  "continueFullCourse": [
+   [
+    "tv",
+    "lib/features/course/screens/part_screen.dart",
+    1114
+   ]
+  ],
+  "unlockFullAccess": [
+   [
+    "t",
+    "lib/features/course/screens/part_screen.dart",
+    1150
+   ],
+   [
+    "t",
+    "lib/features/shell/app_shell.dart",
+    253
+   ]
+  ],
+  "upNext": [
+   [
+    "t",
+    "lib/features/course/screens/part_screen.dart",
+    1214
+   ],
+   [
+    "t",
+    "lib/features/course/widgets/continue_learning_card.dart",
+    54
+   ]
+  ],
+  "getTheFullCourse": [
+   [
+    "t",
+    "lib/features/course/screens/part_screen.dart",
+    1306
+   ]
+  ],
+  "resources": [
+   [
+    "t",
+    "lib/features/course/screens/seerah_hub_screen.dart",
+    53
+   ],
+   [
+    "t",
+    "lib/features/resources/screens/resources_screen.dart",
+    150
+   ]
+  ],
+  "references": [
+   [
+    "t",
+    "lib/features/course/screens/seerah_hub_screen.dart",
+    59
+   ],
+   [
+    "t",
+    "lib/features/reference/screens/reference_screen.dart",
+    30
+   ]
+  ],
+  "navProgress": [
+   [
+    "t",
+    "lib/features/course/screens/seerah_hub_screen.dart",
+    65
+   ]
+  ],
+  "navSeerah": [
+   [
+    "t",
+    "lib/features/course/screens/seerah_hub_screen.dart",
+    75
+   ],
+   [
+    "t",
+    "lib/features/shell/app_shell.dart",
+    180
+   ],
+   [
+    "t",
+    "lib/features/shell/app_shell.dart",
+    181
+   ]
+  ],
+  "freeSample": [
+   [
+    "t",
+    "lib/features/course/screens/seerah_hub_screen.dart",
+    110
+   ]
+  ],
+  "couldNotLoadAudio": [
+   [
+    "t",
+    "lib/features/course/widgets/audio_tab.dart",
+    118
+   ]
+  ],
+  "audioPlaybackError": [
+   [
+    "t",
+    "lib/features/course/widgets/audio_tab.dart",
+    138
+   ]
+  ],
+  "audioNotAvailableYet": [
+   [
+    "t",
+    "lib/features/course/widgets/audio_tab.dart",
+    168
+   ]
+  ],
+  "audioUnavailable": [
+   [
+    "t",
+    "lib/features/course/widgets/audio_tab.dart",
+    218
+   ]
+  ],
+  "audioLessonTitle": [
+   [
+    "t",
+    "lib/features/course/widgets/audio_tab.dart",
+    269
+   ]
+  ],
+  "audioLessonListenGo": [
+   [
+    "t",
+    "lib/features/course/widgets/audio_tab.dart",
+    276
+   ]
+  ],
+  "rewind15": [
+   [
+    "t",
+    "lib/features/course/widgets/audio_tab.dart",
+    323
+   ]
+  ],
+  "pause": [
+   [
+    "t",
+    "lib/features/course/widgets/audio_tab.dart",
+    346
+   ]
+  ],
+  "play": [
+   [
+    "t",
+    "lib/features/course/widgets/audio_tab.dart",
+    346
+   ]
+  ],
+  "forward15": [
+   [
+    "t",
+    "lib/features/course/widgets/audio_tab.dart",
+    365
+   ]
+  ],
+  "startHere": [
+   [
+    "t",
+    "lib/features/course/widgets/continue_learning_card.dart",
+    49
+   ]
+  ],
+  "freeStartHere": [
+   [
+    "t",
+    "lib/features/course/widgets/continue_learning_card.dart",
+    49
+   ]
+  ],
+  "resumeUnlockContinue": [
+   [
+    "t",
+    "lib/features/course/widgets/continue_learning_card.dart",
+    51
+   ]
+  ],
+  "continueLabel": [
+   [
+    "t",
+    "lib/features/course/widgets/continue_learning_card.dart",
+    53
+   ]
+  ],
+  "freePartStartDescription": [
+   [
+    "t",
+    "lib/features/course/widgets/continue_learning_card.dart",
+    118
+   ]
+  ],
+  "flashcardsUnavailable": [
+   [
+    "t",
+    "lib/features/course/widgets/flashcards_tab.dart",
+    71
+   ]
+  ],
+  "noFlashcardsForPart": [
+   [
+    "t",
+    "lib/features/course/widgets/flashcards_tab.dart",
+    88
+   ]
+  ],
+  "levelLabel": [
+   [
+    "t",
+    "lib/features/course/widgets/flashcards_tab.dart",
+    106
+   ]
+  ],
+  "easy": [
+   [
+    "t",
+    "lib/features/course/widgets/flashcards_tab.dart",
+    109
+   ]
+  ],
+  "medium": [
+   [
+    "t",
+    "lib/features/course/widgets/flashcards_tab.dart",
+    110
+   ]
+  ],
+  "hard": [
+   [
+    "t",
+    "lib/features/course/widgets/flashcards_tab.dart",
+    111
+   ]
+  ],
+  "countCards": [
+   [
+    "tv",
+    "lib/features/course/widgets/flashcards_tab.dart",
+    145
+   ]
+  ],
+  "restart": [
+   [
+    "t",
+    "lib/features/course/widgets/flashcards_tab.dart",
+    180
+   ]
+  ],
+  "flashcardAnswer": [
+   [
+    "t",
+    "lib/features/course/widgets/flashcards_tab.dart",
+    206
+   ]
+  ],
+  "flashcardQuestion": [
+   [
+    "t",
+    "lib/features/course/widgets/flashcards_tab.dart",
+    206
+   ]
+  ],
+  "doubleTapShowQuestion": [
+   [
+    "t",
+    "lib/features/course/widgets/flashcards_tab.dart",
+    208
+   ]
+  ],
+  "doubleTapRevealAnswer": [
+   [
+    "t",
+    "lib/features/course/widgets/flashcards_tab.dart",
+    208
+   ]
+  ],
+  "prev": [
+   [
+    "t",
+    "lib/features/course/widgets/flashcards_tab.dart",
+    243
+   ],
+   [
+    "t",
+    "lib/features/course/widgets/slides_tab.dart",
+    251
+   ]
+  ],
+  "done": [
+   [
+    "t",
+    "lib/features/course/widgets/flashcards_tab.dart",
+    249
+   ],
+   [
+    "t",
+    "lib/features/profiles/screens/profiles_screen.dart",
+    58
+   ]
+  ],
+  "next": [
+   [
+    "t",
+    "lib/features/course/widgets/flashcards_tab.dart",
+    249
+   ],
+   [
+    "t",
+    "lib/features/course/widgets/slides_tab.dart",
+    268
+   ],
+   [
+    "t",
+    "lib/features/onboarding/screens/intro_screen.dart",
+    223
+   ]
+  ],
+  "question": [
+   [
+    "t",
+    "lib/features/course/widgets/flashcards_tab.dart",
+    359
+   ]
+  ],
+  "answer": [
+   [
+    "t",
+    "lib/features/course/widgets/flashcards_tab.dart",
+    359
+   ]
+  ],
+  "tapToRevealAnswer": [
+   [
+    "t",
+    "lib/features/course/widgets/flashcards_tab.dart",
+    380
+   ]
+  ],
+  "showQuestion": [
+   [
+    "t",
+    "lib/features/course/widgets/flashcards_tab.dart",
+    447
+   ]
+  ],
+  "flipCard": [
+   [
+    "t",
+    "lib/features/course/widgets/flashcards_tab.dart",
+    447
+   ]
+  ],
+  "standard": [
+   [
+    "t",
+    "lib/features/course/widgets/infographics_tab.dart",
+    73
+   ]
+  ],
+  "concise": [
+   [
+    "t",
+    "lib/features/course/widgets/infographics_tab.dart",
+    74
+   ]
+  ],
+  "bentoGrid": [
+   [
+    "t",
+    "lib/features/course/widgets/infographics_tab.dart",
+    75
+   ]
+  ],
+  "pinchToZoom": [
+   [
+    "t",
+    "lib/features/course/widgets/infographics_tab.dart",
+    149
+   ],
+   [
+    "t",
+    "lib/features/course/widgets/mindmap_tab.dart",
+    61
+   ]
+  ],
+  "infographicsUnavailable": [
+   [
+    "t",
+    "lib/features/course/widgets/infographics_tab.dart",
+    187
+   ],
+   [
+    "t",
+    "lib/features/course/widgets/infographics_tab.dart",
+    223
+   ]
+  ],
+  "mindmapUnavailable": [
+   [
+    "t",
+    "lib/features/course/widgets/mindmap_tab.dart",
+    102
+   ]
+  ],
+  "quizUnavailable": [
+   [
+    "t",
+    "lib/features/course/widgets/quiz_tab.dart",
+    121
+   ]
+  ],
+  "noQuizForPartYet": [
+   [
+    "t",
+    "lib/features/course/widgets/quiz_tab.dart",
+    138
+   ]
+  ],
+  "questionXofY": [
+   [
+    "tv",
+    "lib/features/course/widgets/quiz_tab.dart",
+    162
+   ]
+  ],
+  "scoreLabel": [
+   [
+    "tv",
+    "lib/features/course/widgets/quiz_tab.dart",
+    167
+   ]
+  ],
+  "nextQuestion": [
+   [
+    "t",
+    "lib/features/course/widgets/quiz_tab.dart",
+    329
+   ]
+  ],
+  "seeResults": [
+   [
+    "t",
+    "lib/features/course/widgets/quiz_tab.dart",
+    329
+   ]
+  ],
+  "submitAnswer": [
+   [
+    "t",
+    "lib/features/course/widgets/quiz_tab.dart",
+    333
+   ]
+  ],
+  "wellDone": [
+   [
+    "t",
+    "lib/features/course/widgets/quiz_tab.dart",
+    384
+   ]
+  ],
+  "keepGoing": [
+   [
+    "t",
+    "lib/features/course/widgets/quiz_tab.dart",
+    384
+   ]
+  ],
+  "scoreOutOfCorrect": [
+   [
+    "tv",
+    "lib/features/course/widgets/quiz_tab.dart",
+    389
+   ]
+  ],
+  "passedWithPct": [
+   [
+    "tv",
+    "lib/features/course/widgets/quiz_tab.dart",
+    394
+   ]
+  ],
+  "need80ToPass": [
+   [
+    "t",
+    "lib/features/course/widgets/quiz_tab.dart",
+    394
+   ]
+  ],
+  "tryAgain": [
+   [
+    "t",
+    "lib/features/course/widgets/quiz_tab.dart",
+    407
+   ],
+   [
+    "t",
+    "lib/features/quiz/screens/quiz_history_screen.dart",
+    195
+   ]
+  ],
+  "jumpToSection": [
+   [
+    "t",
+    "lib/features/course/widgets/read_tab.dart",
+    418
+   ]
+  ],
+  "failedToLoadContent": [
+   [
+    "t",
+    "lib/features/course/widgets/read_tab.dart",
+    497
+   ]
+  ],
+  "sectionNotAvailable": [
+   [
+    "tv",
+    "lib/features/course/widgets/read_tab.dart",
+    629
+   ]
+  ],
+  "welcomeCourseHeadline": [
+   [
+    "t",
+    "lib/features/course/widgets/seerah_welcome_intro.dart",
+    45
+   ],
+   [
+    "t",
+    "lib/features/home/screens/welcome_screen.dart",
+    218
+   ]
+  ],
+  "welcomeTagline": [
+   [
+    "t",
+    "lib/features/course/widgets/seerah_welcome_intro.dart",
+    57
+   ],
+   [
+    "t",
+    "lib/features/home/screens/welcome_screen.dart",
+    235
+   ]
+  ],
+  "welcomeSubtext": [
+   [
+    "t",
+    "lib/features/course/widgets/seerah_welcome_intro.dart",
+    69
+   ],
+   [
+    "t",
+    "lib/features/home/screens/welcome_screen.dart",
+    252
+   ]
+  ],
+  "featureWatchListenRead": [
+   [
+    "t",
+    "lib/features/course/widgets/seerah_welcome_intro.dart",
+    81
+   ],
+   [
+    "t",
+    "lib/features/home/screens/welcome_screen.dart",
+    269
+   ]
+  ],
+  "featureWatchListenReadDetail": [
+   [
+    "t",
+    "lib/features/course/widgets/seerah_welcome_intro.dart",
+    82
+   ],
+   [
+    "t",
+    "lib/features/home/screens/welcome_screen.dart",
+    270
+   ]
+  ],
+  "featurePracticeReview": [
+   [
+    "t",
+    "lib/features/course/widgets/seerah_welcome_intro.dart",
+    88
+   ],
+   [
+    "t",
+    "lib/features/home/screens/welcome_screen.dart",
+    276
+   ]
+  ],
+  "featurePracticeReviewDetail": [
+   [
+    "t",
+    "lib/features/course/widgets/seerah_welcome_intro.dart",
+    89
+   ],
+   [
+    "t",
+    "lib/features/home/screens/welcome_screen.dart",
+    277
+   ]
+  ],
+  "featureTrackProgress": [
+   [
+    "t",
+    "lib/features/course/widgets/seerah_welcome_intro.dart",
+    95
+   ],
+   [
+    "t",
+    "lib/features/home/screens/welcome_screen.dart",
+    283
+   ]
+  ],
+  "featureTrackProgressDetail": [
+   [
+    "t",
+    "lib/features/course/widgets/seerah_welcome_intro.dart",
+    96
+   ],
+   [
+    "t",
+    "lib/features/home/screens/welcome_screen.dart",
+    284
+   ]
+  ],
+  "welcomeStartFree": [
+   [
+    "t",
+    "lib/features/course/widgets/seerah_welcome_intro.dart",
+    115
+   ],
+   [
+    "t",
+    "lib/features/home/screens/welcome_screen.dart",
+    323
+   ]
+  ],
+  "welcomeStartFull": [
+   [
+    "t",
+    "lib/features/course/widgets/seerah_welcome_intro.dart",
+    138
+   ],
+   [
+    "t",
+    "lib/features/home/screens/welcome_screen.dart",
+    353
+   ]
+  ],
+  "welcomeAlreadyAccess": [
+   [
+    "t",
+    "lib/features/course/widgets/seerah_welcome_intro.dart",
+    158
+   ],
+   [
+    "t",
+    "lib/features/home/screens/welcome_screen.dart",
+    374
+   ]
+  ],
+  "slidesUnavailable": [
+   [
+    "t",
+    "lib/features/course/widgets/slides_tab.dart",
+    57
+   ]
+  ],
+  "presented": [
+   [
+    "t",
+    "lib/features/course/widgets/slides_tab.dart",
+    69
+   ]
+  ],
+  "detailed": [
+   [
+    "t",
+    "lib/features/course/widgets/slides_tab.dart",
+    70
+   ]
+  ],
+  "keyFacts": [
+   [
+    "t",
+    "lib/features/course/widgets/slides_tab.dart",
+    71
+   ]
+  ],
+  "noSlidesForDeck": [
+   [
+    "t",
+    "lib/features/course/widgets/slides_tab.dart",
+    85
+   ]
+  ],
+  "swipeToNavigate": [
+   [
+    "t",
+    "lib/features/course/widgets/slides_tab.dart",
+    262
+   ]
+  ],
+  "unableToLoadVideoConnection": [
+   [
+    "t",
+    "lib/features/course/widgets/video_tab.dart",
+    35
+   ]
+  ],
+  "unableToLoadVideoSub": [
+   [
+    "t",
+    "lib/features/course/widgets/video_tab.dart",
+    36
+   ]
+  ],
+  "videoNotAvailableYet": [
+   [
+    "t",
+    "lib/features/course/widgets/video_tab.dart",
+    44
+   ],
+   [
+    "t",
+    "lib/features/course/widgets/video_tab.dart",
+    393
+   ]
+  ],
+  "videoPlaybackError": [
+   [
+    "t",
+    "lib/features/course/widgets/video_tab.dart",
+    231
+   ],
+   [
+    "t",
+    "lib/features/course/widgets/video_tab.dart",
+    342
+   ]
+  ],
+  "couldNotInitVideo": [
+   [
+    "t",
+    "lib/features/course/widgets/video_tab.dart",
+    369
+   ]
+  ],
+  "studyMaterials": [
+   [
+    "t",
+    "lib/features/course/widgets/video_tab.dart",
+    518
+   ]
+  ],
+  "slides": [
+   [
+    "t",
+    "lib/features/course/widgets/visuals_tab.dart",
+    38
+   ]
+  ],
+  "infographics": [
+   [
+    "t",
+    "lib/features/course/widgets/visuals_tab.dart",
+    39
+   ]
+  ],
+  "mindmap": [
+   [
+    "t",
+    "lib/features/course/widgets/visuals_tab.dart",
+    42
+   ]
+  ],
+  "notAvailable": [
+   [
+    "t",
+    "lib/features/course/widgets/visuals_tab.dart",
+    46
+   ]
+  ],
+  "welcomeTitleLine1": [
+   [
+    "t",
+    "lib/features/dashboard/screens/dashboard_screen.dart",
+    46
+   ],
+   [
+    "t",
+    "lib/features/home/screens/welcome_screen.dart",
+    162
+   ]
+  ],
+  "prayerTimesUnavailable": [
+   [
+    "t",
+    "lib/features/dashboard/screens/dashboard_screen.dart",
+    133
+   ]
+  ],
+  "continuePartNamed": [
+   [
+    "tv",
+    "lib/features/dashboard/screens/dashboard_screen.dart",
+    295
+   ]
+  ],
+  "markAsRead": [
+   [
+    "t",
+    "lib/features/dua_library/screens/dua_entry_detail_screen.dart",
+    164
+   ]
+  ],
+  "duaRepeatTimes": [
+   [
+    "tv",
+    "lib/features/dua_library/screens/dua_entry_detail_screen.dart",
+    230
+   ]
+  ],
+  "duaTranslationPending": [
+   [
+    "t",
+    "lib/features/dua_library/screens/dua_entry_detail_screen.dart",
+    366
+   ]
+  ],
+  "duaTabTitle": [
+   [
+    "t",
+    "lib/features/dua_library/screens/dua_library_home_screen.dart",
+    32
+   ],
+   [
+    "t",
+    "lib/features/shell/app_shell.dart",
+    171
+   ],
+   [
+    "t",
+    "lib/features/shell/app_shell.dart",
+    172
+   ]
+  ],
+  "searchDuas": [
+   [
+    "t",
+    "lib/features/dua_library/screens/dua_library_home_screen.dart",
+    43
+   ]
+  ],
+  "favorites": [
+   [
+    "t",
+    "lib/features/dua_library/screens/dua_library_home_screen.dart",
+    54
+   ]
+  ],
+  "forLovedOnes": [
+   [
+    "t",
+    "lib/features/dua_library/screens/dua_library_home_screen.dart",
+    89
+   ]
+  ],
+  "forLovedOnesSubtitle": [
+   [
+    "t",
+    "lib/features/dua_library/screens/dua_library_home_screen.dart",
+    90
+   ]
+  ],
+  "duasAndDhikr": [
+   [
+    "t",
+    "lib/features/dua_library/screens/dua_library_home_screen.dart",
+    98
+   ],
+   [
+    "t",
+    "lib/features/dua_library/screens/dua_sections_screen.dart",
+    78
+   ]
+  ],
+  "duasAndDhikrSubtitle": [
+   [
+    "t",
+    "lib/features/dua_library/screens/dua_library_home_screen.dart",
+    99
+   ]
+  ],
+  "nTopics": [
+   [
+    "tv",
+    "lib/features/dua_library/screens/dua_sections_screen.dart",
+    46
+   ]
+  ],
+  "nCategories": [
+   [
+    "tv",
+    "lib/features/dua_library/screens/dua_sections_screen.dart",
+    104
+   ]
+  ],
+  "duaComingSoon": [
+   [
+    "t",
+    "lib/features/dua_library/screens/dua_subcategory_screen.dart",
+    57
+   ]
+  ],
+  "purchaseAlreadyProcessing": [
+   [
+    "t",
+    "lib/features/home/screens/landing_screen.dart",
+    174
+   ],
+   [
+    "t",
+    "lib/features/pricing/screens/pricing_screen.dart",
+    162
+   ]
+  ],
+  "purchaseCancelled": [
+   [
+    "t",
+    "lib/features/home/screens/landing_screen.dart",
+    204
+   ],
+   [
+    "t",
+    "lib/features/pricing/screens/pricing_screen.dart",
+    193
+   ]
+  ],
+  "noPurchasesToRestore": [
+   [
+    "t",
+    "lib/features/home/screens/landing_screen.dart",
+    209
+   ],
+   [
+    "t",
+    "lib/features/pricing/screens/pricing_screen.dart",
+    198
+   ]
+  ],
+  "jazakAllahKhayran": [
+   [
+    "t",
+    "lib/features/home/screens/landing_screen.dart",
+    263
+   ],
+   [
+    "t",
+    "lib/features/pricing/screens/pricing_screen.dart",
+    251
+   ]
+  ],
+  "purchaseSuccessBody": [
+   [
+    "t",
+    "lib/features/home/screens/landing_screen.dart",
+    272
+   ],
+   [
+    "t",
+    "lib/features/pricing/screens/pricing_screen.dart",
+    260
+   ]
+  ],
+  "startLearning": [
+   [
+    "t",
+    "lib/features/home/screens/landing_screen.dart",
+    298
+   ],
+   [
+    "t",
+    "lib/features/pricing/screens/pricing_screen.dart",
+    286
+   ]
+  ],
+  "planHeadline": [
+   [
+    "t",
+    "lib/features/home/screens/landing_screen.dart",
+    375
+   ],
+   [
+    "t",
+    "lib/features/pricing/screens/pricing_screen.dart",
+    345
+   ]
+  ],
+  "planScreenSubtitle": [
+   [
+    "t",
+    "lib/features/home/screens/landing_screen.dart",
+    386
+   ],
+   [
+    "t",
+    "lib/features/pricing/screens/pricing_screen.dart",
+    357
+   ]
+  ],
+  "getLifetimeAccessCta": [
+   [
+    "t",
+    "lib/features/home/screens/landing_screen.dart",
+    490
+   ],
+   [
+    "t",
+    "lib/features/pricing/screens/pricing_screen.dart",
+    458
+   ]
+  ],
+  "subscribeMonthlyCta": [
+   [
+    "t",
+    "lib/features/home/screens/landing_screen.dart",
+    491
+   ],
+   [
+    "t",
+    "lib/features/pricing/screens/pricing_screen.dart",
+    459
+   ]
+  ],
+  "instantAccess": [
+   [
+    "t",
+    "lib/features/home/screens/landing_screen.dart",
+    520
+   ],
+   [
+    "t",
+    "lib/features/pricing/screens/pricing_screen.dart",
+    487
+   ]
+  ],
+  "whatsIncluded": [
+   [
+    "t",
+    "lib/features/home/screens/landing_screen.dart",
+    563
+   ],
+   [
+    "t",
+    "lib/features/pricing/screens/pricing_screen.dart",
+    534
+   ]
+  ],
+  "includedVideos": [
+   [
+    "t",
+    "lib/features/home/screens/landing_screen.dart",
+    576
+   ]
+  ],
+  "includedNotes": [
+   [
+    "t",
+    "lib/features/home/screens/landing_screen.dart",
+    580
+   ]
+  ],
+  "includedQuizzes": [
+   [
+    "t",
+    "lib/features/home/screens/landing_screen.dart",
+    582
+   ]
+  ],
+  "includedProgress": [
+   [
+    "t",
+    "lib/features/home/screens/landing_screen.dart",
+    585
+   ]
+  ],
+  "noAccountRequired": [
+   [
+    "t",
+    "lib/features/home/screens/landing_screen.dart",
+    653
+   ]
+  ],
+  "restorePurchases": [
+   [
+    "t",
+    "lib/features/home/screens/landing_screen.dart",
+    694
+   ],
+   [
+    "t",
+    "lib/features/pricing/screens/pricing_screen.dart",
+    705
+   ],
+   [
+    "t",
+    "lib/features/profile/screens/account_screen.dart",
+    71
+   ],
+   [
+    "t",
+    "lib/features/profile/screens/profile_screen.dart",
+    209
+   ]
+  ],
+  "perMonth": [
+   [
+    "t",
+    "lib/features/home/screens/landing_screen.dart",
+    938
+   ],
+   [
+    "t",
+    "lib/features/pricing/screens/pricing_screen.dart",
+    878
+   ],
+   [
+    "t",
+    "lib/features/profile/screens/profile_screen.dart",
+    741
+   ]
+  ],
+  "part1AlwaysFree": [
+   [
+    "t",
+    "lib/features/home/screens/landing_screen.dart",
+    1055
+   ],
+   [
+    "t",
+    "lib/features/pricing/screens/pricing_screen.dart",
+    636
+   ]
+  ],
+  "part1NoAccountNeeded": [
+   [
+    "t",
+    "lib/features/home/screens/landing_screen.dart",
+    1064
+   ]
+  ],
+  "checkConnectionRetry": [
+   [
+    "t",
+    "lib/features/home/screens/landing_screen.dart",
+    1145
+   ]
+  ],
+  "welcomeRestoreSuccess": [
+   [
+    "t",
+    "lib/features/home/screens/welcome_screen.dart",
+    55
+   ]
+  ],
+  "welcomeRestoreNone": [
+   [
+    "t",
+    "lib/features/home/screens/welcome_screen.dart",
+    71
+   ]
+  ],
+  "welcomeRestoreError": [
+   [
+    "t",
+    "lib/features/home/screens/welcome_screen.dart",
+    130
+   ]
+  ],
+  "welcomeReturning": [
+   [
+    "t",
+    "lib/features/home/screens/welcome_screen.dart",
+    179
+   ]
+  ],
+  "welcomeRestore": [
+   [
+    "t",
+    "lib/features/home/screens/welcome_screen.dart",
+    408
+   ]
+  ],
+  "faqWhatIncludedQ": [
+   [
+    "t",
+    "lib/features/pricing/screens/pricing_screen.dart",
+    74
+   ]
+  ],
+  "faqWhatIncludedA": [
+   [
+    "t",
+    "lib/features/pricing/screens/pricing_screen.dart",
+    74
+   ]
+  ],
+  "faqIsSubscriptionQ": [
+   [
+    "t",
+    "lib/features/pricing/screens/pricing_screen.dart",
+    76
+   ]
+  ],
+  "faqIsSubscriptionAPlain": [
+   [
+    "t",
+    "lib/features/pricing/screens/pricing_screen.dart",
+    78
+   ]
+  ],
+  "faqIsSubscriptionA": [
+   [
+    "tWithStorePrice",
+    "lib/features/pricing/screens/pricing_screen.dart",
+    79
+   ]
+  ],
+  "faqRefundGuaranteeQ": [
+   [
+    "t",
+    "lib/features/pricing/screens/pricing_screen.dart",
+    81
+   ]
+  ],
+  "faqPart1FreeQ": [
+   [
+    "t",
+    "lib/features/pricing/screens/pricing_screen.dart",
+    82
+   ]
+  ],
+  "faqPart1FreeA": [
+   [
+    "t",
+    "lib/features/pricing/screens/pricing_screen.dart",
+    82
+   ]
+  ],
+  "chooseYourPlan": [
+   [
+    "t",
+    "lib/features/pricing/screens/pricing_screen.dart",
+    329
+   ]
+  ],
+  "youHaveFullAccess": [
+   [
+    "t",
+    "lib/features/pricing/screens/pricing_screen.dart",
+    373
+   ]
+  ],
+  "included100Videos": [
+   [
+    "t",
+    "lib/features/pricing/screens/pricing_screen.dart",
+    547
+   ]
+  ],
+  "includedReadingNotes": [
+   [
+    "t",
+    "lib/features/pricing/screens/pricing_screen.dart",
+    549
+   ]
+  ],
+  "includedQuizzesFlashcards": [
+   [
+    "t",
+    "lib/features/pricing/screens/pricing_screen.dart",
+    550
+   ]
+  ],
+  "includedProgress8Eras": [
+   [
+    "t",
+    "lib/features/pricing/screens/pricing_screen.dart",
+    551
+   ]
+  ],
+  "includedSlidesMindmaps": [
+   [
+    "t",
+    "lib/features/pricing/screens/pricing_screen.dart",
+    552
+   ]
+  ],
+  "includedLifetimeOption": [
+   [
+    "t",
+    "lib/features/pricing/screens/pricing_screen.dart",
+    555
+   ]
+  ],
+  "wantToPreviewFirst": [
+   [
+    "t",
+    "lib/features/pricing/screens/pricing_screen.dart",
+    593
+   ]
+  ],
+  "watchPart1FreeNoPurchase": [
+   [
+    "t",
+    "lib/features/pricing/screens/pricing_screen.dart",
+    645
+   ]
+  ],
+  "pricingQuestions": [
+   [
+    "t",
+    "lib/features/pricing/screens/pricing_screen.dart",
+    667
+   ]
+  ],
+  "couldNotRestore": [
+   [
+    "t",
+    "lib/features/pricing/screens/pricing_screen.dart",
+    698
+   ]
+  ],
+  "checkConnectionRetrySupport": [
+   [
+    "t",
+    "lib/features/pricing/screens/pricing_screen.dart",
+    1012
+   ]
+  ],
+  "account": [
+   [
+    "t",
+    "lib/features/profile/screens/account_screen.dart",
+    27
+   ],
+   [
+    "t",
+    "lib/features/profile/screens/profile_screen.dart",
+    163
+   ],
+   [
+    "t",
+    "lib/features/shell/app_shell.dart",
+    189
+   ],
+   [
+    "t",
+    "lib/features/shell/app_shell.dart",
+    190
+   ]
+  ],
+  "changePassword": [
+   [
+    "t",
+    "lib/features/profile/screens/change_password_screen.dart",
+    94
+   ],
+   [
+    "t",
+    "lib/features/profile/screens/profile_screen.dart",
+    169
+   ],
+   [
+    "t",
+    "lib/features/profile/screens/profile_screen.dart",
+    436
+   ]
+  ],
+  "currentPassword": [
+   [
+    "t",
+    "lib/features/profile/screens/change_password_screen.dart",
+    108
+   ]
+  ],
+  "enterCurrentPassword": [
+   [
+    "t",
+    "lib/features/profile/screens/change_password_screen.dart",
+    109
+   ]
+  ],
+  "newPasswordField": [
+   [
+    "t",
+    "lib/features/profile/screens/change_password_screen.dart",
+    116
+   ]
+  ],
+  "atLeast8Chars": [
+   [
+    "t",
+    "lib/features/profile/screens/change_password_screen.dart",
+    117
+   ],
+   [
+    "t",
+    "lib/features/profile/screens/change_password_screen.dart",
+    124
+   ]
+  ],
+  "confirmNewPassword": [
+   [
+    "t",
+    "lib/features/profile/screens/change_password_screen.dart",
+    128
+   ]
+  ],
+  "reenterNewPassword": [
+   [
+    "t",
+    "lib/features/profile/screens/change_password_screen.dart",
+    129
+   ]
+  ],
+  "passwordsMatch": [
+   [
+    "t",
+    "lib/features/profile/screens/change_password_screen.dart",
+    140
+   ]
+  ],
+  "passwordsDontMatch": [
+   [
+    "t",
+    "lib/features/profile/screens/change_password_screen.dart",
+    140
+   ]
+  ],
+  "passwordUpdatedSuccess": [
+   [
+    "t",
+    "lib/features/profile/screens/change_password_screen.dart",
+    180
+   ]
+  ],
+  "saving": [
+   [
+    "t",
+    "lib/features/profile/screens/change_password_screen.dart",
+    197
+   ]
+  ],
+  "updatePasswordButton": [
+   [
+    "t",
+    "lib/features/profile/screens/change_password_screen.dart",
+    202
+   ]
+  ],
+  "contactUs": [
+   [
+    "t",
+    "lib/features/profile/screens/contact_us_screen.dart",
+    35
+   ],
+   [
+    "t",
+    "lib/features/profile/screens/profile_screen.dart",
+    236
+   ],
+   [
+    "t",
+    "lib/features/profile/screens/profile_screen.dart",
+    440
+   ]
+  ],
+  "contactUsSubtitle": [
+   [
+    "t",
+    "lib/features/profile/screens/contact_us_screen.dart",
+    49
+   ]
+  ],
+  "contactEmailCard": [
+   [
+    "t",
+    "lib/features/profile/screens/contact_us_screen.dart",
+    63
+   ]
+  ],
+  "contactResponseCard": [
+   [
+    "t",
+    "lib/features/profile/screens/contact_us_screen.dart",
+    71
+   ]
+  ],
+  "contactResponseTime": [
+   [
+    "t",
+    "lib/features/profile/screens/contact_us_screen.dart",
+    72
+   ]
+  ],
+  "sendUsAnEmail": [
+   [
+    "t",
+    "lib/features/profile/screens/contact_us_screen.dart",
+    88
+   ]
+  ],
+  "couldNotOpenEmailApp": [
+   [
+    "tv",
+    "lib/features/profile/screens/contact_us_screen.dart",
+    112
+   ]
+  ],
+  "faqCatGettingStarted": [
+   [
+    "t",
+    "lib/features/profile/screens/help_faq_screen.dart",
+    25
+   ]
+  ],
+  "faqQAccess": [
+   [
+    "t",
+    "lib/features/profile/screens/help_faq_screen.dart",
+    29
+   ]
+  ],
+  "faqAAccess": [
+   [
+    "t",
+    "lib/features/profile/screens/help_faq_screen.dart",
+    29
+   ]
+  ],
+  "faqQIncludes": [
+   [
+    "t",
+    "lib/features/profile/screens/help_faq_screen.dart",
+    30
+   ]
+  ],
+  "faqAIncludes": [
+   [
+    "t",
+    "lib/features/profile/screens/help_faq_screen.dart",
+    30
+   ]
+  ],
+  "faqCatCourseAccess": [
+   [
+    "t",
+    "lib/features/profile/screens/help_faq_screen.dart",
+    34
+   ]
+  ],
+  "faqQStructure": [
+   [
+    "t",
+    "lib/features/profile/screens/help_faq_screen.dart",
+    38
+   ]
+  ],
+  "faqAStructure": [
+   [
+    "t",
+    "lib/features/profile/screens/help_faq_screen.dart",
+    38
+   ]
+  ],
+  "faqQOrder": [
+   [
+    "t",
+    "lib/features/profile/screens/help_faq_screen.dart",
+    39
+   ]
+  ],
+  "faqAOrder": [
+   [
+    "t",
+    "lib/features/profile/screens/help_faq_screen.dart",
+    39
+   ]
+  ],
+  "faqCatAccountBilling": [
+   [
+    "t",
+    "lib/features/profile/screens/help_faq_screen.dart",
+    43
+   ]
+  ],
+  "faqQPayment": [
+   [
+    "t",
+    "lib/features/profile/screens/help_faq_screen.dart",
+    47
+   ]
+  ],
+  "faqAPayment": [
+   [
+    "t",
+    "lib/features/profile/screens/help_faq_screen.dart",
+    47
+   ]
+  ],
+  "faqQRefund": [
+   [
+    "t",
+    "lib/features/profile/screens/help_faq_screen.dart",
+    48
+   ]
+  ],
+  "faqARefund": [
+   [
+    "t",
+    "lib/features/profile/screens/help_faq_screen.dart",
+    48
+   ]
+  ],
+  "faqCatCertificate": [
+   [
+    "t",
+    "lib/features/profile/screens/help_faq_screen.dart",
+    52
+   ]
+  ],
+  "faqQCertHow": [
+   [
+    "t",
+    "lib/features/profile/screens/help_faq_screen.dart",
+    56
+   ]
+  ],
+  "faqACertHow": [
+   [
+    "t",
+    "lib/features/profile/screens/help_faq_screen.dart",
+    56
+   ]
+  ],
+  "faqQCertOfficial": [
+   [
+    "t",
+    "lib/features/profile/screens/help_faq_screen.dart",
+    57
+   ]
+  ],
+  "faqACertOfficial": [
+   [
+    "t",
+    "lib/features/profile/screens/help_faq_screen.dart",
+    57
+   ]
+  ],
+  "helpAndFaq": [
+   [
+    "t",
+    "lib/features/profile/screens/help_faq_screen.dart",
+    71
+   ],
+   [
+    "t",
+    "lib/features/profile/screens/profile_screen.dart",
+    228
+   ],
+   [
+    "t",
+    "lib/features/profile/screens/profile_screen.dart",
+    439
+   ]
+  ],
+  "helpFaqSubtitle": [
+   [
+    "t",
+    "lib/features/profile/screens/help_faq_screen.dart",
+    85
+   ]
+  ],
+  "legalLastUpdated": [
+   [
+    "tv",
+    "lib/features/profile/screens/legal_text_screen.dart",
+    86
+   ]
+  ],
+  "learnerProfile": [
+   [
+    "t",
+    "lib/features/profile/screens/profile_screen.dart",
+    134
+   ]
+  ],
+  "myProfile": [
+   [
+    "t",
+    "lib/features/profile/screens/profile_screen.dart",
+    139
+   ]
+  ],
+  "tapToSwitchLearner": [
+   [
+    "t",
+    "lib/features/profile/screens/profile_screen.dart",
+    143
+   ]
+  ],
+  "manageProfiles": [
+   [
+    "t",
+    "lib/features/profile/screens/profile_screen.dart",
+    153
+   ],
+   [
+    "t",
+    "lib/features/profiles/screens/profiles_screen.dart",
+    38
+   ]
+  ],
+  "billingSubscription": [
+   [
+    "t",
+    "lib/features/profile/screens/profile_screen.dart",
+    188
+   ],
+   [
+    "t",
+    "lib/features/profile/screens/profile_screen.dart",
+    438
+   ]
+  ],
+  "support": [
+   [
+    "t",
+    "lib/features/profile/screens/profile_screen.dart",
+    201
+   ]
+  ],
+  "welcomeTour": [
+   [
+    "t",
+    "lib/features/profile/screens/profile_screen.dart",
+    222
+   ]
+  ],
+  "legal": [
+   [
+    "t",
+    "lib/features/profile/screens/profile_screen.dart",
+    248
+   ]
+  ],
+  "deleteAccount": [
+   [
+    "t",
+    "lib/features/profile/screens/profile_screen.dart",
+    338
+   ],
+   [
+    "t",
+    "lib/features/profile/screens/profile_screen.dart",
+    536
+   ]
+  ],
+  "manageSubscription": [
+   [
+    "t",
+    "lib/features/profile/screens/profile_screen.dart",
+    371
+   ]
+  ],
+  "appleSubscriptionBody": [
+   [
+    "t",
+    "lib/features/profile/screens/profile_screen.dart",
+    372
+   ]
+  ],
+  "ok": [
+   [
+    "t",
+    "lib/features/profile/screens/profile_screen.dart",
+    376
+   ]
+  ],
+  "couldNotOpenPlayStore": [
+   [
+    "t",
+    "lib/features/profile/screens/profile_screen.dart",
+    419
+   ]
+  ],
+  "giftCourse": [
+   [
+    "t",
+    "lib/features/profile/screens/profile_screen.dart",
+    437
+   ]
+  ],
+  "signOutGuestWarning": [
+   [
+    "t",
+    "lib/features/profile/screens/profile_screen.dart",
+    458
+   ]
+  ],
+  "needToSignInAgain": [
+   [
+    "t",
+    "lib/features/profile/screens/profile_screen.dart",
+    459
+   ]
+  ],
+  "deleteAccountQuestion": [
+   [
+    "t",
+    "lib/features/profile/screens/profile_screen.dart",
+    500
+   ]
+  ],
+  "deleteAccountWarning": [
+   [
+    "t",
+    "lib/features/profile/screens/profile_screen.dart",
+    506
+   ]
+  ],
+  "appStoreCancelNote": [
+   [
+    "t",
+    "lib/features/profile/screens/profile_screen.dart",
+    514
+   ]
+  ],
+  "confirmYourPassword": [
+   [
+    "t",
+    "lib/features/profile/screens/profile_screen.dart",
+    521
+   ]
+  ],
+  "guest": [
+   [
+    "t",
+    "lib/features/profile/screens/profile_screen.dart",
+    641
+   ]
+  ],
+  "noAccountYet": [
+   [
+    "t",
+    "lib/features/profile/screens/profile_screen.dart",
+    665
+   ]
+  ],
+  "fullAccess": [
+   [
+    "t",
+    "lib/features/profile/screens/profile_screen.dart",
+    697
+   ]
+  ],
+  "freePlan": [
+   [
+    "t",
+    "lib/features/profile/screens/profile_screen.dart",
+    697
+   ]
+  ],
+  "lifetimeAccess": [
+   [
+    "t",
+    "lib/features/profile/screens/profile_screen.dart",
+    738
+   ],
+   [
+    "t",
+    "lib/features/profile/screens/profile_screen.dart",
+    737
+   ]
+  ],
+  "cancelsOn": [
+   [
+    "tv",
+    "lib/features/profile/screens/profile_screen.dart",
+    766
+   ]
+  ],
+  "renewsOn": [
+   [
+    "tv",
+    "lib/features/profile/screens/profile_screen.dart",
+    767
+   ]
+  ],
+  "billedViaAppStore": [
+   [
+    "t",
+    "lib/features/profile/screens/profile_screen.dart",
+    772
+   ]
+  ],
+  "billedViaPlayStore": [
+   [
+    "t",
+    "lib/features/profile/screens/profile_screen.dart",
+    773
+   ]
+  ],
+  "currentPlan": [
+   [
+    "t",
+    "lib/features/profile/screens/profile_screen.dart",
+    812
+   ]
+  ],
+  "familyPlan": [
+   [
+    "t",
+    "lib/features/profile/screens/profile_screen.dart",
+    822
+   ]
+  ],
+  "individualPlan": [
+   [
+    "t",
+    "lib/features/profile/screens/profile_screen.dart",
+    822
+   ]
+  ],
+  "createAccountOptional": [
+   [
+    "t",
+    "lib/features/profile/screens/profile_screen.dart",
+    900
+   ]
+  ],
+  "createAccountOptionalBody": [
+   [
+    "t",
+    "lib/features/profile/screens/profile_screen.dart",
+    909
+   ]
+  ],
+  "verifyYourEmail": [
+   [
+    "t",
+    "lib/features/profile/screens/profile_screen.dart",
+    982
+   ]
+  ],
+  "verificationEmailSent": [
+   [
+    "t",
+    "lib/features/profile/screens/profile_screen.dart",
+    992
+   ]
+  ],
+  "verifyEmailNeededBody": [
+   [
+    "t",
+    "lib/features/profile/screens/profile_screen.dart",
+    993
+   ]
+  ],
+  "resendEmail": [
+   [
+    "t",
+    "lib/features/profile/screens/profile_screen.dart",
+    1026
+   ]
+  ],
+  "versionLabel": [
+   [
+    "tv",
+    "lib/features/profile/screens/profile_screen.dart",
+    1397
+   ]
+  ],
+  "whosLearning": [
+   [
+    "t",
+    "lib/features/profiles/screens/profiles_screen.dart",
+    38
+   ]
+  ],
+  "accountSettings": [
+   [
+    "t",
+    "lib/features/profiles/screens/profiles_screen.dart",
+    50
+   ]
+  ],
+  "edit": [
+   [
+    "t",
+    "lib/features/profiles/screens/profiles_screen.dart",
+    58
+   ]
+  ],
+  "couldNotLoadProfiles": [
+   [
+    "t",
+    "lib/features/profiles/screens/profiles_screen.dart",
+    84
+   ]
+  ],
+  "tapProfileToRenameRemove": [
+   [
+    "t",
+    "lib/features/profiles/screens/profiles_screen.dart",
+    113
+   ]
+  ],
+  "newLearnerProfile": [
+   [
+    "t",
+    "lib/features/profiles/screens/profiles_screen.dart",
+    209
+   ]
+  ],
+  "avatarLabelSuffix": [
+   [
+    "tv",
+    "lib/features/profiles/screens/profiles_screen.dart",
+    233
+   ]
+  ],
+  "learnerName": [
+   [
+    "t",
+    "lib/features/profiles/screens/profiles_screen.dart",
+    265
+   ]
+  ],
+  "add": [
+   [
+    "t",
+    "lib/features/profiles/screens/profiles_screen.dart",
+    285
+   ]
+  ],
+  "addProfile": [
+   [
+    "t",
+    "lib/features/profiles/screens/profiles_screen.dart",
+    449
+   ]
+  ],
+  "editProfile": [
+   [
+    "t",
+    "lib/features/profiles/screens/profiles_screen.dart",
+    510
+   ]
+  ],
+  "name": [
+   [
+    "t",
+    "lib/features/profiles/screens/profiles_screen.dart",
+    518
+   ]
+  ],
+  "save": [
+   [
+    "t",
+    "lib/features/profiles/screens/profiles_screen.dart",
+    545
+   ]
+  ],
+  "deleteProfile": [
+   [
+    "t",
+    "lib/features/profiles/screens/profiles_screen.dart",
+    559
+   ],
+   [
+    "t",
+    "lib/features/profiles/screens/profiles_screen.dart",
+    603
+   ]
+  ],
+  "deleteProfileQuestion": [
+   [
+    "t",
+    "lib/features/profiles/screens/profiles_screen.dart",
+    591
+   ]
+  ],
+  "deleteProfileWarning": [
+   [
+    "tv",
+    "lib/features/profiles/screens/profiles_screen.dart",
+    594
+   ]
+  ],
+  "myProgressTitle": [
+   [
+    "t",
+    "lib/features/progress/screens/progress_screen.dart",
+    39
+   ]
+  ],
+  "courseMap": [
+   [
+    "t",
+    "lib/features/progress/screens/progress_screen.dart",
+    76
+   ]
+  ],
+  "quickLinks": [
+   [
+    "t",
+    "lib/features/progress/screens/progress_screen.dart",
+    94
+   ]
+  ],
+  "learningTips": [
+   [
+    "t",
+    "lib/features/progress/screens/progress_screen.dart",
+    100
+   ]
+  ],
+  "partsStudiedOfTotal": [
+   [
+    "tv",
+    "lib/features/progress/screens/progress_screen.dart",
+    152
+   ]
+  ],
+  "partsStudied": [
+   [
+    "t",
+    "lib/features/progress/screens/progress_screen.dart",
+    208
+   ],
+   [
+    "t",
+    "lib/features/progress/screens/progress_screen.dart",
+    266
+   ]
+  ],
+  "percentComplete": [
+   [
+    "tv",
+    "lib/features/progress/screens/progress_screen.dart",
+    217
+   ]
+  ],
+  "quizzesLabel": [
+   [
+    "t",
+    "lib/features/progress/screens/progress_screen.dart",
+    232
+   ],
+   [
+    "t",
+    "lib/features/resources/screens/resources_screen.dart",
+    596
+   ]
+  ],
+  "eras": [
+   [
+    "t",
+    "lib/features/progress/screens/progress_screen.dart",
+    238
+   ]
+  ],
+  "quizzesPassed": [
+   [
+    "t",
+    "lib/features/progress/screens/progress_screen.dart",
+    303
+   ]
+  ],
+  "locked": [
+   [
+    "t",
+    "lib/features/progress/screens/progress_screen.dart",
+    469
+   ]
+  ],
+  "unlockFullProgress": [
+   [
+    "t",
+    "lib/features/progress/screens/progress_screen.dart",
+    542
+   ]
+  ],
+  "unlockFullProgressBody": [
+   [
+    "tv",
+    "lib/features/progress/screens/progress_screen.dart",
+    554
+   ]
+  ],
+  "quizHistory": [
+   [
+    "t",
+    "lib/features/progress/screens/progress_screen.dart",
+    606
+   ]
+  ],
+  "seeAllScores": [
+   [
+    "t",
+    "lib/features/progress/screens/progress_screen.dart",
+    607
+   ]
+  ],
+  "certificate": [
+   [
+    "t",
+    "lib/features/progress/screens/progress_screen.dart",
+    613
+   ]
+  ],
+  "viewRequirements": [
+   [
+    "t",
+    "lib/features/progress/screens/progress_screen.dart",
+    614
+   ]
+  ],
+  "tipWatchFirstTitle": [
+   [
+    "t",
+    "lib/features/progress/screens/progress_screen.dart",
+    701
+   ]
+  ],
+  "tipWatchFirstBody": [
+   [
+    "t",
+    "lib/features/progress/screens/progress_screen.dart",
+    701
+   ]
+  ],
+  "tipListenGoTitle": [
+   [
+    "t",
+    "lib/features/progress/screens/progress_screen.dart",
+    702
+   ]
+  ],
+  "tipListenGoBody": [
+   [
+    "t",
+    "lib/features/progress/screens/progress_screen.dart",
+    702
+   ]
+  ],
+  "tipReadBriefingTitle": [
+   [
+    "t",
+    "lib/features/progress/screens/progress_screen.dart",
+    703
+   ]
+  ],
+  "tipReadBriefingBody": [
+   [
+    "t",
+    "lib/features/progress/screens/progress_screen.dart",
+    703
+   ]
+  ],
+  "tipStudySlidesTitle": [
+   [
+    "t",
+    "lib/features/progress/screens/progress_screen.dart",
+    704
+   ]
+  ],
+  "tipStudySlidesBody": [
+   [
+    "t",
+    "lib/features/progress/screens/progress_screen.dart",
+    704
+   ]
+  ],
+  "tipCheckMindmapTitle": [
+   [
+    "t",
+    "lib/features/progress/screens/progress_screen.dart",
+    706
+   ]
+  ],
+  "tipCheckMindmapBody": [
+   [
+    "t",
+    "lib/features/progress/screens/progress_screen.dart",
+    706
+   ]
+  ],
+  "tipReviewFlashcardsTitle": [
+   [
+    "t",
+    "lib/features/progress/screens/progress_screen.dart",
+    707
+   ]
+  ],
+  "tipReviewFlashcardsBody": [
+   [
+    "t",
+    "lib/features/progress/screens/progress_screen.dart",
+    707
+   ]
+  ],
+  "tipTestYourselfTitle": [
+   [
+    "t",
+    "lib/features/progress/screens/progress_screen.dart",
+    708
+   ]
+  ],
+  "tipTestYourselfBody": [
+   [
+    "t",
+    "lib/features/progress/screens/progress_screen.dart",
+    708
+   ]
+  ],
+  "tipGoInOrderTitle": [
+   [
+    "t",
+    "lib/features/progress/screens/progress_screen.dart",
+    709
+   ]
+  ],
+  "tipGoInOrderBody": [
+   [
+    "t",
+    "lib/features/progress/screens/progress_screen.dart",
+    709
+   ]
+  ],
+  "quizHistoryTitle": [
+   [
+    "t",
+    "lib/features/quiz/screens/quiz_history_screen.dart",
+    34
+   ]
+  ],
+  "noQuizzesTakenYet": [
+   [
+    "t",
+    "lib/features/quiz/screens/quiz_history_screen.dart",
+    76
+   ]
+  ],
+  "completePartQuizToSee": [
+   [
+    "t",
+    "lib/features/quiz/screens/quiz_history_screen.dart",
+    79
+   ]
+  ],
+  "attempted": [
+   [
+    "t",
+    "lib/features/quiz/screens/quiz_history_screen.dart",
+    107
+   ]
+  ],
+  "passed": [
+   [
+    "t",
+    "lib/features/quiz/screens/quiz_history_screen.dart",
+    109
+   ],
+   [
+    "t",
+    "lib/features/quiz/screens/quiz_history_screen.dart",
+    195
+   ]
+  ],
+  "avgScore": [
+   [
+    "t",
+    "lib/features/quiz/screens/quiz_history_screen.dart",
+    111
+   ]
+  ],
+  "sectionNotYetAvailable": [
+   [
+    "t",
+    "lib/features/reference/screens/reference_detail_screen.dart",
+    57
+   ]
+  ],
+  "familyHousehold": [
+   [
+    "t",
+    "lib/features/reference/screens/reference_detail_screen.dart",
+    121
+   ]
+  ],
+  "wivesChildrenHousehold": [
+   [
+    "t",
+    "lib/features/reference/screens/reference_detail_screen.dart",
+    122
+   ]
+  ],
+  "wivesOfProphet": [
+   [
+    "t",
+    "lib/features/reference/screens/reference_detail_screen.dart",
+    125
+   ]
+  ],
+  "hadChildrenWithProphet": [
+   [
+    "t",
+    "lib/features/reference/screens/reference_detail_screen.dart",
+    130
+   ]
+  ],
+  "childrenOfProphet": [
+   [
+    "t",
+    "lib/features/reference/screens/reference_detail_screen.dart",
+    136
+   ]
+  ],
+  "motherLabel": [
+   [
+    "tv",
+    "lib/features/reference/screens/reference_detail_screen.dart",
+    141
+   ]
+  ],
+  "historicalNote": [
+   [
+    "t",
+    "lib/features/reference/screens/reference_detail_screen.dart",
+    147
+   ]
+  ],
+  "rayhanaNote": [
+   [
+    "t",
+    "lib/features/reference/screens/reference_detail_screen.dart",
+    148
+   ]
+  ],
+  "timelineOfSeerah": [
+   [
+    "t",
+    "lib/features/reference/screens/reference_detail_screen.dart",
+    167
+   ]
+  ],
+  "datesApproximate": [
+   [
+    "t",
+    "lib/features/reference/screens/reference_detail_screen.dart",
+    168
+   ]
+  ],
+  "searchPeopleEllipsis": [
+   [
+    "t",
+    "lib/features/reference/screens/reference_detail_screen.dart",
+    314
+   ]
+  ],
+  "all": [
+   [
+    "t",
+    "lib/features/reference/screens/reference_detail_screen.dart",
+    334
+   ],
+   [
+    "t",
+    "lib/features/reference/screens/reference_detail_screen.dart",
+    598
+   ]
+  ],
+  "noResultsFound": [
+   [
+    "t",
+    "lib/features/reference/screens/reference_detail_screen.dart",
+    360
+   ],
+   [
+    "t",
+    "lib/features/reference/screens/reference_detail_screen.dart",
+    623
+   ]
+  ],
+  "battlesExpeditions": [
+   [
+    "t",
+    "lib/features/reference/screens/reference_detail_screen.dart",
+    392
+   ]
+  ],
+  "majorMilitaryEvents": [
+   [
+    "t",
+    "lib/features/reference/screens/reference_detail_screen.dart",
+    393
+   ]
+  ],
+  "miraclesAndSigns": [
+   [
+    "t",
+    "lib/features/reference/screens/reference_detail_screen.dart",
+    469
+   ]
+  ],
+  "verifiedNarrations": [
+   [
+    "t",
+    "lib/features/reference/screens/reference_detail_screen.dart",
+    470
+   ]
+  ],
+  "sourceVerification": [
+   [
+    "t",
+    "lib/features/reference/screens/reference_detail_screen.dart",
+    474
+   ]
+  ],
+  "sourceVerificationBody": [
+   [
+    "t",
+    "lib/features/reference/screens/reference_detail_screen.dart",
+    475
+   ]
+  ],
+  "searchTermsEllipsis": [
+   [
+    "t",
+    "lib/features/reference/screens/reference_detail_screen.dart",
+    579
+   ]
+  ],
+  "placesAndMaps": [
+   [
+    "t",
+    "lib/features/reference/screens/reference_detail_screen.dart",
+    709
+   ]
+  ],
+  "keyCitiesRoutes": [
+   [
+    "t",
+    "lib/features/reference/screens/reference_detail_screen.dart",
+    710
+   ]
+  ],
+  "tribesAndLineage": [
+   [
+    "t",
+    "lib/features/reference/screens/reference_detail_screen.dart",
+    745
+   ]
+  ],
+  "prophetLineageAndTribes": [
+   [
+    "t",
+    "lib/features/reference/screens/reference_detail_screen.dart",
+    746
+   ]
+  ],
+  "prophetLineageSummary": [
+   [
+    "t",
+    "lib/features/reference/screens/reference_detail_screen.dart",
+    749
+   ]
+  ],
+  "qurayshClansMakkah": [
+   [
+    "t",
+    "lib/features/reference/screens/reference_detail_screen.dart",
+    752
+   ]
+  ],
+  "majorTribesMadinahAnsar": [
+   [
+    "t",
+    "lib/features/reference/screens/reference_detail_screen.dart",
+    773
+   ]
+  ],
+  "jewishTribesMadinah": [
+   [
+    "t",
+    "lib/features/reference/screens/reference_detail_screen.dart",
+    784
+   ]
+  ],
+  "deepenUnderstanding": [
+   [
+    "t",
+    "lib/features/reference/screens/reference_screen.dart",
+    42
+   ]
+  ],
+  "resourceTypesStat": [
+   [
+    "tv",
+    "lib/features/resources/screens/resources_screen.dart",
+    192
+   ]
+  ],
+  "nPartsTapToOpen": [
+   [
+    "tv",
+    "lib/features/resources/screens/resources_screen.dart",
+    266
+   ]
+  ],
+  "nPassed": [
+   [
+    "tv",
+    "lib/features/resources/screens/resources_screen.dart",
+    448
+   ]
+  ],
+  "nViewedStudied": [
+   [
+    "tv",
+    "lib/features/resources/screens/resources_screen.dart",
+    450
+   ]
+  ],
+  "studied": [
+   [
+    "t",
+    "lib/features/resources/screens/resources_screen.dart",
+    587
+   ]
+  ],
+  "completed": [
+   [
+    "t",
+    "lib/features/resources/screens/resources_screen.dart",
+    590
+   ]
+  ],
+  "continueWatching": [
+   [
+    "t",
+    "lib/features/resources/screens/resources_screen.dart",
+    690
+   ]
+  ],
+  "navSalah": [
+   [
+    "t",
+    "lib/features/shell/app_shell.dart",
+    153
+   ],
+   [
+    "t",
+    "lib/features/shell/app_shell.dart",
+    154
+   ]
+  ],
+  "navQuran": [
+   [
+    "t",
+    "lib/features/shell/app_shell.dart",
+    162
+   ],
+   [
+    "t",
+    "lib/features/shell/app_shell.dart",
+    163
+   ]
+  ],
+  "lockedNavBody": [
+   [
+    "t",
+    "lib/features/shell/app_shell.dart",
+    261
+   ]
+  ],
+  "only": [
+   [
+    "t",
+    "lib/l10n/app_strings.dart",
+    4062
+   ]
+  ],
+  "tapToCount": [
+   [
+    "t",
+    "lib/features/dua_library/screens/dua_entry_detail_screen.dart",
+    353
+   ]
+  ],
+  "alreadyLearningPrompt": [
+   [
+    "t",
+    "lib/features/home/screens/landing_screen.dart",
+    721
+   ]
+  ]
+ },
+ "tv_keys": [
+  "assetNotAvailableGeneric",
+  "audioPartN",
+  "avatarLabelSuffix",
+  "briefingPartN",
+  "cancelsOn",
+  "continueFullCourse",
+  "continuePartNamed",
+  "couldNotOpenEmailApp",
+  "countCards",
+  "deleteProfileWarning",
+  "duaRepeatTimes",
+  "flashcardsPartN",
+  "hasSuccessfullyCompleted",
+  "iapPlansLoadedCount",
+  "keyFactsPartN",
+  "legalLastUpdated",
+  "listenPartN",
+  "motherLabel",
+  "nCategories",
+  "nOfNCompleted",
+  "nPartsSuffix",
+  "nPartsTapToOpen",
+  "nPassed",
+  "nTopics",
+  "nViewedStudied",
+  "partN",
+  "partsStudiedOfTotal",
+  "passQuizForNParts",
+  "passedWithPct",
+  "pendingPurchasesPlural",
+  "percentComplete",
+  "questionXofY",
+  "quizPartN",
+  "readPartN",
+  "renewsOn",
+  "requiresFullAccessBody",
+  "resourceTypesStat",
+  "scoreLabel",
+  "scoreOutOfCorrect",
+  "sectionNotAvailable",
+  "studyAllParts",
+  "unlockFullProgressBody",
+  "versionLabel",
+  "watchPartN"
+ ],
+ "price_keys": [
+  "faqIsSubscriptionA",
+  "unlockFullAccessBody"
+ ]
+}

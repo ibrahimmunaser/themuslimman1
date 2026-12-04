@@ -6,13 +6,14 @@ import 'package:shared_preferences/shared_preferences.dart';
 /// What one day's worship adds to the heart. The heart is full at
 /// [ImanHeartRules.full].
 ///
-/// Salah is the largest share. The five prayers alone fill most of the
-/// heart, and any one other act of worship fills the rest. Every other
+/// The five prayers together fill half the heart. Qur'an, tasbeeh, a
+/// Seerah lesson, and du'a for loved ones fill the rest. Every other
 /// source stops at its own limit, so no single one can fill the heart.
 class ImanHeartRules {
   static const full = 100;
 
-  static const perPrayer = 16;
+  /// 10 points each, so five prayers are exactly half of [full].
+  static const perPrayer = 10;
   static const prayers = 5;
 
   static const perVerse = 2;

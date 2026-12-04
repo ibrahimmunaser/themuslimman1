@@ -99,6 +99,32 @@ class PrayerPalette {
   /// Soft wash behind the highlighted row in the times list.
   final Color listTint;
 
+  /// Duha: teal morning sky over golden sand, with a gold Answer button.
+  static const duha = PrayerPalette(
+    primary: Color(0xFF1A8794),
+    deep: Color(0xFF0B5560),
+    accent: Color(0xFFE2B24C),
+    softAccent: Color(0xFFF6DC94),
+    gradientTop: Color(0xFF0B5E6B),
+    gradientMid: Color(0xFF3FA5AC),
+    gradientBottom: Color(0xFF8E6A2E),
+    onAccent: Color(0xFF3A2A0C),
+    listTint: Color(0xFF1A8794),
+  );
+
+  /// Qiyam: the deep teal of late night, with a gold Answer button.
+  static const qiyam = PrayerPalette(
+    primary: Color(0xFF14605C),
+    deep: Color(0xFF04161A),
+    accent: Color(0xFFD9AE52),
+    softAccent: Color(0xFFF0D590),
+    gradientTop: Color(0xFF020B0D),
+    gradientMid: Color(0xFF07262B),
+    gradientBottom: Color(0xFF020A0C),
+    onAccent: Color(0xFF1C1404),
+    listTint: Color(0xFF14605C),
+  );
+
   static PrayerPalette forPrayer(SalahPrayer prayer) {
     switch (prayer) {
       case SalahPrayer.fajr:

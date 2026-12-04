@@ -139,10 +139,13 @@ class SalahBootstrap {
       // The row chose something other than a full-screen reminder. The
       // notification for that choice was already scheduled on its own.
       if (!controller.settings.alertFor(prayer.name).usesFullScreen) return;
+      // Answered or already completed: never open this prayer's call again.
+      if (controller.callAlreadySettled(prayer)) return;
       if (incomingScreenOpen) return;
       incomingScreenOpen = true;
       try {
         final nav = await waitForNavigator();
+        if (controller.callAlreadySettled(prayer)) return;
         if (nav == null || !nav.mounted) {
           debugPrint(
             'Incoming salah screen skipped: navigator not ready '

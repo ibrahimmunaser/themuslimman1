@@ -1,0 +1,588 @@
+rtl-placeholder-edge: 146
+by lang: {'ar': 51, 'ur': 51, 'fa': 44}
+by source: {'app_strings': 107, 'salah.extraPhrases': 3, 'salah.templates': 29, 'quran_strings': 7}
+
+[ar] app_strings | continuePartNamed | L24
+   EN: Continue Part {n}: {title}
+   ar: تابع الجزء {n}: {title}
+   -> placeholder at start/end of RTL string (LTR value will jump sides)
+[ar] app_strings | nOfNCompleted | L39
+   EN: {done} of {total} parts completed
+   ar: {done} من {total} أجزاء مكتملة
+   -> placeholder at start/end of RTL string (LTR value will jump sides)
+[ar] app_strings | nPartsSuffix | L364
+   EN: {n} parts
+   ar: {n} جزء
+   -> placeholder at start/end of RTL string (LTR value will jump sides)
+[ur] app_strings | nPartsSuffix | L364
+   EN: {n} parts
+   ur: {n} حصے
+   -> placeholder at start/end of RTL string (LTR value will jump sides)
+[fa] app_strings | nPartsSuffix | L364
+   EN: {n} parts
+   fa: قطعات {n}
+   -> placeholder at start/end of RTL string (LTR value will jump sides)
+[ar] app_strings | refundInstantCancel | L876
+   EN: {refund}  ·  Instant access  ·  One-time payment
+   ar: {refund}  ·  وصول فوري  ·  دفعة واحدة
+   -> placeholder at start/end of RTL string (LTR value will jump sides)
+[ur] app_strings | refundInstantCancel | L876
+   EN: {refund}  ·  Instant access  ·  One-time payment
+   ur: {refund} · فوری رسائی · ایک بار ادائیگی
+   -> placeholder at start/end of RTL string (LTR value will jump sides)
+[fa] app_strings | refundInstantCancel | L876
+   EN: {refund}  ·  Instant access  ·  One-time payment
+   fa: {refund} · دسترسی فوری · پرداخت یکباره
+   -> placeholder at start/end of RTL string (LTR value will jump sides)
+[ar] app_strings | watchPartN | L1483
+   EN: Watch — Part {n}
+   ar: شاهد — الجزء {n}
+   -> placeholder at start/end of RTL string (LTR value will jump sides)
+[ur] app_strings | watchPartN | L1483
+   EN: Watch — Part {n}
+   ur: دیکھیں — حصہ {n}
+   -> placeholder at start/end of RTL string (LTR value will jump sides)
+[fa] app_strings | watchPartN | L1483
+   EN: Watch — Part {n}
+   fa: ساعت - قسمت {n}
+   -> placeholder at start/end of RTL string (LTR value will jump sides)
+[ar] app_strings | briefingPartN | L1488
+   EN: Briefing — Part {n}
+   ar: الموجز — الجزء {n}
+   -> placeholder at start/end of RTL string (LTR value will jump sides)
+[ur] app_strings | briefingPartN | L1488
+   EN: Briefing — Part {n}
+   ur: بریفنگ — حصہ {n}
+   -> placeholder at start/end of RTL string (LTR value will jump sides)
+[fa] app_strings | briefingPartN | L1488
+   EN: Briefing — Part {n}
+   fa: خلاصه - قسمت {n}
+   -> placeholder at start/end of RTL string (LTR value will jump sides)
+[ar] app_strings | keyFactsPartN | L1493
+   EN: Key Facts — Part {n}
+   ar: أهم الحقائق — الجزء {n}
+   -> placeholder at start/end of RTL string (LTR value will jump sides)
+[ur] app_strings | keyFactsPartN | L1493
+   EN: Key Facts — Part {n}
+   ur: کلیدی حقائق — حصہ {n}
+   -> placeholder at start/end of RTL string (LTR value will jump sides)
+[fa] app_strings | keyFactsPartN | L1493
+   EN: Key Facts — Part {n}
+   fa: حقایق کلیدی - قسمت {n}
+   -> placeholder at start/end of RTL string (LTR value will jump sides)
+[ar] app_strings | readPartN | L1498
+   EN: Read — Part {n}
+   ar: اقرأ — الجزء {n}
+   -> placeholder at start/end of RTL string (LTR value will jump sides)
+[ur] app_strings | readPartN | L1498
+   EN: Read — Part {n}
+   ur: پڑھیں — حصہ {n}
+   -> placeholder at start/end of RTL string (LTR value will jump sides)
+[fa] app_strings | readPartN | L1498
+   EN: Read — Part {n}
+   fa: بخوانید - قسمت {n}
+   -> placeholder at start/end of RTL string (LTR value will jump sides)
+[ar] app_strings | flashcardsPartN | L1503
+   EN: Flashcards — Part {n}
+   ar: البطاقات التعليمية — الجزء {n}
+   -> placeholder at start/end of RTL string (LTR value will jump sides)
+[ur] app_strings | flashcardsPartN | L1503
+   EN: Flashcards — Part {n}
+   ur: فلیش کارڈز - حصہ {n}
+   -> placeholder at start/end of RTL string (LTR value will jump sides)
+[fa] app_strings | flashcardsPartN | L1503
+   EN: Flashcards — Part {n}
+   fa: فلش کارت - قسمت {n}
+   -> placeholder at start/end of RTL string (LTR value will jump sides)
+[ar] app_strings | quizPartN | L1508
+   EN: Quiz — Part {n}
+   ar: الاختبار — الجزء {n}
+   -> placeholder at start/end of RTL string (LTR value will jump sides)
+[ur] app_strings | quizPartN | L1508
+   EN: Quiz — Part {n}
+   ur: کوئز - حصہ {n}
+   -> placeholder at start/end of RTL string (LTR value will jump sides)
+[fa] app_strings | quizPartN | L1508
+   EN: Quiz — Part {n}
+   fa: مسابقه - قسمت {n}
+   -> placeholder at start/end of RTL string (LTR value will jump sides)
+[ar] app_strings | slidesPartN | L1513
+   EN: Slides — Part {n}
+   ar: الشرائح — الجزء {n}
+   -> placeholder at start/end of RTL string (LTR value will jump sides)
+[ur] app_strings | slidesPartN | L1513
+   EN: Slides — Part {n}
+   ur: سلائیڈز — حصہ {n}
+   -> placeholder at start/end of RTL string (LTR value will jump sides)
+[fa] app_strings | slidesPartN | L1513
+   EN: Slides — Part {n}
+   fa: اسلایدها - قسمت {n}
+   -> placeholder at start/end of RTL string (LTR value will jump sides)
+[ar] app_strings | infographicsPartN | L1518
+   EN: Infographics — Part {n}
+   ar: الإنفوغرافيك — الجزء {n}
+   -> placeholder at start/end of RTL string (LTR value will jump sides)
+[ur] app_strings | infographicsPartN | L1518
+   EN: Infographics — Part {n}
+   ur: انفوگرافکس — حصہ {n}
+   -> placeholder at start/end of RTL string (LTR value will jump sides)
+[fa] app_strings | infographicsPartN | L1518
+   EN: Infographics — Part {n}
+   fa: اینفوگرافیک - قسمت {n}
+   -> placeholder at start/end of RTL string (LTR value will jump sides)
+[ar] app_strings | audioPartN | L1523
+   EN: Audio — Part {n}
+   ar: الصوت — الجزء {n}
+   -> placeholder at start/end of RTL string (LTR value will jump sides)
+[ur] app_strings | audioPartN | L1523
+   EN: Audio — Part {n}
+   ur: آڈیو - حصہ {n}
+   -> placeholder at start/end of RTL string (LTR value will jump sides)
+[fa] app_strings | audioPartN | L1523
+   EN: Audio — Part {n}
+   fa: صوتی — قسمت {n}
+   -> placeholder at start/end of RTL string (LTR value will jump sides)
+[ar] app_strings | listenPartN | L1528
+   EN: Listen — Part {n}
+   ar: استمع — الجزء {n}
+   -> placeholder at start/end of RTL string (LTR value will jump sides)
+[ur] app_strings | listenPartN | L1528
+   EN: Listen — Part {n}
+   ur: سنیں — حصہ {n}
+   -> placeholder at start/end of RTL string (LTR value will jump sides)
+[fa] app_strings | listenPartN | L1528
+   EN: Listen — Part {n}
+   fa: گوش کنید - قسمت {n}
+   -> placeholder at start/end of RTL string (LTR value will jump sides)
+[ar] app_strings | mindmapPartN | L1533
+   EN: Mindmap — Part {n}
+   ar: الخريطة الذهنية — الجزء {n}
+   -> placeholder at start/end of RTL string (LTR value will jump sides)
+[ur] app_strings | mindmapPartN | L1533
+   EN: Mindmap — Part {n}
+   ur: مائنڈ میپ — حصہ {n}
+   -> placeholder at start/end of RTL string (LTR value will jump sides)
+[fa] app_strings | mindmapPartN | L1533
+   EN: Mindmap — Part {n}
+   fa: نقشه ذهنی - قسمت {n}
+   -> placeholder at start/end of RTL string (LTR value will jump sides)
+[ar] app_strings | assetNotAvailableGeneric | L1542
+   EN: {title} isn't available right now. Please try again.
+   ar: {title} غير متاح حاليًا. حاول مرة أخرى.
+   -> placeholder at start/end of RTL string (LTR value will jump sides)
+[ur] app_strings | assetNotAvailableGeneric | L1542
+   EN: {title} isn't available right now. Please try again.
+   ur: {title} ابھی دستیاب نہیں ہے۔ براہ کرم دوبارہ کوشش کریں۔
+   -> placeholder at start/end of RTL string (LTR value will jump sides)
+[fa] app_strings | assetNotAvailableGeneric | L1542
+   EN: {title} isn't available right now. Please try again.
+   fa: {title} در حال حاضر در دسترس نیست. لطفا دوباره امتحان کنید.
+   -> placeholder at start/end of RTL string (LTR value will jump sides)
+[ar] app_strings | partN | L1702
+   EN: Part {n}
+   ar: الجزء {n}
+   -> placeholder at start/end of RTL string (LTR value will jump sides)
+[ur] app_strings | partN | L1702
+   EN: Part {n}
+   ur: حصہ {n}
+   -> placeholder at start/end of RTL string (LTR value will jump sides)
+[fa] app_strings | partN | L1702
+   EN: Part {n}
+   fa: قسمت {n}
+   -> placeholder at start/end of RTL string (LTR value will jump sides)
+[ar] app_strings | sectionNotAvailable | L1805
+   EN: {section} not available for this part
+   ar: {section} غير متاح لهذا الجزء
+   -> placeholder at start/end of RTL string (LTR value will jump sides)
+[ur] app_strings | sectionNotAvailable | L1805
+   EN: {section} not available for this part
+   ur: {section} اس حصے کے لیے دستیاب نہیں ہے۔
+   -> placeholder at start/end of RTL string (LTR value will jump sides)
+[fa] app_strings | sectionNotAvailable | L1805
+   EN: {section} not available for this part
+   fa: {section} برای این بخش در دسترس نیست
+   -> placeholder at start/end of RTL string (LTR value will jump sides)
+[ar] app_strings | countCards | L1826
+   EN: {n} cards
+   ar: {n} بطاقة
+   -> placeholder at start/end of RTL string (LTR value will jump sides)
+[ur] app_strings | countCards | L1826
+   EN: {n} cards
+   ur: {n} کارڈز
+   -> placeholder at start/end of RTL string (LTR value will jump sides)
+[fa] app_strings | countCards | L1826
+   EN: {n} cards
+   fa: کارت های {n}
+   -> placeholder at start/end of RTL string (LTR value will jump sides)
+[ar] app_strings | questionXofY | L1873
+   EN: Question {x} of {y}
+   ar: السؤال {x} من {y}
+   -> placeholder at start/end of RTL string (LTR value will jump sides)
+[ur] app_strings | questionXofY | L1873
+   EN: Question {x} of {y}
+   ur: {y} کا {x} سوال
+   -> placeholder at start/end of RTL string (LTR value will jump sides)
+[fa] app_strings | questionXofY | L1873
+   EN: Question {x} of {y}
+   fa: سوال {x} از {y}
+   -> placeholder at start/end of RTL string (LTR value will jump sides)
+[ar] app_strings | scoreLabel | L1878
+   EN: Score: {n}
+   ar: النتيجة: {n}
+   -> placeholder at start/end of RTL string (LTR value will jump sides)
+[ur] app_strings | scoreLabel | L1878
+   EN: Score: {n}
+   ur: اسکور: {n}
+   -> placeholder at start/end of RTL string (LTR value will jump sides)
+[fa] app_strings | scoreLabel | L1878
+   EN: Score: {n}
+   fa: امتیاز: {n}
+   -> placeholder at start/end of RTL string (LTR value will jump sides)
+[ar] app_strings | scoreOutOfCorrect | L1892
+   EN: {score} out of {total} correct
+   ar: {score} من {total} صحيحة
+   -> placeholder at start/end of RTL string (LTR value will jump sides)
+[ur] app_strings | scoreOutOfCorrect | L1892
+   EN: {score} out of {total} correct
+   ur: {total} میں سے {score} درست
+   -> placeholder at start/end of RTL string (LTR value will jump sides)
+[fa] app_strings | scoreOutOfCorrect | L1892
+   EN: {score} out of {total} correct
+   fa: XPHSOREX از {total} درست است {score}
+   -> placeholder at start/end of RTL string (LTR value will jump sides)
+[ar] app_strings | slideN | L1921
+   EN: Slide {n}
+   ar: الشريحة {n}
+   -> placeholder at start/end of RTL string (LTR value will jump sides)
+[ur] app_strings | slideN | L1921
+   EN: Slide {n}
+   ur: سلائیڈ ایکس پی ایچ این ایکس {n}
+   -> placeholder at start/end of RTL string (LTR value will jump sides)
+[fa] app_strings | slideN | L1921
+   EN: Slide {n}
+   fa: اسلاید {n}
+   -> placeholder at start/end of RTL string (LTR value will jump sides)
+[ar] app_strings | resourceTypesStat | L2000
+   EN: {n} resource types • {parts} parts each
+   ar: {n} نوع من الموارد • {parts} جزءًا لكل نوع
+   -> placeholder at start/end of RTL string (LTR value will jump sides)
+[ur] app_strings | resourceTypesStat | L2000
+   EN: {n} resource types • {parts} parts each
+   ur: {n} وسائل کی اقسام • {parts} حصوں میں سے ہر ایک
+   -> placeholder at start/end of RTL string (LTR value will jump sides)
+[fa] app_strings | resourceTypesStat | L2000
+   EN: {n} resource types • {parts} parts each
+   fa: انواع منبع {n} • هر قسمت {parts}
+   -> placeholder at start/end of RTL string (LTR value will jump sides)
+[ar] app_strings | nPassed | L2055
+   EN: {n} passed
+   ar: {n} ناجح
+   -> placeholder at start/end of RTL string (LTR value will jump sides)
+[ur] app_strings | nPassed | L2055
+   EN: {n} passed
+   ur: {n} گزر گیا۔
+   -> placeholder at start/end of RTL string (LTR value will jump sides)
+[fa] app_strings | nPassed | L2055
+   EN: {n} passed
+   fa: {n} گذشت
+   -> placeholder at start/end of RTL string (LTR value will jump sides)
+[ar] app_strings | nViewedStudied | L2056
+   EN: {n} studied
+   ar: {n} تمت دراسته
+   -> placeholder at start/end of RTL string (LTR value will jump sides)
+[ur] app_strings | nViewedStudied | L2056
+   EN: {n} studied
+   ur: {n} کا مطالعہ کیا
+   -> placeholder at start/end of RTL string (LTR value will jump sides)
+[fa] app_strings | nViewedStudied | L2056
+   EN: {n} studied
+   fa: {n} مورد مطالعه قرار گرفت
+   -> placeholder at start/end of RTL string (LTR value will jump sides)
+[ar] app_strings | nPartsTapToOpen | L2066
+   EN: {n} parts  •  Tap any part to open {type}
+   ar: {n} جزء  •  اضغط على أي جزء لفتح {type}
+   -> placeholder at start/end of RTL string (LTR value will jump sides)
+[ur] app_strings | nPartsTapToOpen | L2066
+   EN: {n} parts  •  Tap any part to open {type}
+   ur: {n} حصوں • {type} کو کھولنے کے لیے کسی بھی حصے پر ٹیپ کریں۔
+   -> placeholder at start/end of RTL string (LTR value will jump sides)
+[ar] app_strings | motherLabel | L2109
+   EN: Mother: {name}
+   ar: الأم: {name}
+   -> placeholder at start/end of RTL string (LTR value will jump sides)
+[ur] app_strings | motherLabel | L2109
+   EN: Mother: {name}
+   ur: ماں: {name}
+   -> placeholder at start/end of RTL string (LTR value will jump sides)
+[fa] app_strings | motherLabel | L2109
+   EN: Mother: {name}
+   fa: مادر: {name}
+   -> placeholder at start/end of RTL string (LTR value will jump sides)
+[ar] app_strings | partsStudiedOfTotal | L2244
+   EN: {viewed} of {total} parts studied
+   ar: {viewed} من {total} أجزاء مدروسة
+   -> placeholder at start/end of RTL string (LTR value will jump sides)
+[ur] app_strings | partsStudiedOfTotal | L2244
+   EN: {viewed} of {total} parts studied
+   ur: {total} حصوں میں سے {viewed} کا مطالعہ کیا گیا۔
+   -> placeholder at start/end of RTL string (LTR value will jump sides)
+[fa] app_strings | partsStudiedOfTotal | L2244
+   EN: {viewed} of {total} parts studied
+   fa: {viewed} از قطعات {total} مورد مطالعه قرار گرفت
+   -> placeholder at start/end of RTL string (LTR value will jump sides)
+[ar] app_strings | percentComplete | L2250
+   EN: {n}% complete
+   ar: {n}٪ مكتمل
+   -> placeholder at start/end of RTL string (LTR value will jump sides)
+[ur] app_strings | percentComplete | L2250
+   EN: {n}% complete
+   ur: {n}% مکمل
+   -> placeholder at start/end of RTL string (LTR value will jump sides)
+[fa] app_strings | percentComplete | L2250
+   EN: {n}% complete
+   fa: {n}% کامل شد
+   -> placeholder at start/end of RTL string (LTR value will jump sides)
+[ur] app_strings | unlockFullProgressBody | L2265
+   EN: Get access to all {parts} parts across {eras} eras. Videos, reading, flashcards, and quizzes for every lesson.
+   ur: {eras} دور کے تمام {parts} حصوں تک رسائی حاصل کریں۔ ویڈیوز، پڑھنے، فلیش کارڈز، اور ہر سبق کے لیے کوئز۔
+   -> placeholder at start/end of RTL string (LTR value will jump sides)
+[ur] app_strings | passQuizForNParts | L2452
+   EN: Pass the quiz (80%+) for {req}+ of the {n} parts
+   ur: {n} حصوں کے {req}+ کے لیے کوئز (80%+) پاس کریں۔
+   -> placeholder at start/end of RTL string (LTR value will jump sides)
+[ar] app_strings | renewsOn | L2592
+   EN: Renews {date}
+   ar: يُجدَّد: {date}
+   -> placeholder at start/end of RTL string (LTR value will jump sides)
+[ar] app_strings | cancelsOn | L2597
+   EN: Cancels {date}
+   ar: ينتهي: {date}
+   -> placeholder at start/end of RTL string (LTR value will jump sides)
+[ar] app_strings | legalLastUpdated | L3186
+   EN: Last updated: {date}
+   ar: آخر تحديث: {date}
+   -> placeholder at start/end of RTL string (LTR value will jump sides)
+[ar] app_strings | versionLabel | L3239
+   EN: Version {v}
+   ar: الإصدار {v}
+   -> placeholder at start/end of RTL string (LTR value will jump sides)
+[ur] app_strings | versionLabel | L3239
+   EN: Version {v}
+   ur: ورژن {v}
+   -> placeholder at start/end of RTL string (LTR value will jump sides)
+[fa] app_strings | versionLabel | L3239
+   EN: Version {v}
+   fa: نسخه {v}
+   -> placeholder at start/end of RTL string (LTR value will jump sides)
+[ar] app_strings | couldNotOpenEmailApp | L3257
+   EN: Could not open an email app. Please email us at {email}.
+   ar: تعذّر فتح تطبيق البريد الإلكتروني. راسلنا على {email}.
+   -> placeholder at start/end of RTL string (LTR value will jump sides)
+[ar] app_strings | avatarLabelSuffix | L3351
+   EN: {label} avatar
+   ar: صورة رمزية {label}
+   -> placeholder at start/end of RTL string (LTR value will jump sides)
+[ur] app_strings | avatarLabelSuffix | L3351
+   EN: {label} avatar
+   ur: {label} اوتار
+   -> placeholder at start/end of RTL string (LTR value will jump sides)
+[fa] app_strings | avatarLabelSuffix | L3351
+   EN: {label} avatar
+   fa: آواتار {label}
+   -> placeholder at start/end of RTL string (LTR value will jump sides)
+[ur] app_strings | iapPlansLoadedCount | L3498
+   EN: {loaded} of {total} plans loaded from the store
+   ur: {total} پلانز میں سے {loaded} اسٹور سے لوڈ ہو گئے۔
+   -> placeholder at start/end of RTL string (LTR value will jump sides)
+[fa] app_strings | iapPlansLoadedCount | L3498
+   EN: {loaded} of {total} plans loaded from the store
+   fa: {loaded} از طرح های {total} از فروشگاه بارگیری شده است
+   -> placeholder at start/end of RTL string (LTR value will jump sides)
+[ar] app_strings | nCategories | L3821
+   EN: {n} categories
+   ar: {n} فئات
+   -> placeholder at start/end of RTL string (LTR value will jump sides)
+[ur] app_strings | nCategories | L3821
+   EN: {n} categories
+   ur: {n} زمرے
+   -> placeholder at start/end of RTL string (LTR value will jump sides)
+[fa] app_strings | nCategories | L3821
+   EN: {n} categories
+   fa: {n} دسته
+   -> placeholder at start/end of RTL string (LTR value will jump sides)
+[ar] app_strings | nTopics | L3838
+   EN: {n} topics
+   ar: {n} مواضيع
+   -> placeholder at start/end of RTL string (LTR value will jump sides)
+[ur] app_strings | nTopics | L3838
+   EN: {n} topics
+   ur: {n} موضوعات
+   -> placeholder at start/end of RTL string (LTR value will jump sides)
+[fa] app_strings | nTopics | L3838
+   EN: {n} topics
+   fa: {n} موضوع
+   -> placeholder at start/end of RTL string (LTR value will jump sides)
+[ur] app_strings | duaRepeatTimes | L3962
+   EN: Repeat {n}×
+   ur: {n} بار دہرائیں
+   -> placeholder at start/end of RTL string (LTR value will jump sides)
+[fa] app_strings | duaRepeatTimes | L3962
+   EN: Repeat {n}×
+   fa: {n} بار تکرار کنید
+   -> placeholder at start/end of RTL string (LTR value will jump sides)
+[ar] salah.extraPhrases | {n} of {t} | L3662
+   EN: {n} of {t}
+   ar: {n} من {t}
+   -> placeholder at start/end of RTL string (LTR value will jump sides)
+[ur] salah.extraPhrases | {n} of {t} | L3662
+   EN: {n} of {t}
+   ur: {n} از {t}
+   -> placeholder at start/end of RTL string (LTR value will jump sides)
+[fa] salah.extraPhrases | {n} of {t} | L3662
+   EN: {n} of {t}
+   fa: {n} از {t}
+   -> placeholder at start/end of RTL string (LTR value will jump sides)
+[ar] salah.templates | _guardedTpl | L0
+   EN: {n} apps guarded
+   ar: {n} تطبيقات محروسة
+   -> placeholder at start/end of RTL string (LTR value will jump sides)
+[ur] salah.templates | _guardedTpl | L0
+   EN: {n} apps guarded
+   ur: {n} ایپس زیرِ نگرانی
+   -> placeholder at start/end of RTL string (LTR value will jump sides)
+[fa] salah.templates | _guardedTpl | L0
+   EN: {n} apps guarded
+   fa: {n} برنامه محافظت می‌شود
+   -> placeholder at start/end of RTL string (LTR value will jump sides)
+[ur] salah.templates | _selectedTpl | L0
+   EN: {n} selected — quick pick still replaces the list
+   ur: {n} منتخب — فوری انتخاب فہرست بدل دیتا ہے
+   -> placeholder at start/end of RTL string (LTR value will jump sides)
+[fa] salah.templates | _selectedTpl | L0
+   EN: {n} selected — quick pick still replaces the list
+   fa: {n} انتخاب شده — انتخاب سریع فهرست را جایگزین می‌کند
+   -> placeholder at start/end of RTL string (LTR value will jump sides)
+[fa] salah.templates | _snoozeTpl | L0
+   EN: We will remind you again in {n} minutes, in shaa Allah.
+   fa: {n} دقیقه دیگر دوباره یادآوری می‌کنیم، ان‌شاءالله.
+   -> placeholder at start/end of RTL string (LTR value will jump sides)
+[ar] salah.templates | _duaForTpl | L0
+   EN: Take a moment to make du'a for {p}.
+   ar: خذ لحظة للدعاء لـ{p}.
+   -> placeholder at start/end of RTL string (LTR value will jump sides)
+[ur] salah.templates | _duaForTpl | L0
+   EN: Take a moment to make du'a for {p}.
+   ur: {p} کے لیے دعا کرنے کے لیے ایک لمحہ نکالیں۔
+   -> placeholder at start/end of RTL string (LTR value will jump sides)
+[ar] salah.templates | _enteredTpl | L0
+   EN: {p} has entered
+   ar: دخل وقت {p}
+   -> placeholder at start/end of RTL string (LTR value will jump sides)
+[ur] salah.templates | _enteredTpl | L0
+   EN: {p} has entered
+   ur: {p} کا وقت ہو گیا
+   -> placeholder at start/end of RTL string (LTR value will jump sides)
+[ar] salah.templates | _returnTpl | L0
+   EN: Return for {p}.
+   ar: عُد لصلاة {p}.
+   -> placeholder at start/end of RTL string (LTR value will jump sides)
+[ur] salah.templates | _returnTpl | L0
+   EN: Return for {p}.
+   ur: {p} کے لیے لوٹ آئیں۔
+   -> placeholder at start/end of RTL string (LTR value will jump sides)
+[ur] salah.templates | _openTpl | L0
+   EN: {p} time is still open.
+   ur: {p} کا وقت ابھی باقی ہے۔
+   -> placeholder at start/end of RTL string (LTR value will jump sides)
+[ar] salah.templates | used | L0
+   EN: {n} — used when a prayer is set to adhan
+   ar: {n} — يُستخدم عندما تُضبط الصلاة على الأذان
+   -> placeholder at start/end of RTL string (LTR value will jump sides)
+[ur] salah.templates | used | L0
+   EN: {n} — used when a prayer is set to adhan
+   ur: {n} — جب نماز اذان پر ہو تو استعمال ہوتا ہے
+   -> placeholder at start/end of RTL string (LTR value will jump sides)
+[fa] salah.templates | used | L0
+   EN: {n} — used when a prayer is set to adhan
+   fa: {n} — وقتی نماز روی اذان است استفاده می‌شود
+   -> placeholder at start/end of RTL string (LTR value will jump sides)
+[ur] salah.templates | tpl | L0
+   EN: {n} min before {p}
+   ur: {p} سے {n} منٹ پہلے
+   -> placeholder at start/end of RTL string (LTR value will jump sides)
+[fa] salah.templates | tpl | L0
+   EN: {n} min before {p}
+   fa: {n} دقیقه قبل از {p}
+   -> placeholder at start/end of RTL string (LTR value will jump sides)
+[ur] salah.templates | _batteryTpl | L0
+   EN: {m} devices may silence scheduled reminders to save battery. Look for “Battery” or “Background activity” in this app’s system settings and remove restrictions.
+   ur: {m} ڈیوائسز بیٹری بچانے کے لیے طے شدہ یاد دہانیاں خاموش کر سکتی ہیں۔ اس ایپ کی سسٹم سیٹنگز میں «بیٹری» یا «بیک گراؤنڈ سرگرمی» تلاش کریں اور پابندیاں ہٹا دیں۔
+   -> placeholder at start/end of RTL string (LTR value will jump sides)
+[ar] salah.templates | _permStatusTpl | L0
+   EN: Alarm permission: {s}
+   ar: إذن المنبّه: {s}
+   -> placeholder at start/end of RTL string (LTR value will jump sides)
+[ur] salah.templates | _permStatusTpl | L0
+   EN: Alarm permission: {s}
+   ur: الارم کی اجازت: {s}
+   -> placeholder at start/end of RTL string (LTR value will jump sides)
+[fa] salah.templates | _permStatusTpl | L0
+   EN: Alarm permission: {s}
+   fa: اجازهٔ آلارم: {s}
+   -> placeholder at start/end of RTL string (LTR value will jump sides)
+[ur] salah.templates | _guardTpl | L0
+   EN: {a} will stay closed until you answer or decline.
+   ur: {a} اس وقت تک بند رہے گی جب تک آپ جواب نہ دیں یا مسترد نہ کریں۔
+   -> placeholder at start/end of RTL string (LTR value will jump sides)
+[fa] salah.templates | _guardTpl | L0
+   EN: {a} will stay closed until you answer or decline.
+   fa: {a} تا زمانی که پاسخ ندهید یا رد نکنید بسته می‌ماند.
+   -> placeholder at start/end of RTL string (LTR value will jump sides)
+[ar] salah.templates | _inTpl | L0
+   EN: in {t}
+   ar: بعد {t}
+   -> placeholder at start/end of RTL string (LTR value will jump sides)
+[ur] salah.templates | _inTpl | L0
+   EN: in {t}
+   ur: {t} میں
+   -> placeholder at start/end of RTL string (LTR value will jump sides)
+[ar] salah.templates | _didTpl | L0
+   EN: Did you complete {p}?
+   ar: هل أديت صلاة {p}؟
+   -> placeholder at start/end of RTL string (LTR value will jump sides)
+[ar] salah.templates | _kmTpl | L0
+   EN: {n} km to the Kaaba, Makkah
+   ar: {n} كم إلى الكعبة، مكة
+   -> placeholder at start/end of RTL string (LTR value will jump sides)
+[fa] salah.templates | _kmTpl | L0
+   EN: {n} km to the Kaaba, Makkah
+   fa: {n} کیلومتر تا کعبه، مکه
+   -> placeholder at start/end of RTL string (LTR value will jump sides)
+[ar] quran_strings | versesProgress | L0
+   EN: {read} of {goal} verses today
+   ar: {read} من {goal} آية اليوم
+   -> placeholder at start/end of RTL string (LTR value will jump sides)
+[ar] quran_strings | versesCount | L0
+   EN: {n} verses
+   ar: {n} آية
+   -> placeholder at start/end of RTL string (LTR value will jump sides)
+[ur] quran_strings | versesCount | L0
+   EN: {n} verses
+   ur: {n} آیات
+   -> placeholder at start/end of RTL string (LTR value will jump sides)
+[fa] quran_strings | versesCount | L0
+   EN: {n} verses
+   fa: {n} آیه
+   -> placeholder at start/end of RTL string (LTR value will jump sides)
+[ar] quran_strings | startsAt | L0
+   EN: Starts at {s}, verse {v}
+   ar: تبدأ من {s}، الآية {v}
+   -> placeholder at start/end of RTL string (LTR value will jump sides)
+[ur] quran_strings | startsAt | L0
+   EN: Starts at {s}, verse {v}
+   ur: {s} سے شروع، آیت {v}
+   -> placeholder at start/end of RTL string (LTR value will jump sides)
+[fa] quran_strings | startsAt | L0
+   EN: Starts at {s}, verse {v}
+   fa: شروع از {s}، آیه {v}
+   -> placeholder at start/end of RTL string (LTR value will jump sides)

@@ -1,0 +1,60 @@
+[
+ {
+  "test": "free part URL, signed, ranged GET (control)",
+  "result": {
+   "status": 206,
+   "content_type": "video/mp4",
+   "size": 698823069,
+   "snippet": ""
+  }
+ },
+ {
+  "test": "free part URL with query string removed (unsigned), HEAD",
+  "url": "https://seerah-media.d2007223c5060a913929bbb0ca792824.r2.cloudflarestorage.com/videos/Part%2015.mp4",
+  "result": {
+   "status": 400,
+   "content_type": "text/plain;charset=UTF-8",
+   "size": null,
+   "snippet": ""
+  }
+ },
+ {
+  "test": "free part URL with query string removed (unsigned), ranged GET",
+  "url": "https://seerah-media.d2007223c5060a913929bbb0ca792824.r2.cloudflarestorage.com/videos/Part%2015.mp4",
+  "result": {
+   "status": 400,
+   "content_type": "application/xml",
+   "size": null,
+   "snippet": "<?xml version=\"1.0\" encoding=\"UTF-8\"?><Error><Code>InvalidArgument</Code><Message>Authorization</Message></Error>"
+  }
+ },
+ {
+  "test": "free part signed URL, HEAD (control: signature is bound to GET)",
+  "result": {
+   "status": 403,
+   "content_type": "text/plain;charset=UTF-8",
+   "size": null,
+   "snippet": ""
+  }
+ },
+ {
+  "test": "part 15 signature re-used on the Part 16 key, HEAD only",
+  "url": "https://seerah-media.d2007223c5060a913929bbb0ca792824.r2.cloudflarestorage.com/videos/Part%2016.mp4?<part-15 signature>",
+  "result": {
+   "status": 403,
+   "content_type": "text/plain;charset=UTF-8",
+   "size": null,
+   "snippet": ""
+  }
+ },
+ {
+  "test": "guessed Part 16 key, unsigned, HEAD only",
+  "url": "https://seerah-media.d2007223c5060a913929bbb0ca792824.r2.cloudflarestorage.com/videos/Part%2016.mp4",
+  "result": {
+   "status": 400,
+   "content_type": "text/plain;charset=UTF-8",
+   "size": null,
+   "snippet": ""
+  }
+ }
+]

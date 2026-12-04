@@ -131,6 +131,7 @@ class _JuzReaderScreenState extends State<JuzReaderScreen> {
   @override
   Widget build(BuildContext context) {
     final font = watchQuranFont(context);
+    final metrics = watchQuranReadingMetrics(context);
     return Scaffold(
       appBar: AppBar(
         title: Text('${qc(context, 'juz')} ${widget.number}'),
@@ -178,11 +179,12 @@ class _JuzReaderScreenState extends State<JuzReaderScreen> {
                   padding: const EdgeInsets.only(bottom: 12),
                       child: _VerseCard(
                         verse: verse,
-                    arabic: _arabic(section.content, verse),
-                    font: font,
-                    counted: _counted.contains(
-                      '${section.content.meta.number}:${verse.numberInSurah}',
-                    ),
+                        arabic: _arabic(section.content, verse),
+                        font: font,
+                        metrics: metrics,
+                        counted: _counted.contains(
+                          '${section.content.meta.number}:${verse.numberInSurah}',
+                        ),
                     onCount: () => _count(section.content, verse),
                   ),
                 ),
@@ -250,6 +252,7 @@ class _VerseCard extends StatelessWidget {
   final QuranVerse verse;
   final String arabic;
   final QuranFontOption font;
+  final QuranReadingMetrics metrics;
   final bool counted;
   final VoidCallback onCount;
 
@@ -257,6 +260,7 @@ class _VerseCard extends StatelessWidget {
     required this.verse,
     required this.arabic,
     required this.font,
+    required this.metrics,
     required this.counted,
     required this.onCount,
   });
@@ -348,7 +352,9 @@ class _VerseCard extends StatelessWidget {
             const SizedBox(height: 10),
             Text(
               verse.translation,
-              style: const TextStyle(fontSize: 15, height: 1.5),
+              textDirection: quranTranslationDirection(quranLang(context)),
+              textAlign: TextAlign.start,
+              style: TextStyle(fontSize: metrics.translation(15), height: 1.5),
             ),
           ],
         ),

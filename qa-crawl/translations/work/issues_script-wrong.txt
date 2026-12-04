@@ -1,0 +1,544 @@
+script-wrong: 135
+by lang: {'zh': 13, 'ru': 9, 'hi': 11, 'ur': 24, 'bn': 34, 'fa': 29, 'ar': 15}
+by source: {'app_strings': 18, 'pack.phrases': 34, 'salah.extraPhrases': 31, 'salah.templates': 36, 'facts.headings': 3, 'reference_data': 13}
+
+[zh] app_strings | welcomeTitleLine1 | L400
+   EN: Complete Seerah
+   zh: Complete Seerah
+   -> no CJK letters at all (scripts: {'LATIN': 14})
+[ru] app_strings | welcomeTitleLine1 | L400
+   EN: Complete Seerah
+   ru: Complete Seerah
+   -> no CYRILLIC letters at all (scripts: {'LATIN': 14})
+[hi] app_strings | welcomeTitleLine1 | L400
+   EN: Complete Seerah
+   hi: Complete Seerah
+   -> no DEVANAGARI letters at all (scripts: {'LATIN': 14})
+[ur] app_strings | welcomeTitleLine1 | L400
+   EN: Complete Seerah
+   ur: Complete Seerah
+   -> no ARABIC letters at all (scripts: {'LATIN': 14})
+[bn] app_strings | welcomeTitleLine1 | L400
+   EN: Complete Seerah
+   bn: Complete Seerah
+   -> no BENGALI letters at all (scripts: {'LATIN': 14})
+[fa] app_strings | welcomeTitleLine1 | L400
+   EN: Complete Seerah
+   fa: Complete Seerah
+   -> no ARABIC letters at all (scripts: {'LATIN': 14})
+[zh] app_strings | guest | L2482
+   EN: Guest
+   zh: Guest
+   -> no CJK letters at all (scripts: {'LATIN': 5})
+[ru] app_strings | guest | L2482
+   EN: Guest
+   ru: Guest
+   -> no CYRILLIC letters at all (scripts: {'LATIN': 5})
+[hi] app_strings | guest | L2482
+   EN: Guest
+   hi: Guest
+   -> no DEVANAGARI letters at all (scripts: {'LATIN': 5})
+[ur] app_strings | guest | L2482
+   EN: Guest
+   ur: Guest
+   -> no ARABIC letters at all (scripts: {'LATIN': 5})
+[bn] app_strings | guest | L2482
+   EN: Guest
+   bn: Guest
+   -> no BENGALI letters at all (scripts: {'LATIN': 5})
+[fa] app_strings | guest | L2482
+   EN: Guest
+   fa: Guest
+   -> no ARABIC letters at all (scripts: {'LATIN': 5})
+[zh] app_strings | theMuslimMan | L3691
+   EN: The Muslim Man
+   zh: The Muslim Man
+   -> no CJK letters at all (scripts: {'LATIN': 12})
+[ru] app_strings | theMuslimMan | L3691
+   EN: The Muslim Man
+   ru: The Muslim Man
+   -> no CYRILLIC letters at all (scripts: {'LATIN': 12})
+[hi] app_strings | theMuslimMan | L3691
+   EN: The Muslim Man
+   hi: The Muslim Man
+   -> no DEVANAGARI letters at all (scripts: {'LATIN': 12})
+[ur] app_strings | theMuslimMan | L3691
+   EN: The Muslim Man
+   ur: The Muslim Man
+   -> no ARABIC letters at all (scripts: {'LATIN': 12})
+[bn] app_strings | theMuslimMan | L3691
+   EN: The Muslim Man
+   bn: The Muslim Man
+   -> no BENGALI letters at all (scripts: {'LATIN': 12})
+[fa] app_strings | theMuslimMan | L3691
+   EN: The Muslim Man
+   fa: The Muslim Man
+   -> no ARABIC letters at all (scripts: {'LATIN': 12})
+[bn] pack.phrases | wivesChildrenHousehold | L0
+   EN: wivesChildrenHousehold
+   bn: wivesChildrenhousehold
+   -> no BENGALI letters at all (scripts: {'LATIN': 22})
+[hi] pack.phrases | hadChildrenWithProphet | L0
+   EN: hadChildrenWithProphet
+   hi: HadChildrenWithProfet
+   -> no DEVANAGARI letters at all (scripts: {'LATIN': 21})
+[ur] pack.phrases | hadChildrenWithProphet | L0
+   EN: hadChildrenWithProphet
+   ur: hadChildren WithProphet
+   -> no ARABIC letters at all (scripts: {'LATIN': 22})
+[bn] pack.phrases | hadChildrenWithProphet | L0
+   EN: hadChildrenWithProphet
+   bn: hadChildrenWithProphet
+   -> no BENGALI letters at all (scripts: {'LATIN': 22})
+[ur] pack.phrases | rayhanaNote | L0
+   EN: rayhanaNote
+   ur: rayhanaNote
+   -> no ARABIC letters at all (scripts: {'LATIN': 11})
+[fa] pack.phrases | rayhanaNote | L0
+   EN: rayhanaNote
+   fa: rayhanaNote
+   -> no ARABIC letters at all (scripts: {'LATIN': 11})
+[fa] pack.phrases | searchPeopleEllipsis | L0
+   EN: searchPeopleEllipsis
+   fa: SearchPeopleEllipsis
+   -> no ARABIC letters at all (scripts: {'LATIN': 20})
+[fa] pack.phrases | clearSearch | L0
+   EN: clearSearch
+   fa: clearSearch
+   -> no ARABIC letters at all (scripts: {'LATIN': 11})
+[ru] pack.phrases | noResultsFound | L0
+   EN: noResultsFound
+   ru: noResultsFound
+   -> no CYRILLIC letters at all (scripts: {'LATIN': 14})
+[fa] pack.phrases | battlesExpeditions | L0
+   EN: battlesExpeditions
+   fa: battlesExpeditions
+   -> no ARABIC letters at all (scripts: {'LATIN': 18})
+[ur] pack.phrases | sourceVerificationBody | L0
+   EN: sourceVerificationBody
+   ur: source VerificationBody
+   -> no ARABIC letters at all (scripts: {'LATIN': 22})
+[bn] pack.phrases | sourceVerificationBody | L0
+   EN: sourceVerificationBody
+   bn: sourceVerificationBody
+   -> no BENGALI letters at all (scripts: {'LATIN': 22})
+[fa] pack.phrases | sourceVerificationBody | L0
+   EN: sourceVerificationBody
+   fa: sourceVerificationBody
+   -> no ARABIC letters at all (scripts: {'LATIN': 22})
+[fa] pack.phrases | searchTermsEllipsis | L0
+   EN: searchTermsEllipsis
+   fa: SearchTermsEllipsis
+   -> no ARABIC letters at all (scripts: {'LATIN': 19})
+[hi] pack.phrases | keyCitiesRoutes | L0
+   EN: keyCitiesRoutes
+   hi: keyCitiesRoutes
+   -> no DEVANAGARI letters at all (scripts: {'LATIN': 15})
+[fa] pack.phrases | keyCitiesRoutes | L0
+   EN: keyCitiesRoutes
+   fa: keyCitiesRoutes
+   -> no ARABIC letters at all (scripts: {'LATIN': 15})
+[fa] pack.phrases | prophetLineageAndTribes | L0
+   EN: prophetLineageAndTribes
+   fa: prophetLineageAndTribes
+   -> no ARABIC letters at all (scripts: {'LATIN': 23})
+[bn] pack.phrases | prophetLineageSummary | L0
+   EN: prophetLineageSummary
+   bn: prophetLineageSummary
+   -> no BENGALI letters at all (scripts: {'LATIN': 21})
+[fa] pack.phrases | prophetLineageSummary | L0
+   EN: prophetLineageSummary
+   fa: prophetLineageSummary
+   -> no ARABIC letters at all (scripts: {'LATIN': 21})
+[hi] pack.phrases | qurayshClansMakkah | L0
+   EN: qurayshClansMakkah
+   hi: qurayshClansMakkah
+   -> no DEVANAGARI letters at all (scripts: {'LATIN': 18})
+[ur] pack.phrases | qurayshClansMakkah | L0
+   EN: qurayshClansMakkah
+   ur: qurayshClansMakkah
+   -> no ARABIC letters at all (scripts: {'LATIN': 18})
+[bn] pack.phrases | qurayshClansMakkah | L0
+   EN: qurayshClansMakkah
+   bn: qurayshClansMakkah
+   -> no BENGALI letters at all (scripts: {'LATIN': 18})
+[bn] pack.phrases | 570 CE | L0
+   EN: 570 CE
+   bn: 570 CE
+   -> no BENGALI letters at all (scripts: {'LATIN': 2})
+[bn] pack.phrases | 576 CE | L0
+   EN: 576 CE
+   bn: 576 CE
+   -> no BENGALI letters at all (scripts: {'LATIN': 2})
+[bn] pack.phrases | 595 CE | L0
+   EN: 595 CE
+   bn: 595 CE
+   -> no BENGALI letters at all (scripts: {'LATIN': 2})
+[bn] pack.phrases | 610 CE | L0
+   EN: 610 CE
+   bn: 610 CE
+   -> no BENGALI letters at all (scripts: {'LATIN': 2})
+[bn] pack.phrases | 613 CE | L0
+   EN: 613 CE
+   bn: 613 CE
+   -> no BENGALI letters at all (scripts: {'LATIN': 2})
+[bn] pack.phrases | 615 CE | L0
+   EN: 615 CE
+   bn: 615 CE
+   -> no BENGALI letters at all (scripts: {'LATIN': 2})
+[bn] pack.phrases | 619 CE | L0
+   EN: 619 CE
+   bn: 619 CE
+   -> no BENGALI letters at all (scripts: {'LATIN': 2})
+[bn] pack.phrases | 620–621 CE | L0
+   EN: 620–621 CE
+   bn: 620-621 CE
+   -> no BENGALI letters at all (scripts: {'LATIN': 2})
+[bn] pack.phrases | 2 AH / 624 CE | L0
+   EN: 2 AH / 624 CE
+   bn: 2 AH/624 CE
+   -> no BENGALI letters at all (scripts: {'LATIN': 4})
+[bn] pack.phrases | 8 AH / 630 CE | L0
+   EN: 8 AH / 630 CE
+   bn: 8 AH/630 CE
+   -> no BENGALI letters at all (scripts: {'LATIN': 4})
+[zh] pack.phrases | Khadijah bint Khuwaylid ؓ | L0
+   EN: Khadijah bint Khuwaylid ؓ
+   zh: Khadijah bint Khuwaylid ؓ
+   -> no CJK letters at all (scripts: {'LATIN': 21, 'ARABIC': 1})
+[zh] pack.phrases | Sumayya bint Khayyat ؓ | L0
+   EN: Sumayya bint Khayyat ؓ
+   zh: Sumayya bint Khayyat ؓ
+   -> no CJK letters at all (scripts: {'LATIN': 18, 'ARABIC': 1})
+[zh] salah.extraPhrases | Sahih Muslim | L1265
+   EN: Sahih Muslim
+   zh: Sahih Muslim
+   -> no CJK letters at all (scripts: {'LATIN': 11})
+[ru] salah.extraPhrases | Sahih Muslim | L1265
+   EN: Sahih Muslim
+   ru: Sahih Muslim
+   -> no CYRILLIC letters at all (scripts: {'LATIN': 11})
+[hi] salah.extraPhrases | Sahih Muslim | L1265
+   EN: Sahih Muslim
+   hi: Sahih Muslim
+   -> no DEVANAGARI letters at all (scripts: {'LATIN': 11})
+[ur] salah.extraPhrases | Sahih Muslim | L1265
+   EN: Sahih Muslim
+   ur: Sahih Muslim
+   -> no ARABIC letters at all (scripts: {'LATIN': 11})
+[bn] salah.extraPhrases | Sahih Muslim | L1265
+   EN: Sahih Muslim
+   bn: Sahih Muslim
+   -> no BENGALI letters at all (scripts: {'LATIN': 11})
+[fa] salah.extraPhrases | Sahih Muslim | L1265
+   EN: Sahih Muslim
+   fa: Sahih Muslim
+   -> no ARABIC letters at all (scripts: {'LATIN': 11})
+[zh] salah.extraPhrases | Sahih Muslim 963a | L1947
+   EN: Sahih Muslim 963a
+   zh: Sahih Muslim 963a
+   -> no CJK letters at all (scripts: {'LATIN': 12})
+[ru] salah.extraPhrases | Sahih Muslim 963a | L1947
+   EN: Sahih Muslim 963a
+   ru: Sahih Muslim 963a
+   -> no CYRILLIC letters at all (scripts: {'LATIN': 12})
+[hi] salah.extraPhrases | Sahih Muslim 963a | L1947
+   EN: Sahih Muslim 963a
+   hi: Sahih Muslim 963a
+   -> no DEVANAGARI letters at all (scripts: {'LATIN': 12})
+[ur] salah.extraPhrases | Sahih Muslim 963a | L1947
+   EN: Sahih Muslim 963a
+   ur: Sahih Muslim 963a
+   -> no ARABIC letters at all (scripts: {'LATIN': 12})
+[bn] salah.extraPhrases | Sahih Muslim 963a | L1947
+   EN: Sahih Muslim 963a
+   bn: Sahih Muslim 963a
+   -> no BENGALI letters at all (scripts: {'LATIN': 12})
+[fa] salah.extraPhrases | Sahih Muslim 963a | L1947
+   EN: Sahih Muslim 963a
+   fa: Sahih Muslim 963a
+   -> no ARABIC letters at all (scripts: {'LATIN': 12})
+[zh] salah.extraPhrases | Sahih Muslim 920a | L1963
+   EN: Sahih Muslim 920a
+   zh: Sahih Muslim 920a
+   -> no CJK letters at all (scripts: {'LATIN': 12})
+[ru] salah.extraPhrases | Sahih Muslim 920a | L1963
+   EN: Sahih Muslim 920a
+   ru: Sahih Muslim 920a
+   -> no CYRILLIC letters at all (scripts: {'LATIN': 12})
+[hi] salah.extraPhrases | Sahih Muslim 920a | L1963
+   EN: Sahih Muslim 920a
+   hi: Sahih Muslim 920a
+   -> no DEVANAGARI letters at all (scripts: {'LATIN': 12})
+[ur] salah.extraPhrases | Sahih Muslim 920a | L1963
+   EN: Sahih Muslim 920a
+   ur: Sahih Muslim 920a
+   -> no ARABIC letters at all (scripts: {'LATIN': 12})
+[bn] salah.extraPhrases | Sahih Muslim 920a | L1963
+   EN: Sahih Muslim 920a
+   bn: Sahih Muslim 920a
+   -> no BENGALI letters at all (scripts: {'LATIN': 12})
+[fa] salah.extraPhrases | Sahih Muslim 920a | L1963
+   EN: Sahih Muslim 920a
+   fa: Sahih Muslim 920a
+   -> no ARABIC letters at all (scripts: {'LATIN': 12})
+[zh] salah.extraPhrases | Remind me to make du'a | L2030
+   EN: Remind me to make du'a
+   zh: Tumezee kuomba dua
+   -> no CJK letters at all (scripts: {'LATIN': 16})
+[zh] salah.extraPhrases | Sahih Muslim 2733 | L2433
+   EN: Sahih Muslim 2733
+   zh: Sahih Muslim 2733
+   -> no CJK letters at all (scripts: {'LATIN': 11})
+[ru] salah.extraPhrases | Sahih Muslim 2733 | L2433
+   EN: Sahih Muslim 2733
+   ru: Sahih Muslim 2733
+   -> no CYRILLIC letters at all (scripts: {'LATIN': 11})
+[hi] salah.extraPhrases | Sahih Muslim 2733 | L2433
+   EN: Sahih Muslim 2733
+   hi: Sahih Muslim 2733
+   -> no DEVANAGARI letters at all (scripts: {'LATIN': 11})
+[ur] salah.extraPhrases | Sahih Muslim 2733 | L2433
+   EN: Sahih Muslim 2733
+   ur: Sahih Muslim 2733
+   -> no ARABIC letters at all (scripts: {'LATIN': 11})
+[bn] salah.extraPhrases | Sahih Muslim 2733 | L2433
+   EN: Sahih Muslim 2733
+   bn: Sahih Muslim 2733
+   -> no BENGALI letters at all (scripts: {'LATIN': 11})
+[fa] salah.extraPhrases | Sahih Muslim 2733 | L2433
+   EN: Sahih Muslim 2733
+   fa: Sahih Muslim 2733
+   -> no ARABIC letters at all (scripts: {'LATIN': 11})
+[zh] salah.extraPhrases | Sahih Muslim 1631 | L2481
+   EN: Sahih Muslim 1631
+   zh: Sahih Muslim 1631
+   -> no CJK letters at all (scripts: {'LATIN': 11})
+[ru] salah.extraPhrases | Sahih Muslim 1631 | L2481
+   EN: Sahih Muslim 1631
+   ru: Sahih Muslim 1631
+   -> no CYRILLIC letters at all (scripts: {'LATIN': 11})
+[hi] salah.extraPhrases | Sahih Muslim 1631 | L2481
+   EN: Sahih Muslim 1631
+   hi: Sahih Muslim 1631
+   -> no DEVANAGARI letters at all (scripts: {'LATIN': 11})
+[ur] salah.extraPhrases | Sahih Muslim 1631 | L2481
+   EN: Sahih Muslim 1631
+   ur: Sahih Muslim 1631
+   -> no ARABIC letters at all (scripts: {'LATIN': 11})
+[bn] salah.extraPhrases | Sahih Muslim 1631 | L2481
+   EN: Sahih Muslim 1631
+   bn: Sahih Muslim 1631
+   -> no BENGALI letters at all (scripts: {'LATIN': 11})
+[fa] salah.extraPhrases | Sahih Muslim 1631 | L2481
+   EN: Sahih Muslim 1631
+   fa: Sahih Muslim 1631
+   -> no ARABIC letters at all (scripts: {'LATIN': 11})
+[ar] salah.templates | _hijriMonth[0] | L1538
+   EN: Muharram
+   ar: (Arabic month name)
+   -> no ARABIC letters at all (scripts: {'LATIN': 15})
+[ur] salah.templates | _hijriMonth[0] | L1538
+   EN: Muharram
+   ur: (Arabic month name)
+   -> no ARABIC letters at all (scripts: {'LATIN': 15})
+[fa] salah.templates | _hijriMonth[0] | L1538
+   EN: Muharram
+   fa: (Arabic month name)
+   -> no ARABIC letters at all (scripts: {'LATIN': 15})
+[ar] salah.templates | _hijriMonth[1] | L1538
+   EN: Safar
+   ar: (Arabic month name)
+   -> no ARABIC letters at all (scripts: {'LATIN': 15})
+[ur] salah.templates | _hijriMonth[1] | L1538
+   EN: Safar
+   ur: (Arabic month name)
+   -> no ARABIC letters at all (scripts: {'LATIN': 15})
+[fa] salah.templates | _hijriMonth[1] | L1538
+   EN: Safar
+   fa: (Arabic month name)
+   -> no ARABIC letters at all (scripts: {'LATIN': 15})
+[ar] salah.templates | _hijriMonth[2] | L1538
+   EN: Rabi' al-Awwal
+   ar: (Arabic month name)
+   -> no ARABIC letters at all (scripts: {'LATIN': 15})
+[ur] salah.templates | _hijriMonth[2] | L1538
+   EN: Rabi' al-Awwal
+   ur: (Arabic month name)
+   -> no ARABIC letters at all (scripts: {'LATIN': 15})
+[fa] salah.templates | _hijriMonth[2] | L1538
+   EN: Rabi' al-Awwal
+   fa: (Arabic month name)
+   -> no ARABIC letters at all (scripts: {'LATIN': 15})
+[ar] salah.templates | _hijriMonth[3] | L1538
+   EN: Rabi' al-Thani
+   ar: (Arabic month name)
+   -> no ARABIC letters at all (scripts: {'LATIN': 15})
+[ur] salah.templates | _hijriMonth[3] | L1538
+   EN: Rabi' al-Thani
+   ur: (Arabic month name)
+   -> no ARABIC letters at all (scripts: {'LATIN': 15})
+[fa] salah.templates | _hijriMonth[3] | L1538
+   EN: Rabi' al-Thani
+   fa: (Arabic month name)
+   -> no ARABIC letters at all (scripts: {'LATIN': 15})
+[ar] salah.templates | _hijriMonth[4] | L1538
+   EN: Jumada al-Awwal
+   ar: (Arabic month name)
+   -> no ARABIC letters at all (scripts: {'LATIN': 15})
+[ur] salah.templates | _hijriMonth[4] | L1538
+   EN: Jumada al-Awwal
+   ur: (Arabic month name)
+   -> no ARABIC letters at all (scripts: {'LATIN': 15})
+[fa] salah.templates | _hijriMonth[4] | L1538
+   EN: Jumada al-Awwal
+   fa: (Arabic month name)
+   -> no ARABIC letters at all (scripts: {'LATIN': 15})
+[ar] salah.templates | _hijriMonth[5] | L1538
+   EN: Jumada al-Thani
+   ar: (Arabic month name)
+   -> no ARABIC letters at all (scripts: {'LATIN': 15})
+[ur] salah.templates | _hijriMonth[5] | L1538
+   EN: Jumada al-Thani
+   ur: (Arabic month name)
+   -> no ARABIC letters at all (scripts: {'LATIN': 15})
+[fa] salah.templates | _hijriMonth[5] | L1538
+   EN: Jumada al-Thani
+   fa: (Arabic month name)
+   -> no ARABIC letters at all (scripts: {'LATIN': 15})
+[ar] salah.templates | _hijriMonth[6] | L1538
+   EN: Rajab
+   ar: (Arabic month name)
+   -> no ARABIC letters at all (scripts: {'LATIN': 15})
+[ur] salah.templates | _hijriMonth[6] | L1538
+   EN: Rajab
+   ur: (Arabic month name)
+   -> no ARABIC letters at all (scripts: {'LATIN': 15})
+[fa] salah.templates | _hijriMonth[6] | L1538
+   EN: Rajab
+   fa: (Arabic month name)
+   -> no ARABIC letters at all (scripts: {'LATIN': 15})
+[ar] salah.templates | _hijriMonth[7] | L1538
+   EN: Sha'aban
+   ar: (Arabic month name)
+   -> no ARABIC letters at all (scripts: {'LATIN': 15})
+[ur] salah.templates | _hijriMonth[7] | L1538
+   EN: Sha'aban
+   ur: (Arabic month name)
+   -> no ARABIC letters at all (scripts: {'LATIN': 15})
+[fa] salah.templates | _hijriMonth[7] | L1538
+   EN: Sha'aban
+   fa: (Arabic month name)
+   -> no ARABIC letters at all (scripts: {'LATIN': 15})
+[ar] salah.templates | _hijriMonth[8] | L1538
+   EN: Ramadan
+   ar: (Arabic month name)
+   -> no ARABIC letters at all (scripts: {'LATIN': 15})
+[ur] salah.templates | _hijriMonth[8] | L1538
+   EN: Ramadan
+   ur: (Arabic month name)
+   -> no ARABIC letters at all (scripts: {'LATIN': 15})
+[fa] salah.templates | _hijriMonth[8] | L1538
+   EN: Ramadan
+   fa: (Arabic month name)
+   -> no ARABIC letters at all (scripts: {'LATIN': 15})
+[ar] salah.templates | _hijriMonth[9] | L1538
+   EN: Shawwal
+   ar: (Arabic month name)
+   -> no ARABIC letters at all (scripts: {'LATIN': 15})
+[ur] salah.templates | _hijriMonth[9] | L1538
+   EN: Shawwal
+   ur: (Arabic month name)
+   -> no ARABIC letters at all (scripts: {'LATIN': 15})
+[fa] salah.templates | _hijriMonth[9] | L1538
+   EN: Shawwal
+   fa: (Arabic month name)
+   -> no ARABIC letters at all (scripts: {'LATIN': 15})
+[ar] salah.templates | _hijriMonth[10] | L1538
+   EN: Dhu al-Qa'da
+   ar: (Arabic month name)
+   -> no ARABIC letters at all (scripts: {'LATIN': 15})
+[ur] salah.templates | _hijriMonth[10] | L1538
+   EN: Dhu al-Qa'da
+   ur: (Arabic month name)
+   -> no ARABIC letters at all (scripts: {'LATIN': 15})
+[fa] salah.templates | _hijriMonth[10] | L1538
+   EN: Dhu al-Qa'da
+   fa: (Arabic month name)
+   -> no ARABIC letters at all (scripts: {'LATIN': 15})
+[ar] salah.templates | _hijriMonth[11] | L1538
+   EN: Dhu al-Hijjah
+   ar: (Arabic month name)
+   -> no ARABIC letters at all (scripts: {'LATIN': 15})
+[ur] salah.templates | _hijriMonth[11] | L1538
+   EN: Dhu al-Hijjah
+   ur: (Arabic month name)
+   -> no ARABIC letters at all (scripts: {'LATIN': 15})
+[fa] salah.templates | _hijriMonth[11] | L1538
+   EN: Dhu al-Hijjah
+   fa: (Arabic month name)
+   -> no ARABIC letters at all (scripts: {'LATIN': 15})
+[ar] facts.headings | Did You Know? | L0
+   EN: Did You Know?
+   ar: (hardcoded in widget)
+   -> no ARABIC letters at all (scripts: {'LATIN': 17})
+[ar] facts.headings | Miracles of the Prophet ﷺ | L0
+   EN: Miracles of the Prophet ﷺ
+   ar: (hardcoded in widget)
+   -> no ARABIC letters at all (scripts: {'LATIN': 17})
+[ar] facts.headings | Prophecies of the Prophet ﷺ | L0
+   EN: Prophecies of the Prophet ﷺ
+   ar: (hardcoded in widget)
+   -> no ARABIC letters at all (scripts: {'LATIN': 17})
+[bn] reference_data | TimelineEvent@L130.date | L130
+   EN: 570 CE
+   bn: 570 CE
+   -> no BENGALI letters at all (scripts: {'LATIN': 2})
+[bn] reference_data | TimelineEvent@L131.date | L131
+   EN: 576 CE
+   bn: 576 CE
+   -> no BENGALI letters at all (scripts: {'LATIN': 2})
+[bn] reference_data | TimelineEvent@L132.date | L132
+   EN: 595 CE
+   bn: 595 CE
+   -> no BENGALI letters at all (scripts: {'LATIN': 2})
+[bn] reference_data | TimelineEvent@L133.date | L133
+   EN: 610 CE
+   bn: 610 CE
+   -> no BENGALI letters at all (scripts: {'LATIN': 2})
+[bn] reference_data | TimelineEvent@L134.date | L134
+   EN: 613 CE
+   bn: 613 CE
+   -> no BENGALI letters at all (scripts: {'LATIN': 2})
+[bn] reference_data | TimelineEvent@L135.date | L135
+   EN: 615 CE
+   bn: 615 CE
+   -> no BENGALI letters at all (scripts: {'LATIN': 2})
+[bn] reference_data | TimelineEvent@L136.date | L136
+   EN: 619 CE
+   bn: 619 CE
+   -> no BENGALI letters at all (scripts: {'LATIN': 2})
+[bn] reference_data | TimelineEvent@L137.date | L137
+   EN: 620–621 CE
+   bn: 620-621 CE
+   -> no BENGALI letters at all (scripts: {'LATIN': 2})
+[bn] reference_data | BattleEvent@L181.date | L181
+   EN: 2 AH / 624 CE
+   bn: 2 AH/624 CE
+   -> no BENGALI letters at all (scripts: {'LATIN': 4})
+[bn] reference_data | BattleEvent@L187.date | L187
+   EN: 8 AH / 630 CE
+   bn: 8 AH/630 CE
+   -> no BENGALI letters at all (scripts: {'LATIN': 4})
+[bn] reference_data | BattleEvent@L188.date | L188
+   EN: 8 AH / 630 CE
+   bn: 8 AH/630 CE
+   -> no BENGALI letters at all (scripts: {'LATIN': 4})
+[zh] reference_data | PersonEntry@L312.name | L312
+   EN: Khadijah bint Khuwaylid ؓ
+   zh: Khadijah bint Khuwaylid ؓ
+   -> no CJK letters at all (scripts: {'LATIN': 21, 'ARABIC': 1})
+[zh] reference_data | PersonEntry@L318.name | L318
+   EN: Sumayya bint Khayyat ؓ
+   zh: Sumayya bint Khayyat ؓ
+   -> no CJK letters at all (scripts: {'LATIN': 18, 'ARABIC': 1})

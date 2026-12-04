@@ -1,0 +1,2804 @@
+script-latin-fragment: 700
+by lang: {'ar': 132, 'zh': 172, 'ru': 37, 'hi': 27, 'ur': 142, 'bn': 37, 'fa': 153}
+by source: {'app_strings': 149, 'pack.phrases': 46, 'salah.morePhrases': 32, 'salah.extraPhrases': 17, 'quran_strings': 1, 'dua_taxonomy': 7, 'facts.facts': 64, 'facts.miracles': 15, 'facts.prophecies': 5, 'parts_data': 9, 'reference_data': 13, 'surah_names': 342}
+
+[ar] app_strings | checkConnectionRetrySupport | L1030
+   EN: Check your internet connection, then tap Retry. If this keeps happening, contact support@themuslimman.com.
+   ar: تحقق من اتصالك بالإنترنت، ثم اضغط إعادة المحاولة. إذا استمرت المشكلة، تواصل مع support@themuslimman.com.
+   -> Latin fragment(s): support, themuslimman
+[zh] app_strings | checkConnectionRetrySupport | L1030
+   EN: Check your internet connection, then tap Retry. If this keeps happening, contact support@themuslimman.com.
+   zh: 检查您的互联网连接，然后点击重试。如果这种情况持续发生，请联系 support@themuslimman.com。
+   -> Latin fragment(s): support, themuslimman
+[ru] app_strings | checkConnectionRetrySupport | L1030
+   EN: Check your internet connection, then tap Retry. If this keeps happening, contact support@themuslimman.com.
+   ru: Проверьте подключение к Интернету, затем нажмите «Повторить». Если это продолжает происходить, свяжитесь с support@themuslimman.com.
+   -> Latin fragment(s): support, themuslimman
+[hi] app_strings | checkConnectionRetrySupport | L1030
+   EN: Check your internet connection, then tap Retry. If this keeps happening, contact support@themuslimman.com.
+   hi: अपना इंटरनेट कनेक्शन जांचें, फिर पुनः प्रयास करें पर टैप करें। यदि ऐसा होता रहता है, तो support@themuslimman.com से संपर्क करें।
+   -> Latin fragment(s): support, themuslimman
+[ur] app_strings | checkConnectionRetrySupport | L1030
+   EN: Check your internet connection, then tap Retry. If this keeps happening, contact support@themuslimman.com.
+   ur: اپنا انٹرنیٹ کنکشن چیک کریں، پھر دوبارہ کوشش پر ٹیپ کریں۔ اگر ایسا ہوتا رہتا ہے تو support@themuslimman.com سے رابطہ کریں۔
+   -> Latin fragment(s): support, themuslimman
+[bn] app_strings | checkConnectionRetrySupport | L1030
+   EN: Check your internet connection, then tap Retry. If this keeps happening, contact support@themuslimman.com.
+   bn: আপনার ইন্টারনেট সংযোগ পরীক্ষা করুন, তারপরে আবার চেষ্টা করুন আলতো চাপুন। যদি এটি ঘটতে থাকে, support@themuslimman.com এর সাথে যোগাযোগ করুন৷
+   -> Latin fragment(s): support, themuslimman
+[fa] app_strings | checkConnectionRetrySupport | L1030
+   EN: Check your internet connection, then tap Retry. If this keeps happening, contact support@themuslimman.com.
+   fa: اتصال اینترنت خود را بررسی کنید، سپس روی امتحان مجدد ضربه بزنید. اگر این اتفاق افتاد، با support@themuslimman.com تماس بگیرید.
+   -> Latin fragment(s): support, themuslimman
+[ar] app_strings | checkConnectionRetry | L1043
+   EN: Check your internet connection, then tap Retry. If this keeps happening, contact support@themuslimman.com.
+   ar: تحقق من اتصالك بالإنترنت، ثم اضغط على إعادة المحاولة. إذا استمرت المشكلة، تواصل مع support@themuslimman.com.
+   -> Latin fragment(s): support, themuslimman
+[zh] app_strings | checkConnectionRetry | L1043
+   EN: Check your internet connection, then tap Retry. If this keeps happening, contact support@themuslimman.com.
+   zh: 检查您的互联网连接，然后点击重试。如果这种情况持续发生，请联系 support@themuslimman.com。
+   -> Latin fragment(s): support, themuslimman
+[ru] app_strings | checkConnectionRetry | L1043
+   EN: Check your internet connection, then tap Retry. If this keeps happening, contact support@themuslimman.com.
+   ru: Проверьте подключение к Интернету, затем нажмите «Повторить». Если это продолжает происходить, свяжитесь с support@themuslimman.com.
+   -> Latin fragment(s): support, themuslimman
+[hi] app_strings | checkConnectionRetry | L1043
+   EN: Check your internet connection, then tap Retry. If this keeps happening, contact support@themuslimman.com.
+   hi: अपना इंटरनेट कनेक्शन जांचें, फिर पुनः प्रयास करें पर टैप करें। यदि ऐसा होता रहता है, तो support@themuslimman.com से संपर्क करें।
+   -> Latin fragment(s): support, themuslimman
+[ur] app_strings | checkConnectionRetry | L1043
+   EN: Check your internet connection, then tap Retry. If this keeps happening, contact support@themuslimman.com.
+   ur: اپنا انٹرنیٹ کنکشن چیک کریں، پھر دوبارہ کوشش پر ٹیپ کریں۔ اگر ایسا ہوتا رہتا ہے تو support@themuslimman.com سے رابطہ کریں۔
+   -> Latin fragment(s): support, themuslimman
+[bn] app_strings | checkConnectionRetry | L1043
+   EN: Check your internet connection, then tap Retry. If this keeps happening, contact support@themuslimman.com.
+   bn: আপনার ইন্টারনেট সংযোগ পরীক্ষা করুন, তারপরে আবার চেষ্টা করুন আলতো চাপুন। যদি এটি ঘটতে থাকে, support@themuslimman.com এর সাথে যোগাযোগ করুন৷
+   -> Latin fragment(s): support, themuslimman
+[fa] app_strings | checkConnectionRetry | L1043
+   EN: Check your internet connection, then tap Retry. If this keeps happening, contact support@themuslimman.com.
+   fa: اتصال اینترنت خود را بررسی کنید، سپس روی امتحان مجدد ضربه بزنید. اگر این اتفاق افتاد، با support@themuslimman.com تماس بگیرید.
+   -> Latin fragment(s): support, themuslimman
+[zh] app_strings | agreeTermsPrefix | L1265
+   EN: By continuing you agree to our Terms of Use (EULA) and Privacy Policy.
+   zh: 继续即表示您同意我们的使用条款 (EULA) 和隐私政策。
+   -> Latin fragment(s): EULA
+[ru] app_strings | agreeTermsPrefix | L1265
+   EN: By continuing you agree to our Terms of Use (EULA) and Privacy Policy.
+   ru: Продолжая, вы соглашаетесь с нашими Условиями использования (EULA) и Политикой конфиденциальности.
+   -> Latin fragment(s): EULA
+[ur] app_strings | agreeTermsPrefix | L1265
+   EN: By continuing you agree to our Terms of Use (EULA) and Privacy Policy.
+   ur: جاری رکھ کر آپ ہماری استعمال کی شرائط (EULA) اور رازداری کی پالیسی سے اتفاق کرتے ہیں۔
+   -> Latin fragment(s): EULA
+[bn] app_strings | agreeTermsPrefix | L1265
+   EN: By continuing you agree to our Terms of Use (EULA) and Privacy Policy.
+   bn: চালিয়ে যাওয়ার মাধ্যমে আপনি আমাদের ব্যবহারের শর্তাবলী (EULA) এবং গোপনীয়তা নীতিতে সম্মত হন।
+   -> Latin fragment(s): EULA
+[fa] app_strings | agreeTermsPrefix | L1265
+   EN: By continuing you agree to our Terms of Use (EULA) and Privacy Policy.
+   fa: با ادامه، با شرایط استفاده (EULA) و خط مشی رازداری ما موافقت می کنید.
+   -> Latin fragment(s): EULA
+[zh] app_strings | termsOfUse | L1278
+   EN: Terms of Use (EULA)
+   zh: 使用条款 (EULA)
+   -> Latin fragment(s): EULA
+[ru] app_strings | termsOfUse | L1278
+   EN: Terms of Use (EULA)
+   ru: Условия использования (EULA)
+   -> Latin fragment(s): EULA
+[hi] app_strings | termsOfUse | L1278
+   EN: Terms of Use (EULA)
+   hi: उपयोग की शर्तें (EULA)
+   -> Latin fragment(s): EULA
+[ur] app_strings | termsOfUse | L1278
+   EN: Terms of Use (EULA)
+   ur: استعمال کی شرائط (EULA)
+   -> Latin fragment(s): EULA
+[bn] app_strings | termsOfUse | L1278
+   EN: Terms of Use (EULA)
+   bn: ব্যবহারের শর্তাবলী (EULA)
+   -> Latin fragment(s): EULA
+[fa] app_strings | termsOfUse | L1278
+   EN: Terms of Use (EULA)
+   fa: شرایط استفاده (EULA)
+   -> Latin fragment(s): EULA
+[zh] app_strings | assalamAlaykum | L1361
+   EN: As-salamu alaykum,
+   zh: As-salamu alaykum，
+   -> Latin fragment(s): As-salamu, alaykum
+[fa] app_strings | continueFullCourse | L1661
+   EN: Continue the full {n}-part course
+   fa: دوره کامل {n}-part را ادامه دهید
+   -> Latin fragment(s): part
+[bn] app_strings | flashcardsUnavailable | L1812
+   EN: Flashcards unavailable
+   bn: Flashcards অনুপলব্ধ
+   -> Latin fragment(s): Flashcards
+[fa] app_strings | scoreOutOfCorrect | L1892
+   EN: {score} out of {total} correct
+   fa: XPHSOREX از {total} درست است {score}
+   -> Latin fragment(s): XPHSOREX
+[ru] app_strings | passedWithPct | L1897
+   EN: You passed with {pct}%
+   ru: Вы прошли с XPPCTX% {pct}
+   -> Latin fragment(s): XPPCTX
+[ru] app_strings | resourceTypesStat | L2000
+   EN: {n} resource types • {parts} parts each
+   ru: Типы ресурсов {n} • XPPARTSX является частью каждого {parts}
+   -> Latin fragment(s): XPPARTSX
+[zh] app_strings | rayhanaNote | L2119
+   EN: Some scholars counted Rayhana bint Zayd among the wives of the Prophet ﷺ while others considered her differently. Her status is noted here as a matter of historical difference of opinion.
+   zh: 一些学者将 Rayhana bint Zayd 视为先知 ﷺ 的妻子，而另一些学者则对她有不同的看法。她的地位在这里被视为历史上的意见分歧问题。
+   -> Latin fragment(s): Rayhana, Zayd, bint
+[ru] app_strings | unlockFullProgressBody | L2265
+   EN: Get access to all {parts} parts across {eras} eras. Videos, reading, flashcards, and quizzes for every lesson.
+   ru: Получите доступ ко всем частям XPPARTSX всех эпох {eras}. Видео, чтение, карточки и викторины для каждого урока. {parts}
+   -> Latin fragment(s): XPPARTSX
+[bn] app_strings | tipReviewFlashcardsTitle | L2351
+   EN: Review with flashcards
+   bn: Flashcards সঙ্গে পর্যালোচনা
+   -> Latin fragment(s): Flashcards
+[bn] app_strings | tipReviewFlashcardsBody | L2356
+   EN: Go through the flashcards to lock in the most important facts.
+   bn: সবচেয়ে গুরুত্বপূর্ণ তথ্য লক করতে Flashcards মাধ্যমে যান.
+   -> Latin fragment(s): Flashcards
+[zh] app_strings | completeSeerahOfProphet | L2420
+   EN: The Complete Seerah of the Prophet ﷺ
+   zh: 先知 ﷺ 的 Complete Seerah
+   -> Latin fragment(s): Complete
+[ru] app_strings | completeSeerahOfProphet | L2420
+   EN: The Complete Seerah of the Prophet ﷺ
+   ru: Complete Seerah Пророка ﷺ
+   -> Latin fragment(s): Complete
+[hi] app_strings | completeSeerahOfProphet | L2420
+   EN: The Complete Seerah of the Prophet ﷺ
+   hi: पैगंबर ﷺ का Complete Seerah
+   -> Latin fragment(s): Complete
+[ur] app_strings | completeSeerahOfProphet | L2420
+   EN: The Complete Seerah of the Prophet ﷺ
+   ur: نبی ﷺ کا Complete Seerah
+   -> Latin fragment(s): Complete
+[bn] app_strings | completeSeerahOfProphet | L2420
+   EN: The Complete Seerah of the Prophet ﷺ
+   bn: নবী ﷺ এর Complete Seerah
+   -> Latin fragment(s): Complete
+[fa] app_strings | completeSeerahOfProphet | L2420
+   EN: The Complete Seerah of the Prophet ﷺ
+   fa: Complete Seerah پیامبر ﷺ
+   -> Latin fragment(s): Complete
+[zh] app_strings | completedCourseShareText | L2470
+   EN: I completed The Complete Seerah of the Prophet ﷺ course! 🎓
+   zh: 我完成了 Prophet ﷺ 课程的 Complete Seerah！ 🎓
+   -> Latin fragment(s): Complete, Prophet
+[ru] app_strings | completedCourseShareText | L2470
+   EN: I completed The Complete Seerah of the Prophet ﷺ course! 🎓
+   ru: Я прошел курс Complete Seerah Пророка ﷺ! 🎓
+   -> Latin fragment(s): Complete
+[hi] app_strings | completedCourseShareText | L2470
+   EN: I completed The Complete Seerah of the Prophet ﷺ course! 🎓
+   hi: मैंने पैगंबर ﷺ पाठ्यक्रम का Complete Seerah पूरा कर लिया! 🎓
+   -> Latin fragment(s): Complete
+[ur] app_strings | completedCourseShareText | L2470
+   EN: I completed The Complete Seerah of the Prophet ﷺ course! 🎓
+   ur: میں نے نبی ﷺ کورس کا Complete Seerah مکمل کیا! 🎓
+   -> Latin fragment(s): Complete
+[bn] app_strings | completedCourseShareText | L2470
+   EN: I completed The Complete Seerah of the Prophet ﷺ course! 🎓
+   bn: আমি নবী ﷺ কোর্সের Complete Seerah সম্পূর্ণ করেছি! 🎓
+   -> Latin fragment(s): Complete
+[fa] app_strings | completedCourseShareText | L2470
+   EN: I completed The Complete Seerah of the Prophet ﷺ course! 🎓
+   fa: من دوره Complete Seerah of the Prophet ﷺ را به پایان رساندم! 🎓
+   -> Latin fragment(s): Complete, Prophet, of, the
+[zh] app_strings | faqQIncludes | L2782
+   EN: What does Complete Seerah Early Access include?
+   zh: Complete Seerah 抢先体验包含哪些内容？
+   -> Latin fragment(s): Complete
+[ru] app_strings | faqQIncludes | L2782
+   EN: What does Complete Seerah Early Access include?
+   ru: Что включает ранний доступ Complete Seerah?
+   -> Latin fragment(s): Complete
+[hi] app_strings | faqQIncludes | L2782
+   EN: What does Complete Seerah Early Access include?
+   hi: Complete Seerah अर्ली एक्सेस में क्या शामिल है?
+   -> Latin fragment(s): Complete
+[ur] app_strings | faqQIncludes | L2782
+   EN: What does Complete Seerah Early Access include?
+   ur: Complete Seerah ابتدائی رسائی میں کیا شامل ہے؟
+   -> Latin fragment(s): Complete
+[bn] app_strings | faqQIncludes | L2782
+   EN: What does Complete Seerah Early Access include?
+   bn: Complete Seerah আর্লি অ্যাক্সেসে কী অন্তর্ভুক্ত আছে?
+   -> Latin fragment(s): Complete
+[fa] app_strings | faqQIncludes | L2782
+   EN: What does Complete Seerah Early Access include?
+   fa: دسترسی زودهنگام Complete Seerah شامل چه موارد است؟
+   -> Latin fragment(s): Complete
+[zh] app_strings | faqACertHow | L3011
+   EN: Complete all required lessons in your plan. Complete users must also pass all quizzes with at least 70%. Your certificate will then be available in the Certificate section.
+   zh: 完成您所在方案中的所有必修课程。Complete 用户还须在所有测验中取得至少 70% 的成绩，之后即可在「证书」板块领取证书。
+   -> Latin fragment(s): Complete
+[ru] app_strings | faqACertHow | L3011
+   EN: Complete all required lessons in your plan. Complete users must also pass all quizzes with at least 70%. Your certificate will then be available in the Certificate section.
+   ru: Пройдите все обязательные уроки в вашем тарифе. Пользователям тарифа Complete также нужно сдать все тесты минимум на 70%. После этого сертификат появится в разделе «Сертификат».
+   -> Latin fragment(s): Complete
+[hi] app_strings | faqACertHow | L3011
+   EN: Complete all required lessons in your plan. Complete users must also pass all quizzes with at least 70%. Your certificate will then be available in the Certificate section.
+   hi: अपने प्लान के सभी आवश्यक पाठ पूरे करें। Complete प्लान वाले उपयोगकर्ताओं को सभी क्विज़ में कम से कम 70% अंक लाना भी ज़रूरी है। इसके बाद आपका प्रमाणपत्र "प्रमाणपत्र" सेक्शन में उपलब्ध होगा।
+   -> Latin fragment(s): Complete
+[ur] app_strings | faqACertHow | L3011
+   EN: Complete all required lessons in your plan. Complete users must also pass all quizzes with at least 70%. Your certificate will then be available in the Certificate section.
+   ur: اپنے پلان کے تمام ضروری اسباق مکمل کریں۔ Complete پلان والے صارفین کو تمام کوئز میں کم از کم 70% حاصل کرنا بھی ضروری ہے۔ اس کے بعد آپ کا سرٹیفکیٹ "سرٹیفکیٹ" سیکشن میں دستیاب ہوگا۔
+   -> Latin fragment(s): Complete
+[bn] app_strings | faqACertHow | L3011
+   EN: Complete all required lessons in your plan. Complete users must also pass all quizzes with at least 70%. Your certificate will then be available in the Certificate section.
+   bn: আপনার প্ল্যানের সকল আবশ্যক পাঠ সম্পন্ন করুন। Complete প্ল্যানের ব্যবহারকারীদের সকল কুইজে কমপক্ষে ৭০% নম্বর পেতে হবে। এরপর আপনার সার্টিফিকেট "সার্টিফিকেট" সেকশনে উপলব্ধ হবে।
+   -> Latin fragment(s): Complete
+[fa] app_strings | faqACertHow | L3011
+   EN: Complete all required lessons in your plan. Complete users must also pass all quizzes with at least 70%. Your certificate will then be available in the Certificate section.
+   fa: تمام درس‌های لازم در طرح خود را تکمیل کنید. کاربران طرح Complete باید همچنین در تمام کوئیزها حداقل ۷۰٪ کسب کنند. سپس گواهینامه شما در بخش «گواهینامه» در دسترس خواهد بود.
+   -> Latin fragment(s): Complete
+[zh] app_strings | faqACertOfficial | L3059
+   EN: Yes, it's an official certificate of completion from The Muslim Man showing you've completed Complete Seerah.
+   zh: 是的，这是由 The Muslim Man 颁发的正式结业证书，证明您已完成 Complete Seerah 课程。
+   -> Latin fragment(s): Complete
+[ru] app_strings | faqACertOfficial | L3059
+   EN: Yes, it's an official certificate of completion from The Muslim Man showing you've completed Complete Seerah.
+   ru: Да, это официальный сертификат о завершении курса от The Muslim Man, подтверждающий, что вы прошли Complete Seerah.
+   -> Latin fragment(s): Complete
+[hi] app_strings | faqACertOfficial | L3059
+   EN: Yes, it's an official certificate of completion from The Muslim Man showing you've completed Complete Seerah.
+   hi: हाँ, यह The Muslim Man द्वारा जारी एक आधिकारिक पूर्णता प्रमाणपत्र है, जो दर्शाता है कि आपने Complete Seerah पूरा कर लिया है।
+   -> Latin fragment(s): Complete
+[ur] app_strings | faqACertOfficial | L3059
+   EN: Yes, it's an official certificate of completion from The Muslim Man showing you've completed Complete Seerah.
+   ur: جی ہاں، یہ The Muslim Man کی طرف سے جاری ایک باضابطہ تکمیلی سرٹیفکیٹ ہے، جو ظاہر کرتا ہے کہ آپ نے Complete Seerah مکمل کر لیا ہے۔
+   -> Latin fragment(s): Complete
+[bn] app_strings | faqACertOfficial | L3059
+   EN: Yes, it's an official certificate of completion from The Muslim Man showing you've completed Complete Seerah.
+   bn: হ্যাঁ, এটি The Muslim Man থেকে প্রদত্ত একটি অফিসিয়াল সমাপ্তি সার্টিফিকেট, যা প্রমাণ করে আপনি Complete Seerah সম্পন্ন করেছেন।
+   -> Latin fragment(s): Complete
+[fa] app_strings | faqACertOfficial | L3059
+   EN: Yes, it's an official certificate of completion from The Muslim Man showing you've completed Complete Seerah.
+   fa: بله، این یک گواهینامه رسمی اتمام دوره از طرف The Muslim Man است که نشان می‌دهد شما Complete Seerah را به پایان رسانده‌اید.
+   -> Latin fragment(s): Complete
+[zh] app_strings | termsOfUseTitle | L3377
+   EN: Terms of Use (EULA)
+   zh: 使用条款 (EULA)
+   -> Latin fragment(s): EULA
+[ru] app_strings | termsOfUseTitle | L3377
+   EN: Terms of Use (EULA)
+   ru: Условия использования (EULA)
+   -> Latin fragment(s): EULA
+[hi] app_strings | termsOfUseTitle | L3377
+   EN: Terms of Use (EULA)
+   hi: उपयोग की शर्तें (EULA)
+   -> Latin fragment(s): EULA
+[ur] app_strings | termsOfUseTitle | L3377
+   EN: Terms of Use (EULA)
+   ur: استعمال کی شرائط (EULA)
+   -> Latin fragment(s): EULA
+[bn] app_strings | termsOfUseTitle | L3377
+   EN: Terms of Use (EULA)
+   bn: ব্যবহারের শর্তাবলী (EULA)
+   -> Latin fragment(s): EULA
+[fa] app_strings | termsOfUseTitle | L3377
+   EN: Terms of Use (EULA)
+   fa: شرایط استفاده (EULA)
+   -> Latin fragment(s): EULA
+[ar] app_strings | iapStoreUnavailableDevice | L3459
+   EN: Store billing is unavailable on this device right now. Please try again, or contact support@themuslimman.com if this continues.
+   ar: خدمة الفوترة غير متوفرة على هذا الجهاز حاليًا. حاول مرة أخرى، أو تواصل مع support@themuslimman.com إذا استمرت المشكلة.
+   -> Latin fragment(s): support, themuslimman
+[zh] app_strings | iapStoreUnavailableDevice | L3459
+   EN: Store billing is unavailable on this device right now. Please try again, or contact support@themuslimman.com if this continues.
+   zh: 此设备目前无法使用商店结算功能。请重试，或者如果问题仍然存在，请联系 support@themuslimman.com。
+   -> Latin fragment(s): support, themuslimman
+[ru] app_strings | iapStoreUnavailableDevice | L3459
+   EN: Store billing is unavailable on this device right now. Please try again, or contact support@themuslimman.com if this continues.
+   ru: Оплата в магазине сейчас недоступна на этом устройстве. Повторите попытку или свяжитесь с support@themuslimman.com, если проблема продолжится.
+   -> Latin fragment(s): support, themuslimman
+[hi] app_strings | iapStoreUnavailableDevice | L3459
+   EN: Store billing is unavailable on this device right now. Please try again, or contact support@themuslimman.com if this continues.
+   hi: अभी इस डिवाइस पर स्टोर बिलिंग उपलब्ध नहीं है। कृपया पुनः प्रयास करें, या यदि यह जारी रहता है तो support@themuslimman.com से संपर्क करें।
+   -> Latin fragment(s): support, themuslimman
+[ur] app_strings | iapStoreUnavailableDevice | L3459
+   EN: Store billing is unavailable on this device right now. Please try again, or contact support@themuslimman.com if this continues.
+   ur: اسٹور بلنگ اس وقت اس ڈیوائس پر دستیاب نہیں ہے۔ براہ کرم دوبارہ کوشش کریں، یا اگر یہ جاری رہتا ہے تو support@themuslimman.com سے رابطہ کریں۔
+   -> Latin fragment(s): support, themuslimman
+[bn] app_strings | iapStoreUnavailableDevice | L3459
+   EN: Store billing is unavailable on this device right now. Please try again, or contact support@themuslimman.com if this continues.
+   bn: স্টোর বিলিং এই ডিভাইসে এই মুহূর্তে অনুপলব্ধ৷ অনুগ্রহ করে আবার চেষ্টা করুন, অথবা এটি চলতে থাকলে support@themuslimman.com এর সাথে যোগাযোগ করুন।
+   -> Latin fragment(s): support, themuslimman
+[fa] app_strings | iapStoreUnavailableDevice | L3459
+   EN: Store billing is unavailable on this device right now. Please try again, or contact support@themuslimman.com if this continues.
+   fa: صورت‌حساب فروشگاه در حال حاضر در این دستگاه در دسترس نیست. لطفاً دوباره امتحان کنید، یا در صورت ادامه با support@themuslimman.com تماس بگیرید.
+   -> Latin fragment(s): support, themuslimman
+[ar] app_strings | iapCouldNotLoadPlans | L3467
+   EN: We could not load plans from the store. Please check your connection and tap Retry, or contact support@themuslimman.com if this continues.
+   ar: تعذّر تحميل الخطط من المتجر. تحقق من اتصالك واضغط على إعادة المحاولة، أو تواصل مع support@themuslimman.com إذا استمرت المشكلة.
+   -> Latin fragment(s): support, themuslimman
+[zh] app_strings | iapCouldNotLoadPlans | L3467
+   EN: We could not load plans from the store. Please check your connection and tap Retry, or contact support@themuslimman.com if this continues.
+   zh: 我们无法从商店加载计划。请检查您的连接并点击“重试”，或者如果问题仍然存在，请联系 support@themuslimman.com。
+   -> Latin fragment(s): support, themuslimman
+[ru] app_strings | iapCouldNotLoadPlans | L3467
+   EN: We could not load plans from the store. Please check your connection and tap Retry, or contact support@themuslimman.com if this continues.
+   ru: Не удалось загрузить планы из магазина. Пожалуйста, проверьте подключение и нажмите «Повторить» или свяжитесь с support@themuslimman.com, если проблема продолжится.
+   -> Latin fragment(s): support, themuslimman
+[hi] app_strings | iapCouldNotLoadPlans | L3467
+   EN: We could not load plans from the store. Please check your connection and tap Retry, or contact support@themuslimman.com if this continues.
+   hi: हम स्टोर से प्लान लोड नहीं कर सके. कृपया अपना कनेक्शन जांचें और पुनः प्रयास करें टैप करें, या यदि यह जारी रहता है तो support@themuslimman.com से संपर्क करें।
+   -> Latin fragment(s): support, themuslimman
+[ur] app_strings | iapCouldNotLoadPlans | L3467
+   EN: We could not load plans from the store. Please check your connection and tap Retry, or contact support@themuslimman.com if this continues.
+   ur: ہم اسٹور سے منصوبے لوڈ نہیں کر سکے۔ براہ کرم اپنا کنکشن چیک کریں اور دوبارہ کوشش پر ٹیپ کریں، یا اگر یہ جاری رہتا ہے تو support@themuslimman.com سے رابطہ کریں۔
+   -> Latin fragment(s): support, themuslimman
+[bn] app_strings | iapCouldNotLoadPlans | L3467
+   EN: We could not load plans from the store. Please check your connection and tap Retry, or contact support@themuslimman.com if this continues.
+   bn: আমরা দোকান থেকে পরিকল্পনা লোড করতে পারিনি. অনুগ্রহ করে আপনার সংযোগ পরীক্ষা করুন এবং পুনরায় চেষ্টা করুন আলতো চাপুন, অথবা এটি চলতে থাকলে support@themuslimman.com এর সাথে যোগাযোগ করুন৷
+   -> Latin fragment(s): support, themuslimman
+[fa] app_strings | iapCouldNotLoadPlans | L3467
+   EN: We could not load plans from the store. Please check your connection and tap Retry, or contact support@themuslimman.com if this continues.
+   fa: ما نتوانستیم طرح ها را از فروشگاه بارگیری کنیم. لطفاً اتصال خود را بررسی کنید و روی «امتحان مجدد» ضربه بزنید، یا در صورت ادامه با support@themuslimman.com تماس بگیرید.
+   -> Latin fragment(s): support, themuslimman
+[ar] app_strings | iapPlanTempUnavailable | L3475
+   EN: This plan is temporarily unavailable. Please tap Retry, or contact support@themuslimman.com if this continues.
+   ar: هذه الخطة غير متوفرة مؤقتًا. اضغط على إعادة المحاولة، أو تواصل مع support@themuslimman.com إذا استمرت المشكلة.
+   -> Latin fragment(s): support, themuslimman
+[zh] app_strings | iapPlanTempUnavailable | L3475
+   EN: This plan is temporarily unavailable. Please tap Retry, or contact support@themuslimman.com if this continues.
+   zh: 该计划暂时不可用。请点击“重试”，或者如果问题仍然存在，请联系 support@themuslimman.com。
+   -> Latin fragment(s): support, themuslimman
+[ru] app_strings | iapPlanTempUnavailable | L3475
+   EN: This plan is temporarily unavailable. Please tap Retry, or contact support@themuslimman.com if this continues.
+   ru: Этот план временно недоступен. Нажмите «Повторить» или свяжитесь с support@themuslimman.com, если это продолжится.
+   -> Latin fragment(s): support, themuslimman
+[hi] app_strings | iapPlanTempUnavailable | L3475
+   EN: This plan is temporarily unavailable. Please tap Retry, or contact support@themuslimman.com if this continues.
+   hi: यह योजना अस्थायी रूप से अनुपलब्ध है. कृपया पुनः प्रयास करें टैप करें, या यदि यह जारी रहता है तो support@themuslimman.com से संपर्क करें।
+   -> Latin fragment(s): support, themuslimman
+[ur] app_strings | iapPlanTempUnavailable | L3475
+   EN: This plan is temporarily unavailable. Please tap Retry, or contact support@themuslimman.com if this continues.
+   ur: یہ منصوبہ عارضی طور پر دستیاب نہیں ہے۔ براہ کرم دوبارہ کوشش پر ٹیپ کریں، یا اگر یہ جاری رہتا ہے تو support@themuslimman.com سے رابطہ کریں۔
+   -> Latin fragment(s): support, themuslimman
+[bn] app_strings | iapPlanTempUnavailable | L3475
+   EN: This plan is temporarily unavailable. Please tap Retry, or contact support@themuslimman.com if this continues.
+   bn: এই পরিকল্পনা সাময়িকভাবে অনুপলব্ধ. অনুগ্রহ করে পুনরায় চেষ্টা করুন আলতো চাপুন, অথবা এটি চলতে থাকলে support@themuslimman.com এর সাথে যোগাযোগ করুন৷
+   -> Latin fragment(s): support, themuslimman
+[fa] app_strings | iapPlanTempUnavailable | L3475
+   EN: This plan is temporarily unavailable. Please tap Retry, or contact support@themuslimman.com if this continues.
+   fa: این طرح به طور موقت در دسترس نیست. لطفاً روی «تلاش مجدد» ضربه بزنید، یا در صورت ادامه با support@themuslimman.com تماس بگیرید.
+   -> Latin fragment(s): support, themuslimman
+[ar] app_strings | iapVerifyFailedRestoreIos | L3533
+   EN: Purchase verification failed. Tap Restore Purchases to try again, or contact support@themuslimman.com.
+   ar: فشل التحقق من الشراء. اضغط على استرجاع المشتريات للمحاولة مرة أخرى، أو تواصل مع support@themuslimman.com.
+   -> Latin fragment(s): support, themuslimman
+[zh] app_strings | iapVerifyFailedRestoreIos | L3533
+   EN: Purchase verification failed. Tap Restore Purchases to try again, or contact support@themuslimman.com.
+   zh: 购买验证失败。点击“恢复购买”重试，或联系 support@themuslimman.com。
+   -> Latin fragment(s): support, themuslimman
+[ru] app_strings | iapVerifyFailedRestoreIos | L3533
+   EN: Purchase verification failed. Tap Restore Purchases to try again, or contact support@themuslimman.com.
+   ru: Проверка покупки не удалась. Нажмите «Восстановить покупки», чтобы повторить попытку, или свяжитесь с support@themuslimman.com.
+   -> Latin fragment(s): support, themuslimman
+[hi] app_strings | iapVerifyFailedRestoreIos | L3533
+   EN: Purchase verification failed. Tap Restore Purchases to try again, or contact support@themuslimman.com.
+   hi: खरीद सत्यापन विफल रहा. दोबारा प्रयास करने के लिए खरीदारी पुनर्स्थापित करें पर टैप करें, या support@themuslimman.com से संपर्क करें।
+   -> Latin fragment(s): support, themuslimman
+[ur] app_strings | iapVerifyFailedRestoreIos | L3533
+   EN: Purchase verification failed. Tap Restore Purchases to try again, or contact support@themuslimman.com.
+   ur: خریداری کی توثیق ناکام ہو گئی۔ دوبارہ کوشش کرنے کے لیے خریداریوں کو بحال کریں پر ٹیپ کریں، یا support@themuslimman.com سے رابطہ کریں۔
+   -> Latin fragment(s): support, themuslimman
+[bn] app_strings | iapVerifyFailedRestoreIos | L3533
+   EN: Purchase verification failed. Tap Restore Purchases to try again, or contact support@themuslimman.com.
+   bn: ক্রয় যাচাই ব্যর্থ হয়েছে৷ আবার চেষ্টা করতে ক্রয় পুনরুদ্ধার করুন আলতো চাপুন, বা support@themuslimman.com-এ যোগাযোগ করুন।
+   -> Latin fragment(s): support, themuslimman
+[fa] app_strings | iapVerifyFailedRestoreIos | L3533
+   EN: Purchase verification failed. Tap Restore Purchases to try again, or contact support@themuslimman.com.
+   fa: تأیید خرید انجام نشد. روی Restore Purchases ضربه بزنید تا دوباره امتحان کنید یا با support@themuslimman.com تماس بگیرید.
+   -> Latin fragment(s): Purchases, Restore, support, themuslimman
+[ar] app_strings | iapVerifyFailedRetry | L3541
+   EN: Purchase verification failed. Please try again or contact support@themuslimman.com
+   ar: فشل التحقق من الشراء. حاول مرة أخرى أو تواصل مع support@themuslimman.com
+   -> Latin fragment(s): support, themuslimman
+[zh] app_strings | iapVerifyFailedRetry | L3541
+   EN: Purchase verification failed. Please try again or contact support@themuslimman.com
+   zh: 购买验证失败。请重试或联系support@themuslimman.com
+   -> Latin fragment(s): support, themuslimman
+[ru] app_strings | iapVerifyFailedRetry | L3541
+   EN: Purchase verification failed. Please try again or contact support@themuslimman.com
+   ru: Проверка покупки не удалась. Пожалуйста, попробуйте еще раз или свяжитесь с support@themuslimman.com.
+   -> Latin fragment(s): support, themuslimman
+[hi] app_strings | iapVerifyFailedRetry | L3541
+   EN: Purchase verification failed. Please try again or contact support@themuslimman.com
+   hi: खरीद सत्यापन विफल रहा. कृपया पुनः प्रयास करें या support@themuslimman.com से संपर्क करें
+   -> Latin fragment(s): support, themuslimman
+[ur] app_strings | iapVerifyFailedRetry | L3541
+   EN: Purchase verification failed. Please try again or contact support@themuslimman.com
+   ur: خریداری کی توثیق ناکام ہو گئی۔ براہ کرم دوبارہ کوشش کریں یا support@themuslimman.com سے رابطہ کریں۔
+   -> Latin fragment(s): support, themuslimman
+[bn] app_strings | iapVerifyFailedRetry | L3541
+   EN: Purchase verification failed. Please try again or contact support@themuslimman.com
+   bn: ক্রয় যাচাই ব্যর্থ হয়েছে৷ অনুগ্রহ করে আবার চেষ্টা করুন বা support@themuslimman.com এর সাথে যোগাযোগ করুন
+   -> Latin fragment(s): support, themuslimman
+[fa] app_strings | iapVerifyFailedRetry | L3541
+   EN: Purchase verification failed. Please try again or contact support@themuslimman.com
+   fa: تأیید خرید انجام نشد. لطفاً دوباره امتحان کنید یا با support@themuslimman.com تماس بگیرید
+   -> Latin fragment(s): support, themuslimman
+[ar] app_strings | iapCouldNotVerifyRestoreIos | L3549
+   EN: Could not verify your purchase. Tap Restore Purchases to try again, or contact support@themuslimman.com
+   ar: تعذّر التحقق من شرائك. اضغط على استرجاع المشتريات للمحاولة مرة أخرى، أو تواصل مع support@themuslimman.com
+   -> Latin fragment(s): support, themuslimman
+[zh] app_strings | iapCouldNotVerifyRestoreIos | L3549
+   EN: Could not verify your purchase. Tap Restore Purchases to try again, or contact support@themuslimman.com
+   zh: 无法验证您的购买。点击“恢复购买”重试，或联系 support@themuslimman.com
+   -> Latin fragment(s): support, themuslimman
+[ru] app_strings | iapCouldNotVerifyRestoreIos | L3549
+   EN: Could not verify your purchase. Tap Restore Purchases to try again, or contact support@themuslimman.com
+   ru: Не удалось подтвердить покупку. Нажмите «Восстановить покупки», чтобы повторить попытку, или свяжитесь с support@themuslimman.com.
+   -> Latin fragment(s): support, themuslimman
+[hi] app_strings | iapCouldNotVerifyRestoreIos | L3549
+   EN: Could not verify your purchase. Tap Restore Purchases to try again, or contact support@themuslimman.com
+   hi: आपकी खरीदारी सत्यापित नहीं की जा सकी. दोबारा प्रयास करने के लिए खरीदारी पुनर्स्थापित करें पर टैप करें, या support@themuslimman.com से संपर्क करें
+   -> Latin fragment(s): support, themuslimman
+[ur] app_strings | iapCouldNotVerifyRestoreIos | L3549
+   EN: Could not verify your purchase. Tap Restore Purchases to try again, or contact support@themuslimman.com
+   ur: آپ کی خریداری کی تصدیق نہیں ہو سکی۔ دوبارہ کوشش کرنے کے لیے خریداریوں کو بحال کریں پر ٹیپ کریں، یا support@themuslimman.com سے رابطہ کریں۔
+   -> Latin fragment(s): support, themuslimman
+[bn] app_strings | iapCouldNotVerifyRestoreIos | L3549
+   EN: Could not verify your purchase. Tap Restore Purchases to try again, or contact support@themuslimman.com
+   bn: আপনার ক্রয় যাচাই করা যায়নি. আবার চেষ্টা করতে ক্রয় পুনরুদ্ধার করুন আলতো চাপুন, বা support@themuslimman.com-এ যোগাযোগ করুন
+   -> Latin fragment(s): support, themuslimman
+[fa] app_strings | iapCouldNotVerifyRestoreIos | L3549
+   EN: Could not verify your purchase. Tap Restore Purchases to try again, or contact support@themuslimman.com
+   fa: خرید شما تأیید نشد. روی Restore Purchases ضربه بزنید تا دوباره امتحان کنید یا با support@themuslimman.com تماس بگیرید
+   -> Latin fragment(s): Purchases, Restore, support, themuslimman
+[ar] app_strings | iapCouldNotVerifyContact | L3557
+   EN: Could not verify your purchase. Please contact support@themuslimman.com
+   ar: تعذّر التحقق من شرائك. يرجى التواصل مع support@themuslimman.com
+   -> Latin fragment(s): support, themuslimman
+[zh] app_strings | iapCouldNotVerifyContact | L3557
+   EN: Could not verify your purchase. Please contact support@themuslimman.com
+   zh: 无法验证您的购买。请联系support@themuslimman.com
+   -> Latin fragment(s): support, themuslimman
+[ru] app_strings | iapCouldNotVerifyContact | L3557
+   EN: Could not verify your purchase. Please contact support@themuslimman.com
+   ru: Не удалось подтвердить покупку. Пожалуйста, свяжитесь с support@themuslimman.com
+   -> Latin fragment(s): support, themuslimman
+[hi] app_strings | iapCouldNotVerifyContact | L3557
+   EN: Could not verify your purchase. Please contact support@themuslimman.com
+   hi: आपकी खरीदारी सत्यापित नहीं की जा सकी. कृपया support@themuslimman.com से संपर्क करें
+   -> Latin fragment(s): support, themuslimman
+[ur] app_strings | iapCouldNotVerifyContact | L3557
+   EN: Could not verify your purchase. Please contact support@themuslimman.com
+   ur: آپ کی خریداری کی تصدیق نہیں ہو سکی۔ براہ کرم support@themuslimman.com سے رابطہ کریں۔
+   -> Latin fragment(s): support, themuslimman
+[bn] app_strings | iapCouldNotVerifyContact | L3557
+   EN: Could not verify your purchase. Please contact support@themuslimman.com
+   bn: আপনার ক্রয় যাচাই করা যায়নি. support@themuslimman.com এর সাথে যোগাযোগ করুন
+   -> Latin fragment(s): support, themuslimman
+[fa] app_strings | iapCouldNotVerifyContact | L3557
+   EN: Could not verify your purchase. Please contact support@themuslimman.com
+   fa: خرید شما تأیید نشد. لطفا با support@themuslimman.com تماس بگیرید
+   -> Latin fragment(s): support, themuslimman
+[fa] app_strings | iapSessionExpiredRestore | L3564
+   EN: Your session expired. Please close and reopen the app, then try Restore Purchases.
+   fa: جلسه شما منقضی شد لطفاً برنامه را ببندید و دوباره باز کنید، سپس Restore Purchases را امتحان کنید.
+   -> Latin fragment(s): Purchases, Restore
+[ar] app_strings | iapAlreadyLinkedAccount | L3572
+   EN: This purchase is already linked to an account. If you previously created an account (email/password), please Sign In to restore it — otherwise contact support@themuslimman.com if you need help.
+   ar: هذا الشراء مرتبط بالفعل بحساب. إذا كنت قد أنشأت حسابًا مسبقًا (بريد إلكتروني/كلمة مرور)، يرجى تسجيل الدخول لاسترجاعه — وإلا تواصل مع support@themuslimman.com إذا احتجت مساعدة.
+   -> Latin fragment(s): support, themuslimman
+[zh] app_strings | iapAlreadyLinkedAccount | L3572
+   EN: This purchase is already linked to an account. If you previously created an account (email/password), please Sign In to restore it — otherwise contact support@themuslimman.com if you need help.
+   zh: 此购买已链接到一个帐户。如果您之前创建了帐户（电子邮件/密码），请登录以恢复它 - 否则如果您需要帮助，请联系 support@themuslimman.com。
+   -> Latin fragment(s): support, themuslimman
+[ru] app_strings | iapAlreadyLinkedAccount | L3572
+   EN: This purchase is already linked to an account. If you previously created an account (email/password), please Sign In to restore it — otherwise contact support@themuslimman.com if you need help.
+   ru: Эта покупка уже привязана к аккаунту. Если вы ранее создали учетную запись (адрес электронной почты/пароль), войдите в систему, чтобы восстановить ее. В противном случае свяжитесь с support@themuslimman.com, если вам нужна помощь.
+   -> Latin fragment(s): support, themuslimman
+[hi] app_strings | iapAlreadyLinkedAccount | L3572
+   EN: This purchase is already linked to an account. If you previously created an account (email/password), please Sign In to restore it — otherwise contact support@themuslimman.com if you need help.
+   hi: यह खरीदारी पहले से ही एक खाते से लिंक है. यदि आपने पहले एक खाता (ईमेल/पासवर्ड) बनाया है, तो कृपया इसे पुनर्स्थापित करने के लिए साइन इन करें - अन्यथा यदि आपको सहायता की आवश्यकता हो तो support@themuslimman.com से संपर्क करें।
+   -> Latin fragment(s): support, themuslimman
+[ur] app_strings | iapAlreadyLinkedAccount | L3572
+   EN: This purchase is already linked to an account. If you previously created an account (email/password), please Sign In to restore it — otherwise contact support@themuslimman.com if you need help.
+   ur: یہ خریداری پہلے سے ہی ایک اکاؤنٹ سے منسلک ہے۔ اگر آپ نے پہلے ایک اکاؤنٹ (ای میل/ پاس ورڈ) بنایا ہے، تو براہ کرم اسے بحال کرنے کے لیے سائن ان کریں — بصورت دیگر اگر آپ کو مدد کی ضرورت ہو تو support@themuslimman.com سے رابطہ کریں۔
+   -> Latin fragment(s): support, themuslimman
+[bn] app_strings | iapAlreadyLinkedAccount | L3572
+   EN: This purchase is already linked to an account. If you previously created an account (email/password), please Sign In to restore it — otherwise contact support@themuslimman.com if you need help.
+   bn: এই ক্রয়টি ইতিমধ্যেই একটি অ্যাকাউন্টের সাথে লিঙ্ক করা আছে৷ আপনি যদি পূর্বে একটি অ্যাকাউন্ট (ইমেল/পাসওয়ার্ড) তৈরি করেন, তাহলে এটি পুনরুদ্ধার করতে অনুগ্রহ করে সাইন ইন করুন — অন্যথায় আপনার সাহায্যের প্রয়োজন হলে support@themuslimman.com-এর সাথে যোগাযোগ করুন।
+   -> Latin fragment(s): support, themuslimman
+[fa] app_strings | iapAlreadyLinkedAccount | L3572
+   EN: This purchase is already linked to an account. If you previously created an account (email/password), please Sign In to restore it — otherwise contact support@themuslimman.com if you need help.
+   fa: این خرید قبلاً به یک حساب مرتبط است. اگر قبلاً یک حساب (ایمیل/رمز عبور) ایجاد کرده‌اید، لطفاً برای بازیابی آن وارد شوید - در غیر این صورت در صورت نیاز به کمک با support@themuslimman.com تماس بگیرید.
+   -> Latin fragment(s): support, themuslimman
+[ar] app_strings | iapCouldNotVerifyStore | L3580
+   EN: We could not verify this purchase with the store. Please try Restore Purchases, or contact support@themuslimman.com.
+   ar: تعذّر التحقق من هذا الشراء مع المتجر. حاول استرجاع المشتريات، أو تواصل مع support@themuslimman.com.
+   -> Latin fragment(s): support, themuslimman
+[zh] app_strings | iapCouldNotVerifyStore | L3580
+   EN: We could not verify this purchase with the store. Please try Restore Purchases, or contact support@themuslimman.com.
+   zh: 我们无法与商店核实此次购买。请尝试恢复购买，或联系 support@themuslimman.com。
+   -> Latin fragment(s): support, themuslimman
+[ru] app_strings | iapCouldNotVerifyStore | L3580
+   EN: We could not verify this purchase with the store. Please try Restore Purchases, or contact support@themuslimman.com.
+   ru: Нам не удалось подтвердить эту покупку в магазине. Попробуйте восстановить покупки или свяжитесь с support@themuslimman.com.
+   -> Latin fragment(s): support, themuslimman
+[hi] app_strings | iapCouldNotVerifyStore | L3580
+   EN: We could not verify this purchase with the store. Please try Restore Purchases, or contact support@themuslimman.com.
+   hi: हम स्टोर से इस खरीदारी की पुष्टि नहीं कर सके. कृपया खरीदारी पुनर्स्थापित करने का प्रयास करें, या support@themuslimman.com से संपर्क करें।
+   -> Latin fragment(s): support, themuslimman
+[ur] app_strings | iapCouldNotVerifyStore | L3580
+   EN: We could not verify this purchase with the store. Please try Restore Purchases, or contact support@themuslimman.com.
+   ur: ہم اسٹور کے ساتھ اس خریداری کی تصدیق نہیں کر سکے۔ براہ کرم خریداریوں کو بحال کرنے کی کوشش کریں، یا support@themuslimman.com سے رابطہ کریں۔
+   -> Latin fragment(s): support, themuslimman
+[bn] app_strings | iapCouldNotVerifyStore | L3580
+   EN: We could not verify this purchase with the store. Please try Restore Purchases, or contact support@themuslimman.com.
+   bn: আমরা দোকানের সাথে এই কেনাকাটা যাচাই করতে পারিনি৷ অনুগ্রহ করে ক্রয় পুনরুদ্ধার করার চেষ্টা করুন, অথবা support@themuslimman.com এর সাথে যোগাযোগ করুন।
+   -> Latin fragment(s): support, themuslimman
+[fa] app_strings | iapCouldNotVerifyStore | L3580
+   EN: We could not verify this purchase with the store. Please try Restore Purchases, or contact support@themuslimman.com.
+   fa: ما نتوانستیم این خرید را با فروشگاه تأیید کنیم. لطفاً Restore Purchases را امتحان کنید یا با support@themuslimman.com تماس بگیرید.
+   -> Latin fragment(s): Purchases, Restore, support, themuslimman
+[ar] app_strings | iapAccessNotConfirmed | L3593
+   EN: Purchase was recorded but access could not be confirmed. Please contact support@themuslimman.com
+   ar: تم تسجيل الشراء ولكن تعذّر تأكيد الوصول. يرجى التواصل مع support@themuslimman.com
+   -> Latin fragment(s): support, themuslimman
+[zh] app_strings | iapAccessNotConfirmed | L3593
+   EN: Purchase was recorded but access could not be confirmed. Please contact support@themuslimman.com
+   zh: 购买已记录，但无法确认访问。请联系support@themuslimman.com
+   -> Latin fragment(s): support, themuslimman
+[ru] app_strings | iapAccessNotConfirmed | L3593
+   EN: Purchase was recorded but access could not be confirmed. Please contact support@themuslimman.com
+   ru: Покупка была зарегистрирована, но доступ не удалось подтвердить. Пожалуйста, свяжитесь с support@themuslimman.com
+   -> Latin fragment(s): support, themuslimman
+[hi] app_strings | iapAccessNotConfirmed | L3593
+   EN: Purchase was recorded but access could not be confirmed. Please contact support@themuslimman.com
+   hi: खरीद दर्ज की गई थी लेकिन पहुंच की पुष्टि नहीं की जा सकी। कृपया support@themuslimman.com से संपर्क करें
+   -> Latin fragment(s): support, themuslimman
+[ur] app_strings | iapAccessNotConfirmed | L3593
+   EN: Purchase was recorded but access could not be confirmed. Please contact support@themuslimman.com
+   ur: خریداری ریکارڈ کی گئی لیکن رسائی کی تصدیق نہیں ہو سکی۔ براہ کرم support@themuslimman.com سے رابطہ کریں۔
+   -> Latin fragment(s): support, themuslimman
+[bn] app_strings | iapAccessNotConfirmed | L3593
+   EN: Purchase was recorded but access could not be confirmed. Please contact support@themuslimman.com
+   bn: ক্রয় রেকর্ড করা হয়েছে কিন্তু অ্যাক্সেস নিশ্চিত করা যায়নি. support@themuslimman.com এর সাথে যোগাযোগ করুন
+   -> Latin fragment(s): support, themuslimman
+[fa] app_strings | iapAccessNotConfirmed | L3593
+   EN: Purchase was recorded but access could not be confirmed. Please contact support@themuslimman.com
+   fa: خرید ثبت شد اما دسترسی تأیید نشد. لطفا با support@themuslimman.com تماس بگیرید
+   -> Latin fragment(s): support, themuslimman
+[ar] app_strings | refundAnswerIos | L3616
+   EN: Yes. Purchases are refunded through Apple — request one at reportaproblem.apple.com or via Settings > [your name] > Subscriptions on your device, generally within 90 days of purchase. We're also happy to help if you have any issues — just reach out.
+   ar: نعم. تتم عمليات استرداد الأموال عبر آبل — اطلب استردادًا عبر reportaproblem.apple.com أو من خلال الإعدادات > [اسمك] > الاشتراكات على جهازك، وذلك عادةً خلال ٩٠ يومًا من الشراء. نحن أيضًا سعداء بمساعدتك في أي مشكلة — فقط تواصل معنا.
+   -> Latin fragment(s): apple, reportaproblem
+[zh] app_strings | refundAnswerIos | L3616
+   EN: Yes. Purchases are refunded through Apple — request one at reportaproblem.apple.com or via Settings > [your name] > Subscriptions on your device, generally within 90 days of purchase. We're also happy to help if you have any issues — just reach out.
+   zh: 是的。购买的商品可通过 Apple 进行退款 — 请在reportaproblem.apple.com 上申请退款，或者通过设备上的“设置”>“[您的姓名]”>“订阅”进行申请，通常在购买后 90 天内进行。如果您有任何问题，我们也很乐意为您提供帮助 - 只需联系我们即可。
+   -> Latin fragment(s): apple, reportaproblem
+[ru] app_strings | refundAnswerIos | L3616
+   EN: Yes. Purchases are refunded through Apple — request one at reportaproblem.apple.com or via Settings > [your name] > Subscriptions on your device, generally within 90 days of purchase. We're also happy to help if you have any issues — just reach out.
+   ru: Да. Возврат средств за покупки осуществляется через Apple — запросите его на сайте reportaproblem.apple.com или через «Настройки» > [ваше имя] > «Подписки» на вашем устройстве, как правило, в течение 90 дней с момента покупки. Мы также будем рады помочь, если у вас возникнут какие-либо проблемы — пр
+   -> Latin fragment(s): apple, reportaproblem
+[hi] app_strings | refundAnswerIos | L3616
+   EN: Yes. Purchases are refunded through Apple — request one at reportaproblem.apple.com or via Settings > [your name] > Subscriptions on your device, generally within 90 days of purchase. We're also happy to help if you have any issues — just reach out.
+   hi: हाँ। खरीदारी को Apple के माध्यम से वापस कर दिया जाता है - एक अनुरोध रिपोर्टaproblem.apple.com पर या सेटिंग्स> [आपका नाम]> अपने डिवाइस पर सदस्यता के माध्यम से, आमतौर पर खरीदारी के 90 दिनों के भीतर करें। यदि आपको कोई समस्या है तो हमें मदद करने में भी खुशी होगी - बस संपर्क करें।
+   -> Latin fragment(s): apple, aproblem
+[ur] app_strings | refundAnswerIos | L3616
+   EN: Yes. Purchases are refunded through Apple — request one at reportaproblem.apple.com or via Settings > [your name] > Subscriptions on your device, generally within 90 days of purchase. We're also happy to help if you have any issues — just reach out.
+   ur: جی ہاں خریداریوں کو Apple کے ذریعے ریفنڈ کیا جاتا ہے — ایک کی درخواست reportaproblem.apple.com پر یا سیٹنگز > [آپ کا نام] > آپ کے آلے پر سبسکرپشنز کے ذریعے کریں، عام طور پر خریداری کے 90 دنوں کے اندر۔ اگر آپ کو کوئی مسئلہ درپیش ہے تو ہمیں مدد کرنے میں بھی خوشی ہے — بس رابطہ کریں۔
+   -> Latin fragment(s): apple, reportaproblem
+[bn] app_strings | refundAnswerIos | L3616
+   EN: Yes. Purchases are refunded through Apple — request one at reportaproblem.apple.com or via Settings > [your name] > Subscriptions on your device, generally within 90 days of purchase. We're also happy to help if you have any issues — just reach out.
+   bn: হ্যাঁ। অ্যাপলের মাধ্যমে কেনাকাটা ফেরত দেওয়া হয় — reportaproblem.apple.com এ অথবা সেটিংস > [আপনার নাম] > আপনার ডিভাইসে সাবস্ক্রিপশনের মাধ্যমে একটি অনুরোধ করুন, সাধারণত কেনার 90 দিনের মধ্যে। আপনার কোনো সমস্যা হলে আমরা সাহায্য করতে পেরে খুশি — শুধু যোগাযোগ করুন।
+   -> Latin fragment(s): apple, reportaproblem
+[fa] app_strings | refundAnswerIos | L3616
+   EN: Yes. Purchases are refunded through Apple — request one at reportaproblem.apple.com or via Settings > [your name] > Subscriptions on your device, generally within 90 days of purchase. We're also happy to help if you have any issues — just reach out.
+   fa: بله. خریدها از طریق Apple بازپرداخت می‌شوند — در reportaproblem.apple.com یا از طریق Settings > [نام شما] > اشتراک‌ها در دستگاه خود، معمولاً ظرف ۹۰ روز پس از خرید، یکی را درخواست کنید. ما همچنین خوشحالیم که در صورت داشتن هر گونه مشکل به شما کمک کنیم - فقط تماس بگیرید.
+   -> Latin fragment(s): Settings, apple, reportaproblem
+[zh] pack.phrases | Al-Ameen — The Trustworthy One | L0
+   EN: Al-Ameen — The Trustworthy One
+   zh: Al-Ameen——值得信赖的人
+   -> Latin fragment(s): Al-Ameen
+[zh] pack.phrases | The Conversions of Hamzah and Umar رضي الله عنهما | L0
+   EN: The Conversions of Hamzah and Umar رضي الله عنهما
+   zh: 哈姆扎 (Hamzah) 和欧麦尔 (Umar) 皈依伊斯兰教
+   -> Latin fragment(s): Hamzah, Umar
+[bn] pack.phrases | The Conversions of Hamzah and Umar رضي الله عنهما | L0
+   EN: The Conversions of Hamzah and Umar رضي الله عنهما
+   bn: হামজাহ এবং উমর رضي الله عنهMA এর ধর্মান্তর
+   -> Latin fragment(s): MA
+[zh] pack.phrases | The Ghazwah of Banu al-Mustaliq | L0
+   EN: The Ghazwah of Banu al-Mustaliq
+   zh: 巴努·穆斯塔利克的加兹瓦 (Ghazwah)
+   -> Latin fragment(s): Ghazwah
+[zh] pack.phrases | Correspondence with Egypt: The Muqawqas | L0
+   EN: Correspondence with Egypt: The Muqawqas
+   zh: 与埃及的通信：Muqawqas
+   -> Latin fragment(s): Muqawqas
+[zh] pack.phrases | Correspondence with al-Bahrayn | L0
+   EN: Correspondence with al-Bahrayn
+   zh: 与 al-Bahrayn 的通信
+   -> Latin fragment(s): al-Bahrayn
+[zh] pack.phrases | The Battles of Hunayn and Ta'if | L0
+   EN: The Battles of Hunayn and Ta'if
+   zh: 胡奈因 (Hunayn) 和塔伊夫 (Ta'if) 之战
+   -> Latin fragment(s): Hunayn, Ta'if
+[zh] pack.phrases | The Distribution at al-Ji'ranah | L0
+   EN: The Distribution at al-Ji'ranah
+   zh: al-Ji'ranah 的分配
+   -> Latin fragment(s): al-Ji'ranah
+[zh] pack.phrases | The Tabuk Expedition: Jaysh al-Usrah | L0
+   EN: The Tabuk Expedition: Jaysh al-Usrah
+   zh: 塔布克探险队：Jaysh al-Usrah
+   -> Latin fragment(s): Jaysh, al-Usrah
+[zh] pack.phrases | How the Prophet ﷺ was known in Makkah before revelation — his honesty, | L0
+   EN: How the Prophet ﷺ was known in Makkah before revelation — his honesty, his moral character, his aversion to idolatry, and why his people called him al-Ameen.
+   zh: 在启示之前，先知 ﷺ 在麦加是如何出名的——他的诚实、他的道德品质、他对偶像崇拜的厌恶，以及为什么他的人民称他为阿米恩 (al-Ameen)。
+   -> Latin fragment(s): al-Ameen
+[zh] pack.phrases | The Islam of Hamzah ibn Abd al-Muttalib and then Umar ibn al-Khattab — | L0
+   EN: The Islam of Hamzah ibn Abd al-Muttalib and then Umar ibn al-Khattab — two powerful Qurayshi men whose conversions transformed the balance of power in Makkah.
+   zh: 哈姆扎·伊本·阿卜杜勒·穆塔里布（Hamzah ibn Abd al-Muttalib）和奥马尔·伊本·哈塔卜（Umar ibn al-Khattab）的伊斯兰教——这两位强大的古莱什人的皈依改变了麦加的权力平衡。
+   -> Latin fragment(s): Abd, Hamzah, Umar, al-Khattab, al-Muttalib, ibn
+[zh] pack.phrases | Seventy-three men and two women from Yathrib make a formal pledge of p | L0
+   EN: Seventy-three men and two women from Yathrib make a formal pledge of protection to the Prophet ﷺ — a political covenant that made the Hijrah possible.
+   zh: 来自 Yathrib 的 73 名男子和 2 名妇女正式承诺保护先知 ﷺ——这是一项使迁徙成为可能的政治契约。
+   -> Latin fragment(s): Yathrib
+[zh] pack.phrases | Quraysh convenes its council and plots to kill the Prophet ﷺ. The divi | L0
+   EN: Quraysh convenes its council and plots to kill the Prophet ﷺ. The divine command to leave. How the assassination was foiled. The Prophet ﷺ and Abu Bakr slip away in the night.
+   zh: 古莱什召开议会并密谋刺杀先知 ﷺ。神圣的命令离开。刺杀行动是如何挫败的。先知 ﷺ 和艾布·伯克尔 (Abu Bakr) 在夜里溜走了。
+   -> Latin fragment(s): Abu, Bakr
+[zh] pack.phrases | From Cave Thawr to the arrival in Quba — the three-day journey of the  | L0
+   EN: From Cave Thawr to the arrival in Quba — the three-day journey of the Prophet ﷺ and Abu Bakr, the people they met, and the city that awaited them with open arms.
+   zh: 从 Thawr 洞穴到抵达库巴——先知 ﷺ 和阿布·伯克尔、他们遇到的人们以及张开双臂等待着他们的城市的三天旅程。
+   -> Latin fragment(s): Thawr
+[zh] pack.phrases | A coalition of 10,000 lays siege to Madinah. Salman al-Farisi's trench | L0
+   EN: A coalition of 10,000 lays siege to Madinah. Salman al-Farisi's trench. The near-betrayal by Banu Quraydhah. The wind of Allah that ended the siege.
+   zh: 一万人的联军围攻麦地那。萨尔曼·法里西的战壕。巴努·古莱达 (Banu Quraydhah) 近乎背叛。安拉之风结束了围困。
+   -> Latin fragment(s): Banu, Quraydhah
+[zh] pack.phrases | After the Confederates depart, the Prophet ﷺ turns to Banu Quraydhah — | L0
+   EN: After the Confederates depart, the Prophet ﷺ turns to Banu Quraydhah — who had broken their treaty during the siege. The judgment of Sa'd ibn Mu'adh.
+   zh: 同盟军离开后，先知 ﷺ 转向巴努·古莱达 (Banu Quraydhah)——他在围攻期间违反了他们的条约。萨德·伊本·穆阿德的判决。
+   -> Latin fragment(s): Banu, Quraydhah
+[zh] pack.phrases | The Prophet ﷺ sets out for Umrah and is stopped at Hudaybiyah. The tre | L0
+   EN: The Prophet ﷺ sets out for Umrah and is stopped at Hudaybiyah. The treaty's terms shock the companions. Allah calls it a 'clear victory.' Why?
+   zh: 先知 ﷺ 出发前往乌姆拉 (Umrah)，并在胡代比耶 (Hudaybiyah) 停留。该条约的条款令同伴们震惊。安拉称其为“明显的胜利”。为什么？
+   -> Latin fragment(s): Hudaybiyah, Umrah
+[zh] pack.phrases | The Prophet's ﷺ letter to the Muqawqas of Egypt — his careful receptio | L0
+   EN: The Prophet's ﷺ letter to the Muqawqas of Egypt — his careful reception, his half-measures, and what the exchange reveals about how worldly power responds to divine truth.
+   zh: 先知写给埃及 Muqawqas 的 ﷺ 信——他的谨慎接待、他的折中措施，以及这次交流揭示了世俗力量如何回应神圣真理。
+   -> Latin fragment(s): Muqawqas
+[zh] pack.phrases | The detailed story of the Prophet's ﷺ letter to the Byzantine Emperor  | L0
+   EN: The detailed story of the Prophet's ﷺ letter to the Byzantine Emperor — Abu Sufyan's account of his encounter with Heraclius, and what the emperor knew but could not act on.
+   zh: 先知写给拜占庭皇帝的 ﷺ 信的详细故事 - 阿布苏菲扬 (Abu Sufyan) 讲述他与希拉克略 (Heraclius) 的遭遇，以及皇帝知道但无法采取行动的事情。
+   -> Latin fragment(s): Abu, Heraclius, Sufyan
+[zh] pack.phrases | The Prophet's ﷺ letter to Hawdha ibn Ali of Yamamah — a proud leader w | L0
+   EN: The Prophet's ﷺ letter to Hawdha ibn Ali of Yamamah — a proud leader who demanded political concessions in exchange for Islam — and the Prophet's response.
+   zh: 先知的 ﷺ 致亚马马哈瓦达·伊本·阿里（Hawdha ibn Ali of Yamamah）的信——一位自豪的领导人，要求政治让步以换取伊斯兰教——以及先知的回应。
+   -> Latin fragment(s): Ali, Hawdha, Yamamah, ibn, of
+[zh] pack.phrases | The Tabuk expedition exposed the hypocrites definitively. The revelati | L0
+   EN: The Tabuk expedition exposed the hypocrites definitively. The revelation of Surah al-Tawbah. The story of the three companions left behind. The enduring lessons.
+   zh: 塔布克远征彻底暴露了伪善者。 Surah al-Tawbah 的启示。留下的三个同伴的故事。持久的教训。
+   -> Latin fragment(s): Surah, al-Tawbah
+[zh] pack.phrases | Where the first revelation was received. Located on Jabal al-Nur above | L0
+   EN: Where the first revelation was received. Located on Jabal al-Nur above Makkah.
+   zh: 收到第一个启示的地方。位于麦加上方的 Jabal al-Nur。
+   -> Latin fragment(s): Jabal, al-Nur
+[zh] pack.phrases | Al-Khandaq (Trench) | L0
+   EN: Al-Khandaq (Trench)
+   zh: Al-Khandaq（战壕）
+   -> Latin fragment(s): Al-Khandaq
+[ru] pack.phrases | sectionNotYetAvailable | L0
+   EN: sectionNotYetAvailable
+   ru: разделNotYetAvailable
+   -> Latin fragment(s): NotYetAvailable
+[fa] pack.phrases | sectionNotYetAvailable | L0
+   EN: sectionNotYetAvailable
+   fa: بخش NotYetAvailable
+   -> Latin fragment(s): NotYetAvailable
+[zh] pack.phrases | familyHousehold | L0
+   EN: familyHousehold
+   zh: family家庭
+   -> Latin fragment(s): family
+[ru] pack.phrases | timelineOfSeerah | L0
+   EN: timelineOfSeerah
+   ru: временная шкалаOfSeerah
+   -> Latin fragment(s): OfSeerah
+[fa] pack.phrases | timelineOfSeerah | L0
+   EN: timelineOfSeerah
+   fa: جدول زمانیOfSeerah
+   -> Latin fragment(s): OfSeerah
+[ru] pack.phrases | sourceVerificationBody | L0
+   EN: sourceVerificationBody
+   ru: источникVerificationBody
+   -> Latin fragment(s): VerificationBody
+[ru] pack.phrases | prophetLineageSummary | L0
+   EN: prophetLineageSummary
+   ru: ProphetПроисхождениеСводка
+   -> Latin fragment(s): Prophet
+[zh] pack.phrases | Powerful Qurayshi clan. Abu Sufyan was from this clan. Later became th | L0
+   EN: Powerful Qurayshi clan. Abu Sufyan was from this clan. Later became the Umayyad caliphs.
+   zh: 强大的古莱希氏族。阿布·苏菲扬 (Abu Sufyan) 就来自这个部落。后来成为倭马亚哈里发。
+   -> Latin fragment(s): Abu, Sufyan
+[zh] pack.phrases | Clan of Aminah, the Prophet's ﷺ mother. Abd al-Rahman ibn Awf ؓ was fr | L0
+   EN: Clan of Aminah, the Prophet's ﷺ mother. Abd al-Rahman ibn Awf ؓ was from here.
+   zh: 阿米娜氏族，先知的 ﷺ 母亲。 Abd al-Rahman ibn Awf ؓ 就来自这里。
+   -> Latin fragment(s): Abd, Awf, al-Rahman, ibn
+[zh] pack.phrases | Clan of Abu Bakr al-Siddiq ؓ. | L0
+   EN: Clan of Abu Bakr al-Siddiq ؓ.
+   zh: Abu Bakr al-Siddiq ؓ 氏族。
+   -> Latin fragment(s): Abu, Bakr, al-Siddiq
+[ur] pack.phrases | ... → Ibrahim ؑ | L0
+   EN: ... → Ibrahim ؑ
+   ur: ... → Ibrahim ؑ
+   -> Latin fragment(s): Ibrahim
+[fa] pack.phrases | ... → Ibrahim ؑ | L0
+   EN: ... → Ibrahim ؑ
+   fa: ... → Ibrahim ؑ
+   -> Latin fragment(s): Ibrahim
+[zh] pack.phrases | From Banu al-Mustaliq. Her marriage freed many captives. | L0
+   EN: From Banu al-Mustaliq. Her marriage freed many captives.
+   zh: 来自Banu al-Mustaliq。她的婚姻释放了许多俘虏。
+   -> Latin fragment(s): Banu, al-Mustaliq
+[zh] pack.phrases | Also known as al-Tayyib and al-Tahir. | L0
+   EN: Also known as al-Tayyib and al-Tahir.
+   zh: 也称为 al-Tayyib 和 al-Tahir。
+   -> Latin fragment(s): al-Tahir, al-Tayyib
+[zh] pack.phrases | Marriage to Khadijah ؓ | L0
+   EN: Marriage to Khadijah ؓ
+   zh: 与 Khadijah ؓ 结婚
+   -> Latin fragment(s): Khadijah
+[zh] pack.phrases | He married Khadijah ؓ, the first person to believe in him and his grea | L0
+   EN: He married Khadijah ؓ, the first person to believe in him and his greatest supporter.
+   zh: 他娶了 Khadijah ؓ，她是第一个相信他的人，也是他最伟大的支持者。
+   -> Latin fragment(s): Khadijah
+[zh] pack.phrases | Khadijah ؓ and Abu Talib both passed away — two of his strongest suppo | L0
+   EN: Khadijah ؓ and Abu Talib both passed away — two of his strongest supporters.
+   zh: Khadijah ؓ 和 Abu Talib 都去世了——他是他最坚定的两个支持者。
+   -> Latin fragment(s): Abu, Khadijah, Talib
+[zh] pack.phrases | First clash with Byzantine forces. Zayd ibn Harithah, Ja'far, and ibn  | L0
+   EN: First clash with Byzantine forces. Zayd ibn Harithah, Ja'far, and ibn Rawahah ؓ were martyred.
+   zh: 与拜占庭军队的第一次冲突。扎伊德·伊本·哈里萨 (Zayd ibn Harithah)、贾法尔 (Ja'far) 和伊本·拉瓦哈·ؓ 殉难。
+   -> Latin fragment(s): Harithah, Ja'far, Zayd, ibn
+[zh] pack.phrases | The cubic structure in Makkah built by Ibrahim ؑ and Ismail ؑ. The qib | L0
+   EN: The cubic structure in Makkah built by Ibrahim ؑ and Ismail ؑ. The qibla of the Muslims.
+   zh: 麦加的立方体结构由 Ibrahim ؑ 和 Ismail ؑ 建造。穆斯林的朝拜。
+   -> Latin fragment(s): Ibrahim, Ismail
+[zh] pack.phrases | At Hudaybiyyah, water flowed from between his fingers, enough for 1,50 | L0
+   EN: At Hudaybiyyah, water flowed from between his fingers, enough for 1,500 companions to drink. (Bukhari 3576)
+   zh: 在 Hudaybiyyah，水从他的手指间流出，足够 1,500 名同伴饮用。 （布哈里圣训实录 3576）
+   -> Latin fragment(s): Hudaybiyyah
+[zh] pack.phrases | The date palm trunk wept audibly when the Prophet ﷺ moved to the minba | L0
+   EN: The date palm trunk wept audibly when the Prophet ﷺ moved to the minbar. (Bukhari 3583)
+   zh: 当 Prophet ﷺ 移动到 minbar 时，椰枣树干发出可闻的哭泣声。 （布哈里圣训实录 3583）
+   -> Latin fragment(s): Prophet, minbar
+[zh] pack.phrases | Ali ؓ was healed of severe eye pain by the Prophet's ﷺ saliva at Khayb | L0
+   EN: Ali ؓ was healed of severe eye pain by the Prophet's ﷺ saliva at Khaybar. (Bukhari 2942)
+   zh: 先知的 ﷺ 唾液在海巴尔治愈了 Ali ؓ 的严重眼痛。 （布哈里圣训2942）
+   -> Latin fragment(s): Ali
+[zh] pack.phrases | Protected the Prophet ﷺ with his hand at Uhud. | L0
+   EN: Protected the Prophet ﷺ with his hand at Uhud.
+   zh: 用他的手保护 Uhud 的先知 ﷺ。
+   -> Latin fragment(s): Uhud
+[ar] salah.morePhrases | North America (ISNA) | L539
+   EN: North America (ISNA)
+   ar: أمريكا الشمالية (ISNA)
+   -> Latin fragment(s): ISNA
+[zh] salah.morePhrases | North America (ISNA) | L539
+   EN: North America (ISNA)
+   zh: 北美 (ISNA)
+   -> Latin fragment(s): ISNA
+[ru] salah.morePhrases | North America (ISNA) | L539
+   EN: North America (ISNA)
+   ru: Северная Америка (ISNA)
+   -> Latin fragment(s): ISNA
+[hi] salah.morePhrases | North America (ISNA) | L539
+   EN: North America (ISNA)
+   hi: उत्तरी अमेरिका (ISNA)
+   -> Latin fragment(s): ISNA
+[ur] salah.morePhrases | North America (ISNA) | L539
+   EN: North America (ISNA)
+   ur: شمالی امریکہ (ISNA)
+   -> Latin fragment(s): ISNA
+[bn] salah.morePhrases | North America (ISNA) | L539
+   EN: North America (ISNA)
+   bn: উত্তর আমেরিকা (ISNA)
+   -> Latin fragment(s): ISNA
+[fa] salah.morePhrases | North America (ISNA) | L539
+   EN: North America (ISNA)
+   fa: آمریکای شمالی (ISNA)
+   -> Latin fragment(s): ISNA
+[zh] salah.morePhrases | JAKIM (Malaysia) | L635
+   EN: JAKIM (Malaysia)
+   zh: JAKIM（马来西亚）
+   -> Latin fragment(s): JAKIM
+[zh] salah.morePhrases | MUIS (Singapore) | L651
+   EN: MUIS (Singapore)
+   zh: MUIS（新加坡）
+   -> Latin fragment(s): MUIS
+[ru] salah.morePhrases | MUIS (Singapore) | L651
+   EN: MUIS (Singapore)
+   ru: MUIS (Сингапур)
+   -> Latin fragment(s): MUIS
+[zh] salah.morePhrases | Kemenag (Indonesia) | L667
+   EN: Kemenag (Indonesia)
+   zh: Kemenag（印度尼西亚）
+   -> Latin fragment(s): Kemenag
+[ru] salah.morePhrases | Kemenag (Indonesia) | L667
+   EN: Kemenag (Indonesia)
+   ru: Kemenag (Индонезия)
+   -> Latin fragment(s): Kemenag
+[zh] salah.morePhrases | Lets App Guard see which app you just opened | L1021
+   EN: Lets App Guard see which app you just opened
+   zh: 让 App Guard 知道您刚打开了哪个应用
+   -> Latin fragment(s): Guard
+[ru] salah.morePhrases | Lets App Guard see which app you just opened | L1021
+   EN: Lets App Guard see which app you just opened
+   ru: Позволяет App Guard видеть, какое приложение вы только что открыли
+   -> Latin fragment(s): Guard
+[hi] salah.morePhrases | Lets App Guard see which app you just opened | L1021
+   EN: Lets App Guard see which app you just opened
+   hi: App Guard को देखने देता है कि आपने अभी कौन सा ऐप खोला
+   -> Latin fragment(s): Guard
+[ur] salah.morePhrases | Lets App Guard see which app you just opened | L1021
+   EN: Lets App Guard see which app you just opened
+   ur: App Guard کو دیکھنے دیتا ہے کہ آپ نے ابھی کون سی ایپ کھولی
+   -> Latin fragment(s): Guard
+[bn] salah.morePhrases | Lets App Guard see which app you just opened | L1021
+   EN: Lets App Guard see which app you just opened
+   bn: App Guard-কে দেখতে দেয় আপনি এইমাত্র কোন অ্যাপ খুলেছেন
+   -> Latin fragment(s): Guard
+[fa] salah.morePhrases | Lets App Guard see which app you just opened | L1021
+   EN: Lets App Guard see which app you just opened
+   fa: به App Guard اجازه می‌دهد ببیند همین الان کدام برنامه را باز کرده‌اید
+   -> Latin fragment(s): Guard
+[zh] salah.morePhrases | Lets App Guard show the guard screen on top | L1053
+   EN: Lets App Guard show the guard screen on top
+   zh: 让 App Guard 在最上层显示守护屏幕
+   -> Latin fragment(s): Guard
+[ru] salah.morePhrases | Lets App Guard show the guard screen on top | L1053
+   EN: Lets App Guard show the guard screen on top
+   ru: Позволяет App Guard показывать защитный экран поверх всего
+   -> Latin fragment(s): Guard
+[hi] salah.morePhrases | Lets App Guard show the guard screen on top | L1053
+   EN: Lets App Guard show the guard screen on top
+   hi: App Guard को गार्ड स्क्रीन ऊपर दिखाने देता है
+   -> Latin fragment(s): Guard
+[ur] salah.morePhrases | Lets App Guard show the guard screen on top | L1053
+   EN: Lets App Guard show the guard screen on top
+   ur: App Guard کو گارڈ اسکرین سب سے اوپر دکھانے دیتا ہے
+   -> Latin fragment(s): Guard
+[bn] salah.morePhrases | Lets App Guard show the guard screen on top | L1053
+   EN: Lets App Guard show the guard screen on top
+   bn: App Guard-কে গার্ড স্ক্রিন উপরে দেখাতে দেয়
+   -> Latin fragment(s): Guard
+[fa] salah.morePhrases | Lets App Guard show the guard screen on top | L1053
+   EN: Lets App Guard show the guard screen on top
+   fa: به App Guard اجازه می‌دهد صفحهٔ محافظ را روی بقیه نشان دهد
+   -> Latin fragment(s): Guard
+[fa] salah.morePhrases | Screen Time access needed | L1277
+   EN: Screen Time access needed
+   fa: دسترسی به Screen Time لازم است
+   -> Latin fragment(s): Screen, Time
+[zh] salah.morePhrases | Screen Time access is required to turn on App Guard. | L1309
+   EN: Screen Time access is required to turn on App Guard.
+   zh: 开启 App Guard 需要“屏幕使用时间”访问权限。
+   -> Latin fragment(s): Guard
+[ru] salah.morePhrases | Screen Time access is required to turn on App Guard. | L1309
+   EN: Screen Time access is required to turn on App Guard.
+   ru: Для включения App Guard нужен доступ к «Экранному времени».
+   -> Latin fragment(s): Guard
+[hi] salah.morePhrases | Screen Time access is required to turn on App Guard. | L1309
+   EN: Screen Time access is required to turn on App Guard.
+   hi: App Guard चालू करने के लिए स्क्रीन टाइम एक्सेस ज़रूरी है।
+   -> Latin fragment(s): Guard
+[ur] salah.morePhrases | Screen Time access is required to turn on App Guard. | L1309
+   EN: Screen Time access is required to turn on App Guard.
+   ur: App Guard آن کرنے کے لیے اسکرین ٹائم تک رسائی ضروری ہے۔
+   -> Latin fragment(s): Guard
+[bn] salah.morePhrases | Screen Time access is required to turn on App Guard. | L1309
+   EN: Screen Time access is required to turn on App Guard.
+   bn: App Guard চালু করতে স্ক্রিন টাইম অ্যাক্সেস প্রয়োজন।
+   -> Latin fragment(s): Guard
+[fa] salah.morePhrases | Screen Time access is required to turn on App Guard. | L1309
+   EN: Screen Time access is required to turn on App Guard.
+   fa: برای روشن کردن App Guard دسترسی به Screen Time لازم است.
+   -> Latin fragment(s): Guard, Screen, Time
+[ru] salah.morePhrases | All prayer reminders are local notifications scheduled on your device. | L1779
+   EN: All prayer reminders are local notifications scheduled on your device. No push-notification service is used.
+   ru: Все напоминания о молитве — локальные уведомления на вашем устройстве. Push-сервис не используется.
+   -> Latin fragment(s): Push
+[ar] salah.extraPhrases | Unknown timezone. Use an IANA name like "America/New_York", or leave i | L424
+   EN: Unknown timezone. Use an IANA name like "America/New_York", or leave it blank to detect it from the coordinates.
+   ar: منطقة زمنية غير معروفة. استخدم اسم IANA مثل "America/New_York" أو اتركه فارغًا للكشف عنه من الإحداثيات.
+   -> Latin fragment(s): America, IANA, New, York
+[zh] salah.extraPhrases | Unknown timezone. Use an IANA name like "America/New_York", or leave i | L424
+   EN: Unknown timezone. Use an IANA name like "America/New_York", or leave it blank to detect it from the coordinates.
+   zh: 未知时区。请使用 IANA 名称（如 "America/New_York"），或留空以根据坐标自动检测。
+   -> Latin fragment(s): America, IANA, New, York
+[ru] salah.extraPhrases | Unknown timezone. Use an IANA name like "America/New_York", or leave i | L424
+   EN: Unknown timezone. Use an IANA name like "America/New_York", or leave it blank to detect it from the coordinates.
+   ru: Неизвестный часовой пояс. Используйте имя IANA, например "America/New_York", или оставьте пустым для определения по координатам.
+   -> Latin fragment(s): America, IANA, New, York
+[hi] salah.extraPhrases | Unknown timezone. Use an IANA name like "America/New_York", or leave i | L424
+   EN: Unknown timezone. Use an IANA name like "America/New_York", or leave it blank to detect it from the coordinates.
+   hi: अज्ञात समय क्षेत्र। "America/New_York" जैसा IANA नाम उपयोग करें, या निर्देशांक से स्वतः पता लगाने के लिए खाली छोड़ें।
+   -> Latin fragment(s): America, IANA, New, York
+[ur] salah.extraPhrases | Unknown timezone. Use an IANA name like "America/New_York", or leave i | L424
+   EN: Unknown timezone. Use an IANA name like "America/New_York", or leave it blank to detect it from the coordinates.
+   ur: نامعلوم ٹائم زون۔ "America/New_York" جیسا IANA نام استعمال کریں یا کوآرڈینیٹس سے خود پتا لگانے کے لیے خالی چھوڑ دیں۔
+   -> Latin fragment(s): America, IANA, New, York
+[bn] salah.extraPhrases | Unknown timezone. Use an IANA name like "America/New_York", or leave i | L424
+   EN: Unknown timezone. Use an IANA name like "America/New_York", or leave it blank to detect it from the coordinates.
+   bn: অজানা সময় অঞ্চল। "America/New_York"-এর মতো IANA নাম ব্যবহার করুন, বা স্থানাঙ্ক থেকে শনাক্ত করতে ফাঁকা রাখুন।
+   -> Latin fragment(s): America, IANA, New, York
+[fa] salah.extraPhrases | Unknown timezone. Use an IANA name like "America/New_York", or leave i | L424
+   EN: Unknown timezone. Use an IANA name like "America/New_York", or leave it blank to detect it from the coordinates.
+   fa: منطقهٔ زمانی ناشناخته. از نام IANA مانند "America/New_York" استفاده کنید یا برای تشخیص از روی مختصات خالی بگذارید.
+   -> Latin fragment(s): America, IANA, New, York
+[ar] salah.extraPhrases | Try "Springfield, Illinois" or "Detroit USA". Works offline. | L440
+   EN: Try "Springfield, Illinois" or "Detroit USA". Works offline.
+   ar: جرّب "Springfield, Illinois" أو "Detroit USA". يعمل دون اتصال.
+   -> Latin fragment(s): Detroit, Illinois, Springfield, USA
+[zh] salah.extraPhrases | Try "Springfield, Illinois" or "Detroit USA". Works offline. | L440
+   EN: Try "Springfield, Illinois" or "Detroit USA". Works offline.
+   zh: 试试 "Springfield, Illinois" 或 "Detroit USA"。支持离线使用。
+   -> Latin fragment(s): Detroit, Illinois, Springfield, USA
+[ru] salah.extraPhrases | Try "Springfield, Illinois" or "Detroit USA". Works offline. | L440
+   EN: Try "Springfield, Illinois" or "Detroit USA". Works offline.
+   ru: Попробуйте "Springfield, Illinois" или "Detroit USA". Работает офлайн.
+   -> Latin fragment(s): Detroit, Illinois, Springfield, USA
+[hi] salah.extraPhrases | Try "Springfield, Illinois" or "Detroit USA". Works offline. | L440
+   EN: Try "Springfield, Illinois" or "Detroit USA". Works offline.
+   hi: "Springfield, Illinois" या "Detroit USA" आज़माएँ। ऑफ़लाइन काम करता है।
+   -> Latin fragment(s): Detroit, Illinois, Springfield, USA
+[ur] salah.extraPhrases | Try "Springfield, Illinois" or "Detroit USA". Works offline. | L440
+   EN: Try "Springfield, Illinois" or "Detroit USA". Works offline.
+   ur: "Springfield, Illinois" یا "Detroit USA" آزمائیں۔ آف لائن کام کرتا ہے۔
+   -> Latin fragment(s): Detroit, Illinois, Springfield, USA
+[bn] salah.extraPhrases | Try "Springfield, Illinois" or "Detroit USA". Works offline. | L440
+   EN: Try "Springfield, Illinois" or "Detroit USA". Works offline.
+   bn: "Springfield, Illinois" বা "Detroit USA" চেষ্টা করুন। অফলাইনে কাজ করে।
+   -> Latin fragment(s): Detroit, Illinois, Springfield, USA
+[fa] salah.extraPhrases | Try "Springfield, Illinois" or "Detroit USA". Works offline. | L440
+   EN: Try "Springfield, Illinois" or "Detroit USA". Works offline.
+   fa: "Springfield, Illinois" یا "Detroit USA" را امتحان کنید. آفلاین کار می‌کند.
+   -> Latin fragment(s): Detroit, Illinois, Springfield, USA
+[ar] salah.extraPhrases | Sahih Muslim 963a | L1947
+   EN: Sahih Muslim 963a
+   ar: صحيح مسلم 963a
+   -> Latin fragment(s): a
+[ar] salah.extraPhrases | Sahih Muslim 920a | L1963
+   EN: Sahih Muslim 920a
+   ar: صحيح مسلم 920a
+   -> Latin fragment(s): a
+[hi] salah.extraPhrases | This prayer is set to a full-screen reminder. Turn on full-screen take | L3470
+   EN: This prayer is set to a full-screen reminder. Turn on full-screen takeover in Settings, or it will only show as a notification.
+   hi: यह नमाज़ पूर्ण स्क्रीन रिमाइंडर पर है। सेटिंग में पूर्ण स्क्रीन takeover चालू करें, नहीं तो केवल सूचना रहेगी।
+   -> Latin fragment(s): takeover
+[bn] quran_strings | verseMode | L0
+   EN: Verse-by-verse mode
+   bn: আয়াত-by-আয়াত মোড
+   -> Latin fragment(s): by
+[zh] dua_taxonomy | adhan | L60
+   EN: Adhan
+   zh: 宣礼（Adhan）
+   -> Latin fragment(s): Adhan
+[zh] dua_taxonomy | bowing | L78
+   EN: Bowing
+   zh: 鞠躬（Rukū）
+   -> Latin fragment(s): Ruk
+[zh] dua_taxonomy | istikhara | L126
+   EN: Istikhara
+   zh: 求指引祈祷（Istikhara）
+   -> Latin fragment(s): Istikhara
+[zh] dua_taxonomy | laylat_al_qadr | L137
+   EN: Laylat al-Qadr
+   zh: 高贵之夜（Laylat al-Qadr）
+   -> Latin fragment(s): Laylat, al-Qadr
+[zh] dua_taxonomy | prostration | L80
+   EN: Prostration
+   zh: 叩拜（Sujud）
+   -> Latin fragment(s): Sujud
+[zh] dua_taxonomy | talbiyah | L139
+   EN: Talbiyah
+   zh: 应召词（Talbiyah）
+   -> Latin fragment(s): Talbiyah
+[zh] dua_taxonomy | wudu | L28
+   EN: Wudu
+   zh: 小净（Wudu）
+   -> Latin fragment(s): Wudu
+[zh] facts.facts | facts#1.clean_fact | L0
+   EN: The Prophet ﷺ’s kunya was Abu al-Qasim and he forbade others from taking it.
+   zh: 先知 ﷺ 的 kunya 是 Abu al-Qasim，他禁止其他人接受它。
+   -> Latin fragment(s): Abu, al-Qasim, kunya
+[zh] facts.facts | facts#5.clean_fact | L0
+   EN: The Prophet ﷺ used the siwak upon waking for the night prayer.
+   zh: 先知 ﷺ 在醒来时使用 siwak 进行夜间祈祷。
+   -> Latin fragment(s): siwak
+[zh] facts.facts | facts#16.clean_fact | L0
+   EN: The Prophet ﷺ said he was granted concise speech (jawamiʿ al-kalim).
+   zh: 先知 ﷺ 说他获得了简洁的演讲（jawamiʿ al-kalim）。
+   -> Latin fragment(s): al-kalim, jawami
+[zh] facts.facts | facts#22.clean_fact | L0
+   EN: The Prophet ﷺ’s she-camel was named al-Qaswa.
+   zh: 先知 ﷺ 的母骆驼被命名为 al-Qaswa。
+   -> Latin fragment(s): al-Qaswa
+[bn] facts.facts | facts#33.clean_fact | L0
+   EN: The Prophet ﷺ allowed Abyssinians to display spear-play in the mosque and shielded Aisha رضي الله عنها as she watched.
+   bn: নবী ﷺ আবিসিনিয়ানদের মসজিদে বর্শা খেলা প্রদর্শনের অনুমতি দিয়েছিলেন এবং আয়েশা رضي الله عنهa দেখার সাথে সাথে তাকে রক্ষা করেছিলেন।
+   -> Latin fragment(s): a
+[fa] facts.facts | facts#33.clean_fact | L0
+   EN: The Prophet ﷺ allowed Abyssinians to display spear-play in the mosque and shielded Aisha رضي الله عنها as she watched.
+   fa: پیامبر ﷺ به حبشی‌ها اجازه داد تا در مسجد نیزه‌بازی کنند و عایشه رضي الله عنهA را در حین تماشا سپر کرد.
+   -> Latin fragment(s): A
+[zh] facts.facts | facts#48.clean_fact | L0
+   EN: The Prophet ﷺ sometimes led prayer while carrying his granddaughter Umamah bint Zaynab
+   zh: 先知 ﷺ 有时会带着他的孙女 Umamah bint Zaynab 进行祈祷
+   -> Latin fragment(s): Umamah, Zaynab, bint
+[zh] facts.facts | facts#50.clean_fact | L0
+   EN: The Prophet ﷺ forbade continuous fasting (wisal) for his followers
+   zh: 先知 ﷺ 禁止他的追随者持续禁食（wisal）
+   -> Latin fragment(s): wisal
+[zh] facts.facts | facts#54.clean_fact | L0
+   EN: The Prophet ﷺ said he has several names, including Muhammad, Ahmad, al-Mahi, al-Hashir, and al-Aqib
+   zh: 先知 ﷺ 说他有几个名字，包括穆罕默德、艾哈迈德、al-Mahi、al-Hashir 和 al-Aqib
+   -> Latin fragment(s): al-Aqib, al-Hashir, al-Mahi
+[zh] facts.facts | facts#55.clean_fact | L0
+   EN: The Prophet ﷺ taught repeating after the adhan and then asking Allah to grant him al-Wasilah
+   zh: 先知 ﷺ 在宣礼后教导重复，然后请求安拉赐予他 al-Wasilah
+   -> Latin fragment(s): al-Wasilah
+[zh] facts.facts | facts#56.clean_fact | L0
+   EN: The Prophet ﷺ regularly performed i‘tikaf during the last ten nights of Ramadan
+   zh: 先知 ﷺ 在斋月的最后十晚定期进行 i‘tikaf
+   -> Latin fragment(s): i, tikaf
+[zh] facts.facts | facts#71.clean_fact | L0
+   EN: The Prophet ﷺ taught, "Say Bismillah, eat with your right hand, and eat from what is near you."
+   zh: 先知 ﷺ 教导说：“说 Bismillah，用右手吃饭，从靠近你的地方吃东西。”
+   -> Latin fragment(s): Bismillah
+[zh] facts.facts | facts#74.clean_fact | L0
+   EN: The Prophet ﷺ praised the Ashʿari tribe for sharing, saying, "They are from me and I am from them."
+   zh: 先知 ﷺ 赞扬 Ashʿari 部落的分享，他说：“他们来自我，我也来自他们。”
+   -> Latin fragment(s): Ash, ari
+[bn] facts.facts | facts#82.clean_fact | L0
+   EN: Aisha رضي الله عنها said she played with dolls in the presence of the Prophet ﷺ and he allowed it.
+   bn: আয়েশা رضي الله عنهA বলেছেন যে তিনি নবী ﷺ এর উপস্থিতিতে পুতুল নিয়ে খেলেছিলেন এবং তিনি এটির অনুমতি দিয়েছিলেন।
+   -> Latin fragment(s): A
+[fa] facts.facts | facts#82.clean_fact | L0
+   EN: Aisha رضي الله عنها said she played with dolls in the presence of the Prophet ﷺ and he allowed it.
+   fa: عایشه رضي الله عنهa گفت که در حضور پیامبر ﷺ با عروسک ها بازی کرد و او اجازه داد.
+   -> Latin fragment(s): a
+[zh] facts.facts | facts#85.clean_fact | L0
+   EN: The Prophet ﷺ recited Surah as-Sajdah and al-Insan in Fajr prayer on Fridays.
+   zh: 先知 ﷺ 在周五的晨祷中背诵古兰经《Sajdah》和《al-Insan》。
+   -> Latin fragment(s): Sajdah, al-Insan
+[zh] facts.facts | facts#86.clean_fact | L0
+   EN: Aisha رضي الله عنها said the Prophet ﷺ remembered Allah in all of his times.
+   zh: 艾莎·رضي الله عنهA 说，先知 ﷺ 在他的所有时代都记得安拉。
+   -> Latin fragment(s): A
+[fa] facts.facts | facts#86.clean_fact | L0
+   EN: Aisha رضي الله عنها said the Prophet ﷺ remembered Allah in all of his times.
+   fa: عایشه رضي الله عنهA گفت که پیامبر ﷺ در تمام دوران خود خدا را یاد می کرد.
+   -> Latin fragment(s): A
+[zh] facts.facts | facts#90.clean_fact | L0
+   EN: The Prophet ﷺ taught a dhikr after prayers: Subhan Allah 33, Alhamdulillah 33, and Allahu Akbar 34 times.
+   zh: 先知 ﷺ 在祈祷后教导了 dhikr：Subhan Allah 33、Alhamdulillah 33 和 Allahu Akbar 34 次。
+   -> Latin fragment(s): Akbar, Alhamdulillah, Allah, Allahu, Subhan, dhikr
+[zh] facts.facts | facts#97.clean_fact | L0
+   EN: The Prophet ﷺ often recited Surah Qaf during the Friday sermon.
+   zh: 先知 ﷺ 经常在周五布道期间背诵《Surah Qaf》。
+   -> Latin fragment(s): Qaf, Surah
+[zh] facts.facts | facts#98.clean_fact | L0
+   EN: The Prophet ﷺ performed ruqyah by reciting the Mu‘awwidhat and blowing over himself.
+   zh: 先知 ﷺ 通过背诵 Mu'awwidhat 并对自己吹气来表演 ruqyah。
+   -> Latin fragment(s): Mu'awwidhat, ruqyah
+[zh] facts.facts | facts#106.clean_fact | L0
+   EN: The Prophet ﷺ was once seen wearing a red hullah (striped garment).
+   zh: 先知 ﷺ 曾经被看到穿着红色的 Hullah（条纹服装）。
+   -> Latin fragment(s): Hullah
+[zh] facts.facts | facts#110.clean_fact | L0
+   EN: The Prophet ﷺ taught Salat al-Istikhara for decisions just as he taught a surah of the Qur'an.
+   zh: 先知 ﷺ 教导 Salat al-Istikhara 做出决定，就像他教导《古兰经》的 surah 一样。
+   -> Latin fragment(s): Salat, al-Istikhara, surah
+[zh] facts.facts | facts#112.clean_fact | L0
+   EN: The Prophet ﷺ prohibited deceptive sales like mulamasah and munabadhah.
+   zh: 先知 ﷺ 禁止诸如 mulamasah 和 munabadhah 之类的欺骗性销售。
+   -> Latin fragment(s): mulamasah, munabadhah
+[zh] facts.facts | facts#117.clean_fact | L0
+   EN: The Prophet ﷺ showed how to perform tayammum by striking the earth and wiping the face and hands.
+   zh: 先知 ﷺ 展示了如何通过敲击地球并擦拭脸和手来执行 tayammum。
+   -> Latin fragment(s): tayammum
+[zh] facts.facts | facts#118.clean_fact | L0
+   EN: The Prophet ﷺ used a short spear (an 'anza) as a sutrah when praying in open areas.
+   zh: 先知 ﷺ 在空旷地区祈祷时使用短矛（an 'anza）作为经文。
+   -> Latin fragment(s): an, anza
+[zh] facts.facts | facts#119.clean_fact | L0
+   EN: The Prophet ﷺ made Qunut in prayer for a month during a time of hardship.
+   zh: 先知 ﷺ 在困难时期让 Qunut 祈祷了一个月。
+   -> Latin fragment(s): Qunut
+[zh] facts.facts | facts#121.clean_fact | L0
+   EN: One of the Prophet’s ﷺ names is al-Mutawakkil (the Reliant upon Allah).
+   zh: 先知的 ﷺ 名字之一是 al-Mutawakkil（信赖安拉）。
+   -> Latin fragment(s): al-Mutawakkil
+[bn] facts.facts | facts#125.clean_fact | L0
+   EN: The Prophet ﷺ and Aisha رضي الله عنها would perform ghusl together from one vessel.
+   bn: নবী ﷺ এবং আয়েশা XRadiallahxa এক পাত্র থেকে একসাথে গোসল করতেন।
+   -> Latin fragment(s): XRadiallahxa
+[fa] facts.facts | facts#125.clean_fact | L0
+   EN: The Prophet ﷺ and Aisha رضي الله عنها would perform ghusl together from one vessel.
+   fa: پیامبر ﷺ و عایشه رضي الله عنهa با هم از یک ظرف غسل می کردند.
+   -> Latin fragment(s): a
+[zh] facts.facts | facts#126.clean_fact | L0
+   EN: Jibril عليه السلام reviewed the Qur’an with the Prophet ﷺ every night in Ramadan.
+   zh: 斋月期间，Jibril عليه السلام 每天晚上都会与先知 ﷺ 一起复习《古兰经》。
+   -> Latin fragment(s): Jibril
+[zh] facts.facts | facts#143.clean_fact | L0
+   EN: The Prophet ﷺ affirmed that reciting Ayat al-Kursi before sleeping protects a person until morning.
+   zh: 先知 ﷺ 确认，睡前背诵 Ayat al-Kursi 可以保护一个人直到早晨。
+   -> Latin fragment(s): Ayat, al-Kursi
+[zh] facts.facts | facts#144.clean_fact | L0
+   EN: The Prophet ﷺ sometimes prayed on a small palm-leaf mat (khumrah).
+   zh: 先知 ﷺ 有时会在小棕榈叶垫 (khumrah) 上祈祷。
+   -> Latin fragment(s): khumrah
+[zh] facts.facts | facts#151.clean_fact | L0
+   EN: The Prophet ﷺ taught Sayyid al-Istighfar as the best supplication for seeking forgiveness.
+   zh: 先知 ﷺ 教导 Sayyid al-Istighfar 作为寻求宽恕的最佳祈求。
+   -> Latin fragment(s): Sayyid, al-Istighfar
+[zh] facts.facts | facts#154.clean_fact | L0
+   EN: The Prophet ﷺ allowed wiping over leather socks (khuffs) for ablution.
+   zh: 先知 ﷺ 允许在洗礼时擦拭皮袜（khuffs）。
+   -> Latin fragment(s): khuffs
+[zh] facts.facts | facts#158.clean_fact | L0
+   EN: The Prophet ﷺ approved using Surah al-Fatihah as ruqyah for healing.
+   zh: 先知 ﷺ 批准使用开端章章作为治愈的 ruqyah。
+   -> Latin fragment(s): ruqyah
+[zh] facts.facts | facts#162.clean_fact | L0
+   EN: The Prophet ﷺ wore a Yemeni striped cloak (hibarah) on occasion.
+   zh: 先知 ﷺ 有时会穿着也门条纹斗篷 (hibarah)。
+   -> Latin fragment(s): hibarah
+[zh] facts.facts | facts#165.clean_fact | L0
+   EN: The Prophet ﷺ drank a light date infusion (nabidh) but discarded it by the third day to avoid fermentation.
+   zh: 先知 ﷺ 喝了淡枣浸液 (nabidh)，但在第三天就将其丢弃以避免发酵。
+   -> Latin fragment(s): nabidh
+[zh] facts.facts | facts#166.clean_fact | L0
+   EN: The Prophet ﷺ said that if not for hardship on his community, he would have ordered using the siwak for every prayer.
+   zh: 先知 ﷺ 说，如果不是他的社区遇到困难，他会下令每次祈祷时都使用 siwak。
+   -> Latin fragment(s): siwak
+[zh] facts.facts | facts#175.clean_fact | L0
+   EN: The Prophet ﷺ often recited Surah al-A'la and al-Ghashiyah in the Eid and Friday prayers.
+   zh: 先知 ﷺ 经常在开斋节和星期五的祈祷中背诵《Surah al-A'la》和《al-Ghashiyah》。
+   -> Latin fragment(s): Surah, al-A'la, al-Ghashiyah
+[zh] facts.facts | facts#187.clean_fact | L0
+   EN: The Prophet ﷺ began with the siwak when entering his home.
+   zh: 先知 ﷺ 在进入他家时以 siwak 开始。
+   -> Latin fragment(s): siwak
+[zh] facts.facts | facts#189.clean_fact | L0
+   EN: The Prophet’s ﷺ kunya was Abu al-Qasim.
+   zh: 先知的 ﷺ kunya 是阿布·卡西姆。
+   -> Latin fragment(s): kunya
+[zh] facts.facts | facts#194.clean_fact | L0
+   EN: The Prophet ﷺ warned severely against harming non-Muslims under covenant (mu'ahid).
+   zh: 先知 ﷺ 严厉警告不要根据圣约（mu'ahid）伤害非穆斯林。
+   -> Latin fragment(s): mu'ahid
+[zh] facts.facts | facts#201.clean_fact | L0
+   EN: the Prophet ﷺ forbade playing with pebbles during the Friday khutbah
+   zh: 先知 ﷺ 禁止在星期五 khutbah 期间玩鹅卵石
+   -> Latin fragment(s): khutbah
+[zh] facts.facts | facts#211.clean_fact | L0
+   EN: the Prophet ﷺ visited al-Baqi‘ at night to seek forgiveness for its people
+   zh: 先知 ﷺ 在夜间拜访了 al-Baqi' 为其人民寻求宽恕
+   -> Latin fragment(s): al-Baqi
+[zh] facts.facts | facts#224.clean_fact | L0
+   EN: The Prophet ﷺ sometimes carried his granddaughter Umamah during prayer, placing her down when he prostrated.
+   zh: 先知 ﷺ 有时在祈祷时抱着他的孙女 Umamah，在跪拜时将她放下。
+   -> Latin fragment(s): Umamah
+[zh] facts.facts | facts#226.clean_fact | L0
+   EN: The Prophet ﷺ playfully addressed a child with a kunya, saying, "O Abu Umair, what did the little bird do?"
+   zh: 先知 ﷺ 开玩笑地用 kunya 对一个孩子说：“阿布·乌迈尔啊，那只小鸟做了什么？”
+   -> Latin fragment(s): kunya
+[zh] facts.facts | facts#229.clean_fact | L0
+   EN: The Prophet ﷺ taught that reciting the last two verses of Surah al-Baqarah at night is sufficient.
+   zh: 先知 ﷺ 教导说，晚上背诵《Surah al-Baqarah》的最后两节经文就足够了。
+   -> Latin fragment(s): Surah, al-Baqarah
+[zh] facts.facts | facts#232.clean_fact | L0
+   EN: The Prophet’s ﷺ she-camel was named al-Qaswa'.
+   zh: 先知的 ﷺ 母骆驼被命名为 al-Qaswa'。
+   -> Latin fragment(s): al-Qaswa
+[zh] facts.facts | facts#236.clean_fact | L0
+   EN: The Prophet ﷺ taught a young boy to say Bismillah and eat with his right hand from what is before him.
+   zh: 先知 ﷺ 教一个小男孩说 Bismillah，并用右手从他面前的食物中吃东西。
+   -> Latin fragment(s): Bismillah
+[zh] facts.facts | facts#238.clean_fact | L0
+   EN: The Prophet ﷺ used to observe i'tikaf in the last ten nights of Ramadan.
+   zh: 先知 ﷺ 过去常常在斋月的最后十个晚上观察 i'tikaf。
+   -> Latin fragment(s): i'tikaf
+[zh] facts.facts | facts#250.clean_fact | L0
+   EN: The Prophet ﷺ would perform ablution with a mudd of water and bathe with a sa'.
+   zh: 先知 ﷺ 会用水泥洗小净，并用 sa' 沐浴。
+   -> Latin fragment(s): sa
+[zh] facts.facts | facts#251.clean_fact | L0
+   EN: The Prophet ﷺ used to say 'Allahu Akbar' when ascending and 'Subhan Allah' when descending during travel.
+   zh: 先知 ﷺ 过去在旅行期间上升时说“Allahu Akbar”，下降时说“Subhan Allah”。
+   -> Latin fragment(s): Akbar, Allah, Allahu, Subhan
+[zh] facts.facts | facts#256.clean_fact | L0
+   EN: The Prophet ﷺ often recited Surah Qaf during the Friday sermon
+   zh: 先知 ﷺ 经常在周五布道期间背诵《Surah Qaf》
+   -> Latin fragment(s): Qaf, Surah
+[zh] facts.facts | facts#258.clean_fact | L0
+   EN: The Prophet ﷺ would recite the Mu'awwidhat, blow into his hands, and wipe over his body before sleeping
+   zh: 先知 ﷺ 会在睡觉前背诵 Mu'awwidhat，向手中吹气，并擦拭身体
+   -> Latin fragment(s): Mu'awwidhat
+[zh] facts.facts | facts#259.clean_fact | L0
+   EN: The Prophet ﷺ told Anjasha to drive the camels gently, saying women are like fragile glass
+   zh: 先知 ﷺ 告诉 Anjasha 轻轻地赶骆驼，说女人就像易碎的玻璃
+   -> Latin fragment(s): Anjasha
+[zh] facts.facts | facts#268.clean_fact | L0
+   EN: The Prophet ﷺ said Surah al-Ikhlas equals one-third of the Qur’an in reward
+   zh: 先知 ﷺ 说《Surah al-Ikhlas》相当于《古兰经》的三分之一作为奖励
+   -> Latin fragment(s): Surah, al-Ikhlas
+[zh] facts.facts | facts#269.clean_fact | L0
+   EN: The Prophet ﷺ said he has several names, including Muhammad, Ahmad, al-Mahi, al-Hashir, and al-Aqib.
+   zh: 先知 ﷺ 说他有几个名字，包括穆罕默德、艾哈迈德、al-Mahi、al-Hashir 和 al-Aqib。
+   -> Latin fragment(s): al-Aqib, al-Hashir, al-Mahi
+[zh] facts.facts | facts#273.clean_fact | L0
+   EN: The Prophet ﷺ used to recite Surah al-Sajdah and Surah al-Insan in the Fajr prayer on Fridays.
+   zh: 先知 ﷺ 过去常常在周五的晨祷中背诵 Surah al-Sajdah 和 Surah al-Insan。
+   -> Latin fragment(s): Surah, al-Insan, al-Sajdah
+[zh] facts.facts | facts#283.clean_fact | L0
+   EN: The Prophet ﷺ taught five practices of the natural disposition (fitrah): circumcision, trimming the moustache, cutting nails, plucking armpit hair, and shaving pubic hair.
+   zh: 先知ﷺ教导了五种自然倾向（fitrah）的做法：割礼、修剪胡须、剪指甲、拔腋毛和剃阴毛。
+   -> Latin fragment(s): fitrah
+[zh] facts.facts | facts#287.clean_fact | L0
+   EN: The Prophet ﷺ would change unpleasant names to good ones, such as renaming ‘Asiyah to Jamilah.
+   zh: 先知 ﷺ 会将不愉快的名字改为好名字，例如将“Asiyah”重命名为“Jamilah”。
+   -> Latin fragment(s): Asiyah, Jamilah
+[fa] facts.facts | facts#287.clean_fact | L0
+   EN: The Prophet ﷺ would change unpleasant names to good ones, such as renaming ‘Asiyah to Jamilah.
+   fa: پیامبر ﷺ نام‌های ناخوشایند را به نام‌های خوب تغییر می‌دهد، مانند تغییر نام Asiyah به جمیله.
+   -> Latin fragment(s): Asiyah
+[zh] facts.facts | facts#291.clean_fact | L0
+   EN: The Prophet ﷺ underwent cupping (hijamah), including while he was fasting and in ihram.
+   zh: 先知 ﷺ 接受了拔罐（hijamah），包括在禁食和受戒期间。
+   -> Latin fragment(s): hijamah
+[zh] facts.facts | facts#293.clean_fact | L0
+   EN: The Prophet ﷺ forbade an-Najsh, the practice of artificially inflating prices or bids.
+   zh: 先知 ﷺ 禁止 an-Najsh，即人为抬高价格或出价的做法。
+   -> Latin fragment(s): an-Najsh
+[zh] facts.miracles | miracles#8.fact | L0
+   EN: The Prophet ﷺ made duʿāʾ over a little water, and it became enough for a large group of people.
+   zh: 先知ﷺ用一点水做了duʿāʾ，这足以满足一大群人的需要。
+   -> Latin fragment(s): du
+[zh] facts.miracles | miracles#9.fact | L0
+   EN: At Hudaybiyyah the companions were nearly out of water — the Prophet ﷺ blessed what remained and it sufficed for all.
+   zh: 在Hudaybiyyah，同伴们几乎没水了——先知ﷺ祝福剩下的东西，这对所有人来说就足够了。
+   -> Latin fragment(s): Hudaybiyyah
+[zh] facts.miracles | miracles#10.fact | L0
+   EN: The Prophet ﷺ made duʿāʾ for rain, and rain began to fall before he even stepped down from the minbar.
+   zh: 先知 ﷺ 为雨造了 duʿāʾ，在他走下小礼拜堂之前，雨就开始下了。
+   -> Latin fragment(s): du
+[zh] facts.miracles | miracles#11.fact | L0
+   EN: The Prophet ﷺ made duʿāʾ for the rain to stop, and the clouds parted and moved away from Madinah.
+   zh: 先知ﷺ做了duʿāʾ让雨停，云朵分开并远离麦地那。
+   -> Latin fragment(s): du
+[zh] facts.miracles | miracles#14.fact | L0
+   EN: The Prophet ﷺ blessed a small barley meal in Abu Talhah's house, and many people ate from it until full.
+   zh: 先知 ﷺ 在 Abu Talhah 的家里祝福了一顿小麦饭，许多人都吃饱了。
+   -> Latin fragment(s): Abu, Talhah
+[zh] facts.miracles | miracles#15.fact | L0
+   EN: The Prophet ﷺ gave Abu Hurayrah a bowl of milk, and it became enough for the entire People of the Suffah.
+   zh: 先知 ﷺ 给了 Abu Hurayrah 一碗牛奶，这足以让整个 Suffah 人民享用。
+   -> Latin fragment(s): Abu, Hurayrah, Suffah
+[zh] facts.miracles | miracles#22.fact | L0
+   EN: The Prophet ﷺ wiped over a sick companion and made duʿāʾ for him, and Allah granted him healing.
+   zh: 先知 ﷺ 擦拭了一位生病的同伴，并为他做了 duʿāʾ，真主赐予他治愈。
+   -> Latin fragment(s): du
+[zh] facts.miracles | miracles#23.fact | L0
+   EN: The Prophet ﷺ made duʿāʾ for Abu Hurayrah's memory, and he never forgot anything he heard from the Prophet ﷺ.
+   zh: 先知 ﷺ 为阿布·胡莱拉 (Abu Hurayrah) 的记忆造了 duʿāʾ，他永远不会忘记从先知 ﷺ 那里听到的任何事情。
+   -> Latin fragment(s): Abu, Hurayrah, du
+[zh] facts.miracles | miracles#24.fact | L0
+   EN: The Prophet ﷺ made duʿāʾ for Anas ibn Malik, and Allah blessed him with great wealth, many children, and a long life.
+   zh: 先知 ﷺ 为阿纳斯·伊本·马利克造了 duʿāʾ，安拉赐予他巨大的财富、许多孩子和长寿。
+   -> Latin fragment(s): du
+[zh] facts.miracles | miracles#25.fact | L0
+   EN: The Prophet ﷺ made duʿāʾ for Ibn ʿAbbas to deeply understand the religion and the Qur'an.
+   zh: 先知ﷺ为伊本阿巴斯做了duʿāʾ，以加深对宗教和古兰经的理解。
+   -> Latin fragment(s): du
+[zh] facts.miracles | miracles#26.fact | L0
+   EN: The Prophet ﷺ made duʿāʾ against certain enemies, and what he foretold happened to them exactly.
+   zh: 先知 ﷺ 针对某些敌人制造了 duʿāʾ，他所预言的事情准确地发生在他们身上。
+   -> Latin fragment(s): du
+[zh] facts.miracles | miracles#27.fact | L0
+   EN: A palm-tree trunk wept and cried out when the Prophet ﷺ stopped leaning on it during the khutbah.
+   zh: 当先知 ﷺ 在 khutbah 期间停止靠在棕榈树干上时，它哭泣并大声喊叫。
+   -> Latin fragment(s): khutbah
+[zh] facts.miracles | miracles#38.fact | L0
+   EN: The Prophet ﷺ foretold the conquest of Jerusalem — and it happened in the time of ʿUmar ibn al-Khattab.
+   zh: 先知 ﷺ 预言了耶路撒冷的征服——这发生在欧麦尔·伊本·哈塔卜 (ʿUmar ibn al-Khattab) 时代。
+   -> Latin fragment(s): Umar, al-Khattab, ibn
+[zh] facts.miracles | miracles#44.fact | L0
+   EN: The Prophet ﷺ foretold the appearance of the Khawarij before they emerged, describing their signs precisely.
+   zh: 先知 ﷺ 在 Khawarij 出现之前就预言了他们的出现，并准确地描述了他们的迹象。
+   -> Latin fragment(s): Khawarij
+[zh] facts.miracles | miracles#45.fact | L0
+   EN: The Prophet ﷺ described the Khawarij in such detail that companions recognized them when they appeared.
+   zh: 先知 ﷺ 如此详细地描述了 Khawarij，以致同伴们在他们出现时认出了他们。
+   -> Latin fragment(s): Khawarij
+[zh] facts.prophecies | prophecies#13.fact | L0
+   EN: The Prophet ﷺ foretold the appearance of the Khawarij.
+   zh: 先知 ﷺ 预言了 Khawarij 的出现。
+   -> Latin fragment(s): Khawarij
+[zh] facts.prophecies | prophecies#13.fulfillment | L0
+   EN: The Khawarij appeared during the time of ʿAli.
+   zh: Khawarij 出现于阿里时代。
+   -> Latin fragment(s): Khawarij
+[zh] facts.prophecies | prophecies#14.fact | L0
+   EN: The Prophet ﷺ described the Khawarij before they appeared.
+   zh: 先知 ﷺ 在 Khawarij 出现之前对其进行了描述。
+   -> Latin fragment(s): Khawarij
+[zh] facts.prophecies | prophecies#27.fact | L0
+   EN: The Prophet ﷺ foretold that zina would become widespread.
+   zh: 先知 ﷺ 预言 zina 将变得普遍。
+   -> Latin fragment(s): zina
+[bn] facts.prophecies | prophecies#40.fulfillment | L0
+   EN: High, exaggerated hairstyles and head-covering styles appeared.
+   bn: উচ্চ, অতিরঞ্জিত hairstyles এবং মাথা আবরণ শৈলী হাজির.
+   -> Latin fragment(s): hairstyles
+[zh] parts_data | PartModel:14.subtitle | L35
+   EN: Al-Ameen — The Trustworthy One
+   zh: Al-Ameen——值得信赖的人
+   -> Latin fragment(s): Al-Ameen
+[zh] parts_data | PartModel:26.title | L51
+   EN: The Conversions of Hamzah and Umar رضي الله عنهما
+   zh: 哈姆扎 (Hamzah) 和欧麦尔 (Umar) 皈依伊斯兰教
+   -> Latin fragment(s): Hamzah, Umar
+[bn] parts_data | PartModel:26.title | L51
+   EN: The Conversions of Hamzah and Umar رضي الله عنهما
+   bn: হামজাহ এবং উমর رضي الله عنهMA এর ধর্মান্তর
+   -> Latin fragment(s): MA
+[zh] parts_data | PartModel:65.title | L96
+   EN: The Ghazwah of Banu al-Mustaliq
+   zh: 巴努·穆斯塔利克的加兹瓦 (Ghazwah)
+   -> Latin fragment(s): Ghazwah
+[zh] parts_data | PartModel:70.title | L101
+   EN: Correspondence with Egypt: The Muqawqas
+   zh: 与埃及的通信：Muqawqas
+   -> Latin fragment(s): Muqawqas
+[zh] parts_data | PartModel:73.title | L104
+   EN: Correspondence with al-Bahrayn
+   zh: 与 al-Bahrayn 的通信
+   -> Latin fragment(s): al-Bahrayn
+[zh] parts_data | PartModel:85.title | L118
+   EN: The Battles of Hunayn and Ta'if
+   zh: 胡奈因 (Hunayn) 和塔伊夫 (Ta'if) 之战
+   -> Latin fragment(s): Hunayn, Ta'if
+[zh] parts_data | PartModel:86.title | L119
+   EN: The Distribution at al-Ji'ranah
+   zh: al-Ji'ranah 的分配
+   -> Latin fragment(s): al-Ji'ranah
+[zh] parts_data | PartModel:90.title | L123
+   EN: The Tabuk Expedition: Jaysh al-Usrah
+   zh: 塔布克探险队：Jaysh al-Usrah
+   -> Latin fragment(s): Jaysh, al-Usrah
+[zh] reference_data | WifeEntry@L85.notes | L85
+   EN: From Banu al-Mustaliq. Her marriage freed many captives.
+   zh: 来自Banu al-Mustaliq。她的婚姻释放了许多俘虏。
+   -> Latin fragment(s): Banu, al-Mustaliq
+[zh] reference_data | ChildEntry@L111.notes | L111
+   EN: Also known as al-Tayyib and al-Tahir.
+   zh: 也称为 al-Tayyib 和 al-Tahir。
+   -> Latin fragment(s): al-Tahir, al-Tayyib
+[zh] reference_data | TimelineEvent@L132.title | L132
+   EN: Marriage to Khadijah ؓ
+   zh: 与 Khadijah ؓ 结婚
+   -> Latin fragment(s): Khadijah
+[zh] reference_data | TimelineEvent@L132.description | L132
+   EN: He married Khadijah ؓ, the first person to believe in him and his greatest supporter.
+   zh: 他娶了 Khadijah ؓ，她是第一个相信他的人，也是他最伟大的支持者。
+   -> Latin fragment(s): Khadijah
+[zh] reference_data | TimelineEvent@L136.description | L136
+   EN: Khadijah ؓ and Abu Talib both passed away — two of his strongest supporters.
+   zh: Khadijah ؓ 和 Abu Talib 都去世了——他是他最坚定的两个支持者。
+   -> Latin fragment(s): Abu, Khadijah, Talib
+[zh] reference_data | BattleEvent@L186.significance | L186
+   EN: First clash with Byzantine forces. Zayd ibn Harithah, Ja'far, and ibn Rawahah ؓ were martyred.
+   zh: 与拜占庭军队的第一次冲突。扎伊德·伊本·哈里萨 (Zayd ibn Harithah)、贾法尔 (Ja'far) 和伊本·拉瓦哈·ؓ 殉难。
+   -> Latin fragment(s): Harithah, Ja'far, Zayd, ibn
+[zh] reference_data | MiracleEntry@L219.description | L219
+   EN: At Hudaybiyyah, water flowed from between his fingers, enough for 1,500 companions to drink. (Bukhari 3576)
+   zh: 在 Hudaybiyyah，水从他的手指间流出，足够 1,500 名同伴饮用。 （布哈里圣训实录 3576）
+   -> Latin fragment(s): Hudaybiyyah
+[zh] reference_data | MiracleEntry@L221.description | L221
+   EN: The date palm trunk wept audibly when the Prophet ﷺ moved to the minbar. (Bukhari 3583)
+   zh: 当 Prophet ﷺ 移动到 minbar 时，椰枣树干发出可闻的哭泣声。 （布哈里圣训实录 3583）
+   -> Latin fragment(s): Prophet, minbar
+[zh] reference_data | MiracleEntry@L222.description | L222
+   EN: Ali ؓ was healed of severe eye pain by the Prophet's ﷺ saliva at Khaybar. (Bukhari 2942)
+   zh: 先知的 ﷺ 唾液在海巴尔治愈了 Ali ؓ 的严重眼痛。 （布哈里圣训2942）
+   -> Latin fragment(s): Ali
+[zh] reference_data | TermEntry@L259.definition | L259
+   EN: The cubic structure in Makkah built by Ibrahim ؑ and Ismail ؑ. The qibla of the Muslims.
+   zh: 麦加的立方体结构由 Ibrahim ؑ 和 Ismail ؑ 建造。穆斯林的朝拜。
+   -> Latin fragment(s): Ibrahim, Ismail
+[zh] reference_data | PersonEntry@L306.description | L306
+   EN: Protected the Prophet ﷺ with his hand at Uhud.
+   zh: 用他的手保护 Uhud 的先知 ﷺ。
+   -> Latin fragment(s): Uhud
+[zh] reference_data | PlaceEntry@L352.significance | L352
+   EN: Where the first revelation was received. Located on Jabal al-Nur above Makkah.
+   zh: 收到第一个启示的地方。位于麦加上方的 Jabal al-Nur。
+   -> Latin fragment(s): Jabal, al-Nur
+[zh] reference_data | PlaceEntry@L357.name | L357
+   EN: Al-Khandaq (Trench)
+   zh: Al-Khandaq（战壕）
+   -> Latin fragment(s): Al-Khandaq
+[ar] surah_names | surah 1 | L0
+   EN: (API englishName #1)
+   ar: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ur] surah_names | surah 1 | L0
+   EN: (API englishName #1)
+   ur: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[fa] surah_names | surah 1 | L0
+   EN: (API englishName #1)
+   fa: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ar] surah_names | surah 2 | L0
+   EN: (API englishName #2)
+   ar: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ur] surah_names | surah 2 | L0
+   EN: (API englishName #2)
+   ur: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[fa] surah_names | surah 2 | L0
+   EN: (API englishName #2)
+   fa: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ar] surah_names | surah 3 | L0
+   EN: (API englishName #3)
+   ar: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ur] surah_names | surah 3 | L0
+   EN: (API englishName #3)
+   ur: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[fa] surah_names | surah 3 | L0
+   EN: (API englishName #3)
+   fa: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ar] surah_names | surah 4 | L0
+   EN: (API englishName #4)
+   ar: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ur] surah_names | surah 4 | L0
+   EN: (API englishName #4)
+   ur: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[fa] surah_names | surah 4 | L0
+   EN: (API englishName #4)
+   fa: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ar] surah_names | surah 5 | L0
+   EN: (API englishName #5)
+   ar: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ur] surah_names | surah 5 | L0
+   EN: (API englishName #5)
+   ur: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[fa] surah_names | surah 5 | L0
+   EN: (API englishName #5)
+   fa: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ar] surah_names | surah 6 | L0
+   EN: (API englishName #6)
+   ar: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ur] surah_names | surah 6 | L0
+   EN: (API englishName #6)
+   ur: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[fa] surah_names | surah 6 | L0
+   EN: (API englishName #6)
+   fa: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ar] surah_names | surah 7 | L0
+   EN: (API englishName #7)
+   ar: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ur] surah_names | surah 7 | L0
+   EN: (API englishName #7)
+   ur: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[fa] surah_names | surah 7 | L0
+   EN: (API englishName #7)
+   fa: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ar] surah_names | surah 8 | L0
+   EN: (API englishName #8)
+   ar: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ur] surah_names | surah 8 | L0
+   EN: (API englishName #8)
+   ur: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[fa] surah_names | surah 8 | L0
+   EN: (API englishName #8)
+   fa: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ar] surah_names | surah 9 | L0
+   EN: (API englishName #9)
+   ar: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ur] surah_names | surah 9 | L0
+   EN: (API englishName #9)
+   ur: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[fa] surah_names | surah 9 | L0
+   EN: (API englishName #9)
+   fa: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ar] surah_names | surah 10 | L0
+   EN: (API englishName #10)
+   ar: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ur] surah_names | surah 10 | L0
+   EN: (API englishName #10)
+   ur: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[fa] surah_names | surah 10 | L0
+   EN: (API englishName #10)
+   fa: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ar] surah_names | surah 11 | L0
+   EN: (API englishName #11)
+   ar: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ur] surah_names | surah 11 | L0
+   EN: (API englishName #11)
+   ur: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[fa] surah_names | surah 11 | L0
+   EN: (API englishName #11)
+   fa: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ar] surah_names | surah 12 | L0
+   EN: (API englishName #12)
+   ar: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ur] surah_names | surah 12 | L0
+   EN: (API englishName #12)
+   ur: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[fa] surah_names | surah 12 | L0
+   EN: (API englishName #12)
+   fa: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ar] surah_names | surah 13 | L0
+   EN: (API englishName #13)
+   ar: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ur] surah_names | surah 13 | L0
+   EN: (API englishName #13)
+   ur: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[fa] surah_names | surah 13 | L0
+   EN: (API englishName #13)
+   fa: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ar] surah_names | surah 14 | L0
+   EN: (API englishName #14)
+   ar: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ur] surah_names | surah 14 | L0
+   EN: (API englishName #14)
+   ur: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[fa] surah_names | surah 14 | L0
+   EN: (API englishName #14)
+   fa: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ar] surah_names | surah 15 | L0
+   EN: (API englishName #15)
+   ar: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ur] surah_names | surah 15 | L0
+   EN: (API englishName #15)
+   ur: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[fa] surah_names | surah 15 | L0
+   EN: (API englishName #15)
+   fa: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ar] surah_names | surah 16 | L0
+   EN: (API englishName #16)
+   ar: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ur] surah_names | surah 16 | L0
+   EN: (API englishName #16)
+   ur: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[fa] surah_names | surah 16 | L0
+   EN: (API englishName #16)
+   fa: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ar] surah_names | surah 17 | L0
+   EN: (API englishName #17)
+   ar: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ur] surah_names | surah 17 | L0
+   EN: (API englishName #17)
+   ur: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[fa] surah_names | surah 17 | L0
+   EN: (API englishName #17)
+   fa: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ar] surah_names | surah 18 | L0
+   EN: (API englishName #18)
+   ar: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ur] surah_names | surah 18 | L0
+   EN: (API englishName #18)
+   ur: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[fa] surah_names | surah 18 | L0
+   EN: (API englishName #18)
+   fa: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ar] surah_names | surah 19 | L0
+   EN: (API englishName #19)
+   ar: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ur] surah_names | surah 19 | L0
+   EN: (API englishName #19)
+   ur: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[fa] surah_names | surah 19 | L0
+   EN: (API englishName #19)
+   fa: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ar] surah_names | surah 20 | L0
+   EN: (API englishName #20)
+   ar: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ur] surah_names | surah 20 | L0
+   EN: (API englishName #20)
+   ur: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[fa] surah_names | surah 20 | L0
+   EN: (API englishName #20)
+   fa: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ar] surah_names | surah 21 | L0
+   EN: (API englishName #21)
+   ar: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ur] surah_names | surah 21 | L0
+   EN: (API englishName #21)
+   ur: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[fa] surah_names | surah 21 | L0
+   EN: (API englishName #21)
+   fa: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ar] surah_names | surah 22 | L0
+   EN: (API englishName #22)
+   ar: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ur] surah_names | surah 22 | L0
+   EN: (API englishName #22)
+   ur: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[fa] surah_names | surah 22 | L0
+   EN: (API englishName #22)
+   fa: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ar] surah_names | surah 23 | L0
+   EN: (API englishName #23)
+   ar: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ur] surah_names | surah 23 | L0
+   EN: (API englishName #23)
+   ur: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[fa] surah_names | surah 23 | L0
+   EN: (API englishName #23)
+   fa: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ar] surah_names | surah 24 | L0
+   EN: (API englishName #24)
+   ar: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ur] surah_names | surah 24 | L0
+   EN: (API englishName #24)
+   ur: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[fa] surah_names | surah 24 | L0
+   EN: (API englishName #24)
+   fa: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ar] surah_names | surah 25 | L0
+   EN: (API englishName #25)
+   ar: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ur] surah_names | surah 25 | L0
+   EN: (API englishName #25)
+   ur: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[fa] surah_names | surah 25 | L0
+   EN: (API englishName #25)
+   fa: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ar] surah_names | surah 26 | L0
+   EN: (API englishName #26)
+   ar: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ur] surah_names | surah 26 | L0
+   EN: (API englishName #26)
+   ur: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[fa] surah_names | surah 26 | L0
+   EN: (API englishName #26)
+   fa: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ar] surah_names | surah 27 | L0
+   EN: (API englishName #27)
+   ar: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ur] surah_names | surah 27 | L0
+   EN: (API englishName #27)
+   ur: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[fa] surah_names | surah 27 | L0
+   EN: (API englishName #27)
+   fa: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ar] surah_names | surah 28 | L0
+   EN: (API englishName #28)
+   ar: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ur] surah_names | surah 28 | L0
+   EN: (API englishName #28)
+   ur: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[fa] surah_names | surah 28 | L0
+   EN: (API englishName #28)
+   fa: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ar] surah_names | surah 29 | L0
+   EN: (API englishName #29)
+   ar: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ur] surah_names | surah 29 | L0
+   EN: (API englishName #29)
+   ur: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[fa] surah_names | surah 29 | L0
+   EN: (API englishName #29)
+   fa: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ar] surah_names | surah 30 | L0
+   EN: (API englishName #30)
+   ar: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ur] surah_names | surah 30 | L0
+   EN: (API englishName #30)
+   ur: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[fa] surah_names | surah 30 | L0
+   EN: (API englishName #30)
+   fa: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ar] surah_names | surah 31 | L0
+   EN: (API englishName #31)
+   ar: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ur] surah_names | surah 31 | L0
+   EN: (API englishName #31)
+   ur: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[fa] surah_names | surah 31 | L0
+   EN: (API englishName #31)
+   fa: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ar] surah_names | surah 32 | L0
+   EN: (API englishName #32)
+   ar: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ur] surah_names | surah 32 | L0
+   EN: (API englishName #32)
+   ur: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[fa] surah_names | surah 32 | L0
+   EN: (API englishName #32)
+   fa: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ar] surah_names | surah 33 | L0
+   EN: (API englishName #33)
+   ar: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ur] surah_names | surah 33 | L0
+   EN: (API englishName #33)
+   ur: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[fa] surah_names | surah 33 | L0
+   EN: (API englishName #33)
+   fa: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ar] surah_names | surah 34 | L0
+   EN: (API englishName #34)
+   ar: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ur] surah_names | surah 34 | L0
+   EN: (API englishName #34)
+   ur: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[fa] surah_names | surah 34 | L0
+   EN: (API englishName #34)
+   fa: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ar] surah_names | surah 35 | L0
+   EN: (API englishName #35)
+   ar: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ur] surah_names | surah 35 | L0
+   EN: (API englishName #35)
+   ur: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[fa] surah_names | surah 35 | L0
+   EN: (API englishName #35)
+   fa: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ar] surah_names | surah 36 | L0
+   EN: (API englishName #36)
+   ar: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ur] surah_names | surah 36 | L0
+   EN: (API englishName #36)
+   ur: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[fa] surah_names | surah 36 | L0
+   EN: (API englishName #36)
+   fa: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ar] surah_names | surah 37 | L0
+   EN: (API englishName #37)
+   ar: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ur] surah_names | surah 37 | L0
+   EN: (API englishName #37)
+   ur: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[fa] surah_names | surah 37 | L0
+   EN: (API englishName #37)
+   fa: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ar] surah_names | surah 38 | L0
+   EN: (API englishName #38)
+   ar: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ur] surah_names | surah 38 | L0
+   EN: (API englishName #38)
+   ur: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[fa] surah_names | surah 38 | L0
+   EN: (API englishName #38)
+   fa: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ar] surah_names | surah 39 | L0
+   EN: (API englishName #39)
+   ar: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ur] surah_names | surah 39 | L0
+   EN: (API englishName #39)
+   ur: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[fa] surah_names | surah 39 | L0
+   EN: (API englishName #39)
+   fa: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ar] surah_names | surah 40 | L0
+   EN: (API englishName #40)
+   ar: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ur] surah_names | surah 40 | L0
+   EN: (API englishName #40)
+   ur: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[fa] surah_names | surah 40 | L0
+   EN: (API englishName #40)
+   fa: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ar] surah_names | surah 41 | L0
+   EN: (API englishName #41)
+   ar: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ur] surah_names | surah 41 | L0
+   EN: (API englishName #41)
+   ur: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[fa] surah_names | surah 41 | L0
+   EN: (API englishName #41)
+   fa: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ar] surah_names | surah 42 | L0
+   EN: (API englishName #42)
+   ar: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ur] surah_names | surah 42 | L0
+   EN: (API englishName #42)
+   ur: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[fa] surah_names | surah 42 | L0
+   EN: (API englishName #42)
+   fa: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ar] surah_names | surah 43 | L0
+   EN: (API englishName #43)
+   ar: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ur] surah_names | surah 43 | L0
+   EN: (API englishName #43)
+   ur: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[fa] surah_names | surah 43 | L0
+   EN: (API englishName #43)
+   fa: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ar] surah_names | surah 44 | L0
+   EN: (API englishName #44)
+   ar: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ur] surah_names | surah 44 | L0
+   EN: (API englishName #44)
+   ur: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[fa] surah_names | surah 44 | L0
+   EN: (API englishName #44)
+   fa: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ar] surah_names | surah 45 | L0
+   EN: (API englishName #45)
+   ar: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ur] surah_names | surah 45 | L0
+   EN: (API englishName #45)
+   ur: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[fa] surah_names | surah 45 | L0
+   EN: (API englishName #45)
+   fa: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ar] surah_names | surah 46 | L0
+   EN: (API englishName #46)
+   ar: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ur] surah_names | surah 46 | L0
+   EN: (API englishName #46)
+   ur: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[fa] surah_names | surah 46 | L0
+   EN: (API englishName #46)
+   fa: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ar] surah_names | surah 47 | L0
+   EN: (API englishName #47)
+   ar: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ur] surah_names | surah 47 | L0
+   EN: (API englishName #47)
+   ur: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[fa] surah_names | surah 47 | L0
+   EN: (API englishName #47)
+   fa: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ar] surah_names | surah 48 | L0
+   EN: (API englishName #48)
+   ar: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ur] surah_names | surah 48 | L0
+   EN: (API englishName #48)
+   ur: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[fa] surah_names | surah 48 | L0
+   EN: (API englishName #48)
+   fa: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ar] surah_names | surah 49 | L0
+   EN: (API englishName #49)
+   ar: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ur] surah_names | surah 49 | L0
+   EN: (API englishName #49)
+   ur: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[fa] surah_names | surah 49 | L0
+   EN: (API englishName #49)
+   fa: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ar] surah_names | surah 50 | L0
+   EN: (API englishName #50)
+   ar: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ur] surah_names | surah 50 | L0
+   EN: (API englishName #50)
+   ur: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[fa] surah_names | surah 50 | L0
+   EN: (API englishName #50)
+   fa: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ar] surah_names | surah 51 | L0
+   EN: (API englishName #51)
+   ar: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ur] surah_names | surah 51 | L0
+   EN: (API englishName #51)
+   ur: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[fa] surah_names | surah 51 | L0
+   EN: (API englishName #51)
+   fa: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ar] surah_names | surah 52 | L0
+   EN: (API englishName #52)
+   ar: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ur] surah_names | surah 52 | L0
+   EN: (API englishName #52)
+   ur: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[fa] surah_names | surah 52 | L0
+   EN: (API englishName #52)
+   fa: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ar] surah_names | surah 53 | L0
+   EN: (API englishName #53)
+   ar: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ur] surah_names | surah 53 | L0
+   EN: (API englishName #53)
+   ur: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[fa] surah_names | surah 53 | L0
+   EN: (API englishName #53)
+   fa: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ar] surah_names | surah 54 | L0
+   EN: (API englishName #54)
+   ar: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ur] surah_names | surah 54 | L0
+   EN: (API englishName #54)
+   ur: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[fa] surah_names | surah 54 | L0
+   EN: (API englishName #54)
+   fa: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ar] surah_names | surah 55 | L0
+   EN: (API englishName #55)
+   ar: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ur] surah_names | surah 55 | L0
+   EN: (API englishName #55)
+   ur: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[fa] surah_names | surah 55 | L0
+   EN: (API englishName #55)
+   fa: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ar] surah_names | surah 56 | L0
+   EN: (API englishName #56)
+   ar: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ur] surah_names | surah 56 | L0
+   EN: (API englishName #56)
+   ur: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[fa] surah_names | surah 56 | L0
+   EN: (API englishName #56)
+   fa: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ar] surah_names | surah 57 | L0
+   EN: (API englishName #57)
+   ar: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ur] surah_names | surah 57 | L0
+   EN: (API englishName #57)
+   ur: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[fa] surah_names | surah 57 | L0
+   EN: (API englishName #57)
+   fa: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ar] surah_names | surah 58 | L0
+   EN: (API englishName #58)
+   ar: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ur] surah_names | surah 58 | L0
+   EN: (API englishName #58)
+   ur: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[fa] surah_names | surah 58 | L0
+   EN: (API englishName #58)
+   fa: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ar] surah_names | surah 59 | L0
+   EN: (API englishName #59)
+   ar: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ur] surah_names | surah 59 | L0
+   EN: (API englishName #59)
+   ur: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[fa] surah_names | surah 59 | L0
+   EN: (API englishName #59)
+   fa: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ar] surah_names | surah 60 | L0
+   EN: (API englishName #60)
+   ar: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ur] surah_names | surah 60 | L0
+   EN: (API englishName #60)
+   ur: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[fa] surah_names | surah 60 | L0
+   EN: (API englishName #60)
+   fa: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ar] surah_names | surah 61 | L0
+   EN: (API englishName #61)
+   ar: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ur] surah_names | surah 61 | L0
+   EN: (API englishName #61)
+   ur: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[fa] surah_names | surah 61 | L0
+   EN: (API englishName #61)
+   fa: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ar] surah_names | surah 62 | L0
+   EN: (API englishName #62)
+   ar: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ur] surah_names | surah 62 | L0
+   EN: (API englishName #62)
+   ur: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[fa] surah_names | surah 62 | L0
+   EN: (API englishName #62)
+   fa: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ar] surah_names | surah 63 | L0
+   EN: (API englishName #63)
+   ar: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ur] surah_names | surah 63 | L0
+   EN: (API englishName #63)
+   ur: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[fa] surah_names | surah 63 | L0
+   EN: (API englishName #63)
+   fa: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ar] surah_names | surah 64 | L0
+   EN: (API englishName #64)
+   ar: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ur] surah_names | surah 64 | L0
+   EN: (API englishName #64)
+   ur: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[fa] surah_names | surah 64 | L0
+   EN: (API englishName #64)
+   fa: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ar] surah_names | surah 65 | L0
+   EN: (API englishName #65)
+   ar: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ur] surah_names | surah 65 | L0
+   EN: (API englishName #65)
+   ur: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[fa] surah_names | surah 65 | L0
+   EN: (API englishName #65)
+   fa: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ar] surah_names | surah 66 | L0
+   EN: (API englishName #66)
+   ar: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ur] surah_names | surah 66 | L0
+   EN: (API englishName #66)
+   ur: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[fa] surah_names | surah 66 | L0
+   EN: (API englishName #66)
+   fa: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ar] surah_names | surah 67 | L0
+   EN: (API englishName #67)
+   ar: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ur] surah_names | surah 67 | L0
+   EN: (API englishName #67)
+   ur: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[fa] surah_names | surah 67 | L0
+   EN: (API englishName #67)
+   fa: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ar] surah_names | surah 68 | L0
+   EN: (API englishName #68)
+   ar: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ur] surah_names | surah 68 | L0
+   EN: (API englishName #68)
+   ur: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[fa] surah_names | surah 68 | L0
+   EN: (API englishName #68)
+   fa: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ar] surah_names | surah 69 | L0
+   EN: (API englishName #69)
+   ar: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ur] surah_names | surah 69 | L0
+   EN: (API englishName #69)
+   ur: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[fa] surah_names | surah 69 | L0
+   EN: (API englishName #69)
+   fa: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ar] surah_names | surah 70 | L0
+   EN: (API englishName #70)
+   ar: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ur] surah_names | surah 70 | L0
+   EN: (API englishName #70)
+   ur: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[fa] surah_names | surah 70 | L0
+   EN: (API englishName #70)
+   fa: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ar] surah_names | surah 71 | L0
+   EN: (API englishName #71)
+   ar: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ur] surah_names | surah 71 | L0
+   EN: (API englishName #71)
+   ur: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[fa] surah_names | surah 71 | L0
+   EN: (API englishName #71)
+   fa: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ar] surah_names | surah 72 | L0
+   EN: (API englishName #72)
+   ar: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ur] surah_names | surah 72 | L0
+   EN: (API englishName #72)
+   ur: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[fa] surah_names | surah 72 | L0
+   EN: (API englishName #72)
+   fa: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ar] surah_names | surah 73 | L0
+   EN: (API englishName #73)
+   ar: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ur] surah_names | surah 73 | L0
+   EN: (API englishName #73)
+   ur: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[fa] surah_names | surah 73 | L0
+   EN: (API englishName #73)
+   fa: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ar] surah_names | surah 74 | L0
+   EN: (API englishName #74)
+   ar: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ur] surah_names | surah 74 | L0
+   EN: (API englishName #74)
+   ur: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[fa] surah_names | surah 74 | L0
+   EN: (API englishName #74)
+   fa: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ar] surah_names | surah 75 | L0
+   EN: (API englishName #75)
+   ar: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ur] surah_names | surah 75 | L0
+   EN: (API englishName #75)
+   ur: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[fa] surah_names | surah 75 | L0
+   EN: (API englishName #75)
+   fa: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ar] surah_names | surah 76 | L0
+   EN: (API englishName #76)
+   ar: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ur] surah_names | surah 76 | L0
+   EN: (API englishName #76)
+   ur: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[fa] surah_names | surah 76 | L0
+   EN: (API englishName #76)
+   fa: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ar] surah_names | surah 77 | L0
+   EN: (API englishName #77)
+   ar: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ur] surah_names | surah 77 | L0
+   EN: (API englishName #77)
+   ur: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[fa] surah_names | surah 77 | L0
+   EN: (API englishName #77)
+   fa: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ar] surah_names | surah 78 | L0
+   EN: (API englishName #78)
+   ar: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ur] surah_names | surah 78 | L0
+   EN: (API englishName #78)
+   ur: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[fa] surah_names | surah 78 | L0
+   EN: (API englishName #78)
+   fa: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ar] surah_names | surah 79 | L0
+   EN: (API englishName #79)
+   ar: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ur] surah_names | surah 79 | L0
+   EN: (API englishName #79)
+   ur: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[fa] surah_names | surah 79 | L0
+   EN: (API englishName #79)
+   fa: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ar] surah_names | surah 80 | L0
+   EN: (API englishName #80)
+   ar: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ur] surah_names | surah 80 | L0
+   EN: (API englishName #80)
+   ur: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[fa] surah_names | surah 80 | L0
+   EN: (API englishName #80)
+   fa: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ar] surah_names | surah 81 | L0
+   EN: (API englishName #81)
+   ar: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ur] surah_names | surah 81 | L0
+   EN: (API englishName #81)
+   ur: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[fa] surah_names | surah 81 | L0
+   EN: (API englishName #81)
+   fa: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ar] surah_names | surah 82 | L0
+   EN: (API englishName #82)
+   ar: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ur] surah_names | surah 82 | L0
+   EN: (API englishName #82)
+   ur: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[fa] surah_names | surah 82 | L0
+   EN: (API englishName #82)
+   fa: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ar] surah_names | surah 83 | L0
+   EN: (API englishName #83)
+   ar: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ur] surah_names | surah 83 | L0
+   EN: (API englishName #83)
+   ur: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[fa] surah_names | surah 83 | L0
+   EN: (API englishName #83)
+   fa: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ar] surah_names | surah 84 | L0
+   EN: (API englishName #84)
+   ar: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ur] surah_names | surah 84 | L0
+   EN: (API englishName #84)
+   ur: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[fa] surah_names | surah 84 | L0
+   EN: (API englishName #84)
+   fa: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ar] surah_names | surah 85 | L0
+   EN: (API englishName #85)
+   ar: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ur] surah_names | surah 85 | L0
+   EN: (API englishName #85)
+   ur: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[fa] surah_names | surah 85 | L0
+   EN: (API englishName #85)
+   fa: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ar] surah_names | surah 86 | L0
+   EN: (API englishName #86)
+   ar: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ur] surah_names | surah 86 | L0
+   EN: (API englishName #86)
+   ur: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[fa] surah_names | surah 86 | L0
+   EN: (API englishName #86)
+   fa: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ar] surah_names | surah 87 | L0
+   EN: (API englishName #87)
+   ar: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ur] surah_names | surah 87 | L0
+   EN: (API englishName #87)
+   ur: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[fa] surah_names | surah 87 | L0
+   EN: (API englishName #87)
+   fa: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ar] surah_names | surah 88 | L0
+   EN: (API englishName #88)
+   ar: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ur] surah_names | surah 88 | L0
+   EN: (API englishName #88)
+   ur: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[fa] surah_names | surah 88 | L0
+   EN: (API englishName #88)
+   fa: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ar] surah_names | surah 89 | L0
+   EN: (API englishName #89)
+   ar: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ur] surah_names | surah 89 | L0
+   EN: (API englishName #89)
+   ur: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[fa] surah_names | surah 89 | L0
+   EN: (API englishName #89)
+   fa: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ar] surah_names | surah 90 | L0
+   EN: (API englishName #90)
+   ar: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ur] surah_names | surah 90 | L0
+   EN: (API englishName #90)
+   ur: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[fa] surah_names | surah 90 | L0
+   EN: (API englishName #90)
+   fa: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ar] surah_names | surah 91 | L0
+   EN: (API englishName #91)
+   ar: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ur] surah_names | surah 91 | L0
+   EN: (API englishName #91)
+   ur: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[fa] surah_names | surah 91 | L0
+   EN: (API englishName #91)
+   fa: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ar] surah_names | surah 92 | L0
+   EN: (API englishName #92)
+   ar: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ur] surah_names | surah 92 | L0
+   EN: (API englishName #92)
+   ur: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[fa] surah_names | surah 92 | L0
+   EN: (API englishName #92)
+   fa: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ar] surah_names | surah 93 | L0
+   EN: (API englishName #93)
+   ar: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ur] surah_names | surah 93 | L0
+   EN: (API englishName #93)
+   ur: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[fa] surah_names | surah 93 | L0
+   EN: (API englishName #93)
+   fa: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ar] surah_names | surah 94 | L0
+   EN: (API englishName #94)
+   ar: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ur] surah_names | surah 94 | L0
+   EN: (API englishName #94)
+   ur: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[fa] surah_names | surah 94 | L0
+   EN: (API englishName #94)
+   fa: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ar] surah_names | surah 95 | L0
+   EN: (API englishName #95)
+   ar: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ur] surah_names | surah 95 | L0
+   EN: (API englishName #95)
+   ur: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[fa] surah_names | surah 95 | L0
+   EN: (API englishName #95)
+   fa: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ar] surah_names | surah 96 | L0
+   EN: (API englishName #96)
+   ar: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ur] surah_names | surah 96 | L0
+   EN: (API englishName #96)
+   ur: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[fa] surah_names | surah 96 | L0
+   EN: (API englishName #96)
+   fa: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ar] surah_names | surah 97 | L0
+   EN: (API englishName #97)
+   ar: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ur] surah_names | surah 97 | L0
+   EN: (API englishName #97)
+   ur: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[fa] surah_names | surah 97 | L0
+   EN: (API englishName #97)
+   fa: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ar] surah_names | surah 98 | L0
+   EN: (API englishName #98)
+   ar: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ur] surah_names | surah 98 | L0
+   EN: (API englishName #98)
+   ur: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[fa] surah_names | surah 98 | L0
+   EN: (API englishName #98)
+   fa: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ar] surah_names | surah 99 | L0
+   EN: (API englishName #99)
+   ar: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ur] surah_names | surah 99 | L0
+   EN: (API englishName #99)
+   ur: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[fa] surah_names | surah 99 | L0
+   EN: (API englishName #99)
+   fa: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ar] surah_names | surah 100 | L0
+   EN: (API englishName #100)
+   ar: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ur] surah_names | surah 100 | L0
+   EN: (API englishName #100)
+   ur: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[fa] surah_names | surah 100 | L0
+   EN: (API englishName #100)
+   fa: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ar] surah_names | surah 101 | L0
+   EN: (API englishName #101)
+   ar: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ur] surah_names | surah 101 | L0
+   EN: (API englishName #101)
+   ur: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[fa] surah_names | surah 101 | L0
+   EN: (API englishName #101)
+   fa: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ar] surah_names | surah 102 | L0
+   EN: (API englishName #102)
+   ar: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ur] surah_names | surah 102 | L0
+   EN: (API englishName #102)
+   ur: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[fa] surah_names | surah 102 | L0
+   EN: (API englishName #102)
+   fa: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ar] surah_names | surah 103 | L0
+   EN: (API englishName #103)
+   ar: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ur] surah_names | surah 103 | L0
+   EN: (API englishName #103)
+   ur: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[fa] surah_names | surah 103 | L0
+   EN: (API englishName #103)
+   fa: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ar] surah_names | surah 104 | L0
+   EN: (API englishName #104)
+   ar: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ur] surah_names | surah 104 | L0
+   EN: (API englishName #104)
+   ur: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[fa] surah_names | surah 104 | L0
+   EN: (API englishName #104)
+   fa: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ar] surah_names | surah 105 | L0
+   EN: (API englishName #105)
+   ar: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ur] surah_names | surah 105 | L0
+   EN: (API englishName #105)
+   ur: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[fa] surah_names | surah 105 | L0
+   EN: (API englishName #105)
+   fa: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ar] surah_names | surah 106 | L0
+   EN: (API englishName #106)
+   ar: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ur] surah_names | surah 106 | L0
+   EN: (API englishName #106)
+   ur: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[fa] surah_names | surah 106 | L0
+   EN: (API englishName #106)
+   fa: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ar] surah_names | surah 107 | L0
+   EN: (API englishName #107)
+   ar: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ur] surah_names | surah 107 | L0
+   EN: (API englishName #107)
+   ur: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[fa] surah_names | surah 107 | L0
+   EN: (API englishName #107)
+   fa: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ar] surah_names | surah 108 | L0
+   EN: (API englishName #108)
+   ar: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ur] surah_names | surah 108 | L0
+   EN: (API englishName #108)
+   ur: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[fa] surah_names | surah 108 | L0
+   EN: (API englishName #108)
+   fa: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ar] surah_names | surah 109 | L0
+   EN: (API englishName #109)
+   ar: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ur] surah_names | surah 109 | L0
+   EN: (API englishName #109)
+   ur: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[fa] surah_names | surah 109 | L0
+   EN: (API englishName #109)
+   fa: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ar] surah_names | surah 110 | L0
+   EN: (API englishName #110)
+   ar: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ur] surah_names | surah 110 | L0
+   EN: (API englishName #110)
+   ur: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[fa] surah_names | surah 110 | L0
+   EN: (API englishName #110)
+   fa: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ar] surah_names | surah 111 | L0
+   EN: (API englishName #111)
+   ar: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ur] surah_names | surah 111 | L0
+   EN: (API englishName #111)
+   ur: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[fa] surah_names | surah 111 | L0
+   EN: (API englishName #111)
+   fa: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ar] surah_names | surah 112 | L0
+   EN: (API englishName #112)
+   ar: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ur] surah_names | surah 112 | L0
+   EN: (API englishName #112)
+   ur: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[fa] surah_names | surah 112 | L0
+   EN: (API englishName #112)
+   fa: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ar] surah_names | surah 113 | L0
+   EN: (API englishName #113)
+   ar: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ur] surah_names | surah 113 | L0
+   EN: (API englishName #113)
+   ur: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[fa] surah_names | surah 113 | L0
+   EN: (API englishName #113)
+   fa: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ar] surah_names | surah 114 | L0
+   EN: (API englishName #114)
+   ar: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[ur] surah_names | surah 114 | L0
+   EN: (API englishName #114)
+   ur: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name
+[fa] surah_names | surah 114 | L0
+   EN: (API englishName #114)
+   fa: (Arabic name from API)
+   -> Latin fragment(s): API, Arabic, from, name

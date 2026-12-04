@@ -1,0 +1,3179 @@
+{
+ "en|videos/Part 15.mp4": {
+  "status": 206,
+  "content_type": "video/mp4",
+  "size": 698823069,
+  "snippet": "",
+  "lang": "en",
+  "kind": "videoUrl",
+  "key": "videos/Part 15.mp4"
+ },
+ "en|audio/Part 15.mp3": {
+  "status": 206,
+  "content_type": "audio/mpeg",
+  "size": 7575212,
+  "snippet": "",
+  "lang": "en",
+  "kind": "audioUrl",
+  "key": "audio/Part 15.mp3"
+ },
+ "en|mindmaps/Part 15 - Mindmap.webp": {
+  "status": 206,
+  "content_type": "image/webp",
+  "size": 257166,
+  "snippet": "",
+  "lang": "en",
+  "kind": "mindmapUrl",
+  "key": "mindmaps/Part 15 - Mindmap.webp"
+ },
+ "en|thumbnails/part-15-thumb.jpg": {
+  "status": 206,
+  "content_type": "image/jpeg",
+  "size": 33119,
+  "snippet": "",
+  "lang": "en",
+  "kind": "thumbnailUrl",
+  "key": "thumbnails/part-15-thumb.jpg"
+ },
+ "en|slides-presented/Part 15/Part_15_Slide_001_watermarked-medium.webp": {
+  "status": 206,
+  "content_type": "image/webp",
+  "size": 82044,
+  "snippet": "",
+  "lang": "en",
+  "kind": "slide:presented:001:medium",
+  "key": "slides-presented/Part 15/Part_15_Slide_001_watermarked-medium.webp"
+ },
+ "en|slides-presented/Part 15/Part_15_Slide_001_watermarked-thumb.webp": {
+  "status": 206,
+  "content_type": "image/webp",
+  "size": 3618,
+  "snippet": "",
+  "lang": "en",
+  "kind": "slide:presented:001:thumb",
+  "key": "slides-presented/Part 15/Part_15_Slide_001_watermarked-thumb.webp"
+ },
+ "en|slides-presented/Part 15/Part_15_Slide_002_watermarked-medium.webp": {
+  "status": 206,
+  "content_type": "image/webp",
+  "size": 83102,
+  "snippet": "",
+  "lang": "en",
+  "kind": "slide:presented:002:medium",
+  "key": "slides-presented/Part 15/Part_15_Slide_002_watermarked-medium.webp"
+ },
+ "en|slides-presented/Part 15/Part_15_Slide_002_watermarked-thumb.webp": {
+  "status": 206,
+  "content_type": "image/webp",
+  "size": 2662,
+  "snippet": "",
+  "lang": "en",
+  "kind": "slide:presented:002:thumb",
+  "key": "slides-presented/Part 15/Part_15_Slide_002_watermarked-thumb.webp"
+ },
+ "en|slides-presented/Part 15/Part_15_Slide_003_watermarked-medium.webp": {
+  "status": 206,
+  "content_type": "image/webp",
+  "size": 86728,
+  "snippet": "",
+  "lang": "en",
+  "kind": "slide:presented:003:medium",
+  "key": "slides-presented/Part 15/Part_15_Slide_003_watermarked-medium.webp"
+ },
+ "en|slides-presented/Part 15/Part_15_Slide_003_watermarked-thumb.webp": {
+  "status": 206,
+  "content_type": "image/webp",
+  "size": 3214,
+  "snippet": "",
+  "lang": "en",
+  "kind": "slide:presented:003:thumb",
+  "key": "slides-presented/Part 15/Part_15_Slide_003_watermarked-thumb.webp"
+ },
+ "en|slides-presented/Part 15/Part_15_Slide_004_watermarked-medium.webp": {
+  "status": 206,
+  "content_type": "image/webp",
+  "size": 51644,
+  "snippet": "",
+  "lang": "en",
+  "kind": "slide:presented:004:medium",
+  "key": "slides-presented/Part 15/Part_15_Slide_004_watermarked-medium.webp"
+ },
+ "en|slides-presented/Part 15/Part_15_Slide_004_watermarked-thumb.webp": {
+  "status": 206,
+  "content_type": "image/webp",
+  "size": 3270,
+  "snippet": "",
+  "lang": "en",
+  "kind": "slide:presented:004:thumb",
+  "key": "slides-presented/Part 15/Part_15_Slide_004_watermarked-thumb.webp"
+ },
+ "en|slides-presented/Part 15/Part_15_Slide_005_watermarked-medium.webp": {
+  "status": 206,
+  "content_type": "image/webp",
+  "size": 65132,
+  "snippet": "",
+  "lang": "en",
+  "kind": "slide:presented:005:medium",
+  "key": "slides-presented/Part 15/Part_15_Slide_005_watermarked-medium.webp"
+ },
+ "en|slides-presented/Part 15/Part_15_Slide_005_watermarked-thumb.webp": {
+  "status": 206,
+  "content_type": "image/webp",
+  "size": 4282,
+  "snippet": "",
+  "lang": "en",
+  "kind": "slide:presented:005:thumb",
+  "key": "slides-presented/Part 15/Part_15_Slide_005_watermarked-thumb.webp"
+ },
+ "en|slides-presented/Part 15/Part_15_Slide_006_watermarked-medium.webp": {
+  "status": 206,
+  "content_type": "image/webp",
+  "size": 72896,
+  "snippet": "",
+  "lang": "en",
+  "kind": "slide:presented:006:medium",
+  "key": "slides-presented/Part 15/Part_15_Slide_006_watermarked-medium.webp"
+ },
+ "en|slides-presented/Part 15/Part_15_Slide_006_watermarked-thumb.webp": {
+  "status": 206,
+  "content_type": "image/webp",
+  "size": 3720,
+  "snippet": "",
+  "lang": "en",
+  "kind": "slide:presented:006:thumb",
+  "key": "slides-presented/Part 15/Part_15_Slide_006_watermarked-thumb.webp"
+ },
+ "en|slides-presented/Part 15/Part_15_Slide_007_watermarked-medium.webp": {
+  "status": 206,
+  "content_type": "image/webp",
+  "size": 115456,
+  "snippet": "",
+  "lang": "en",
+  "kind": "slide:presented:007:medium",
+  "key": "slides-presented/Part 15/Part_15_Slide_007_watermarked-medium.webp"
+ },
+ "en|slides-presented/Part 15/Part_15_Slide_007_watermarked-thumb.webp": {
+  "status": 206,
+  "content_type": "image/webp",
+  "size": 3914,
+  "snippet": "",
+  "lang": "en",
+  "kind": "slide:presented:007:thumb",
+  "key": "slides-presented/Part 15/Part_15_Slide_007_watermarked-thumb.webp"
+ },
+ "en|slides-presented/Part 15/Part_15_Slide_008_watermarked-medium.webp": {
+  "status": 206,
+  "content_type": "image/webp",
+  "size": 107700,
+  "snippet": "",
+  "lang": "en",
+  "kind": "slide:presented:008:medium",
+  "key": "slides-presented/Part 15/Part_15_Slide_008_watermarked-medium.webp"
+ },
+ "en|slides-presented/Part 15/Part_15_Slide_008_watermarked-thumb.webp": {
+  "status": 206,
+  "content_type": "image/webp",
+  "size": 5586,
+  "snippet": "",
+  "lang": "en",
+  "kind": "slide:presented:008:thumb",
+  "key": "slides-presented/Part 15/Part_15_Slide_008_watermarked-thumb.webp"
+ },
+ "en|slides-presented/Part 15/Part_15_Slide_009_watermarked-medium.webp": {
+  "status": 206,
+  "content_type": "image/webp",
+  "size": 56856,
+  "snippet": "",
+  "lang": "en",
+  "kind": "slide:presented:009:medium",
+  "key": "slides-presented/Part 15/Part_15_Slide_009_watermarked-medium.webp"
+ },
+ "en|slides-presented/Part 15/Part_15_Slide_009_watermarked-thumb.webp": {
+  "status": 206,
+  "content_type": "image/webp",
+  "size": 2544,
+  "snippet": "",
+  "lang": "en",
+  "kind": "slide:presented:009:thumb",
+  "key": "slides-presented/Part 15/Part_15_Slide_009_watermarked-thumb.webp"
+ },
+ "en|slides-presented/Part 15/Part_15_Slide_010_watermarked-medium.webp": {
+  "status": 206,
+  "content_type": "image/webp",
+  "size": 76506,
+  "snippet": "",
+  "lang": "en",
+  "kind": "slide:presented:010:medium",
+  "key": "slides-presented/Part 15/Part_15_Slide_010_watermarked-medium.webp"
+ },
+ "en|slides-presented/Part 15/Part_15_Slide_010_watermarked-thumb.webp": {
+  "status": 206,
+  "content_type": "image/webp",
+  "size": 4522,
+  "snippet": "",
+  "lang": "en",
+  "kind": "slide:presented:010:thumb",
+  "key": "slides-presented/Part 15/Part_15_Slide_010_watermarked-thumb.webp"
+ },
+ "en|slides-presented/Part 15/Part_15_Slide_011_watermarked-medium.webp": {
+  "status": 206,
+  "content_type": "image/webp",
+  "size": 58806,
+  "snippet": "",
+  "lang": "en",
+  "kind": "slide:presented:011:medium",
+  "key": "slides-presented/Part 15/Part_15_Slide_011_watermarked-medium.webp"
+ },
+ "en|slides-presented/Part 15/Part_15_Slide_011_watermarked-thumb.webp": {
+  "status": 206,
+  "content_type": "image/webp",
+  "size": 3014,
+  "snippet": "",
+  "lang": "en",
+  "kind": "slide:presented:011:thumb",
+  "key": "slides-presented/Part 15/Part_15_Slide_011_watermarked-thumb.webp"
+ },
+ "en|slides-presented/Part 15/Part_15_Slide_012_watermarked-medium.webp": {
+  "status": 206,
+  "content_type": "image/webp",
+  "size": 86934,
+  "snippet": "",
+  "lang": "en",
+  "kind": "slide:presented:012:medium",
+  "key": "slides-presented/Part 15/Part_15_Slide_012_watermarked-medium.webp"
+ },
+ "en|slides-presented/Part 15/Part_15_Slide_012_watermarked-thumb.webp": {
+  "status": 206,
+  "content_type": "image/webp",
+  "size": 3498,
+  "snippet": "",
+  "lang": "en",
+  "kind": "slide:presented:012:thumb",
+  "key": "slides-presented/Part 15/Part_15_Slide_012_watermarked-thumb.webp"
+ },
+ "en|slides-presented/Part 15/Part_15_Slide_013_watermarked-medium.webp": {
+  "status": 206,
+  "content_type": "image/webp",
+  "size": 78860,
+  "snippet": "",
+  "lang": "en",
+  "kind": "slide:presented:013:medium",
+  "key": "slides-presented/Part 15/Part_15_Slide_013_watermarked-medium.webp"
+ },
+ "en|slides-presented/Part 15/Part_15_Slide_013_watermarked-thumb.webp": {
+  "status": 206,
+  "content_type": "image/webp",
+  "size": 4930,
+  "snippet": "",
+  "lang": "en",
+  "kind": "slide:presented:013:thumb",
+  "key": "slides-presented/Part 15/Part_15_Slide_013_watermarked-thumb.webp"
+ },
+ "en|slides-presented/Part 15/Part_15_Slide_014_watermarked-medium.webp": {
+  "status": 206,
+  "content_type": "image/webp",
+  "size": 14142,
+  "snippet": "",
+  "lang": "en",
+  "kind": "slide:presented:014:medium",
+  "key": "slides-presented/Part 15/Part_15_Slide_014_watermarked-medium.webp"
+ },
+ "en|slides-presented/Part 15/Part_15_Slide_014_watermarked-thumb.webp": {
+  "status": 206,
+  "content_type": "image/webp",
+  "size": 936,
+  "snippet": "",
+  "lang": "en",
+  "kind": "slide:presented:014:thumb",
+  "key": "slides-presented/Part 15/Part_15_Slide_014_watermarked-thumb.webp"
+ },
+ "en|slides-detailed/Part 15 Watermark/Part_15_Slide_001_watermarked-medium.webp": {
+  "status": 206,
+  "content_type": "image/webp",
+  "size": 25272,
+  "snippet": "",
+  "lang": "en",
+  "kind": "slide:detailed:001:medium",
+  "key": "slides-detailed/Part 15 Watermark/Part_15_Slide_001_watermarked-medium.webp"
+ },
+ "en|slides-detailed/Part 15 Watermark/Part_15_Slide_001_watermarked-thumb.webp": {
+  "status": 206,
+  "content_type": "image/webp",
+  "size": 1642,
+  "snippet": "",
+  "lang": "en",
+  "kind": "slide:detailed:001:thumb",
+  "key": "slides-detailed/Part 15 Watermark/Part_15_Slide_001_watermarked-thumb.webp"
+ },
+ "en|slides-detailed/Part 15 Watermark/Part_15_Slide_002_watermarked-medium.webp": {
+  "status": 206,
+  "content_type": "image/webp",
+  "size": 71910,
+  "snippet": "",
+  "lang": "en",
+  "kind": "slide:detailed:002:medium",
+  "key": "slides-detailed/Part 15 Watermark/Part_15_Slide_002_watermarked-medium.webp"
+ },
+ "en|slides-detailed/Part 15 Watermark/Part_15_Slide_002_watermarked-thumb.webp": {
+  "status": 206,
+  "content_type": "image/webp",
+  "size": 2520,
+  "snippet": "",
+  "lang": "en",
+  "kind": "slide:detailed:002:thumb",
+  "key": "slides-detailed/Part 15 Watermark/Part_15_Slide_002_watermarked-thumb.webp"
+ },
+ "en|slides-detailed/Part 15 Watermark/Part_15_Slide_003_watermarked-medium.webp": {
+  "status": 206,
+  "content_type": "image/webp",
+  "size": 68408,
+  "snippet": "",
+  "lang": "en",
+  "kind": "slide:detailed:003:medium",
+  "key": "slides-detailed/Part 15 Watermark/Part_15_Slide_003_watermarked-medium.webp"
+ },
+ "en|slides-detailed/Part 15 Watermark/Part_15_Slide_003_watermarked-thumb.webp": {
+  "status": 206,
+  "content_type": "image/webp",
+  "size": 2240,
+  "snippet": "",
+  "lang": "en",
+  "kind": "slide:detailed:003:thumb",
+  "key": "slides-detailed/Part 15 Watermark/Part_15_Slide_003_watermarked-thumb.webp"
+ },
+ "en|slides-detailed/Part 15 Watermark/Part_15_Slide_004_watermarked-medium.webp": {
+  "status": 206,
+  "content_type": "image/webp",
+  "size": 56812,
+  "snippet": "",
+  "lang": "en",
+  "kind": "slide:detailed:004:medium",
+  "key": "slides-detailed/Part 15 Watermark/Part_15_Slide_004_watermarked-medium.webp"
+ },
+ "en|slides-detailed/Part 15 Watermark/Part_15_Slide_004_watermarked-thumb.webp": {
+  "status": 206,
+  "content_type": "image/webp",
+  "size": 3274,
+  "snippet": "",
+  "lang": "en",
+  "kind": "slide:detailed:004:thumb",
+  "key": "slides-detailed/Part 15 Watermark/Part_15_Slide_004_watermarked-thumb.webp"
+ },
+ "en|slides-detailed/Part 15 Watermark/Part_15_Slide_005_watermarked-medium.webp": {
+  "status": 206,
+  "content_type": "image/webp",
+  "size": 85798,
+  "snippet": "",
+  "lang": "en",
+  "kind": "slide:detailed:005:medium",
+  "key": "slides-detailed/Part 15 Watermark/Part_15_Slide_005_watermarked-medium.webp"
+ },
+ "en|slides-detailed/Part 15 Watermark/Part_15_Slide_005_watermarked-thumb.webp": {
+  "status": 206,
+  "content_type": "image/webp",
+  "size": 3666,
+  "snippet": "",
+  "lang": "en",
+  "kind": "slide:detailed:005:thumb",
+  "key": "slides-detailed/Part 15 Watermark/Part_15_Slide_005_watermarked-thumb.webp"
+ },
+ "en|slides-detailed/Part 15 Watermark/Part_15_Slide_006_watermarked-medium.webp": {
+  "status": 206,
+  "content_type": "image/webp",
+  "size": 44212,
+  "snippet": "",
+  "lang": "en",
+  "kind": "slide:detailed:006:medium",
+  "key": "slides-detailed/Part 15 Watermark/Part_15_Slide_006_watermarked-medium.webp"
+ },
+ "en|slides-detailed/Part 15 Watermark/Part_15_Slide_006_watermarked-thumb.webp": {
+  "status": 206,
+  "content_type": "image/webp",
+  "size": 2964,
+  "snippet": "",
+  "lang": "en",
+  "kind": "slide:detailed:006:thumb",
+  "key": "slides-detailed/Part 15 Watermark/Part_15_Slide_006_watermarked-thumb.webp"
+ },
+ "en|slides-detailed/Part 15 Watermark/Part_15_Slide_007_watermarked-medium.webp": {
+  "status": 206,
+  "content_type": "image/webp",
+  "size": 96956,
+  "snippet": "",
+  "lang": "en",
+  "kind": "slide:detailed:007:medium",
+  "key": "slides-detailed/Part 15 Watermark/Part_15_Slide_007_watermarked-medium.webp"
+ },
+ "en|slides-detailed/Part 15 Watermark/Part_15_Slide_007_watermarked-thumb.webp": {
+  "status": 206,
+  "content_type": "image/webp",
+  "size": 4260,
+  "snippet": "",
+  "lang": "en",
+  "kind": "slide:detailed:007:thumb",
+  "key": "slides-detailed/Part 15 Watermark/Part_15_Slide_007_watermarked-thumb.webp"
+ },
+ "en|slides-detailed/Part 15 Watermark/Part_15_Slide_008_watermarked-medium.webp": {
+  "status": 206,
+  "content_type": "image/webp",
+  "size": 56514,
+  "snippet": "",
+  "lang": "en",
+  "kind": "slide:detailed:008:medium",
+  "key": "slides-detailed/Part 15 Watermark/Part_15_Slide_008_watermarked-medium.webp"
+ },
+ "en|slides-detailed/Part 15 Watermark/Part_15_Slide_008_watermarked-thumb.webp": {
+  "status": 206,
+  "content_type": "image/webp",
+  "size": 2856,
+  "snippet": "",
+  "lang": "en",
+  "kind": "slide:detailed:008:thumb",
+  "key": "slides-detailed/Part 15 Watermark/Part_15_Slide_008_watermarked-thumb.webp"
+ },
+ "en|slides-detailed/Part 15 Watermark/Part_15_Slide_009_watermarked-medium.webp": {
+  "status": 206,
+  "content_type": "image/webp",
+  "size": 84632,
+  "snippet": "",
+  "lang": "en",
+  "kind": "slide:detailed:009:medium",
+  "key": "slides-detailed/Part 15 Watermark/Part_15_Slide_009_watermarked-medium.webp"
+ },
+ "en|slides-detailed/Part 15 Watermark/Part_15_Slide_009_watermarked-thumb.webp": {
+  "status": 206,
+  "content_type": "image/webp",
+  "size": 3218,
+  "snippet": "",
+  "lang": "en",
+  "kind": "slide:detailed:009:thumb",
+  "key": "slides-detailed/Part 15 Watermark/Part_15_Slide_009_watermarked-thumb.webp"
+ },
+ "en|slides-detailed/Part 15 Watermark/Part_15_Slide_010_watermarked-medium.webp": {
+  "status": 206,
+  "content_type": "image/webp",
+  "size": 58420,
+  "snippet": "",
+  "lang": "en",
+  "kind": "slide:detailed:010:medium",
+  "key": "slides-detailed/Part 15 Watermark/Part_15_Slide_010_watermarked-medium.webp"
+ },
+ "en|slides-detailed/Part 15 Watermark/Part_15_Slide_010_watermarked-thumb.webp": {
+  "status": 206,
+  "content_type": "image/webp",
+  "size": 3360,
+  "snippet": "",
+  "lang": "en",
+  "kind": "slide:detailed:010:thumb",
+  "key": "slides-detailed/Part 15 Watermark/Part_15_Slide_010_watermarked-thumb.webp"
+ },
+ "en|slides-facts/Part 15/Part_15_Slide_001-medium.webp": {
+  "status": 206,
+  "content_type": "image/webp",
+  "size": 39242,
+  "snippet": "",
+  "lang": "en",
+  "kind": "slide:facts:001:medium",
+  "key": "slides-facts/Part 15/Part_15_Slide_001-medium.webp"
+ },
+ "en|slides-facts/Part 15/Part_15_Slide_001-thumb.webp": {
+  "status": 206,
+  "content_type": "image/webp",
+  "size": 2064,
+  "snippet": "",
+  "lang": "en",
+  "kind": "slide:facts:001:thumb",
+  "key": "slides-facts/Part 15/Part_15_Slide_001-thumb.webp"
+ },
+ "en|slides-facts/Part 15/Part_15_Slide_002-medium.webp": {
+  "status": 206,
+  "content_type": "image/webp",
+  "size": 38498,
+  "snippet": "",
+  "lang": "en",
+  "kind": "slide:facts:002:medium",
+  "key": "slides-facts/Part 15/Part_15_Slide_002-medium.webp"
+ },
+ "en|slides-facts/Part 15/Part_15_Slide_002-thumb.webp": {
+  "status": 206,
+  "content_type": "image/webp",
+  "size": 1982,
+  "snippet": "",
+  "lang": "en",
+  "kind": "slide:facts:002:thumb",
+  "key": "slides-facts/Part 15/Part_15_Slide_002-thumb.webp"
+ },
+ "en|slides-facts/Part 15/Part_15_Slide_003-medium.webp": {
+  "status": 206,
+  "content_type": "image/webp",
+  "size": 46234,
+  "snippet": "",
+  "lang": "en",
+  "kind": "slide:facts:003:medium",
+  "key": "slides-facts/Part 15/Part_15_Slide_003-medium.webp"
+ },
+ "en|slides-facts/Part 15/Part_15_Slide_003-thumb.webp": {
+  "status": 206,
+  "content_type": "image/webp",
+  "size": 2704,
+  "snippet": "",
+  "lang": "en",
+  "kind": "slide:facts:003:thumb",
+  "key": "slides-facts/Part 15/Part_15_Slide_003-thumb.webp"
+ },
+ "en|slides-facts/Part 15/Part_15_Slide_004-medium.webp": {
+  "status": 206,
+  "content_type": "image/webp",
+  "size": 36752,
+  "snippet": "",
+  "lang": "en",
+  "kind": "slide:facts:004:medium",
+  "key": "slides-facts/Part 15/Part_15_Slide_004-medium.webp"
+ },
+ "en|slides-facts/Part 15/Part_15_Slide_004-thumb.webp": {
+  "status": 206,
+  "content_type": "image/webp",
+  "size": 2030,
+  "snippet": "",
+  "lang": "en",
+  "kind": "slide:facts:004:thumb",
+  "key": "slides-facts/Part 15/Part_15_Slide_004-thumb.webp"
+ },
+ "en|slides-facts/Part 15/Part_15_Slide_005-medium.webp": {
+  "status": 206,
+  "content_type": "image/webp",
+  "size": 72748,
+  "snippet": "",
+  "lang": "en",
+  "kind": "slide:facts:005:medium",
+  "key": "slides-facts/Part 15/Part_15_Slide_005-medium.webp"
+ },
+ "en|slides-facts/Part 15/Part_15_Slide_005-thumb.webp": {
+  "status": 206,
+  "content_type": "image/webp",
+  "size": 4374,
+  "snippet": "",
+  "lang": "en",
+  "kind": "slide:facts:005:thumb",
+  "key": "slides-facts/Part 15/Part_15_Slide_005-thumb.webp"
+ },
+ "en|slides-facts/Part 15/Part_15_Slide_006-medium.webp": {
+  "status": 206,
+  "content_type": "image/webp",
+  "size": 45314,
+  "snippet": "",
+  "lang": "en",
+  "kind": "slide:facts:006:medium",
+  "key": "slides-facts/Part 15/Part_15_Slide_006-medium.webp"
+ },
+ "en|slides-facts/Part 15/Part_15_Slide_006-thumb.webp": {
+  "status": 206,
+  "content_type": "image/webp",
+  "size": 2294,
+  "snippet": "",
+  "lang": "en",
+  "kind": "slide:facts:006:thumb",
+  "key": "slides-facts/Part 15/Part_15_Slide_006-thumb.webp"
+ },
+ "en|slides-facts/Part 15/Part_15_Slide_007-medium.webp": {
+  "status": 206,
+  "content_type": "image/webp",
+  "size": 52856,
+  "snippet": "",
+  "lang": "en",
+  "kind": "slide:facts:007:medium",
+  "key": "slides-facts/Part 15/Part_15_Slide_007-medium.webp"
+ },
+ "en|slides-facts/Part 15/Part_15_Slide_007-thumb.webp": {
+  "status": 206,
+  "content_type": "image/webp",
+  "size": 2352,
+  "snippet": "",
+  "lang": "en",
+  "kind": "slide:facts:007:thumb",
+  "key": "slides-facts/Part 15/Part_15_Slide_007-thumb.webp"
+ },
+ "en|slides-facts/Part 15/Part_15_Slide_008-medium.webp": {
+  "status": 206,
+  "content_type": "image/webp",
+  "size": 20318,
+  "snippet": "",
+  "lang": "en",
+  "kind": "slide:facts:008:medium",
+  "key": "slides-facts/Part 15/Part_15_Slide_008-medium.webp"
+ },
+ "en|slides-facts/Part 15/Part_15_Slide_008-thumb.webp": {
+  "status": 206,
+  "content_type": "image/webp",
+  "size": 978,
+  "snippet": "",
+  "lang": "en",
+  "kind": "slide:facts:008:thumb",
+  "key": "slides-facts/Part 15/Part_15_Slide_008-thumb.webp"
+ },
+ "en|slides-facts/Part 15/Part_15_Slide_009-medium.webp": {
+  "status": 206,
+  "content_type": "image/webp",
+  "size": 57800,
+  "snippet": "",
+  "lang": "en",
+  "kind": "slide:facts:009:medium",
+  "key": "slides-facts/Part 15/Part_15_Slide_009-medium.webp"
+ },
+ "en|slides-facts/Part 15/Part_15_Slide_009-thumb.webp": {
+  "status": 206,
+  "content_type": "image/webp",
+  "size": 2608,
+  "snippet": "",
+  "lang": "en",
+  "kind": "slide:facts:009:thumb",
+  "key": "slides-facts/Part 15/Part_15_Slide_009-thumb.webp"
+ },
+ "en|slides-facts/Part 15/Part_15_Slide_010-medium.webp": {
+  "status": 206,
+  "content_type": "image/webp",
+  "size": 56422,
+  "snippet": "",
+  "lang": "en",
+  "kind": "slide:facts:010:medium",
+  "key": "slides-facts/Part 15/Part_15_Slide_010-medium.webp"
+ },
+ "en|slides-facts/Part 15/Part_15_Slide_010-thumb.webp": {
+  "status": 206,
+  "content_type": "image/webp",
+  "size": 2952,
+  "snippet": "",
+  "lang": "en",
+  "kind": "slide:facts:010:thumb",
+  "key": "slides-facts/Part 15/Part_15_Slide_010-thumb.webp"
+ },
+ "en|slides-facts/Part 15/Part_15_Slide_011-medium.webp": {
+  "status": 206,
+  "content_type": "image/webp",
+  "size": 90628,
+  "snippet": "",
+  "lang": "en",
+  "kind": "slide:facts:011:medium",
+  "key": "slides-facts/Part 15/Part_15_Slide_011-medium.webp"
+ },
+ "en|slides-facts/Part 15/Part_15_Slide_011-thumb.webp": {
+  "status": 206,
+  "content_type": "image/webp",
+  "size": 3600,
+  "snippet": "",
+  "lang": "en",
+  "kind": "slide:facts:011:thumb",
+  "key": "slides-facts/Part 15/Part_15_Slide_011-thumb.webp"
+ },
+ "en|slides-facts/Part 15/Part_15_Slide_012-medium.webp": {
+  "status": 206,
+  "content_type": "image/webp",
+  "size": 50178,
+  "snippet": "",
+  "lang": "en",
+  "kind": "slide:facts:012:medium",
+  "key": "slides-facts/Part 15/Part_15_Slide_012-medium.webp"
+ },
+ "en|slides-facts/Part 15/Part_15_Slide_012-thumb.webp": {
+  "status": 206,
+  "content_type": "image/webp",
+  "size": 2270,
+  "snippet": "",
+  "lang": "en",
+  "kind": "slide:facts:012:thumb",
+  "key": "slides-facts/Part 15/Part_15_Slide_012-thumb.webp"
+ },
+ "en|slides-facts/Part 15/Part_15_Slide_013-medium.webp": {
+  "status": 206,
+  "content_type": "image/webp",
+  "size": 39048,
+  "snippet": "",
+  "lang": "en",
+  "kind": "slide:facts:013:medium",
+  "key": "slides-facts/Part 15/Part_15_Slide_013-medium.webp"
+ },
+ "en|slides-facts/Part 15/Part_15_Slide_013-thumb.webp": {
+  "status": 206,
+  "content_type": "image/webp",
+  "size": 1932,
+  "snippet": "",
+  "lang": "en",
+  "kind": "slide:facts:013:thumb",
+  "key": "slides-facts/Part 15/Part_15_Slide_013-thumb.webp"
+ },
+ "en|Infographics-Concise/Part 15 - Infographic.webp": {
+  "status": 206,
+  "content_type": "image/webp",
+  "size": 1357528,
+  "snippet": "",
+  "lang": "en",
+  "kind": "infographic:concise",
+  "key": "Infographics-Concise/Part 15 - Infographic.webp"
+ },
+ "en|Infographics-Standard/Part 15 - Infographic.webp": {
+  "status": 206,
+  "content_type": "image/webp",
+  "size": 1494320,
+  "snippet": "",
+  "lang": "en",
+  "kind": "infographic:standard",
+  "key": "Infographics-Standard/Part 15 - Infographic.webp"
+ },
+ "en|Infographics-Bento-Grid/Part 15.webp": {
+  "status": 206,
+  "content_type": "image/webp",
+  "size": 1723334,
+  "snippet": "",
+  "lang": "en",
+  "kind": "infographic:bentoGrid",
+  "key": "Infographics-Bento-Grid/Part 15.webp"
+ },
+ "ar|arabic/videos/015_Part 15_with_title.mp4": {
+  "status": 206,
+  "content_type": "video/mp4",
+  "size": 131125449,
+  "snippet": "",
+  "lang": "ar",
+  "kind": "videoUrl",
+  "key": "arabic/videos/015_Part 15_with_title.mp4"
+ },
+ "ar|arabic/audio/015_Part 15_with_title.mp3": {
+  "status": 206,
+  "content_type": "audio/mpeg",
+  "size": 12030891,
+  "snippet": "",
+  "lang": "ar",
+  "kind": "audioUrl",
+  "key": "arabic/audio/015_Part 15_with_title.mp3"
+ },
+ "ar|arabic/thumbnails/part-15-thumb.jpg": {
+  "status": 206,
+  "content_type": "image/jpeg",
+  "size": 21624,
+  "snippet": "",
+  "lang": "ar",
+  "kind": "thumbnailUrl",
+  "key": "arabic/thumbnails/part-15-thumb.jpg"
+ },
+ "ar|arabic/slides/Part 15/part_015_page_001-medium.webp": {
+  "status": 206,
+  "content_type": "image/webp",
+  "size": 44000,
+  "snippet": "",
+  "lang": "ar",
+  "kind": "slide:presented:001:medium",
+  "key": "arabic/slides/Part 15/part_015_page_001-medium.webp"
+ },
+ "ar|arabic/slides/Part 15/part_015_page_001-thumb.webp": {
+  "status": 206,
+  "content_type": "image/webp",
+  "size": 2216,
+  "snippet": "",
+  "lang": "ar",
+  "kind": "slide:presented:001:thumb",
+  "key": "arabic/slides/Part 15/part_015_page_001-thumb.webp"
+ },
+ "ar|arabic/slides/Part 15/part_015_page_002-medium.webp": {
+  "status": 206,
+  "content_type": "image/webp",
+  "size": 110172,
+  "snippet": "",
+  "lang": "ar",
+  "kind": "slide:presented:002:medium",
+  "key": "arabic/slides/Part 15/part_015_page_002-medium.webp"
+ },
+ "ar|arabic/slides/Part 15/part_015_page_002-thumb.webp": {
+  "status": 206,
+  "content_type": "image/webp",
+  "size": 6218,
+  "snippet": "",
+  "lang": "ar",
+  "kind": "slide:presented:002:thumb",
+  "key": "arabic/slides/Part 15/part_015_page_002-thumb.webp"
+ },
+ "ar|arabic/slides/Part 15/part_015_page_003-medium.webp": {
+  "status": 206,
+  "content_type": "image/webp",
+  "size": 73846,
+  "snippet": "",
+  "lang": "ar",
+  "kind": "slide:presented:003:medium",
+  "key": "arabic/slides/Part 15/part_015_page_003-medium.webp"
+ },
+ "ar|arabic/slides/Part 15/part_015_page_003-thumb.webp": {
+  "status": 206,
+  "content_type": "image/webp",
+  "size": 3082,
+  "snippet": "",
+  "lang": "ar",
+  "kind": "slide:presented:003:thumb",
+  "key": "arabic/slides/Part 15/part_015_page_003-thumb.webp"
+ },
+ "ar|arabic/slides/Part 15/part_015_page_004-medium.webp": {
+  "status": 206,
+  "content_type": "image/webp",
+  "size": 62966,
+  "snippet": "",
+  "lang": "ar",
+  "kind": "slide:presented:004:medium",
+  "key": "arabic/slides/Part 15/part_015_page_004-medium.webp"
+ },
+ "ar|arabic/slides/Part 15/part_015_page_004-thumb.webp": {
+  "status": 206,
+  "content_type": "image/webp",
+  "size": 3254,
+  "snippet": "",
+  "lang": "ar",
+  "kind": "slide:presented:004:thumb",
+  "key": "arabic/slides/Part 15/part_015_page_004-thumb.webp"
+ },
+ "ar|arabic/slides/Part 15/part_015_page_005-medium.webp": {
+  "status": 206,
+  "content_type": "image/webp",
+  "size": 45868,
+  "snippet": "",
+  "lang": "ar",
+  "kind": "slide:presented:005:medium",
+  "key": "arabic/slides/Part 15/part_015_page_005-medium.webp"
+ },
+ "ar|arabic/slides/Part 15/part_015_page_005-thumb.webp": {
+  "status": 206,
+  "content_type": "image/webp",
+  "size": 2820,
+  "snippet": "",
+  "lang": "ar",
+  "kind": "slide:presented:005:thumb",
+  "key": "arabic/slides/Part 15/part_015_page_005-thumb.webp"
+ },
+ "ar|arabic/slides/Part 15/part_015_page_006-medium.webp": {
+  "status": 206,
+  "content_type": "image/webp",
+  "size": 55738,
+  "snippet": "",
+  "lang": "ar",
+  "kind": "slide:presented:006:medium",
+  "key": "arabic/slides/Part 15/part_015_page_006-medium.webp"
+ },
+ "ar|arabic/slides/Part 15/part_015_page_006-thumb.webp": {
+  "status": 206,
+  "content_type": "image/webp",
+  "size": 2912,
+  "snippet": "",
+  "lang": "ar",
+  "kind": "slide:presented:006:thumb",
+  "key": "arabic/slides/Part 15/part_015_page_006-thumb.webp"
+ },
+ "ar|arabic/slides/Part 15/part_015_page_007-medium.webp": {
+  "status": 206,
+  "content_type": "image/webp",
+  "size": 58900,
+  "snippet": "",
+  "lang": "ar",
+  "kind": "slide:presented:007:medium",
+  "key": "arabic/slides/Part 15/part_015_page_007-medium.webp"
+ },
+ "ar|arabic/slides/Part 15/part_015_page_007-thumb.webp": {
+  "status": 206,
+  "content_type": "image/webp",
+  "size": 3298,
+  "snippet": "",
+  "lang": "ar",
+  "kind": "slide:presented:007:thumb",
+  "key": "arabic/slides/Part 15/part_015_page_007-thumb.webp"
+ },
+ "ar|arabic/slides/Part 15/part_015_page_008-medium.webp": {
+  "status": 206,
+  "content_type": "image/webp",
+  "size": 51372,
+  "snippet": "",
+  "lang": "ar",
+  "kind": "slide:presented:008:medium",
+  "key": "arabic/slides/Part 15/part_015_page_008-medium.webp"
+ },
+ "ar|arabic/slides/Part 15/part_015_page_008-thumb.webp": {
+  "status": 206,
+  "content_type": "image/webp",
+  "size": 2860,
+  "snippet": "",
+  "lang": "ar",
+  "kind": "slide:presented:008:thumb",
+  "key": "arabic/slides/Part 15/part_015_page_008-thumb.webp"
+ },
+ "ar|arabic/slides/Part 15/part_015_page_009-medium.webp": {
+  "status": 206,
+  "content_type": "image/webp",
+  "size": 62882,
+  "snippet": "",
+  "lang": "ar",
+  "kind": "slide:presented:009:medium",
+  "key": "arabic/slides/Part 15/part_015_page_009-medium.webp"
+ },
+ "ar|arabic/slides/Part 15/part_015_page_009-thumb.webp": {
+  "status": 206,
+  "content_type": "image/webp",
+  "size": 3094,
+  "snippet": "",
+  "lang": "ar",
+  "kind": "slide:presented:009:thumb",
+  "key": "arabic/slides/Part 15/part_015_page_009-thumb.webp"
+ },
+ "ar|arabic/slides/Part 15/part_015_page_010-medium.webp": {
+  "status": 206,
+  "content_type": "image/webp",
+  "size": 54186,
+  "snippet": "",
+  "lang": "ar",
+  "kind": "slide:presented:010:medium",
+  "key": "arabic/slides/Part 15/part_015_page_010-medium.webp"
+ },
+ "ar|arabic/slides/Part 15/part_015_page_010-thumb.webp": {
+  "status": 206,
+  "content_type": "image/webp",
+  "size": 2208,
+  "snippet": "",
+  "lang": "ar",
+  "kind": "slide:presented:010:thumb",
+  "key": "arabic/slides/Part 15/part_015_page_010-thumb.webp"
+ },
+ "ar|arabic/slides/Part 15/part_015_page_011-medium.webp": {
+  "status": 206,
+  "content_type": "image/webp",
+  "size": 67998,
+  "snippet": "",
+  "lang": "ar",
+  "kind": "slide:presented:011:medium",
+  "key": "arabic/slides/Part 15/part_015_page_011-medium.webp"
+ },
+ "ar|arabic/slides/Part 15/part_015_page_011-thumb.webp": {
+  "status": 206,
+  "content_type": "image/webp",
+  "size": 3540,
+  "snippet": "",
+  "lang": "ar",
+  "kind": "slide:presented:011:thumb",
+  "key": "arabic/slides/Part 15/part_015_page_011-thumb.webp"
+ },
+ "ar|arabic/slides/Part 15/part_015_page_012-medium.webp": {
+  "status": 206,
+  "content_type": "image/webp",
+  "size": 75670,
+  "snippet": "",
+  "lang": "ar",
+  "kind": "slide:presented:012:medium",
+  "key": "arabic/slides/Part 15/part_015_page_012-medium.webp"
+ },
+ "ar|arabic/slides/Part 15/part_015_page_012-thumb.webp": {
+  "status": 206,
+  "content_type": "image/webp",
+  "size": 3702,
+  "snippet": "",
+  "lang": "ar",
+  "kind": "slide:presented:012:thumb",
+  "key": "arabic/slides/Part 15/part_015_page_012-thumb.webp"
+ },
+ "ar|arabic/slides/Part 15/part_015_page_013-medium.webp": {
+  "status": 206,
+  "content_type": "image/webp",
+  "size": 65000,
+  "snippet": "",
+  "lang": "ar",
+  "kind": "slide:presented:013:medium",
+  "key": "arabic/slides/Part 15/part_015_page_013-medium.webp"
+ },
+ "ar|arabic/slides/Part 15/part_015_page_013-thumb.webp": {
+  "status": 206,
+  "content_type": "image/webp",
+  "size": 3868,
+  "snippet": "",
+  "lang": "ar",
+  "kind": "slide:presented:013:thumb",
+  "key": "arabic/slides/Part 15/part_015_page_013-thumb.webp"
+ },
+ "ar|arabic/slides/Part 15/part_015_page_014-medium.webp": {
+  "status": 206,
+  "content_type": "image/webp",
+  "size": 73258,
+  "snippet": "",
+  "lang": "ar",
+  "kind": "slide:presented:014:medium",
+  "key": "arabic/slides/Part 15/part_015_page_014-medium.webp"
+ },
+ "ar|arabic/slides/Part 15/part_015_page_014-thumb.webp": {
+  "status": 206,
+  "content_type": "image/webp",
+  "size": 3560,
+  "snippet": "",
+  "lang": "ar",
+  "kind": "slide:presented:014:thumb",
+  "key": "arabic/slides/Part 15/part_015_page_014-thumb.webp"
+ },
+ "ar|arabic/infographics/Part 15.webp": {
+  "status": 206,
+  "content_type": "image/webp",
+  "size": 458446,
+  "snippet": "",
+  "lang": "ar",
+  "kind": "infographic:concise",
+  "key": "arabic/infographics/Part 15.webp"
+ },
+ "fr|french/videos/Final_Part_15_Full.mp4": {
+  "status": 206,
+  "content_type": "video/mp4",
+  "size": 81055179,
+  "snippet": "",
+  "lang": "fr",
+  "kind": "videoUrl",
+  "key": "french/videos/Final_Part_15_Full.mp4"
+ },
+ "fr|french/audio/Part 15.mp3": {
+  "status": 206,
+  "content_type": "audio/mpeg",
+  "size": 10077843,
+  "snippet": "",
+  "lang": "fr",
+  "kind": "audioUrl",
+  "key": "french/audio/Part 15.mp3"
+ },
+ "fr|french/thumbnails/part-15-thumb.jpg": {
+  "status": 206,
+  "content_type": "image/jpeg",
+  "size": 31456,
+  "snippet": "",
+  "lang": "fr",
+  "kind": "thumbnailUrl",
+  "key": "french/thumbnails/part-15-thumb.jpg"
+ },
+ "fr|french/slides/Part 15/part_015_page_001_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 11926763,
+  "snippet": "",
+  "lang": "fr",
+  "kind": "slide:presented:001:medium",
+  "key": "french/slides/Part 15/part_015_page_001_image_001_watermarked.png"
+ },
+ "fr|french/slides/Part 15/part_015_page_002_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 12036326,
+  "snippet": "",
+  "lang": "fr",
+  "kind": "slide:presented:002:medium",
+  "key": "french/slides/Part 15/part_015_page_002_image_001_watermarked.png"
+ },
+ "fr|french/slides/Part 15/part_015_page_003_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 5751271,
+  "snippet": "",
+  "lang": "fr",
+  "kind": "slide:presented:003:medium",
+  "key": "french/slides/Part 15/part_015_page_003_image_001_watermarked.png"
+ },
+ "fr|french/slides/Part 15/part_015_page_004_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 5126779,
+  "snippet": "",
+  "lang": "fr",
+  "kind": "slide:presented:004:medium",
+  "key": "french/slides/Part 15/part_015_page_004_image_001_watermarked.png"
+ },
+ "fr|french/slides/Part 15/part_015_page_005_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 6246335,
+  "snippet": "",
+  "lang": "fr",
+  "kind": "slide:presented:005:medium",
+  "key": "french/slides/Part 15/part_015_page_005_image_001_watermarked.png"
+ },
+ "fr|french/slides/Part 15/part_015_page_006_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 5864359,
+  "snippet": "",
+  "lang": "fr",
+  "kind": "slide:presented:006:medium",
+  "key": "french/slides/Part 15/part_015_page_006_image_001_watermarked.png"
+ },
+ "fr|french/slides/Part 15/part_015_page_007_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 5825650,
+  "snippet": "",
+  "lang": "fr",
+  "kind": "slide:presented:007:medium",
+  "key": "french/slides/Part 15/part_015_page_007_image_001_watermarked.png"
+ },
+ "fr|french/slides/Part 15/part_015_page_008_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 4397752,
+  "snippet": "",
+  "lang": "fr",
+  "kind": "slide:presented:008:medium",
+  "key": "french/slides/Part 15/part_015_page_008_image_001_watermarked.png"
+ },
+ "fr|french/slides/Part 15/part_015_page_009_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 8473714,
+  "snippet": "",
+  "lang": "fr",
+  "kind": "slide:presented:009:medium",
+  "key": "french/slides/Part 15/part_015_page_009_image_001_watermarked.png"
+ },
+ "fr|french/slides/Part 15/part_015_page_010_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 7049093,
+  "snippet": "",
+  "lang": "fr",
+  "kind": "slide:presented:010:medium",
+  "key": "french/slides/Part 15/part_015_page_010_image_001_watermarked.png"
+ },
+ "fr|french/slides/Part 15/part_015_page_011_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 5545161,
+  "snippet": "",
+  "lang": "fr",
+  "kind": "slide:presented:011:medium",
+  "key": "french/slides/Part 15/part_015_page_011_image_001_watermarked.png"
+ },
+ "fr|french/slides/Part 15/part_015_page_012_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 7201890,
+  "snippet": "",
+  "lang": "fr",
+  "kind": "slide:presented:012:medium",
+  "key": "french/slides/Part 15/part_015_page_012_image_001_watermarked.png"
+ },
+ "fr|french/slides/Part 15/part_015_page_013_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 6561539,
+  "snippet": "",
+  "lang": "fr",
+  "kind": "slide:presented:013:medium",
+  "key": "french/slides/Part 15/part_015_page_013_image_001_watermarked.png"
+ },
+ "fr|french/infographics/Part 15_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 40976745,
+  "snippet": "",
+  "lang": "fr",
+  "kind": "infographic:concise",
+  "key": "french/infographics/Part 15_watermarked.png"
+ },
+ "id|Indonesian/videos/Final_Part_15_Full.mp4": {
+  "status": 206,
+  "content_type": "video/mp4",
+  "size": 103349938,
+  "snippet": "",
+  "lang": "id",
+  "kind": "videoUrl",
+  "key": "Indonesian/videos/Final_Part_15_Full.mp4"
+ },
+ "id|Indonesian/audio/Part 15.mp3": {
+  "status": 206,
+  "content_type": "audio/mpeg",
+  "size": 14403603,
+  "snippet": "",
+  "lang": "id",
+  "kind": "audioUrl",
+  "key": "Indonesian/audio/Part 15.mp3"
+ },
+ "id|Indonesian/thumbnails/part-15-thumb.jpg": {
+  "status": 206,
+  "content_type": "image/jpeg",
+  "size": 13498,
+  "snippet": "",
+  "lang": "id",
+  "kind": "thumbnailUrl",
+  "key": "Indonesian/thumbnails/part-15-thumb.jpg"
+ },
+ "id|Indonesian/slidedecks/Part 15/part_015_page_001_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 3775327,
+  "snippet": "",
+  "lang": "id",
+  "kind": "slide:presented:001:medium",
+  "key": "Indonesian/slidedecks/Part 15/part_015_page_001_image_001_watermarked.png"
+ },
+ "id|Indonesian/slidedecks/Part 15/part_015_page_002_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 8102171,
+  "snippet": "",
+  "lang": "id",
+  "kind": "slide:presented:002:medium",
+  "key": "Indonesian/slidedecks/Part 15/part_015_page_002_image_001_watermarked.png"
+ },
+ "id|Indonesian/slidedecks/Part 15/part_015_page_003_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 4080412,
+  "snippet": "",
+  "lang": "id",
+  "kind": "slide:presented:003:medium",
+  "key": "Indonesian/slidedecks/Part 15/part_015_page_003_image_001_watermarked.png"
+ },
+ "id|Indonesian/slidedecks/Part 15/part_015_page_004_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 5855770,
+  "snippet": "",
+  "lang": "id",
+  "kind": "slide:presented:004:medium",
+  "key": "Indonesian/slidedecks/Part 15/part_015_page_004_image_001_watermarked.png"
+ },
+ "id|Indonesian/slidedecks/Part 15/part_015_page_005_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 6535142,
+  "snippet": "",
+  "lang": "id",
+  "kind": "slide:presented:005:medium",
+  "key": "Indonesian/slidedecks/Part 15/part_015_page_005_image_001_watermarked.png"
+ },
+ "id|Indonesian/slidedecks/Part 15/part_015_page_006_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 4195430,
+  "snippet": "",
+  "lang": "id",
+  "kind": "slide:presented:006:medium",
+  "key": "Indonesian/slidedecks/Part 15/part_015_page_006_image_001_watermarked.png"
+ },
+ "id|Indonesian/slidedecks/Part 15/part_015_page_007_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 4291308,
+  "snippet": "",
+  "lang": "id",
+  "kind": "slide:presented:007:medium",
+  "key": "Indonesian/slidedecks/Part 15/part_015_page_007_image_001_watermarked.png"
+ },
+ "id|Indonesian/slidedecks/Part 15/part_015_page_008_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 5354275,
+  "snippet": "",
+  "lang": "id",
+  "kind": "slide:presented:008:medium",
+  "key": "Indonesian/slidedecks/Part 15/part_015_page_008_image_001_watermarked.png"
+ },
+ "id|Indonesian/slidedecks/Part 15/part_015_page_009_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 4152856,
+  "snippet": "",
+  "lang": "id",
+  "kind": "slide:presented:009:medium",
+  "key": "Indonesian/slidedecks/Part 15/part_015_page_009_image_001_watermarked.png"
+ },
+ "id|Indonesian/slidedecks/Part 15/part_015_page_010_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 5390290,
+  "snippet": "",
+  "lang": "id",
+  "kind": "slide:presented:010:medium",
+  "key": "Indonesian/slidedecks/Part 15/part_015_page_010_image_001_watermarked.png"
+ },
+ "id|Indonesian/slidedecks/Part 15/part_015_page_011_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 6374849,
+  "snippet": "",
+  "lang": "id",
+  "kind": "slide:presented:011:medium",
+  "key": "Indonesian/slidedecks/Part 15/part_015_page_011_image_001_watermarked.png"
+ },
+ "id|Indonesian/slidedecks/Part 15/part_015_page_012_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 5211512,
+  "snippet": "",
+  "lang": "id",
+  "kind": "slide:presented:012:medium",
+  "key": "Indonesian/slidedecks/Part 15/part_015_page_012_image_001_watermarked.png"
+ },
+ "id|Indonesian/slidedecks/Part 15/part_015_page_013_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 6567959,
+  "snippet": "",
+  "lang": "id",
+  "kind": "slide:presented:013:medium",
+  "key": "Indonesian/slidedecks/Part 15/part_015_page_013_image_001_watermarked.png"
+ },
+ "id|Indonesian/slidedecks/Part 15/part_015_page_014_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 5429477,
+  "snippet": "",
+  "lang": "id",
+  "kind": "slide:presented:014:medium",
+  "key": "Indonesian/slidedecks/Part 15/part_015_page_014_image_001_watermarked.png"
+ },
+ "id|Indonesian/slidedecks/Part 15/part_015_page_015_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 4038766,
+  "snippet": "",
+  "lang": "id",
+  "kind": "slide:presented:015:medium",
+  "key": "Indonesian/slidedecks/Part 15/part_015_page_015_image_001_watermarked.png"
+ },
+ "id|Indonesian/infographics/Part 15_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 54771472,
+  "snippet": "",
+  "lang": "id",
+  "kind": "infographic:concise",
+  "key": "Indonesian/infographics/Part 15_watermarked.png"
+ },
+ "ms|Malaysian/videos/Final_Part_15_Full.mp4": {
+  "status": 206,
+  "content_type": "video/mp4",
+  "size": 97003297,
+  "snippet": "",
+  "lang": "ms",
+  "kind": "videoUrl",
+  "key": "Malaysian/videos/Final_Part_15_Full.mp4"
+ },
+ "ms|Malaysian/audio/Part 15.mp3": {
+  "status": 206,
+  "content_type": "audio/mpeg",
+  "size": 9848979,
+  "snippet": "",
+  "lang": "ms",
+  "kind": "audioUrl",
+  "key": "Malaysian/audio/Part 15.mp3"
+ },
+ "ms|Malaysian/thumbnails/part-15-thumb.jpg": {
+  "status": 206,
+  "content_type": "image/jpeg",
+  "size": 31920,
+  "snippet": "",
+  "lang": "ms",
+  "kind": "thumbnailUrl",
+  "key": "Malaysian/thumbnails/part-15-thumb.jpg"
+ },
+ "ms|Malaysian/slidedecks/Part 15/part_015_page_001_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 9078949,
+  "snippet": "",
+  "lang": "ms",
+  "kind": "slide:presented:001:medium",
+  "key": "Malaysian/slidedecks/Part 15/part_015_page_001_image_001_watermarked.png"
+ },
+ "ms|Malaysian/slidedecks/Part 15/part_015_page_002_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 8547329,
+  "snippet": "",
+  "lang": "ms",
+  "kind": "slide:presented:002:medium",
+  "key": "Malaysian/slidedecks/Part 15/part_015_page_002_image_001_watermarked.png"
+ },
+ "ms|Malaysian/slidedecks/Part 15/part_015_page_003_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 9746993,
+  "snippet": "",
+  "lang": "ms",
+  "kind": "slide:presented:003:medium",
+  "key": "Malaysian/slidedecks/Part 15/part_015_page_003_image_001_watermarked.png"
+ },
+ "ms|Malaysian/slidedecks/Part 15/part_015_page_004_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 6131351,
+  "snippet": "",
+  "lang": "ms",
+  "kind": "slide:presented:004:medium",
+  "key": "Malaysian/slidedecks/Part 15/part_015_page_004_image_001_watermarked.png"
+ },
+ "ms|Malaysian/slidedecks/Part 15/part_015_page_005_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 9608735,
+  "snippet": "",
+  "lang": "ms",
+  "kind": "slide:presented:005:medium",
+  "key": "Malaysian/slidedecks/Part 15/part_015_page_005_image_001_watermarked.png"
+ },
+ "ms|Malaysian/slidedecks/Part 15/part_015_page_006_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 7991788,
+  "snippet": "",
+  "lang": "ms",
+  "kind": "slide:presented:006:medium",
+  "key": "Malaysian/slidedecks/Part 15/part_015_page_006_image_001_watermarked.png"
+ },
+ "ms|Malaysian/slidedecks/Part 15/part_015_page_007_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 9282043,
+  "snippet": "",
+  "lang": "ms",
+  "kind": "slide:presented:007:medium",
+  "key": "Malaysian/slidedecks/Part 15/part_015_page_007_image_001_watermarked.png"
+ },
+ "ms|Malaysian/slidedecks/Part 15/part_015_page_008_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 7226500,
+  "snippet": "",
+  "lang": "ms",
+  "kind": "slide:presented:008:medium",
+  "key": "Malaysian/slidedecks/Part 15/part_015_page_008_image_001_watermarked.png"
+ },
+ "ms|Malaysian/slidedecks/Part 15/part_015_page_009_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 8598058,
+  "snippet": "",
+  "lang": "ms",
+  "kind": "slide:presented:009:medium",
+  "key": "Malaysian/slidedecks/Part 15/part_015_page_009_image_001_watermarked.png"
+ },
+ "ms|Malaysian/slidedecks/Part 15/part_015_page_010_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 5168865,
+  "snippet": "",
+  "lang": "ms",
+  "kind": "slide:presented:010:medium",
+  "key": "Malaysian/slidedecks/Part 15/part_015_page_010_image_001_watermarked.png"
+ },
+ "ms|Malaysian/slidedecks/Part 15/part_015_page_011_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 4563357,
+  "snippet": "",
+  "lang": "ms",
+  "kind": "slide:presented:011:medium",
+  "key": "Malaysian/slidedecks/Part 15/part_015_page_011_image_001_watermarked.png"
+ },
+ "ms|Malaysian/slidedecks/Part 15/part_015_page_012_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 9838830,
+  "snippet": "",
+  "lang": "ms",
+  "kind": "slide:presented:012:medium",
+  "key": "Malaysian/slidedecks/Part 15/part_015_page_012_image_001_watermarked.png"
+ },
+ "ms|Malaysian/slidedecks/Part 15/part_015_page_013_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 7913836,
+  "snippet": "",
+  "lang": "ms",
+  "kind": "slide:presented:013:medium",
+  "key": "Malaysian/slidedecks/Part 15/part_015_page_013_image_001_watermarked.png"
+ },
+ "ms|Malaysian/slidedecks/Part 15/part_015_page_014_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 9881391,
+  "snippet": "",
+  "lang": "ms",
+  "kind": "slide:presented:014:medium",
+  "key": "Malaysian/slidedecks/Part 15/part_015_page_014_image_001_watermarked.png"
+ },
+ "ms|Malaysian/slidedecks/Part 15/part_015_page_015_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 11908420,
+  "snippet": "",
+  "lang": "ms",
+  "kind": "slide:presented:015:medium",
+  "key": "Malaysian/slidedecks/Part 15/part_015_page_015_image_001_watermarked.png"
+ },
+ "ms|Malaysian/infographics/Part 15_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 42985593,
+  "snippet": "",
+  "lang": "ms",
+  "kind": "infographic:concise",
+  "key": "Malaysian/infographics/Part 15_watermarked.png"
+ },
+ "zh|chinese/videos/Final_Part_15_Full.mp4": {
+  "status": 206,
+  "content_type": "video/mp4",
+  "size": 75750900,
+  "snippet": "",
+  "lang": "zh",
+  "kind": "videoUrl",
+  "key": "chinese/videos/Final_Part_15_Full.mp4"
+ },
+ "zh|chinese/audio/Part 15.mp3": {
+  "status": 206,
+  "content_type": "audio/mpeg",
+  "size": 8889747,
+  "snippet": "",
+  "lang": "zh",
+  "kind": "audioUrl",
+  "key": "chinese/audio/Part 15.mp3"
+ },
+ "zh|chinese/thumbnails/part-15-thumb.jpg": {
+  "status": 206,
+  "content_type": "image/jpeg",
+  "size": 25675,
+  "snippet": "",
+  "lang": "zh",
+  "kind": "thumbnailUrl",
+  "key": "chinese/thumbnails/part-15-thumb.jpg"
+ },
+ "zh|chinese/slidedecks/Part 15/part_015_page_001_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 7011894,
+  "snippet": "",
+  "lang": "zh",
+  "kind": "slide:presented:001:medium",
+  "key": "chinese/slidedecks/Part 15/part_015_page_001_image_001_watermarked.png"
+ },
+ "zh|chinese/slidedecks/Part 15/part_015_page_002_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 8876717,
+  "snippet": "",
+  "lang": "zh",
+  "kind": "slide:presented:002:medium",
+  "key": "chinese/slidedecks/Part 15/part_015_page_002_image_001_watermarked.png"
+ },
+ "zh|chinese/slidedecks/Part 15/part_015_page_003_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 5327096,
+  "snippet": "",
+  "lang": "zh",
+  "kind": "slide:presented:003:medium",
+  "key": "chinese/slidedecks/Part 15/part_015_page_003_image_001_watermarked.png"
+ },
+ "zh|chinese/slidedecks/Part 15/part_015_page_004_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 7537088,
+  "snippet": "",
+  "lang": "zh",
+  "kind": "slide:presented:004:medium",
+  "key": "chinese/slidedecks/Part 15/part_015_page_004_image_001_watermarked.png"
+ },
+ "zh|chinese/slidedecks/Part 15/part_015_page_005_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 4322490,
+  "snippet": "",
+  "lang": "zh",
+  "kind": "slide:presented:005:medium",
+  "key": "chinese/slidedecks/Part 15/part_015_page_005_image_001_watermarked.png"
+ },
+ "zh|chinese/slidedecks/Part 15/part_015_page_006_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 6176795,
+  "snippet": "",
+  "lang": "zh",
+  "kind": "slide:presented:006:medium",
+  "key": "chinese/slidedecks/Part 15/part_015_page_006_image_001_watermarked.png"
+ },
+ "zh|chinese/slidedecks/Part 15/part_015_page_007_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 7471700,
+  "snippet": "",
+  "lang": "zh",
+  "kind": "slide:presented:007:medium",
+  "key": "chinese/slidedecks/Part 15/part_015_page_007_image_001_watermarked.png"
+ },
+ "zh|chinese/slidedecks/Part 15/part_015_page_008_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 5329533,
+  "snippet": "",
+  "lang": "zh",
+  "kind": "slide:presented:008:medium",
+  "key": "chinese/slidedecks/Part 15/part_015_page_008_image_001_watermarked.png"
+ },
+ "zh|chinese/slidedecks/Part 15/part_015_page_009_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 5721114,
+  "snippet": "",
+  "lang": "zh",
+  "kind": "slide:presented:009:medium",
+  "key": "chinese/slidedecks/Part 15/part_015_page_009_image_001_watermarked.png"
+ },
+ "zh|chinese/slidedecks/Part 15/part_015_page_010_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 2689056,
+  "snippet": "",
+  "lang": "zh",
+  "kind": "slide:presented:010:medium",
+  "key": "chinese/slidedecks/Part 15/part_015_page_010_image_001_watermarked.png"
+ },
+ "zh|chinese/slidedecks/Part 15/part_015_page_011_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 6535441,
+  "snippet": "",
+  "lang": "zh",
+  "kind": "slide:presented:011:medium",
+  "key": "chinese/slidedecks/Part 15/part_015_page_011_image_001_watermarked.png"
+ },
+ "zh|chinese/slidedecks/Part 15/part_015_page_012_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 5247916,
+  "snippet": "",
+  "lang": "zh",
+  "kind": "slide:presented:012:medium",
+  "key": "chinese/slidedecks/Part 15/part_015_page_012_image_001_watermarked.png"
+ },
+ "zh|chinese/slidedecks/Part 15/part_015_page_013_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 5116386,
+  "snippet": "",
+  "lang": "zh",
+  "kind": "slide:presented:013:medium",
+  "key": "chinese/slidedecks/Part 15/part_015_page_013_image_001_watermarked.png"
+ },
+ "zh|chinese/slidedecks/Part 15/part_015_page_014_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 7680853,
+  "snippet": "",
+  "lang": "zh",
+  "kind": "slide:presented:014:medium",
+  "key": "chinese/slidedecks/Part 15/part_015_page_014_image_001_watermarked.png"
+ },
+ "zh|chinese/slidedecks/Part 15/part_015_page_015_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 6877937,
+  "snippet": "",
+  "lang": "zh",
+  "kind": "slide:presented:015:medium",
+  "key": "chinese/slidedecks/Part 15/part_015_page_015_image_001_watermarked.png"
+ },
+ "zh|chinese/infographics/Part 15_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 33808476,
+  "snippet": "",
+  "lang": "zh",
+  "kind": "infographic:concise",
+  "key": "chinese/infographics/Part 15_watermarked.png"
+ },
+ "ru|russian/videos/Final_Part_15_Full.mp4": {
+  "status": 206,
+  "content_type": "video/mp4",
+  "size": 68750951,
+  "snippet": "",
+  "lang": "ru",
+  "kind": "videoUrl",
+  "key": "russian/videos/Final_Part_15_Full.mp4"
+ },
+ "ru|russian/audio/Part 15.mp3": {
+  "status": 206,
+  "content_type": "audio/mpeg",
+  "size": 7062675,
+  "snippet": "",
+  "lang": "ru",
+  "kind": "audioUrl",
+  "key": "russian/audio/Part 15.mp3"
+ },
+ "ru|russian/thumbnails/part-15-thumb.jpg": {
+  "status": 206,
+  "content_type": "image/jpeg",
+  "size": 28666,
+  "snippet": "",
+  "lang": "ru",
+  "kind": "thumbnailUrl",
+  "key": "russian/thumbnails/part-15-thumb.jpg"
+ },
+ "ru|russian/slidedecks/Part 15/part_015_page_001_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 8456121,
+  "snippet": "",
+  "lang": "ru",
+  "kind": "slide:presented:001:medium",
+  "key": "russian/slidedecks/Part 15/part_015_page_001_image_001_watermarked.png"
+ },
+ "ru|russian/slidedecks/Part 15/part_015_page_002_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 7974800,
+  "snippet": "",
+  "lang": "ru",
+  "kind": "slide:presented:002:medium",
+  "key": "russian/slidedecks/Part 15/part_015_page_002_image_001_watermarked.png"
+ },
+ "ru|russian/slidedecks/Part 15/part_015_page_003_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 5456468,
+  "snippet": "",
+  "lang": "ru",
+  "kind": "slide:presented:003:medium",
+  "key": "russian/slidedecks/Part 15/part_015_page_003_image_001_watermarked.png"
+ },
+ "ru|russian/slidedecks/Part 15/part_015_page_004_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 9356625,
+  "snippet": "",
+  "lang": "ru",
+  "kind": "slide:presented:004:medium",
+  "key": "russian/slidedecks/Part 15/part_015_page_004_image_001_watermarked.png"
+ },
+ "ru|russian/slidedecks/Part 15/part_015_page_005_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 9340111,
+  "snippet": "",
+  "lang": "ru",
+  "kind": "slide:presented:005:medium",
+  "key": "russian/slidedecks/Part 15/part_015_page_005_image_001_watermarked.png"
+ },
+ "ru|russian/slidedecks/Part 15/part_015_page_006_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 6307252,
+  "snippet": "",
+  "lang": "ru",
+  "kind": "slide:presented:006:medium",
+  "key": "russian/slidedecks/Part 15/part_015_page_006_image_001_watermarked.png"
+ },
+ "ru|russian/slidedecks/Part 15/part_015_page_007_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 6951334,
+  "snippet": "",
+  "lang": "ru",
+  "kind": "slide:presented:007:medium",
+  "key": "russian/slidedecks/Part 15/part_015_page_007_image_001_watermarked.png"
+ },
+ "ru|russian/slidedecks/Part 15/part_015_page_008_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 11125302,
+  "snippet": "",
+  "lang": "ru",
+  "kind": "slide:presented:008:medium",
+  "key": "russian/slidedecks/Part 15/part_015_page_008_image_001_watermarked.png"
+ },
+ "ru|russian/slidedecks/Part 15/part_015_page_009_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 9823488,
+  "snippet": "",
+  "lang": "ru",
+  "kind": "slide:presented:009:medium",
+  "key": "russian/slidedecks/Part 15/part_015_page_009_image_001_watermarked.png"
+ },
+ "ru|russian/slidedecks/Part 15/part_015_page_010_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 8059881,
+  "snippet": "",
+  "lang": "ru",
+  "kind": "slide:presented:010:medium",
+  "key": "russian/slidedecks/Part 15/part_015_page_010_image_001_watermarked.png"
+ },
+ "ru|russian/slidedecks/Part 15/part_015_page_011_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 9195973,
+  "snippet": "",
+  "lang": "ru",
+  "kind": "slide:presented:011:medium",
+  "key": "russian/slidedecks/Part 15/part_015_page_011_image_001_watermarked.png"
+ },
+ "ru|russian/slidedecks/Part 15/part_015_page_012_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 8065565,
+  "snippet": "",
+  "lang": "ru",
+  "kind": "slide:presented:012:medium",
+  "key": "russian/slidedecks/Part 15/part_015_page_012_image_001_watermarked.png"
+ },
+ "ru|russian/slidedecks/Part 15/part_015_page_013_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 5626029,
+  "snippet": "",
+  "lang": "ru",
+  "kind": "slide:presented:013:medium",
+  "key": "russian/slidedecks/Part 15/part_015_page_013_image_001_watermarked.png"
+ },
+ "ru|russian/slidedecks/Part 15/part_015_page_014_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 8734394,
+  "snippet": "",
+  "lang": "ru",
+  "kind": "slide:presented:014:medium",
+  "key": "russian/slidedecks/Part 15/part_015_page_014_image_001_watermarked.png"
+ },
+ "ru|russian/slidedecks/Part 15/part_015_page_015_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 8199736,
+  "snippet": "",
+  "lang": "ru",
+  "kind": "slide:presented:015:medium",
+  "key": "russian/slidedecks/Part 15/part_015_page_015_image_001_watermarked.png"
+ },
+ "ru|russian/infographics/Part 15_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 41677184,
+  "snippet": "",
+  "lang": "ru",
+  "kind": "infographic:concise",
+  "key": "russian/infographics/Part 15_watermarked.png"
+ },
+ "sw|Kiswahili/videos/Final_Part_15_Full.mp4": {
+  "status": 206,
+  "content_type": "video/mp4",
+  "size": 79489404,
+  "snippet": "",
+  "lang": "sw",
+  "kind": "videoUrl",
+  "key": "Kiswahili/videos/Final_Part_15_Full.mp4"
+ },
+ "sw|Kiswahili/audio/Part 15.mp3": {
+  "status": 206,
+  "content_type": "audio/mpeg",
+  "size": 8909715,
+  "snippet": "",
+  "lang": "sw",
+  "kind": "audioUrl",
+  "key": "Kiswahili/audio/Part 15.mp3"
+ },
+ "sw|Kiswahili/thumbnails/part-15-thumb.jpg": {
+  "status": 206,
+  "content_type": "image/jpeg",
+  "size": 39421,
+  "snippet": "",
+  "lang": "sw",
+  "kind": "thumbnailUrl",
+  "key": "Kiswahili/thumbnails/part-15-thumb.jpg"
+ },
+ "sw|Kiswahili/slidedecks/Part 15/part_015_page_001_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 10564065,
+  "snippet": "",
+  "lang": "sw",
+  "kind": "slide:presented:001:medium",
+  "key": "Kiswahili/slidedecks/Part 15/part_015_page_001_image_001_watermarked.png"
+ },
+ "sw|Kiswahili/slidedecks/Part 15/part_015_page_002_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 15374664,
+  "snippet": "",
+  "lang": "sw",
+  "kind": "slide:presented:002:medium",
+  "key": "Kiswahili/slidedecks/Part 15/part_015_page_002_image_001_watermarked.png"
+ },
+ "sw|Kiswahili/slidedecks/Part 15/part_015_page_003_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 7740059,
+  "snippet": "",
+  "lang": "sw",
+  "kind": "slide:presented:003:medium",
+  "key": "Kiswahili/slidedecks/Part 15/part_015_page_003_image_001_watermarked.png"
+ },
+ "sw|Kiswahili/slidedecks/Part 15/part_015_page_004_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 8393667,
+  "snippet": "",
+  "lang": "sw",
+  "kind": "slide:presented:004:medium",
+  "key": "Kiswahili/slidedecks/Part 15/part_015_page_004_image_001_watermarked.png"
+ },
+ "sw|Kiswahili/slidedecks/Part 15/part_015_page_005_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 7394627,
+  "snippet": "",
+  "lang": "sw",
+  "kind": "slide:presented:005:medium",
+  "key": "Kiswahili/slidedecks/Part 15/part_015_page_005_image_001_watermarked.png"
+ },
+ "sw|Kiswahili/slidedecks/Part 15/part_015_page_006_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 7095453,
+  "snippet": "",
+  "lang": "sw",
+  "kind": "slide:presented:006:medium",
+  "key": "Kiswahili/slidedecks/Part 15/part_015_page_006_image_001_watermarked.png"
+ },
+ "sw|Kiswahili/slidedecks/Part 15/part_015_page_007_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 4525531,
+  "snippet": "",
+  "lang": "sw",
+  "kind": "slide:presented:007:medium",
+  "key": "Kiswahili/slidedecks/Part 15/part_015_page_007_image_001_watermarked.png"
+ },
+ "sw|Kiswahili/slidedecks/Part 15/part_015_page_008_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 5688572,
+  "snippet": "",
+  "lang": "sw",
+  "kind": "slide:presented:008:medium",
+  "key": "Kiswahili/slidedecks/Part 15/part_015_page_008_image_001_watermarked.png"
+ },
+ "sw|Kiswahili/slidedecks/Part 15/part_015_page_009_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 6110526,
+  "snippet": "",
+  "lang": "sw",
+  "kind": "slide:presented:009:medium",
+  "key": "Kiswahili/slidedecks/Part 15/part_015_page_009_image_001_watermarked.png"
+ },
+ "sw|Kiswahili/slidedecks/Part 15/part_015_page_010_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 7532607,
+  "snippet": "",
+  "lang": "sw",
+  "kind": "slide:presented:010:medium",
+  "key": "Kiswahili/slidedecks/Part 15/part_015_page_010_image_001_watermarked.png"
+ },
+ "sw|Kiswahili/infographics/Part 15_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 35732352,
+  "snippet": "",
+  "lang": "sw",
+  "kind": "infographic:concise",
+  "key": "Kiswahili/infographics/Part 15_watermarked.png"
+ },
+ "es|spanish/videos/Final_Part_15_Full.mp4": {
+  "status": 206,
+  "content_type": "video/mp4",
+  "size": 82338469,
+  "snippet": "",
+  "lang": "es",
+  "kind": "videoUrl",
+  "key": "spanish/videos/Final_Part_15_Full.mp4"
+ },
+ "es|spanish/audio/Part 15.mp3": {
+  "status": 206,
+  "content_type": "audio/mpeg",
+  "size": 7766547,
+  "snippet": "",
+  "lang": "es",
+  "kind": "audioUrl",
+  "key": "spanish/audio/Part 15.mp3"
+ },
+ "es|spanish/thumbnails/part-15-thumb.jpg": {
+  "status": 206,
+  "content_type": "image/jpeg",
+  "size": 23768,
+  "snippet": "",
+  "lang": "es",
+  "kind": "thumbnailUrl",
+  "key": "spanish/thumbnails/part-15-thumb.jpg"
+ },
+ "es|spanish/slidedecks/Part 15/part_015_page_001_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 4595873,
+  "snippet": "",
+  "lang": "es",
+  "kind": "slide:presented:001:medium",
+  "key": "spanish/slidedecks/Part 15/part_015_page_001_image_001_watermarked.png"
+ },
+ "es|spanish/slidedecks/Part 15/part_015_page_002_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 7311827,
+  "snippet": "",
+  "lang": "es",
+  "kind": "slide:presented:002:medium",
+  "key": "spanish/slidedecks/Part 15/part_015_page_002_image_001_watermarked.png"
+ },
+ "es|spanish/slidedecks/Part 15/part_015_page_003_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 11019500,
+  "snippet": "",
+  "lang": "es",
+  "kind": "slide:presented:003:medium",
+  "key": "spanish/slidedecks/Part 15/part_015_page_003_image_001_watermarked.png"
+ },
+ "es|spanish/slidedecks/Part 15/part_015_page_004_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 5908192,
+  "snippet": "",
+  "lang": "es",
+  "kind": "slide:presented:004:medium",
+  "key": "spanish/slidedecks/Part 15/part_015_page_004_image_001_watermarked.png"
+ },
+ "es|spanish/slidedecks/Part 15/part_015_page_005_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 5919814,
+  "snippet": "",
+  "lang": "es",
+  "kind": "slide:presented:005:medium",
+  "key": "spanish/slidedecks/Part 15/part_015_page_005_image_001_watermarked.png"
+ },
+ "es|spanish/slidedecks/Part 15/part_015_page_006_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 5183885,
+  "snippet": "",
+  "lang": "es",
+  "kind": "slide:presented:006:medium",
+  "key": "spanish/slidedecks/Part 15/part_015_page_006_image_001_watermarked.png"
+ },
+ "es|spanish/slidedecks/Part 15/part_015_page_007_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 5549066,
+  "snippet": "",
+  "lang": "es",
+  "kind": "slide:presented:007:medium",
+  "key": "spanish/slidedecks/Part 15/part_015_page_007_image_001_watermarked.png"
+ },
+ "es|spanish/slidedecks/Part 15/part_015_page_008_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 5469773,
+  "snippet": "",
+  "lang": "es",
+  "kind": "slide:presented:008:medium",
+  "key": "spanish/slidedecks/Part 15/part_015_page_008_image_001_watermarked.png"
+ },
+ "es|spanish/slidedecks/Part 15/part_015_page_009_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 3916921,
+  "snippet": "",
+  "lang": "es",
+  "kind": "slide:presented:009:medium",
+  "key": "spanish/slidedecks/Part 15/part_015_page_009_image_001_watermarked.png"
+ },
+ "es|spanish/slidedecks/Part 15/part_015_page_010_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 6957862,
+  "snippet": "",
+  "lang": "es",
+  "kind": "slide:presented:010:medium",
+  "key": "spanish/slidedecks/Part 15/part_015_page_010_image_001_watermarked.png"
+ },
+ "es|spanish/slidedecks/Part 15/part_015_page_011_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 7005738,
+  "snippet": "",
+  "lang": "es",
+  "kind": "slide:presented:011:medium",
+  "key": "spanish/slidedecks/Part 15/part_015_page_011_image_001_watermarked.png"
+ },
+ "es|spanish/slidedecks/Part 15/part_015_page_012_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 5519611,
+  "snippet": "",
+  "lang": "es",
+  "kind": "slide:presented:012:medium",
+  "key": "spanish/slidedecks/Part 15/part_015_page_012_image_001_watermarked.png"
+ },
+ "es|spanish/slidedecks/Part 15/part_015_page_013_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 7544236,
+  "snippet": "",
+  "lang": "es",
+  "kind": "slide:presented:013:medium",
+  "key": "spanish/slidedecks/Part 15/part_015_page_013_image_001_watermarked.png"
+ },
+ "es|spanish/slidedecks/Part 15/part_015_page_014_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 5697685,
+  "snippet": "",
+  "lang": "es",
+  "kind": "slide:presented:014:medium",
+  "key": "spanish/slidedecks/Part 15/part_015_page_014_image_001_watermarked.png"
+ },
+ "es|spanish/slidedecks/Part 15/part_015_page_015_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 4208717,
+  "snippet": "",
+  "lang": "es",
+  "kind": "slide:presented:015:medium",
+  "key": "spanish/slidedecks/Part 15/part_015_page_015_image_001_watermarked.png"
+ },
+ "es|spanish/infographics/Part 15_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 38415299,
+  "snippet": "",
+  "lang": "es",
+  "kind": "infographic:concise",
+  "key": "spanish/infographics/Part 15_watermarked.png"
+ },
+ "de|german/videos/Final_Part_15_Full.mp4": {
+  "status": 206,
+  "content_type": "video/mp4",
+  "size": 90189573,
+  "snippet": "",
+  "lang": "de",
+  "kind": "videoUrl",
+  "key": "german/videos/Final_Part_15_Full.mp4"
+ },
+ "de|german/audio/Part 15.mp3": {
+  "status": 206,
+  "content_type": "audio/mpeg",
+  "size": 11293587,
+  "snippet": "",
+  "lang": "de",
+  "kind": "audioUrl",
+  "key": "german/audio/Part 15.mp3"
+ },
+ "de|german/thumbnails/part-15-thumb.jpg": {
+  "status": 206,
+  "content_type": "image/jpeg",
+  "size": 34565,
+  "snippet": "",
+  "lang": "de",
+  "kind": "thumbnailUrl",
+  "key": "german/thumbnails/part-15-thumb.jpg"
+ },
+ "de|german/slidedecks/Part 15/part_015_page_001_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 7261809,
+  "snippet": "",
+  "lang": "de",
+  "kind": "slide:presented:001:medium",
+  "key": "german/slidedecks/Part 15/part_015_page_001_image_001_watermarked.png"
+ },
+ "de|german/slidedecks/Part 15/part_015_page_002_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 8166026,
+  "snippet": "",
+  "lang": "de",
+  "kind": "slide:presented:002:medium",
+  "key": "german/slidedecks/Part 15/part_015_page_002_image_001_watermarked.png"
+ },
+ "de|german/slidedecks/Part 15/part_015_page_003_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 7397496,
+  "snippet": "",
+  "lang": "de",
+  "kind": "slide:presented:003:medium",
+  "key": "german/slidedecks/Part 15/part_015_page_003_image_001_watermarked.png"
+ },
+ "de|german/slidedecks/Part 15/part_015_page_004_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 7032476,
+  "snippet": "",
+  "lang": "de",
+  "kind": "slide:presented:004:medium",
+  "key": "german/slidedecks/Part 15/part_015_page_004_image_001_watermarked.png"
+ },
+ "de|german/slidedecks/Part 15/part_015_page_005_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 7081957,
+  "snippet": "",
+  "lang": "de",
+  "kind": "slide:presented:005:medium",
+  "key": "german/slidedecks/Part 15/part_015_page_005_image_001_watermarked.png"
+ },
+ "de|german/slidedecks/Part 15/part_015_page_006_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 8439861,
+  "snippet": "",
+  "lang": "de",
+  "kind": "slide:presented:006:medium",
+  "key": "german/slidedecks/Part 15/part_015_page_006_image_001_watermarked.png"
+ },
+ "de|german/slidedecks/Part 15/part_015_page_007_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 5027839,
+  "snippet": "",
+  "lang": "de",
+  "kind": "slide:presented:007:medium",
+  "key": "german/slidedecks/Part 15/part_015_page_007_image_001_watermarked.png"
+ },
+ "de|german/slidedecks/Part 15/part_015_page_008_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 6754709,
+  "snippet": "",
+  "lang": "de",
+  "kind": "slide:presented:008:medium",
+  "key": "german/slidedecks/Part 15/part_015_page_008_image_001_watermarked.png"
+ },
+ "de|german/slidedecks/Part 15/part_015_page_009_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 5074436,
+  "snippet": "",
+  "lang": "de",
+  "kind": "slide:presented:009:medium",
+  "key": "german/slidedecks/Part 15/part_015_page_009_image_001_watermarked.png"
+ },
+ "de|german/slidedecks/Part 15/part_015_page_010_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 5734584,
+  "snippet": "",
+  "lang": "de",
+  "kind": "slide:presented:010:medium",
+  "key": "german/slidedecks/Part 15/part_015_page_010_image_001_watermarked.png"
+ },
+ "de|german/slidedecks/Part 15/part_015_page_011_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 6144745,
+  "snippet": "",
+  "lang": "de",
+  "kind": "slide:presented:011:medium",
+  "key": "german/slidedecks/Part 15/part_015_page_011_image_001_watermarked.png"
+ },
+ "de|german/slidedecks/Part 15/part_015_page_012_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 6448132,
+  "snippet": "",
+  "lang": "de",
+  "kind": "slide:presented:012:medium",
+  "key": "german/slidedecks/Part 15/part_015_page_012_image_001_watermarked.png"
+ },
+ "de|german/slidedecks/Part 15/part_015_page_013_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 5995254,
+  "snippet": "",
+  "lang": "de",
+  "kind": "slide:presented:013:medium",
+  "key": "german/slidedecks/Part 15/part_015_page_013_image_001_watermarked.png"
+ },
+ "de|german/slidedecks/Part 15/part_015_page_014_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 6947511,
+  "snippet": "",
+  "lang": "de",
+  "kind": "slide:presented:014:medium",
+  "key": "german/slidedecks/Part 15/part_015_page_014_image_001_watermarked.png"
+ },
+ "de|german/slidedecks/Part 15/part_015_page_015_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 8382692,
+  "snippet": "",
+  "lang": "de",
+  "kind": "slide:presented:015:medium",
+  "key": "german/slidedecks/Part 15/part_015_page_015_image_001_watermarked.png"
+ },
+ "de|german/infographics/Part 15_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 50574029,
+  "snippet": "",
+  "lang": "de",
+  "kind": "infographic:concise",
+  "key": "german/infographics/Part 15_watermarked.png"
+ },
+ "tr|Turkish/videos/Final_Part_15_Full.mp4": {
+  "status": 206,
+  "content_type": "video/mp4",
+  "size": 91585247,
+  "snippet": "",
+  "lang": "tr",
+  "kind": "videoUrl",
+  "key": "Turkish/videos/Final_Part_15_Full.mp4"
+ },
+ "tr|Turkish/audio/Part 15.mp3": {
+  "status": 206,
+  "content_type": "audio/mpeg",
+  "size": 11921811,
+  "snippet": "",
+  "lang": "tr",
+  "kind": "audioUrl",
+  "key": "Turkish/audio/Part 15.mp3"
+ },
+ "tr|Turkish/thumbnails/part-15-thumb.jpg": {
+  "status": 206,
+  "content_type": "image/jpeg",
+  "size": 23734,
+  "snippet": "",
+  "lang": "tr",
+  "kind": "thumbnailUrl",
+  "key": "Turkish/thumbnails/part-15-thumb.jpg"
+ },
+ "tr|Turkish/slidedecks/Part 15/part_015_page_001_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 4357502,
+  "snippet": "",
+  "lang": "tr",
+  "kind": "slide:presented:001:medium",
+  "key": "Turkish/slidedecks/Part 15/part_015_page_001_image_001_watermarked.png"
+ },
+ "tr|Turkish/slidedecks/Part 15/part_015_page_002_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 9930090,
+  "snippet": "",
+  "lang": "tr",
+  "kind": "slide:presented:002:medium",
+  "key": "Turkish/slidedecks/Part 15/part_015_page_002_image_001_watermarked.png"
+ },
+ "tr|Turkish/slidedecks/Part 15/part_015_page_003_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 6840340,
+  "snippet": "",
+  "lang": "tr",
+  "kind": "slide:presented:003:medium",
+  "key": "Turkish/slidedecks/Part 15/part_015_page_003_image_001_watermarked.png"
+ },
+ "tr|Turkish/slidedecks/Part 15/part_015_page_004_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 6535189,
+  "snippet": "",
+  "lang": "tr",
+  "kind": "slide:presented:004:medium",
+  "key": "Turkish/slidedecks/Part 15/part_015_page_004_image_001_watermarked.png"
+ },
+ "tr|Turkish/slidedecks/Part 15/part_015_page_005_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 7474578,
+  "snippet": "",
+  "lang": "tr",
+  "kind": "slide:presented:005:medium",
+  "key": "Turkish/slidedecks/Part 15/part_015_page_005_image_001_watermarked.png"
+ },
+ "tr|Turkish/slidedecks/Part 15/part_015_page_006_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 8127602,
+  "snippet": "",
+  "lang": "tr",
+  "kind": "slide:presented:006:medium",
+  "key": "Turkish/slidedecks/Part 15/part_015_page_006_image_001_watermarked.png"
+ },
+ "tr|Turkish/slidedecks/Part 15/part_015_page_007_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 7106304,
+  "snippet": "",
+  "lang": "tr",
+  "kind": "slide:presented:007:medium",
+  "key": "Turkish/slidedecks/Part 15/part_015_page_007_image_001_watermarked.png"
+ },
+ "tr|Turkish/slidedecks/Part 15/part_015_page_008_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 8338035,
+  "snippet": "",
+  "lang": "tr",
+  "kind": "slide:presented:008:medium",
+  "key": "Turkish/slidedecks/Part 15/part_015_page_008_image_001_watermarked.png"
+ },
+ "tr|Turkish/slidedecks/Part 15/part_015_page_009_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 6854285,
+  "snippet": "",
+  "lang": "tr",
+  "kind": "slide:presented:009:medium",
+  "key": "Turkish/slidedecks/Part 15/part_015_page_009_image_001_watermarked.png"
+ },
+ "tr|Turkish/slidedecks/Part 15/part_015_page_010_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 7283559,
+  "snippet": "",
+  "lang": "tr",
+  "kind": "slide:presented:010:medium",
+  "key": "Turkish/slidedecks/Part 15/part_015_page_010_image_001_watermarked.png"
+ },
+ "tr|Turkish/slidedecks/Part 15/part_015_page_011_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 4426317,
+  "snippet": "",
+  "lang": "tr",
+  "kind": "slide:presented:011:medium",
+  "key": "Turkish/slidedecks/Part 15/part_015_page_011_image_001_watermarked.png"
+ },
+ "tr|Turkish/slidedecks/Part 15/part_015_page_012_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 5980098,
+  "snippet": "",
+  "lang": "tr",
+  "kind": "slide:presented:012:medium",
+  "key": "Turkish/slidedecks/Part 15/part_015_page_012_image_001_watermarked.png"
+ },
+ "tr|Turkish/slidedecks/Part 15/part_015_page_013_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 8322003,
+  "snippet": "",
+  "lang": "tr",
+  "kind": "slide:presented:013:medium",
+  "key": "Turkish/slidedecks/Part 15/part_015_page_013_image_001_watermarked.png"
+ },
+ "tr|Turkish/slidedecks/Part 15/part_015_page_014_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 6038640,
+  "snippet": "",
+  "lang": "tr",
+  "kind": "slide:presented:014:medium",
+  "key": "Turkish/slidedecks/Part 15/part_015_page_014_image_001_watermarked.png"
+ },
+ "tr|Turkish/slidedecks/Part 15/part_015_page_015_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 7010448,
+  "snippet": "",
+  "lang": "tr",
+  "kind": "slide:presented:015:medium",
+  "key": "Turkish/slidedecks/Part 15/part_015_page_015_image_001_watermarked.png"
+ },
+ "tr|Turkish/infographics/Part 15_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 32700919,
+  "snippet": "",
+  "lang": "tr",
+  "kind": "infographic:concise",
+  "key": "Turkish/infographics/Part 15_watermarked.png"
+ },
+ "hi|hindi/videos/Final_Part_15_Full.mp4": {
+  "status": 206,
+  "content_type": "video/mp4",
+  "size": 64631997,
+  "snippet": "",
+  "lang": "hi",
+  "kind": "videoUrl",
+  "key": "hindi/videos/Final_Part_15_Full.mp4"
+ },
+ "hi|hindi/audio/Part 15.mp3": {
+  "status": 206,
+  "content_type": "audio/mpeg",
+  "size": 7523859,
+  "snippet": "",
+  "lang": "hi",
+  "kind": "audioUrl",
+  "key": "hindi/audio/Part 15.mp3"
+ },
+ "hi|hindi/thumbnails/part-15-thumb.jpg": {
+  "status": 206,
+  "content_type": "image/jpeg",
+  "size": 28647,
+  "snippet": "",
+  "lang": "hi",
+  "kind": "thumbnailUrl",
+  "key": "hindi/thumbnails/part-15-thumb.jpg"
+ },
+ "hi|hindi/slidedecks/Part 15/part_015_page_001_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 7169460,
+  "snippet": "",
+  "lang": "hi",
+  "kind": "slide:presented:001:medium",
+  "key": "hindi/slidedecks/Part 15/part_015_page_001_image_001_watermarked.png"
+ },
+ "hi|hindi/slidedecks/Part 15/part_015_page_002_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 7634326,
+  "snippet": "",
+  "lang": "hi",
+  "kind": "slide:presented:002:medium",
+  "key": "hindi/slidedecks/Part 15/part_015_page_002_image_001_watermarked.png"
+ },
+ "hi|hindi/slidedecks/Part 15/part_015_page_003_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 6541363,
+  "snippet": "",
+  "lang": "hi",
+  "kind": "slide:presented:003:medium",
+  "key": "hindi/slidedecks/Part 15/part_015_page_003_image_001_watermarked.png"
+ },
+ "hi|hindi/slidedecks/Part 15/part_015_page_004_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 6298335,
+  "snippet": "",
+  "lang": "hi",
+  "kind": "slide:presented:004:medium",
+  "key": "hindi/slidedecks/Part 15/part_015_page_004_image_001_watermarked.png"
+ },
+ "hi|hindi/slidedecks/Part 15/part_015_page_005_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 6065044,
+  "snippet": "",
+  "lang": "hi",
+  "kind": "slide:presented:005:medium",
+  "key": "hindi/slidedecks/Part 15/part_015_page_005_image_001_watermarked.png"
+ },
+ "hi|hindi/slidedecks/Part 15/part_015_page_006_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 5029253,
+  "snippet": "",
+  "lang": "hi",
+  "kind": "slide:presented:006:medium",
+  "key": "hindi/slidedecks/Part 15/part_015_page_006_image_001_watermarked.png"
+ },
+ "hi|hindi/slidedecks/Part 15/part_015_page_007_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 5256551,
+  "snippet": "",
+  "lang": "hi",
+  "kind": "slide:presented:007:medium",
+  "key": "hindi/slidedecks/Part 15/part_015_page_007_image_001_watermarked.png"
+ },
+ "hi|hindi/slidedecks/Part 15/part_015_page_008_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 4895827,
+  "snippet": "",
+  "lang": "hi",
+  "kind": "slide:presented:008:medium",
+  "key": "hindi/slidedecks/Part 15/part_015_page_008_image_001_watermarked.png"
+ },
+ "hi|hindi/slidedecks/Part 15/part_015_page_009_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 6469384,
+  "snippet": "",
+  "lang": "hi",
+  "kind": "slide:presented:009:medium",
+  "key": "hindi/slidedecks/Part 15/part_015_page_009_image_001_watermarked.png"
+ },
+ "hi|hindi/slidedecks/Part 15/part_015_page_010_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 5777470,
+  "snippet": "",
+  "lang": "hi",
+  "kind": "slide:presented:010:medium",
+  "key": "hindi/slidedecks/Part 15/part_015_page_010_image_001_watermarked.png"
+ },
+ "hi|hindi/slidedecks/Part 15/part_015_page_011_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 5081245,
+  "snippet": "",
+  "lang": "hi",
+  "kind": "slide:presented:011:medium",
+  "key": "hindi/slidedecks/Part 15/part_015_page_011_image_001_watermarked.png"
+ },
+ "hi|hindi/slidedecks/Part 15/part_015_page_012_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 7546700,
+  "snippet": "",
+  "lang": "hi",
+  "kind": "slide:presented:012:medium",
+  "key": "hindi/slidedecks/Part 15/part_015_page_012_image_001_watermarked.png"
+ },
+ "hi|hindi/slidedecks/Part 15/part_015_page_013_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 10829049,
+  "snippet": "",
+  "lang": "hi",
+  "kind": "slide:presented:013:medium",
+  "key": "hindi/slidedecks/Part 15/part_015_page_013_image_001_watermarked.png"
+ },
+ "hi|hindi/slidedecks/Part 15/part_015_page_014_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 5276759,
+  "snippet": "",
+  "lang": "hi",
+  "kind": "slide:presented:014:medium",
+  "key": "hindi/slidedecks/Part 15/part_015_page_014_image_001_watermarked.png"
+ },
+ "hi|hindi/slidedecks/Part 15/part_015_page_015_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 6432066,
+  "snippet": "",
+  "lang": "hi",
+  "kind": "slide:presented:015:medium",
+  "key": "hindi/slidedecks/Part 15/part_015_page_015_image_001_watermarked.png"
+ },
+ "hi|hindi/infographics/Part 15_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 35595147,
+  "snippet": "",
+  "lang": "hi",
+  "kind": "infographic:concise",
+  "key": "hindi/infographics/Part 15_watermarked.png"
+ },
+ "ur|urdu/videos/Final_Part_15_Full.mp4": {
+  "status": 206,
+  "content_type": "video/mp4",
+  "size": 88777501,
+  "snippet": "",
+  "lang": "ur",
+  "kind": "videoUrl",
+  "key": "urdu/videos/Final_Part_15_Full.mp4"
+ },
+ "ur|urdu/audio/Part 15.mp3": {
+  "status": 206,
+  "content_type": "audio/mpeg",
+  "size": 10163091,
+  "snippet": "",
+  "lang": "ur",
+  "kind": "audioUrl",
+  "key": "urdu/audio/Part 15.mp3"
+ },
+ "ur|urdu/thumbnails/part-15-thumb.jpg": {
+  "status": 206,
+  "content_type": "image/jpeg",
+  "size": 13465,
+  "snippet": "",
+  "lang": "ur",
+  "kind": "thumbnailUrl",
+  "key": "urdu/thumbnails/part-15-thumb.jpg"
+ },
+ "ur|urdu/slidedecks/Part 15/part_015_page_001_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 4740767,
+  "snippet": "",
+  "lang": "ur",
+  "kind": "slide:presented:001:medium",
+  "key": "urdu/slidedecks/Part 15/part_015_page_001_image_001_watermarked.png"
+ },
+ "ur|urdu/slidedecks/Part 15/part_015_page_002_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 9191685,
+  "snippet": "",
+  "lang": "ur",
+  "kind": "slide:presented:002:medium",
+  "key": "urdu/slidedecks/Part 15/part_015_page_002_image_001_watermarked.png"
+ },
+ "ur|urdu/slidedecks/Part 15/part_015_page_003_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 7943547,
+  "snippet": "",
+  "lang": "ur",
+  "kind": "slide:presented:003:medium",
+  "key": "urdu/slidedecks/Part 15/part_015_page_003_image_001_watermarked.png"
+ },
+ "ur|urdu/slidedecks/Part 15/part_015_page_004_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 9128653,
+  "snippet": "",
+  "lang": "ur",
+  "kind": "slide:presented:004:medium",
+  "key": "urdu/slidedecks/Part 15/part_015_page_004_image_001_watermarked.png"
+ },
+ "ur|urdu/slidedecks/Part 15/part_015_page_005_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 6081195,
+  "snippet": "",
+  "lang": "ur",
+  "kind": "slide:presented:005:medium",
+  "key": "urdu/slidedecks/Part 15/part_015_page_005_image_001_watermarked.png"
+ },
+ "ur|urdu/slidedecks/Part 15/part_015_page_006_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 12391697,
+  "snippet": "",
+  "lang": "ur",
+  "kind": "slide:presented:006:medium",
+  "key": "urdu/slidedecks/Part 15/part_015_page_006_image_001_watermarked.png"
+ },
+ "ur|urdu/slidedecks/Part 15/part_015_page_007_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 7069112,
+  "snippet": "",
+  "lang": "ur",
+  "kind": "slide:presented:007:medium",
+  "key": "urdu/slidedecks/Part 15/part_015_page_007_image_001_watermarked.png"
+ },
+ "ur|urdu/slidedecks/Part 15/part_015_page_008_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 13777329,
+  "snippet": "",
+  "lang": "ur",
+  "kind": "slide:presented:008:medium",
+  "key": "urdu/slidedecks/Part 15/part_015_page_008_image_001_watermarked.png"
+ },
+ "ur|urdu/slidedecks/Part 15/part_015_page_009_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 7825368,
+  "snippet": "",
+  "lang": "ur",
+  "kind": "slide:presented:009:medium",
+  "key": "urdu/slidedecks/Part 15/part_015_page_009_image_001_watermarked.png"
+ },
+ "ur|urdu/slidedecks/Part 15/part_015_page_010_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 9453899,
+  "snippet": "",
+  "lang": "ur",
+  "kind": "slide:presented:010:medium",
+  "key": "urdu/slidedecks/Part 15/part_015_page_010_image_001_watermarked.png"
+ },
+ "ur|urdu/slidedecks/Part 15/part_015_page_011_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 3789664,
+  "snippet": "",
+  "lang": "ur",
+  "kind": "slide:presented:011:medium",
+  "key": "urdu/slidedecks/Part 15/part_015_page_011_image_001_watermarked.png"
+ },
+ "ur|urdu/slidedecks/Part 15/part_015_page_012_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 5783009,
+  "snippet": "",
+  "lang": "ur",
+  "kind": "slide:presented:012:medium",
+  "key": "urdu/slidedecks/Part 15/part_015_page_012_image_001_watermarked.png"
+ },
+ "ur|urdu/slidedecks/Part 15/part_015_page_013_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 7027689,
+  "snippet": "",
+  "lang": "ur",
+  "kind": "slide:presented:013:medium",
+  "key": "urdu/slidedecks/Part 15/part_015_page_013_image_001_watermarked.png"
+ },
+ "ur|urdu/slidedecks/Part 15/part_015_page_014_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 5220781,
+  "snippet": "",
+  "lang": "ur",
+  "kind": "slide:presented:014:medium",
+  "key": "urdu/slidedecks/Part 15/part_015_page_014_image_001_watermarked.png"
+ },
+ "ur|urdu/slidedecks/Part 15/part_015_page_015_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 7985115,
+  "snippet": "",
+  "lang": "ur",
+  "kind": "slide:presented:015:medium",
+  "key": "urdu/slidedecks/Part 15/part_015_page_015_image_001_watermarked.png"
+ },
+ "ur|urdu/infographics/Part 15_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 32093942,
+  "snippet": "",
+  "lang": "ur",
+  "kind": "infographic:concise",
+  "key": "urdu/infographics/Part 15_watermarked.png"
+ },
+ "bn|bengali/videos/Final_Part_15_Full.mp4": {
+  "status": 206,
+  "content_type": "video/mp4",
+  "size": 58351327,
+  "snippet": "",
+  "lang": "bn",
+  "kind": "videoUrl",
+  "key": "bengali/videos/Final_Part_15_Full.mp4"
+ },
+ "bn|bengali/audio/Part 15.mp3": {
+  "status": 206,
+  "content_type": "audio/mpeg",
+  "size": 7230099,
+  "snippet": "",
+  "lang": "bn",
+  "kind": "audioUrl",
+  "key": "bengali/audio/Part 15.mp3"
+ },
+ "bn|bengali/thumbnails/part-15-thumb.jpg": {
+  "status": 206,
+  "content_type": "image/jpeg",
+  "size": 26239,
+  "snippet": "",
+  "lang": "bn",
+  "kind": "thumbnailUrl",
+  "key": "bengali/thumbnails/part-15-thumb.jpg"
+ },
+ "bn|bengali/slidedecks/Part 15/part_015_page_001_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 6929801,
+  "snippet": "",
+  "lang": "bn",
+  "kind": "slide:presented:001:medium",
+  "key": "bengali/slidedecks/Part 15/part_015_page_001_image_001_watermarked.png"
+ },
+ "bn|bengali/slidedecks/Part 15/part_015_page_002_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 7253633,
+  "snippet": "",
+  "lang": "bn",
+  "kind": "slide:presented:002:medium",
+  "key": "bengali/slidedecks/Part 15/part_015_page_002_image_001_watermarked.png"
+ },
+ "bn|bengali/slidedecks/Part 15/part_015_page_003_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 8166404,
+  "snippet": "",
+  "lang": "bn",
+  "kind": "slide:presented:003:medium",
+  "key": "bengali/slidedecks/Part 15/part_015_page_003_image_001_watermarked.png"
+ },
+ "bn|bengali/slidedecks/Part 15/part_015_page_004_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 8045794,
+  "snippet": "",
+  "lang": "bn",
+  "kind": "slide:presented:004:medium",
+  "key": "bengali/slidedecks/Part 15/part_015_page_004_image_001_watermarked.png"
+ },
+ "bn|bengali/slidedecks/Part 15/part_015_page_005_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 8166290,
+  "snippet": "",
+  "lang": "bn",
+  "kind": "slide:presented:005:medium",
+  "key": "bengali/slidedecks/Part 15/part_015_page_005_image_001_watermarked.png"
+ },
+ "bn|bengali/slidedecks/Part 15/part_015_page_006_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 8791342,
+  "snippet": "",
+  "lang": "bn",
+  "kind": "slide:presented:006:medium",
+  "key": "bengali/slidedecks/Part 15/part_015_page_006_image_001_watermarked.png"
+ },
+ "bn|bengali/slidedecks/Part 15/part_015_page_007_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 6824315,
+  "snippet": "",
+  "lang": "bn",
+  "kind": "slide:presented:007:medium",
+  "key": "bengali/slidedecks/Part 15/part_015_page_007_image_001_watermarked.png"
+ },
+ "bn|bengali/slidedecks/Part 15/part_015_page_008_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 7488617,
+  "snippet": "",
+  "lang": "bn",
+  "kind": "slide:presented:008:medium",
+  "key": "bengali/slidedecks/Part 15/part_015_page_008_image_001_watermarked.png"
+ },
+ "bn|bengali/slidedecks/Part 15/part_015_page_009_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 6879172,
+  "snippet": "",
+  "lang": "bn",
+  "kind": "slide:presented:009:medium",
+  "key": "bengali/slidedecks/Part 15/part_015_page_009_image_001_watermarked.png"
+ },
+ "bn|bengali/slidedecks/Part 15/part_015_page_010_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 3304072,
+  "snippet": "",
+  "lang": "bn",
+  "kind": "slide:presented:010:medium",
+  "key": "bengali/slidedecks/Part 15/part_015_page_010_image_001_watermarked.png"
+ },
+ "bn|bengali/slidedecks/Part 15/part_015_page_011_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 7040202,
+  "snippet": "",
+  "lang": "bn",
+  "kind": "slide:presented:011:medium",
+  "key": "bengali/slidedecks/Part 15/part_015_page_011_image_001_watermarked.png"
+ },
+ "bn|bengali/slidedecks/Part 15/part_015_page_012_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 8524467,
+  "snippet": "",
+  "lang": "bn",
+  "kind": "slide:presented:012:medium",
+  "key": "bengali/slidedecks/Part 15/part_015_page_012_image_001_watermarked.png"
+ },
+ "bn|bengali/slidedecks/Part 15/part_015_page_013_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 6747246,
+  "snippet": "",
+  "lang": "bn",
+  "kind": "slide:presented:013:medium",
+  "key": "bengali/slidedecks/Part 15/part_015_page_013_image_001_watermarked.png"
+ },
+ "bn|bengali/slidedecks/Part 15/part_015_page_014_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 7582961,
+  "snippet": "",
+  "lang": "bn",
+  "kind": "slide:presented:014:medium",
+  "key": "bengali/slidedecks/Part 15/part_015_page_014_image_001_watermarked.png"
+ },
+ "bn|bengali/slidedecks/Part 15/part_015_page_015_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 8643316,
+  "snippet": "",
+  "lang": "bn",
+  "kind": "slide:presented:015:medium",
+  "key": "bengali/slidedecks/Part 15/part_015_page_015_image_001_watermarked.png"
+ },
+ "bn|bengali/infographics/Part 15_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 34712499,
+  "snippet": "",
+  "lang": "bn",
+  "kind": "infographic:concise",
+  "key": "bengali/infographics/Part 15_watermarked.png"
+ },
+ "fa|Persian/videos/Final_Part_15_Full.mp4": {
+  "status": 206,
+  "content_type": "video/mp4",
+  "size": 79363309,
+  "snippet": "",
+  "lang": "fa",
+  "kind": "videoUrl",
+  "key": "Persian/videos/Final_Part_15_Full.mp4"
+ },
+ "fa|Persian/audio/Part 15.mp3": {
+  "status": 206,
+  "content_type": "audio/mpeg",
+  "size": 8705427,
+  "snippet": "",
+  "lang": "fa",
+  "kind": "audioUrl",
+  "key": "Persian/audio/Part 15.mp3"
+ },
+ "fa|Persian/thumbnails/part-15-thumb.jpg": {
+  "status": 206,
+  "content_type": "image/jpeg",
+  "size": 25921,
+  "snippet": "",
+  "lang": "fa",
+  "kind": "thumbnailUrl",
+  "key": "Persian/thumbnails/part-15-thumb.jpg"
+ },
+ "fa|Persian/slidedecks/Part 15/part_015_page_001_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 8214049,
+  "snippet": "",
+  "lang": "fa",
+  "kind": "slide:presented:001:medium",
+  "key": "Persian/slidedecks/Part 15/part_015_page_001_image_001_watermarked.png"
+ },
+ "fa|Persian/slidedecks/Part 15/part_015_page_002_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 8975187,
+  "snippet": "",
+  "lang": "fa",
+  "kind": "slide:presented:002:medium",
+  "key": "Persian/slidedecks/Part 15/part_015_page_002_image_001_watermarked.png"
+ },
+ "fa|Persian/slidedecks/Part 15/part_015_page_003_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 5577174,
+  "snippet": "",
+  "lang": "fa",
+  "kind": "slide:presented:003:medium",
+  "key": "Persian/slidedecks/Part 15/part_015_page_003_image_001_watermarked.png"
+ },
+ "fa|Persian/slidedecks/Part 15/part_015_page_004_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 8527972,
+  "snippet": "",
+  "lang": "fa",
+  "kind": "slide:presented:004:medium",
+  "key": "Persian/slidedecks/Part 15/part_015_page_004_image_001_watermarked.png"
+ },
+ "fa|Persian/slidedecks/Part 15/part_015_page_005_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 10284294,
+  "snippet": "",
+  "lang": "fa",
+  "kind": "slide:presented:005:medium",
+  "key": "Persian/slidedecks/Part 15/part_015_page_005_image_001_watermarked.png"
+ },
+ "fa|Persian/slidedecks/Part 15/part_015_page_006_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 6454564,
+  "snippet": "",
+  "lang": "fa",
+  "kind": "slide:presented:006:medium",
+  "key": "Persian/slidedecks/Part 15/part_015_page_006_image_001_watermarked.png"
+ },
+ "fa|Persian/slidedecks/Part 15/part_015_page_007_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 12765864,
+  "snippet": "",
+  "lang": "fa",
+  "kind": "slide:presented:007:medium",
+  "key": "Persian/slidedecks/Part 15/part_015_page_007_image_001_watermarked.png"
+ },
+ "fa|Persian/slidedecks/Part 15/part_015_page_008_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 6927962,
+  "snippet": "",
+  "lang": "fa",
+  "kind": "slide:presented:008:medium",
+  "key": "Persian/slidedecks/Part 15/part_015_page_008_image_001_watermarked.png"
+ },
+ "fa|Persian/slidedecks/Part 15/part_015_page_009_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 11988763,
+  "snippet": "",
+  "lang": "fa",
+  "kind": "slide:presented:009:medium",
+  "key": "Persian/slidedecks/Part 15/part_015_page_009_image_001_watermarked.png"
+ },
+ "fa|Persian/slidedecks/Part 15/part_015_page_010_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 6206377,
+  "snippet": "",
+  "lang": "fa",
+  "kind": "slide:presented:010:medium",
+  "key": "Persian/slidedecks/Part 15/part_015_page_010_image_001_watermarked.png"
+ },
+ "fa|Persian/slidedecks/Part 15/part_015_page_011_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 4619703,
+  "snippet": "",
+  "lang": "fa",
+  "kind": "slide:presented:011:medium",
+  "key": "Persian/slidedecks/Part 15/part_015_page_011_image_001_watermarked.png"
+ },
+ "fa|Persian/slidedecks/Part 15/part_015_page_012_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 9189109,
+  "snippet": "",
+  "lang": "fa",
+  "kind": "slide:presented:012:medium",
+  "key": "Persian/slidedecks/Part 15/part_015_page_012_image_001_watermarked.png"
+ },
+ "fa|Persian/slidedecks/Part 15/part_015_page_013_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 7296717,
+  "snippet": "",
+  "lang": "fa",
+  "kind": "slide:presented:013:medium",
+  "key": "Persian/slidedecks/Part 15/part_015_page_013_image_001_watermarked.png"
+ },
+ "fa|Persian/slidedecks/Part 15/part_015_page_014_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 9419292,
+  "snippet": "",
+  "lang": "fa",
+  "kind": "slide:presented:014:medium",
+  "key": "Persian/slidedecks/Part 15/part_015_page_014_image_001_watermarked.png"
+ },
+ "fa|Persian/slidedecks/Part 15/part_015_page_015_image_001_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 7978339,
+  "snippet": "",
+  "lang": "fa",
+  "kind": "slide:presented:015:medium",
+  "key": "Persian/slidedecks/Part 15/part_015_page_015_image_001_watermarked.png"
+ },
+ "fa|Persian/infographics/Part 15_watermarked.png": {
+  "status": 206,
+  "content_type": "image/png",
+  "size": 39489196,
+  "snippet": "",
+  "lang": "fa",
+  "kind": "infographic:concise",
+  "key": "Persian/infographics/Part 15_watermarked.png"
+ }
+}

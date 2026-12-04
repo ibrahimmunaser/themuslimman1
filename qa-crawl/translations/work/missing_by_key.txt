@@ -1,0 +1,1172 @@
+
+===== app_strings =====
+navSeerah (L16)  EN='Seerah'
+     FALLBACK-EN         5: id ms sw es de
+navQuran (L17)  EN='Quran'
+     FALLBACK-EN        12: id ms zh ru sw es de tr hi ur bn fa
+navSalah (L18)  EN='Salah'
+     FALLBACK-EN        12: id ms zh ru sw es de tr hi ur bn fa
+qiblaShort (L23)  EN='Qibla'
+     hand==EN            1: fr
+     FALLBACK-EN        12: id ms zh ru sw es de tr hi ur bn fa
+continuePartNamed (L24)  EN='Continue Part {n}: {title}'
+     FALLBACK-EN        12: id ms zh ru sw es de tr hi ur bn fa
+nextPrayer (L29)  EN='Next prayer'
+     FALLBACK-EN        12: id ms zh ru sw es de tr hi ur bn fa
+prayerTimesUnavailable (L34)  EN='Set your location to see prayer times'
+     FALLBACK-EN        12: id ms zh ru sw es de tr hi ur bn fa
+nOfNCompleted (L39)  EN='{done} of {total} parts completed'
+     FALLBACK-EN        12: id ms zh ru sw es de tr hi ur bn fa
+appearance (L48)  EN='Appearance'
+     FALLBACK-EN        12: id ms zh ru sw es de tr hi ur bn fa
+ok (L344)  EN='OK'
+     pack.ui==EN         2: ms de
+welcomeTitleLine1 (L400)  EN='Complete Seerah'
+     pack.ui==EN        12: id ms zh ru sw es de tr hi ur bn fa
+welcomeTour (L435)  EN='Welcome Tour'
+     FALLBACK-EN        12: id ms zh ru sw es de tr hi ur bn fa
+jazakAllahKhayran (L520)  EN='JazakAllahu Khayran!'
+     pack.ui==EN         5: id ms sw es de
+alreadyLearningPrompt (L589)  EN='Already learning on another device?'
+     FALLBACK-EN        12: id ms zh ru sw es de tr hi ur bn fa
+oneTimePayment (L658)  EN='One-time payment'
+     FALLBACK-EN        12: id ms zh ru sw es de tr hi ur bn fa
+getFullAccess (L666)  EN='Get Full Access'
+     FALLBACK-EN        12: id ms zh ru sw es de tr hi ur bn fa
+includedCancelAnytime (L911)  EN='Cancel anytime, no lock-in'
+     FALLBACK-EN        12: id ms zh ru sw es de tr hi ur bn fa
+createAccountSyncDevices (L1160)  EN='Create account to sync across devices (optional)'
+     FALLBACK-EN        12: id ms zh ru sw es de tr hi ur bn fa
+forgotPasswordPrompt (L1325)  EN="Enter your email and we'll send you a reset link"
+     FALLBACK-EN        12: id ms zh ru sw es de tr hi ur bn fa
+sendResetLink (L1330)  EN='Send Reset Link'
+     FALLBACK-EN        12: id ms zh ru sw es de tr hi ur bn fa
+resetLinkSent (L1335)  EN="If an account exists with this email, you'll receive a link to reset your password."
+     FALLBACK-EN        12: id ms zh ru sw es de tr hi ur bn fa
+resetLinkHint (L1343)  EN='Check your spam folder, and make sure the email is correct.'
+     FALLBACK-EN        12: id ms zh ru sw es de tr hi ur bn fa
+backToSignIn (L1348)  EN='Back to Sign In'
+     FALLBACK-EN        12: id ms zh ru sw es de tr hi ur bn fa
+resetEmailFailed (L1353)  EN='Could not send the reset email. Please try again.'
+     FALLBACK-EN        12: id ms zh ru sw es de tr hi ur bn fa
+assalamAlaykum (L1361)  EN='As-salamu alaykum,'
+     pack.ui==EN         5: id ms sw es de
+student (L1366)  EN='Student'
+     pack.ui==EN         1: de
+freePartStartDescription (L1378)  EN='Begin with the First Revelation — the night in Cave Hira — then follow the Seerah as one connected story.'
+     FALLBACK-EN        12: id ms zh ru sw es de tr hi ur bn fa
+eras (L1386)  EN='Eras'
+     pack.ui==EN         2: ms es
+freeSample (L1406)  EN='Free sample'
+     FALLBACK-EN        12: id ms zh ru sw es de tr hi ur bn fa
+infographics (L1598)  EN='Infographics'
+     pack.ui==EN         1: sw
+flashcards (L1635)  EN='Flashcards'
+     pack.ui==EN         1: sw
+quiz (L1650)  EN='Quiz'
+     pack.ui==EN         1: de
+getTheFullCourse (L1687)  EN='Get the full course'
+     FALLBACK-EN        12: id ms zh ru sw es de tr hi ur bn fa
+lockedNavBody (L1694)  EN='Pick a plan to unlock Lessons, Resources, Reference, and Progress — The First Revelation (Part 15) stays free '
+     FALLBACK-EN        12: id ms zh ru sw es de tr hi ur bn fa
+briefing (L1771)  EN='Briefing'
+     pack.ui==EN         1: de
+medium (L1824)  EN='Medium'
+     pack.ui==EN         1: de
+question (L1828)  EN='QUESTION'
+     pack.ui==EN         1: fr
+pause (L1960)  EN='Pause'
+     pack.ui==EN         2: fr de
+standard (L1985)  EN='Standard'
+     pack.ui==EN         3: fr ms de
+videos (L2005)  EN='Videos'
+     pack.ui==EN         1: de
+audio (L2011)  EN='Audio'
+     pack.ui==EN         5: fr id ms es de
+briefings (L2017)  EN='Briefings'
+     pack.ui==EN         2: fr de
+mindmaps (L2038)  EN='Mindmaps'
+     pack.ui==EN         2: sw de
+guest (L2482)  EN='Guest'
+     pack.ui==EN        13: fr id ms zh ru sw es de tr hi ur bn fa
+currentPassword (L2511)  EN='Current password'
+     FALLBACK-EN        12: id ms zh ru sw es de tr hi ur bn fa
+enterCurrentPassword (L2516)  EN='Enter current password'
+     FALLBACK-EN        12: id ms zh ru sw es de tr hi ur bn fa
+newPasswordField (L2521)  EN='New password'
+     FALLBACK-EN        12: id ms zh ru sw es de tr hi ur bn fa
+atLeast8Chars (L2526)  EN='At least 8 characters'
+     FALLBACK-EN        12: id ms zh ru sw es de tr hi ur bn fa
+confirmNewPassword (L2531)  EN='Confirm new password'
+     FALLBACK-EN        12: id ms zh ru sw es de tr hi ur bn fa
+reenterNewPassword (L2536)  EN='Re-enter new password'
+     FALLBACK-EN        12: id ms zh ru sw es de tr hi ur bn fa
+passwordsMatch (L2541)  EN='Passwords match'
+     FALLBACK-EN        12: id ms zh ru sw es de tr hi ur bn fa
+passwordsDontMatch (L2546)  EN="Passwords don't match"
+     FALLBACK-EN        12: id ms zh ru sw es de tr hi ur bn fa
+updatePasswordButton (L2551)  EN='Update Password'
+     FALLBACK-EN        12: id ms zh ru sw es de tr hi ur bn fa
+passwordUpdatedSuccess (L2556)  EN='Password updated successfully.'
+     FALLBACK-EN        12: id ms zh ru sw es de tr hi ur bn fa
+saving (L2561)  EN='Saving…'
+     FALLBACK-EN        12: id ms zh ru sw es de tr hi ur bn fa
+couldNotUpdatePassword (L2562)  EN='Could not update password. Please try again.'
+     FALLBACK-EN        12: id ms zh ru sw es de tr hi ur bn fa
+currentPlan (L2572)  EN='Current Plan'
+     FALLBACK-EN        12: id ms zh ru sw es de tr hi ur bn fa
+individualPlan (L2577)  EN='Individual Plan'
+     FALLBACK-EN        12: id ms zh ru sw es de tr hi ur bn fa
+familyPlan (L2582)  EN='Family Plan'
+     FALLBACK-EN        12: id ms zh ru sw es de tr hi ur bn fa
+lifetimeAccess (L2587)  EN='Lifetime access'
+     FALLBACK-EN        12: id ms zh ru sw es de tr hi ur bn fa
+renewsOn (L2592)  EN='Renews {date}'
+     FALLBACK-EN        12: id ms zh ru sw es de tr hi ur bn fa
+cancelsOn (L2597)  EN='Cancels {date}'
+     FALLBACK-EN        12: id ms zh ru sw es de tr hi ur bn fa
+billedViaAppStore (L2602)  EN='Billed through the App Store — see Settings for the exact amount.'
+     FALLBACK-EN        12: id ms zh ru sw es de tr hi ur bn fa
+billedViaPlayStore (L2607)  EN='Billed through Google Play — see your subscriptions for the exact amount.'
+     FALLBACK-EN        12: id ms zh ru sw es de tr hi ur bn fa
+accountSettings (L2614)  EN='Account settings'
+     FALLBACK-EN        12: id ms zh ru sw es de tr hi ur bn fa
+exitGuestMode (L2619)  EN='Exit Guest Mode'
+     FALLBACK-EN        12: id ms zh ru sw es de tr hi ur bn fa
+exitGuestModeQuestion (L2624)  EN='Exit Guest Mode?'
+     FALLBACK-EN        12: id ms zh ru sw es de tr hi ur bn fa
+legal (L2641)  EN='Legal'
+     pack.ui==EN         3: id es de
+faqQPayment (L2884)  EN='What payment options are available?'
+     FALLBACK-EN        12: id ms zh ru sw es de tr hi ur bn fa
+faqAPayment (L2889)  EN='You can view current pricing and manage your plan anytime from Billing & Subscription in your Account.'
+     FALLBACK-EN        12: id ms zh ru sw es de tr hi ur bn fa
+legalLastUpdated (L3186)  EN='Last updated: {date}'
+     FALLBACK-EN        12: id ms zh ru sw es de tr hi ur bn fa
+versionLabel (L3239)  EN='Version {v}'
+     pack.ui==EN         2: fr de
+couldNotOpenEmailApp (L3257)  EN='Could not open an email app. Please email us at {email}.'
+     FALLBACK-EN        12: id ms zh ru sw es de tr hi ur bn fa
+name (L3335)  EN='Name'
+     pack.ui==EN         1: de
+avatarLion (L3361)  EN='Lion'
+     pack.ui==EN         1: fr
+avatarTarget (L3363)  EN='Target'
+     pack.ui==EN         1: id
+avatarSparkle (L3365)  EN='Sparkle'
+     pack.ui==EN         1: sw
+theMuslimMan (L3691)  EN='The Muslim Man'
+     pack.ui==EN        13: fr id ms zh ru sw es de tr hi ur bn fa
+duaTabTitle (L3700)  EN='Dua'
+     hand==EN            2: sw tr
+markAsRead (L3954)  EN='Mark as read'
+     FALLBACK-EN        13: fr id ms zh ru sw es de tr hi ur bn fa
+tapToCount (L3958)  EN='Tap to count'
+     FALLBACK-EN        13: fr id ms zh ru sw es de tr hi ur bn fa
+duaSourceQuran (L3979)  EN='Qur’an'
+     hand==EN            1: sw
+
+===== pack.ui-orphan =====
+signInOnlyIfAccess (L0)  EN=''
+     ABSENT              2: en ar
+wantToPurchaseNoAccount (L0)  EN=''
+     ABSENT              2: en ar
+
+===== pack.phrases =====
+Badr (L0)  EN='Badr'
+     pack.phrase==EN     4: fr sw es de
+Uhud (L0)  EN='Uhud'
+     pack.phrase==EN     6: id ms sw es de tr
+Islam Goes Global (L0)  EN='Islam Goes Global'
+     pack.phrase==EN     1: ms
+Khadijah bint Khuwaylid (L0)  EN='Khadijah bint Khuwaylid'
+     pack.phrase==EN     1: de
+Sawdah bint Zam'ah (L0)  EN="Sawdah bint Zam'ah"
+     pack.phrase==EN     4: fr es de tr
+Aishah bint Abi Bakr (L0)  EN='Aishah bint Abi Bakr'
+     pack.phrase==EN     2: es de
+Hafsah bint Umar (L0)  EN='Hafsah bint Umar'
+     pack.phrase==EN     1: de
+Zaynab bint Khuzaymah (L0)  EN='Zaynab bint Khuzaymah'
+     pack.phrase==EN     2: fr de
+Umm Salamah (L0)  EN='Umm Salamah'
+     pack.phrase==EN     2: sw de
+Zaynab bint Jahsh (L0)  EN='Zaynab bint Jahsh'
+     pack.phrase==EN     3: fr es de
+Juwayriyah bint al-Harith (L0)  EN='Juwayriyah bint al-Harith'
+     pack.phrase==EN     2: es de
+Umm Habibah (L0)  EN='Umm Habibah'
+     pack.phrase==EN     3: fr sw de
+Safiyyah bint Huyayy (L0)  EN='Safiyyah bint Huyayy'
+     pack.phrase==EN     3: fr es de
+Maymunah bint al-Harith (L0)  EN='Maymunah bint al-Harith'
+     pack.phrase==EN     2: es de
+Umm Kulthum (L0)  EN='Umm Kulthum'
+     pack.phrase==EN     3: sw es de
+Abdullah (L0)  EN='Abdullah'
+     pack.phrase==EN     5: id ms sw de tr
+Qur'an (L0)  EN="Qur'an"
+     pack.phrase==EN     1: sw
+Sahih al-Bukhari (L0)  EN='Sahih al-Bukhari'
+     pack.phrase==EN     3: ms sw de
+Sahih Muslim (L0)  EN='Sahih Muslim'
+     pack.phrase==EN     3: ms sw de
+Hijrah (L0)  EN='Hijrah'
+     pack.phrase==EN     3: id ms sw
+Quraysh (L0)  EN='Quraysh'
+     pack.phrase==EN     3: fr es de
+Ka'bah (L0)  EN="Ka'bah"
+     pack.phrase==EN     2: id de
+Da'wah (L0)  EN="Da'wah"
+     pack.phrase==EN     4: fr sw es de
+Ghazwah (L0)  EN='Ghazwah'
+     pack.phrase==EN     6: fr id ms sw es de
+Sariyyah (L0)  EN='Sariyyah'
+     pack.phrase==EN     5: id ms sw de tr
+Ansar (L0)  EN='Ansar'
+     pack.phrase==EN     4: fr id ms de
+Muhajirun (L0)  EN='Muhajirun'
+     pack.phrase==EN     5: fr ms sw es de
+Al-Masjid al-Haram (L0)  EN='Al-Masjid al-Haram'
+     pack.phrase==EN     4: ms sw es de
+Hudaybiyyah (L0)  EN='Hudaybiyyah'
+     pack.phrase==EN     6: fr id ms sw es de
+Khaybar (L0)  EN='Khaybar'
+     pack.phrase==EN     4: fr ms sw de
+Ta'if (L0)  EN="Ta'if"
+     pack.phrase==EN     3: ms sw tr
+Banu Hashim (L0)  EN='Banu Hashim'
+     pack.phrase==EN     4: fr sw es de
+Banu Makhzum (L0)  EN='Banu Makhzum'
+     pack.phrase==EN     3: sw es de
+Banu Asad (L0)  EN='Banu Asad'
+     pack.phrase==EN     3: sw es de
+Banu Zuhrah (L0)  EN='Banu Zuhrah'
+     pack.phrase==EN     4: fr ms sw de
+Banu Taym (L0)  EN='Banu Taym'
+     pack.phrase==EN     4: fr sw de tr
+Banu Adi (L0)  EN='Banu Adi'
+     pack.phrase==EN     3: fr sw de
+Banu Nadir (L0)  EN='Banu Nadir'
+     pack.phrase==EN     6: fr id sw es de tr
+Muhammad ﷺ (L0)  EN='Muhammad ﷺ'
+     pack.phrase==EN     5: id ms sw es de
+Abd Manaf (L0)  EN='Abd Manaf'
+     pack.phrase==EN     7: fr id ms sw es de tr
+Qusayy (L0)  EN='Qusayy'
+     pack.phrase==EN     6: fr id ms sw es de
+Jahiliyyah (L0)  EN='Jahiliyyah'
+     pack.phrase==EN     5: fr ms sw es de
+Providence (L0)  EN='Providence'
+     pack.phrase==EN     2: fr sw
+Iqra (L0)  EN='Iqra'
+     pack.phrase==EN     6: fr id ms sw es de
+Migration (L0)  EN='Migration'
+     pack.phrase==EN     2: fr de
+Constitution (L0)  EN='Constitution'
+     pack.phrase==EN     1: fr
+Expansion (L0)  EN='Expansion'
+     pack.phrase==EN     1: fr
+Abu Sufyan ibn Harb ؓ (L0)  EN='Abu Sufyan ibn Harb ؓ'
+     pack.phrase==EN     4: ms sw es de
+Khalid ibn al-Walid ؓ (L0)  EN='Khalid ibn al-Walid ؓ'
+     pack.phrase==EN     5: fr ms sw es de
+Makkah al-Mukarramah (L0)  EN='Makkah al-Mukarramah'
+     pack.phrase==EN     3: id ms sw
+Madinah al-Munawwarah (L0)  EN='Madinah al-Munawwarah'
+     pack.phrase==EN     2: id ms
+Al-Masjid al-Nabawi (L0)  EN='Al-Masjid al-Nabawi'
+     pack.phrase==EN     5: id ms sw es de
+Abyssinia (Ethiopia) (L0)  EN='Abyssinia (Ethiopia)'
+     pack.phrase==EN     2: ms sw
+Jerusalem (Al-Quds) (L0)  EN='Jerusalem (Al-Quds)'
+     pack.phrase==EN     3: ms sw de
+wivesOfProphet (L0)  EN='wivesOfProphet'
+     pack.phrase==EN     1: de
+hadChildrenWithProphet (L0)  EN='hadChildrenWithProphet'
+     pack.phrase==EN     3: id de bn
+motherLabel (L0)  EN='motherLabel'
+     pack.phrase==EN     1: de
+rayhanaNote (L0)  EN='rayhanaNote'
+     pack.phrase==EN     4: fr sw ur fa
+timelineOfSeerah (L0)  EN='timelineOfSeerah'
+     pack.phrase==EN     2: id de
+searchPeopleEllipsis (L0)  EN='searchPeopleEllipsis'
+     pack.phrase==EN     1: de
+clearSearch (L0)  EN='clearSearch'
+     pack.phrase==EN     3: ms sw fa
+noResultsFound (L0)  EN='noResultsFound'
+     pack.phrase==EN     3: ru sw de
+battlesExpeditions (L0)  EN='battlesExpeditions'
+     pack.phrase==EN     1: fa
+majorMilitaryEvents (L0)  EN='majorMilitaryEvents'
+     pack.phrase==EN     1: ms
+verifiedNarrations (L0)  EN='verifiedNarrations'
+     pack.phrase==EN     1: ms
+sourceVerificationBody (L0)  EN='sourceVerificationBody'
+     pack.phrase==EN     7: fr id ms sw de bn fa
+Qur (L0)  EN='Qur'
+     pack.phrase==EN     2: ms sw
+placesAndMaps (L0)  EN='placesAndMaps'
+     pack.phrase==EN     1: ms
+keyCitiesRoutes (L0)  EN='keyCitiesRoutes'
+     pack.phrase==EN     6: fr ms sw de hi fa
+tribesAndLineage (L0)  EN='tribesAndLineage'
+     pack.phrase==EN     1: de
+prophetLineageAndTribes (L0)  EN='prophetLineageAndTribes'
+     pack.phrase==EN     3: sw de fa
+prophetLineageSummary (L0)  EN='prophetLineageSummary'
+     pack.phrase==EN     3: de bn fa
+qurayshClansMakkah (L0)  EN='qurayshClansMakkah'
+     pack.phrase==EN     6: ms sw de hi ur bn
+Banu Umayya (L0)  EN='Banu Umayya'
+     pack.phrase==EN     4: fr sw es de
+majorTribesMadinahAnsar (L0)  EN='majorTribesMadinahAnsar'
+     pack.phrase==EN     1: ms
+Banu Aws (L0)  EN='Banu Aws'
+     pack.phrase==EN     6: fr id sw es de tr
+Banu Khazraj (L0)  EN='Banu Khazraj'
+     pack.phrase==EN     4: fr sw es de
+Banu Qaynuqa' (L0)  EN="Banu Qaynuqa'"
+     pack.phrase==EN     4: fr sw es de
+Banu Qurayza (L0)  EN='Banu Qurayza'
+     pack.phrase==EN     4: fr sw es de
+Kilab → Murrah → Ka'b → Luayy → Ghalib → Fihr (Quraysh) (L0)  EN="Kilab → Murrah → Ka'b → Luayy → Ghalib → Fihr (Quraysh)"
+     pack.phrase==EN     3: fr sw de
+... → Kinanah → Khuzaymah → Mudrika → Ilyas → Mudar → Nizar  (L0)  EN="... → Kinanah → Khuzaymah → Mudrika → Ilyas → Mudar → Nizar → Ma'add → Adnan"
+     pack.phrase==EN     6: fr id ms sw es de
+... → Ibrahim ؑ (L0)  EN='... → Ibrahim ؑ'
+     pack.phrase==EN     8: fr id ms sw es de ur fa
+Al-Qasim (L0)  EN='Al-Qasim'
+     pack.phrase==EN     5: id ms sw es de
+Khadijah (L0)  EN='Khadijah'
+     pack.phrase==EN     3: id ms sw
+Zaynab (L0)  EN='Zaynab'
+     pack.phrase==EN     3: fr sw de
+Ruqayyah (L0)  EN='Ruqayyah'
+     pack.phrase==EN     6: fr id ms sw es de
+Fatimah (L0)  EN='Fatimah'
+     pack.phrase==EN     2: ms sw
+Ibrahim (L0)  EN='Ibrahim'
+     pack.phrase==EN     6: fr id ms sw es de
+Mariyah al-Qibtiyyah (L0)  EN='Mariyah al-Qibtiyyah'
+     pack.phrase==EN     7: fr id ms sw es de tr
+570 CE (L0)  EN='570 CE'
+     pack.phrase==EN     4: fr ms sw bn
+576 CE (L0)  EN='576 CE'
+     pack.phrase==EN     4: fr ms sw bn
+595 CE (L0)  EN='595 CE'
+     pack.phrase==EN     4: fr ms sw bn
+610 CE (L0)  EN='610 CE'
+     pack.phrase==EN     4: fr ms sw bn
+613 CE (L0)  EN='613 CE'
+     pack.phrase==EN     4: fr ms sw bn
+615 CE (L0)  EN='615 CE'
+     pack.phrase==EN     4: fr ms sw bn
+619 CE (L0)  EN='619 CE'
+     pack.phrase==EN     4: fr ms sw bn
+620–621 CE (L0)  EN='620–621 CE'
+     pack.phrase==EN     1: ms
+622 CE / 1 AH (L0)  EN='622 CE / 1 AH'
+     pack.phrase==EN     2: fr sw
+624 CE / 2 AH (L0)  EN='624 CE / 2 AH'
+     pack.phrase==EN     3: fr ms sw
+625 CE / 3 AH (L0)  EN='625 CE / 3 AH'
+     pack.phrase==EN     4: fr ms sw es
+627 CE / 5 AH (L0)  EN='627 CE / 5 AH'
+     pack.phrase==EN     3: fr sw es
+628 CE / 6 AH (L0)  EN='628 CE / 6 AH'
+     pack.phrase==EN     3: fr sw es
+630 CE / 8 AH (L0)  EN='630 CE / 8 AH'
+     pack.phrase==EN     3: fr sw es
+631 CE / 9 AH (L0)  EN='631 CE / 9 AH'
+     pack.phrase==EN     2: fr sw
+632 CE / 10 AH (L0)  EN='632 CE / 10 AH'
+     pack.phrase==EN     3: fr sw es
+632 CE / 11 AH (L0)  EN='632 CE / 11 AH'
+     pack.phrase==EN     3: fr sw es
+2 AH / 624 CE (L0)  EN='2 AH / 624 CE'
+     pack.phrase==EN     2: sw es
+3 AH / 625 CE (L0)  EN='3 AH / 625 CE'
+     pack.phrase==EN     3: ms sw es
+5 AH / 627 CE (L0)  EN='5 AH / 627 CE'
+     pack.phrase==EN     2: sw es
+6 AH / 628 CE (L0)  EN='6 AH / 628 CE'
+     pack.phrase==EN     2: sw es
+7 AH / 629 CE (L0)  EN='7 AH / 629 CE'
+     pack.phrase==EN     3: fr sw es
+8 AH / 630 CE (L0)  EN='8 AH / 630 CE'
+     pack.phrase==EN     2: sw es
+9 AH / 631 CE (L0)  EN='9 AH / 631 CE'
+     pack.phrase==EN     3: fr sw es
+Expedition (L0)  EN='Expedition'
+     pack.phrase==EN     1: de
+Seerah (L0)  EN='Seerah'
+     pack.phrase==EN     6: fr id ms sw es de
+Nabi (L0)  EN='Nabi'
+     pack.phrase==EN     4: fr id ms de
+Rasul (L0)  EN='Rasul'
+     pack.phrase==EN     4: id ms sw de
+Wahy (L0)  EN='Wahy'
+     pack.phrase==EN     5: fr ms sw es de
+Sahabah (L0)  EN='Sahabah'
+     pack.phrase==EN     3: fr ms es
+Masjid (L0)  EN='Masjid'
+     pack.phrase==EN     3: id ms sw
+Sunnah (L0)  EN='Sunnah'
+     pack.phrase==EN     3: id ms sw
+Hadith (L0)  EN='Hadith'
+     pack.phrase==EN     2: fr de
+Islam (L0)  EN='Islam'
+     pack.phrase==EN     4: fr id ms de
+Religion (L0)  EN='Religion'
+     pack.phrase==EN     2: fr de
+Iman (L0)  EN='Iman'
+     pack.phrase==EN     4: fr id ms de
+Shahada (L0)  EN='Shahada'
+     pack.phrase==EN     5: fr ms sw es de
+Abu Bakr al-Siddiq ؓ (L0)  EN='Abu Bakr al-Siddiq ؓ'
+     pack.phrase==EN     3: sw es de
+Umar ibn al-Khattab ؓ (L0)  EN='Umar ibn al-Khattab ؓ'
+     pack.phrase==EN     4: ms sw es de
+Uthman ibn Affan ؓ (L0)  EN='Uthman ibn Affan ؓ'
+     pack.phrase==EN     3: sw es de
+Ali ibn Abi Talib ؓ (L0)  EN='Ali ibn Abi Talib ؓ'
+     pack.phrase==EN     4: fr sw es de
+Talha ibn Ubaydullah ؓ (L0)  EN='Talha ibn Ubaydullah ؓ'
+     pack.phrase==EN     4: fr sw es de
+al-Zubayr ibn al-Awwam ؓ (L0)  EN='al-Zubayr ibn al-Awwam ؓ'
+     pack.phrase==EN     5: fr ms sw es de
+Abdur Rahman ibn Awf ؓ (L0)  EN='Abdur Rahman ibn Awf ؓ'
+     pack.phrase==EN     5: fr ms sw es de
+Sa'd ibn Abi Waqqas ؓ (L0)  EN="Sa'd ibn Abi Waqqas ؓ"
+     pack.phrase==EN     5: fr ms sw es de
+Said ibn Zayd ؓ (L0)  EN='Said ibn Zayd ؓ'
+     pack.phrase==EN     1: es
+Abu Ubayda ibn al-Jarrah ؓ (L0)  EN='Abu Ubayda ibn al-Jarrah ؓ'
+     pack.phrase==EN     4: ms sw es de
+Khadijah bint Khuwaylid ؓ (L0)  EN='Khadijah bint Khuwaylid ؓ'
+     pack.phrase==EN     4: fr zh es de
+Aishah bint Abi Bakr ؓ (L0)  EN='Aishah bint Abi Bakr ؓ'
+     pack.phrase==EN     2: es de
+Fatimah al-Zahra ؓ (L0)  EN='Fatimah al-Zahra ؓ'
+     pack.phrase==EN     5: fr id ms sw de
+Hamzah ibn Abd al-Muttalib ؓ (L0)  EN='Hamzah ibn Abd al-Muttalib ؓ'
+     pack.phrase==EN     5: fr ms sw es de
+Al-Abbas ibn Abd al-Muttalib ؓ (L0)  EN='Al-Abbas ibn Abd al-Muttalib ؓ'
+     pack.phrase==EN     5: fr ms sw es de
+Bilal ibn Rabah ؓ (L0)  EN='Bilal ibn Rabah ؓ'
+     pack.phrase==EN     6: fr ms sw es de tr
+Sumayya bint Khayyat ؓ (L0)  EN='Sumayya bint Khayyat ؓ'
+     pack.phrase==EN     5: fr zh sw es de
+Mus'ab ibn Umayr ؓ (L0)  EN="Mus'ab ibn Umayr ؓ"
+     pack.phrase==EN     4: fr sw es de
+
+===== salah.templates =====
+_ampm[0] (L0)  EN='AM'
+     FALLBACK-EN         5: fr id ms sw de
+_ampm[1] (L0)  EN='PM'
+     FALLBACK-EN         5: fr id ms sw de
+_ah (L1705)  EN='AH'
+     FALLBACK-EN         9: fr id ms sw es de tr hi bn
+_hijriMonth[0] (L1538)  EN='Muharram'
+     FALLBACK-EN         2: es de
+_hijriMonth[1] (L1538)  EN='Safar'
+     FALLBACK-EN         2: es de
+_hijriMonth[2] (L1538)  EN="Rabi' al-Awwal"
+     FALLBACK-EN         2: es de
+_hijriMonth[3] (L1538)  EN="Rabi' al-Thani"
+     FALLBACK-EN         2: es de
+_hijriMonth[4] (L1538)  EN='Jumada al-Awwal'
+     FALLBACK-EN         2: es de
+_hijriMonth[5] (L1538)  EN='Jumada al-Thani'
+     FALLBACK-EN         2: es de
+_hijriMonth[6] (L1538)  EN='Rajab'
+     FALLBACK-EN         2: es de
+_hijriMonth[7] (L1538)  EN="Sha'aban"
+     FALLBACK-EN         2: es de
+_hijriMonth[8] (L1538)  EN='Ramadan'
+     FALLBACK-EN         2: es de
+_hijriMonth[9] (L1538)  EN='Shawwal'
+     FALLBACK-EN         2: es de
+_hijriMonth[10] (L1538)  EN="Dhu al-Qa'da"
+     FALLBACK-EN         2: es de
+_hijriMonth[11] (L1538)  EN='Dhu al-Hijjah'
+     FALLBACK-EN         2: es de
+
+===== dua_entries =====
+after_salah_istighfar (L244)  EN='I seek Allah’s forgiveness (three times). O Allah, You are Peace and from You comes peace. Blessed are You, O '
+     FALLBACK-EN(pending badge) 13: fr id ms zh ru sw es de tr hi ur bn fa
+after_salah_tahlil (L269)  EN='There is no god but Allah alone, with no partner. To Him belongs sovereignty and to Him belongs all praise, an'
+     FALLBACK-EN(pending badge) 13: fr id ms zh ru sw es de tr hi ur bn fa
+after_salah_ayatul_kursi (L299)  EN='Allah — there is no deity except Him, the Ever-Living, the Sustainer of existence... (recited in full after ea'
+     FALLBACK-EN(pending badge) 13: fr id ms zh ru sw es de tr hi ur bn fa
+after_salah_three_quls (L321)  EN='Recite Surat al-Ikhlas, al-Falaq, and an-Nas once each after every obligatory prayer (three times each after F'
+     FALLBACK-EN(pending badge) 13: fr id ms zh ru sw es de tr hi ur bn fa
+after_salah_other_forms_note (L341)  EN='There are certain things, the sayer of which after every prescribed prayer will never be disappointed: tasbih '
+     FALLBACK-EN(pending badge) 13: fr id ms zh ru sw es de tr hi ur bn fa
+daily_life_before_sleeping (L40)  EN='With Your name, O Allah, I die and I live.'
+     FALLBACK-EN(pending badge) 13: fr id ms zh ru sw es de tr hi ur bn fa
+daily_life_upon_waking (L61)  EN='All praise is for Allah, who gave us life after He had caused us to die, and to Him is the resurrection.'
+     FALLBACK-EN(pending badge) 13: fr id ms zh ru sw es de tr hi ur bn fa
+daily_life_waking_during_night (L85)  EN='There is no god but Allah alone, with no partner. His is the dominion and His is the praise, and He has power '
+     FALLBACK-EN(pending badge) 13: fr id ms zh ru sw es de tr hi ur bn fa
+daily_life_after_frightening_dream (L123)  EN="I seek refuge in Allah's perfect words from His anger, His punishment, and the evil of His creatures, from the"
+     FALLBACK-EN(pending badge) 13: fr id ms zh ru sw es de tr hi ur bn fa
+daily_life_getting_dressed (L462)  EN='Praise be to Allah who clothed me with this garment and provided it for me through no might or power on my par'
+     FALLBACK-EN(pending badge) 13: fr id ms zh ru sw es de tr hi ur bn fa
+daily_life_wearing_new_clothes (L490)  EN='O Allah, to You be praise. You have clothed me with it. I ask You for its good and the good of that for which '
+     FALLBACK-EN(pending badge) 13: fr id ms zh ru sw es de tr hi ur bn fa
+daily_life_forgot_bismillah (L696)  EN='In the name of Allah, at its beginning and its end.'
+     FALLBACK-EN(pending badge) 13: fr id ms zh ru sw es de tr hi ur bn fa
+daily_life_someone_feeds_you (L819)  EN='O Allah, bless them in what You have provided them, forgive them, and have mercy on them.'
+     FALLBACK-EN(pending badge) 13: fr id ms zh ru sw es de tr hi ur bn fa
+daily_life_breaking_the_fast (L843)  EN='Thirst has gone, the veins are moistened, and the reward is confirmed, if Allah wills.'
+     FALLBACK-EN(pending badge) 13: fr id ms zh ru sw es de tr hi ur bn fa
+daily_life_stopping_somewhere (L1111)  EN='I seek refuge in the perfect words of Allah from the evil of what He has created.'
+     FALLBACK-EN(pending badge) 13: fr id ms zh ru sw es de tr hi ur bn fa
+morning_evening_allahumma_bika_amsayna (L197)  EN='By You we have reached the evening, and by You we have reached the morning; by You we live, and by You we die,'
+     FALLBACK-EN(pending badge) 13: fr id ms zh ru sw es de tr hi ur bn fa
+morning_evening_asbahna_mulku_lillah (L229)  EN='We have reached the morning and with it all dominion belongs to Allah, and all praise is for Allah. There is n'
+     FALLBACK-EN(pending badge) 13: fr id ms zh ru sw es de tr hi ur bn fa
+morning_evening_amsayna_mulku_lillah (L274)  EN='We have reached the evening and with it all dominion belongs to Allah, and all praise is for Allah. There is n'
+     FALLBACK-EN(pending badge) 13: fr id ms zh ru sw es de tr hi ur bn fa
+morning_evening_sayyid_al_istighfar (L319)  EN='O Allah, You are my Lord. You created me, and I am Your slave. I will remain faithful to Your covenant and pro'
+     FALLBACK-EN(pending badge) 13: fr id ms zh ru sw es de tr hi ur bn fa
+morning_evening_three_quls (L357)  EN='Recite Surat al-Ikhlas ("Say, He is Allah, the One") together with al-Mu’awwidhatan (Surat al-Falaq and Surat '
+     FALLBACK-EN(pending badge) 13: fr id ms zh ru sw es de tr hi ur bn fa
+morning_evening_bismillah_protection (L381)  EN='In the name of Allah, with Whose name nothing in the earth or the heaven can cause harm, and He is the All-Hea'
+     FALLBACK-EN(pending badge) 13: fr id ms zh ru sw es de tr hi ur bn fa
+
+===== parts_data =====
+EraModel:pre-islamic.mood (L8)  EN='The world awaiting transformation'
+     FALLBACK-EN         1: ar
+EraModel:pre-islamic.atmosphere (L8)  EN='A vast Arabian landscape — tribal fires, ancient trade routes, and a people without a guide.'
+     FALLBACK-EN         1: ar
+EraModel:pre-islamic.themeWords (L8)  EN='Tribes'
+     FALLBACK-EN         1: ar
+EraModel:pre-islamic.themeWords (L8)  EN='Trade Routes'
+     FALLBACK-EN         1: ar
+EraModel:pre-islamic.themeWords (L8)  EN='Desert Arabia'
+     FALLBACK-EN         1: ar
+EraModel:pre-islamic.themeWords (L8)  EN='Jahiliyyah'
+     FALLBACK-EN         1: ar
+     pack.phrase==EN     5: fr ms sw es de
+EraModel:birth-early-life.mood (L9)  EN='A life chosen before time'
+     FALLBACK-EN         1: ar
+EraModel:birth-early-life.atmosphere (L9)  EN='The arrival of a man whose life would become the light of the world.'
+     FALLBACK-EN         1: ar
+EraModel:birth-early-life.themeWords (L9)  EN='Lineage'
+     FALLBACK-EN         1: ar
+EraModel:birth-early-life.themeWords (L9)  EN='Noble Birth'
+     FALLBACK-EN         1: ar
+EraModel:birth-early-life.themeWords (L9)  EN='Providence'
+     FALLBACK-EN         1: ar
+     pack.phrase==EN     2: fr sw
+EraModel:birth-early-life.themeWords (L9)  EN='Early Signs'
+     FALLBACK-EN         1: ar
+EraModel:early-revelation.mood (L10)  EN='The first light descends on the mountain'
+     FALLBACK-EN         1: ar
+EraModel:early-revelation.atmosphere (L10)  EN='A silent cave. A trembling heart. The word that split history in two.'
+     FALLBACK-EN         1: ar
+EraModel:early-revelation.themeWords (L10)  EN='Revelation'
+     FALLBACK-EN         1: ar
+EraModel:early-revelation.themeWords (L10)  EN='Iqra'
+     FALLBACK-EN         1: ar
+     pack.phrase==EN     6: fr id ms sw es de
+EraModel:early-revelation.themeWords (L10)  EN='Cave Hira'
+     FALLBACK-EN         1: ar
+EraModel:early-revelation.themeWords (L10)  EN='The Call'
+     FALLBACK-EN         1: ar
+EraModel:makkah-persecution.mood (L11)  EN='Tested by fire, refined by faith'
+     FALLBACK-EN         1: ar
+EraModel:makkah-persecution.atmosphere (L11)  EN='Every stone thrown, every taunt endured — a community forged under the most intense pressure.'
+     FALLBACK-EN         1: ar
+EraModel:makkah-persecution.themeWords (L11)  EN='Persecution'
+     FALLBACK-EN         1: ar
+EraModel:makkah-persecution.themeWords (L11)  EN='Steadfastness'
+     FALLBACK-EN         1: ar
+EraModel:makkah-persecution.themeWords (L11)  EN='Sacrifice'
+     FALLBACK-EN         1: ar
+EraModel:makkah-persecution.themeWords (L11)  EN='Resilience'
+     FALLBACK-EN         1: ar
+EraModel:hijrah.mood (L12)  EN='A journey that changed the course of history'
+     FALLBACK-EN         1: ar
+EraModel:hijrah.atmosphere (L12)  EN='By night they left. By dawn they had changed history.'
+     FALLBACK-EN         1: ar
+EraModel:hijrah.themeWords (L12)  EN='Migration'
+     FALLBACK-EN         1: ar
+     pack.phrase==EN     2: fr de
+EraModel:hijrah.themeWords (L12)  EN='The Route'
+     FALLBACK-EN         1: ar
+EraModel:hijrah.themeWords (L12)  EN='Desert Path'
+     FALLBACK-EN         1: ar
+EraModel:hijrah.themeWords (L12)  EN='New Beginning'
+     FALLBACK-EN         1: ar
+EraModel:madinah.mood (L13)  EN='Building the first Islamic civilization'
+     FALLBACK-EN         1: ar
+EraModel:madinah.atmosphere (L13)  EN='From a city of welcome, the Prophet ﷺ built a society — brick by brick, heart by heart.'
+     FALLBACK-EN         1: ar
+EraModel:madinah.themeWords (L13)  EN='Brotherhood'
+     FALLBACK-EN         1: ar
+EraModel:madinah.themeWords (L13)  EN='Governance'
+     FALLBACK-EN         1: ar
+EraModel:madinah.themeWords (L13)  EN='The Mosque'
+     FALLBACK-EN         1: ar
+EraModel:madinah.themeWords (L13)  EN='Constitution'
+     FALLBACK-EN         1: ar
+     pack.phrase==EN     1: fr
+EraModel:campaigns.mood (L14)  EN='The trials of the Ummah in the arena of history'
+     FALLBACK-EN         1: ar
+EraModel:campaigns.atmosphere (L14)  EN='On the plains of history, the Ummah was tested — and through every trial, something enduring was built.'
+     FALLBACK-EN         1: ar
+EraModel:campaigns.themeWords (L14)  EN='Badr'
+     FALLBACK-EN         1: ar
+     pack.phrase==EN     4: fr sw es de
+EraModel:campaigns.themeWords (L14)  EN='Uhud'
+     FALLBACK-EN         1: ar
+     pack.phrase==EN     6: id ms sw es de tr
+EraModel:campaigns.themeWords (L14)  EN='Strategy'
+     FALLBACK-EN         1: ar
+EraModel:campaigns.themeWords (L14)  EN='Defense'
+     FALLBACK-EN         1: ar
+EraModel:campaigns.themeWords (L14)  EN='Expansion'
+     FALLBACK-EN         1: ar
+     pack.phrase==EN     1: fr
+EraModel:final-years.mood (L15)  EN='The mission fulfilled — the legacy eternal'
+     FALLBACK-EN         1: ar
+EraModel:final-years.atmosphere (L15)  EN='The journey reaches its horizon. A final sermon. A final breath. And a message that would last forever.'
+     FALLBACK-EN         1: ar
+EraModel:final-years.themeWords (L15)  EN='Conquest'
+     FALLBACK-EN         1: ar
+EraModel:final-years.themeWords (L15)  EN='Farewell'
+     FALLBACK-EN         1: ar
+EraModel:final-years.themeWords (L15)  EN='Completion'
+     FALLBACK-EN         1: ar
+EraModel:final-years.themeWords (L15)  EN='Eternity'
+     FALLBACK-EN         1: ar
+PartModel:20.description (L20)  EN='An overview of the Arabian Peninsula — its geography, peoples, and the conditions that made it the soil into w'
+     FALLBACK-EN         1: ar
+PartModel:21.description (L21)  EN='The genealogical and migratory history of the Arab tribes — who they were, where they came from, and the triba'
+     FALLBACK-EN         1: ar
+PartModel:22.description (L22)  EN="The political landscape of southern Arabia, the rise and fall of its kingdoms, and how Yemen's rulers fit into"
+     FALLBACK-EN         1: ar
+PartModel:23.description (L23)  EN='Hirah: the Arab client kingdom under Persian suzerainty, its role as a frontier buffer between empires, and ho'
+     FALLBACK-EN         1: ar
+PartModel:24.description (L24)  EN='The Ghassanid dynasty — Arab rulers in Syria under Byzantine influence — and the role they played in the geopo'
+     FALLBACK-EN         1: ar
+PartModel:25.description (L25)  EN="The story of how the Quraysh came to control Makkah and the Ka'bah — the political arrangements, the custodial"
+     FALLBACK-EN         1: ar
+PartModel:26.description (L26)  EN='The religious transformation of the Arabs — from the pure monotheism of Ibrahim to a system of polytheism and '
+     FALLBACK-EN         1: ar
+PartModel:27.description (L27)  EN='Beyond idolatry: the full spectrum of religious practice in Arabia before Islam — hanifs, Jewish and Christian'
+     FALLBACK-EN         1: ar
+PartModel:28.description (L28)  EN='The social structure of Arabia — the centrality of the tribe, the code of honor, the role of women, and the mo'
+     FALLBACK-EN         1: ar
+PartModel:29.description (L29)  EN='The economic realities of pre-Islamic Arabia — trade routes, class divisions, the treatment of the poor and vu'
+     FALLBACK-EN         1: ar
+PartModel:32.description (L32)  EN='Tracing the genealogy of the Prophet Muhammad ﷺ — the chain of nobility from Adam through Ibrahim and Ismail t'
+     FALLBACK-EN         1: ar
+PartModel:33.description (L33)  EN="The Hashimite line — the Prophet's immediate family tree, their role in Makkah, and the figures who would shap"
+     FALLBACK-EN         1: ar
+PartModel:34.description (L34)  EN='The birth of the Prophet ﷺ, the death of his father before birth, his years with his wet-nurse Halimah, and th'
+     FALLBACK-EN         1: ar
+PartModel:35.description (L35)  EN='How the Prophet ﷺ was known in Makkah before revelation — his honesty, his moral character, his aversion to id'
+     FALLBACK-EN         1: ar
+PartModel:38.description (L38)  EN='The Prophet ﷺ retreats to Cave Hira. Angel Jibreel appears. The first verses of the Quran are delivered. Every'
+     FALLBACK-EN         1: ar
+PartModel:39.description (L39)  EN='The multiple forms in which revelation came to the Prophet ﷺ — the ringing of a bell, the vision, the direct s'
+     FALLBACK-EN         1: ar
+PartModel:40.description (L40)  EN='Islam spreads quietly in its first phase — house by house, heart by heart. Who were the earliest believers and'
+     FALLBACK-EN         1: ar
+PartModel:41.description (L41)  EN='How the early Muslim community began to worship — the establishment of the prayer, its early forms, and its ro'
+     FALLBACK-EN         1: ar
+PartModel:42.description (L42)  EN='The command comes: announce what you have been ordered. How the Prophet ﷺ navigated the transition from privat'
+     FALLBACK-EN         1: ar
+PartModel:43.description (L43)  EN='The Prophet ﷺ climbs Mount Safa and calls out to Quraysh. The first public declaration of Islam and the reacti'
+     FALLBACK-EN         1: ar
+PartModel:46.description (L46)  EN="The Quraysh's systematic campaign against Islam — mockery, accusations of madness, economic pressure, and misi"
+     FALLBACK-EN         1: ar
+PartModel:47.description (L47)  EN='The brutal torture of the weakest Muslims in Makkah — Bilal, Sumayyah, Yasir, and others — and what their stea'
+     FALLBACK-EN         1: ar
+PartModel:48.description (L48)  EN='How the early community survived — the use of Dar al-Arqam, the first migration to Abyssinia, and the brillian'
+     FALLBACK-EN         1: ar
+PartModel:49.description (L49)  EN='Quraysh sends emissaries to the Negus to demand the return of the Muslim refugees. The confrontation in the ki'
+     FALLBACK-EN         1: ar
+PartModel:50.description (L50)  EN="As the dawah grows, Quraysh's response intensifies. The tightening of the siege on Muslims and the Prophet ﷺ, "
+     FALLBACK-EN         1: ar
+PartModel:51.description (L51)  EN='The Islam of Hamzah ibn Abd al-Muttalib and then Umar ibn al-Khattab — two powerful Qurayshi men whose convers'
+     FALLBACK-EN         1: ar
+PartModel:52.description (L52)  EN='As earlier tactics fail, Quraysh adapts. The political negotiations, the attempts to buy out the Prophet ﷺ, an'
+     FALLBACK-EN         1: ar
+PartModel:53.description (L53)  EN="The economic and social boycott against the Prophet's ﷺ clan — written in parchment and hung in the Ka'bah — a"
+     FALLBACK-EN         1: ar
+PartModel:54.description (L54)  EN='With the message growing, Quraysh makes its final offers of compromise — power, wealth, and honor. The Prophet'
+     FALLBACK-EN         1: ar
+PartModel:55.description (L55)  EN='The Prophet ﷺ loses his wife, his greatest supporter, and his protector in the same year. The personal devasta'
+     FALLBACK-EN         1: ar
+PartModel:56.description (L56)  EN='The Prophet ﷺ travels alone to Taif seeking support — and is pelted with rocks by its people. The dua he made '
+     FALLBACK-EN         1: ar
+PartModel:57.description (L57)  EN='The Prophet ﷺ approaches tribes during Hajj season, seeking protection and support. The encounters that slowly'
+     FALLBACK-EN         1: ar
+PartModel:58.description (L58)  EN='The final period in Makkah before the hijrah — the small signs of hope, the growing urgency, and how the piece'
+     FALLBACK-EN         1: ar
+PartModel:59.description (L59)  EN='The Prophet ﷺ is taken by night from Makkah to Jerusalem, then ascends through the seven heavens. One of the m'
+     FALLBACK-EN         1: ar
+PartModel:62.description (L62)  EN='A group from Yathrib embraces Islam at Makkah and makes the first pledge of allegiance — the seed of what woul'
+     FALLBACK-EN         1: ar
+PartModel:63.description (L63)  EN='Seventy-three men and two women from Yathrib make a formal pledge of protection to the Prophet ﷺ — a political'
+     FALLBACK-EN         1: ar
+PartModel:64.description (L64)  EN='Quraysh convenes its council and plots to kill the Prophet ﷺ. The divine command to leave. How the assassinati'
+     FALLBACK-EN         1: ar
+PartModel:65.description (L65)  EN='From Cave Thawr to the arrival in Quba — the three-day journey of the Prophet ﷺ and Abu Bakr, the people they '
+     FALLBACK-EN         1: ar
+PartModel:68.description (L68)  EN='The Prophet ﷺ arrives in Madinah and begins constructing the foundations of a new society — the mosque, the br'
+     FALLBACK-EN         1: ar
+PartModel:69.description (L69)  EN='The practical building of the early Madinan community — the physical construction of the mosque, the pairing o'
+     FALLBACK-EN         1: ar
+PartModel:70.description (L70)  EN="The Prophet ﷺ establishes the Constitution of Madinah — the world's first written multi-community social contr"
+     FALLBACK-EN         1: ar
+PartModel:71.description (L71)  EN='An in-depth analysis of how the Prophet ﷺ structured relationships between Muslims, Jewish tribes, and other c'
+     FALLBACK-EN         1: ar
+PartModel:72.description (L72)  EN='The Quranic permission for defensive combat — its conditions, its context, and the profound shift it represent'
+     FALLBACK-EN         1: ar
+PartModel:73.description (L73)  EN='The small expeditions and skirmishes before Badr — the first Islamic military operations, their purposes, and '
+     FALLBACK-EN         1: ar
+PartModel:76.description (L76)  EN='313 Muslims against 1,000 Qurayshi fighters on the plains of Badr. The divine intervention, the turning points'
+     FALLBACK-EN         1: ar
+PartModel:77.description (L77)  EN='The human stories within Badr — how families were split, how old loyalties collapsed, and what this battle rev'
+     FALLBACK-EN         1: ar
+PartModel:78.description (L78)  EN='How the Prophet ﷺ handled the prisoners of Badr, the debate over their fate, and the far-reaching consequences'
+     FALLBACK-EN         1: ar
+PartModel:79.description (L79)  EN='The defeat at Badr sent shockwaves through Arabia. This part examines how Quraysh, the Jewish tribes, and the '
+     FALLBACK-EN         1: ar
+PartModel:80.description (L80)  EN='The internal dynamics of Madinah after Badr — the position of the Ansar, the tensions with the Jewish tribes, '
+     FALLBACK-EN         1: ar
+PartModel:81.description (L81)  EN="Quraysh regroups while Banu Qaynuqa breaks its covenant in Madinah. The Prophet's ﷺ decisive responses and wha"
+     FALLBACK-EN         1: ar
+PartModel:82.description (L82)  EN='The expeditions and events of the third year — how the Muslim community continued to build its strength while '
+     FALLBACK-EN         1: ar
+PartModel:83.description (L83)  EN='Quraysh burns with humiliation after Badr. This part examines how they built the coalition that would march on'
+     FALLBACK-EN         1: ar
+PartModel:84.description (L84)  EN="The strategic deliberation before Uhud — the Prophet's vision, the debate over fighting inside or outside Madi"
+     FALLBACK-EN         1: ar
+PartModel:85.description (L85)  EN='The composition of the Muslim force, the command structure, and the desertion of Abdullah ibn Ubayy and its im'
+     FALLBACK-EN         1: ar
+PartModel:86.description (L86)  EN='How the Prophet ﷺ positioned his army, the critical role of the archers on the hilltop, and the explicit comma'
+     FALLBACK-EN         1: ar
+PartModel:87.description (L87)  EN="The initial Muslim advance at Uhud — the fall of Quraysh's standard-bearers one by one, the early Muslim momen"
+     FALLBACK-EN         1: ar
+PartModel:88.description (L88)  EN='The archers descend from their position. Khalid ibn al-Walid seizes the gap. In minutes, a Muslim victory beco'
+     FALLBACK-EN         1: ar
+PartModel:89.description (L89)  EN='With the Prophet ﷺ isolated and wounded, a small group forms a human shield around him. Their individual stori'
+     FALLBACK-EN         1: ar
+PartModel:90.description (L90)  EN='The immediate aftermath — the mutilation of Muslim martyrs, the grief of the survivors, and how the Prophet ﷺ '
+     FALLBACK-EN         1: ar
+PartModel:91.description (L91)  EN='The day after Uhud, wounded and exhausted, the Prophet ﷺ calls his army to march again. A demonstration of psy'
+     FALLBACK-EN         1: ar
+PartModel:92.description (L92)  EN='The series of military operations and confrontations in the months after Uhud — how the Muslim community regro'
+     FALLBACK-EN         1: ar
+PartModel:93.description (L93)  EN='The complex military and political developments of the fourth and fifth years after Hijrah — new alliances, ne'
+     FALLBACK-EN         1: ar
+PartModel:94.description (L94)  EN="A coalition of 10,000 lays siege to Madinah. Salman al-Farisi's trench. The near-betrayal by Banu Quraydhah. T"
+     FALLBACK-EN         1: ar
+PartModel:95.description (L95)  EN='After the Confederates depart, the Prophet ﷺ turns to Banu Quraydhah — who had broken their treaty during the '
+     FALLBACK-EN         1: ar
+PartModel:96.description (L96)  EN='The campaign against Banu al-Mustaliq becomes the backdrop for two defining crises: the slander against Aisha '
+     FALLBACK-EN         1: ar
+PartModel:97.description (L97)  EN='The diplomatic and military maneuvers of the sixth year — the expeditions, the negotiations, and the careful p'
+     FALLBACK-EN         1: ar
+PartModel:98.description (L98)  EN="The Prophet ﷺ sets out for Umrah and is stopped at Hudaybiyah. The treaty's terms shock the companions. Allah "
+     FALLBACK-EN         1: ar
+PartModel:99.description (L99)  EN='In the two years after Hudaybiyah, more people entered Islam than in all the years before it. This part examin'
+     FALLBACK-EN         1: ar
+PartModel:100.subtitle (L100)  EN='Islam Goes Global'
+     pack.phrase==EN     1: ms
+PartModel:100.description (L100)  EN='With Hudaybiyah providing security, the Prophet ﷺ launches an unprecedented diplomatic offensive — letters to '
+     FALLBACK-EN         1: ar
+PartModel:101.description (L101)  EN="The Prophet's ﷺ letter to the Muqawqas of Egypt — his careful reception, his half-measures, and what the excha"
+     FALLBACK-EN         1: ar
+PartModel:102.description (L102)  EN="The Prophet's ﷺ letter to Kisra, the Persian emperor — and his furious response. Then the remarkable conversio"
+     FALLBACK-EN         1: ar
+PartModel:103.description (L103)  EN="The detailed story of the Prophet's ﷺ letter to the Byzantine Emperor — Abu Sufyan's account of his encounter "
+     FALLBACK-EN         1: ar
+PartModel:104.description (L104)  EN='The invitation to the rulers of al-Bahrayn — and their acceptance of Islam, making them among the earliest reg'
+     FALLBACK-EN         1: ar
+PartModel:105.description (L105)  EN="The Prophet's ﷺ letter to Hawdha ibn Ali of Yamamah — a proud leader who demanded political concessions in exc"
+     FALLBACK-EN         1: ar
+PartModel:106.description (L106)  EN='The invitation to the Ghassanid ruler in Syria — a client of Byzantium — and the confrontation it triggered, s'
+     FALLBACK-EN         1: ar
+PartModel:107.description (L107)  EN="The Prophet's ﷺ diplomatic outreach to Oman's rulers and the extraordinary response of a people on the edge of"
+     FALLBACK-EN         1: ar
+PartModel:108.description (L108)  EN="A raid on Madinah's grazing lands triggers a swift Muslim response — an expedition that demonstrates the Proph"
+     FALLBACK-EN         1: ar
+PartModel:109.description (L109)  EN='The Muslim army marches on the fortified Jewish strongholds of Khaybar. The role of Ali رضي الله عنه. The pois'
+     FALLBACK-EN         1: ar
+PartModel:110.description (L110)  EN='An analytical look at the Khaybar campaign — its strategic motivations, the military operations, and what the '
+     FALLBACK-EN         1: ar
+PartModel:111.description (L111)  EN='The consequences of Khaybar — the agricultural arrangements, the return of emigrants from Abyssinia, and the m'
+     FALLBACK-EN         1: ar
+PartModel:112.description (L112)  EN='The military operations that followed Khaybar — consolidating Muslim influence and removing remaining obstacle'
+     FALLBACK-EN         1: ar
+PartModel:113.description (L113)  EN="The northern expeditions of the eighth year — including the engagement at Mu'tah — and how they revealed both "
+     FALLBACK-EN         1: ar
+PartModel:116.description (L116)  EN='Quraysh breaks the Treaty of Hudaybiyah by attacking a Muslim-allied tribe. The Prophet ﷺ prepares in secret f'
+     FALLBACK-EN         1: ar
+PartModel:117.description (L117)  EN="Ten thousand Muslims march on the city that expelled them. The bloodless entry. The Prophet ﷺ at the Ka'bah. H"
+     FALLBACK-EN         1: ar
+PartModel:118.description (L118)  EN='Days after the conquest, a new test. The confident Muslim army is ambushed at Hunayn. Their near-collapse. The'
+     FALLBACK-EN         1: ar
+PartModel:119.description (L119)  EN="The distribution of Hunayn's spoils — the large gifts to newly-converted Qurayshi leaders, the discontent of t"
+     FALLBACK-EN         1: ar
+PartModel:120.description (L120)  EN='The Hawazin tribe, defeated at Hunayn, sends a delegation to request the return of their captives. The Prophet'
+     FALLBACK-EN         1: ar
+PartModel:121.description (L121)  EN="The ninth year after Hijrah — the 'Year of Delegations' begins. Arabia's political landscape transformed. How "
+     FALLBACK-EN         1: ar
+PartModel:122.description (L122)  EN='Amid extreme heat, the Prophet ﷺ calls for an expedition to the northern frontier against Byzantine power. The'
+     FALLBACK-EN         1: ar
+PartModel:123.description (L123)  EN='The conditions of the Tabuk expedition were brutal. Yet the believers went. This part examines the sacrifices,'
+     FALLBACK-EN         1: ar
+PartModel:124.description (L124)  EN='The Tabuk expedition exposed the hypocrites definitively. The revelation of Surah al-Tawbah. The story of the '
+     FALLBACK-EN         1: ar
+PartModel:125.description (L125)  EN="Abu Bakr leads the Hajj. Ali رضي الله عنه proclaims the verses of Bara'ah — a formal declaration that Makkah i"
+     FALLBACK-EN         1: ar
+PartModel:126.description (L126)  EN="A comprehensive examination of the Prophet's ﷺ military leadership — the rules of engagement, the treatment of"
+     FALLBACK-EN         1: ar
+PartModel:127.description (L127)  EN='The rapid and widespread acceptance of Islam following the Conquest of Makkah — how and why an entire peninsul'
+     FALLBACK-EN         1: ar
+PartModel:128.description (L128)  EN='Delegation after delegation arrives in Madinah from across Arabia. Their stories, their conversations with the'
+     FALLBACK-EN         1: ar
+PartModel:129.description (L129)  EN='A reflection on what the Prophetic mission achieved — the scale of transformation it produced in Arabia and be'
+     FALLBACK-EN         1: ar
+PartModel:130.description (L130)  EN="More than 100,000 Muslims gather for the Prophet's ﷺ only Hajj as Prophet. His Farewell Sermon. The verse comp"
+     FALLBACK-EN         1: ar
+PartModel:131.description (L131)  EN="While gravely ill, the Prophet ﷺ insists on the dispatch of Usamah's expedition. His companions' hesitation. H"
+     FALLBACK-EN         1: ar
+PartModel:132.description (L132)  EN="The illness, the final visits to companions' graves, the last sermons, the death of the Prophet ﷺ in the lap o"
+     FALLBACK-EN         1: ar
+PartModel:133.description (L133)  EN="A final portrait of the Prophet's ﷺ wives, children, and closest family — who they were, what they meant to hi"
+     FALLBACK-EN         1: ar
+
+===== reference_data =====
+WifeEntry@L78.name (L78)  EN='Khadijah bint Khuwaylid'
+     pack.phrase==EN     1: de
+WifeEntry@L79.name (L79)  EN="Sawdah bint Zam'ah"
+     pack.phrase==EN     4: fr es de tr
+WifeEntry@L80.name (L80)  EN='Aishah bint Abi Bakr'
+     pack.phrase==EN     2: es de
+WifeEntry@L81.name (L81)  EN='Hafsah bint Umar'
+     pack.phrase==EN     1: de
+WifeEntry@L82.name (L82)  EN='Zaynab bint Khuzaymah'
+     pack.phrase==EN     2: fr de
+WifeEntry@L83.name (L83)  EN='Umm Salamah'
+     pack.phrase==EN     2: sw de
+WifeEntry@L84.name (L84)  EN='Zaynab bint Jahsh'
+     pack.phrase==EN     3: fr es de
+WifeEntry@L85.name (L85)  EN='Juwayriyah bint al-Harith'
+     pack.phrase==EN     2: es de
+WifeEntry@L86.name (L86)  EN='Umm Habibah'
+     pack.phrase==EN     3: fr sw de
+WifeEntry@L87.name (L87)  EN='Safiyyah bint Huyayy'
+     pack.phrase==EN     3: fr es de
+WifeEntry@L88.name (L88)  EN='Maymunah bint al-Harith'
+     pack.phrase==EN     2: es de
+ChildEntry@L106.name (L106)  EN='Al-Qasim'
+     pack.phrase==EN     5: id ms sw es de
+ChildEntry@L106.mother (L106)  EN='Khadijah'
+     pack.phrase==EN     3: id ms sw
+ChildEntry@L107.name (L107)  EN='Zaynab'
+     pack.phrase==EN     3: fr sw de
+ChildEntry@L107.mother (L107)  EN='Khadijah'
+     pack.phrase==EN     3: id ms sw
+ChildEntry@L108.name (L108)  EN='Ruqayyah'
+     pack.phrase==EN     6: fr id ms sw es de
+ChildEntry@L108.mother (L108)  EN='Khadijah'
+     pack.phrase==EN     3: id ms sw
+ChildEntry@L109.name (L109)  EN='Umm Kulthum'
+     pack.phrase==EN     3: sw es de
+ChildEntry@L109.mother (L109)  EN='Khadijah'
+     pack.phrase==EN     3: id ms sw
+ChildEntry@L110.name (L110)  EN='Fatimah'
+     pack.phrase==EN     2: ms sw
+ChildEntry@L110.mother (L110)  EN='Khadijah'
+     pack.phrase==EN     3: id ms sw
+ChildEntry@L111.name (L111)  EN='Abdullah'
+     pack.phrase==EN     5: id ms sw de tr
+ChildEntry@L111.mother (L111)  EN='Khadijah'
+     pack.phrase==EN     3: id ms sw
+ChildEntry@L112.name (L112)  EN='Ibrahim'
+     pack.phrase==EN     6: fr id ms sw es de
+ChildEntry@L112.mother (L112)  EN='Mariyah al-Qibtiyyah'
+     pack.phrase==EN     7: fr id ms sw es de tr
+TimelineEvent@L130.date (L130)  EN='570 CE'
+     FALLBACK-EN         1: ar
+     pack.phrase==EN     4: fr ms sw bn
+TimelineEvent@L131.date (L131)  EN='576 CE'
+     FALLBACK-EN         1: ar
+     pack.phrase==EN     4: fr ms sw bn
+TimelineEvent@L132.date (L132)  EN='595 CE'
+     FALLBACK-EN         1: ar
+     pack.phrase==EN     4: fr ms sw bn
+TimelineEvent@L133.date (L133)  EN='610 CE'
+     FALLBACK-EN         1: ar
+     pack.phrase==EN     4: fr ms sw bn
+TimelineEvent@L134.date (L134)  EN='613 CE'
+     FALLBACK-EN         1: ar
+     pack.phrase==EN     4: fr ms sw bn
+TimelineEvent@L135.date (L135)  EN='615 CE'
+     FALLBACK-EN         1: ar
+     pack.phrase==EN     4: fr ms sw bn
+TimelineEvent@L136.date (L136)  EN='619 CE'
+     FALLBACK-EN         1: ar
+     pack.phrase==EN     4: fr ms sw bn
+TimelineEvent@L137.date (L137)  EN='620–621 CE'
+     FALLBACK-EN         1: ar
+     pack.phrase==EN     1: ms
+TimelineEvent@L138.date (L138)  EN='622 CE / 1 AH'
+     FALLBACK-EN         1: ar
+     pack.phrase==EN     2: fr sw
+TimelineEvent@L139.date (L139)  EN='624 CE / 2 AH'
+     FALLBACK-EN         1: ar
+     pack.phrase==EN     3: fr ms sw
+TimelineEvent@L140.date (L140)  EN='625 CE / 3 AH'
+     FALLBACK-EN         1: ar
+     pack.phrase==EN     4: fr ms sw es
+TimelineEvent@L141.date (L141)  EN='627 CE / 5 AH'
+     FALLBACK-EN         1: ar
+     pack.phrase==EN     3: fr sw es
+TimelineEvent@L142.date (L142)  EN='628 CE / 6 AH'
+     FALLBACK-EN         1: ar
+     pack.phrase==EN     3: fr sw es
+TimelineEvent@L143.date (L143)  EN='630 CE / 8 AH'
+     FALLBACK-EN         1: ar
+     pack.phrase==EN     3: fr sw es
+TimelineEvent@L144.date (L144)  EN='630 CE / 8 AH'
+     FALLBACK-EN         1: ar
+     pack.phrase==EN     3: fr sw es
+TimelineEvent@L145.date (L145)  EN='631 CE / 9 AH'
+     FALLBACK-EN         1: ar
+     pack.phrase==EN     2: fr sw
+TimelineEvent@L146.date (L146)  EN='632 CE / 10 AH'
+     FALLBACK-EN         1: ar
+     pack.phrase==EN     3: fr sw es
+TimelineEvent@L147.date (L147)  EN='632 CE / 11 AH'
+     FALLBACK-EN         1: ar
+     pack.phrase==EN     3: fr sw es
+BattleEvent@L181.date (L181)  EN='2 AH / 624 CE'
+     FALLBACK-EN         1: ar
+     pack.phrase==EN     2: sw es
+BattleEvent@L182.date (L182)  EN='3 AH / 625 CE'
+     FALLBACK-EN         1: ar
+     pack.phrase==EN     3: ms sw es
+BattleEvent@L183.date (L183)  EN='5 AH / 627 CE'
+     FALLBACK-EN         1: ar
+     pack.phrase==EN     2: sw es
+BattleEvent@L184.date (L184)  EN='6 AH / 628 CE'
+     FALLBACK-EN         1: ar
+     pack.phrase==EN     2: sw es
+BattleEvent@L185.date (L185)  EN='7 AH / 629 CE'
+     FALLBACK-EN         1: ar
+     pack.phrase==EN     3: fr sw es
+BattleEvent@L186.date (L186)  EN='7 AH / 629 CE'
+     FALLBACK-EN         1: ar
+     pack.phrase==EN     3: fr sw es
+BattleEvent@L187.date (L187)  EN='8 AH / 630 CE'
+     FALLBACK-EN         1: ar
+     pack.phrase==EN     2: sw es
+BattleEvent@L188.date (L188)  EN='8 AH / 630 CE'
+     FALLBACK-EN         1: ar
+     pack.phrase==EN     2: sw es
+BattleEvent@L189.date (L189)  EN='9 AH / 631 CE'
+     FALLBACK-EN         1: ar
+     pack.phrase==EN     3: fr sw es
+BattleEvent@L189.type (L189)  EN='Expedition'
+     pack.phrase==EN     1: de
+MiracleEntry@L216.source (L216)  EN="Qur'an"
+     pack.phrase==EN     1: sw
+MiracleEntry@L217.source (L217)  EN="Qur'an"
+     pack.phrase==EN     1: sw
+MiracleEntry@L218.source (L218)  EN="Qur'an"
+     pack.phrase==EN     1: sw
+MiracleEntry@L219.source (L219)  EN='Sahih al-Bukhari'
+     pack.phrase==EN     3: ms sw de
+MiracleEntry@L220.source (L220)  EN='Sahih al-Bukhari'
+     pack.phrase==EN     3: ms sw de
+MiracleEntry@L221.source (L221)  EN='Sahih al-Bukhari'
+     pack.phrase==EN     3: ms sw de
+MiracleEntry@L222.source (L222)  EN='Sahih al-Bukhari'
+     pack.phrase==EN     3: ms sw de
+MiracleEntry@L223.source (L223)  EN='Sahih Muslim'
+     pack.phrase==EN     3: ms sw de
+MiracleEntry@L224.source (L224)  EN='Sahih Muslim'
+     pack.phrase==EN     3: ms sw de
+MiracleEntry@L225.source (L225)  EN="Qur'an"
+     pack.phrase==EN     1: sw
+TermEntry@L251.arabic (L251)  EN='سيرة'
+     FALLBACK-EN        14: ar fr id ms zh ru sw es de tr hi ur bn fa
+TermEntry@L251.transliteration (L251)  EN='Seerah'
+     FALLBACK-EN         1: ar
+     pack.phrase==EN     6: fr id ms sw es de
+TermEntry@L252.arabic (L252)  EN='نبي'
+     FALLBACK-EN        14: ar fr id ms zh ru sw es de tr hi ur bn fa
+TermEntry@L252.transliteration (L252)  EN='Nabi'
+     FALLBACK-EN         1: ar
+     pack.phrase==EN     4: fr id ms de
+TermEntry@L253.arabic (L253)  EN='رسول'
+     FALLBACK-EN        14: ar fr id ms zh ru sw es de tr hi ur bn fa
+TermEntry@L253.transliteration (L253)  EN='Rasul'
+     FALLBACK-EN         1: ar
+     pack.phrase==EN     4: id ms sw de
+TermEntry@L254.arabic (L254)  EN='وحي'
+     FALLBACK-EN        14: ar fr id ms zh ru sw es de tr hi ur bn fa
+TermEntry@L254.transliteration (L254)  EN='Wahy'
+     FALLBACK-EN         1: ar
+     pack.phrase==EN     5: fr ms sw es de
+TermEntry@L255.arabic (L255)  EN='صحابة'
+     FALLBACK-EN        14: ar fr id ms zh ru sw es de tr hi ur bn fa
+TermEntry@L255.transliteration (L255)  EN='Sahabah'
+     FALLBACK-EN         1: ar
+     pack.phrase==EN     3: fr ms es
+TermEntry@L256.arabic (L256)  EN='هجرة'
+     FALLBACK-EN        14: ar fr id ms zh ru sw es de tr hi ur bn fa
+TermEntry@L256.transliteration (L256)  EN='Hijrah'
+     FALLBACK-EN         1: ar
+     pack.phrase==EN     3: id ms sw
+TermEntry@L257.arabic (L257)  EN='جاهلية'
+     FALLBACK-EN        14: ar fr id ms zh ru sw es de tr hi ur bn fa
+TermEntry@L257.transliteration (L257)  EN='Jahiliyyah'
+     FALLBACK-EN         1: ar
+     pack.phrase==EN     5: fr ms sw es de
+TermEntry@L258.arabic (L258)  EN='قريش'
+     FALLBACK-EN        14: ar fr id ms zh ru sw es de tr hi ur bn fa
+TermEntry@L258.transliteration (L258)  EN='Quraysh'
+     FALLBACK-EN         1: ar
+     pack.phrase==EN     3: fr es de
+TermEntry@L259.arabic (L259)  EN='كعبة'
+     FALLBACK-EN        14: ar fr id ms zh ru sw es de tr hi ur bn fa
+TermEntry@L259.transliteration (L259)  EN="Ka'bah"
+     FALLBACK-EN         1: ar
+     pack.phrase==EN     2: id de
+TermEntry@L260.arabic (L260)  EN='مسجد'
+     FALLBACK-EN        14: ar fr id ms zh ru sw es de tr hi ur bn fa
+TermEntry@L260.transliteration (L260)  EN='Masjid'
+     FALLBACK-EN         1: ar
+     pack.phrase==EN     3: id ms sw
+TermEntry@L261.arabic (L261)  EN='سنة'
+     FALLBACK-EN        14: ar fr id ms zh ru sw es de tr hi ur bn fa
+TermEntry@L261.transliteration (L261)  EN='Sunnah'
+     FALLBACK-EN         1: ar
+     pack.phrase==EN     3: id ms sw
+TermEntry@L262.arabic (L262)  EN='حديث'
+     FALLBACK-EN        14: ar fr id ms zh ru sw es de tr hi ur bn fa
+TermEntry@L262.transliteration (L262)  EN='Hadith'
+     FALLBACK-EN         1: ar
+     pack.phrase==EN     2: fr de
+TermEntry@L263.arabic (L263)  EN='إسلام'
+     FALLBACK-EN        14: ar fr id ms zh ru sw es de tr hi ur bn fa
+TermEntry@L263.transliteration (L263)  EN='Islam'
+     FALLBACK-EN         1: ar
+     pack.phrase==EN     4: fr id ms de
+TermEntry@L263.category (L263)  EN='Religion'
+     pack.phrase==EN     2: fr de
+TermEntry@L264.arabic (L264)  EN='ايمان'
+     FALLBACK-EN        14: ar fr id ms zh ru sw es de tr hi ur bn fa
+TermEntry@L264.transliteration (L264)  EN='Iman'
+     FALLBACK-EN         1: ar
+     pack.phrase==EN     4: fr id ms de
+TermEntry@L264.category (L264)  EN='Religion'
+     pack.phrase==EN     2: fr de
+TermEntry@L265.arabic (L265)  EN='دعوة'
+     FALLBACK-EN        14: ar fr id ms zh ru sw es de tr hi ur bn fa
+TermEntry@L265.transliteration (L265)  EN="Da'wah"
+     FALLBACK-EN         1: ar
+     pack.phrase==EN     4: fr sw es de
+TermEntry@L266.arabic (L266)  EN='شهادة'
+     FALLBACK-EN        14: ar fr id ms zh ru sw es de tr hi ur bn fa
+TermEntry@L266.transliteration (L266)  EN='Shahada'
+     FALLBACK-EN         1: ar
+     pack.phrase==EN     5: fr ms sw es de
+TermEntry@L266.category (L266)  EN='Religion'
+     pack.phrase==EN     2: fr de
+TermEntry@L267.arabic (L267)  EN='غزوة'
+     FALLBACK-EN        14: ar fr id ms zh ru sw es de tr hi ur bn fa
+TermEntry@L267.transliteration (L267)  EN='Ghazwah'
+     FALLBACK-EN         1: ar
+     pack.phrase==EN     6: fr id ms sw es de
+TermEntry@L268.arabic (L268)  EN='سرية'
+     FALLBACK-EN        14: ar fr id ms zh ru sw es de tr hi ur bn fa
+TermEntry@L268.transliteration (L268)  EN='Sariyyah'
+     FALLBACK-EN         1: ar
+     pack.phrase==EN     5: id ms sw de tr
+TermEntry@L269.arabic (L269)  EN='أنصار'
+     FALLBACK-EN        14: ar fr id ms zh ru sw es de tr hi ur bn fa
+TermEntry@L269.transliteration (L269)  EN='Ansar'
+     FALLBACK-EN         1: ar
+     pack.phrase==EN     4: fr id ms de
+TermEntry@L270.arabic (L270)  EN='مهاجرون'
+     FALLBACK-EN        14: ar fr id ms zh ru sw es de tr hi ur bn fa
+TermEntry@L270.transliteration (L270)  EN='Muhajirun'
+     FALLBACK-EN         1: ar
+     pack.phrase==EN     5: fr ms sw es de
+PersonEntry@L302.name (L302)  EN='Abu Bakr al-Siddiq ؓ'
+     pack.phrase==EN     3: sw es de
+PersonEntry@L303.name (L303)  EN='Umar ibn al-Khattab ؓ'
+     pack.phrase==EN     4: ms sw es de
+PersonEntry@L304.name (L304)  EN='Uthman ibn Affan ؓ'
+     pack.phrase==EN     3: sw es de
+PersonEntry@L305.name (L305)  EN='Ali ibn Abi Talib ؓ'
+     pack.phrase==EN     4: fr sw es de
+PersonEntry@L306.name (L306)  EN='Talha ibn Ubaydullah ؓ'
+     pack.phrase==EN     4: fr sw es de
+PersonEntry@L307.name (L307)  EN='al-Zubayr ibn al-Awwam ؓ'
+     pack.phrase==EN     5: fr ms sw es de
+PersonEntry@L308.name (L308)  EN='Abdur Rahman ibn Awf ؓ'
+     pack.phrase==EN     5: fr ms sw es de
+PersonEntry@L309.name (L309)  EN="Sa'd ibn Abi Waqqas ؓ"
+     pack.phrase==EN     5: fr ms sw es de
+PersonEntry@L310.name (L310)  EN='Said ibn Zayd ؓ'
+     pack.phrase==EN     1: es
+PersonEntry@L311.name (L311)  EN='Abu Ubayda ibn al-Jarrah ؓ'
+     pack.phrase==EN     4: ms sw es de
+PersonEntry@L312.name (L312)  EN='Khadijah bint Khuwaylid ؓ'
+     pack.phrase==EN     4: fr zh es de
+PersonEntry@L313.name (L313)  EN='Aishah bint Abi Bakr ؓ'
+     pack.phrase==EN     2: es de
+PersonEntry@L314.name (L314)  EN='Fatimah al-Zahra ؓ'
+     pack.phrase==EN     5: fr id ms sw de
+PersonEntry@L315.name (L315)  EN='Hamzah ibn Abd al-Muttalib ؓ'
+     pack.phrase==EN     5: fr ms sw es de
+PersonEntry@L316.name (L316)  EN='Al-Abbas ibn Abd al-Muttalib ؓ'
+     pack.phrase==EN     5: fr ms sw es de
+PersonEntry@L317.name (L317)  EN='Bilal ibn Rabah ؓ'
+     pack.phrase==EN     6: fr ms sw es de tr
+PersonEntry@L318.name (L318)  EN='Sumayya bint Khayyat ؓ'
+     pack.phrase==EN     5: fr zh sw es de
+PersonEntry@L319.name (L319)  EN="Mus'ab ibn Umayr ؓ"
+     pack.phrase==EN     4: fr sw es de
+PersonEntry@L320.name (L320)  EN='Abu Sufyan ibn Harb ؓ'
+     pack.phrase==EN     4: ms sw es de
+PersonEntry@L321.name (L321)  EN='Khalid ibn al-Walid ؓ'
+     pack.phrase==EN     5: fr ms sw es de
+PlaceEntry@L348.name (L348)  EN='Makkah al-Mukarramah'
+     pack.phrase==EN     3: id ms sw
+PlaceEntry@L349.name (L349)  EN='Madinah al-Munawwarah'
+     pack.phrase==EN     2: id ms
+PlaceEntry@L350.name (L350)  EN='Al-Masjid al-Haram'
+     pack.phrase==EN     4: ms sw es de
+PlaceEntry@L351.name (L351)  EN='Al-Masjid al-Nabawi'
+     pack.phrase==EN     5: id ms sw es de
+PlaceEntry@L355.name (L355)  EN='Badr'
+     pack.phrase==EN     4: fr sw es de
+PlaceEntry@L356.name (L356)  EN='Uhud'
+     pack.phrase==EN     6: id ms sw es de tr
+PlaceEntry@L358.name (L358)  EN='Hudaybiyyah'
+     pack.phrase==EN     6: fr id ms sw es de
+PlaceEntry@L359.name (L359)  EN='Khaybar'
+     pack.phrase==EN     4: fr ms sw de
+PlaceEntry@L360.name (L360)  EN="Ta'if"
+     pack.phrase==EN     3: ms sw tr
+PlaceEntry@L361.name (L361)  EN='Abyssinia (Ethiopia)'
+     pack.phrase==EN     2: ms sw
+PlaceEntry@L362.name (L362)  EN='Jerusalem (Al-Quds)'
+     pack.phrase==EN     3: ms sw de

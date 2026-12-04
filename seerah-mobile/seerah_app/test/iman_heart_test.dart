@@ -87,46 +87,28 @@ void main() {
       expect(_heart.today.isFull, isFalse);
     });
 
-    test('the five prayers fill most of it, and not all of it', () async {
+    test('the five prayers fill half of it, and not all of it', () async {
       for (final prayer in SalahPrayer.values) {
         await _heart.setPrayer(prayer.name, true);
       }
-      expect(_heart.today.points, 80);
+      expect(_heart.today.points, 50);
+      expect(_heart.today.fill, 0.5);
       expect(_heart.today.isFull, isFalse);
       // Marking the same prayer again adds nothing.
       await _heart.setPrayer('fajr', true);
-      expect(_heart.today.points, 80);
+      expect(_heart.today.points, 50);
     });
 
-    test('the five prayers and one other act of worship fill it', () async {
-      Future<void> prayAll() async {
-        for (final prayer in SalahPrayer.values) {
-          await _heart.setPrayer(prayer.name, true);
-        }
+    test('the other worship fills the half the prayers do not', () async {
+      for (final prayer in SalahPrayer.values) {
+        await _heart.setPrayer(prayer.name, true);
       }
-
-      await prayAll();
       for (var i = 0; i < ImanHeartRules.verseGoal; i++) {
         await _heart.addVerse();
       }
-      expect(_heart.today.isFull, isTrue);
-
-      _heart.resetForTest();
-      await prayAll();
       await _heart.addTasbeehRound();
       await _heart.addTasbeehRound();
-      expect(_heart.today.isFull, isTrue);
-
-      _heart.resetForTest();
-      await prayAll();
       await _heart.addLesson(15);
-      expect(_heart.today.isFull, isTrue);
-
-      _heart.resetForTest();
-      await prayAll();
-      for (final person in ['a', 'b', 'c']) {
-        await _heart.addDuaPerson(person);
-      }
       expect(_heart.today.isFull, isTrue);
     });
 
@@ -187,7 +169,7 @@ void main() {
       _heart.clock = () => DateTime(2026, 12, 3, 21);
       await _heart.setPrayer('isha', true);
       await _heart.addLesson(15);
-      expect(_heart.today.points, 36);
+      expect(_heart.today.points, 30);
 
       // Reopening the app the same day keeps it.
       final saved = (await SharedPreferences.getInstance()).getString(
@@ -197,7 +179,7 @@ void main() {
       SharedPreferences.setMockInitialValues({'iman_heart_day_v1': saved!});
       _heart.clock = () => DateTime(2026, 12, 3, 23, 59);
       await _heart.load();
-      expect(_heart.today.points, 36);
+      expect(_heart.today.points, 30);
       expect(_heart.untilMidnight, const Duration(minutes: 1));
 
       // After midnight it is empty.
@@ -293,7 +275,14 @@ void main() {
           }
         });
         await _settle(tester);
-        await tester.runAsync(() => _heart.addLesson(15));
+        await tester.runAsync(() async {
+          for (var i = 0; i < ImanHeartRules.verseGoal; i++) {
+            await _heart.addVerse();
+          }
+          await _heart.addTasbeehRound();
+          await _heart.addTasbeehRound();
+          await _heart.addLesson(15);
+        });
         await _settle(tester);
         expect(_heart.today.isFull, isTrue);
         expect(tester.takeException(), isNull, reason: theme.id);
@@ -372,9 +361,15 @@ void main() {
             expect(row, findsOneWidget);
           }
 
-          // Full heart shows the full message.
+          // Full heart shows the full message. Prayers are half, so the
+          // other worship has to fill the rest.
           await tester.runAsync(() async {
             await _heart.setPrayer('isha', true);
+            for (var i = 0; i < ImanHeartRules.verseGoal; i++) {
+              await _heart.addVerse();
+            }
+            await _heart.addTasbeehRound();
+            await _heart.addTasbeehRound();
             await _heart.addLesson(15);
           });
           await _settle(tester);

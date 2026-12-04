@@ -1,0 +1,120 @@
+== sw p20 Q7 vs en ==
+  en: Which accusation did the Quraysh finally agree to spread among the pilgrims? | ['That he was a poet', 'That he was mad', 'That he was a soothsayer', 'That he was a sorcerer'] | correct='That he was a sorcerer'
+  sw: Ni shutuma gani hatimaye Maquraishi walikubali kuenezwa miongoni mwa mahujaji? | ['Kwamba alikuwa mshairi', 'Kwamba alikuwa wazimu', 'Kwamba alikuwa mchawi', 'Kwamba alikuwa mchawi'] | correct='Kwamba alikuwa mchawi'
+== zh duplicate-option questions vs en ==
+  p3 Q10 en: In which surah is the incident of the Elephant mentioned? | ['Surah al-Fil', 'Surah al-Kawthar', 'Surah Quraysh', 'Surah al-Nasr'] | correct='Surah al-Fil'
+  p3 Q10 zh: 哪一章提到了大象事件？ | ['古兰经', '考萨古兰经', '古莱什古兰经', '古兰经'] | correct='古兰经'
+  p15 Q13 en: Which surah is mentioned as being among the early chapters revealed? | ['Surah al-Duha', 'Surah al-Mulk', 'Surah al-Kahf', 'Surah Maryam'] | correct='Surah al-Duha'
+  p15 Q13 zh: 哪一章被提到是在早期揭示的章节中？ | ['杜哈章', '古兰经', '古兰经', '玛利亚古兰经'] | correct='杜哈章'
+  p19 Q2 en: Which surah contains the verse "And warn your closest kindred" according to the text? | ['Sūrah al-Fātiḥah', 'Sūrah ash-Shuʿarā’', 'Sūrah al-Ikhlāṣ', 'Sūrah al-Baqarah'] | correct='Sūrah ash-Shuʿarā’'
+  p19 Q2 zh: 根据文本，哪一章包含“警告你最亲近的亲属”这节经文？ | ['法蒂赫章', 'Sūrah ash-Shuʿarā’', '古兰经', '古兰经'] | correct='Sūrah ash-Shuʿarā’'
+== bn p46 Q7 en ==
+  {"question_number": 7, "question": "Who called out, leading a group of Muslims to gather around Umayyah ibn Khalaf and his son?", "options": ["ʿUmar ibn al-Khaṭṭāb", "Bilāl", "Saʿd ibn Muʿādh", "Musʿab ibn ʿUmayr"], "correct_answer": "Bilāl", "explanation": "The text says that a group of Muslims gathered around in response to Bilāl’s call.", "tags": ["Badr", "Bilāl", "Umayyah ibn Khalaf", "battle-
+== tr p28 Q9 en ==
+  {"question_number": 9, "question": "During which times did the Prophet continue to pray at the Kaabah?", "options": ["During the sacred months", "Only during Ramadan", "Only at night", "After the boycott ended"], "correct_answer": "During the sacred months", "explanation": "The passage says the Prop
+== counts of empty quiz fields per lang/part (prod) ==
+  tr p28: 13 questions; empty options 14, empty question text 5, empty correct_answer 3
+  tr p31: 15 questions; empty options 2, empty question text 0, empty correct_answer 1
+  bn p46: 14 questions; empty options 9, empty question text 0, empty correct_answer 1
+  bn p76: 14 questions; empty options 1, empty question text 0, empty correct_answer 0
+  bn p83: 14 questions; empty options 1, empty question text 0, empty correct_answer 0
+  bn p84: 15 questions; empty options 1, empty question text 0, empty correct_answer 1
+== empty flashcard sides per lang/part (prod, full deck) ==
+  id p10: 19 cards; empty front 0, empty back 6
+  tr p28: 31 cards; empty front 1, empty back 2
+  tr p32: 45 cards; empty front 6, empty back 6
+  tr p35: 25 cards; empty front 0, empty back 2
+  tr p52: 26 cards; empty front 0, empty back 1
+  tr p53: 34 cards; empty front 0, empty back 1
+== mojibake ==
+  fr p56 flashcards: 12 x U+FFFD; ['_number": 61, "side1": "Qui Hanzala ibn Abî ʿ�\\u001amir atteignit-il au combat ?", "side2":', '": 63, "side1": "Qui frappa Hanzala ibn Abî ʿ�\\u001amir et le tua ?", "side2": "Shaddâd ibn']
+      head rev has 12 x U+FFFD
+  sw p78 flashcards: 3 x U+FFFD; ['limpa nani bendera pale Khaybar?", "side2": "�Ali ibn Abi Ṭālib [r].", "tags": ["seerah", "', 'limpa nani bendera pale Khaybar?", "side2": "�Ali ibn Abi Ṭālib [r].", "tags": ["seerah", "']
+      head rev has 3 x U+FFFD
+  sw p78 facts: 31 x U+FFFD; ['ya tatu.\\nWalienda Khaybar wakisafiri usiku.\\n ������������������������������� aliimba aya za rajaz ili kuwahimiza juu ya n']
+      head rev has 0 x U+FFFD
+  sw p79 facts: 22 x U+FFFD; [' kwa watetezi wa Na’im akiitisha vita moja.\\n ����������������������﴾\\nUpanga wa Amir ukamjia juu yake na kumjeruh']
+      head rev has 0 x U+FFFD
+  sw p100 facts: 1 x U+FFFD; ['a huko Madina miezi kadhaa baada ya Hijrah.\\n �Aisha alikuwa bikira pekee aliyemuoa.\\nKwa mar']
+      head rev has 0 x U+FFFD
+  en p78 facts verse line: ['to the north of Madinah.\\nAfter the Treaty of al-Hudaybiyah, Quraysh had entered into a truce with the Muslims.\\nKhaybar was ']
+== honorific tokens in English ==
+  \[pbuh\]: prod 28 parts [38, 40, 42, 44, 46, 48, 49, 51, 52, 53, 54, 55, 57, 59, 60, 63, 64, 65, 66, 68, 72, 75, 77, 78, 79, 81, 83, 85] | head 26 parts
+  \[R\]: prod 7 parts [37, 38, 40, 43, 44, 45, 46] | head 6 parts
+  \[r\]: prod 7 parts [65, 78, 79, 80, 81, 82, 83] | head 7 parts
+  \[as\]: prod 1 parts [65] | head 1 parts
+  e.g. ['At midday the Prophet [pbuh] went, with his face covered, to the house of Abu Bakr [R] a']
+  e.g. ['e Prophet ﷺ arranged a careful departure: Ali ibn Abi Talib [R] slept in his bed; a support network provided intelligence a']
+  XSawsx id prod parts [21, 25, 29, 44, 58, 87, 96, 99, 100] head parts [21, 25, 29, 44, 58, 87, 96, 99, 100] e.g. ['nita Pengikat Nabi\\n\\nSelain istri-istrinya, Nabi XSawsx mempunyai budak-budak wanita yang diijinkan oleh ']
+== hi hijra ==
+  prod 21 parts [17, 23, 24, 27, 32, 33, 35, 36, 37, 38, 39, 43, 50, 52, 82, 86, 87, 92, 94, 95, 97]; head 21; total occurrences 38 e.g. ['लिए सावधानीपूर्वक प्रबंधन की आवश्यकता थी।\\n\\nयह पाठ हिजड़ा के बाद दूसरे वर्ष की दो प्रमुख घटनाओं को शामिल कर']
+== de n. Chr. ==
+  de: ['# Strategische Konsolidierung Arabiens im neunten Jahr n. Chr.\\n\\n## Unterrichtszweck\\n- Zeichnen Sie auf, wie die Führung vo']
+  en: ['# Strategic Consolidation of Arabia in the Ninth Year A.H.\\n\\n## Lesson Purpose\\n- Map how leadership from Madīnah combin']
+== Isra -> Israel ==
+  zh parts [18, 100]: ['"}, {"question_number": 2, "question": "关于先知在以色列礼拜前的祈祷，经文怎么说？", "options": ["他没有在《以色列报》面前祈祷",']
+  hi parts [18, 45, 78]: ['िपोर्टों से संकेत मिलता है कि नाइट जर्नी (अल-इज़राइल वाल-मिराज) के दौरान पांच दैनिक प्रार्थनाओं क']
+  ur parts [18, 45, 100]: ['یں متن کیا کہتا ہے؟", "options": ["اس نے بنی اسرائیل سے پہلے نماز نہیں پڑھی", "وہ صرف جمعہ کے دن ']
+  tr parts [45, 78, 100]: ["bir konuşma yaptı ve onların sadakatini Banû İsrail'in sadakatiyle karşılaştırdı ve şöyle dedi: "]
+  fa parts [100]: ['.\\nصفیه دختر حوی بن اخطاب بود.\\nصافیه از بنی اسرائیل بود.\\nحویّ بن اخطب از پیشوایان بنی نضیر بود.']
+  ru parts [100]: ['черью Хуяйя ибн Ахтаба.\\nСафия была из детей Израиля.\\nХуай ибн Ахтаб был лидером Бани Надира.\\n']
+  en p34: ['kkah. This event, consisting of the Night Journey (Isra) from Makkah to Jerusalem and the subsequent Ascen']
+  en p18: ['were formally obligated during the Night Journey (al-Isrā’ wa’l-Miʿrāj), serving as a distinguishing featur']
+== Apocalypse ==
+  es p15: ['# El inicio del Apocalipsis: una síntesis de los primeros acontecimientos\\n\\n##']
+  zh p15: ['# 启示录的开始：早期事件的综合\\n\\n## 课程概述\\n\\n这些注释总结了《', '卡认出了山洞里的访客，并说道：“这是真主派遣给穆萨的那穆斯（启示录的持有者）。”\\n  - 瓦拉卡还预言了未来的苦难，预言先知自']
+== id part 15 (free) errors, prod vs head ==
+  'khitan Nabi SAW' prod: ['tiwa mendasar pada awal turunnya wahyu Al-Qur’an: khitan Nabi SAW, turunnya wahyu pertama di Hira, jeda, dimulainya'] | head: []
+  'muncullah bidadari' prod: ['Pertemuan Malaikat:\\n  - Saat berada di dalam gua, muncullah bidadari dan mengeluarkan perintah: “Bacalah.”\\n  - Nabi ﷺ '] | head: []
+  'AKU AKU AKU' prod: ["a dan membacakan ayat pertama Surat al-'Alaq.\\n\\n## AKU AKU AKU. Dampak Segera dan Dukungan Penting\\n\\nPengalaman i"] | head: []
+  '##IV' prod: ['ihat hari itu, tapi meninggal tak lama kemudian.\\n\\n##IV. Dimulainya Kembali Wahyu dan Panggilan Publik\\n\\nS'] | head: ['ihat hari itu, tapi meninggal tak lama kemudian.\\n\\n##IV. Dimulainya Kembali Wahyu dan Panggilan Publik\\n\\nS']
+  en: ['beginning of Qur’anic revelation: the Prophet’s ﷺ seclusion, the first revelation in Hira, the pause, the resumption wit', ' The Angelic Encounter:\\n  - While in the cave, an angel appeared and issued a command: “Read.”\\n  - The Pr']
+== headings without space / fullwidth: totals ==
+  prod no-space headings: {'id': 39, 'zh': 16, 'ru': 1, 'sw': 97, 'es': 95, 'tr': 28, 'hi': 16, 'ur': 30, 'bn': 7, 'fa': 7}
+  prod fullwidth headings: {'zh': 61}
+  head no-space headings: {'id': 39, 'zh': 16, 'ru': 1, 'sw': 97, 'es': 95, 'tr': 28, 'hi': 16, 'ur': 30, 'bn': 7, 'fa': 7}
+  head fullwidth headings: {'zh': 61}
+== 'Important Terms' heading translations (part 15) ==
+  en: ## Important Terms | ## Key Takeaways
+  ar: ## مصطلحات مهمة | ## أهم الخلاصات
+  fr: ## Termes Importants | ## Points Clés à Retenir
+  id: ## Ketentuan Penting | ## Poin Penting
+  ms: ## Syarat Penting | ## Ambilan Utama
+  zh: ## 重要条款 | ## 要点
+  ru: ## Важные условия | ## Ключевые выводы
+  sw: ## Masharti Muhimu | ## Mambo Muhimu ya Kuchukua
+  es: ## Términos importantes | ## Conclusiones clave
+  de: ## Wichtige Begriffe | ## Wichtige Erkenntnisse
+  tr: ## Önemli Şartlar | ## Temel Çıkarımlar
+  hi: ## महत्वपूर्ण शर्तें | ## चाबी छीनना
+  ur: ## اہم شرائط | ## اہم نکات
+  bn: ## গুরুত্বপূর্ণ শর্তাবলী | ## মূল টেকওয়ে
+  fa: ## شرایط مهم | ## نکات کلیدی
+== tr p31 ==
+  tr lines 56 chars 4413; en lines 86 chars 7846; tr facts lines 26 vs en 40; tail="a bildirildi. Kur'an şunu kaydeder:\n\n\n\n\n\n\n\n\n\n---\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n---\n\n## Önemli Şartlar\n\n\n\n---\n\n## Temel Çıkarımlar\n\n"
+  blank-line runs in tr briefings (>=6 newlines) parts: [31]
+  tr parts with long blank runs: [31]
+== quiz: all-A parts in English ==
+  p5: 13 questions, correct positions AAAAAAAAAAAAA
+  p10: 14 questions, correct positions AAAAAAAAAAAAAA
+  p11: 14 questions, correct positions AAAAAAAAAAAAAA
+  p14: 13 questions, correct positions AAAAAAAAAAAAA
+  p16: 15 questions, correct positions AAAAAAAAAAAAAAA
+  p21: 14 questions, correct positions AAAAAAAAAAAAAA
+  p28: 13 questions, correct positions AAAAAAAAAAAAA
+  p65: 14 questions, correct positions AAAAAAAAAAAAAA
+  p74: 10 questions, correct positions AAAAAAAAAA
+  p76: 14 questions, correct positions AAAAAAAAAAAAAA
+  p84: 15 questions, correct positions AAAAAAAAAAAAAAA
+  p96: 10 questions, correct positions AAAAAAAAAA
+  p98: 14 questions, correct positions AAAAAAAAAAAAAA
+== mobile regrade simulation examples ==
+  ar part15=0% part1=0% ;   fr part15=21% part1=0% ;   de part15=14% part1=0% ;   bn part15=0% part1=0% ; 
+  fr best part: ('11', 71)
+== glued facts example p15 id (live) ==
+  ['kan diri ke Gua Hira selama beberapa malam sekaligus dengan bekalnya.Menurut riwayat Aisyah dalam dua Shahih, beliau akan kembali kepada']
+== broken table sw p6 ==
+  [' kimila wa majukumu ya kijamii na kidini.\\n\\n| Ukoo | Wajibu |\\n>>\\n| Banu Jumah | Kura kwa ajili ya sanamu.                    ']
+  en: ['    | Responsibility                                       |\\n|---------------|--------------------------------------------------------|\\n| Banu Jumah    | Casting lots for the idols.               ']
+== lesson glued list items: count per lang (prod) ==
+  {'id': 73, 'ms': 72, 'zh': 73, 'ru': 75, 'sw': 73, 'es': 76, 'de': 73, 'tr': 73, 'hi': 72, 'ur': 74, 'bn': 74, 'fa': 74}

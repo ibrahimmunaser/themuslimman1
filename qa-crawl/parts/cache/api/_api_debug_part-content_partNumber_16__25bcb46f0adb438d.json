@@ -1,0 +1,1 @@
+{"path": "/api/debug/part-content?partNumber=16", "status": 403, "headers": {"content-type": "application/json", "cache-control": "public, max-age=0, must-revalidate", "x-vercel-cache": "MISS"}, "body": "{\"error\":\"Not available\"}", "fetched_at": 1796057393.769141}

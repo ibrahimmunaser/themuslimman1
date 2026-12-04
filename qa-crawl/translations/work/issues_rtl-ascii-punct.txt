@@ -1,0 +1,41 @@
+rtl-ascii-punct: 9
+by lang: {'ur': 7, 'ar': 1, 'fa': 1}
+by source: {'pack.phrases': 4, 'salah._p': 1, 'salah.extraPhrases': 3, 'reference_data': 1}
+
+[ur] pack.phrases | 313 Muslims against 1,000 Qurayshi fighters on the plains of Badr. The | L0
+   EN: 313 Muslims against 1,000 Qurayshi fighters on the plains of Badr. The divine intervention, the turning points, and why this battle is the single most important military event in the Seerah.
+   ur: 313 مسلمان 1,000 قریشی جنگجوؤں کے خلاف میدان بدر میں۔ الہی مداخلت، اہم موڑ، اور یہ جنگ کیوں سیرۃ میں واحد سب سے اہم فوجی واقعہ ہے۔
+   -> ASCII punctuation , in ur text (expected ؟ ، ؛)
+[ur] pack.phrases | A coalition of 10,000 lays siege to Madinah. Salman al-Farisi's trench | L0
+   EN: A coalition of 10,000 lays siege to Madinah. Salman al-Farisi's trench. The near-betrayal by Banu Quraydhah. The wind of Allah that ended the siege.
+   ur: 10,000 کے اتحاد نے مدینہ کا محاصرہ کر لیا۔ سلمان الفارسی کی خندق بنو قریظہ کی طرف سے قریب ترین خیانت۔ اللہ کی وہ ہوا جس نے محاصرہ ختم کر دیا۔
+   -> ASCII punctuation , in ur text (expected ؟ ، ؛)
+[ur] pack.phrases | More than 100,000 Muslims gather for the Prophet's ﷺ only Hajj as Prop | L0
+   EN: More than 100,000 Muslims gather for the Prophet's ﷺ only Hajj as Prophet. His Farewell Sermon. The verse completing the religion. The silent awareness that the end was near.
+   ur: 100,000 سے زیادہ مسلمان صرف پیغمبر کے ﷺ حج کے لئے جمع ہیں۔ ان کا الوداعی خطبہ۔ دین کی تکمیل کرنے والی آیت۔ خاموش آگاہی کہ انجام قریب تھا۔
+   -> ASCII punctuation , in ur text (expected ؟ ، ؛)
+[ur] pack.phrases | The Prophet ﷺ entered Makkah with 10,000 — and forgave almost everyone | L0
+   EN: The Prophet ﷺ entered Makkah with 10,000 — and forgave almost everyone.
+   ur: پیغمبر ﷺ 10,000 کے ساتھ مکہ میں داخل ہوئے - اور تقریباً سب کو معاف کر دیا۔
+   -> ASCII punctuation , in ur text (expected ؟ ، ؛)
+[ur] salah._p | Search any city or town worldwide.
+Over 170,000 places available offli | L638
+   EN: Search any city or town worldwide.\nOver 170,000 places available offline.
+   ur: دنیا کا کوئی بھی شہر تلاش کریں۔\n170,000 سے زائد مقامات آف لائن دستیاب۔
+   -> ASCII punctuation , in ur text (expected ؟ ، ؛)
+[ar] salah.extraPhrases | Try "Springfield, Illinois" or "Detroit USA". Works offline. | L440
+   EN: Try "Springfield, Illinois" or "Detroit USA". Works offline.
+   ar: جرّب "Springfield, Illinois" أو "Detroit USA". يعمل دون اتصال.
+   -> ASCII punctuation , in ar text (expected ؟ ، ؛)
+[ur] salah.extraPhrases | Try "Springfield, Illinois" or "Detroit USA". Works offline. | L440
+   EN: Try "Springfield, Illinois" or "Detroit USA". Works offline.
+   ur: "Springfield, Illinois" یا "Detroit USA" آزمائیں۔ آف لائن کام کرتا ہے۔
+   -> ASCII punctuation , in ur text (expected ؟ ، ؛)
+[fa] salah.extraPhrases | Try "Springfield, Illinois" or "Detroit USA". Works offline. | L440
+   EN: Try "Springfield, Illinois" or "Detroit USA". Works offline.
+   fa: "Springfield, Illinois" یا "Detroit USA" را امتحان کنید. آفلاین کار می‌کند.
+   -> ASCII punctuation , in fa text (expected ؟ ، ؛)
+[ur] reference_data | BattleEvent@L187.significance | L187
+   EN: The Prophet ﷺ entered Makkah with 10,000 — and forgave almost everyone.
+   ur: پیغمبر ﷺ 10,000 کے ساتھ مکہ میں داخل ہوئے - اور تقریباً سب کو معاف کر دیا۔
+   -> ASCII punctuation , in ur text (expected ؟ ، ؛)

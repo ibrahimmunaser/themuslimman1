@@ -1,0 +1,287 @@
+--- SUSPECT ---
+p1 briefing [wrong peninsula] irah Arab dan penduduknya.  ### Lokasi dan Batas  Semenanjung merupakan daratan luas yang menjadi titik pertemuan berbagai
+p1 briefing [wrong peninsula] it dengan gurun dan tanah tandus; diterapkan pada Semenanjung dan penduduknya. - **ash-Shām**: Suriah Raya, wilayah perbat
+p1 facts [wrong peninsula] persegi. Medan dan otonomi: Gurun dan medan keras Semenanjung itu membatasi kendali asing dan menopang otonomi setempat. P
+p3 facts [hug/embrace] D., Dhu Nawas, seorang penguasa Himyar yang telah memeluk Yudaisme, melancarkan kampanye terhadap orang-orang Kristen
+p6 briefing [visitation]   - **Kaabah**: Rumah Suci di Makkah, titik fokus ziarah. - **Haram**: Kawasan suci di sekitar Ka'bah dengan kesucia
+p6 briefing [visitation] arga-keluarga tertentu untuk mempertahankan peran ziarah yang mereka pegang sebelumnya:  - an-Nusaa - Safwan - Adwan
+p7 briefing [visitation] llah. - Imitasi Ritualistik:   - Melakukan ritual ziarah di sekitar berhala, termasuk bentuk pradaksina (ṭawāf).   -
+p8 briefing [hug/embrace] Yaman oleh penguasa Himyarite Asad Abi Karb, yang memeluk agama tersebut setelah kampanye di Yathrib. Keturunannya, Y
+p8 briefing [visitation]  lahiriah dari tradisi Ibrahim (Abraham), seperti ziarah (**haji**) dan mengelilingi **Kaabah** (**tawaf**), praktik
+p8 briefing [visitation] angun sebuah gereja besar dalam upaya mengalihkan ziarah Arab dari Ka'bah di Makkah. Penguasa mereka, Abraha, berusa
+p8 briefing [church] agama tersebut. Bangsa Abyssinia membangun sebuah gereja besar dalam upaya mengalihkan ziarah Arab dari Ka'bah di Ma
+p8 facts [hug/embrace] ara menuju Yathrib, bertemu ulama Yahudi di sana, memeluk Yudaisme, dan kembali bersama orang-orang berilmu dari Banu
+p8 facts [church] ang menyebarkan agama mereka dan membangun sebuah gereja besar; sumber-sumber Sīrah awal meriwayatkan upaya Abraha u
+p8 quiz [hug/embrace] anu Qurayzah, dan Banu Qaynuqa Penguasa mana yang memeluk Yudaisme setelah berhubungan dengan ulama Yahudi di Yatsrib
+p8 quiz [hug/embrace]  Abi Karb bertemu dengan ulama Yahudi di Yathrib, memeluk Yudaisme, dan kembali ke Yaman dengan orang-orang terpelaja
+p8 cards [hug/embrace] ara menuju Yatsrib untuk berkampanye dan kemudian memeluk Yudaisme? || Asad Abi Karb. Di bawah pengaruh penghancuran 
+p8 cards [visitation] wal menyebut kelompok Sabian? || Irak dan Suriah. Ziarah besar apa yang mereka datangi di Arab pra-Islam? || Haji. A
+p8 cards [visitation] wal menyebut kelompok Sabian? || Irak dan Suriah. Ziarah besar apa yang mereka datangi di Arab pra-Islam? || Haji. A
+p8 cards [visitation] anakah orang-orang berdiri saat melakukan upacara ziarah? || Arafah. Sebutkan suku arab lain yang terkenal menganut 
+p8 cards [visitation] kan kurban apa yang mereka lakukan selama upacara ziarah? || Mereka melakukan pengorbanan. Bagaimana hari-hari dan b
+p8 cards [church]  besar apa yang mereka bangun di Yaman? || Sebuah gereja yang megah. Siapakah penguasa Yaman yang merupakan keturuna
+p8 cards [church]  besar apa yang mereka bangun di Yaman? || Sebuah gereja yang megah. Siapakah penguasa Yaman yang merupakan keturuna
+p9 briefing [visitation] kui, yang memungkinkan terjadinya perdagangan dan ziarah. Kondisi keseluruhan sering digambarkan sebagai “ketidaktah
+p9 briefing [visitation] an, sehingga memungkinkan terjadinya perdagangan, ziarah, dan hidup berdampingan secara relatif.  ---  ## 2. Pernika
+p9 briefing [visitation] enjata berulang yang memungkinkan perdagangan dan ziarah meskipun sering terjadi permusuhan antar suku. - Aturan yan
+p9 quiz [visitation] mana pertempuran dihentikan dan perdagangan serta ziarah dapat dilakukan. Muharram, Rajab, Dhu al-Qadah, dan Dhu al-
+p9 cards [visitation] h dilakukan selama bulan suci? || Perdagangan dan ziarah bisa dilakukan. Apa yang dibolehkan beberapa suku mengenai 
+p9 cards [visitation] h dilakukan selama bulan suci? || Perdagangan dan ziarah bisa dilakukan. Apa yang dibolehkan beberapa suku mengenai 
+p12 briefing [visitation] gun sebuah gereja besar di Sana untuk mengalihkan ziarah orang Arab dari Kaabah. Setelah seorang Arab menodai gereja
+p12 briefing [church] i, gubernur Abyssinian di Yaman, membangun sebuah gereja besar di Sana untuk mengalihkan ziarah orang Arab dari Kaab
+p12 briefing [church] ng Arab dari Kaabah. Setelah seorang Arab menodai gerejanya, Abraha bergerak ke Makkah dengan pasukan besar, termasu
+p12 facts [church] hi, gubernur Abyssinia di Yaman, membangun sebuah gereja di Sana dan maju ke utara dengan pasukan yang mencakup seku
+p12 quiz [church]  air kepada jamaah Menjaga Rumah Nadwah Membangun gereja di Sana Memberikan makanan dan air kepada jamaah Siapa yang
+p12 cards [church] rib. Apa yang dibangun Abrahah di Sana? || Sebuah gereja. Aminah binti Wahb berasal dari marga manakah? || Bani Zuhr
+p12 cards [church] rib. Apa yang dibangun Abrahah di Sana? || Sebuah gereja. Aminah binti Wahb berasal dari marga manakah? || Bani Zuhr
+p13 briefing [circumcision] t Awal: Sesuai dengan kebiasaan masyarakatnya, ia disunat saat masih bayi.  > Perhatian Ilmiah: > Tanggal lahir Maseh
+p13 facts [circumcision] ada masa itu. Khitan: Adalah kebiasaan orang Arab mengkhitan anak laki-laki, dan riwayat Sīrah menyebut bahwa dia dikhit
+p13 facts [hug/embrace]  masa kanak-kanak. Putri-putrinya: Semua putrinya memeluk Islam dan berhijrah bersamanya; semuanya meninggal sebelum 
+p13 cards [hug/embrace] ubungan dengan Islam dan migrasi? || Mereka semua memeluk Islam dan bermigrasi bersamanya. Apa yang disebutkan dalam 
+p14 briefing [disposition] haraan ilahi sejak masa-masa awalnya.  ---  ## I. Disposisi Intelektual dan Pribadi Sumber tersebut menggambarkan watak
+p15 quiz [hug/embrace] but? Teks tersebut menyatakan bahwa Waraqah telah memeluk agama Kristen dan akan menulis Injil dalam bahasa Arab. Dia
+p15 quiz [hug/embrace]  adalah pemimpin kafilah dagang Quraisy Dia telah memeluk iman Kristen dan menulis Injil dalam bahasa Arab Dia adalah
+p15 quiz [hug/embrace] ir dari Thaif Dia adalah penjaga Ka'bah Dia telah memeluk iman Kristen dan menulis Injil dalam bahasa Arab Apa yang t
+p17 briefing [hug/embrace] kternya.  - Lingkaran Terdalam : Yang paling awal memeluk Islam adalah anggota rumah tangganya dan sahabat terdekatny
+p17 facts [hug/embrace]  awal menyebut bahwa laki-laki dan perempuan yang memeluk Islam pada periode pertama ini mencapai beberapa puluh, dan
+p17 facts [wrong peninsula] hala-berhala yang diagungkan suku-suku di seluruh Semenanjung diletakkan di sana, dan penjagaan berhala-berhala itu serta 
+p17 quiz [hug/embrace] nakah diantara orang berikut ini yang paling awal memeluk Islam? Teks tersebut secara khusus mencantumkan Zayd ibn Ḥā
+p17 quiz [hug/embrace] Abī Ṭālib, dan Abū Bakr termasuk yang paling awal memeluk Islam. Saʿd bin Abī Waqqāṣ Bilal bin Rabāḥ al-Ḥabashī ʿAlī 
+p17 quiz [hug/embrace] a penulis biografi awal tentang jumlah orang yang memeluk Islam pada periode pertama? Bagian tersebut menyebutkan lap
+p17 quiz [hug/embrace] ran menyebutkan bahwa jumlah pria dan wanita yang memeluk Islam pada periode pertama ini mencapai beberapa lusin. Mer
+p17 cards [hug/embrace] aylid. Sebutkan salah satu orang yang paling awal memeluk agama islam selain khadijah. || Abū Bakar ʿAbdullāh ibn Abī
+p17 cards [hug/embrace] aylid. Sebutkan salah satu orang yang paling awal memeluk agama islam selain khadijah. || Abū Bakar ʿAbdullāh ibn Abī
+p17 cards [hug/embrace] aylid. Sebutkan salah satu orang yang paling awal memeluk agama islam selain khadijah. || Abū Bakar ʿAbdullāh ibn Abī
+p17 cards [wrong peninsula] maan apa yang dihormati oleh suku-suku di seluruh Semenanjung yang ditempatkan di Makkah? || Berhala. Menurut riwayat para
+p20 briefing [visitation] enal untuk Nabi Muhammad ﷺ di Makkah. - **Ḥajj**: Ziarah tahunan ke Makkah yang diikuti oleh suku-suku di seluruh Ar
+p22 facts [hug/embrace] ng laki-laki yang berkedudukan dari Quraysh telah memeluk Islam, dia mempertanyakan penilaiannya dan mengancam perdag
+p22 cards [hug/embrace] ana reaksi Abū Jahal ketika seorang tokoh Quraisy memeluk Islam? || Dia mempertanyakan penilaiannya dan mengancam per
+p22 cards [hug/embrace] ana reaksi Abū Jahal ketika seorang tokoh Quraisy memeluk Islam? || Dia mempertanyakan penilaiannya dan mengancam per
+p23 facts [hug/embrace] ari Makkah, mereka mengetahui bahwa Quraysh belum memeluk Islam; sebagian memilih kembali lagi ke Abyssinia, dan yang
+p23 quiz [hug/embrace] ka mengetahui di dekat Makkah bahwa Quraisy belum memeluk Islam? Teks tersebut mengatakan bahwa ketika mereka mengeta
+p23 cards [hug/embrace] ran yang kembali setelah mengetahui Quraisy tidak memeluk Islam? || Mereka kembali lagi ke Abyssinia. Pada bulan ke l
+p25 briefing [repentance] uah perkembangan penting memperkuat komunitas.  - Pertobatan Penting: Dua “orang terkuat dan paling dihormati” di Makkah
+p25 briefing [repentance] an ‘Umar ibn al-Khaṭṭāb, memeluk Islam. - Dampak: Pertobatan mereka meningkatkan semangat dan membuat para penyembah ber
+p25 briefing [hug/embrace] ah ibn ‘Abd al-Muṭṭalib dan ‘Umar ibn al-Khaṭṭāb, memeluk Islam. - Dampak: Pertobatan mereka meningkatkan semangat da
+p25 facts [hug/embrace] zah ibn ‘Abd al-Muṭṭalib dan ‘Umar ibn al-Khaṭṭāb memeluk Islam, dan keislaman mereka menguatkan komunitas Muslim. Pe
+p25 quiz [hug/embrace] disebutkan dalam teks tersebut sebagai orang yang memeluk Islam? Teks tersebut secara eksplisit mengatakan bahwa Ḥamz
+p25 quiz [hug/embrace] ecara eksplisit mengatakan bahwa Ḥamzah dan 'Umar memeluk Islam. Abū Jahl dan 'Uqbah ibn Abī Mu'ayṭ Ḥamzah ibn 'Abd a
+p25 cards [hug/embrace]  pada periode ini? || Ḥamzah ibn 'Abd al-Muṭṭalib memeluk Islam. Khalifah Quraisy manakah yang kemudian memeluk Islam
+p25 cards [hug/embrace] luk Islam. Khalifah Quraisy manakah yang kemudian memeluk Islam pada periode ini? || ‘Umar bin al-Khaṭṭāb memeluk Isl
+p25 cards [hug/embrace] k Islam pada periode ini? || ‘Umar bin al-Khaṭṭāb memeluk Islam. Apakah Abū Ṭālib menyerahkan Muhammad kepada Quraisy
+p25 cards [hug/embrace]  pada periode ini? || Ḥamzah ibn 'Abd al-Muṭṭalib memeluk Islam. Khalifah Quraisy manakah yang kemudian memeluk Islam
+p25 cards [hug/embrace] luk Islam. Khalifah Quraisy manakah yang kemudian memeluk Islam pada periode ini? || ‘Umar bin al-Khaṭṭāb memeluk Isl
+p25 cards [hug/embrace] k Islam pada periode ini? || ‘Umar bin al-Khaṭṭāb memeluk Islam. Apakah Abū Ṭālib menyerahkan Muhammad kepada Quraisy
+p25 cards [hug/embrace]  pada periode ini? || Ḥamzah ibn 'Abd al-Muṭṭalib memeluk Islam. Khalifah Quraisy manakah yang kemudian memeluk Islam
+p25 cards [hug/embrace] luk Islam. Khalifah Quraisy manakah yang kemudian memeluk Islam pada periode ini? || ‘Umar bin al-Khaṭṭāb memeluk Isl
+p25 cards [hug/embrace] k Islam pada periode ini? || ‘Umar bin al-Khaṭṭāb memeluk Islam. Apakah Abū Ṭālib menyerahkan Muhammad kepada Quraisy
+p26 briefing [repentance]  lawan-lawan mereka di kalangan Quraisy.  ---  ## Pertobatan Ḥamzah ibn 'Abd al-Muṭṭalib  Pada tahun keenam Kenabian, se
+p26 briefing [repentance] ng signifikan bagi umat Islam di Makkah.  ---  ## Pertobatan 'Umar ibn al-Khaṭṭāb  Terjadi tak lama setelah Ḥamzah, perp
+p26 briefing [repentance] 12 dalam kalender lunar Islam.  ## Poin Penting - Pertobatan Ḥamzah dimulai dengan kemarahan protektif terhadap Nabi ﷺ d
+p30 facts [hug/embrace]  waktu tetap tanpa istri. Sawdah bint Zamah telah memeluk Islam bersama suaminya Sakran bin Amr, berhijrah bersamanya
+p32 briefing [visitation] tin kepada suku-suku yang berkunjung selama musim ziarah.   - Melewati musim haji terakhir sebelum Hijrah: Upaya ter
+p33 briefing [hug/embrace] nganlah kita menunda sebelum menerimanya." Mereka memeluk Islam.  ### Ikrar dan Dampak Selanjutnya  - Ikrar kepada Na
+p33 briefing [visitation] kaitkan dengan ritual dan pertemuan haji. - Haji: Ziarah tahunan ke Makkah. - Hijrah : Hijrah Nabi ﷺ dan Para Sahaba
+p33 facts [hug/embrace] an memperjelas tanggung jawab menerimanya. Mereka memeluk Islam. Harapan orang Yahudi tentang seorang Nabi yang akan 
+p33 quiz [hug/embrace]  tersebut secara langsung menyatakan bahwa mereka memeluk Islam. Mereka meminta lebih banyak waktu dan pergi Mereka m
+p33 quiz [hug/embrace] ereka meminta lebih banyak waktu dan pergi Mereka memeluk Islam Mereka menentangnya secara terbuka Mereka merujuknya 
+p33 quiz [hug/embrace] ujuknya ke pemimpin mereka terlebih dahulu Mereka memeluk Islam Apa yang keenam orang tersebut katakan tentang kondis
+p33 cards [hug/embrace]  Yastrib tersebut terhadap seruan Nabi? || Mereka memeluk Islam. Dengan siapa keenam orang Yatsrib mengatakan mereka 
+p33 cards [hug/embrace]  Yastrib tersebut terhadap seruan Nabi? || Mereka memeluk Islam. Dengan siapa keenam orang Yatsrib mengatakan mereka 
+p33 cards [hug/embrace]  Yastrib tersebut terhadap seruan Nabi? || Mereka memeluk Islam. Dengan siapa keenam orang Yatsrib mengatakan mereka 
+p34 briefing [Israel] ngkan perjalanan ke Yerusalem dengan sejarah Bani Israel, menunjukkan tema tanggung jawab dan kepemimpinan yang diwa
+p35 briefing [repentance] luas ke seluruh klan Aws dan Khazraj.  ---  ## 3. Pertobatan Penting: Pengaruh Pemimpin Suku  Sebuah kejadian penting da
+p35 briefing [hug/embrace]  penting.- **Al-Usayrim:** Seorang laki-laki yang memeluk Islam pada hari Uhud dan syahid tidak lama setelahnya.  ---
+p35 briefing [hug/embrace] dan wanita Muslim. Mayoritas suku Aws dan Khazraj memeluk Islam sebelum Hijrah. - Pengecualian Penting:   - Al Usayri
+p36 briefing [repentance] i Najjar dan Asma binti 'Amr dari Banu Salamah. - Pertobatan penting: 'Abdullah bin 'Amr bin Haram, seorang tetua terhor
+p36 briefing [hug/embrace]  Dua suku utama Yatsrib (Madinah) yang anggotanya memeluk Islam dan membentuk Ansar. - **Yathrib**: Nama Madinah pra-
+p38 briefing [hug/embrace] ndengar risalah Islam, beliau dan para sahabatnya memeluk iman dan kembali sebagai orang beriman.                    
+p38 facts [hug/embrace] bn Uraiqit, yang mengetahui jalur-jalur dan belum memeluk Islam, untuk memimpin mereka melalui jalur khusus setelah t
+p38 quiz [hug/embrace] jelas menyatakan bahwa Abdullah bin Uraiqit belum memeluk Islam pada saat itu. Dia berasal dari Bani an Najjar Dia su
+p38 quiz [hug/embrace] i an Najjar Dia sudah hijrah ke Madinah Dia belum memeluk Islam Dia adalah salah satu pelacak Quraisy Dia belum memel
+p38 quiz [hug/embrace] m Dia adalah salah satu pelacak Quraisy Dia belum memeluk Islam Mengapa Asma binti Abi Bakr [kanan] dikenal sebagai '
+p38 cards [hug/embrace] di Madinah? || Demam. Apakah Abdullah bin Uraiqit memeluk Islam pada saat dia membimbing mereka? || Tidak, dia belum 
+p38 cards [hug/embrace] di Madinah? || Demam. Apakah Abdullah bin Uraiqit memeluk Islam pada saat dia membimbing mereka? || Tidak, dia belum 
+p39 briefing [repentance] an permusuhan mendalam yang mengakar di hatinya.- Pertobatan ʿAbdullah ibn Salam: Seorang rabi Yahudi terkemuka, dia mem
+p42 briefing [disposition] yah tersebut dan membangun kerangka kerja sama. - Disposisi Awal: Meskipun laporan mencatat bahwa beberapa suku Yahudi 
+p43 briefing [visitation]  ke Madinah karena keimanan mereka. - **ʿUmrah**: Ziarah kecil ke Masjidil Haram di Makkah, dilakukan kapan saja sep
+p47 briefing [hug/embrace] gkatan Konversi:   - Banyak orang di Madinah yang memeluk Islam, menyaksikan dukungan yang diberikan di Badar. - Pene
+p54 briefing [hug/embrace] ran. - Ketika Nabi ﷺ bertanya apakah mereka telah memeluk Islam dan diberitahu bahwa mereka belum memeluk Islam, beli
+p54 briefing [hug/embrace] h memeluk Islam dan diberitahu bahwa mereka belum memeluk Islam, beliau menolak partisipasi mereka, sebagaimana diriw
+p54 facts [hug/embrace] g-orang musyrik. Dia bertanya apakah mereka telah memeluk Islam, diberitahu bahwa belum, dan menolak keikutsertaan me
+p54 quiz [hug/embrace] gunungan al-Wada? Ia bertanya apakah mereka telah memeluk Islam dan, ketika diberitahu bahwa mereka belum memeluk Isl
+p54 quiz [hug/embrace] k Islam dan, ketika diberitahu bahwa mereka belum memeluk Islam, ia menolak partisipasi mereka. Mereka datang terlamb
+p54 quiz [hug/embrace] terlambat Mereka tidak punya senjata Mereka belum memeluk Islam Mereka menolak untuk mengikuti perintah Mereka belum 
+p54 quiz [hug/embrace] eka menolak untuk mengikuti perintah Mereka belum memeluk Islam Di tempat manakah Nabi SAW berhenti dan meninjau kemb
+p54 cards [hug/embrace]  Yahudi dalam perang Uhud? || Karena mereka belum memeluk Islam. Di tempat manakah Nabi SAW berhenti dan meninjau pas
+p54 cards [hug/embrace]  Yahudi dalam perang Uhud? || Karena mereka belum memeluk Islam. Di tempat manakah Nabi SAW berhenti dan meninjau pas
+p55 briefing [disposition] # Persiapan Strategis dan Disposisi Kekuatan untuk Pertempuran Uhud  ## Ringkasan  Pelajaran in
+p55 briefing [disposition]  Islam di Uhud. - Identifikasi komandan kunci dan disposisi kekuatan di kedua sisi. - Kenali peran moral, simbolisme, d
+p60 facts [hug/embrace] Rasulullah ﷺ. Riwayat menyebut bahwa Ma‘bad telah memeluk Islam; riwayat lain menyatakan bahwa dia masih berada pada 
+p62 briefing [hug/embrace] gi Nabi Muhammad ﷺ di Madinah. Meskipun dia tidak memeluk Islam, dia menyarankan untuk mengirim Sahabat ke masyarakat
+p62 facts [hug/embrace] nuju Suriah. Yamin bin ‘Amr dan Abu Sa‘d bin Wahb memeluk Islam dan diizinkan mempertahankan harta mereka. Ini terjad
+p62 cards [hug/embrace] an dan binatang. Siapakah anggota Bani Naḍir yang memeluk Islam dan diperbolehkan menjaga hartanya: Yamin bin ‘Amr at
+p63 briefing [hug/embrace] 'ud   - Nu'aym bin Mas'ud dari Ghatafān diam-diam memeluk Islam dan mendatangi Nabi ﷺ.   - Nabi ﷺ bersabda: “Pergilah
+p63 briefing [hug/embrace] **Nu'aym bin Mas'ud:** Seorang pria Ghatafān yang memeluk Islam selama pengepungan dan melaksanakan rencana penipuan 
+p63 facts [hug/embrace] bin Mas‘ud al-Ashja‘i telah bersama Ghatafān lalu memeluk Islam secara rahasia. Nabi ﷺ menyuruhnya berusaha memecah p
+p63 quiz [hug/embrace] memberikan apapun. Ia meyakinkan Abu Sufyan untuk memeluk Islam Dia sendiri yang menghancurkan persediaan makanan Kon
+p63 cards [hug/embrace]  Pria manakah dari Ghatafān yang secara diam-diam memeluk Islam pada saat peristiwa Pertempuran Parit? || Nu'aym bin 
+p63 cards [hug/embrace]  Pria manakah dari Ghatafān yang secara diam-diam memeluk Islam pada saat peristiwa Pertempuran Parit? || Nu'aym bin 
+p64 briefing [repentance] lakukan Konfederasi. Sub-narasi utamanya mencakup pertobatan tulus Abū Lubābah setelah kesalahan sesaat dalam mengambil 
+p64 briefing [repentance]  Nabi ﷺ dengan mengungkapkan informasi rahasia. - Pertobatan Ekstrim: Abū Lubābah meninggalkan benteng, langsung pergi k
+p64 briefing [repentance]  enam dan tujuh ratus. - Episode penting termasuk pertobatan Abū Lubābah dan meninggalnya Sa'd bin Mu'ādh setelah pemeri
+p64 briefing [hug/embrace] ka ditawan. Laporan menunjukkan bahwa mereka yang memeluk Islam selamat. Hanya satu wanita dari suku tersebut yang di
+p64 facts [hug/embrace] ingga tujuh ratus laki-laki terbunuh. Mereka yang memeluk Islam diampuni dan tetap bersama keluarga serta harta merek
+p64 cards [hug/embrace]  Apa yang terjadi dengan orang Bani Qurayẓah yang memeluk Islam? || Mereka diampuni dan dipelihara bersama keluarga d
+p64 cards [hug/embrace]  Apa yang terjadi dengan orang Bani Qurayẓah yang memeluk Islam? || Mereka diampuni dan dipelihara bersama keluarga d
+p66 briefing [hug/embrace] i dari suku 'Ukl atau 'Uraynah datang ke Madinah, memeluk Islam, namun jatuh sakit karena cuaca. Nabi ﷺ mengizinkan m
+p66 facts [hug/embrace] Uraynah—datang kepada Rasulullah ﷺ di Madinah dan memeluk Islām. Mereka mendapati iklim sulit, jatuh sakit, dan menge
+p67 briefing [visitation]  dikalungkan di Dhū’l-Ḥulayfah, menandakan tujuan ziarah.  ## 2) Oposisi Quraisy dan Keterlibatan Diplomatik  Kaum Q
+p67 briefing [visitation]  damai.  ---  ## Ketentuan Penting  - **'Umrah**: Ziarah kecil ke Makkah, dilakukan secara mandiri tanpa haji. - **I
+p67 briefing [visitation] pakaian yang disucikan menandakan masuknya ritual ziarah. - **Bay'at al-Riḍwān**: Ikrar di bawah pohon di al-Ḥudaybi
+p68 briefing [hug/embrace] ningkatan yang signifikan dalam jumlah orang yang memeluk Islam, melampaui pertumbuhan yang terlihat pada tahun-tahun
+p68 briefing [hug/embrace] dan kampanye Khaybar, tiga tokoh terkemuka Makkah memeluk Islam dan bermigrasi ke Madinah:   - ʿAmr bin al-ʿĀṣ   - Kh
+p68 facts [hug/embrace] in al-Walīd, dan ‘Uthmān bin Ṭalḥah masing-masing memeluk Islam dan berhijrah ke Madinah. Pelajaran menyajikan keisla
+p68 quiz [hug/embrace] kan Khālid bin al-Walīd termasuk orang-orang yang memeluk Islam dan hijrah ke Madinah pada periode tersebut. Abū Baṣī
+p69 briefing [hug/embrace] sung | "Saya mengajak kamu masuk Islam. Jika kamu memeluk Islam, kamu akan aman." | “Aku menyeru kamu kepada Allah sa
+p69 briefing [hug/embrace] s; tidak diketahui secara pasti apakah penerusnya memeluk Islam.  ## Ketentuan Penting  - **Dakwah**: Ajakan masuk Is
+p69 facts [hug/embrace] Tidak diketahui secara pasti apakah pengganti itu memeluk Islam.
+p69 quiz [hug/embrace] slam, dan tidak diketahui secara pasti apakah dia memeluk Islam. Dia tentu saja memeluk Islam Dia menolak semua konta
+p69 quiz [hug/embrace] ra pasti apakah dia memeluk Islam. Dia tentu saja memeluk Islam Dia menolak semua kontak dengan umat Islam Nabi mengi
+p71 briefing [repentance] # Surat untuk Kisrā dan Pertobatan Kepemimpinan Yaman  ## Ikhtisar Pelajaran  Pelajaran ini me
+p71 facts [hug/embrace] di Ḥijāz. Yaman: Bādhān, gubernur Kisrā di Yaman, memeluk Islam, dan orang-orang Persia di bawah wewenangnya di Yaman
+p71 facts [hug/embrace]  orang-orang Persia di bawah wewenangnya di Yaman memeluk Islam. Pelajaran mengatakan ini memengaruhi lanskap politik
+p71 quiz [hug/embrace]  ikut bersama mereka ke Kisrā. Shīrūyah itu telah memeluk Islam Bādhān itu mengundangnya ke Yaman Bahwa dia harus iku
+p71 quiz [hug/embrace] but? Setelah menerima surat dari Shīrūyah, Bādhān memeluk Islam. Dia mengirim lebih banyak utusan ke Madinah Dia meng
+p71 quiz [hug/embrace] Dia mengundurkan diri dari pemerintahan Yaman Dia memeluk Islam Dia melakukan perjalanan ke Persia untuk memverifikas
+p71 quiz [hug/embrace] ke Persia untuk memverifikasi berita tersebut Dia memeluk Islam Apa yang terjadi dengan Persia di bawah kekuasaan Bād
+p71 quiz [hug/embrace] ng Persia di bawah kekuasaan Bādhān di Yaman juga memeluk Islam. Mereka kembali ke Persia Mereka memeluk Islam Mereka
+p71 quiz [hug/embrace] ga memeluk Islam. Mereka kembali ke Persia Mereka memeluk Islam Mereka memberontak melawan Bādhān Mereka berangkat ke
+p71 quiz [hug/embrace] Mereka berangkat ke Madinah sebagai utusan Mereka memeluk Islam
+p71 cards [hug/embrace] Bādhān setelah menerima surat Shīrūyah? || Bādhān memeluk Islam. Apa yang dilakukan orang Persia di bawah kekuasaan B
+p71 cards [hug/embrace] di bawah kekuasaan Bādhān di Yaman setelah Bādhān memeluk Islam? || Mereka memeluk Islam. Siapa yang diutus Bādhān ke
+p71 cards [hug/embrace]  di Yaman setelah Bādhān memeluk Islam? || Mereka memeluk Islam. Siapa yang diutus Bādhān ke Madinah? || Dua utusan P
+p71 cards [hug/embrace] Bādhān setelah menerima surat Shīrūyah? || Bādhān memeluk Islam. Apa yang dilakukan orang Persia di bawah kekuasaan B
+p71 cards [hug/embrace] di bawah kekuasaan Bādhān di Yaman setelah Bādhān memeluk Islam? || Mereka memeluk Islam. Siapa yang diutus Bādhān ke
+p71 cards [hug/embrace]  di Yaman setelah Bādhān memeluk Islam? || Mereka memeluk Islam. Siapa yang diutus Bādhān ke Madinah? || Dua utusan P
+p72 briefing [hug/embrace] urat resmi mengundang penguasa di luar Arab untuk memeluk Islam; sepucuk surat penting ditujukan kepada Heraclius. - 
+p72 briefing [hug/embrace] lkan agamanya?        | Tidak ada seorangpun yang memeluk Islam yang kembali karena tidak menyukai Islam.            
+p72 facts [hug/embrace] ya bertambah, bahwa tidak ada yang murtad setelah memeluk Islām, bahwa perang di antara mereka berganti-ganti hasilny
+p72 cards [hug/embrace] idak ada satu pun pengikutnya yang murtad setelah memeluk Islam. Siapakah yang dianggap Heraclius sebagai orang yang 
+p72 cards [hug/embrace] idak ada satu pun pengikutnya yang murtad setelah memeluk Islam. Siapakah yang dianggap Heraclius sebagai orang yang 
+p76 briefing [repentance] an elemen tata kelola seperti zakat. Dia mengutip pertobatan Negus, raja Abyssinia, sebagai preseden. Setelah melalui mu
+p76 briefing [hug/embrace] shah), yang dikutip di sini sebagai penguasa yang memeluk Islam. - **Heraclius**: Kaisar Bizantium menyebutkan sehubu
+p76 briefing [hug/embrace] ahan agama kerajaan: Negus, raja Abyssinia, telah memeluk Islam; umatnya, termasuk uskup dan biarawan, mengikutinya. 
+p76 facts [hug/embrace] yahnya meninggal sebelum Islām, bahwa dia sendiri memeluk Islām di istana Negus, dan bahwa Negus, diikuti uskup dan r
+p76 quiz [hug/embrace] njadi raja Di mana ʿAmr ibn al-ʿĀṣ mengatakan dia memeluk Islam? ʿAmr mengatakan bahwa dia memeluk Islam di istana Ne
+p76 quiz [hug/embrace] akan dia memeluk Islam? ʿAmr mengatakan bahwa dia memeluk Islam di istana Negus. Di istana Negus Di Mekah Di Madinah 
+p76 quiz [hug/embrace] gus Apa yang dikatakan ʿAmr terjadi setelah Negus memeluk Islam? Teks tersebut melaporkan bahwa ʿAmr mengatakan Negus
+p76 quiz [hug/embrace] nti membayar pajak tanah kepada Heraclius setelah memeluk Islam. Dia berhenti membayar pajak tanah kepada Heraclius I
+p76 cards [hug/embrace] Amr katakan tentang keyakinan Negus? || Negus itu memeluk Islam. Manakah dua penguasa ʿOmān yang menerima Islam? || J
+p76 cards [hug/embrace] Amr katakan tentang keyakinan Negus? || Negus itu memeluk Islam. Bagaimana masyarakat ʿOmān masuk Islam? || Di bawah 
+p76 cards [hug/embrace]  zakat dari rakyatnya. Dimana ʿAmr mengatakan dia memeluk Islam? || Di istana Negus. Putra siapa Jaifar dan ʿAbd dari
+p76 cards [hug/embrace] Amr katakan tentang keyakinan Negus? || Negus itu memeluk Islam. Bagaimana masyarakat ʿOmān masuk Islam? || Di bawah 
+p76 cards [hug/embrace]  zakat dari rakyatnya. Dimana ʿAmr mengatakan dia memeluk Islam? || Di istana Negus. Putra siapa Jaifar dan ʿAbd dari
+p78 briefing [hug/embrace] bilisasi, Abū Hurairah [r] datang dari suku Daws, memeluk Islam, dan bergabung dengan tentara dalam perjalanan ke Kha
+p80 quiz [hug/embrace] ngga dianggap fay’. Karena masyarakatnya langsung memeluk Islam Karena menyerah tanpa perlawanan dan tidak ada pasuka
+p81 facts [hug/embrace] ewan serta perlengkapan, dan dua tawanan kemudian memeluk Islām di hadapan Nabi [pbuh]. Ghābah: Sebelum ʿUmrah Pengga
+p81 cards [hug/embrace] ainnya. Berapa banyak orang tawanan yang kemudian memeluk Islam sebelum Nabi Muhammad SAW setelah Bashir b. Ekspedisi
+p82 facts [hug/embrace]  dan mereka memilih Khālid b. al-Walīd, yang baru memeluk Islām tidak lama sebelumnya; riwayat mengatakan pedang beru
+p82 cards [hug/embrace] tatus al-Walīd pada masa Muʾtah? || Dia baru saja memeluk Islam beberapa saat sebelumnya. Apa yang dilakukan Jaʿfar b
+p84 briefing [repentance]  meminta maaf dan menerima Islam. Nabi ﷺ menerima pertobatan mereka, mengutip kata-kata Al-Quran Nabi Yusuf kepada sauda
+p84 briefing [repentance] epada Abū Sufyān dan membawanya ke kamp Muslim. - Pertobatan Abū Sufyān: Keesokan paginya, Nabi ﷺ menyapanya, bertanya: 
+p84 briefing [repentance] berikan kepada sebagian besar dari mereka setelah pertobatan mereka yang tulus.   - Dieksekusi: Beberapa orang, termasuk
+p84 briefing [hug/embrace] mu tentara bersama keluarganya dan secara terbuka memeluk Islam.   - Dekat al-Abwāʾ, sepupu ﷺ Nabi, Abū Sufyān b. al-
+p84 briefing [hug/embrace] b. Umayyah, Hind bt. ʿUtbah, dan Wahshī, akhirnya memeluk Islam dan diampuni. - Ikrar Kesetiaan: Pria dan wanita Meka
+p84 briefing [hug/embrace]  | Berhala dan sekitarnya dihancurkan; penjaganya memeluk Islam.  || Manat | al-Aws dan al-Khazraj | Tidak ditentukan
+p84 facts [hug/embrace] h bersama keluarganya, bergabung dengan Nabi, dan memeluk Islām secara terbuka; dekat al-Abwāʾ kaum Muslim bertemu Ab
+p84 facts [hug/embrace] wah perlindungan, dan keesokan paginya Abū Sufyān memeluk Islām. Tempat-tempat yang aman: Nabi mengumumkan bahwa siap
+p84 facts [hug/embrace] , Wahshī, Hind bt. ʿUtbah, dan Ḥabbār b. al-Aswad memeluk Islām dan diampuni. Baiat: Bilāl diperintahkan mengumandang
+p84 facts [hug/embrace] ʿAmr b. al-ʿĀṣ menghancurkan Suwāʿ dan penjaganya memeluk Islām; Saʿd b. Zayd al-Ashhalī menghancurkan Manāt dan memb
+p84 cards [hug/embrace] butkan satu orang yang dikecualikan yang kemudian memeluk Islam dan diampuni setelah penaklukan. || Contohnya termasu
+p84 cards [hug/embrace] engan penjaga Suwāʿ setelah kehancurannya? || Dia memeluk Islam. Apa yang terjadi pada Khālid b. kunjungan kedua al-W
+p85 briefing [hug/embrace] n petunjuk mereka—terjawab kemudian ketika mereka memeluk Islam. Peristiwa-peristiwa ini melemahkan pusat-pusat perla
+p85 briefing [hug/embrace] hun-tahun berikutnya ketika masyarakat Ṭā’if rela memeluk Islam.  ---  ## IV. Kesimpulan: Transisi menuju Konversi ya
+p85 briefing [hug/embrace] reka melawan di Ḥunayn dan Ṭā'if sebelum kemudian memeluk Islam. - **Awtās**: Sebuah lembah di wilayah Hawāzin dekat 
+p85 briefing [wrong peninsula]  melihat jalan yang jelas.  Delegasi dari seluruh Semenanjung mulai berdatangan ke Madinah untuk berjanji setia dan belaja
+p85 briefing [wrong peninsula] ka pintu bimbingan yang lebih luas, mempersiapkan Semenanjung untuk ajaran terakhir Nabi ﷺ sebelum kembali kepada Tuhannya
+p85 facts [disposition] erluka, sementara pengintai dari Aslam memastikan disposisi musuh. Tentara Muslim: Pada Shawwāl 8 A.H. Rasulullah [pbuh
+p85 cards [disposition]  pramuka Aslam setelah kembali? || Mobilisasi dan disposisi musuh. Kapan tentara Islam mencapai lembah Ḥunayn? || Pada 
+p86 facts [hug/embrace] n terbesar diberikan kepada orang-orang yang baru memeluk Islām, pilihan untuk merukunkan hati dan bukan penyangkalan
+p86 cards [hug/embrace] barang rampasan tersebut? || Orang yang baru saja memeluk Islam. Sahabat manakah yang menemui Nabi tentang apa yang d
+p86 cards [hug/embrace] barang rampasan tersebut? || Orang yang baru saja memeluk Islam. Sahabat manakah yang menemui Nabi tentang apa yang d
+p87 briefing [hug/embrace] ngan empat belas orang dari Hawāzin tiba, setelah memeluk Islam. Pemimpinnya adalah Zuhayr ibn Ṣard, dan beberapa ang
+p87 briefing [hug/embrace]  1. Rombongan Hawāzin (14 laki-laki) tiba setelah memeluk Islam. 2. Nabi ﷺ meminta mereka untuk memilih antara harta 
+p87 briefing [hug/embrace] : Suku Arab yang berperang di Ḥunayn dan kemudian memeluk Islam. - **Al-Jiʿrānah**: Lokasi di dekat Makkah tempat ber
+p87 briefing [visitation] ertahankan kata-kata dari seruan publik.  ---  ## Ziarah Kecil (ʿUmrah) dan Kembali ke Madinah  ### Penyelesaian Rit
+p87 briefing [visitation]  rampasan dan tawanan pasca-Hunayn. - **ʿUmrah**: Ziarah kecil ke Makkah yang dilakukan di luar hari haji. - **Iḥrām
+p87 briefing [visitation] tari Kaʿbah tujuh kali sebagai bagian dari ritual ziarah. - **Saʿy**: Berjalan antara Ṣafā dan Marwah tujuh kali sel
+p87 briefing [visitation] Berjalan antara Ṣafā dan Marwah tujuh kali selama ziarah. - **Muhājirūn**: Umat Muslim awal yang hijrah dari Makkah 
+p88 briefing [repentance] dī ibn Ḥātim Ekspedisi melawan Ṭayyʾ menghasilkan pertobatan yang penting.  1. Permohonan Kebebasan    - Di Madinah, sau
+p88 briefing [repentance] ke Madinah tanpa mencari perlindungan.  3. Dialog Pertobatan    - Saat melarikan diri dari Islam:      - Nabi ﷺ bertanya
+p88 briefing [repentance] alian tawanan dan penghormatan kepada delegasi. - Pertobatan ʿAdī ibn Ḥātim menampilkan belas kasihan, dialog yang masuk
+p88 briefing [hug/embrace] reka lebih ahli dari penyair kami.”   - Rombongan memeluk Islam. Nabi ﷺ menghormati mereka dan mengembalikan anggota 
+p88 briefing [hug/embrace] ma emas atau perak."  Setelah pertemuan ini, ʿAdī memeluk Islam dan tetap menjadi pengikut setia di Madinah.  ## V. K
+p88 facts [hug/embrace] akan syair dan Ḥassān ibn Thābit menjawab, mereka memeluk Islam, dan perempuan serta anak-anak dikembalikan. Khathʿam
+p88 quiz [hug/embrace] ijawab, teks tersebut menyatakan bahwa Bani Tamim memeluk Islam. Mereka meminta untuk kembali lagi nanti Mereka memel
+p88 quiz [hug/embrace] m. Mereka meminta untuk kembali lagi nanti Mereka memeluk Islam Mereka bersiap untuk berperang Mereka menolak semua n
+p88 quiz [hug/embrace] k berperang Mereka menolak semua negosiasi Mereka memeluk Islam Pada bulan Safar tahun kesembilan, Qutbah bin Amir me
+p88 cards [hug/embrace] amim setelah bertukar pidato dan puisi? || Mereka memeluk Islam. Apa yang terjadi dengan berhala al-Qullus? || Itu di
+p88 cards [hug/embrace] amim setelah bertukar pidato dan puisi? || Mereka memeluk Islam. Apa yang terjadi dengan berhala al-Qullus? || Itu di
+p88 cards [hug/embrace] amim setelah bertukar pidato dan puisi? || Mereka memeluk Islam. Apa yang terjadi dengan berhala al-Qullus? || Itu di
+p91 briefing [repentance] ode isolasi sosial selama lima puluh hari sebelum pertobatan mereka diterima, yang menjadi pelajaran yang kuat tentang k
+p92 briefing [visitation] # Ziarah Tahun Kesembilan dan Proklamasi Bara'ah  ## Tujuan Pelajara
+p92 quiz [visitation] Minā Apa yang diucapkan ʿAlī di depan umum selama ziarah? Teks tersebut secara eksplisit mengatakan bahwa ʿAlī memba
+p94 briefing [repentance] ga-jaga dan menunggu digantikan oleh ketaatan dan pertobatan yang meluas.  ## Implementasi Praktis dalam Kehidupan Masya
+p94 briefing [hug/embrace]  Hijrah, suku-suku dari seluruh Arab secara resmi memeluk Islam dan mengirimkan perwakilannya ke Madinah.  - Kesetiaa
+p94 briefing [visitation] u tahun. Transformasi ini mencapai puncaknya pada Ziarah Terakhir (Ḥajjat ​​al-Wadā'), dengan lebih dari 100.000 Mus
+p94 briefing [visitation] ersepsi kekuatan dan persatuan. - Lihat bagaimana Ziarah Terakhir secara terbuka mencerminkan keberhasilan misi ters
+p94 briefing [visitation] ak pada Ibadah Haji Terakhir (Ḥajjat ​​al-Wadā‘)  Ziarah Terakhir Nabi ﷺ berfungsi sebagai manifestasi publik atas k
+p94 briefing [visitation] idak terlibat pada saat itu. - Tahun Delegasi dan Ziarah Terakhir menunjukkan penyatuan luas atas tauḥīd.  ## Ketent
+p94 briefing [visitation] a dan mempelajari Islam. - **Ḥajjat ​​al-Wada'**: Ziarah Terakhir Nabi ﷺ, menandai puncak publik dari misinya. - **H
+p94 quiz [visitation]  tiga puluh ribu Sekitar tiga puluh ribu Apa nama ziarah terakhir yang dilakukan Nabi? Teks tersebut secara eksplisi
+p94 quiz [visitation]  Teks tersebut secara eksplisit menyebutkan bahwa ziarah terakhir yang dilakukan Nabi disebut Ḥajjat ​​al-Wada‘. Ḥaj
+p94 cards [visitation] kesembilan dan kesepuluh setelah Hijrah. Apa nama ziarah terakhir yang dilakukan Nabi? || Ḥajjat ​​al-Wada‘. Berita 
+p94 cards [visitation] kesembilan dan kesepuluh setelah Hijrah. Apa nama ziarah terakhir yang dilakukan Nabi? || Ḥajjat ​​al-Wada‘. Berita 
+p94 cards [visitation] kesembilan dan kesepuluh setelah Hijrah. Apa nama ziarah terakhir yang dilakukan Nabi? || Ḥajjat ​​al-Wada‘. Berita 
+p95 briefing [repentance] ang bermusuhan di Makkah. - Didesak untuk mencari pertobatan dan keselamatan, Kaʿb melakukan perjalanan diam-diam ke Mad
+p95 briefing [repentance] f—keyakinan yang tulus, perhitungan politik, atau pertobatan—dan Nabi ﷺ merespons sesuai dengan keadaan mereka. - Nabi ﷺ
+p95 briefing [hug/embrace] ndoakan petunjuk mereka. - Akhirnya suku tersebut memeluk Islam. Al-Ṭufayl, bersama tujuh puluh atau delapan puluh ru
+p95 briefing [hug/embrace] , khususnya setelah Pertempuran Muʾtah (8 H), dia memeluk Islam. - Dia mengirim utusan kepada Nabi ﷺ dengan hadiah se
+p95 briefing [hug/embrace]  ini tiba pada bulan Rabīʿ al-Awwal tahun 9 H dan memeluk Islam. Pemimpin mereka, Abū al-Duʾayb, bertanya kepada Nabi
+p95 briefing [hug/embrace] ada tahun 9 H, setelah kembali dari Tabuk. Mereka memeluk agama Islam dan melaporkan kekeringan parah. Nabi ﷺ naik ke
+p95 briefing [church] imbalan atas perlindungan hidup, harta benda, dan gereja mereka, serta kemampuan untuk menjalankan agama mereka.  > 
+p95 briefing [church] min perlindungan bagi kehidupan, harta benda, dan gereja mereka, dan kemampuan untuk menjalankan agama mereka berdas
+p95 facts [hug/embrace]  Khaybar, al-Ṭufayl ibn ʿAmr al-Dawsī, yang telah memeluk Islam lebih awal di Makkah, membawa sekitar tujuh puluh ata
+p95 facts [hug/embrace] mereka tiba pada Rabīʿ al-Awwal tahun kesembilan, memeluk Islam, dan tinggal tiga hari; kepala mereka adalah Abū al-D
+p95 facts [hug/embrace]  ʿUrwah ibn Masʿūd al-Thaqafī datang kepada Nabi, memeluk Islam, dan dibunuh dengan anak panah ketika dia kembali kep
+p95 facts [hug/embrace] bagai pemimpin mereka di antara mereka yang telah memeluk Islam. Banī Fazārah: Setelah Tabuk pada tahun kesembilan le
+p95 facts [church] utkan mubāhalah; perjanjian menjamin keselamatan, gereja, dan praktik keagamaan mereka selama mereka membayar, dan r
+p95 cards [hug/embrace] wah ibn Masʿūd al-Thaqafī datang menemui Nabi dan memeluk Islam? || Dalam Dzū al-Qaʿdah. Sahabat manakah yang diutus 
+p95 cards [hug/embrace] wah ibn Masʿūd al-Thaqafī datang menemui Nabi dan memeluk Islam? || Dalam Dzū al-Qaʿdah. Sahabat manakah yang diutus 
+p95 cards [church]  Najrān dalam perjanjian itu? || Keamanan mereka, gereja mereka, dan praktik keagamaan mereka, selama mereka memenuh
+p95 cards [church]  Najrān dalam perjanjian itu? || Keamanan mereka, gereja mereka, dan praktik keagamaan mereka, selama mereka memenuh
+p95 cards [church]  Najrān dalam perjanjian itu? || Keamanan mereka, gereja mereka, dan praktik keagamaan mereka, selama mereka memenuh
+p96 briefing [repentance] san dalam batas-batas bimbingan   - Pembaruan dan pertobatan   - Sejati, beriman, dan bermartabat   - Perbaikan dan peng
+p97 briefing [visitation]  sumber bimbingan mereka.  ## II. Kronologi Ritus Ziarah  Haji Wada' mengikuti serangkaian peristiwa yang tepat, men
+p97 briefing [visitation] i, dengan pakaian dan batasan tertentu. - ʿUmrah: Ziarah kecil, yang melibatkan ṭawāf dan saʿī, dilakukan sepanjang 
+p97 briefing [visitation] awāf dan saʿī, dilakukan sepanjang tahun. - Haji: Ziarah besar ke Makkah, dilakukan di Dhū al-Ḥijjah dengan ritual y
+p97 cards [visitation] m pada Hari Arafah? || Ke Muzdalifah. Untuk jenis ziarah apa Nabi mengumandangkan niatnya? || Haji digabungkan denga
+p97 cards [visitation] m pada Hari Arafah? || Ke Muzdalifah. Untuk jenis ziarah apa Nabi mengumandangkan niatnya? || Haji digabungkan denga
+p97 cards [visitation] m pada Hari Arafah? || Ke Muzdalifah. Untuk jenis ziarah apa Nabi mengumandangkan niatnya? || Haji digabungkan denga
+p98 briefing [hug/embrace] mī**: Gubernur Muʿān yang ditunjuk Bizantium yang memeluk Islam dan dieksekusi; pembunuhannya menjadi katalisator eks
+p98 briefing [hug/embrace] nur Muʿān yang ditunjuk oleh Bizantium yang telah memeluk Islam dan mengirimkan hadiah kepada Nabi Muhammad ﷺ. Perist
+p98 facts [hug/embrace] ubernur yang diangkat Bizantium atas Muʿān, telah memeluk Islam dan mengirim hadiah kepada Rasulullah ﷺ, dan dia dibu
+p98 quiz [hug/embrace] mengatakan bahwa Farwah ibn ʿAmr al-Judhāmī telah memeluk Islam sebelum dia dibunuh. Dia telah memeluk Islam Dia tela
+p98 quiz [hug/embrace] elah memeluk Islam sebelum dia dibunuh. Dia telah memeluk Islam Dia telah memimpin tentara ke Palestina Dia telah men
+p98 quiz [hug/embrace] k pesan Nabi Dia telah menjadi khalifah Dia telah memeluk Islam Apa yang disampaikan Farwah bin ʿAmr al-Judhāmī kepad
+p98 cards [hug/embrace] g terjadi pada Farwah bin ʿAmr al-Judhāmī setelah memeluk Islam? || Dia terbunuh. Apa yang terjadi dengan ekspedisi U
+p98 cards [hug/embrace] g terjadi pada Farwah bin ʿAmr al-Judhāmī setelah memeluk Islam? || Dia terbunuh. Apa yang terjadi dengan ekspedisi U
+p99 briefing [hug/embrace] iau meminta cucu-cucunya, al-Ḥasan dan al-Ḥusayn, memeluk mereka, dan berpesan agar mereka diperlakukan dengan baik. 
+p99 briefing [visitation] ni sebagai tanda penyelesaian. - Haji Wada': Pada ziarah terakhirnya, pidatonya membawa nada perpisahan yang berbeda
+p99 facts [hug/embrace] adi kepada Fāṭimah, yang menangis lalu tersenyum, memeluk dan mencium al-Ḥasan serta al-Ḥusayn, dan menyuruh istri-is
+p100 briefing [hug/embrace] Banī Naḍīr).    - Persatuan ini menunjukkan bahwa memeluk Islam berarti memurnikan garis keturunan yang mulia, bukan 
+p100 facts [hug/embrace] inia bersama ʿUbaydullah ibn Jaḥsh, yang kemudian memeluk Kristen dan meninggal di sana; Nabi mengirim utusan kepada 
+p100 cards [hug/embrace]  dengan Ubaydullah bin Jahsh di Abyssinia? || Dia memeluk agama Kristen dan kemudian meninggal. Apa yang Nabi lakukan
+p100 cards [hug/embrace]  dengan Ubaydullah bin Jahsh di Abyssinia? || Dia memeluk agama Kristen dan kemudian meninggal. Apa yang Nabi lakukan
+p100 cards [hug/embrace]  dengan Ubaydullah bin Jahsh di Abyssinia? || Dia memeluk agama Kristen dan kemudian meninggal. Apa yang Nabi lakukan

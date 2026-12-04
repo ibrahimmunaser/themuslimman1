@@ -1,0 +1,3339 @@
+{
+"lowercase-initial": [
+{
+"source": "app_strings",
+"key": "back",
+"line": 46,
+"lang": "ms",
+"en": "Back",
+"value": "belakang"
+},
+{
+"source": "app_strings",
+"key": "close",
+"line": 343,
+"lang": "ms",
+"en": "Close",
+"value": "tutup"
+},
+{
+"source": "app_strings",
+"key": "partsLabel",
+"line": 363,
+"lang": "ms",
+"en": "Parts",
+"value": "bahagian"
+},
+{
+"source": "app_strings",
+"key": "locked",
+"line": 365,
+"lang": "es",
+"en": "Locked",
+"value": "bloqueado"
+},
+{
+"source": "app_strings",
+"key": "studied",
+"line": 366,
+"lang": "ms",
+"en": "Studied",
+"value": "belajar"
+},
+{
+"source": "app_strings",
+"key": "studied",
+"line": 366,
+"lang": "tr",
+"en": "Studied",
+"value": "okudu"
+},
+{
+"source": "app_strings",
+"key": "planLifetime",
+"line": 595,
+"lang": "ms",
+"en": "Lifetime",
+"value": "seumur hidup"
+},
+{
+"source": "app_strings",
+"key": "couldNotRestore",
+"line": 871,
+"lang": "ms",
+"en": "Could not restore. Please try again.",
+"value": "tidak dapat memulihkan. Sila cuba lagi."
+},
+{
+"source": "app_strings",
+"key": "signInLower",
+"line": 1264,
+"lang": "de",
+"en": "Sign in",
+"value": "anmelden"
+},
+{
+"source": "app_strings",
+"key": "privacyPolicy",
+"line": 1283,
+"lang": "fr",
+"en": "Privacy Policy",
+"value": "politique de confidentialité"
+},
+{
+"source": "app_strings",
+"key": "privacyPolicy",
+"line": 1283,
+"lang": "es",
+"en": "Privacy Policy",
+"value": "política de privacidad"
+},
+{
+"source": "app_strings",
+"key": "gotIt",
+"line": 1297,
+"lang": "ms",
+"en": "Got it",
+"value": "faham"
+},
+{
+"source": "app_strings",
+"key": "continueLabel",
+"line": 1416,
+"lang": "ms",
+"en": "Continue",
+"value": "teruskan"
+},
+{
+"source": "app_strings",
+"key": "myProgress",
+"line": 1440,
+"lang": "es",
+"en": "My Progress",
+"value": "mi progreso"
+},
+{
+"source": "app_strings",
+"key": "audioLesson",
+"line": 1568,
+"lang": "es",
+"en": "Audio lesson",
+"value": "lección de audio"
+},
+{
+"source": "app_strings",
+"key": "studyNotes",
+"line": 1570,
+"lang": "es",
+"en": "Study notes",
+"value": "notas de estudio"
+},
+{
+"source": "app_strings",
+"key": "visualPresentation",
+"line": 1593,
+"lang": "es",
+"en": "Visual presentation",
+"value": "presentación visual"
+},
+{
+"source": "app_strings",
+"key": "briefing",
+"line": 1771,
+"lang": "ms",
+"en": "Briefing",
+"value": "taklimat"
+},
+{
+"source": "app_strings",
+"key": "flipCard",
+"line": 1835,
+"lang": "es",
+"en": "Flip card",
+"value": "tarjeta invertida"
+},
+{
+"source": "app_strings",
+"key": "pause",
+"line": 1960,
+"lang": "ms",
+"en": "Pause",
+"value": "jeda"
+},
+{
+"source": "app_strings",
+"key": "quizzes",
+"line": 2049,
+"lang": "es",
+"en": "Quizzes",
+"value": "cuestionarios"
+},
+{
+"source": "app_strings",
+"key": "myProgressTitle",
+"line": 2231,
+"lang": "es",
+"en": "My Progress",
+"value": "mi progreso"
+},
+{
+"source": "app_strings",
+"key": "quizzesLabel",
+"line": 2249,
+"lang": "es",
+"en": "Quizzes",
+"value": "cuestionarios"
+},
+{
+"source": "app_strings",
+"key": "tipGoInOrderTitle",
+"line": 2370,
+"lang": "es",
+"en": "Go in order",
+"value": "ir en orden"
+},
+{
+"source": "app_strings",
+"key": "passed",
+"line": 2403,
+"lang": "ms",
+"en": "Passed",
+"value": "lulus"
+},
+{
+"source": "app_strings",
+"key": "legal",
+"line": 2641,
+"lang": "ms",
+"en": "Legal",
+"value": "sah"
+},
+{
+"source": "app_strings",
+"key": "avatarFlower",
+"line": 3359,
+"lang": "ms",
+"en": "Flower",
+"value": "bunga"
+},
+{
+"source": "app_strings",
+"key": "avatarMosque",
+"line": 3360,
+"lang": "ms",
+"en": "Mosque",
+"value": "masjid"
+},
+{
+"source": "app_strings",
+"key": "avatarLeaf",
+"line": 3362,
+"lang": "ms",
+"en": "Leaf",
+"value": "daun"
+},
+{
+"source": "app_strings",
+"key": "avatarSparkle",
+"line": 3365,
+"lang": "tr",
+"en": "Sparkle",
+"value": "ışıltı"
+},
+{
+"source": "app_strings",
+"key": "privacyPolicyTitle",
+"line": 3372,
+"lang": "fr",
+"en": "Privacy Policy",
+"value": "politique de confidentialité"
+},
+{
+"source": "app_strings",
+"key": "privacyPolicyTitle",
+"line": 3372,
+"lang": "es",
+"en": "Privacy Policy",
+"value": "política de privacidad"
+},
+{
+"source": "app_strings",
+"key": "somethingWentWrong",
+"line": 3449,
+"lang": "es",
+"en": "Something went wrong.",
+"value": "algo salió mal"
+}
+],
+"added-final-punct": [
+{
+"source": "app_strings",
+"key": "cancel",
+"line": 338,
+"lang": "ur",
+"en": "Cancel",
+"value": "منسوخ کریں۔"
+},
+{
+"source": "app_strings",
+"key": "save",
+"line": 339,
+"lang": "ur",
+"en": "Save",
+"value": "محفوظ کریں۔"
+},
+{
+"source": "app_strings",
+"key": "edit",
+"line": 341,
+"lang": "ur",
+"en": "Edit",
+"value": "ترمیم کریں۔"
+},
+{
+"source": "app_strings",
+"key": "delete",
+"line": 342,
+"lang": "ur",
+"en": "Delete",
+"value": "حذف کریں۔"
+},
+{
+"source": "app_strings",
+"key": "retry",
+"line": 346,
+"lang": "ur",
+"en": "Retry",
+"value": "دوبارہ کوشش کریں۔"
+},
+{
+"source": "app_strings",
+"key": "tryAgain",
+"line": 347,
+"lang": "ur",
+"en": "Try Again",
+"value": "دوبارہ کوشش کریں۔"
+},
+{
+"source": "app_strings",
+"key": "prev",
+"line": 360,
+"lang": "fr",
+"en": "Prev",
+"value": "Préc."
+},
+{
+"source": "app_strings",
+"key": "studied",
+"line": 366,
+"lang": "ur",
+"en": "Studied",
+"value": "تعلیم حاصل کی۔"
+},
+{
+"source": "app_strings",
+"key": "completed",
+"line": 367,
+"lang": "hi",
+"en": "Completed",
+"value": "पुरा होना।"
+},
+{
+"source": "app_strings",
+"key": "signIn",
+"line": 368,
+"lang": "ur",
+"en": "Sign In",
+"value": "سائن ان کریں۔"
+},
+{
+"source": "app_strings",
+"key": "welcomeStartFull",
+"line": 430,
+"lang": "ur",
+"en": "Start Full Course",
+"value": "مکمل کورس شروع کریں۔"
+},
+{
+"source": "app_strings",
+"key": "welcomeAlreadyAccess",
+"line": 440,
+"lang": "ur",
+"en": "Already have access? Sign in",
+"value": "پہلے سے ہی رسائی ہے؟ سائن ان کریں۔"
+},
+{
+"source": "app_strings",
+"key": "welcomeRestore",
+"line": 445,
+"lang": "ur",
+"en": "Restore purchase",
+"value": "خریداری کو بحال کریں۔"
+},
+{
+"source": "app_strings",
+"key": "featurePracticeReview",
+"line": 483,
+"lang": "ur",
+"en": "Practice and review",
+"value": "مشق کریں اور جائزہ لیں۔"
+},
+{
+"source": "app_strings",
+"key": "featureTrackProgress",
+"line": 493,
+"lang": "ur",
+"en": "Track your progress",
+"value": "اپنی پیشرفت کو ٹریک کریں۔"
+},
+{
+"source": "app_strings",
+"key": "featureTrackProgressDetail",
+"line": 498,
+"lang": "ur",
+"en": "Pick up where you left off",
+"value": "وہیں سے شروع کریں جہاں آپ نے چھوڑا تھا۔"
+},
+{
+"source": "app_strings",
+"key": "choosePlan",
+"line": 505,
+"lang": "ur",
+"en": "Choose your plan",
+"value": "اپنا منصوبہ منتخب کریں۔"
+},
+{
+"source": "app_strings",
+"key": "startLearning",
+"line": 532,
+"lang": "ur",
+"en": "Start Learning",
+"value": "سیکھنا شروع کریں۔"
+},
+{
+"source": "app_strings",
+"key": "whatsIncluded",
+"line": 537,
+"lang": "ur",
+"en": "What's included",
+"value": "کیا شامل ہے۔"
+},
+{
+"source": "app_strings",
+"key": "includedLifetime",
+"line": 553,
+"lang": "ur",
+"en": "Cancel anytime",
+"value": "لائف ٹائم رسائی کا آپشن دستیاب ہے۔"
+},
+{
+"source": "app_strings",
+"key": "restorePurchases",
+"line": 579,
+"lang": "ur",
+"en": "Restore Purchases",
+"value": "خریداریوں کو بحال کریں۔"
+},
+{
+"source": "app_strings",
+"key": "oneLearnerCancelAnytime",
+"line": 637,
+"lang": "ur",
+"en": "1 learner • cancel anytime",
+"value": "1 سیکھنے والا • کسی بھی وقت منسوخ کریں۔"
+},
+{
+"source": "app_strings",
+"key": "cancelAnytime",
+"line": 649,
+"lang": "ur",
+"en": "Cancel anytime",
+"value": "کسی بھی وقت منسوخ کریں۔"
+},
+{
+"source": "app_strings",
+"key": "chooseYourPlan",
+"line": 861,
+"lang": "ur",
+"en": "Choose Your Plan",
+"value": "اپنا منصوبہ منتخب کریں۔"
+},
+{
+"source": "app_strings",
+"key": "youHaveFullAccess",
+"line": 866,
+"lang": "es",
+"en": "You have full access to the course",
+"value": "Tienes acceso completo al curso."
+},
+{
+"source": "app_strings",
+"key": "youHaveFullAccess",
+"line": 866,
+"lang": "ur",
+"en": "You have full access to the course",
+"value": "آپ کو کورس تک مکمل رسائی حاصل ہے۔"
+},
+{
+"source": "app_strings",
+"key": "includedLifetimeOption",
+"line": 906,
+"lang": "ur",
+"en": "Lifetime access option available",
+"value": "لائف ٹائم رسائی کا آپشن دستیاب ہے۔"
+},
+{
+"source": "app_strings",
+"key": "cancelFromStoreAccount",
+"line": 926,
+"lang": "ru",
+"en": "Cancel anytime from your store account",
+"value": "Отмените в любое время из своей учетной записи магазина."
+},
+{
+"source": "app_strings",
+"key": "cancelFromStoreAccount",
+"line": 926,
+"lang": "ur",
+"en": "Cancel anytime from your store account",
+"value": "اپنے اسٹور اکاؤنٹ سے کسی بھی وقت منسوخ کریں۔"
+},
+{
+"source": "app_strings",
+"key": "signInToSeerah",
+"line": 1053,
+"lang": "ur",
+"en": "Sign in to Seerah",
+"value": "Seerah میں سائن ان کریں۔"
+},
+{
+"source": "app_strings",
+"key": "enterValidEmail",
+"line": 1091,
+"lang": "ur",
+"en": "Enter a valid email",
+"value": "ایک درست ای میل درج کریں۔"
+},
+{
+"source": "app_strings",
+"key": "passwordMinChars",
+"line": 1096,
+"lang": "es",
+"en": "Password must be at least 8 characters",
+"value": "La contraseña debe tener al menos 8 caracteres."
+},
+{
+"source": "app_strings",
+"key": "passwordMinChars",
+"line": 1096,
+"lang": "ur",
+"en": "Password must be at least 8 characters",
+"value": "پاس ورڈ کم از کم 8 حروف کا ہونا چاہیے۔"
+},
+{
+"source": "app_strings",
+"key": "saveYourProgress",
+"line": 1221,
+"lang": "ur",
+"en": "Save Your Progress",
+"value": "اپنی پیشرفت کو بچائیں۔"
+},
+{
+"source": "app_strings",
+"key": "enterYourName",
+"line": 1248,
+"lang": "ur",
+"en": "Enter your name",
+"value": "اپنا نام درج کریں۔"
+},
+{
+"source": "app_strings",
+"key": "signInInstead",
+"line": 1253,
+"lang": "ur",
+"en": "Sign In Instead",
+"value": "اس کے بجائے سائن ان کریں۔"
+},
+{
+"source": "app_strings",
+"key": "skipForNow",
+"line": 1258,
+"lang": "ur",
+"en": "Skip for now",
+"value": "ابھی کے لیے چھوڑ دیں۔"
+},
+{
+"source": "app_strings",
+"key": "signInLower",
+"line": 1264,
+"lang": "ur",
+"en": "Sign in",
+"value": "سائن ان کریں۔"
+},
+{
+"source": "app_strings",
+"key": "byContinuingYouAgreeToOur",
+"line": 1272,
+"lang": "ur",
+"en": "By continuing you agree to our ",
+"value": "جاری رکھ کر آپ ہماری بات سے اتفاق کرتے ہیں۔"
+},
+{
+"source": "app_strings",
+"key": "checkYourEmail",
+"line": 1292,
+"lang": "ur",
+"en": "Check your email",
+"value": "اپنا ای میل چیک کریں۔"
+},
+{
+"source": "app_strings",
+"key": "showPassword",
+"line": 1310,
+"lang": "ur",
+"en": "Show password",
+"value": "پاس ورڈ دکھائیں۔"
+},
+{
+"source": "app_strings",
+"key": "hidePassword",
+"line": 1315,
+"lang": "ur",
+"en": "Hide password",
+"value": "پاس ورڈ چھپائیں۔"
+},
+{
+"source": "app_strings",
+"key": "forgotPasswordTitle",
+"line": 1320,
+"lang": "ur",
+"en": "Forgot Password",
+"value": "پاس ورڈ بھول گئے۔"
+},
+{
+"source": "app_strings",
+"key": "pickUpWhereLeftOff",
+"line": 1417,
+"lang": "ur",
+"en": "Pick up where you left off",
+"value": "وہیں سے شروع کریں جہاں آپ نے چھوڑا تھا۔"
+},
+{
+"source": "app_strings",
+"key": "startHere",
+"line": 1422,
+"lang": "ur",
+"en": "Start here",
+"value": "یہاں سے شروع کریں۔"
+},
+{
+"source": "app_strings",
+"key": "freeStartHere",
+"line": 1423,
+"lang": "ur",
+"en": "Free — Start Here",
+"value": "مفت - یہاں سے شروع کریں۔"
+},
+{
+"source": "app_strings",
+"key": "resumeUnlockContinue",
+"line": 1428,
+"lang": "ur",
+"en": "Resume — Unlock to Continue",
+"value": "دوبارہ شروع کریں - جاری رکھنے کے لیے انلاک کریں۔"
+},
+{
+"source": "app_strings",
+"key": "unlockAllParts",
+"line": 1441,
+"lang": "ur",
+"en": "Unlock All {n} Parts",
+"value": "تمام {n} حصوں کو غیر مقفل کریں۔"
+},
+{
+"source": "app_strings",
+"key": "notAvailable",
+"line": 1546,
+"lang": "ur",
+"en": "Not available",
+"value": "دستیاب نہیں۔"
+},
+{
+"source": "app_strings",
+"key": "watchCompleteLesson",
+"line": 1562,
+"lang": "es",
+"en": "Watch the complete lesson with visuals",
+"value": "Mira la lección completa con imágenes."
+},
+{
+"source": "app_strings",
+"key": "reviewFlipCards",
+"line": 1645,
+"lang": "ur",
+"en": "Review key facts with flip cards",
+"value": "فلپ کارڈز کے ساتھ اہم حقائق کا جائزہ لیں۔"
+},
+{
+"source": "app_strings",
+"key": "testYourKnowledge",
+"line": 1651,
+"lang": "ur",
+"en": "Test your knowledge",
+"value": "اپنے علم کی جانچ کریں۔"
+},
+{
+"source": "app_strings",
+"key": "unlockFullAccess",
+"line": 1682,
+"lang": "ur",
+"en": "Unlock full access",
+"value": "مکمل رسائی کو غیر مقفل کریں۔"
+},
+{
+"source": "app_strings",
+"key": "videoUnavailable",
+"line": 1764,
+"lang": "ur",
+"en": "Video unavailable",
+"value": "ویڈیو دستیاب نہیں ہے۔"
+},
+{
+"source": "app_strings",
+"key": "sectionNotAvailable",
+"line": 1805,
+"lang": "ru",
+"en": "{section} not available for this part",
+"value": "{section} недоступен для этой части."
+},
+{
+"source": "app_strings",
+"key": "sectionNotAvailable",
+"line": 1805,
+"lang": "ur",
+"en": "{section} not available for this part",
+"value": "{section} اس حصے کے لیے دستیاب نہیں ہے۔"
+},
+{
+"source": "app_strings",
+"key": "flashcardsUnavailable",
+"line": 1812,
+"lang": "ru",
+"en": "Flashcards unavailable",
+"value": "Карточки недоступны."
+},
+{
+"source": "app_strings",
+"key": "flashcardsUnavailable",
+"line": 1812,
+"lang": "ur",
+"en": "Flashcards unavailable",
+"value": "فلیش کارڈز دستیاب نہیں ہیں۔"
+},
+{
+"source": "app_strings",
+"key": "noFlashcardsForPart",
+"line": 1817,
+"lang": "es",
+"en": "No flashcards for this part",
+"value": "No hay tarjetas didácticas para esta parte."
+},
+{
+"source": "app_strings",
+"key": "noFlashcardsForPart",
+"line": 1817,
+"lang": "ur",
+"en": "No flashcards for this part",
+"value": "اس حصے کے لیے کوئی فلیش کارڈز نہیں ہیں۔"
+},
+{
+"source": "app_strings",
+"key": "restart",
+"line": 1827,
+"lang": "ur",
+"en": "Restart",
+"value": "دوبارہ شروع کریں۔"
+},
+{
+"source": "app_strings",
+"key": "tapToRevealAnswer",
+"line": 1830,
+"lang": "ur",
+"en": "Tap to reveal answer",
+"value": "جواب ظاہر کرنے کے لیے تھپتھپائیں۔"
+},
+{
+"source": "app_strings",
+"key": "showQuestion",
+"line": 1836,
+"lang": "ur",
+"en": "Show question",
+"value": "سوال دکھائیں۔"
+},
+{
+"source": "app_strings",
+"key": "doubleTapShowQuestion",
+"line": 1851,
+"lang": "ur",
+"en": "Double tap to show question",
+"value": "سوال دکھانے کے لیے دو بار تھپتھپائیں۔"
+},
+{
+"source": "app_strings",
+"key": "doubleTapRevealAnswer",
+"line": 1856,
+"lang": "ur",
+"en": "Double tap to reveal answer",
+"value": "جواب ظاہر کرنے کے لیے دو بار تھپتھپائیں۔"
+},
+{
+"source": "app_strings",
+"key": "quizUnavailable",
+"line": 1863,
+"lang": "ur",
+"en": "Quiz unavailable",
+"value": "کوئز دستیاب نہیں ہے۔"
+},
+{
+"source": "app_strings",
+"key": "noQuizForPartYet",
+"line": 1868,
+"lang": "ur",
+"en": "No quiz for this part yet",
+"value": "اس حصے کے لیے ابھی تک کوئی کوئز نہیں ہے۔"
+},
+{
+"source": "app_strings",
+"key": "submitAnswer",
+"line": 1885,
+"lang": "ur",
+"en": "Submit Answer",
+"value": "جواب جمع کروائیں۔"
+},
+{
+"source": "app_strings",
+"key": "slidesUnavailable",
+"line": 1909,
+"lang": "ur",
+"en": "Slides unavailable",
+"value": "سلائیڈز دستیاب نہیں ہیں۔"
+},
+{
+"source": "app_strings",
+"key": "noSlidesForDeck",
+"line": 1914,
+"lang": "ur",
+"en": "No slides for this deck",
+"value": "اس ڈیک کے لیے کوئی سلائیڈ نہیں ہے۔"
+},
+{
+"source": "app_strings",
+"key": "presented",
+"line": 1919,
+"lang": "ur",
+"en": "Presented",
+"value": "پیش کیا۔"
+},
+{
+"source": "app_strings",
+"key": "swipeToNavigate",
+"line": 1922,
+"lang": "ur",
+"en": "Swipe to navigate",
+"value": "نیویگیٹ کرنے کے لیے سوائپ کریں۔"
+},
+{
+"source": "app_strings",
+"key": "audioUnavailable",
+"line": 1929,
+"lang": "ur",
+"en": "Audio unavailable",
+"value": "آڈیو دستیاب نہیں ہے۔"
+},
+{
+"source": "app_strings",
+"key": "audioLessonListenGo",
+"line": 1949,
+"lang": "ur",
+"en": "Audio Lesson • Listen on the go",
+"value": "آڈیو سبق • چلتے پھرتے سنیں۔"
+},
+{
+"source": "app_strings",
+"key": "rewind15",
+"line": 1954,
+"lang": "ur",
+"en": "Rewind 15 seconds",
+"value": "15 سیکنڈ ریوائنڈ کریں۔"
+},
+{
+"source": "app_strings",
+"key": "forward15",
+"line": 1961,
+"lang": "ur",
+"en": "Forward 15 seconds",
+"value": "15 سیکنڈ فارورڈ کریں۔"
+},
+{
+"source": "app_strings",
+"key": "pinchToZoom",
+"line": 1973,
+"lang": "ur",
+"en": "Pinch to zoom",
+"value": "زوم کرنے کے لیے چوٹکی لگائیں۔"
+},
+{
+"source": "app_strings",
+"key": "mindmapUnavailable",
+"line": 1978,
+"lang": "ru",
+"en": "Mindmap unavailable",
+"value": "Карта разума недоступна."
+},
+{
+"source": "app_strings",
+"key": "mindmapUnavailable",
+"line": 1978,
+"lang": "ur",
+"en": "Mindmap unavailable",
+"value": "مائنڈ میپ دستیاب نہیں ہے۔"
+},
+{
+"source": "app_strings",
+"key": "infographicsUnavailable",
+"line": 1988,
+"lang": "ru",
+"en": "Infographics unavailable",
+"value": "Инфографика недоступна."
+},
+{
+"source": "app_strings",
+"key": "infographicsUnavailable",
+"line": 1988,
+"lang": "ur",
+"en": "Infographics unavailable",
+"value": "انفوگرافکس دستیاب نہیں ہے۔"
+},
+{
+"source": "app_strings",
+"key": "deepenUnderstanding",
+"line": 1995,
+"lang": "ur",
+"en": "Deepen your understanding of the Seerah",
+"value": "سیرت کے بارے میں اپنی سمجھ کو گہرا کریں۔"
+},
+{
+"source": "app_strings",
+"key": "watchFullVideoLesson",
+"line": 2006,
+"lang": "ru",
+"en": "Watch each part as a full video lesson",
+"value": "Смотрите каждую часть как полный видеоурок."
+},
+{
+"source": "app_strings",
+"key": "watchFullVideoLesson",
+"line": 2006,
+"lang": "es",
+"en": "Watch each part as a full video lesson",
+"value": "Mira cada parte como una lección en video completa."
+},
+{
+"source": "app_strings",
+"key": "listenEveryLessonGo",
+"line": 2012,
+"lang": "ur",
+"en": "Listen to every lesson on the go",
+"value": "چلتے پھرتے ہر سبق سنیں۔"
+},
+{
+"source": "app_strings",
+"key": "inDepthStudyNotes",
+"line": 2018,
+"lang": "es",
+"en": "In-depth study notes for every part",
+"value": "Notas de estudio detalladas para cada parte."
+},
+{
+"source": "app_strings",
+"key": "visualSummaryEachPart",
+"line": 2033,
+"lang": "es",
+"en": "Visual summary for each part",
+"value": "Resumen visual de cada parte."
+},
+{
+"source": "app_strings",
+"key": "testKnowledgeAfterLesson",
+"line": 2050,
+"lang": "ur",
+"en": "Test your knowledge after each lesson",
+"value": "ہر سبق کے بعد اپنے علم کی جانچ کریں۔"
+},
+{
+"source": "app_strings",
+"key": "nPassed",
+"line": 2055,
+"lang": "ur",
+"en": "{n} passed",
+"value": "{n} گزر گیا۔"
+},
+{
+"source": "app_strings",
+"key": "hadChildrenWithProphet",
+"line": 2093,
+"lang": "ur",
+"en": "Had children with the Prophet ﷺ",
+"value": "نبی ﷺ کے ساتھ بچے تھے۔"
+},
+{
+"source": "app_strings",
+"key": "clearSearch",
+"line": 2143,
+"lang": "ur",
+"en": "Clear search",
+"value": "تلاش صاف کریں۔"
+},
+{
+"source": "app_strings",
+"key": "partsStudied",
+"line": 2239,
+"lang": "ur",
+"en": "Parts Studied",
+"value": "حصوں کا مطالعہ کیا گیا۔"
+},
+{
+"source": "app_strings",
+"key": "partsStudiedOfTotal",
+"line": 2244,
+"lang": "ur",
+"en": "{viewed} of {total} parts studied",
+"value": "{total} حصوں میں سے {viewed} کا مطالعہ کیا گیا۔"
+},
+{
+"source": "app_strings",
+"key": "quizzesPassed",
+"line": 2255,
+"lang": "ur",
+"en": "Quizzes Passed",
+"value": "کوئز پاس ہو گئے۔"
+},
+{
+"source": "app_strings",
+"key": "unlockFullProgress",
+"line": 2260,
+"lang": "ur",
+"en": "Unlock Full Progress",
+"value": "مکمل پیش رفت کو غیر مقفل کریں۔"
+},
+{
+"source": "app_strings",
+"key": "tipListenGoTitle",
+"line": 2301,
+"lang": "ur",
+"en": "Listen on the go",
+"value": "چلتے پھرتے سنیں۔"
+},
+{
+"source": "app_strings",
+"key": "tipStudySlidesTitle",
+"line": 2326,
+"lang": "ur",
+"en": "Study the slides",
+"value": "سلائیڈز کا مطالعہ کریں۔"
+},
+{
+"source": "app_strings",
+"key": "tipCheckMindmapTitle",
+"line": 2338,
+"lang": "ur",
+"en": "Check the mindmap",
+"value": "ذہن کا نقشہ چیک کریں۔"
+},
+{
+"source": "app_strings",
+"key": "tipReviewFlashcardsTitle",
+"line": 2351,
+"lang": "ur",
+"en": "Review with flashcards",
+"value": "فلیش کارڈز کے ساتھ جائزہ لیں۔"
+},
+{
+"source": "app_strings",
+"key": "tipTestYourselfTitle",
+"line": 2361,
+"lang": "ur",
+"en": "Test yourself",
+"value": "اپنے آپ کو جانچیں۔"
+},
+{
+"source": "app_strings",
+"key": "noQuizzesTakenYet",
+"line": 2392,
+"lang": "ur",
+"en": "No quizzes taken yet",
+"value": "ابھی تک کوئی کوئز نہیں لیا گیا۔"
+},
+{
+"source": "app_strings",
+"key": "attempted",
+"line": 2402,
+"lang": "ur",
+"en": "Attempted",
+"value": "کوشش کی۔"
+},
+{
+"source": "app_strings",
+"key": "passed",
+"line": 2403,
+"lang": "ur",
+"en": "Passed",
+"value": "پاس کیا۔"
+},
+{
+"source": "app_strings",
+"key": "shareCertificate",
+"line": 2432,
+"lang": "ur",
+"en": "Share Certificate",
+"value": "سرٹیفکیٹ شیئر کریں۔"
+},
+{
+"source": "app_strings",
+"key": "studyAllParts",
+"line": 2447,
+"lang": "ur",
+"en": "Study all {n} parts",
+"value": "تمام {n} حصوں کا مطالعہ کریں۔"
+},
+{
+"source": "app_strings",
+"key": "noAccountYet",
+"line": 2483,
+"lang": "ur",
+"en": "No account yet",
+"value": "ابھی تک کوئی اکاؤنٹ نہیں ہے۔"
+},
+{
+"source": "app_strings",
+"key": "tapToSwitchLearner",
+"line": 2495,
+"lang": "ur",
+"en": "Tap to switch learner",
+"value": "سیکھنے والے کو سوئچ کرنے کے لیے تھپتھپائیں۔"
+},
+{
+"source": "app_strings",
+"key": "manageProfiles",
+"line": 2500,
+"lang": "ur",
+"en": "Manage Profiles",
+"value": "پروفائلز کا نظم کریں۔"
+},
+{
+"source": "app_strings",
+"key": "changePassword",
+"line": 2506,
+"lang": "ur",
+"en": "Change Password",
+"value": "پاس ورڈ تبدیل کریں۔"
+},
+{
+"source": "app_strings",
+"key": "contactUs",
+"line": 2640,
+"lang": "ur",
+"en": "Contact Us",
+"value": "ہم سے رابطہ کریں۔"
+},
+{
+"source": "app_strings",
+"key": "signOut",
+"line": 3191,
+"lang": "ur",
+"en": "Sign Out",
+"value": "سائن آؤٹ کریں۔"
+},
+{
+"source": "app_strings",
+"key": "deleteAccount",
+"line": 3208,
+"lang": "ur",
+"en": "Delete Account",
+"value": "اکاؤنٹ حذف کریں۔"
+},
+{
+"source": "app_strings",
+"key": "confirmYourPassword",
+"line": 3234,
+"lang": "ur",
+"en": "Confirm your password",
+"value": "اپنے پاس ورڈ کی تصدیق کریں۔"
+},
+{
+"source": "app_strings",
+"key": "manageSubscription",
+"line": 3244,
+"lang": "ur",
+"en": "Manage Subscription",
+"value": "سبسکرپشن کا نظم کریں۔"
+},
+{
+"source": "app_strings",
+"key": "verifyYourEmail",
+"line": 3284,
+"lang": "ur",
+"en": "Verify your email",
+"value": "اپنے ای میل کی تصدیق کریں۔"
+},
+{
+"source": "app_strings",
+"key": "resendEmail",
+"line": 3302,
+"lang": "ur",
+"en": "Resend Email",
+"value": "ای میل دوبارہ بھیجیں۔"
+},
+{
+"source": "app_strings",
+"key": "couldNotLoadProfiles",
+"line": 3308,
+"lang": "ur",
+"en": "Could not load profiles",
+"value": "پروفائلز لوڈ نہیں ہو سکے۔"
+},
+{
+"source": "app_strings",
+"key": "addProfile",
+"line": 3318,
+"lang": "ur",
+"en": "Add Profile",
+"value": "پروفائل شامل کریں۔"
+},
+{
+"source": "app_strings",
+"key": "add",
+"line": 3329,
+"lang": "ur",
+"en": "Add",
+"value": "شامل کریں۔"
+},
+{
+"source": "app_strings",
+"key": "editProfile",
+"line": 3330,
+"lang": "ur",
+"en": "Edit Profile",
+"value": "پروفائل میں ترمیم کریں۔"
+},
+{
+"source": "app_strings",
+"key": "deleteProfile",
+"line": 3336,
+"lang": "ur",
+"en": "Delete Profile",
+"value": "پروفائل حذف کریں۔"
+},
+{
+"source": "app_strings",
+"key": "avatarLeaf",
+"line": 3362,
+"lang": "ur",
+"en": "Leaf",
+"value": "پتی۔"
+},
+{
+"source": "app_strings",
+"key": "iapStoreUnavailable",
+"line": 3493,
+"lang": "ru",
+"en": "Store billing unavailable",
+"value": "Оплата в магазине недоступна."
+},
+{
+"source": "app_strings",
+"key": "iapStoreUnavailable",
+"line": 3493,
+"lang": "ur",
+"en": "Store billing unavailable",
+"value": "اسٹور بلنگ دستیاب نہیں ہے۔"
+},
+{
+"source": "app_strings",
+"key": "refundableAppStore",
+"line": 3601,
+"lang": "ur",
+"en": "Refundable via App Store",
+"value": "ایپ اسٹور کے ذریعے قابل واپسی۔"
+},
+{
+"source": "app_strings",
+"key": "refundableGooglePlay",
+"line": 3606,
+"lang": "ru",
+"en": "Refundable via Google Play",
+"value": "Возврат через Google Play."
+},
+{
+"source": "app_strings",
+"key": "refundableGooglePlay",
+"line": 3606,
+"lang": "ur",
+"en": "Refundable via Google Play",
+"value": "گوگل پلے کے ذریعے قابل واپسی۔"
+},
+{
+"source": "pack.phrases",
+"key": "Custodianship of the Sacred City",
+"line": 0,
+"lang": "ur",
+"en": "Custodianship of the Sacred City",
+"value": "مقدس شہر کی نگہبانی۔"
+},
+{
+"source": "pack.phrases",
+"key": "How Arabia Lost the Faith of Ibrahim ﷺ",
+"line": 0,
+"lang": "ur",
+"en": "How Arabia Lost the Faith of Ibrahim ﷺ",
+"value": "کس طرح عرب نے ابراہیم ﷺ کا ایمان کھو دیا۔"
+},
+{
+"source": "pack.phrases",
+"key": "The Transition to Open Preaching",
+"line": 0,
+"lang": "ur",
+"en": "The Transition to Open Preaching",
+"value": "کھلی تبلیغ کی طرف منتقلی۔"
+},
+{
+"source": "pack.phrases",
+"key": "How They Fought the Message",
+"line": 0,
+"lang": "ur",
+"en": "How They Fought the Message",
+"value": "انہوں نے پیغام کا مقابلہ کیسے کیا۔"
+},
+{
+"source": "pack.phrases",
+"key": "When Words Were No Longer Enough",
+"line": 0,
+"lang": "ur",
+"en": "When Words Were No Longer Enough",
+"value": "جب الفاظ کافی نہیں تھے۔"
+},
+{
+"source": "pack.phrases",
+"key": "Two Giants Embrace Islam",
+"line": 0,
+"lang": "ur",
+"en": "Two Giants Embrace Islam",
+"value": "دو جنات نے اسلام قبول کر لیا۔"
+},
+{
+"source": "pack.phrases",
+"key": "The Quraysh Boycott of Banu Hashim",
+"line": 0,
+"lang": "ur",
+"en": "The Quraysh Boycott of Banu Hashim",
+"value": "قریش نے بنو ہاشم کا بائیکاٹ کیا۔"
+},
+{
+"source": "pack.phrases",
+"key": "Yathrib Answers the Call",
+"line": 0,
+"lang": "ur",
+"en": "Yathrib Answers the Call",
+"value": "یثرب نے کال کا جواب دیا۔"
+},
+{
+"source": "pack.phrases",
+"key": "A Journey That Changed the World",
+"line": 0,
+"lang": "ur",
+"en": "A Journey That Changed the World",
+"value": "ایک ایسا سفر جس نے دنیا کو بدل دیا۔"
+},
+{
+"source": "pack.phrases",
+"key": "The Transition to Armed Defense",
+"line": 0,
+"lang": "ur",
+"en": "The Transition to Armed Defense",
+"value": "مسلح دفاع میں منتقلی۔"
+},
+{
+"source": "pack.phrases",
+"key": "When Fighting Became Lawful",
+"line": 0,
+"lang": "ur",
+"en": "When Fighting Became Lawful",
+"value": "جب لڑائی حلال ہو گئی۔"
+},
+{
+"source": "pack.phrases",
+"key": "The Stage Is Set",
+"line": 0,
+"lang": "ur",
+"en": "The Stage Is Set",
+"value": "سٹیج سیٹ ہو چکا ہے۔"
+},
+{
+"source": "pack.phrases",
+"key": "Quraysh Prepares for Revenge",
+"line": 0,
+"lang": "ur",
+"en": "Quraysh Prepares for Revenge",
+"value": "قریش بدلہ لینے کی تیاری کر رہے ہیں۔"
+},
+{
+"source": "pack.phrases",
+"key": "The Armies Gather",
+"line": 0,
+"lang": "ur",
+"en": "The Armies Gather",
+"value": "فوجیں جمع ہوتی ہیں۔"
+},
+{
+"source": "pack.phrases",
+"key": "The Prophet's Army Takes Shape",
+"line": 0,
+"lang": "ur",
+"en": "The Prophet's Army Takes Shape",
+"value": "نبی کریم صلی اللہ علیہ وسلم کی فوج شکل اختیار کر لیتی ہے۔"
+},
+{
+"source": "pack.phrases",
+"key": "A Decisive Engagement Begins",
+"line": 0,
+"lang": "ur",
+"en": "A Decisive Engagement Begins",
+"value": "ایک فیصلہ کن مصروفیت شروع ہوتی ہے۔"
+},
+{
+"source": "pack.phrases",
+"key": "How Victory Became Defeat",
+"line": 0,
+"lang": "ur",
+"en": "How Victory Became Defeat",
+"value": "فتح کیسے شکست بن گئی۔"
+},
+{
+"source": "pack.phrases",
+"key": "Hearts That Would Not Waver",
+"line": 0,
+"lang": "ur",
+"en": "Hearts That Would Not Waver",
+"value": "وہ دل جو ڈگمگانے والے نہیں تھے۔"
+},
+{
+"source": "pack.phrases",
+"key": "The Landscape Continues to Shift",
+"line": 0,
+"lang": "ur",
+"en": "The Landscape Continues to Shift",
+"value": "زمین کی تزئین کی تبدیلی جاری ہے۔"
+},
+{
+"source": "pack.phrases",
+"key": "A Treaty That Transformed Arabia",
+"line": 0,
+"lang": "ur",
+"en": "A Treaty That Transformed Arabia",
+"value": "ایک معاہدہ جس نے عرب کو بدل دیا۔"
+},
+{
+"source": "pack.phrases",
+"key": "Islam Goes Global",
+"line": 0,
+"lang": "ur",
+"en": "Islam Goes Global",
+"value": "اسلام عالمی سطح پر جاتا ہے۔"
+},
+{
+"source": "pack.phrases",
+"key": "East and South Receive the Call",
+"line": 0,
+"lang": "ur",
+"en": "East and South Receive the Call",
+"value": "مشرق اور جنوبی کو کال موصول ہوتی ہے۔"
+},
+{
+"source": "pack.phrases",
+"key": "Caesar Is Confronted with Islam",
+"line": 0,
+"lang": "ur",
+"en": "Caesar Is Confronted with Islam",
+"value": "قیصر کا مقابلہ اسلام سے ہے۔"
+},
+{
+"source": "pack.phrases",
+"key": "The Heart of Arabia Addressed",
+"line": 0,
+"lang": "ur",
+"en": "The Heart of Arabia Addressed",
+"value": "عرب کے قلب سے خطاب کیا۔"
+},
+{
+"source": "pack.phrases",
+"key": "The Sea Kingdom Receives the Message",
+"line": 0,
+"lang": "ur",
+"en": "The Sea Kingdom Receives the Message",
+"value": "سی کنگڈم کو پیغام موصول ہوا۔"
+},
+{
+"source": "pack.phrases",
+"key": "What Khaybar Changed",
+"line": 0,
+"lang": "ur",
+"en": "What Khaybar Changed",
+"value": "خیبر کیا بدل گیا۔"
+},
+{
+"source": "pack.phrases",
+"key": "Northern Expeditions in the 8th Year AH",
+"line": 0,
+"lang": "es",
+"en": "Northern Expeditions in the 8th Year AH",
+"value": "Expediciones al Norte en el octavo año d.H."
+},
+{
+"source": "pack.phrases",
+"key": "The Treaty Broken, the Time Has Come",
+"line": 0,
+"lang": "ur",
+"en": "The Treaty Broken, the Time Has Come",
+"value": "معاہدہ ٹوٹ گیا، وقت آ گیا ہے۔"
+},
+{
+"source": "pack.phrases",
+"key": "Twenty Years Come Full Circle",
+"line": 0,
+"lang": "ur",
+"en": "Twenty Years Come Full Circle",
+"value": "بیس سال پورے دائرے میں آتے ہیں۔"
+},
+{
+"source": "pack.phrases",
+"key": "What Tabuk Revealed",
+"line": 0,
+"lang": "ur",
+"en": "What Tabuk Revealed",
+"value": "تبوک نے کیا انکشاف کیا۔"
+},
+{
+"source": "pack.phrases",
+"key": "All of Arabia Enters the Faith",
+"line": 0,
+"lang": "ur",
+"en": "All of Arabia Enters the Faith",
+"value": "پورا عرب ایمان میں داخل ہے۔"
+},
+{
+"source": "pack.phrases",
+"key": "The Tribes Come to Madinah",
+"line": 0,
+"lang": "ur",
+"en": "The Tribes Come to Madinah",
+"value": "قبائل مدینے آتے ہیں۔"
+},
+{
+"source": "pack.phrases",
+"key": "A Mission That Reshaped the World",
+"line": 0,
+"lang": "ur",
+"en": "A Mission That Reshaped the World",
+"value": "ایک مشن جس نے دنیا کو نئی شکل دی۔"
+},
+{
+"source": "pack.phrases",
+"key": "The Beloved Departs",
+"line": 0,
+"lang": "ur",
+"en": "The Beloved Departs",
+"value": "محبوب رخصت ہو گیا۔"
+},
+{
+"source": "pack.phrases",
+"key": "Those He Left Behind",
+"line": 0,
+"lang": "ur",
+"en": "Those He Left Behind",
+"value": "جن کو وہ پیچھے چھوڑ گیا۔"
+},
+{
+"source": "pack.phrases",
+"key": "Cave of Hira",
+"line": 0,
+"lang": "ur",
+"en": "Cave of Hira",
+"value": "غار حرا ۔"
+},
+{
+"source": "pack.phrases",
+"key": "The world awaiting transformation",
+"line": 0,
+"lang": "ur",
+"en": "The world awaiting transformation",
+"value": "دنیا تبدیلی کی منتظر ہے۔"
+},
+{
+"source": "pack.phrases",
+"key": "Cave Hira",
+"line": 0,
+"lang": "ur",
+"en": "Cave Hira",
+"value": "غار حرا ۔"
+},
+{
+"source": "pack.phrases",
+"key": "Qurayshi Leader turned Companion",
+"line": 0,
+"lang": "ur",
+"en": "Qurayshi Leader turned Companion",
+"value": "قریشی سردار صحابی بن گئے۔"
+},
+{
+"source": "pack.phrases",
+"key": "sectionNotYetAvailable",
+"line": 0,
+"lang": "ur",
+"en": "sectionNotYetAvailable",
+"value": "سیکشن ابھی تک دستیاب نہیں۔"
+},
+{
+"source": "pack.phrases",
+"key": "searchPeopleEllipsis",
+"line": 0,
+"lang": "ur",
+"en": "searchPeopleEllipsis",
+"value": "پیپل ایلپسس تلاش کریں۔"
+},
+{
+"source": "pack.phrases",
+"key": "Chronological timeline of major events",
+"line": 0,
+"lang": "es",
+"en": "Chronological timeline of major events",
+"value": "Cronología cronológica de los principales acontecimientos."
+},
+{
+"source": "pack.phrases",
+"key": "570 CE",
+"line": 0,
+"lang": "ru",
+"en": "570 CE",
+"value": "570 г. н.э."
+},
+{
+"source": "pack.phrases",
+"key": "570 CE",
+"line": 0,
+"lang": "es",
+"en": "570 CE",
+"value": "570 d.C."
+},
+{
+"source": "pack.phrases",
+"key": "576 CE",
+"line": 0,
+"lang": "ru",
+"en": "576 CE",
+"value": "576 г. н.э."
+},
+{
+"source": "pack.phrases",
+"key": "576 CE",
+"line": 0,
+"lang": "es",
+"en": "576 CE",
+"value": "576 d.C."
+},
+{
+"source": "pack.phrases",
+"key": "595 CE",
+"line": 0,
+"lang": "ru",
+"en": "595 CE",
+"value": "595 г. н. э."
+},
+{
+"source": "pack.phrases",
+"key": "595 CE",
+"line": 0,
+"lang": "es",
+"en": "595 CE",
+"value": "595 d.C."
+},
+{
+"source": "pack.phrases",
+"key": "610 CE",
+"line": 0,
+"lang": "ru",
+"en": "610 CE",
+"value": "610 г. н.э."
+},
+{
+"source": "pack.phrases",
+"key": "610 CE",
+"line": 0,
+"lang": "es",
+"en": "610 CE",
+"value": "610 d.C."
+},
+{
+"source": "pack.phrases",
+"key": "613 CE",
+"line": 0,
+"lang": "ru",
+"en": "613 CE",
+"value": "613 г. н.э."
+},
+{
+"source": "pack.phrases",
+"key": "613 CE",
+"line": 0,
+"lang": "es",
+"en": "613 CE",
+"value": "613 d.C."
+},
+{
+"source": "pack.phrases",
+"key": "615 CE",
+"line": 0,
+"lang": "ru",
+"en": "615 CE",
+"value": "615 г. н.э."
+},
+{
+"source": "pack.phrases",
+"key": "615 CE",
+"line": 0,
+"lang": "es",
+"en": "615 CE",
+"value": "615 d.C."
+},
+{
+"source": "pack.phrases",
+"key": "619 CE",
+"line": 0,
+"lang": "ru",
+"en": "619 CE",
+"value": "619 г. н.э."
+},
+{
+"source": "pack.phrases",
+"key": "619 CE",
+"line": 0,
+"lang": "es",
+"en": "619 CE",
+"value": "619 d.C."
+},
+{
+"source": "pack.phrases",
+"key": "620–621 CE",
+"line": 0,
+"lang": "ru",
+"en": "620–621 CE",
+"value": "620–621 гг. н.э."
+},
+{
+"source": "pack.phrases",
+"key": "620–621 CE",
+"line": 0,
+"lang": "es",
+"en": "620–621 CE",
+"value": "620–621 d.C."
+},
+{
+"source": "pack.phrases",
+"key": "624 CE / 2 AH",
+"line": 0,
+"lang": "tr",
+"en": "624 CE / 2 AH",
+"value": "624 CE / 2 H."
+},
+{
+"source": "pack.phrases",
+"key": "630 CE / 8 AH",
+"line": 0,
+"lang": "tr",
+"en": "630 CE / 8 AH",
+"value": "630 CE / 8 H.I."
+},
+{
+"source": "pack.phrases",
+"key": "2 AH / 624 CE",
+"line": 0,
+"lang": "ru",
+"en": "2 AH / 624 CE",
+"value": "2 г. хиджры / 624 г. н.э."
+},
+{
+"source": "pack.phrases",
+"key": "3 AH / 625 CE",
+"line": 0,
+"lang": "ru",
+"en": "3 AH / 625 CE",
+"value": "3 г. хиджры / 625 г. н.э."
+},
+{
+"source": "pack.phrases",
+"key": "5 AH / 627 CE",
+"line": 0,
+"lang": "ru",
+"en": "5 AH / 627 CE",
+"value": "5 г. хиджры / 627 г. н.э."
+},
+{
+"source": "pack.phrases",
+"key": "6 AH / 628 CE",
+"line": 0,
+"lang": "ru",
+"en": "6 AH / 628 CE",
+"value": "6 г. хиджры / 628 г. н.э."
+},
+{
+"source": "pack.phrases",
+"key": "7 AH / 629 CE",
+"line": 0,
+"lang": "ru",
+"en": "7 AH / 629 CE",
+"value": "7 г. хиджры / 629 г. н.э."
+},
+{
+"source": "pack.phrases",
+"key": "8 AH / 630 CE",
+"line": 0,
+"lang": "ru",
+"en": "8 AH / 630 CE",
+"value": "8 г. хиджры / 630 г. н.э."
+},
+{
+"source": "pack.phrases",
+"key": "9 AH / 631 CE",
+"line": 0,
+"lang": "ru",
+"en": "9 AH / 631 CE",
+"value": "9 г. хиджры / 631 г. н. э."
+},
+{
+"source": "pack.phrases",
+"key": "Peaceful Return",
+"line": 0,
+"lang": "ur",
+"en": "Peaceful Return",
+"value": "پرامن واپسی۔"
+},
+{
+"source": "pack.phrases",
+"key": "Water Flowing from His Fingers",
+"line": 0,
+"lang": "ur",
+"en": "Water Flowing from His Fingers",
+"value": "اس کی انگلیوں سے پانی بہتا ہے۔"
+},
+{
+"source": "pack.phrases",
+"key": "The Tree Trunk Cried",
+"line": 0,
+"lang": "ur",
+"en": "The Tree Trunk Cried",
+"value": "درخت کا تنا پکارا۔"
+},
+{
+"source": "pack.phrases",
+"key": "Stones Glorified Allah in His Hand",
+"line": 0,
+"lang": "ur",
+"en": "Stones Glorified Allah in His Hand",
+"value": "پتھروں نے اپنے ہاتھ میں اللہ کی تسبیح کی۔"
+},
+{
+"source": "salah.templates",
+"key": "_minWord",
+"line": 0,
+"lang": "ru",
+"en": "minutes",
+"value": "мин."
+},
+{
+"source": "salah.templates",
+"key": "_duaCountTpl",
+"line": 0,
+"lang": "ru",
+"en": "On — {n} people",
+"value": "Включено — {n} чел."
+},
+{
+"source": "salah.templates",
+"key": "_kWord",
+"line": 0,
+"lang": "ru",
+"en": "K",
+"value": "тыс."
+},
+{
+"source": "salah.templates",
+"key": "_kWord",
+"line": 0,
+"lang": "de",
+"en": "K",
+"value": "Tsd."
+},
+{
+"source": "salah.templates",
+"key": "_mWord",
+"line": 0,
+"lang": "sw",
+"en": "M",
+"value": "mil."
+},
+{
+"source": "salah.templates",
+"key": "_mWord",
+"line": 0,
+"lang": "de",
+"en": "M",
+"value": "Mio."
+},
+{
+"source": "salah.templates",
+"key": "_mWord",
+"line": 0,
+"lang": "hi",
+"en": "M",
+"value": "मि."
+},
+{
+"source": "salah.templates",
+"key": "_mWord",
+"line": 0,
+"lang": "bn",
+"en": "M",
+"value": "মি."
+},
+{
+"source": "salah.templates",
+"key": "_ampm[0]",
+"line": 0,
+"lang": "es",
+"en": "AM",
+"value": "a. m."
+},
+{
+"source": "salah.templates",
+"key": "_ampm[1]",
+"line": 0,
+"lang": "es",
+"en": "PM",
+"value": "p. m."
+},
+{
+"source": "salah.templates",
+"key": "_ah",
+"line": 1705,
+"lang": "ru",
+"en": "AH",
+"value": "г. х."
+},
+{
+"source": "facts.miracles",
+"key": "miracles#10.type",
+"line": 0,
+"lang": "ur",
+"en": "Answered Duʿāʾ",
+"value": "دعاء نے جواب دیا۔"
+},
+{
+"source": "facts.miracles",
+"key": "miracles#27.type",
+"line": 0,
+"lang": "ur",
+"en": "Sign from Creation",
+"value": "تخلیق سے دستخط کریں۔"
+},
+{
+"source": "parts_data",
+"key": "PartModel:6.subtitle",
+"line": 25,
+"lang": "ur",
+"en": "Custodianship of the Sacred City",
+"value": "مقدس شہر کی نگہبانی۔"
+},
+{
+"source": "parts_data",
+"key": "PartModel:7.subtitle",
+"line": 26,
+"lang": "ur",
+"en": "How Arabia Lost the Faith of Ibrahim ﷺ",
+"value": "کس طرح عرب نے ابراہیم ﷺ کا ایمان کھو دیا۔"
+},
+{
+"source": "parts_data",
+"key": "PartModel:19.title",
+"line": 42,
+"lang": "ur",
+"en": "The Transition to Open Preaching",
+"value": "کھلی تبلیغ کی طرف منتقلی۔"
+},
+{
+"source": "parts_data",
+"key": "PartModel:21.subtitle",
+"line": 46,
+"lang": "ur",
+"en": "How They Fought the Message",
+"value": "انہوں نے پیغام کا مقابلہ کیسے کیا۔"
+},
+{
+"source": "parts_data",
+"key": "PartModel:25.subtitle",
+"line": 50,
+"lang": "ur",
+"en": "When Words Were No Longer Enough",
+"value": "جب الفاظ کافی نہیں تھے۔"
+},
+{
+"source": "parts_data",
+"key": "PartModel:26.subtitle",
+"line": 51,
+"lang": "ur",
+"en": "Two Giants Embrace Islam",
+"value": "دو جنات نے اسلام قبول کر لیا۔"
+},
+{
+"source": "parts_data",
+"key": "PartModel:28.title",
+"line": 53,
+"lang": "ur",
+"en": "The Quraysh Boycott of Banu Hashim",
+"value": "قریش نے بنو ہاشم کا بائیکاٹ کیا۔"
+},
+{
+"source": "parts_data",
+"key": "PartModel:35.subtitle",
+"line": 62,
+"lang": "ur",
+"en": "Yathrib Answers the Call",
+"value": "یثرب نے کال کا جواب دیا۔"
+},
+{
+"source": "parts_data",
+"key": "PartModel:38.subtitle",
+"line": 65,
+"lang": "ur",
+"en": "A Journey That Changed the World",
+"value": "ایک ایسا سفر جس نے دنیا کو بدل دیا۔"
+},
+{
+"source": "parts_data",
+"key": "PartModel:43.title",
+"line": 72,
+"lang": "ur",
+"en": "The Transition to Armed Defense",
+"value": "مسلح دفاع میں منتقلی۔"
+},
+{
+"source": "parts_data",
+"key": "PartModel:43.subtitle",
+"line": 72,
+"lang": "ur",
+"en": "When Fighting Became Lawful",
+"value": "جب لڑائی حلال ہو گئی۔"
+},
+{
+"source": "parts_data",
+"key": "PartModel:44.subtitle",
+"line": 73,
+"lang": "ur",
+"en": "The Stage Is Set",
+"value": "سٹیج سیٹ ہو چکا ہے۔"
+},
+{
+"source": "parts_data",
+"key": "PartModel:52.subtitle",
+"line": 83,
+"lang": "ur",
+"en": "Quraysh Prepares for Revenge",
+"value": "قریش بدلہ لینے کی تیاری کر رہے ہیں۔"
+},
+{
+"source": "parts_data",
+"key": "PartModel:53.subtitle",
+"line": 84,
+"lang": "ur",
+"en": "The Armies Gather",
+"value": "فوجیں جمع ہوتی ہیں۔"
+},
+{
+"source": "parts_data",
+"key": "PartModel:54.subtitle",
+"line": 85,
+"lang": "ur",
+"en": "The Prophet's Army Takes Shape",
+"value": "نبی کریم صلی اللہ علیہ وسلم کی فوج شکل اختیار کر لیتی ہے۔"
+},
+{
+"source": "parts_data",
+"key": "PartModel:56.subtitle",
+"line": 87,
+"lang": "ur",
+"en": "A Decisive Engagement Begins",
+"value": "ایک فیصلہ کن مصروفیت شروع ہوتی ہے۔"
+},
+{
+"source": "parts_data",
+"key": "PartModel:57.subtitle",
+"line": 88,
+"lang": "ur",
+"en": "How Victory Became Defeat",
+"value": "فتح کیسے شکست بن گئی۔"
+},
+{
+"source": "parts_data",
+"key": "PartModel:58.subtitle",
+"line": 89,
+"lang": "ur",
+"en": "Hearts That Would Not Waver",
+"value": "وہ دل جو ڈگمگانے والے نہیں تھے۔"
+},
+{
+"source": "parts_data",
+"key": "PartModel:62.subtitle",
+"line": 93,
+"lang": "ur",
+"en": "The Landscape Continues to Shift",
+"value": "زمین کی تزئین کی تبدیلی جاری ہے۔"
+},
+{
+"source": "parts_data",
+"key": "PartModel:68.subtitle",
+"line": 99,
+"lang": "ur",
+"en": "A Treaty That Transformed Arabia",
+"value": "ایک معاہدہ جس نے عرب کو بدل دیا۔"
+},
+{
+"source": "parts_data",
+"key": "PartModel:69.subtitle",
+"line": 100,
+"lang": "ur",
+"en": "Islam Goes Global",
+"value": "اسلام عالمی سطح پر جاتا ہے۔"
+},
+{
+"source": "parts_data",
+"key": "PartModel:71.subtitle",
+"line": 102,
+"lang": "ur",
+"en": "East and South Receive the Call",
+"value": "مشرق اور جنوبی کو کال موصول ہوتی ہے۔"
+},
+{
+"source": "parts_data",
+"key": "PartModel:72.subtitle",
+"line": 103,
+"lang": "ur",
+"en": "Caesar Is Confronted with Islam",
+"value": "قیصر کا مقابلہ اسلام سے ہے۔"
+},
+{
+"source": "parts_data",
+"key": "PartModel:74.subtitle",
+"line": 105,
+"lang": "ur",
+"en": "The Heart of Arabia Addressed",
+"value": "عرب کے قلب سے خطاب کیا۔"
+},
+{
+"source": "parts_data",
+"key": "PartModel:76.subtitle",
+"line": 107,
+"lang": "ur",
+"en": "The Sea Kingdom Receives the Message",
+"value": "سی کنگڈم کو پیغام موصول ہوا۔"
+},
+{
+"source": "parts_data",
+"key": "PartModel:80.subtitle",
+"line": 111,
+"lang": "ur",
+"en": "What Khaybar Changed",
+"value": "خیبر کیا بدل گیا۔"
+},
+{
+"source": "parts_data",
+"key": "PartModel:82.title",
+"line": 113,
+"lang": "es",
+"en": "Northern Expeditions in the 8th Year AH",
+"value": "Expediciones al Norte en el octavo año d.H."
+},
+{
+"source": "parts_data",
+"key": "PartModel:83.subtitle",
+"line": 116,
+"lang": "ur",
+"en": "The Treaty Broken, the Time Has Come",
+"value": "معاہدہ ٹوٹ گیا، وقت آ گیا ہے۔"
+},
+{
+"source": "parts_data",
+"key": "PartModel:84.subtitle",
+"line": 117,
+"lang": "ur",
+"en": "Twenty Years Come Full Circle",
+"value": "بیس سال پورے دائرے میں آتے ہیں۔"
+},
+{
+"source": "parts_data",
+"key": "PartModel:91.subtitle",
+"line": 124,
+"lang": "ur",
+"en": "What Tabuk Revealed",
+"value": "تبوک نے کیا انکشاف کیا۔"
+},
+{
+"source": "parts_data",
+"key": "PartModel:94.subtitle",
+"line": 127,
+"lang": "ur",
+"en": "All of Arabia Enters the Faith",
+"value": "پورا عرب ایمان میں داخل ہے۔"
+},
+{
+"source": "parts_data",
+"key": "PartModel:95.subtitle",
+"line": 128,
+"lang": "ur",
+"en": "The Tribes Come to Madinah",
+"value": "قبائل مدینے آتے ہیں۔"
+},
+{
+"source": "parts_data",
+"key": "PartModel:96.subtitle",
+"line": 129,
+"lang": "ur",
+"en": "A Mission That Reshaped the World",
+"value": "ایک مشن جس نے دنیا کو نئی شکل دی۔"
+},
+{
+"source": "parts_data",
+"key": "PartModel:99.subtitle",
+"line": 132,
+"lang": "ur",
+"en": "The Beloved Departs",
+"value": "محبوب رخصت ہو گیا۔"
+},
+{
+"source": "parts_data",
+"key": "PartModel:100.subtitle",
+"line": 133,
+"lang": "ur",
+"en": "Those He Left Behind",
+"value": "جن کو وہ پیچھے چھوڑ گیا۔"
+},
+{
+"source": "reference_data",
+"key": "ReferenceSection@L54.description",
+"line": 54,
+"lang": "es",
+"en": "Chronological timeline of major events",
+"value": "Cronología cronológica de los principales acontecimientos."
+},
+{
+"source": "reference_data",
+"key": "TimelineEvent@L130.date",
+"line": 130,
+"lang": "ru",
+"en": "570 CE",
+"value": "570 г. н.э."
+},
+{
+"source": "reference_data",
+"key": "TimelineEvent@L130.date",
+"line": 130,
+"lang": "es",
+"en": "570 CE",
+"value": "570 d.C."
+},
+{
+"source": "reference_data",
+"key": "TimelineEvent@L131.date",
+"line": 131,
+"lang": "ru",
+"en": "576 CE",
+"value": "576 г. н.э."
+},
+{
+"source": "reference_data",
+"key": "TimelineEvent@L131.date",
+"line": 131,
+"lang": "es",
+"en": "576 CE",
+"value": "576 d.C."
+},
+{
+"source": "reference_data",
+"key": "TimelineEvent@L132.date",
+"line": 132,
+"lang": "ru",
+"en": "595 CE",
+"value": "595 г. н. э."
+},
+{
+"source": "reference_data",
+"key": "TimelineEvent@L132.date",
+"line": 132,
+"lang": "es",
+"en": "595 CE",
+"value": "595 d.C."
+},
+{
+"source": "reference_data",
+"key": "TimelineEvent@L133.date",
+"line": 133,
+"lang": "ru",
+"en": "610 CE",
+"value": "610 г. н.э."
+},
+{
+"source": "reference_data",
+"key": "TimelineEvent@L133.date",
+"line": 133,
+"lang": "es",
+"en": "610 CE",
+"value": "610 d.C."
+},
+{
+"source": "reference_data",
+"key": "TimelineEvent@L134.date",
+"line": 134,
+"lang": "ru",
+"en": "613 CE",
+"value": "613 г. н.э."
+},
+{
+"source": "reference_data",
+"key": "TimelineEvent@L134.date",
+"line": 134,
+"lang": "es",
+"en": "613 CE",
+"value": "613 d.C."
+},
+{
+"source": "reference_data",
+"key": "TimelineEvent@L135.date",
+"line": 135,
+"lang": "ru",
+"en": "615 CE",
+"value": "615 г. н.э."
+},
+{
+"source": "reference_data",
+"key": "TimelineEvent@L135.date",
+"line": 135,
+"lang": "es",
+"en": "615 CE",
+"value": "615 d.C."
+},
+{
+"source": "reference_data",
+"key": "TimelineEvent@L136.date",
+"line": 136,
+"lang": "ru",
+"en": "619 CE",
+"value": "619 г. н.э."
+},
+{
+"source": "reference_data",
+"key": "TimelineEvent@L136.date",
+"line": 136,
+"lang": "es",
+"en": "619 CE",
+"value": "619 d.C."
+},
+{
+"source": "reference_data",
+"key": "TimelineEvent@L137.date",
+"line": 137,
+"lang": "ru",
+"en": "620–621 CE",
+"value": "620–621 гг. н.э."
+},
+{
+"source": "reference_data",
+"key": "TimelineEvent@L137.date",
+"line": 137,
+"lang": "es",
+"en": "620–621 CE",
+"value": "620–621 d.C."
+},
+{
+"source": "reference_data",
+"key": "TimelineEvent@L139.date",
+"line": 139,
+"lang": "tr",
+"en": "624 CE / 2 AH",
+"value": "624 CE / 2 H."
+},
+{
+"source": "reference_data",
+"key": "TimelineEvent@L143.date",
+"line": 143,
+"lang": "tr",
+"en": "630 CE / 8 AH",
+"value": "630 CE / 8 H.I."
+},
+{
+"source": "reference_data",
+"key": "TimelineEvent@L144.date",
+"line": 144,
+"lang": "tr",
+"en": "630 CE / 8 AH",
+"value": "630 CE / 8 H.I."
+},
+{
+"source": "reference_data",
+"key": "BattleEvent@L181.date",
+"line": 181,
+"lang": "ru",
+"en": "2 AH / 624 CE",
+"value": "2 г. хиджры / 624 г. н.э."
+},
+{
+"source": "reference_data",
+"key": "BattleEvent@L182.date",
+"line": 182,
+"lang": "ru",
+"en": "3 AH / 625 CE",
+"value": "3 г. хиджры / 625 г. н.э."
+},
+{
+"source": "reference_data",
+"key": "BattleEvent@L183.date",
+"line": 183,
+"lang": "ru",
+"en": "5 AH / 627 CE",
+"value": "5 г. хиджры / 627 г. н.э."
+},
+{
+"source": "reference_data",
+"key": "BattleEvent@L184.date",
+"line": 184,
+"lang": "ru",
+"en": "6 AH / 628 CE",
+"value": "6 г. хиджры / 628 г. н.э."
+},
+{
+"source": "reference_data",
+"key": "BattleEvent@L185.date",
+"line": 185,
+"lang": "ru",
+"en": "7 AH / 629 CE",
+"value": "7 г. хиджры / 629 г. н.э."
+},
+{
+"source": "reference_data",
+"key": "BattleEvent@L186.date",
+"line": 186,
+"lang": "ru",
+"en": "7 AH / 629 CE",
+"value": "7 г. хиджры / 629 г. н.э."
+},
+{
+"source": "reference_data",
+"key": "BattleEvent@L187.date",
+"line": 187,
+"lang": "ru",
+"en": "8 AH / 630 CE",
+"value": "8 г. хиджры / 630 г. н.э."
+},
+{
+"source": "reference_data",
+"key": "BattleEvent@L188.date",
+"line": 188,
+"lang": "ru",
+"en": "8 AH / 630 CE",
+"value": "8 г. хиджры / 630 г. н.э."
+},
+{
+"source": "reference_data",
+"key": "BattleEvent@L189.date",
+"line": 189,
+"lang": "ru",
+"en": "9 AH / 631 CE",
+"value": "9 г. хиджры / 631 г. н. э."
+},
+{
+"source": "reference_data",
+"key": "BattleEvent@L189.outcome",
+"line": 189,
+"lang": "ur",
+"en": "Peaceful Return",
+"value": "پرامن واپسی۔"
+},
+{
+"source": "reference_data",
+"key": "MiracleEntry@L219.title",
+"line": 219,
+"lang": "ur",
+"en": "Water Flowing from His Fingers",
+"value": "اس کی انگلیوں سے پانی بہتا ہے۔"
+},
+{
+"source": "reference_data",
+"key": "MiracleEntry@L221.title",
+"line": 221,
+"lang": "ur",
+"en": "The Tree Trunk Cried",
+"value": "درخت کا تنا پکارا۔"
+},
+{
+"source": "reference_data",
+"key": "MiracleEntry@L223.title",
+"line": 223,
+"lang": "ur",
+"en": "Stones Glorified Allah in His Hand",
+"value": "پتھروں نے اپنے ہاتھ میں اللہ کی تسبیح کی۔"
+},
+{
+"source": "reference_data",
+"key": "PersonEntry@L320.role",
+"line": 320,
+"lang": "ur",
+"en": "Qurayshi Leader turned Companion",
+"value": "قریشی سردار صحابی بن گئے۔"
+},
+{
+"source": "reference_data",
+"key": "PlaceEntry@L352.name",
+"line": 352,
+"lang": "ur",
+"en": "Cave of Hira",
+"value": "غار حرا ۔"
+}
+],
+"leaked-token": [
+{
+"source": "app_strings",
+"key": "nPartsSuffix",
+"line": 364,
+"lang": "sw",
+"en": "{n} parts",
+"value": "Sehemu za XPNX {n}",
+"detail": "XPNX"
+},
+{
+"source": "app_strings",
+"key": "nPartsSuffix",
+"line": 364,
+"lang": "hi",
+"en": "{n} parts",
+"value": "एक्सपीएचएनएक्स भाग {n}",
+"detail": "एक्सपीएचएनएक्स"
+},
+{
+"source": "app_strings",
+"key": "welcomeTagline",
+"line": 415,
+"lang": "id",
+"en": "Learn the life of the\nProphet Muhammad ﷺ\nin 100 structured parts",
+"value": "Pelajari kehidupan\nNabi Muhammad XSawsx\ndalam 100 bagian terstruktur",
+"detail": "XSawsx"
+},
+{
+"source": "app_strings",
+"key": "allErasOfSeerah",
+"line": 1459,
+"lang": "sw",
+"en": "All {n} eras of the Seerah",
+"value": "Enzi zote za XPNX za Seerah {n}",
+"detail": "XPNX"
+},
+{
+"source": "app_strings",
+"key": "watchPartN",
+"line": 1483,
+"lang": "sw",
+"en": "Watch — Part {n}",
+"value": "Tazama - Sehemu ya XPNX {n}",
+"detail": "XPNX"
+},
+{
+"source": "app_strings",
+"key": "briefingPartN",
+"line": 1488,
+"lang": "sw",
+"en": "Briefing — Part {n}",
+"value": "Muhtasari - Sehemu ya XPNX {n}",
+"detail": "XPNX"
+},
+{
+"source": "app_strings",
+"key": "keyFactsPartN",
+"line": 1493,
+"lang": "sw",
+"en": "Key Facts — Part {n}",
+"value": "Mambo Muhimu - Sehemu ya XPNX {n}",
+"detail": "XPNX"
+},
+{
+"source": "app_strings",
+"key": "readPartN",
+"line": 1498,
+"lang": "sw",
+"en": "Read — Part {n}",
+"value": "Soma - Sehemu ya XPNX {n}",
+"detail": "XPNX"
+},
+{
+"source": "app_strings",
+"key": "flashcardsPartN",
+"line": 1503,
+"lang": "sw",
+"en": "Flashcards — Part {n}",
+"value": "Flashcards - Sehemu ya XPNX {n}",
+"detail": "XPNX"
+},
+{
+"source": "app_strings",
+"key": "quizPartN",
+"line": 1508,
+"lang": "sw",
+"en": "Quiz — Part {n}",
+"value": "Maswali - Sehemu ya XPNX {n}",
+"detail": "XPNX"
+},
+{
+"source": "app_strings",
+"key": "slidesPartN",
+"line": 1513,
+"lang": "sw",
+"en": "Slides — Part {n}",
+"value": "Slaidi - Sehemu ya XPNX {n}",
+"detail": "XPNX"
+},
+{
+"source": "app_strings",
+"key": "infographicsPartN",
+"line": 1518,
+"lang": "sw",
+"en": "Infographics — Part {n}",
+"value": "Infographics - Sehemu ya XPNX {n}",
+"detail": "XPNX"
+},
+{
+"source": "app_strings",
+"key": "audioPartN",
+"line": 1523,
+"lang": "sw",
+"en": "Audio — Part {n}",
+"value": "Sauti - Sehemu ya XPNX {n}",
+"detail": "XPNX"
+},
+{
+"source": "app_strings",
+"key": "listenPartN",
+"line": 1528,
+"lang": "sw",
+"en": "Listen — Part {n}",
+"value": "Sikiliza - Sehemu ya XPNX {n}",
+"detail": "XPNX"
+},
+{
+"source": "app_strings",
+"key": "mindmapPartN",
+"line": 1533,
+"lang": "sw",
+"en": "Mindmap — Part {n}",
+"value": "Ramani ya mawazo - Sehemu ya XPNX {n}",
+"detail": "XPNX"
+},
+{
+"source": "app_strings",
+"key": "partNotAvailable",
+"line": 1538,
+"lang": "sw",
+"en": "Part {n} isn't available right now. Please try again.",
+"value": "Sehemu ya XPNX haipatikani kwa sasa. Tafadhali jaribu tena. {n}",
+"detail": "XPNX"
+},
+{
+"source": "app_strings",
+"key": "assetNotAvailableGeneric",
+"line": 1542,
+"lang": "sw",
+"en": "{title} isn't available right now. Please try again.",
+"value": "XPTITLEX haipatikani kwa sasa. Tafadhali jaribu tena. {title}",
+"detail": "XPTITLEX"
+},
+{
+"source": "app_strings",
+"key": "requiresFullAccessBody",
+"line": 1703,
+"lang": "sw",
+"en": "This part requires full access.\nUnlock all {n} parts of the Seerah course with a monthly subscription.",
+"value": "Sehemu hii inahitaji ufikiaji kamili.\nFungua sehemu zote za XPNX za kozi ya Seerah kwa ufikiaji wa maisha yote. {n}",
+"detail": "XPNX"
+},
+{
+"source": "app_strings",
+"key": "sectionNotAvailable",
+"line": 1805,
+"lang": "sw",
+"en": "{section} not available for this part",
+"value": "XPSECTIONX haipatikani kwa sehemu hii {section}",
+"detail": "XPSECTIONX"
+},
+{
+"source": "app_strings",
+"key": "countCards",
+"line": 1826,
+"lang": "sw",
+"en": "{n} cards",
+"value": "XPNX kadi {n}",
+"detail": "XPNX"
+},
+{
+"source": "app_strings",
+"key": "countCards",
+"line": 1826,
+"lang": "hi",
+"en": "{n} cards",
+"value": "एक्सपीएचएनएक्स कार्ड {n}",
+"detail": "एक्सपीएचएनएक्स"
+},
+{
+"source": "app_strings",
+"key": "questionXofY",
+"line": 1873,
+"lang": "sw",
+"en": "Question {x} of {y}",
+"value": "Swali {x} kati ya XPYX {y}",
+"detail": "XPYX"
+},
+{
+"source": "app_strings",
+"key": "scoreLabel",
+"line": 1878,
+"lang": "sw",
+"en": "Score: {n}",
+"value": "Alama: XPNX {n}",
+"detail": "XPNX"
+},
+{
+"source": "app_strings",
+"key": "scoreLabel",
+"line": 1878,
+"lang": "hi",
+"en": "Score: {n}",
+"value": "स्कोर: एक्सपीएचएनएक्स {n}",
+"detail": "एक्सपीएचएनएक्स"
+},
+{
+"source": "app_strings",
+"key": "scoreOutOfCorrect",
+"line": 1892,
+"lang": "fa",
+"en": "{score} out of {total} correct",
+"value": "XPHSOREX از {total} درست است {score}",
+"detail": "XPHSOREX"
+},
+{
+"source": "app_strings",
+"key": "passedWithPct",
+"line": 1897,
+"lang": "ru",
+"en": "You passed with {pct}%",
+"value": "Вы прошли с XPPCTX% {pct}",
+"detail": "XPPCTX"
+},
+{
+"source": "app_strings",
+"key": "passedWithPct",
+"line": 1897,
+"lang": "sw",
+"en": "You passed with {pct}%",
+"value": "Umefaulu kwa XPPCTX% {pct}",
+"detail": "XPPCTX"
+},
+{
+"source": "app_strings",
+"key": "passedWithPct",
+"line": 1897,
+"lang": "es",
+"en": "You passed with {pct}%",
+"value": "Pasaste con XPPHPCTX% {pct}",
+"detail": "XPPHPCTX"
+},
+{
+"source": "app_strings",
+"key": "slideN",
+"line": 1921,
+"lang": "sw",
+"en": "Slide {n}",
+"value": "Telezesha XPNX {n}",
+"detail": "XPNX"
+},
+{
+"source": "app_strings",
+"key": "slideN",
+"line": 1921,
+"lang": "ur",
+"en": "Slide {n}",
+"value": "سلائیڈ ایکس پی ایچ این ایکس {n}",
+"detail": "ایکس پی ایچ این ایکس"
+},
+{
+"source": "app_strings",
+"key": "resourceTypesStat",
+"line": 2000,
+"lang": "ru",
+"en": "{n} resource types • {parts} parts each",
+"value": "Типы ресурсов {n} • XPPARTSX является частью каждого {parts}",
+"detail": "XPPARTSX"
+},
+{
+"source": "app_strings",
+"key": "resourceTypesStat",
+"line": 2000,
+"lang": "sw",
+"en": "{n} resource types • {parts} parts each",
+"value": "Aina za rasilimali za XPNX • Sehemu za {parts} kila moja {n}",
+"detail": "XPNX"
+},
+{
+"source": "app_strings",
+"key": "nPassed",
+"line": 2055,
+"lang": "sw",
+"en": "{n} passed",
+"value": "XPNX imepita {n}",
+"detail": "XPNX"
+},
+{
+"source": "app_strings",
+"key": "nPassed",
+"line": 2055,
+"lang": "hi",
+"en": "{n} passed",
+"value": "एक्सपीएचएनएक्स उत्तीर्ण हुआ {n}",
+"detail": "एक्सपीएचएनएक्स"
+},
+{
+"source": "app_strings",
+"key": "nViewedStudied",
+"line": 2056,
+"lang": "sw",
+"en": "{n} studied",
+"value": "XPNX alisoma {n}",
+"detail": "XPNX"
+},
+{
+"source": "app_strings",
+"key": "nPartsTapToOpen",
+"line": 2066,
+"lang": "sw",
+"en": "{n} parts  •  Tap any part to open {type}",
+"value": "Sehemu za XPNX • Gusa sehemu yoyote ili kufungua {type} {n}",
+"detail": "XPNX"
+},
+{
+"source": "app_strings",
+"key": "wivesChildrenHousehold",
+"line": 2083,
+"lang": "id",
+"en": "Wives, children, and household of the Prophet ﷺ",
+"value": "Istri, anak, dan rumah tangga Nabi XSawsx",
+"detail": "XSawsx"
+},
+{
+"source": "app_strings",
+"key": "motherLabel",
+"line": 2109,
+"lang": "sw",
+"en": "Mother: {name}",
+"value": "Mama: XPNAMEX {name}",
+"detail": "XPNAMEX"
+},
+{
+"source": "app_strings",
+"key": "percentComplete",
+"line": 2250,
+"lang": "sw",
+"en": "{n}% complete",
+"value": "XPNX% imekamilika {n}",
+"detail": "XPNX"
+},
+{
+"source": "app_strings",
+"key": "unlockFullProgressBody",
+"line": 2265,
+"lang": "ru",
+"en": "Get access to all {parts} parts across {eras} eras. Videos, reading, flashcards, and quizzes for every lesson.",
+"value": "Получите доступ ко всем частям XPPARTSX всех эпох {eras}. Видео, чтение, карточки и викторины для каждого урока. {parts}",
+"detail": "XPPARTSX"
+},
+{
+"source": "app_strings",
+"key": "hasSuccessfullyCompleted",
+"line": 2425,
+"lang": "sw",
+"en": "has successfully completed all {n} parts\nof the Seerah of the Prophet Muhammad ﷺ",
+"value": "imekamilisha sehemu zote za XPNX\nya Sirah ya Mtume Muhammad ﷺ {n}",
+"detail": "XPNX"
+},
+{
+"source": "app_strings",
+"key": "studyAllParts",
+"line": 2447,
+"lang": "sw",
+"en": "Study all {n} parts",
+"value": "Soma sehemu zote za XPNX {n}",
+"detail": "XPNX"
+},
+{
+"source": "app_strings",
+"key": "passQuizForNParts",
+"line": 2452,
+"lang": "sw",
+"en": "Pass the quiz (80%+) for {req}+ of the {n} parts",
+"value": "Pitia chemsha bongo (80%+) kwa {req}+ ya sehemu za XPNX {n}",
+"detail": "XPNX"
+},
+{
+"source": "app_strings",
+"key": "versionLabel",
+"line": 3239,
+"lang": "sw",
+"en": "Version {v}",
+"value": "Toleo la XPVX {v}",
+"detail": "XPVX"
+},
+{
+"source": "app_strings",
+"key": "avatarLabelSuffix",
+"line": 3351,
+"lang": "sw",
+"en": "{label} avatar",
+"value": "XPLABELX avatar {label}",
+"detail": "XPLABELX"
+},
+{
+"source": "pack.phrases",
+"key": "The Household of the Prophet ﷺ",
+"line": 0,
+"lang": "id",
+"en": "The Household of the Prophet ﷺ",
+"value": "Rumah Tangga Nabi XSawsx",
+"detail": "XSawsx"
+},
+{
+"source": "pack.phrases",
+"key": "Wives, children, and household of the Prophet ﷺ",
+"line": 0,
+"lang": "id",
+"en": "Wives, children, and household of the Prophet ﷺ",
+"value": "Istri, anak, dan rumah tangga Nabi XSawsx",
+"detail": "XSawsx"
+},
+{
+"source": "pack.phrases",
+"key": "The last wife the Prophet ﷺ married.",
+"line": 0,
+"lang": "id",
+"en": "The last wife the Prophet ﷺ married.",
+"value": "Istri terakhir yang dinikahi Nabi XSawsx.",
+"detail": "XSawsx"
+},
+{
+"source": "facts.facts",
+"key": "facts#23.clean_fact",
+"line": 0,
+"lang": "id",
+"en": "The Prophet ﷺ at times wore a black turban.",
+"value": "Nabi XSawsx kadang-kadang mengenakan sorban hitam.",
+"detail": "XSawsx"
+},
+{
+"source": "facts.facts",
+"key": "facts#38.clean_fact",
+"line": 0,
+"lang": "id",
+"en": "The Prophet ﷺ said the two Sunnah before Fajr are better than the world and all it contains.",
+"value": "Nabi XSawsx bersabda dua sunnah sebelum Subuh lebih baik dari dunia dan segala isinya.",
+"detail": "XSawsx"
+},
+{
+"source": "facts.facts",
+"key": "facts#100.clean_fact",
+"line": 0,
+"lang": "id",
+"en": "The Prophet ﷺ warned that lying about him leads to punishment in the Fire.",
+"value": "Nabi XSawsx memperingatkan bahwa berbohong tentang dirinya membawa siksa neraka.",
+"detail": "XSawsx"
+},
+{
+"source": "facts.facts",
+"key": "facts#125.clean_fact",
+"line": 0,
+"lang": "bn",
+"en": "The Prophet ﷺ and Aisha رضي الله عنها would perform ghusl together from one vessel.",
+"value": "নবী ﷺ এবং আয়েশা XRadiallahxa এক পাত্র থেকে একসাথে গোসল করতেন।",
+"detail": "XRadiallahxa"
+},
+{
+"source": "facts.facts",
+"key": "facts#133.clean_fact",
+"line": 0,
+"lang": "id",
+"en": "The Prophet ﷺ used to fast much of Sha‘ban in preparation for Ramadan.",
+"value": "Nabi XSawsx biasa berpuasa sebagian besar pada bulan Sya’ban sebagai persiapan menyambut Ramadhan.",
+"detail": "XSawsx"
+},
+{
+"source": "facts.facts",
+"key": "facts#149.clean_fact",
+"line": 0,
+"lang": "id",
+"en": "The Prophet ﷺ said travel is a portion of torment, so return quickly once finished.",
+"value": "Nabi XSawsx bersabda perjalanan adalah sebagian dari siksa, maka segeralah kembali setelah selesai.",
+"detail": "XSawsx"
+},
+{
+"source": "facts.facts",
+"key": "facts#208.clean_fact",
+"line": 0,
+"lang": "id",
+"en": "the Prophet ﷺ allowed envy only in two cases: Qur'an and charity with wealth",
+"value": "Nabi XSawsx membolehkan dengki hanya dalam dua hal: Alquran dan sedekah dengan harta",
+"detail": "XSawsx"
+},
+{
+"source": "facts.facts",
+"key": "facts#212.clean_fact",
+"line": 0,
+"lang": "id",
+"en": "the Prophet ﷺ taught that a short Friday sermon and longer prayer indicate understanding",
+"value": "Nabi XSawsx mengajarkan bahwa khutbah jumat yang singkat dan salat yang panjang menandakan adanya pemahaman",
+"detail": "XSawsx"
+},
+{
+"source": "facts.facts",
+"key": "facts#213.clean_fact",
+"line": 0,
+"lang": "id",
+"en": "the Prophet ﷺ would supplicate, “O Allah, place light in my heart and in my sight”",
+"value": "Nabi XSawsx akan berdoa, “Ya Allah, jadikanlah cahaya di hatiku dan di pandanganku”",
+"detail": "XSawsx"
+},
+{
+"source": "facts.facts",
+"key": "facts#219.clean_fact",
+"line": 0,
+"lang": "id",
+"en": "the Prophet ﷺ would lie on his right side after the two sunnah of Fajr",
+"value": "Nabi XSawsx akan berbaring miring ke kanan setelah dua sunah Subuh",
+"detail": "XSawsx"
+},
+{
+"source": "facts.facts",
+"key": "facts#250.clean_fact",
+"line": 0,
+"lang": "id",
+"en": "The Prophet ﷺ would perform ablution with a mudd of water and bathe with a sa'.",
+"value": "Nabi XSawsx akan berwudhu dengan air lumpur dan mandi dengan sa'.",
+"detail": "XSawsx"
+},
+{
+"source": "facts.facts",
+"key": "facts#282.clean_fact",
+"line": 0,
+"lang": "id",
+"en": "The Prophet ﷺ warned that whoever lies about him intentionally should prepare for a seat in the Fire.",
+"value": "Nabi XSawsx memperingatkan, siapa pun yang dengan sengaja berdusta tentang dirinya hendaknya bersiap-siap untuk mendapat tempat di neraka.",
+"detail": "XSawsx"
+},
+{
+"source": "facts.facts",
+"key": "facts#284.clean_fact",
+"line": 0,
+"lang": "id",
+"en": "The Prophet ﷺ used to fast most of the month of Sha'ban.",
+"value": "Nabi XSawsx biasa berpuasa hampir sepanjang bulan Sya'ban.",
+"detail": "XSawsx"
+},
+{
+"source": "facts.miracles",
+"key": "miracles#16.fact",
+"line": 0,
+"lang": "id",
+"en": "Many companions drank from a small bowl of milk, and the Prophet ﷺ drank from it last after all of them.",
+"value": "Banyak sahabat yang minum dari semangkuk kecil susu, dan Nabi XSawsx meminumnya terakhir setelah mereka semua.",
+"detail": "XSawsx"
+},
+{
+"source": "parts_data",
+"key": "PartModel:100.title",
+"line": 133,
+"lang": "id",
+"en": "The Household of the Prophet ﷺ",
+"value": "Rumah Tangga Nabi XSawsx",
+"detail": "XSawsx"
+},
+{
+"source": "reference_data",
+"key": "ReferenceSection@L53.description",
+"line": 53,
+"lang": "id",
+"en": "Wives, children, and household of the Prophet ﷺ",
+"value": "Istri, anak, dan rumah tangga Nabi XSawsx",
+"detail": "XSawsx"
+},
+{
+"source": "reference_data",
+"key": "WifeEntry@L88.notes",
+"line": 88,
+"lang": "id",
+"en": "The last wife the Prophet ﷺ married.",
+"value": "Istri terakhir yang dinikahi Nabi XSawsx.",
+"detail": "XSawsx"
+}
+],
+"question-mark-mismatch": [
+{
+"source": "app_strings",
+"key": "welcomeReturning",
+"line": 405,
+"lang": "id",
+"en": "Sign in",
+"value": "Kembali?"
+},
+{
+"source": "app_strings",
+"key": "welcomeReturning",
+"line": 405,
+"lang": "ms",
+"en": "Sign in",
+"value": "Kembali?"
+},
+{
+"source": "app_strings",
+"key": "welcomeReturning",
+"line": 405,
+"lang": "zh",
+"en": "Sign in",
+"value": "回来了？"
+},
+{
+"source": "app_strings",
+"key": "welcomeReturning",
+"line": 405,
+"lang": "ru",
+"en": "Sign in",
+"value": "Возвращаешься?"
+},
+{
+"source": "app_strings",
+"key": "welcomeReturning",
+"line": 405,
+"lang": "sw",
+"en": "Sign in",
+"value": "Unarudi?"
+},
+{
+"source": "app_strings",
+"key": "welcomeReturning",
+"line": 405,
+"lang": "es",
+"en": "Sign in",
+"value": "¿Volviendo?"
+},
+{
+"source": "app_strings",
+"key": "welcomeReturning",
+"line": 405,
+"lang": "de",
+"en": "Sign in",
+"value": "Rückkehr?"
+},
+{
+"source": "app_strings",
+"key": "welcomeReturning",
+"line": 405,
+"lang": "tr",
+"en": "Sign in",
+"value": "Geri mi dönüyorsun?"
+},
+{
+"source": "app_strings",
+"key": "welcomeReturning",
+"line": 405,
+"lang": "hi",
+"en": "Sign in",
+"value": "लौट रहे हैं?"
+},
+{
+"source": "app_strings",
+"key": "welcomeReturning",
+"line": 405,
+"lang": "ur",
+"en": "Sign in",
+"value": "لوٹ رہے ہیں؟"
+},
+{
+"source": "app_strings",
+"key": "welcomeReturning",
+"line": 405,
+"lang": "bn",
+"en": "Sign in",
+"value": "ফিরছেন?"
+},
+{
+"source": "app_strings",
+"key": "welcomeReturning",
+"line": 405,
+"lang": "fa",
+"en": "Sign in",
+"value": "بازگشت؟"
+},
+{
+"source": "app_strings",
+"key": "whatsIncluded",
+"line": 537,
+"lang": "es",
+"en": "What's included",
+"value": "¿Qué está incluido?"
+},
+{
+"source": "app_strings",
+"key": "whatsIncluded",
+"line": 537,
+"lang": "tr",
+"en": "What's included",
+"value": "Neler dahil?"
+},
+{
+"source": "pack.phrases",
+"key": "How Arabia Lost the Faith of Ibrahim ﷺ",
+"line": 0,
+"lang": "tr",
+"en": "How Arabia Lost the Faith of Ibrahim ﷺ",
+"value": "Arabistan İbrahim ﷺ'in İnancını Nasıl Kaybetti?"
+},
+{
+"source": "pack.phrases",
+"key": "How the Quran Was Sent Down",
+"line": 0,
+"lang": "tr",
+"en": "How the Quran Was Sent Down",
+"value": "Kur'an-ı Kerim Nasıl İndirildi?"
+},
+{
+"source": "pack.phrases",
+"key": "How the Quran Was Sent Down",
+"line": 0,
+"lang": "ur",
+"en": "How the Quran Was Sent Down",
+"value": "قرآن کیسے نازل ہوا؟"
+},
+{
+"source": "pack.phrases",
+"key": "How They Fought the Message",
+"line": 0,
+"lang": "tr",
+"en": "How They Fought the Message",
+"value": "Mesajla Nasıl Savaştılar?"
+},
+{
+"source": "pack.phrases",
+"key": "How Victory Became Defeat",
+"line": 0,
+"lang": "tr",
+"en": "How Victory Became Defeat",
+"value": "Zafer Nasıl Yenilgiye Dönüştü?"
+},
+{
+"source": "pack.phrases",
+"key": "What Khaybar Changed",
+"line": 0,
+"lang": "tr",
+"en": "What Khaybar Changed",
+"value": "Hayber Neyi Değiştirdi?"
+},
+{
+"source": "facts.facts",
+"key": "facts#222.clean_fact",
+"line": 0,
+"lang": "fr",
+"en": "the Prophet ﷺ stood for a passing Jewish funeral and said, 'Is it not a soul?'",
+"value": "le Prophète ﷺ représentait un enterrement juif passager et dit : « N'est-ce pas une âme ?"
+},
+{
+"source": "facts.headings",
+"key": "Did You Know?",
+"line": 0,
+"lang": "ar",
+"en": "Did You Know?",
+"value": "(hardcoded in widget)"
+},
+{
+"source": "facts.headings",
+"key": "Did You Know?",
+"line": 0,
+"lang": "fr",
+"en": "Did You Know?",
+"value": "(hardcoded in widget)"
+},
+{
+"source": "parts_data",
+"key": "PartModel:7.subtitle",
+"line": 26,
+"lang": "tr",
+"en": "How Arabia Lost the Faith of Ibrahim ﷺ",
+"value": "Arabistan İbrahim ﷺ'in İnancını Nasıl Kaybetti?"
+},
+{
+"source": "parts_data",
+"key": "PartModel:16.subtitle",
+"line": 39,
+"lang": "tr",
+"en": "How the Quran Was Sent Down",
+"value": "Kur'an-ı Kerim Nasıl İndirildi?"
+},
+{
+"source": "parts_data",
+"key": "PartModel:16.subtitle",
+"line": 39,
+"lang": "ur",
+"en": "How the Quran Was Sent Down",
+"value": "قرآن کیسے نازل ہوا؟"
+},
+{
+"source": "parts_data",
+"key": "PartModel:21.subtitle",
+"line": 46,
+"lang": "tr",
+"en": "How They Fought the Message",
+"value": "Mesajla Nasıl Savaştılar?"
+},
+{
+"source": "parts_data",
+"key": "PartModel:57.subtitle",
+"line": 88,
+"lang": "tr",
+"en": "How Victory Became Defeat",
+"value": "Zafer Nasıl Yenilgiye Dönüştü?"
+},
+{
+"source": "parts_data",
+"key": "PartModel:80.subtitle",
+"line": 111,
+"lang": "tr",
+"en": "What Khaybar Changed",
+"value": "Hayber Neyi Değiştirdi?"
+}
+]
+}

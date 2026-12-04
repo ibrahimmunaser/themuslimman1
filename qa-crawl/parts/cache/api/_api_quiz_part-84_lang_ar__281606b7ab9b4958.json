@@ -1,0 +1,1 @@
+{"path": "/api/quiz/part-84?lang=ar", "status": 401, "headers": {"content-type": "application/json", "cache-control": "public, max-age=0, must-revalidate", "x-vercel-cache": "MISS"}, "body": "{\"error\":\"Authentication required\"}", "fetched_at": 1796057604.721201}

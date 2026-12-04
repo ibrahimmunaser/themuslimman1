@@ -1,0 +1,110 @@
+﻿lib/features\dashboard\screens\dashboard_screen.dart:24:  const DashboardScreen({super.key});
+lib/features\certificate\screens\certificate_screen.dart:30:  const CertificateScreen({super.key});
+lib/features\course\widgets\quiz_tab.dart:349:
+lib/features\course\widgets\quiz_tab.dart:350:  const _ResultsScreen({required this.score, required this.total, required this.onRestart, required this.lang});
+lib/features\profiles\screens\profiles_screen.dart:19:  const ProfilesScreen({super.key});
+lib/features\auth\screens\signup_screen.dart:21:  const SignupScreen({super.key});
+lib/features\course\screens\course_screen.dart:21:  const CourseScreen({super.key});
+lib/features\onboarding\screens\dua_feature_intro_screen.dart:25:  const DuaFeatureIntroScreen({super.key});
+lib/features\auth\screens\login_screen.dart:22:  const LoginScreen({super.key, this.prefillEmail});
+lib/features\auth\screens\login_screen.dart:341:  const _ForgotPasswordScreen({this.initialEmail = ''});
+lib/features\onboarding\screens\intro_screen.dart:42:  const IntroScreen({super.key});
+lib/features\course\screens\part_screen.dart:32:  const PartScreen({super.key, required this.partNumber, this.initialTab});
+lib/features\course\screens\part_screen.dart:536:
+lib/features\course\screens\part_screen.dart:537:  const _AssetViewerScreen({required this.title, required this.child});
+lib/features\course\screens\part_screen.dart:970:
+lib/features\course\screens\part_screen.dart:971:  const _PaywallScreen({
+lib/features\course\screens\part_screen.dart:972:    required this.partNumber,
+lib/features\course\screens\part_screen.dart:973:    required this.eraColor,
+lib/features\course\screens\part_screen.dart:974:    required this.partTitle,
+lib/features\course\screens\part_screen.dart:975:    required this.lang,
+lib/features\course\screens\part_screen.dart:976:  });
+lib/features\course\screens\seerah_hub_screen.dart:26:  const SeerahHubScreen({super.key});
+lib/features\salah\guard_main.dart:123:  const GuardShieldScreen({super.key});
+lib/features\quiz\screens\quiz_history_screen.dart:17:  const QuizHistoryScreen({super.key});
+lib/features\home\screens\landing_screen.dart:79:  const LandingScreen({super.key});
+lib/features\pricing\screens\pricing_screen.dart:88:  const PricingScreen({super.key});
+lib/features\home\screens\welcome_screen.dart:21:  const WelcomeScreen({super.key});
+lib/features\profile\screens\profile_screen.dart:35:  const ProfileScreen({super.key, this.titleKey = 'myProfile'});
+lib/features\profile\screens\profile_screen.dart:1172:  const _InAppWebScreen({
+lib/features\profile\screens\profile_screen.dart:1173:    required this.url,
+lib/features\profile\screens\profile_screen.dart:1174:    required this.title,
+lib/features\profile\screens\profile_screen.dart:1175:    required this.lang,
+lib/features\profile\screens\profile_screen.dart:1176:  });
+lib/features\resources\screens\resources_screen.dart:127:  const ResourcesScreen({super.key});
+lib/features\profile\screens\contact_us_screen.dart:20:  const ContactUsScreen({super.key});
+lib/features\profile\screens\legal_text_screen.dart:24:  const LegalTextScreen({
+lib/features\profile\screens\legal_text_screen.dart:25:    super.key,
+lib/features\profile\screens\legal_text_screen.dart:26:    required this.titleKey,
+lib/features\profile\screens\legal_text_screen.dart:27:    required this.headerIcon,
+lib/features\profile\screens\legal_text_screen.dart:28:    required this.sections,
+lib/features\profile\screens\legal_text_screen.dart:29:  });
+lib/features\progress\screens\progress_screen.dart:19:  const ProgressScreen({super.key});
+lib/features\profile\screens\change_password_screen.dart:21:  const ChangePasswordScreen({super.key});
+lib/features\profile\screens\help_faq_screen.dart:17:  const HelpFaqScreen({super.key});
+lib/features\profile\screens\account_screen.dart:17:  const AccountScreen({super.key});
+lib/features\reference\screens\reference_screen.dart:14:  const ReferenceScreen({super.key});
+lib/features\reference\screens\reference_detail_screen.dart:16:  const ReferenceDetailScreen({super.key, required this.sectionId});
+lib/features\dua_library\screens\dua_category_screen.dart:14:  const DuaCategoryScreen({super.key, required this.category});
+lib/features\dua_library\screens\dua_entry_detail_screen.dart:19:
+lib/features\dua_library\screens\dua_entry_detail_screen.dart:20:  const DuaEntryDetailScreen({
+lib/features\dua_library\screens\dua_entry_detail_screen.dart:21:    super.key,
+lib/features\dua_library\screens\dua_entry_detail_screen.dart:22:    required this.entries,
+lib/features\dua_library\screens\dua_entry_detail_screen.dart:23:    this.initialIndex = 0,
+lib/features\dua_library\screens\dua_entry_detail_screen.dart:24:    this.screenTitle,
+lib/features\dua_library\screens\dua_entry_detail_screen.dart:25:  });
+lib/features\dua_library\screens\dua_library_home_screen.dart:20:  const DuaLibraryHomeScreen({super.key});
+lib/features\dua_library\screens\dua_search_screen.dart:13:  const DuaSearchScreen({super.key});
+lib/features\dua_library\screens\dua_sections_screen.dart:17:  const DuaSectionCategoriesScreen({super.key, required this.section});
+lib/features\dua_library\screens\dua_sections_screen.dart:72:  const DuaSectionsScreen({super.key});
+lib/features\dua_library\screens\dua_subcategory_screen.dart:17:  const DuaSubcategoryScreen({super.key, required this.subcategory});
+lib/features\salah\screens\app_guard_screen.dart:15:  const AppGuardScreen({super.key});
+lib/features\salah\screens\debug_prayer_screen.dart:12:  const DebugPrayerScreen({super.key});
+lib/features\salah\screens\dua_card_screen.dart:46:  const DuaCardScreen({
+lib/features\salah\screens\dua_card_screen.dart:47:    super.key,
+lib/features\salah\screens\dua_card_screen.dart:48:    required this.people,
+lib/features\salah\screens\dua_card_screen.dart:49:    required this.seconds,
+lib/features\salah\screens\dua_card_screen.dart:50:    this.startIndex = 0,
+lib/features\salah\screens\dua_card_screen.dart:51:    this.vibrationEnabled = true,
+lib/features\salah\screens\dua_card_screen.dart:52:    this.ameenEnabled = true,
+lib/features\salah\screens\dua_card_screen.dart:53:  });
+lib/features\salah\screens\diagnostics_screen.dart:25:  const DiagnosticsScreen({super.key});
+lib/features\salah\screens\dua_reminders_screen.dart:32:  const DuaRemindersScreen({super.key});
+lib/features\salah\screens\dua_reminders_screen.dart:260:  const _DuaSettingsScreen();
+lib/features\salah\screens\full_quran_screen.dart:37:  const FullQuranScreen({super.key});
+lib/features\salah\screens\incoming_salah_screen.dart:75:
+lib/features\salah\screens\incoming_salah_screen.dart:76:  const IncomingSalahScreen({
+lib/features\salah\screens\incoming_salah_screen.dart:77:    super.key,
+lib/features\salah\screens\incoming_salah_screen.dart:78:    required this.prayer,
+lib/features\salah\screens\incoming_salah_screen.dart:79:    this.scheduledAt,
+lib/features\salah\screens\incoming_salah_screen.dart:80:    this.alarmId,
+lib/features\salah\screens\incoming_salah_screen.dart:81:    this.controller,
+lib/features\salah\screens\incoming_salah_screen.dart:82:    this.voluntaryKey,
+lib/features\salah\screens\incoming_salah_screen.dart:83:    this.preview = false,
+lib/features\salah\screens\incoming_salah_screen.dart:84:    this.forcedMode,
+lib/features\salah\screens\incoming_salah_screen.dart:85:  });
+lib/features\salah\screens\juz_reader_screen.dart:23:
+lib/features\salah\screens\juz_reader_screen.dart:24:  const JuzReaderScreen({
+lib/features\salah\screens\juz_reader_screen.dart:25:    super.key,
+lib/features\salah\screens\juz_reader_screen.dart:26:    required this.number,
+lib/features\salah\screens\juz_reader_screen.dart:27:    required this.startSurah,
+lib/features\salah\screens\juz_reader_screen.dart:28:    required this.startVerse,
+lib/features\salah\screens\juz_reader_screen.dart:29:    this.nextSurah,
+lib/features\salah\screens\juz_reader_screen.dart:30:    this.nextVerse,
+lib/features\salah\screens\juz_reader_screen.dart:31:  });
+lib/features\salah\screens\home_screen.dart:32:  const HomeScreen({super.key});
+lib/features\salah\screens\qibla_screen.dart:42:  const QiblaScreen({super.key});
+lib/features\salah\screens\qibla_screen.dart:218:
+lib/features\salah\screens\qibla_screen.dart:219:  const _FitScreen({required this.children});
+lib/features\salah\screens\manual_location_screen.dart:21:
+lib/features\salah\screens\manual_location_screen.dart:22:  const ManualLocationScreen({super.key, this.initialTab = 0});
+lib/features\salah\screens\surah_reader_screen.dart:28:
+lib/features\salah\screens\surah_reader_screen.dart:29:  const SurahReaderScreen({
+lib/features\salah\screens\surah_reader_screen.dart:30:    super.key,
+lib/features\salah\screens\surah_reader_screen.dart:31:    required this.surahNumber,
+lib/features\salah\screens\surah_reader_screen.dart:32:    this.initialVerse = 1,
+lib/features\salah\screens\surah_reader_screen.dart:33:  });
+lib/features\salah\screens\privacy_policy_screen.dart:15:  const PrivacyPolicyScreen({super.key});
+lib/features\salah\screens\quran_hub_screen.dart:19:  const QuranHubScreen({super.key});
+lib/features\salah\screens\settings_screen.dart:50:
+lib/features\salah\screens\settings_screen.dart:51:  const SettingsScreen({super.key, this.anchor});

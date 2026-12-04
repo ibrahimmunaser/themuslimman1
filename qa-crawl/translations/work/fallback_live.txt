@@ -1,0 +1,83 @@
+== LIVE >=12 langs: 50
+navQuran (L17) [app_shell]  | Quran
+navSalah (L18) [app_shell]  | Salah
+continuePartNamed (L24) [dashboard_screen]  | Continue Part {n}: {title}
+prayerTimesUnavailable (L34) [dashboard_screen]  | Set your location to see prayer times
+nOfNCompleted (L39) [course_screen]  | {done} of {total} parts completed
+appearance (L48) [ui_kit]  | Appearance
+welcomeTitleLine1 (L400) [dashboard_screen,welcome_screen]  | Complete Seerah
+welcomeTour (L435) [profile_screen]  | Welcome Tour
+alreadyLearningPrompt (L589) [landing_screen]  | Already learning on another device?
+forgotPasswordPrompt (L1325) [login_screen]  | Enter your email and we'll send you a reset link
+sendResetLink (L1330) [login_screen]  | Send Reset Link
+resetLinkSent (L1335) [login_screen]  | If an account exists with this email, you'll receive a link 
+resetLinkHint (L1343) [login_screen]  | Check your spam folder, and make sure the email is correct.
+backToSignIn (L1348) [login_screen]  | Back to Sign In
+resetEmailFailed (L1353) [login_screen]  | Could not send the reset email. Please try again.
+freePartStartDescription (L1378) [continue_learning_card]  | Begin with the First Revelation — the night in Cave Hira — t
+freeSample (L1406) [seerah_hub_screen]  | Free sample
+getTheFullCourse (L1687) [part_screen]  | Get the full course
+lockedNavBody (L1694) [app_shell]  | Pick a plan to unlock Lessons, Resources, Reference, and Pro
+guest (L2482) [profile_screen]  | Guest
+currentPassword (L2511) [change_password_screen]  | Current password
+enterCurrentPassword (L2516) [change_password_screen]  | Enter current password
+newPasswordField (L2521) [change_password_screen]  | New password
+atLeast8Chars (L2526) [change_password_screen]  | At least 8 characters
+confirmNewPassword (L2531) [change_password_screen]  | Confirm new password
+reenterNewPassword (L2536) [change_password_screen]  | Re-enter new password
+passwordsMatch (L2541) [change_password_screen]  | Passwords match
+passwordsDontMatch (L2546) [change_password_screen]  | Passwords don't match
+updatePasswordButton (L2551) [change_password_screen]  | Update Password
+passwordUpdatedSuccess (L2556) [change_password_screen]  | Password updated successfully.
+saving (L2561) [change_password_screen]  | Saving…
+couldNotUpdatePassword (L2562) [auth_provider]  | Could not update password. Please try again.
+currentPlan (L2572) [profile_screen]  | Current Plan
+individualPlan (L2577) [profile_screen]  | Individual Plan
+familyPlan (L2582) [profile_screen]  | Family Plan
+lifetimeAccess (L2587) [profile_screen]  | Lifetime access
+renewsOn (L2592) [profile_screen]  | Renews {date}
+cancelsOn (L2597) [profile_screen]  | Cancels {date}
+billedViaAppStore (L2602) [profile_screen]  | Billed through the App Store — see Settings for the exact am
+billedViaPlayStore (L2607) [profile_screen]  | Billed through Google Play — see your subscriptions for the 
+accountSettings (L2614) [profiles_screen]  | Account settings
+exitGuestMode (L2619) [profile_screen]  | Exit Guest Mode
+exitGuestModeQuestion (L2624) [profile_screen]  | Exit Guest Mode?
+faqQPayment (L2884) [help_faq_screen]  | What payment options are available?
+faqAPayment (L2889) [help_faq_screen]  | You can view current pricing and manage your plan anytime fr
+legalLastUpdated (L3186) [legal_text_screen]  | Last updated: {date}
+couldNotOpenEmailApp (L3257) [contact_us_screen]  | Could not open an email app. Please email us at {email}.
+theMuslimMan (L3691) [app_logo]  | The Muslim Man
+markAsRead (L3954) [dua_entry_detail_screen]  | Mark as read
+tapToCount (L3958) [dua_entry_detail_screen]  | Tap to count
+== DEAD >=12 langs: 6
+qiblaShort (L23) []  | Qibla
+nextPrayer (L29) []  | Next prayer
+oneTimePayment (L658) []  | One-time payment
+getFullAccess (L666) []  | Get Full Access
+includedCancelAnytime (L911) []  | Cancel anytime, no lock-in
+createAccountSyncDevices (L1160) []  | Create account to sync across devices (optional)
+== LIVE <12 langs: 24
+navSeerah (L16) [app_shell,seerah_hub_screen] id ms sw es de | Seerah
+ok (L344) [profile_screen] ms de | OK
+jazakAllahKhayran (L520) [landing_screen,pricing_screen] id ms sw es de | JazakAllahu Khayran!
+student (L1366) [certificate_screen,profile_screen] de | Student
+eras (L1386) [progress_screen] ms es | Eras
+infographics (L1598) [visuals_tab] sw | Infographics
+flashcards (L1635) [part_screen] sw | Flashcards
+quiz (L1650) [part_screen] de | Quiz
+briefing (L1771) [part_screen,read_tab,resources_screen] de | Briefing
+medium (L1824) [flashcards_tab] de | Medium
+question (L1828) [flashcards_tab] fr | QUESTION
+pause (L1960) [audio_tab] fr de | Pause
+standard (L1985) [infographics_tab] fr ms de | Standard
+videos (L2005) [resources_screen] de | Videos
+audio (L2011) [audio_tab,guard_app_presets,part_screen,resources_screen] fr id ms es de | Audio
+briefings (L2017) [resources_screen] fr de | Briefings
+mindmaps (L2038) [resources_screen] sw de | Mindmaps
+legal (L2641) [profile_screen] id es de | Legal
+versionLabel (L3239) [profile_screen] fr de | Version {v}
+name (L3335) [profiles_screen] de | Name
+avatarLion (L3361) [profiles_screen] fr | Lion
+avatarTarget (L3363) [profiles_screen] id | Target
+avatarSparkle (L3365) [profiles_screen] sw | Sparkle
+duaTabTitle (L3700) [app_shell,dua_library_home_screen] sw tr | Dua

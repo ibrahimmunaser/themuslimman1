@@ -82,13 +82,26 @@ class PrayerCallScene extends StatefulWidget {
     this.dusk = false,
     this.afternoon = false,
     this.noon = false,
+    this.duha = false,
+    this.qiyam = false,
   });
 
+  /// Duha: a living morning fills the whole screen — a teal sky warming
+  /// to pale gold, the young sun lifting off sunlit dunes, thin clouds.
+  /// Takes the place of every other scene.
+  final bool duha;
+
+  /// Qiyam: the still, last third of the night — a near-black teal sky,
+  /// a thin crescent, a few stars, and a soft teal glow over dark dunes.
+  /// Takes the place of every other scene.
+  final bool qiyam;
+
   /// True when one of the painted scenes replaces the flat sky and panel.
-  bool get _painted => dawn || night || dusk || afternoon || noon;
+  bool get _painted =>
+      dawn || night || dusk || afternoon || noon || duha || qiyam;
 
   /// True when the scene has a sun that moves once as the screen opens.
-  bool get _sunMoves => dawn || dusk || afternoon || noon;
+  bool get _sunMoves => dawn || dusk || afternoon || noon || duha;
 
   @override
   State<PrayerCallScene> createState() => _PrayerCallSceneState();
@@ -229,17 +242,53 @@ class _PrayerCallSceneState extends State<PrayerCallScene>
                   constraints.maxHeight,
                 );
               }
-              final dawn = widget.dawn;
-              final night = widget.night && !dawn;
-              final dusk = widget.dusk && !dawn && !night;
+              // The two voluntary scenes take the place of every other.
+              final duha = widget.duha;
+              final qiyam = widget.qiyam && !duha;
+              final voluntary = duha || qiyam;
+              final dawn = widget.dawn && !voluntary;
+              final night = widget.night && !dawn && !voluntary;
+              final dusk = widget.dusk && !dawn && !night && !voluntary;
               // A painted scene replaces the flat sky and panel.
               final afternoon =
-                  widget.afternoon && !dawn && !night && !dusk;
+                  widget.afternoon && !dawn && !night && !dusk && !voluntary;
               final noon =
-                  widget.noon && !dawn && !night && !dusk && !afternoon;
-              final scenic = dawn || night || dusk || afternoon || noon;
+                  widget.noon &&
+                  !dawn &&
+                  !night &&
+                  !dusk &&
+                  !afternoon &&
+                  !voluntary;
+              final scenic =
+                  dawn || night || dusk || afternoon || noon || voluntary;
               return Stack(
                 children: [
+                  if (duha)
+                    Positioned.fill(
+                      child: RepaintBoundary(
+                        child: CustomPaint(
+                          painter: _DuhaPainter(
+                            rise: _sunrise,
+                            breathe: _aura,
+                            sway: _kenBurns,
+                            drift: _mist,
+                          ),
+                        ),
+                      ),
+                    ),
+                  if (qiyam)
+                    Positioned.fill(
+                      child: RepaintBoundary(
+                        child: CustomPaint(
+                          painter: _QiyamPainter(
+                            breathe: _aura,
+                            sway: _kenBurns,
+                            drift: _mist,
+                            twinkle: _twinkle,
+                          ),
+                        ),
+                      ),
+                    ),
                   if (dawn)
                     Positioned.fill(
                       child: RepaintBoundary(
@@ -320,7 +369,19 @@ class _PrayerCallSceneState extends State<PrayerCallScene>
                           // Both warm scenes take the gold arch.
                           dusk: dusk || afternoon,
                           noon: noon,
-                          stars: !afternoon && !noon,
+                          // Duha: pale gold. Qiyam: mint over teal.
+                          archRim: duha
+                              ? const Color(0xFFFFF0C4)
+                              : qiyam
+                              ? const Color(0xFFC6F2E4)
+                              : null,
+                          archGlow: duha
+                              ? const Color(0xFFFFDC8A)
+                              : qiyam
+                              ? const Color(0xFF2FBFA6)
+                              : null,
+                          // The night painters draw their own stars.
+                          stars: !afternoon && !noon && !voluntary,
                           kenBurns: _kenBurns,
                           aura: _aura,
                           shimmer: _shimmer,
@@ -395,9 +456,15 @@ class _HeroArt extends StatelessWidget {
   /// The midday scene: a fine pale-gold arch against the blue.
   final bool noon;
 
+  /// Set on the Duha and Qiyam scenes, which bring their own arch colors.
+  final Color? archRim;
+  final Color? archGlow;
+
   const _HeroArt({
     this.dusk = false,
     this.noon = false,
+    this.archRim,
+    this.archGlow,
     this.stars = true,
     required this.prayerLabel,
     required this.supportingLine,
@@ -495,7 +562,9 @@ class _HeroArt extends StatelessWidget {
                           // first light catching the doorway.
                           // Night: pale gold over a violet glow.
                           // Sunset: warm gold, like the picture.
-                          rim: noon
+                          rim: archRim != null
+                              ? archRim!
+                              : noon
                               ? const Color(0xFFFFF1C2)
                               : dusk
                               ? const Color(0xFFFFE2A6)
@@ -504,7 +573,9 @@ class _HeroArt extends StatelessWidget {
                               : dawn
                               ? const Color(0xFFF1E9FF)
                               : AppTheme.softGold,
-                          glow: noon
+                          glow: archGlow != null
+                              ? archGlow!
+                              : noon
                               ? const Color(0xFFFFD77A)
                               : dusk
                               ? const Color(0xFFFF9A3C)
@@ -2232,6 +2303,428 @@ class _NightPainter extends CustomPainter {
 
   @override
   bool shouldRepaint(covariant _NightPainter oldDelegate) => false;
+}
+
+/// Draws the shared dunes, far to near, in the given colors. [crest] is
+/// the light along each ridge line and [haze] drifts through the hollows.
+void _paintDunes(
+  Canvas canvas,
+  Size size, {
+  required double sway,
+  required double drift,
+  required Color farTop,
+  required Color nearTop,
+  required Color farFoot,
+  required Color nearFoot,
+  required Color crest,
+  required double crestAlpha,
+  required Color haze,
+  required double hazeAlpha,
+}) {
+  final w = size.width;
+  final h = size.height;
+  final last = _ridges.length - 1;
+  for (var i = 0; i < _ridges.length; i++) {
+    final r = _ridges[i];
+    final depth = i / last;
+    final dx = sway * 2 * r.sway;
+    double ridgeY(double x) {
+      final u = (x + dx) / w * 2 * math.pi;
+      return h * r.base -
+          h * r.amp *
+              (0.62 * math.sin(u * r.f1 + r.p1) +
+                  0.38 * math.sin(u * r.f2 + r.p2));
+    }
+
+    final path = Path()..moveTo(-2, h);
+    final rim = Path()..moveTo(-2, ridgeY(-2));
+    for (var x = -2.0; x <= w + 8; x += 8) {
+      final y = ridgeY(x);
+      path.lineTo(x, y);
+      rim.lineTo(x, y);
+    }
+    path
+      ..lineTo(w + 2, h)
+      ..close();
+
+    final bandTop = h * (r.base - r.amp);
+    final band = Rect.fromLTRB(0, bandTop, w, bandTop + h * 0.11);
+    canvas.drawPath(
+      path,
+      Paint()
+        ..shader = LinearGradient(
+          begin: Alignment.topCenter,
+          end: Alignment.bottomCenter,
+          colors: [
+            Color.lerp(farTop, nearTop, depth)!,
+            Color.lerp(farFoot, nearFoot, depth)!,
+          ],
+        ).createShader(band),
+    );
+
+    if (i < 5) {
+      canvas.drawPath(
+        rim,
+        Paint()
+          ..style = PaintingStyle.stroke
+          ..strokeWidth = 1.4
+          ..color = crest.withValues(
+            alpha: (crestAlpha * (1 - i * 0.17)).clamp(0.0, 1.0),
+          )
+          ..maskFilter = const MaskFilter.blur(BlurStyle.normal, 1.6),
+      );
+    }
+
+    if (i < 4) {
+      final t = (drift + i * 0.29) % 1.0;
+      final fade = math.sin(t * math.pi);
+      final cx = lerpDouble(-w * 0.45, w * 1.45, t)!;
+      canvas.drawOval(
+        Rect.fromCenter(
+          center: Offset(i.isEven ? cx : w - cx, h * (r.base + 0.022)),
+          width: w * 0.95,
+          height: h * 0.034,
+        ),
+        Paint()
+          ..color = haze.withValues(alpha: hazeAlpha * fade)
+          ..maskFilter = const MaskFilter.blur(BlurStyle.normal, 22),
+      );
+    }
+  }
+}
+
+/// The Duha backdrop, painted fresh every frame: a teal morning sky that
+/// warms to pale gold at the horizon, the young sun lifting off the dunes
+/// on the right, thin clouds drifting, and sunlit golden sand below.
+class _DuhaPainter extends CustomPainter {
+  final Animation<double> rise;
+  final Animation<double> breathe;
+  final Animation<double> sway;
+  final Animation<double> drift;
+
+  _DuhaPainter({
+    required this.rise,
+    required this.breathe,
+    required this.sway,
+    required this.drift,
+  }) : super(repaint: Listenable.merge([rise, breathe, sway, drift]));
+
+  static const _sky = [
+    Color(0xFF0B5E6B),
+    Color(0xFF16808C),
+    Color(0xFF3FA5AC),
+    Color(0xFF9CCFC4),
+    Color(0xFFF3E3B4),
+  ];
+
+  @override
+  void paint(Canvas canvas, Size size) {
+    final w = size.width;
+    final h = size.height;
+    final e = Curves.easeInOutCubic.transform(rise.value);
+    final b = Curves.easeInOut.transform(breathe.value);
+    final s = Curves.easeInOut.transform(sway.value) - 0.5;
+    final horizon = h * 0.615;
+
+    canvas.drawRect(
+      Rect.fromLTWH(0, 0, w, h),
+      Paint()..color = const Color(0xFF8E6A2E),
+    );
+    final sky = Rect.fromLTWH(0, 0, w, horizon + h * 0.03);
+    canvas.drawRect(
+      sky,
+      Paint()
+        ..shader = const LinearGradient(
+          begin: Alignment.topCenter,
+          end: Alignment.bottomCenter,
+          colors: _sky,
+          stops: [0.0, 0.28, 0.58, 0.84, 1.0],
+        ).createShader(sky),
+    );
+
+    // The young sun lifts off the dunes on the right and rests a little
+    // above them.
+    final sunR = w * 0.042;
+    final sun = Offset(
+      w * 0.80,
+      lerpDouble(horizon + h * 0.012, h * 0.562, e)!,
+    );
+    final glowPulse = 0.90 + 0.10 * b;
+
+    // Warm light spreading from the sun across the low sky.
+    final bloomR = w * (0.78 + 0.06 * b);
+    canvas.drawCircle(
+      sun,
+      bloomR,
+      Paint()
+        ..shader = RadialGradient(
+          colors: [
+            const Color(0xFFFFF8DC).withValues(alpha: 0.80 * glowPulse),
+            const Color(0xFFFFE9A8).withValues(alpha: 0.40 * glowPulse),
+            const Color(0xFFFFE2A0).withValues(alpha: 0.14),
+            Colors.transparent,
+          ],
+          stops: const [0.0, 0.14, 0.42, 1.0],
+        ).createShader(Rect.fromCircle(center: sun, radius: bloomR)),
+    );
+
+    // Pale gold haze lying along the horizon.
+    canvas.drawOval(
+      Rect.fromCenter(
+        center: Offset(w / 2, horizon + h * 0.004),
+        width: w * 1.8,
+        height: h * (0.060 + 0.010 * b),
+      ),
+      Paint()
+        ..color = const Color(0xFFFFF2CC).withValues(alpha: 0.55)
+        ..maskFilter = const MaskFilter.blur(BlurStyle.normal, 30),
+    );
+
+    // Thin wisps of cloud, drifting slowly across the morning.
+    for (var i = 0; i < _clouds.length; i++) {
+      final c = _clouds[i];
+      final t = (drift.value * c.speed + c.phase) % 1.0;
+      final cw = w * c.width * 0.8;
+      final cx = lerpDouble(-cw * 0.6, w + cw * 0.6, t)!;
+      // Higher wisps sit cooler and fainter; low ones catch the gold.
+      final low = ((c.y - 0.335) / 0.231).clamp(0.0, 1.0);
+      canvas.drawOval(
+        Rect.fromCenter(
+          center: Offset(i.isEven ? cx : w - cx, h * (c.y - 0.11)),
+          width: cw,
+          height: h * c.height * 0.55,
+        ),
+        Paint()
+          ..color = Color.lerp(
+            Colors.white,
+            const Color(0xFFFFF0C8),
+            low,
+          )!.withValues(alpha: 0.16 + 0.16 * low)
+          ..maskFilter = const MaskFilter.blur(BlurStyle.normal, 7),
+      );
+    }
+
+    // Soft rays fanning up from the sun.
+    final rayPaint = Paint()
+      ..color = const Color(0xFFFFF6D8).withValues(
+        alpha: (0.03 + 0.04 * e) * (0.7 + 0.3 * b),
+      )
+      ..maskFilter = const MaskFilter.blur(BlurStyle.normal, 12);
+    const rays = 11;
+    final rayLen = h * (0.22 + 0.10 * e);
+    for (var i = 0; i < rays; i++) {
+      final a = -math.pi + i / (rays - 1) * math.pi + s * 0.14;
+      final half = i.isEven ? 0.050 : 0.028;
+      final len = i.isEven ? rayLen : rayLen * 0.68;
+      canvas.drawPath(
+        Path()
+          ..moveTo(sun.dx, sun.dy)
+          ..lineTo(
+            sun.dx + math.cos(a - half) * len,
+            sun.dy + math.sin(a - half) * len,
+          )
+          ..lineTo(
+            sun.dx + math.cos(a + half) * len,
+            sun.dy + math.sin(a + half) * len,
+          )
+          ..close(),
+        rayPaint,
+      );
+    }
+
+    // The sun's disc.
+    canvas.drawCircle(
+      sun,
+      sunR * 2.0,
+      Paint()
+        ..color = const Color(0xFFFFF2BC).withValues(alpha: 0.66 * glowPulse)
+        ..maskFilter = MaskFilter.blur(BlurStyle.normal, sunR * 0.8),
+    );
+    canvas.drawCircle(
+      sun,
+      sunR,
+      Paint()
+        ..shader = const RadialGradient(
+          colors: [
+            Color(0xFFFFFFFF),
+            Color(0xFFFFFBE2),
+            Color(0xFFFFE89C),
+          ],
+          stops: [0.0, 0.62, 1.0],
+        ).createShader(Rect.fromCircle(center: sun, radius: sunR)),
+    );
+
+    // Sunlit golden dunes, brightening as the sun comes up.
+    _paintDunes(
+      canvas,
+      size,
+      sway: s,
+      drift: drift.value,
+      farTop: Color.lerp(
+        const Color(0xFFE6C886),
+        const Color(0xFFF6DEA2),
+        e,
+      )!,
+      nearTop: const Color(0xFFC08A3C),
+      farFoot: const Color(0xFFD0A860),
+      nearFoot: const Color(0xFF855C24),
+      crest: const Color(0xFFFFF6D6),
+      crestAlpha: 0.60 * glowPulse,
+      haze: const Color(0xFFFFF0CC),
+      hazeAlpha: 0.20,
+    );
+  }
+
+  @override
+  bool shouldRepaint(covariant _DuhaPainter oldDelegate) => false;
+}
+
+/// The Qiyam backdrop, painted fresh every frame: the still last third of
+/// the night — a near-black teal sky, a thin crescent, a few quiet stars,
+/// a soft teal glow breathing on the horizon, and dark dunes below.
+class _QiyamPainter extends CustomPainter {
+  final Animation<double> breathe;
+  final Animation<double> sway;
+  final Animation<double> drift;
+  final Animation<double> twinkle;
+
+  _QiyamPainter({
+    required this.breathe,
+    required this.sway,
+    required this.drift,
+    required this.twinkle,
+  }) : super(repaint: Listenable.merge([breathe, sway, drift, twinkle]));
+
+  static const _sky = [
+    Color(0xFF020B0D),
+    Color(0xFF04161A),
+    Color(0xFF07262B),
+    Color(0xFF0C3D42),
+    Color(0xFF16605F),
+  ];
+
+  @override
+  void paint(Canvas canvas, Size size) {
+    final w = size.width;
+    final h = size.height;
+    final b = Curves.easeInOut.transform(breathe.value);
+    final s = Curves.easeInOut.transform(sway.value) - 0.5;
+    final horizon = h * 0.615;
+
+    canvas.drawRect(
+      Rect.fromLTWH(0, 0, w, h),
+      Paint()..color = const Color(0xFF020A0C),
+    );
+    final sky = Rect.fromLTWH(0, 0, w, horizon + h * 0.03);
+    canvas.drawRect(
+      sky,
+      Paint()
+        ..shader = const LinearGradient(
+          begin: Alignment.topCenter,
+          end: Alignment.bottomCenter,
+          colors: _sky,
+          stops: [0.0, 0.30, 0.60, 0.86, 1.0],
+        ).createShader(sky),
+    );
+
+    // A few quiet stars — far fewer than at Isha.
+    final starPaint = Paint();
+    final haloPaint = Paint()
+      ..maskFilter = const MaskFilter.blur(BlurStyle.normal, 2.4);
+    for (var i = 0; i < _nightStars.length; i += 3) {
+      final star = _nightStars[i];
+      final cycle = twinkle.value * star.speed + star.phase;
+      final glow = 0.30 + 0.70 * (0.5 + 0.5 * math.sin(cycle * 2 * math.pi));
+      final lift = (1 - star.dy / 0.56).clamp(0.0, 1.0);
+      final a = glow * (0.30 + 0.60 * lift);
+      final c = Offset(star.dx * w + s * 5, star.dy * h);
+      canvas.drawCircle(
+        c,
+        star.radius * 2.2,
+        haloPaint..color = const Color(0xFFBFF0E4).withValues(alpha: 0.22 * a),
+      );
+      canvas.drawCircle(
+        c,
+        star.radius * 0.9,
+        starPaint..color = const Color(0xFFF2FFF9).withValues(alpha: 0.85 * a),
+      );
+    }
+
+    // A thin crescent, high on the left.
+    final moonR = w * 0.046;
+    final moon = Offset(w * 0.17 + s * 4, h * 0.105);
+    canvas.drawCircle(
+      moon,
+      moonR * 2.6,
+      Paint()
+        ..color = const Color(0xFFBFEFE0).withValues(alpha: 0.10 + 0.05 * b)
+        ..maskFilter = MaskFilter.blur(BlurStyle.normal, moonR * 1.4),
+    );
+    final crescent = Path.combine(
+      PathOperation.difference,
+      Path()..addOval(Rect.fromCircle(center: moon, radius: moonR)),
+      Path()..addOval(
+        Rect.fromCircle(
+          center: moon + Offset(moonR * 0.40, -moonR * 0.16),
+          radius: moonR * 0.90,
+        ),
+      ),
+    );
+    canvas.drawPath(
+      crescent,
+      Paint()
+        ..color = const Color(0xFFE9FFF6).withValues(alpha: 0.45)
+        ..maskFilter = const MaskFilter.blur(BlurStyle.normal, 3),
+    );
+    canvas.drawPath(crescent, Paint()..color = const Color(0xFFF4FBF2));
+
+    // A soft teal light resting on the horizon and breathing.
+    final glowCenter = Offset(w / 2, horizon + h * 0.01);
+    final glowR = w * (0.82 + 0.07 * b);
+    canvas.drawCircle(
+      glowCenter,
+      glowR,
+      Paint()
+        ..shader = RadialGradient(
+          colors: [
+            const Color(0xFF8FE6D2).withValues(alpha: 0.42 + 0.12 * b),
+            const Color(0xFF2FA796).withValues(alpha: 0.24 + 0.06 * b),
+            const Color(0xFF14605C).withValues(alpha: 0.10),
+            Colors.transparent,
+          ],
+          stops: const [0.0, 0.18, 0.48, 1.0],
+        ).createShader(Rect.fromCircle(center: glowCenter, radius: glowR)),
+    );
+    canvas.drawOval(
+      Rect.fromCenter(
+        center: Offset(w / 2, horizon),
+        width: w * 1.6,
+        height: h * (0.065 + 0.012 * b),
+      ),
+      Paint()
+        ..color = const Color(0xFF7FDCC8).withValues(alpha: 0.34 + 0.10 * b)
+        ..maskFilter = const MaskFilter.blur(BlurStyle.normal, 34),
+    );
+
+    // Dark teal dunes with a little mist between them.
+    _paintDunes(
+      canvas,
+      size,
+      sway: s,
+      drift: drift.value,
+      farTop: const Color(0xFF1C6A66),
+      nearTop: const Color(0xFF041517),
+      farFoot: const Color(0xFF0E403F),
+      nearFoot: const Color(0xFF020A0C),
+      crest: const Color(0xFFA6F0DE),
+      crestAlpha: 0.30 * (0.8 + 0.2 * b),
+      haze: const Color(0xFFB4EFE2),
+      hazeAlpha: 0.11,
+    );
+  }
+
+  @override
+  bool shouldRepaint(covariant _QiyamPainter oldDelegate) => false;
 }
 
 /// A soft, glowing wash of light that rises from the very bottom of the

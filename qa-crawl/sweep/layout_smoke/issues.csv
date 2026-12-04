@@ -1,0 +1,35 @@
+﻿run,check,severity,screen,lang,theme,detail,text,png
+layout_smoke,duplicate_global_key,medium,salah_home,en,blackGold,══╡ EXCEPTION CAUGHT BY WIDGETS LIBRARY ╞════════════════════════ The following assertion was thrown while finalizing the widget tree: Duplicate GlobalKey detected in widget tree. The following GlobalKey was specified multiple times in the widget tree. This will lead to parts of the widget tree bein,,salah_home__en__blackGold.png
+layout_smoke,weak_contrast,low,salah_home,en,blackGold,"ratio 3.46 (ink #e65100 on #fff3e0, 15px)",One more step for prayer alerts,salah_home__en__blackGold.png
+layout_smoke,weak_contrast,low,salah_home,en,blackGold,"ratio 4.32 (ink #808080 on #1c1c1c, 11px)",remaining,salah_home__en__blackGold.png
+layout_smoke,small_tap_target,medium,pricing,en,blackGold,"73x22 at (167,580)",Privacy Policy,pricing__en__blackGold.png
+layout_smoke,small_tap_target,medium,pricing,en,blackGold,"107x22 at (244,580)",Terms of Use (EULA),pricing__en__blackGold.png
+layout_smoke,small_tap_target,medium,profile_screen,en,blackGold,"371x29 at (20,702)",Change Password,profile_screen__en__blackGold.png
+layout_smoke,weak_contrast,low,part_free,en,blackGold,"ratio 3.07 (ink #b38815 on #52400f, 11px)",Beginning of Revelation,part_free__en__blackGold.png
+layout_smoke,weak_contrast,low,part_free,en,blackGold,"ratio 4.44 (ink #9a9a9a on #40320e, 13px)",Iqra! — The Night That Changed the World,part_free__en__blackGold.png
+layout_smoke,small_tap_target,medium,part_free_read,en,blackGold,"158x28 at (0,144)",Jump to section,part_free_read__en__blackGold.png
+layout_smoke,weak_contrast,low,part_free_quiz,en,blackGold,"ratio 3.43 (ink #7a7a7a on #282828, 15px)",Submit Answer,part_free_quiz__en__blackGold.png
+layout_smoke,overflow_error,high,tour_step_1,en,blackGold,20px on the bottom at lib/features/salah/screens/home_screen.dart:429,,tour_step_1__en__blackGold.png
+layout_smoke,weak_contrast,low,surah_reader_1,en,blackGold,"ratio 3.48 (ink #d9c99f on #806215, 12px)",7 verses • Meccan,surah_reader_1__en__blackGold.png
+layout_smoke,weak_contrast,low,surah_reader_1,en,blackGold,"ratio 4.43 (ink #828282 on #1c1c1c, 11px)",Tap the verse number to count hasanat,surah_reader_1__en__blackGold.png
+layout_smoke,weak_contrast,low,surah_reader_1,en,blackGold,"ratio 4.32 (ink #808080 on #1c1c1c, 13px)",Tafsir,surah_reader_1__en__blackGold.png
+layout_smoke,weak_contrast,low,surah_reader_1,en,blackGold,"ratio 4.43 (ink #828282 on #1c1c1c, 11px)",Tap the verse number to count hasanat,surah_reader_1__en__blackGold.png
+layout_smoke,small_tap_target,low,surah_reader_1,en,blackGold,"32x32 at (36,246)",1,surah_reader_1__en__blackGold.png
+layout_smoke,small_tap_target,low,surah_reader_1,en,blackGold,"339x36 at (36,474)",Tafsir,surah_reader_1__en__blackGold.png
+layout_smoke,small_tap_target,low,surah_reader_1,en,blackGold,"32x32 at (36,550)",2,surah_reader_1__en__blackGold.png
+layout_smoke,small_tap_target,medium,surah_reader_1,en,blackGold,"48x1 at (36,730)",Play recitation,surah_reader_1__en__blackGold.png
+layout_smoke,small_tap_target,medium,surah_reader_1,en,blackGold,"48x1 at (84,730)",Bookmark,surah_reader_1__en__blackGold.png
+layout_smoke,small_tap_target,medium,surah_reader_1,en,blackGold,"48x1 at (132,730)",Favorite,surah_reader_1__en__blackGold.png
+layout_smoke,weak_contrast,low,salah_home,ar,blackGold,"ratio 3.46 (ink #e65100 on #fff3e0, 15px)",خطوة أخرى لتنبيهات الصلاة,salah_home__ar__blackGold.png
+layout_smoke,weak_contrast,low,salah_home,ar,blackGold,"ratio 4.32 (ink #808080 on #1c1c1c, 11px)",متبقٍ,salah_home__ar__blackGold.png
+layout_smoke,small_tap_target,medium,pricing,ar,blackGold,"79x27 at (21,578)",سياسة الخصوصية,pricing__ar__blackGold.png
+layout_smoke,small_tap_target,medium,pricing,ar,blackGold,"74x27 at (165,596)",شروط الاستخدام,pricing__ar__blackGold.png
+layout_smoke,small_tap_target,medium,profile_screen,ar,blackGold,"371x26 at (20,705)",تغيير كلمة المرور,profile_screen__ar__blackGold.png
+layout_smoke,weak_contrast,low,part_free,ar,blackGold,"ratio 3.99 (ink #ad8315 on #372b0c, 11px)",بداية الوحي,part_free__ar__blackGold.png
+layout_smoke,small_tap_target,medium,part_free_read,ar,blackGold,"126x29 at (285,145)",انتقل إلى قسم,part_free_read__ar__blackGold.png
+layout_smoke,english_on_screen,medium,salah_settings,ar,blackGold,identical to the English screen,America/New_York,salah_settings__ar__blackGold.png
+layout_smoke,weak_contrast,low,surah_reader_1,ar,blackGold,"ratio 3.13 (ink #d6c8a1 on #886816, 12px)",٧ آية • مكية,surah_reader_1__ar__blackGold.png
+layout_smoke,weak_contrast,low,surah_reader_1,ar,blackGold,"ratio 4.32 (ink #808080 on #1c1c1c, 13px)",التفسير,surah_reader_1__ar__blackGold.png
+layout_smoke,small_tap_target,low,surah_reader_1,ar,blackGold,"32x32 at (343,250)",١,surah_reader_1__ar__blackGold.png
+layout_smoke,small_tap_target,low,surah_reader_1,ar,blackGold,"339x36 at (36,602)",التفسير,surah_reader_1__ar__blackGold.png
+layout_smoke,small_tap_target,low,surah_reader_1,ar,blackGold,"32x32 at (343,678)",٢,surah_reader_1__ar__blackGold.png

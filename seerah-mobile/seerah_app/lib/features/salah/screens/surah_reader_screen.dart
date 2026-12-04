@@ -41,6 +41,10 @@ class SurahReaderScreen extends StatefulWidget {
   /// Widget tests use it to jump through a long surah.
   final SurahContent? initialContent;
 
+  /// When set, the reader uses these sizes instead of the saved ones.
+  /// Widget tests use it to check the largest text still fits.
+  final QuranReadingMetrics? readingMetrics;
+
   const SurahReaderScreen({
     super.key,
     required this.surahNumber,
@@ -48,6 +52,7 @@ class SurahReaderScreen extends StatefulWidget {
     this.glance = false,
     this.glanceVerseByVerse = false,
     this.initialContent,
+    this.readingMetrics,
   });
 
   @override
@@ -80,6 +85,13 @@ class _SurahReaderScreenState extends State<SurahReaderScreen> {
 
   /// Meaning beside the Arabic, instead of stacked under it.
   bool _sideBySide = false;
+
+  /// Saved Arabic and translation sizes. Set at the start of [build] so
+  /// the lazy verse list can read it without calling Provider there.
+  QuranReadingMetrics _metrics = const QuranReadingMetrics();
+
+  /// App language for this frame, so the translation keeps its own direction.
+  String _readingLang = 'en';
 
   static const _layoutKey = 'quran_verse_layout_side_by_side';
 
@@ -215,7 +227,7 @@ class _SurahReaderScreenState extends State<SurahReaderScreen> {
         style: quranTextStyle(
           quranFont,
           TextStyle(
-            fontSize: 24,
+            fontSize: _metrics.arabic(24),
             height: 1.8,
             color: AppColors.textPrimary,
             fontWeight: FontWeight.w600,
@@ -529,6 +541,8 @@ class _SurahReaderScreenState extends State<SurahReaderScreen> {
     // context.select from inside them directly trips Provider's "outside
     // of build" assertion.
     final quranFont = watchQuranFont(context);
+    _metrics = widget.readingMetrics ?? watchQuranReadingMetrics(context);
+    _readingLang = quranLang(context);
     return PopScope(
       canPop: !widget.glance,
       child: FutureBuilder<SurahContent>(
@@ -551,7 +565,7 @@ class _SurahReaderScreenState extends State<SurahReaderScreen> {
                 ),
               IconButton(
                 icon: const Icon(Icons.text_fields),
-                tooltip: 'Quran Font',
+                tooltip: qc(context, 'textSizeTitle'),
                 onPressed: widget.glance ? null : () => showQuranFontPicker(context),
               ),
               IconButton(
@@ -954,7 +968,7 @@ class _SurahReaderScreenState extends State<SurahReaderScreen> {
       style: quranTextStyle(
         quranFont,
         TextStyle(
-          fontSize: arabicSize,
+          fontSize: _metrics.arabic(arabicSize),
           height: 1.8,
           color: AppColors.textPrimary,
           fontWeight: FontWeight.w500,
@@ -974,7 +988,12 @@ class _SurahReaderScreenState extends State<SurahReaderScreen> {
           );
     final meaning = Text(
       verse.translation,
-      style: TextStyle(fontSize: _sideBySide ? 13 : 15, height: 1.5),
+      textDirection: quranTranslationDirection(_readingLang),
+      textAlign: TextAlign.start,
+      style: TextStyle(
+        fontSize: _metrics.translation(_sideBySide ? 13 : 15),
+        height: 1.5,
+      ),
     );
     final arabicColumn = Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,

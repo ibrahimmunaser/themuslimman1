@@ -52,6 +52,19 @@ enum HighLatitudeRuleOption {
   const HighLatitudeRuleOption(this.displayName);
 }
 
+/// Smallest and largest multiplier for Quran Arabic and translation text.
+/// 1 is the size the reader was designed with.
+const quranTextScaleMin = 0.8;
+const quranTextScaleMax = 1.6;
+
+/// Snaps [value] onto a tenth between [quranTextScaleMin] and
+/// [quranTextScaleMax]. A missing or broken save comes back as 1.
+double clampQuranTextScale(double value) {
+  if (value.isNaN || value.isInfinite) return 1;
+  final stepped = (value * 10).round() / 10;
+  return stepped.clamp(quranTextScaleMin, quranTextScaleMax).toDouble();
+}
+
 /// Arabic typeface used for Quran verse text (Full Quran reader + Surah
 /// reader + verse popups). Purely cosmetic — never affects verse content.
 enum QuranFontOption {
@@ -243,6 +256,12 @@ class PrayerSettings {
   /// Arabic typeface for Quran verse text. Display only.
   final QuranFontOption quranFont;
 
+  /// Multiplier for the Arabic in the Quran readers. Display only.
+  final double quranArabicScale;
+
+  /// Multiplier for the translation under that Arabic. Display only.
+  final double quranTranslationScale;
+
   const PrayerSettings({
     this.latitude,
     this.longitude,
@@ -277,6 +296,8 @@ class PrayerSettings {
     this.hijriAdjustmentDays = 0,
     this.periodMode = false,
     this.quranFont = QuranFontOption.notoNaskhArabic,
+    this.quranArabicScale = 1,
+    this.quranTranslationScale = 1,
   });
 
   bool get hasLocation => latitude != null && longitude != null;
@@ -450,6 +471,8 @@ class PrayerSettings {
     int? hijriAdjustmentDays,
     bool? periodMode,
     QuranFontOption? quranFont,
+    double? quranArabicScale,
+    double? quranTranslationScale,
   }) {
     return PrayerSettings(
       latitude: latitude ?? this.latitude,
@@ -493,6 +516,9 @@ class PrayerSettings {
       hijriAdjustmentDays: hijriAdjustmentDays ?? this.hijriAdjustmentDays,
       periodMode: periodMode ?? this.periodMode,
       quranFont: quranFont ?? this.quranFont,
+      quranArabicScale: quranArabicScale ?? this.quranArabicScale,
+      quranTranslationScale:
+          quranTranslationScale ?? this.quranTranslationScale,
     );
   }
 
@@ -535,6 +561,8 @@ class PrayerSettings {
       'hijriAdjustmentDays': hijriAdjustmentDays,
       'periodMode': periodMode,
       'quranFont': quranFont.name,
+      'quranArabicScale': quranArabicScale,
+      'quranTranslationScale': quranTranslationScale,
     };
   }
 
@@ -669,6 +697,12 @@ class PrayerSettings {
         QuranFontOption.values,
         json['quranFont'],
         QuranFontOption.notoNaskhArabic,
+      ),
+      quranArabicScale: clampQuranTextScale(
+        (json['quranArabicScale'] as num?)?.toDouble() ?? 1,
+      ),
+      quranTranslationScale: clampQuranTextScale(
+        (json['quranTranslationScale'] as num?)?.toDouble() ?? 1,
       ),
     );
   }

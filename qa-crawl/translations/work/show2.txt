@@ -1,0 +1,32 @@
+## salah.extraPhrases | Remind me to make du'a (L2030)
+  en [hand]: "Remind me to make du'a"
+  ar [hand]: 'ذكّرني بالدعاء'
+  fr [hand]: "Me rappeler de faire l'invocation"
+  id [hand]: 'Ingatkan saya untuk berdoa'
+  ms [hand]: 'Ingatkan saya untuk berdoa'
+  zh [hand]: 'Tumezee kuomba dua'
+  ru [hand]: 'Напоминай мне делать дуа'
+  sw [hand]: 'Nikumbushe kuomba dua'
+  es [hand]: 'Recordarme hacer dua'
+  de [hand]: 'Erinnere mich daran, das Bittgebet zu sprechen'
+  tr [hand]: 'Bana dua etmemi hatırlat'
+  hi [hand]: 'मुझे दुआ करने की याद दिलाएँ'
+  ur [hand]: 'مجھے دعا کرنے کی یاد دہانی کرائیں'
+  bn [hand]: 'আমাকে দোয়া করার কথা মনে করিয়ে দাও'
+  fa [hand]: 'به من یادآوری کن دعا کنم'
+## salah.extraPhrases | Make du'a for (L2887)
+  en [hand]: "Make du'a for"
+  ar [hand]: 'ادعُ لـ'
+  fr [hand]: "Faites l'invocation pour"
+  id [hand]: 'Doakan untuk'
+  ms [hand]: 'Doakan untuk'
+  zh [hand]: '为以下人祈祷'
+  ru [hand]: 'Сделайте дуа за'
+  sw [hand]: 'Omba dua kwa ajili ya'
+  es [hand]: 'Haz dua por'
+  de [hand]: 'Sprich das Bittgebet für'
+  tr [hand]: 'Şunun için dua edin'
+  hi [hand]: 'इनके लिए दुआ करें'
+  ur [hand]: 'اس کے لیے دعا کریں'
+  bn [hand]: 'এর জন্য দোয়া করুন'
+  fa [hand]: 'دعا کنید برای'

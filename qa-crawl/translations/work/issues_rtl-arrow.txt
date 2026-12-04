@@ -1,0 +1,444 @@
+rtl-arrow: 110
+by lang: {'fa': 46, 'ar': 46, 'ur': 18}
+by source: {'app_strings': 20, 'pack.phrases': 9, 'salah.morePhrases': 19, 'salah.extraPhrases': 11, 'salah.templates': 3, 'facts.facts': 45, 'reference_data': 3}
+
+[fa] app_strings | verifyEmailFailedBody | L1298
+   EN: Your account was created, but we couldn't send a verification email to {email} right now. The First Revelation is free to explore right away, and if you purchase a plan we'll verify your email automatically — otherwise, use "Resend Email" from your profile once you're signed in.
+   fa: حساب شما ایجاد شد، اما در حال حاضر نمی‌توانیم یک ایمیل تأیید به {email} ارسال کنیم. اولین وحی فوراً برای کاوش رایگان است، و اگر طرحی را خریداری کنید، ایمیل شما را به صورت خودکار تأیید می کنیم - در غیر این صورت، پس از ورود به سیستم، از «ارسال مجدد ایمیل» از نمایه خود استفاده کنید.
+   -> arrow/chevron character: '«'
+[fa] app_strings | faqAAccess | L2751
+   EN: After purchasing, you can access your course from the Dashboard or My Courses page. Simply click on the course card to start learning.
+   fa: پس از خرید، می‌توانید از طریق داشبورد یا صفحه «دوره‌های من» به دوره خود دسترسی داشته باشید. برای شروع یادگیری فقط کافی است روی کارت دوره کلیک کنید.
+   -> arrow/chevron character: '«'
+[fa] app_strings | faqACertHow | L3011
+   EN: Complete all required lessons in your plan. Complete users must also pass all quizzes with at least 70%. Your certificate will then be available in the Certificate section.
+   fa: تمام درس‌های لازم در طرح خود را تکمیل کنید. کاربران طرح Complete باید همچنین در تمام کوئیزها حداقل ۷۰٪ کسب کنند. سپس گواهینامه شما در بخش «گواهینامه» در دسترس خواهد بود.
+   -> arrow/chevron character: '«'
+[ar] app_strings | appStoreCancelNote | L3226
+   EN: \n\nIf you subscribed through the App Store, this does NOT cancel Apple billing — please also cancel it in Settings > [your name] > Subscriptions on this device.
+   ar: \n\nإذا كنت مشتركًا عبر متجر آبل، فإن هذا لا يُلغي فوترة آبل — يرجى إلغاء الاشتراك أيضًا من الإعدادات > [اسمك] > الاشتراكات على هذا الجهاز.
+   -> arrow/chevron character: '>'
+[ur] app_strings | appStoreCancelNote | L3226
+   EN: \n\nIf you subscribed through the App Store, this does NOT cancel Apple billing — please also cancel it in Settings > [your name] > Subscriptions on this device.
+   ur: اگر آپ نے ایپ اسٹور کے ذریعے سبسکرائب کیا ہے، تو یہ ایپل بلنگ کو منسوخ نہیں کرتا ہے — براہ کرم اسے سیٹنگز > [آپ کا نام] > اس ڈیوائس پر سبسکرپشنز میں بھی منسوخ کریں۔
+   -> arrow/chevron character: '>'
+[fa] app_strings | appStoreCancelNote | L3226
+   EN: \n\nIf you subscribed through the App Store, this does NOT cancel Apple billing — please also cancel it in Settings > [your name] > Subscriptions on this device.
+   fa: اگر از طریق App Store مشترک شده‌اید، این صورت‌حساب اپل را لغو نمی‌کند - لطفاً آن را در تنظیمات > [نام شما] > اشتراک‌ها در این دستگاه نیز لغو کنید.
+   -> arrow/chevron character: '>'
+[ar] app_strings | appleSubscriptionBody | L3249
+   EN: Subscriptions purchased through the App Store are managed through your Apple ID.\n\nOn your device: Settings → [Your Name] → Subscriptions.
+   ar: يتم إدارة الاشتراكات المشتراة عبر متجر آبل من خلال حساب Apple ID الخاص بك.\n\nعلى جهازك: الإعدادات ← [اسمك] ← الاشتراكات.
+   -> arrow/chevron character: '←'
+[ur] app_strings | appleSubscriptionBody | L3249
+   EN: Subscriptions purchased through the App Store are managed through your Apple ID.\n\nOn your device: Settings → [Your Name] → Subscriptions.
+   ur: ایپ اسٹور کے ذریعے خریدی گئی سبسکرپشنز کا نظم آپ کی Apple ID کے ذریعے کیا جاتا ہے۔\n\nآپ کے آلے پر: سیٹنگز → [آپ کا نام] → سبسکرپشنز۔
+   -> arrow/chevron character: '→'
+[fa] app_strings | appleSubscriptionBody | L3249
+   EN: Subscriptions purchased through the App Store are managed through your Apple ID.\n\nOn your device: Settings → [Your Name] → Subscriptions.
+   fa: اشتراک های خریداری شده از طریق اپ استور از طریق Apple ID شما مدیریت می شوند.\n\nدر دستگاه شما: تنظیمات → [نام شما] → اشتراک ها.
+   -> arrow/chevron character: '→'
+[ar] app_strings | couldNotOpenPlayStore | L3263
+   EN: Could not open the Play Store. Open the Play Store app and check Menu → Payments & subscriptions → Subscriptions instead.
+   ar: تعذّر فتح متجر Play. افتح تطبيق متجر Play وتحقق من القائمة ← الدفعات والاشتراكات ← الاشتراكات.
+   -> arrow/chevron character: '←'
+[ur] app_strings | couldNotOpenPlayStore | L3263
+   EN: Could not open the Play Store. Open the Play Store app and check Menu → Payments & subscriptions → Subscriptions instead.
+   ur: Play Store نہیں کھول سکا۔ پلے اسٹور ایپ کھولیں اور اس کے بجائے مینو → ادائیگیاں اور سبسکرپشنز → سبسکرپشنز کو چیک کریں۔
+   -> arrow/chevron character: '→'
+[fa] app_strings | couldNotOpenPlayStore | L3263
+   EN: Could not open the Play Store. Open the Play Store app and check Menu → Payments & subscriptions → Subscriptions instead.
+   fa: فروشگاه Play باز نشد. برنامه Play Store را باز کنید و منو → پرداخت ها و اشتراک ها → اشتراک ها را علامت بزنید.
+   -> arrow/chevron character: '→'
+[fa] app_strings | iapCouldNotLoadPlans | L3467
+   EN: We could not load plans from the store. Please check your connection and tap Retry, or contact support@themuslimman.com if this continues.
+   fa: ما نتوانستیم طرح ها را از فروشگاه بارگیری کنیم. لطفاً اتصال خود را بررسی کنید و روی «امتحان مجدد» ضربه بزنید، یا در صورت ادامه با support@themuslimman.com تماس بگیرید.
+   -> arrow/chevron character: '«'
+[fa] app_strings | iapPlanTempUnavailable | L3475
+   EN: This plan is temporarily unavailable. Please tap Retry, or contact support@themuslimman.com if this continues.
+   fa: این طرح به طور موقت در دسترس نیست. لطفاً روی «تلاش مجدد» ضربه بزنید، یا در صورت ادامه با support@themuslimman.com تماس بگیرید.
+   -> arrow/chevron character: '«'
+[ar] app_strings | refundAnswerIos | L3616
+   EN: Yes. Purchases are refunded through Apple — request one at reportaproblem.apple.com or via Settings > [your name] > Subscriptions on your device, generally within 90 days of purchase. We're also happy to help if you have any issues — just reach out.
+   ar: نعم. تتم عمليات استرداد الأموال عبر آبل — اطلب استردادًا عبر reportaproblem.apple.com أو من خلال الإعدادات > [اسمك] > الاشتراكات على جهازك، وذلك عادةً خلال ٩٠ يومًا من الشراء. نحن أيضًا سعداء بمساعدتك في أي مشكلة — فقط تواصل معنا.
+   -> arrow/chevron character: '>'
+[ur] app_strings | refundAnswerIos | L3616
+   EN: Yes. Purchases are refunded through Apple — request one at reportaproblem.apple.com or via Settings > [your name] > Subscriptions on your device, generally within 90 days of purchase. We're also happy to help if you have any issues — just reach out.
+   ur: جی ہاں خریداریوں کو Apple کے ذریعے ریفنڈ کیا جاتا ہے — ایک کی درخواست reportaproblem.apple.com پر یا سیٹنگز > [آپ کا نام] > آپ کے آلے پر سبسکرپشنز کے ذریعے کریں، عام طور پر خریداری کے 90 دنوں کے اندر۔ اگر آپ کو کوئی مسئلہ درپیش ہے تو ہمیں مدد کرنے میں بھی خوشی ہے — بس رابطہ کریں۔
+   -> arrow/chevron character: '>'
+[fa] app_strings | refundAnswerIos | L3616
+   EN: Yes. Purchases are refunded through Apple — request one at reportaproblem.apple.com or via Settings > [your name] > Subscriptions on your device, generally within 90 days of purchase. We're also happy to help if you have any issues — just reach out.
+   fa: بله. خریدها از طریق Apple بازپرداخت می‌شوند — در reportaproblem.apple.com یا از طریق Settings > [نام شما] > اشتراک‌ها در دستگاه خود، معمولاً ظرف ۹۰ روز پس از خرید، یکی را درخواست کنید. ما همچنین خوشحالیم که در صورت داشتن هر گونه مشکل به شما کمک کنیم - فقط تماس بگیرید.
+   -> arrow/chevron character: '>'
+[ar] app_strings | refundAnswerAndroid | L3622
+   EN: Yes. Purchases are refunded through Google Play — request one from the Google Play app under Menu > Payments & subscriptions within 48 hours, or contact Google Play support after that. We're also happy to help if you have any issues — just reach out.
+   ar: نعم. تتم عمليات استرداد الأموال عبر جوجل بلاي — اطلب استردادًا من تطبيق جوجل بلاي عبر القائمة > الدفعات والاشتراكات خلال ٤٨ ساعة، أو تواصل مع دعم جوجل بلاي بعد ذلك. نحن أيضًا سعداء بمساعدتك في أي مشكلة — فقط تواصل معنا.
+   -> arrow/chevron character: '>'
+[ur] app_strings | refundAnswerAndroid | L3622
+   EN: Yes. Purchases are refunded through Google Play — request one from the Google Play app under Menu > Payments & subscriptions within 48 hours, or contact Google Play support after that. We're also happy to help if you have any issues — just reach out.
+   ur: جی ہاں خریداریاں Google Play کے ذریعے واپس کی جاتی ہیں — مینو > ادائیگیاں اور سبسکرپشنز کے تحت 48 گھنٹوں کے اندر Google Play ایپ سے ایک کی درخواست کریں، یا اس کے بعد Google Play سپورٹ سے رابطہ کریں۔ اگر آپ کو کوئی مسئلہ درپیش ہے تو ہمیں مدد کرنے میں بھی خوشی ہے — بس رابطہ کریں۔
+   -> arrow/chevron character: '>'
+[fa] app_strings | refundAnswerAndroid | L3622
+   EN: Yes. Purchases are refunded through Google Play — request one from the Google Play app under Menu > Payments & subscriptions within 48 hours, or contact Google Play support after that. We're also happy to help if you have any issues — just reach out.
+   fa: بله. خریدها از طریق Google Play بازپرداخت می‌شوند — از برنامه Google Play در منو > پرداخت‌ها و اشتراک‌ها ظرف 48 ساعت یکی درخواست کنید یا پس از آن با پشتیبانی Google Play تماس بگیرید. ما همچنین خوشحالیم که در صورت داشتن هر گونه مشکل به شما کمک کنیم - فقط تماس بگیرید.
+   -> arrow/chevron character: '>'
+[ur] pack.phrases | Kilab → Murrah → Ka'b → Luayy → Ghalib → Fihr (Quraysh) | L0
+   EN: Kilab → Murrah → Ka'b → Luayy → Ghalib → Fihr (Quraysh)
+   ur: کلاب → مرہ → کعب → لوئی → غالب → فہر (قریش)
+   -> arrow/chevron character: '→'
+[fa] pack.phrases | Kilab → Murrah → Ka'b → Luayy → Ghalib → Fihr (Quraysh) | L0
+   EN: Kilab → Murrah → Ka'b → Luayy → Ghalib → Fihr (Quraysh)
+   fa: کیلاب ← مره ← کعب ← لویی ← غالب ← فهر (قریش)
+   -> arrow/chevron character: '←'
+[ur] pack.phrases | ... → Kinanah → Khuzaymah → Mudrika → Ilyas → Mudar → Nizar → Ma'add → | L0
+   EN: ... → Kinanah → Khuzaymah → Mudrika → Ilyas → Mudar → Nizar → Ma'add → Adnan
+   ur: ... → کنانہ → خزیمہ → مدریقہ → الیاس → مدر → نذر → معد → عدنان
+   -> arrow/chevron character: '→'
+[fa] pack.phrases | ... → Kinanah → Khuzaymah → Mudrika → Ilyas → Mudar → Nizar → Ma'add → | L0
+   EN: ... → Kinanah → Khuzaymah → Mudrika → Ilyas → Mudar → Nizar → Ma'add → Adnan
+   fa: ... ← کینه ← خزیمه ← مودریکا ← الیاس ← مضار ← نزار ← معاد ← عدنان
+   -> arrow/chevron character: '←'
+[ur] pack.phrases | ... → Ibrahim ؑ | L0
+   EN: ... → Ibrahim ؑ
+   ur: ... → Ibrahim ؑ
+   -> arrow/chevron character: '→'
+[fa] pack.phrases | ... → Ibrahim ؑ | L0
+   EN: ... → Ibrahim ؑ
+   fa: ... → Ibrahim ؑ
+   -> arrow/chevron character: '→'
+[fa] pack.phrases | Known as "Mother of the Poor" for her generosity. | L0
+   EN: Known as "Mother of the Poor" for her generosity.
+   fa: به خاطر سخاوتش به «مادر بینوایان» معروف است.
+   -> arrow/chevron character: '«'
+[fa] pack.phrases | The declaration of faith: "There is no god but Allah, and Muhammad is  | L0
+   EN: The declaration of faith: "There is no god but Allah, and Muhammad is the Messenger of Allah."
+   fa: اعلام ایمان: «لا اله الا الله و محمد رسول الله».
+   -> arrow/chevron character: '«'
+[fa] pack.phrases | Called "the Trustee of this Ummah" by the Prophet ﷺ. | L0
+   EN: Called "the Trustee of this Ummah" by the Prophet ﷺ.
+   fa: پیامبر ﷺ او را «امین این امت» نامیده است.
+   -> arrow/chevron character: '«'
+[ar] salah.morePhrases | Permission denied — tap Open Settings below | L25
+   EN: Permission denied — tap Open Settings below
+   ar: تم رفض الإذن — اضغط «فتح الإعدادات» أدناه
+   -> arrow/chevron character: '«'
+[ar] salah.morePhrases | Umm al-Qura note: during Ramadan, Isha is traditionally observed 90 mi | L121
+   EN: Umm al-Qura note: during Ramadan, Isha is traditionally observed 90 min after Maghrib — add +30 min to Isha via "Match my local masjid" if your masjid follows this.
+   ar: ملاحظة أم القرى: في رمضان تُقام العشاء تقليديًا بعد 90 دقيقة من المغرب — أضف +30 دقيقة للعشاء عبر «مطابقة مسجدي المحلي» إن كان مسجدك يتبع ذلك.
+   -> arrow/chevron character: '«'
+[ur] salah.morePhrases | Umm al-Qura note: during Ramadan, Isha is traditionally observed 90 mi | L121
+   EN: Umm al-Qura note: during Ramadan, Isha is traditionally observed 90 min after Maghrib — add +30 min to Isha via "Match my local masjid" if your masjid follows this.
+   ur: ام القریٰ نوٹ: رمضان میں عشاء روایتی طور پر مغرب کے 90 منٹ بعد ہوتی ہے — اگر آپ کی مسجد یہی کرتی ہے تو «میری مقامی مسجد سے ملائیں» میں عشاء میں +30 منٹ شامل کریں۔
+   -> arrow/chevron character: '«'
+[fa] salah.morePhrases | Umm al-Qura note: during Ramadan, Isha is traditionally observed 90 mi | L121
+   EN: Umm al-Qura note: during Ramadan, Isha is traditionally observed 90 min after Maghrib — add +30 min to Isha via "Match my local masjid" if your masjid follows this.
+   fa: نکتهٔ ام‌القری: در رمضان عشا به‌طور سنتی ۹۰ دقیقه پس از مغرب است — اگر مسجد شما چنین می‌کند، از «هماهنگ با مسجد محلی من» +۳۰ دقیقه به عشا اضافه کنید.
+   -> arrow/chevron character: '«'
+[ar] salah.morePhrases | Exact alarms are unavailable on this device, so reminders may arrive a | L265
+   EN: Exact alarms are unavailable on this device, so reminders may arrive a few minutes late. Allow "Alarms & reminders" in system settings for on-the-minute timing.
+   ar: المنبّهات الدقيقة غير متاحة على هذا الجهاز، لذا قد تتأخر التذكيرات بضع دقائق. اسمح بـ«المنبّهات والتذكيرات» في إعدادات النظام لتوقيت دقيق.
+   -> arrow/chevron character: '«'
+[ur] salah.morePhrases | Exact alarms are unavailable on this device, so reminders may arrive a | L265
+   EN: Exact alarms are unavailable on this device, so reminders may arrive a few minutes late. Allow "Alarms & reminders" in system settings for on-the-minute timing.
+   ur: اس ڈیوائس پر درست وقت کے الارم دستیاب نہیں، اس لیے یاد دہانیاں چند منٹ دیر سے آ سکتی ہیں۔ عین وقت کے لیے سسٹم سیٹنگز میں «الارم اور یاد دہانیاں» کی اجازت دیں۔
+   -> arrow/chevron character: '«'
+[fa] salah.morePhrases | Exact alarms are unavailable on this device, so reminders may arrive a | L265
+   EN: Exact alarms are unavailable on this device, so reminders may arrive a few minutes late. Allow "Alarms & reminders" in system settings for on-the-minute timing.
+   fa: هشدارهای دقیق در این دستگاه موجود نیست، بنابراین یادآوری‌ها ممکن است چند دقیقه دیر برسند. برای زمان دقیق، «آلارم‌ها و یادآورها» را در تنظیمات سیستم مجاز کنید.
+   -> arrow/chevron character: '«'
+[ar] salah.morePhrases | Without "Display over other apps", the call screen only covers the scr | L1117
+   EN: Without "Display over other apps", the call screen only covers the screen when your phone is locked — otherwise it is just a notification you have to tap. Grant it for a reliable takeover every time.
+   ar: بدون «العرض فوق التطبيقات الأخرى» تغطي شاشة الاتصال الشاشة فقط عندما يكون هاتفك مقفلًا — وإلا فهي مجرد إشعار عليك الضغط عليه. امنحه لظهور موثوق في كل مرة.
+   -> arrow/chevron character: '«'
+[ur] salah.morePhrases | Without "Display over other apps", the call screen only covers the scr | L1117
+   EN: Without "Display over other apps", the call screen only covers the screen when your phone is locked — otherwise it is just a notification you have to tap. Grant it for a reliable takeover every time.
+   ur: «دوسری ایپس کے اوپر دکھائیں» کے بغیر کال اسکرین صرف فون لاک ہونے پر سامنے آتی ہے — ورنہ یہ صرف ایک نوٹیفیکیشن ہے جسے ٹیپ کرنا پڑتا ہے۔ ہر بار یقینی طور پر آنے کے لیے اجازت دیں۔
+   -> arrow/chevron character: '«'
+[fa] salah.morePhrases | Without "Display over other apps", the call screen only covers the scr | L1117
+   EN: Without "Display over other apps", the call screen only covers the screen when your phone is locked — otherwise it is just a notification you have to tap. Grant it for a reliable takeover every time.
+   fa: بدون «نمایش روی سایر برنامه‌ها»، صفحهٔ تماس فقط وقتی گوشی قفل است صفحه را می‌پوشاند — وگرنه فقط اعلانی است که باید بزنید. برای عملکرد مطمئن هر بار اجازه دهید.
+   -> arrow/chevron character: '«'
+[ar] salah.morePhrases | Tap "Choose apps to guard" to pick apps | L1293
+   EN: Tap "Choose apps to guard" to pick apps
+   ar: اضغط «اختر التطبيقات للحراسة» لاختيار التطبيقات
+   -> arrow/chevron character: '«'
+[ur] salah.morePhrases | Tap "Choose apps to guard" to pick apps | L1293
+   EN: Tap "Choose apps to guard" to pick apps
+   ur: ایپس چننے کے لیے «نگرانی کے لیے ایپس چنیں» پر ٹیپ کریں
+   -> arrow/chevron character: '«'
+[fa] salah.morePhrases | Tap "Choose apps to guard" to pick apps | L1293
+   EN: Tap "Choose apps to guard" to pick apps
+   fa: برای انتخاب برنامه‌ها «انتخاب برنامه‌ها برای محافظت» را بزنید
+   -> arrow/chevron character: '«'
+[ar] salah.morePhrases | For the 15 minutes after each prayer enters, the apps you choose will  | L1325
+   EN: For the 15 minutes after each prayer enters, the apps you choose will show "Allah Is Calling" with Answer and Decline every time you open them.
+   ar: خلال 15 دقيقة بعد دخول كل صلاة، ستعرض التطبيقات التي تختارها «الله يناديك» مع زرَّي الإجابة والرفض عند كل فتح.
+   -> arrow/chevron character: '«'
+[ur] salah.morePhrases | For the 15 minutes after each prayer enters, the apps you choose will  | L1325
+   EN: For the 15 minutes after each prayer enters, the apps you choose will show "Allah Is Calling" with Answer and Decline every time you open them.
+   ur: ہر نماز کا وقت داخل ہونے کے بعد 15 منٹ تک آپ کی چنی ہوئی ایپس ہر بار کھلنے پر جواب دیں اور مسترد کریں کے ساتھ «اللہ بلا رہا ہے» دکھائیں گی۔
+   -> arrow/chevron character: '«'
+[fa] salah.morePhrases | For the 15 minutes after each prayer enters, the apps you choose will  | L1325
+   EN: For the 15 minutes after each prayer enters, the apps you choose will show "Allah Is Calling" with Answer and Decline every time you open them.
+   fa: تا ۱۵ دقیقه پس از ورود هر نماز، برنامه‌های انتخابی شما در هر بار باز شدن «الله می‌خواند» را با پاسخ و رد نشان می‌دهند.
+   -> arrow/chevron character: '«'
+[ar] salah.morePhrases | City search works from an offline database bundled with the app. If yo | L1747
+   EN: City search works from an offline database bundled with the app. If you choose "Search online", your search text is sent to your platform's geocoding service (Google on Android, Apple on iOS) to find coordinates. Successful results are cached on your device.
+   ar: يعمل البحث عن المدن من قاعدة بيانات غير متصلة مضمّنة في التطبيق. إذا اخترت «البحث عبر الإنترنت» يُرسل نص بحثك إلى خدمة الترميز الجغرافي في منصتك (Google على أندرويد، Apple على iOS) لإيجاد الإحداثيات. تُخزَّن النتائج الناجحة مؤقتًا على جهازك.
+   -> arrow/chevron character: '«'
+[ur] salah.morePhrases | City search works from an offline database bundled with the app. If yo | L1747
+   EN: City search works from an offline database bundled with the app. If you choose "Search online", your search text is sent to your platform's geocoding service (Google on Android, Apple on iOS) to find coordinates. Successful results are cached on your device.
+   ur: شہر کی تلاش ایپ میں شامل آف لائن ڈیٹا بیس سے چلتی ہے۔ اگر آپ «آن لائن تلاش کریں» چنیں تو آپ کا متن نقاط ڈھونڈنے کے لیے آپ کے پلیٹ فارم کی جیوکوڈنگ سروس (اینڈرائیڈ پر گوگل، iOS پر ایپل) کو بھیجا جاتا ہے۔ کامیاب نتائج آپ کی ڈیوائس پر محفوظ ہوتے ہیں۔
+   -> arrow/chevron character: '«'
+[fa] salah.morePhrases | City search works from an offline database bundled with the app. If yo | L1747
+   EN: City search works from an offline database bundled with the app. If you choose "Search online", your search text is sent to your platform's geocoding service (Google on Android, Apple on iOS) to find coordinates. Successful results are cached on your device.
+   fa: جستجوی شهر از یک پایگاه‌داده آفلاین همراه برنامه استفاده می‌کند. اگر «جستجوی آنلاین» را انتخاب کنید، متن جستجو برای یافتن مختصات به سرویس جغرافیایی پلتفرمتان (گوگل در اندروید، اپل در iOS) ارسال می‌شود. نتایج موفق روی دستگاه ذخیره می‌شوند.
+   -> arrow/chevron character: '«'
+[fa] salah.extraPhrases | When you make dua for a fellow Muslim in their absence, an angel says, | L2417
+   EN: When you make dua for a fellow Muslim in their absence, an angel says, "Ameen, and may you receive the same."
+   fa: هنگامی که برای برادر مسلمانی که غایب است دعا می‌کنید، فرشته‌ای می‌گوید: «آمین، و برای تو هم همانند آن.»
+   -> arrow/chevron character: '«'
+[ar] salah.extraPhrases | On a full-screen reminder, Answer and Decline stay locked until three  | L3102
+   EN: On a full-screen reminder, Answer and Decline stay locked until three long vibrations finish.
+   ar: في التذكير بملء الشاشة، يبقى «أجب» و«ارفض» مقفلين حتى تنتهي ثلاث اهتزازات طويلة.
+   -> arrow/chevron character: '«'
+[ar] salah.extraPhrases | On — "Allah is calling" takes over automatically when a prayer enters. | L3214
+   EN: On — "Allah is calling" takes over automatically when a prayer enters. Tap to review in system settings.
+   ar: مفعّل — تظهر «الله يناديك» تلقائيًا عند دخول وقت الصلاة. انقر للمراجعة في إعدادات النظام.
+   -> arrow/chevron character: '«'
+[ur] salah.extraPhrases | On — "Allah is calling" takes over automatically when a prayer enters. | L3214
+   EN: On — "Allah is calling" takes over automatically when a prayer enters. Tap to review in system settings.
+   ur: آن — نماز داخل ہوتے ہی «اللہ پکار رہا ہے» خود کھل جاتا ہے۔ سسٹم سیٹنگز میں دیکھنے کے لیے ٹیپ کریں۔
+   -> arrow/chevron character: '«'
+[fa] salah.extraPhrases | On — "Allah is calling" takes over automatically when a prayer enters. | L3214
+   EN: On — "Allah is calling" takes over automatically when a prayer enters. Tap to review in system settings.
+   fa: روشن — با رسیدن نماز «الله صدا می‌زند» خودکار باز می‌شود. برای مرور در تنظیمات سیستم بزنید.
+   -> arrow/chevron character: '«'
+[ar] salah.extraPhrases | Right now, "Allah is calling" only shows as a notification you have to | L3358
+   EN: Right now, "Allah is calling" only shows as a notification you have to tap when a prayer enters — unless your phone is locked. Turning on "Display over other apps" makes it pop up by itself every time, no tap needed.
+   ar: حاليًا تظهر «الله يناديك» كإشعار تحتاج إلى النقر عليه عند دخول الصلاة، إلا إذا كان الهاتف مقفلًا. تفعيل «العرض فوق التطبيقات الأخرى» يجعلها تظهر وحدها في كل مرة.
+   -> arrow/chevron character: '«'
+[ur] salah.extraPhrases | Right now, "Allah is calling" only shows as a notification you have to | L3358
+   EN: Right now, "Allah is calling" only shows as a notification you have to tap when a prayer enters — unless your phone is locked. Turning on "Display over other apps" makes it pop up by itself every time, no tap needed.
+   ur: ابھی «اللہ پکار رہا ہے» صرف ایک نوٹیفکیشن ہے جب تک فون لاک نہ ہو۔ «دیگر ایپس کے اوپر دکھائیں» اسے ہر بار خود کھولتا ہے۔
+   -> arrow/chevron character: '«'
+[fa] salah.extraPhrases | Right now, "Allah is calling" only shows as a notification you have to | L3358
+   EN: Right now, "Allah is calling" only shows as a notification you have to tap when a prayer enters — unless your phone is locked. Turning on "Display over other apps" makes it pop up by itself every time, no tap needed.
+   fa: اکنون «الله صدا می‌زند» فقط یک اعلان است، مگر گوشی قفل باشد. «نمایش روی برنامه‌های دیگر» آن را هر بار خودکار باز می‌کند.
+   -> arrow/chevron character: '«'
+[ar] salah.extraPhrases | Without "Display over other apps", the call screen only pops up by its | L3406
+   EN: Without "Display over other apps", the call screen only pops up by itself while your phone is locked — otherwise it's just a notification you have to tap. Grant it so "Allah is calling" always shows automatically.
+   ar: بدون «العرض فوق التطبيقات الأخرى» تظهر شاشة الاتصال وحدها فقط إذا كان الهاتف مقفلًا، وإلا فهي إشعار. امنح الإذن لتظهر «الله يناديك» تلقائيًا دائمًا.
+   -> arrow/chevron character: '«'
+[ur] salah.extraPhrases | Without "Display over other apps", the call screen only pops up by its | L3406
+   EN: Without "Display over other apps", the call screen only pops up by itself while your phone is locked — otherwise it's just a notification you have to tap. Grant it so "Allah is calling" always shows automatically.
+   ur: «دیگر ایپس کے اوپر دکھائیں» کے بغیر کال اسکرین صرف فون لاک ہونے پر خود کھلتی ہے۔ اجازت دیں تاکہ «اللہ پکار رہا ہے» ہمیشہ خود آئے۔
+   -> arrow/chevron character: '«'
+[fa] salah.extraPhrases | Without "Display over other apps", the call screen only pops up by its | L3406
+   EN: Without "Display over other apps", the call screen only pops up by itself while your phone is locked — otherwise it's just a notification you have to tap. Grant it so "Allah is calling" always shows automatically.
+   fa: بدون «نمایش روی برنامه‌های دیگر»، صفحهٔ تماس فقط وقتی گوشی قفل است خودکار باز می‌شود. اجازه دهید تا «الله صدا می‌زند» همیشه خودکار بیاید.
+   -> arrow/chevron character: '«'
+[ar] salah.templates | _batteryTpl | L0
+   EN: {m} devices may silence scheduled reminders to save battery. Look for “Battery” or “Background activity” in this app’s system settings and remove restrictions.
+   ar: قد تُسكت أجهزة {m} التذكيرات المجدولة لتوفير البطارية. ابحث عن «البطارية» أو «النشاط في الخلفية» في إعدادات هذا التطبيق وأزل القيود.
+   -> arrow/chevron character: '«'
+[ur] salah.templates | _batteryTpl | L0
+   EN: {m} devices may silence scheduled reminders to save battery. Look for “Battery” or “Background activity” in this app’s system settings and remove restrictions.
+   ur: {m} ڈیوائسز بیٹری بچانے کے لیے طے شدہ یاد دہانیاں خاموش کر سکتی ہیں۔ اس ایپ کی سسٹم سیٹنگز میں «بیٹری» یا «بیک گراؤنڈ سرگرمی» تلاش کریں اور پابندیاں ہٹا دیں۔
+   -> arrow/chevron character: '«'
+[fa] salah.templates | _batteryTpl | L0
+   EN: {m} devices may silence scheduled reminders to save battery. Look for “Battery” or “Background activity” in this app’s system settings and remove restrictions.
+   fa: دستگاه‌های {m} ممکن است برای صرفه‌جویی در باتری یادآوری‌های زمان‌بندی‌شده را بی‌صدا کنند. در تنظیمات سیستم این برنامه «باتری» یا «فعالیت پس‌زمینه» را پیدا کنید و محدودیت‌ها را بردارید.
+   -> arrow/chevron character: '«'
+[ar] facts.facts | facts#2.clean_fact | L0
+   EN: The Prophet ﷺ wore a silver ring engraved with “Muhammad, the Messenger of Allah” that he used as a seal.
+   ar: كان للنبي ﷺ خاتم فضة منقوش عليه «محمد رسول الله» يتخذه ختمًا.
+   -> arrow/chevron character: '«'
+[fa] facts.facts | facts#2.clean_fact | L0
+   EN: The Prophet ﷺ wore a silver ring engraved with “Muhammad, the Messenger of Allah” that he used as a seal.
+   fa: پیامبر ﷺ یک انگشتر نقره بر روی آن «محمد رسول الله» حکاکی شده بود که به عنوان مهر استفاده می کرد.
+   -> arrow/chevron character: '«'
+[ar] facts.facts | facts#31.clean_fact | L0
+   EN: The Prophet ﷺ taught, "Make things easy and do not make them difficult," guiding his approach to da'wah.
+   ar: علّم النبي ﷺ: «يسّروا ولا تعسّروا» منهجًا في الدعوة.
+   -> arrow/chevron character: '«'
+[ar] facts.facts | facts#35.clean_fact | L0
+   EN: The Prophet ﷺ playfully said to a child, "O Abu Umayr, what happened to the little bird?"
+   ar: مازح النبي ﷺ صبيًا فقال: «يا أبا عمير ما فعل النُّغير؟»
+   -> arrow/chevron character: '«'
+[ar] facts.facts | facts#40.clean_fact | L0
+   EN: The Prophet ﷺ would carefully straighten the prayer rows, saying, "Do not differ".
+   ar: كان النبي ﷺ يسوّي الصفوف بعناية ويقول: «لا تختلفوا».
+   -> arrow/chevron character: '«'
+[fa] facts.facts | facts#40.clean_fact | L0
+   EN: The Prophet ﷺ would carefully straighten the prayer rows, saying, "Do not differ".
+   fa: پیامبر ﷺ با دقت صفوف نماز را صاف می کرد و می گفت: «تفاوت نکنید».
+   -> arrow/chevron character: '«'
+[fa] facts.facts | facts#61.clean_fact | L0
+   EN: The Prophet ﷺ is called "the unlettered Prophet" in the Qur'an.
+   fa: پیامبر ﷺ در قرآن «پیامبر بی سواد» نامیده شده است.
+   -> arrow/chevron character: '«'
+[ar] facts.facts | facts#65.clean_fact | L0
+   EN: The Prophet ﷺ said about his grandson Hasan, "This son of mine is a leader."
+   ar: قال النبي ﷺ عن حفيده الحسن: «إن ابني هذا سيّد».
+   -> arrow/chevron character: '«'
+[fa] facts.facts | facts#65.clean_fact | L0
+   EN: The Prophet ﷺ said about his grandson Hasan, "This son of mine is a leader."
+   fa: پیامبر ﷺ درباره نوه‌اش حسن می‌گوید: «این پسر من یک رهبر است».
+   -> arrow/chevron character: '«'
+[ar] facts.facts | facts#66.clean_fact | L0
+   EN: The Prophet ﷺ said, "Fatimah is a part of me."
+   ar: قال النبي ﷺ: «فاطمة بضعة مني».
+   -> arrow/chevron character: '«'
+[ar] facts.facts | facts#71.clean_fact | L0
+   EN: The Prophet ﷺ taught, "Say Bismillah, eat with your right hand, and eat from what is near you."
+   ar: علّم النبي ﷺ: «سمِّ الله، وكل بيمينك، وكل مما يليك».
+   -> arrow/chevron character: '«'
+[fa] facts.facts | facts#71.clean_fact | L0
+   EN: The Prophet ﷺ taught, "Say Bismillah, eat with your right hand, and eat from what is near you."
+   fa: پیامبر ﷺ تعلیم داد: «بسم الله بگو، با دست راستت بخور و از آنچه نزدیکت است بخور».
+   -> arrow/chevron character: '«'
+[ar] facts.facts | facts#74.clean_fact | L0
+   EN: The Prophet ﷺ praised the Ashʿari tribe for sharing, saying, "They are from me and I am from them."
+   ar: مدح النبي ﷺ الأشعريين لمشاركتهم وقال: «هم مني وأنا منهم».
+   -> arrow/chevron character: '«'
+[ar] facts.facts | facts#76.clean_fact | L0
+   EN: Allah commanded the Prophet ﷺ to say, "My Lord, increase me in knowledge."
+   ar: أمر الله النبي ﷺ أن يقول: «رب زدني علمًا».
+   -> arrow/chevron character: '«'
+[fa] facts.facts | facts#76.clean_fact | L0
+   EN: Allah commanded the Prophet ﷺ to say, "My Lord, increase me in knowledge."
+   fa: خداوند به پیامبر اکرم (ص) دستور داد که بگوید: «پروردگارا، علم مرا زیاد کن».
+   -> arrow/chevron character: '«'
+[ar] facts.facts | facts#79.clean_fact | L0
+   EN: The Prophet ﷺ taught road etiquette by saying, "Give the road its rights."
+   ar: علّم النبي ﷺ آداب الطريق فقال: «أعطوا الطريق حقّه».
+   -> arrow/chevron character: '«'
+[fa] facts.facts | facts#79.clean_fact | L0
+   EN: The Prophet ﷺ taught road etiquette by saying, "Give the road its rights."
+   fa: پیامبر ﷺ آداب جاده را با گفتن «حق جاده را بدهید» آموزش داد.
+   -> arrow/chevron character: '«'
+[ar] facts.facts | facts#81.clean_fact | L0
+   EN: The Prophet ﷺ said, "The best of you are the best to their families, and I am the best to my family."
+   ar: قال النبي ﷺ: «خيركم خيركم لأهله، وأنا خيركم لأهلي».
+   -> arrow/chevron character: '«'
+[fa] facts.facts | facts#81.clean_fact | L0
+   EN: The Prophet ﷺ said, "The best of you are the best to their families, and I am the best to my family."
+   fa: پیامبر ﷺ می فرماید: «بهترین شما برای خانواده خود بهترین است و من برای خانواده خود بهترین هستم».
+   -> arrow/chevron character: '«'
+[ar] facts.facts | facts#88.clean_fact | L0
+   EN: The Prophet ﷺ said, "Allah is Gentle and loves gentleness" in all matters.
+   ar: قال النبي ﷺ: «إن الله رفيق يحب الرفق» في الأمر كله.
+   -> arrow/chevron character: '«'
+[fa] facts.facts | facts#88.clean_fact | L0
+   EN: The Prophet ﷺ said, "Allah is Gentle and loves gentleness" in all matters.
+   fa: رسول خدا صلی الله علیه و آله و سلم فرمود: «خداوند مهربان است و نرمی را دوست دارد» در همه امور.
+   -> arrow/chevron character: '«'
+[ar] facts.facts | facts#104.clean_fact | L0
+   EN: The Prophet ﷺ often supplicated, "O Turner of the hearts, make my heart firm".
+   ar: كان النبي ﷺ كثيرًا ما يدعو: «يا مقلّب القلوب ثبّت قلبي».
+   -> arrow/chevron character: '«'
+[fa] facts.facts | facts#104.clean_fact | L0
+   EN: The Prophet ﷺ often supplicated, "O Turner of the hearts, make my heart firm".
+   fa: پیامبر ﷺ اغلب دعا می‌کرد: «ای برگردان دل‌ها، قلبم را استوار کن».
+   -> arrow/chevron character: '«'
+[ar] facts.facts | facts#108.clean_fact | L0
+   EN: The Prophet ﷺ kissed his grandson Hasan and said, "Who does not show mercy will not be shown mercy."
+   ar: قبّل النبي ﷺ حفيده الحسن وقال: «من لا يرحم لا يُرحم».
+   -> arrow/chevron character: '«'
+[ar] facts.facts | facts#120.clean_fact | L0
+   EN: The Prophet ﷺ would say before sleeping, "In Your Name, O Allah, I die and I live."
+   ar: كان النبي ﷺ يقول قبل النوم: «باسمك اللهم أموت وأحيا».
+   -> arrow/chevron character: '«'
+[ar] facts.facts | facts#134.clean_fact | L0
+   EN: The Prophet ﷺ advised a man repeatedly, “Do not get angry”.
+   ar: أوصى النبي ﷺ رجلًا مرارًا: «لا تغضب».
+   -> arrow/chevron character: '«'
+[fa] facts.facts | facts#134.clean_fact | L0
+   EN: The Prophet ﷺ advised a man repeatedly, “Do not get angry”.
+   fa: پیامبر ﷺ مکرراً به مردی توصیه کرد: «عصبانی نشو».
+   -> arrow/chevron character: '«'
+[ar] facts.facts | facts#139.clean_fact | L0
+   EN: The Prophet ﷺ permitted writing down knowledge, saying ‘Write for Abu Shah’ during a sermon.
+   ar: أذن النبي ﷺ بكتابة العلم فقال: «اكتبوا لأبي شاه» في خطبة.
+   -> arrow/chevron character: '«'
+[ar] facts.facts | facts#168.clean_fact | L0
+   EN: The Prophet ﷺ wore a silver signet ring engraved with 'Muhammad, Messenger of Allah'.
+   ar: كان خاتم النبي ﷺ من فضة منقوشًا عليه «محمد رسول الله».
+   -> arrow/chevron character: '«'
+[fa] facts.facts | facts#168.clean_fact | L0
+   EN: The Prophet ﷺ wore a silver signet ring engraved with 'Muhammad, Messenger of Allah'.
+   fa: پیامبر ﷺ یک انگشتر نقره بر روی آن «محمد رسول الله» حکاکی شده بود.
+   -> arrow/chevron character: '«'
+[ar] facts.facts | facts#176.clean_fact | L0
+   EN: The Prophet ﷺ personally sacrificed two white-horned rams, saying 'Bismillah, Allahu Akbar'.
+   ar: ضحّى النبي ﷺ بنفسه بكبشين أملحين وقال: «بسم الله والله أكبر».
+   -> arrow/chevron character: '«'
+[fa] facts.facts | facts#176.clean_fact | L0
+   EN: The Prophet ﷺ personally sacrificed two white-horned rams, saying 'Bismillah, Allahu Akbar'.
+   fa: پیامبر ﷺ شخصاً دو قوچ شاخ سفید را قربانی کرد و گفت: «بسم الله، الله اکبر».
+   -> arrow/chevron character: '«'
+[ar] facts.facts | facts#179.clean_fact | L0
+   EN: The Prophet ﷺ said about Mount Uhud, 'It loves us and we love it.'
+   ar: قال النبي ﷺ عن جبل أحد: «هذا جبل يحبّنا ونحبّه».
+   -> arrow/chevron character: '«'
+[fa] facts.facts | facts#179.clean_fact | L0
+   EN: The Prophet ﷺ said about Mount Uhud, 'It loves us and we love it.'
+   fa: پیامبر ﷺ درباره کوه احد می فرماید: «آن ما را دوست دارد و ما آن را دوست داریم».
+   -> arrow/chevron character: '«'
+[ar] facts.facts | facts#205.clean_fact | L0
+   EN: the Prophet ﷺ supplicated for Anas by saying, 'O Allah, increase his wealth and children'
+   ar: دعا النبي ﷺ لأنس: «اللهم أكثر ماله وولده».
+   -> arrow/chevron character: '«'
+[ar] facts.facts | facts#213.clean_fact | L0
+   EN: the Prophet ﷺ would supplicate, “O Allah, place light in my heart and in my sight”
+   ar: كان النبي ﷺ يدعو: «اللهم اجعل في قلبي نورًا وفي بصري نورًا».
+   -> arrow/chevron character: '«'
+[fa] facts.facts | facts#213.clean_fact | L0
+   EN: the Prophet ﷺ would supplicate, “O Allah, place light in my heart and in my sight”
+   fa: پیامبر ﷺ دعا می‌کرد: «خدایا نوری را در قلب و دیدم قرار ده».
+   -> arrow/chevron character: '«'
+[ar] facts.facts | facts#217.clean_fact | L0
+   EN: the Prophet ﷺ said a believer is not stung from the same hole twice
+   ar: قال النبي ﷺ: «لا يُلدغ المؤمن من جحر مرتين».
+   -> arrow/chevron character: '«'
+[ar] facts.facts | facts#222.clean_fact | L0
+   EN: the Prophet ﷺ stood for a passing Jewish funeral and said, 'Is it not a soul?'
+   ar: قام النبي ﷺ لجنازة يهودي وقال: «أليست نفسًا؟»
+   -> arrow/chevron character: '«'
+[ar] facts.facts | facts#226.clean_fact | L0
+   EN: The Prophet ﷺ playfully addressed a child with a kunya, saying, "O Abu Umair, what did the little bird do?"
+   ar: كنّى النبي ﷺ صبيًا مازحًا: «يا أبا عمير ما فعل النُّغير؟»
+   -> arrow/chevron character: '«'
+[ar] facts.facts | facts#234.clean_fact | L0
+   EN: The Prophet ﷺ said, "The best of you are those who learn the Qur'an and teach it".
+   ar: قال النبي ﷺ: «خيركم من تعلّم القرآن وعلّمه».
+   -> arrow/chevron character: '«'
+[ar] facts.facts | facts#243.clean_fact | L0
+   EN: The Prophet ﷺ prohibited continuous fasting without break and said, 'I am given food and drink'.
+   ar: نهى النبي ﷺ عن الوصال وقال: «إني أُطعم وأُسقى».
+   -> arrow/chevron character: '«'
+[ar] facts.facts | facts#251.clean_fact | L0
+   EN: The Prophet ﷺ used to say 'Allahu Akbar' when ascending and 'Subhan Allah' when descending during travel.
+   ar: كان النبي ﷺ يقول في السفر: «الله أكبر» إذا صعد و«سبحان الله» إذا هبط.
+   -> arrow/chevron character: '«'
+[fa] facts.facts | facts#251.clean_fact | L0
+   EN: The Prophet ﷺ used to say 'Allahu Akbar' when ascending and 'Subhan Allah' when descending during travel.
+   fa: پیامبر صلی الله علیه و آله در هنگام عروج «الله اکبر» و در هنگام نزول «سبحان الله» می گفت.
+   -> arrow/chevron character: '«'
+[ar] facts.facts | facts#259.clean_fact | L0
+   EN: The Prophet ﷺ told Anjasha to drive the camels gently, saying women are like fragile glass
+   ar: قال النبي ﷺ لأنجشة: «رويدك سوقًا بالقوارير» رفقًا بالنساء.
+   -> arrow/chevron character: '«'
+[fa] reference_data | WifeEntry@L82.notes | L82
+   EN: Known as "Mother of the Poor" for her generosity.
+   fa: به خاطر سخاوتش به «مادر بینوایان» معروف است.
+   -> arrow/chevron character: '«'
+[fa] reference_data | TermEntry@L266.definition | L266
+   EN: The declaration of faith: "There is no god but Allah, and Muhammad is the Messenger of Allah."
+   fa: اعلام ایمان: «لا اله الا الله و محمد رسول الله».
+   -> arrow/chevron character: '«'
+[fa] reference_data | PersonEntry@L311.description | L311
+   EN: Called "the Trustee of this Ummah" by the Prophet ﷺ.
+   fa: پیامبر ﷺ او را «امین این امت» نامیده است.
+   -> arrow/chevron character: '«'

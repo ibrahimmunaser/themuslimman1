@@ -1,0 +1,789 @@
+== A. heading lines (levels 1-3, incl. malformed) part 15 and 34 ==
+p15 en: # The Onset of Revelation: A Synthesis of Early Events | ## Lesson Overview | ## Lesson Purpose | ## I. Prelude to Prophethood: Seclusion and Preparation | ## II. The First Revelation in the Cave of Hira | ## III. Immediate Aftermath and Crucial Support | ## IV. The Resumption of Revelation and the Public Call | ## V. Divine Comfort and Confirmation | ## Important Terms | ## Key Takeaways
+p15 ar: # بدء الوحي: تلخيص للأحداث المبكرة | ## نظرة عامة على الدرس | ## هدف الدرس | ## أولًا: تمهيد النبوة: الخلوة والإعداد | ## ثانيًا: أول الوحي في غار حراء | ## ثالثًا: ما بعد الوحي مباشرة والدعم الحاسم | ## رابعًا: استئناف الوحي والدعوة العامة | ## خامسًا: التسلية الإلهية والتثبيت | ## مصطلحات مهمة | ## أهم الخلاصات
+p15 fr: # Le Début de la Révélation : Une Synthèse des Événements Pr | ## Aperçu de la Leçon | ## Objectif de la Leçon | ## I. Prélude à la Prophétie : Retraite et Préparation | ## II. La Première Révélation dans la Grotte de Ḥirāʾ | ## III. Suite Immédiate et Soutien Crucial | ## IV. La Reprise de la Révélation et l'Appel Public | ## V. Consolation Divine et Confirmation | ## Termes Importants | ## Points Clés à Retenir
+p15 id: # Permulaan Wahyu: Sintesis Peristiwa Awal | ## Ikhtisar Pelajaran | ## Tujuan Pelajaran | ## I. Pendahuluan Kenabian: Pengasingan dan Persiapan | ## II. Wahyu Pertama di Gua Hira | ## AKU AKU AKU. Dampak Segera dan Dukungan Penting | ##IV. Dimulainya Kembali Wahyu dan Panggilan Publik | ## V. Penghiburan dan Penguatan Ilahi | ## Ketentuan Penting | ## Poin Penting
+p15 ms: # Permulaan Wahyu: Sintesis Peristiwa Awal | ## Gambaran Keseluruhan Pelajaran | ## Tujuan Pelajaran | ## I. Mukadimah Kenabian: Pengasingan dan Persiapan | ## II. Wahyu Pertama di Gua Hira | ## III. Selepas serta-merta dan Sokongan Penting | ## IV. Penyambungan semula Wahyu dan Seruan Umum | ## V. Keselesaan dan Pengesahan Ilahi | ## Syarat Penting | ## Ambilan Utama
+p15 zh: # 启示录的开始：早期事件的综合 | ## 课程概述 | ## 课程目的 | ## I. 成为先知的前奏：隐居和准备 | ## 二.希拉洞穴中的第一个启示 | ## 三.立即的善后和关键支持 | ## 四.启示录的恢复与公开呼吁 | ## V. 神圣的安慰和确认 | ## 重要条款 | ## 要点
+p15 ru: # Начало откровения: синтез ранних событий | ## Обзор урока | ## Цель урока | ## I. Прелюдия к пророчеству: уединение и подготовка | ## II. Первое откровение в пещере Хира | ## III. Немедленные последствия и критически важная поддержк | ## IV. Возобновление откровения и публичный призыв | ## V. Божественное утешение и подтверждение | ## Важные условия | ## Ключевые выводы
+p15 sw: # Mwanzo wa Ufunuo: Muunganisho wa Matukio ya Mapema | ## Muhtasari wa Somo | ## Kusudi la Somo | ## I. Dibaji ya Utume: Kutengwa na Maandalizi | ##II. Ufunuo wa Kwanza katika Pango la Hira | ##III. Athari za Haraka na Usaidizi Muhimu | ##IV. Kuanza tena kwa Ufunuo na Wito wa Hadhara | ## V. Faraja ya Kimungu na Kipaimara | ## Masharti Muhimu | ## Mambo Muhimu ya Kuchukua
+p15 es: # El inicio del Apocalipsis: una síntesis de los primeros ac | ## Descripción general de la lección | ## Propósito de la lección | ## I. Preludio a la Profecía: Reclusión y Preparación | ##II. La Primera Revelación en la Cueva de Hira | ##III. Consecuencias inmediatas y apoyo crucial | ##IV. La reanudación de la revelación y el llamado público | ## V. Consuelo Divino y Confirmación | ## Términos importantes | ## Conclusiones clave
+p15 de: # Der Beginn der Offenbarung: Eine Synthese früher Ereigniss | ## Lektionsübersicht | ## Unterrichtszweck | ## I. Vorspiel zum Prophetentum: Abgeschiedenheit und Vorber | ## II. Die erste Offenbarung in der Höhle von Hira | ## III. Unmittelbare Folgen und entscheidende Unterstützung | ## IV. Die Wiederaufnahme der Offenbarung und der öffentlich | ## V. Göttlicher Trost und Bestätigung | ## Wichtige Begriffe | ## Wichtige Erkenntnisse
+p15 tr: # Vahyin Başlangıcı: İlk Olayların Bir Sentezi | ## Derse Genel Bakış | ## Dersin Amacı | ## I. Peygamberliğe Giriş: İnziva ve Hazırlık | ## II. Hira Mağarasında İlk Vahiy | ##III. Hemen Sonrası ve Önemli Destek | ## IV. Vahiy ve Kamu Çağrısının Yeniden Başlaması | ## V. İlahi Teselli ve Onay | ## Önemli Şartlar | ## Temel Çıkarımlar
+p15 hi: # रहस्योद्घाटन की शुरुआत: प्रारंभिक घटनाओं का संश्लेषण | ## पाठ अवलोकन | ## पाठ का उद्देश्य | ## I. पैगम्बरत्व की प्रस्तावना: एकांत और तैयारी | ## द्वितीय. हीरा की गुफा में पहला रहस्योद्घाटन | ## तृतीय. तत्काल परिणाम और महत्वपूर्ण समर्थन | ## चतुर्थ. रहस्योद्घाटन की बहाली और सार्वजनिक कॉल | ## वी. दिव्य आराम और पुष्टि | ## महत्वपूर्ण शर्तें | ## चाबी छीनना
+p15 ur: # مکاشفہ کا آغاز: ابتدائی واقعات کی ترکیب | ## سبق کا جائزہ | ## سبق کا مقصد | ## I. نبوت کا پیش خیمہ: خلوت اور تیاری | ## II غار حرا میں پہلا نزول | ## III۔ فوری بعد اور اہم مدد | ## چہارم وحی اور عوامی دعوت کا دوبارہ آغاز | ## V. الہی راحت اور تصدیق | ## اہم شرائط | ## اہم نکات
+p15 bn: # উদ্ঘাটনের সূত্রপাত: প্রাথমিক ঘটনাগুলির সংশ্লেষণ | ## পাঠ ওভারভিউ | ## পাঠের উদ্দেশ্য | ## I. নবুওয়াতের ভূমিকা: নির্জনতা এবং প্রস্তুতি | ## II. হেরা গুহায় প্রথম ওহী | ## III. অবিলম্বে পরবর্তী এবং গুরুত্বপূর্ণ সমর্থন | ## IV। উদ্ঘাটন এবং পাবলিক কল পুনরায় শুরু | ## ভি. ঐশ্বরিক সান্ত্বনা এবং নিশ্চিতকরণ | ## গুরুত্বপূর্ণ শর্তাবলী | ## মূল টেকওয়ে
+p15 fa: # شروع مکاشفه: ترکیبی از وقایع اولیه | ## مروری بر درس | ## هدف درس | ## اول. مقدمه نبوت: عزلت و آمادگی | ## II. اولین مکاشفه در غار حیرا | ## III. پیامدهای فوری و پشتیبانی حیاتی | ## IV. از سرگیری وحی و فراخوان عمومی | ## V. آسایش و تایید الهی | ## شرایط مهم | ## نکات کلیدی
+p34 en: # The Isra and Miraj: A Divine Journey and Its Enduring Sign | ## Summary | ## Lesson Purpose | ## I. Context and Chronology | ## II. The Night Journey (Isra): Makkah to Jerusalem | ## III. The Ascension (Miraj): Through the Seven Heavens | ## IV. Key Revelations and Occurrences | ## V. The Aftermath and Reactions in Makkah | ## VI. Theological Significance and Quranic Context | ## VII. Points of Scholarly Discussion | ## Important Terms | ## Key Takeaways
+p34 ar: # الإسراء والمعراج: رحلة إلهية وأثرها الباقي | ## ملخص | ## هدف الدرس | ## أولاً: السياق والتأريخ | ## ثانياً: الإسراء: من مكة إلى بيت المقدس | ## ثالثاً: المعراج: عبر السماوات السبع | ## رابعاً: أبرز الوحي والوقائع | ## خامساً: ما بعد الحدث وردود الفعل في مكة | ## سادساً: الدلالة العقدية والسياق القرآني | ## سابعاً: مواطن النقاش العلمي | ## مصطلحات مهمة | ## أهم الخلاصات
+p34 fr: # L'Isrāʾ et le Miʿrāj : un voyage divin et sa signification | ## Résumé | ## Objectif de la leçon | ## I. Contexte et chronologie | ## II. Le Voyage nocturne (Isrāʾ) : de La Mecque à Jérusalem | ## III. L'Ascension (Miʿrāj) : à travers les sept cieux | ## IV. Révélations et occurrences clés | ## V. Les suites et les réactions à La Mecque | ## VI. Signification théologique et contexte coranique | ## VII. Points de discussion savante | ## Termes importants | ## Points clés à retenir
+p34 id: # Isra dan Miraj: Perjalanan Ilahi dan Makna Abadinya | ## Ringkasan | ## Tujuan Pelajaran | ## I. Konteks dan Kronologi | ## II. Perjalanan Malam (Isra): Makkah ke Yerusalem | ## AKU AKU AKU. Kenaikan (Miraj): Melalui Tujuh Langit | ##IV. Wahyu dan Kejadian Penting | ## V. Akibat dan Reaksi di Makkah | ##VI. Signifikansi Teologis dan Konteks Al-Qur'an | ##VII. Pokok-Pokok Diskusi Ilmiah | ## Ketentuan Penting | ## Poin Penting
+p34 ms: # Isra dan Miraj: Perjalanan Ilahi dan Kepentingannya yang B | ## Ringkasan | ## Tujuan Pelajaran | ## I. Konteks dan Kronologi | ## II. Perjalanan Malam (Isra): Makkah ke Baitulmaqdis | ## III. Kenaikan (Miraj): Melalui Tujuh Langit | ## IV. Pendedahan dan Kejadian Utama | ## V. Akibat dan Reaksi di Makkah | ## VI. Kepentingan Teologi dan Konteks Al-Quran | ## VII. Perkara-perkara Perbincangan Ilmiah | ## Syarat Penting | ## Ambilan Utama
+p34 zh: # Isra 和 Miraj：神圣之旅及其持久意义 | ＃＃ 概括 | ## 课程目的 | ## I. 背景和年代 | ## 二.夜间旅程（以色列）：麦加到耶路撒冷 | ## 三.升天（Miraj）：穿越七重天 | ## 四.主要启示和事件 | ## V. 麦加的后果和反应 | ##六。神学意义和古兰经背景 | ##七。学术讨论要点 | ## 重要条款 | ## 要点
+p34 ru: # Исра и Мирадж: Божественное путешествие и его непреходящее | ## Краткое содержание | ## Цель урока | ## I. Контекст и хронология | ## II. Ночное путешествие (Исра): из Мекки в Иерусалим | ## III. Вознесение (Мираж): через семь небес | ## IV. Ключевые откровения и события | ## V. Последствия и реакция в Мекке | ## VI. Богословское значение и коранический контекст | ## VII. Вопросы для научной дискуссии | ## Важные условия | ## Ключевые выводы
+p34 sw: # Isra na Miraj: Safari ya Mwenyezi Mungu na umuhimu wake wa | ## Muhtasari | ## Kusudi la Somo | ## I. Muktadha na Kronolojia | ##II. Safari ya Usiku (Isra): Makka kwenda Jerusalem | ##III. Kupaa (Miraj): Kupitia Mbingu Saba | ##IV. Ufunuo Muhimu na Matukio | ## V. Baadaye na Matendo huko Makka | ##VI. Umuhimu wa Kitheolojia na Muktadha wa Kurani | ##VII. Hoja za Majadiliano ya Kitaaluma | ## Masharti Muhimu | ## Mambo Muhimu ya Kuchukua
+p34 es: # Isra y Miraj: un viaje divino y su significado perdurable | ## Resumen | ## Propósito de la lección | ## I. Contexto y cronología | ##II. El viaje nocturno (Isra): La Meca a Jerusalén | ##III. La Ascensión (Miraj): A través de los Siete Cielos | ##IV. Revelaciones y sucesos clave | ## V. Las consecuencias y las reacciones en La Meca | ##VI. Importancia teológica y contexto coránico | ##VII. Puntos de discusión académica | ## Términos importantes | ## Conclusiones clave
+p34 de: # Isra und Miraj: Eine göttliche Reise und ihre bleibende Be | ## Zusammenfassung | ## Unterrichtszweck | ## I. Kontext und Chronologie | ## II. Die Nachtreise (Isra): Mekka nach Jerusalem | ## III. Der Aufstieg (Miraj): Durch die sieben Himmel | ## IV. Wichtige Offenbarungen und Ereignisse | ## V. Die Folgen und Reaktionen in Mekka | ## VI. Theologische Bedeutung und koranischer Kontext | ## VII. Punkte der wissenschaftlichen Diskussion | ## Wichtige Begriffe | ## Wichtige Erkenntnisse
+p34 tr: # İsra ve Miraç: İlahi Yolculuk ve Devamlı Önemi | ## Özet | ## Dersin Amacı | ## I. Bağlam ve Kronoloji | ## II. Gece Yolculuğu (İsra): Mekke'den Kudüs'e | ##III. Yükseliş (Miraj): Yedi Gökten | ## IV. Önemli Vahiyler ve Olaylar | ## V. Mekke'de Sonrası ve Tepkiler | ## VI. Teolojik Önem ve Kur'an'ın Bağlamı | ## VII. Bilimsel Tartışmanın Noktaları | ## Önemli Şartlar | ## Temel Çıkarımlar
+p34 hi: # इसरा और मिराज: एक दिव्य यात्रा और इसका स्थायी महत्व | ## सारांश | ## पाठ का उद्देश्य | ## I. प्रसंग एवं कालक्रम | ## द्वितीय. रात्रि यात्रा (इज़राइल): मक्का से यरूशलेम तक | ## तृतीय. स्वर्गारोहण (मिराज): सात स्वर्गों के माध्यम से | ## चतुर्थ. प्रमुख खुलासे और घटनाएँ | ## वी. मक्का में परिणाम और प्रतिक्रियाएँ | ## VI. धार्मिक महत्व और कुरानिक संदर्भ | ## सातवीं. विद्वतापूर्ण चर्चा के बिंदु | ## महत्वपूर्ण शर्तें | ## चाबी छीनना
+p34 ur: #اسراء اور معراج: ایک الہی سفر اور اس کی پائیدار اہمیت | ## خلاصہ | ## سبق کا مقصد | ## I. سیاق و سباق اور تاریخ | ## II رات کا سفر (اسراء): مکہ سے یروشلم | ## III۔ معراج: سات آسمانوں کے ذریعے | ## چہارم اہم انکشافات اور واقعات | ## V. مکہ مکرمہ کے بعد کے واقعات اور رد عمل | ## VI مذہبی اہمیت اور قرآنی سیاق و سباق | ## VII علمی بحث کے نکات | ## اہم شرائط | ## اہم نکات
+p34 bn: # ইসরা ও মিরাজ: একটি ঐশ্বরিক যাত্রা এবং এর স্থায়ী তাৎপর্য | ## সারাংশ | ## পাঠের উদ্দেশ্য | ## I. প্রসঙ্গ এবং কালানুক্রম | ## II. দ্য নাইট জার্নি (ইসরা): মক্কা থেকে জেরুজালেম | ## III. দ্য অ্যাসেনশন (মিরাজ): সাত আসমানের মধ্য দিয়ে | ## IV। মূল উদ্ঘাটন এবং ঘটনা | ## V. মক্কার পরের ঘটনা এবং প্রতিক্রিয়া | ## VI। ধর্মতাত্ত্বিক তাৎপর্য এবং কুরআনিক প্রসঙ্গ | ## সপ্তম। স্কলারলি আলোচনার পয়েন্ট | ## গুরুত্বপূর্ণ শর্তাবলী | ## মূল টেকওয়ে
+p34 fa: # اسراء و معراج: سفر الهی و اهمیت پایدار آن | ## خلاصه | ## هدف درس | ## I. زمینه و زمان بندی | ## II. سفر شبانه (اسراء): مکه به اورشلیم | ## III. معراج (معراج): از طریق هفت آسمان | ## IV. مکاشفات و اتفاقات کلیدی | ## V. پیامدها و واکنش ها در مکه | ## VI. اهمیت کلامی و زمینه قرآنی | ## VII. نکات بحث علمی | ## شرایط مهم | ## نکات کلیدی
+
+== B. broken bold lines ==
+  id p8: '- Ritual yang dilestarikan: Mereka terus mengakui kesucian Rumah Suci (Kaabah), melakukan **tawaf** (berkeliling), menunaikan ibadah haji**, berdiri d'
+  id p8 (single **): '- Penyitaan pakaian: Jika jamaah melakukan tawaf** dengan pakaiannya sendiri, pakaian tersebut dianggap haram untuk digunakan di kemudian hari dan tid'
+  id p22 (single **): 'Terlepas dari martabat pribadi Nabi, reputasi kejujurannya, dan perlindungan yang diberikan oleh pamannya Abū Ṭālib, para pemimpin Mekkah tidak akan m'
+  id total lines 3
+  ms p8: '- Ritual terpelihara: Mereka terus mengenali kesucian Baitullah (Kaabah), melakukan **tawaf** (tawaf), mengerjakan haji **haji, berdiri di **Arafah**,'
+  ms p30: '- ** Syafaat (Shafā‘ah)**: Permohonan yang dikabulkan oleh Allah bagi pihak orang lain; Dalam konteks ini, riwayat menyebutkan kesan yang meringankan '
+  ms total lines 2
+  ur p5: '- **دمت الجندل:** رپورٹوں میں غسانیوں کے اختیارات کے اہم مراکز میں سے ایک کے طور پر نقل کیا گیا ہے۔- ** یرموک کی جنگ (13 ہجری): ** مسلم اور بازنطینی ا'
+  ur p8: 'جب کہ ان مشرکوں نے ابراہیم (ع) کی روایت سے کچھ ظاہری رسومات کو برقرار رکھا، جیسے کہ حج (**حج**) اور طواف کعبہ** (**طواف**)، ان طریقوں کو بدعات، بے بنی'
+  ur p24 (single **): '- **نجاش (النجاشی): حبشہ کے بادشاہ کے لیے لقب؛ وہ حکمران جس نے مسلمانوں کو تحفظ فراہم کیا۔'
+  ur total lines 12
+  bn p6 (single **): '- **কাবা*: মক্কার পবিত্র ঘর, তীর্থযাত্রার কেন্দ্রবিন্দু।'
+  bn p24 (single **): '- **নেগুস (আল-নাজাশি): আবিসিনিয়ার রাজার উপাধি; যে শাসক মুসলমানদের সুরক্ষা দিয়েছিলেন।'
+  bn p26 (single **): '- **কাবা*: মক্কার পবিত্র ঘর যার দিকে মুসলমানরা প্রার্থনা করে।'
+  bn total lines 5
+  fa p2: '- ** اعراب در حال نابودی (العرب البائده): ** قوم عرب باستان (مثلاً عاد، ثمود) که تاریخ دقیق آنها تا حد زیادی از بین رفته است.'
+  fa p2: '- ** مناذیره (لخمیان):** خانه حاکم در الحیرة برخاسته از دودمان لخم/جوثم.- **جرحوم:** قبیله ای یمنی که با اجازه هاجر در نزدیکی زمزم در مکه مکرمه ساکن ش'
+  fa p2: '- **قیس عیلان: ** تقسیم بندی عمده در محار، شامل سلیمان، حوازین و غطافان.'
+  fa total lines 24
+  sw p68: '- **Abu Baṣīr**: Muislamu kutoka Makka ambaye, baada ya kurejeshwa chini ya mkataba, aliendesha shughuli zake kwa kujitegemea kutoka kwa Seif al-Bahr '
+  sw p85: '** Ṭā’if**: Mji wenye ngome wa Thaqif ambapo Waislamu walizingira kufuatia Ḥunayn.'
+  sw p86: '- ** Ḥunayn**: Vita ambavyo mateka wake na mali zake zilikusanywa kwa ajili ya kugawiwa huko al-Jiʿrānah.'
+  sw total lines 4
+
+== C. '>>' contexts ==
+  id p73: 'si Anda mengenai orang-orang al-Baḥrayn dan memaafkan para pelanggar; oleh karena itu kamu juga harus memaafkan mereka.\n>> Adapun barangsiapa di antara masyarakat al-Baḥrayn yang ingin tetap menganut Yudaisme atau Magianisme, ia harus membayar jizyah (pajak pemungutan suara).”\n\n> Catatan sejarah: Kata-kata dari surat-surat tersebut dilaporkan dalam karya-'
+  sw p2: 'aba inazingatiwa kuwa imesimama hadi Adnan.\n\n### Meja Mgawanyiko wa Kikabila wa ‘Adnani\n\n| Mzee | Vizazi/Matawi Makuu |\n>>\n| Ma‘add ibn ‘Adnan | Mwana: Nizar |\n| Nizari | Nasaba nne: Iyad, Anmār, Rabī‘a'
+  sw p2: "laym, Banu Hawazin, Banu Ghaṭafān (pamoja na ‘Abs na Dhubyān) || Ilyas ibn Mu'ar | Tamim, Hudhayl, Banu Asad, Kinanah |\n| Kinana | Kutokana na kabila hili walitoka Maquraishi (wazao wa Fihr bin Malik bin an-Naḍr ibn Kinanah) |\n\n---\n\n## 5. Kuinuka kwa Maquraishi na Nasaba ya Utume\n\nQuṣayy ibn Kilāb aliunganisha"
+  sw p2: 'ografia wa Makabila ya ‘Adnani\n\nWalipo ongezeka dhuria wa Adnan wakakaa katika Arabuni.\n\n| Kabila/Kundi | Mahali (ma) |\n|---------------------------|---------------------------------------------------------------------------|\n| ‘Abd al-Qays, Bakr, Tamim | Mkoa wa Bahrain |\n| Banu Hanifah | Hajr, mji mkuu'
+  sw p6: 'anywa miongoni mwa koo za Maquraishi, na kuanzisha mfumo wa kimila wa majukumu ya kijamii na kidini.\n\n| Ukoo | Wajibu |\n>>\n| Banu Jumah | Kura kwa ajili ya sanamu.                           |\n| Banu Sah'
+  sw p34: 'dhaa muhimu waliokuja kabla yake. Kila mmoja akamsalimia na kuthibitisha utume wake.\n\n| Mbinguni | Mtume(s) Alikutana |\n>>\n| Kwanza | Adamu, baba wa wanadamu.                                            '
+  es p2: " establecido hasta 'Adnān.\n\n### Principales divisiones tribales 'Adnani\n\n| Ancestro | Principales Descendientes/Ramas |\n|---------------------|------------------------------------------------------------------------------|\n| Ma‘add ibn ‘Adnān | Hijo: Nizār |\n| Nizar | Cuatro linajes: Iyād, Anmār, Rabī"
+  es p2: 'ulaym, Banū Hawāzin, Banū Ghaṭafān (incluidos ‘Abs y Dhubyān) || Ilyās ibn Muḍar | Tamīm, Hudhayl, Banū Asad, Kinānah |\n| Kinanah | De esta tribu descendieron los Quraysh (descendientes de Fihr ibn Mālik ibn an-Naḍr ibn Kinānah) |\n\n---\n\n## 5. El ascenso de los Quraysh y el linaje profético\n\nQuṣayy ibn Kilāb unific'
+  es p2: "ida que los descendientes de 'Adnān se multiplicaron, se establecieron en toda Arabia:\n\n| Tribu/Grupo | Ubicación(es) |\n|------------------------------|------------------------------------------------------------------------------------|\n| 'Abd al-Qays, Bakr, Tamīm | Región de Bahréin |\n| Banū Ḥanīfah | Hajr, la ciu"
+  en p2: 'ribal Divisions\n\n| Ancestor             | Major Descendants/Branches                                                  |\n|----------------------|------------------------------------------------------------------------------|\n| Ma‘add ibn ‘Adnān    | Son: Nizār                                            '
+  en p2: 'ubyān)        |\n| Ilyās ibn Muḍar      | Tamīm, Hudhayl, Banū Asad, Kinānah                                           |\n| Kinānah              | From this tribe descended Quraysh (descendants of Fihr ibn Mālik ibn an-Naḍr ibn Kinānah) |\n\n---\n\n## 5. The Rise of Quraysh and the Prophetic Lineage\n\nQuṣayy ibn Kilāb unified '
+  en p2: 'oss Arabia:\n\n| Tribe/Group                | Location(s)                                                               |\n|---------------------------|---------------------------------------------------------------------------|\n| ‘Abd al-Qays, Bakr, Tamīm | Region of Bahrain                                '
+
+== D. tails ==
+  zh p75 len 1500 tail: '----------------------------|------------------------|\n|扎德·马阿德 | Zād al-Maʿād | 3/62 | 3/62\n| al-Bidāyah wa’n-Nihayah 通过 Ibn Kathīr | | WahooArt.com 4/273 | 4/273\n| Muḥāḍarāt Tārīkh al-Umam al-Islāmiyyah | Muḥāḍarāt Tārīkh al-Umam al-Islāmiyyah | 1/146 | 1/146'
+  en p75 len 3398 tail: '                          | Reference |\n|----------------------------------------|-----------|\n| Zād al-Maʿād                           | 3/62      |\n| al-Bidāyah wa’n-Nihāyah by Ibn Kathīr  | 4/273     |\n| Muḥāḍarāt Tārīkh al-Umam al-Islāmiyyah | 1/146     |\n'
+  tr p31 len 4413 tail: "mi vahiy yoluyla duyuruldu.\n\n### Cinlerin Şahitliği\n\nPeygamber ﷺ geceleri dua edip Kur'an okurken, bir grup cin dinledi. Bu ona vahiy yoluyla bildirildi. Kur'an şunu kaydeder:\n\n\n\n\n\n\n\n\n\n---\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n---\n\n## Önemli Şartlar\n\n\n\n---\n\n## Temel Çıkarımlar\n\n"
+  en p31 len 7846 tail: 'he angel of the mountains highlights support; the Prophet’s ﷺ refusal shows his forbearance and hope for future guidance.\n- Securing jiwar from al-Mutim bin Adi enabled a safe, dignified return to Makkah and showed how protection functioned in Makkan society.\n'
+  bn p90 len 7785 tail: 'বং জিজিয়া প্রদান করেছিল।\n- দুমাত আল-জান্দালে খালিদ ইবন আল-ওয়ালিদের মিশন উকাইদির দখল করে এবং একটি সম্মানী-ভিত্তিক চুক্তি অর্জন করে।\n- প্রচারাভিযানটি উত্তরের পন্থাগুলিকে সুরক্ষিত করতে সাহায্য করেছিল এবং আঞ্চলিক জোটগুলির বৃহত্তর পুনর্বিন্যাস করতে অবদান রেখেছিল৷'
+  en p90 len 7842 tail: 'ies entered treaties and paid jizyah.\n- Khālid ibn al-Walīd’s mission to Dūmat al-Jandal captured ʿUkaidir and secured a tribute-based treaty.\n- The campaign helped secure the northern approaches and contributed to a broader realignment of regional alliances.\n'
+  fa p92 len 5220 tail: ' این اعلامیه ها به اعمالی مانند طواف برهنه و حضور بت پرستانه عمومی در حرم و آداب آن پایان می داد.\n\n---\n\n## 5) منابع منبع\n- ابن هشام، السیره النبویه (4/190-195).\n- الطابری، تاریخ الامام والملوک.\n- ابن قیم، زادالمعاد (3/56–60).\n- روایات احیح البخاری و احیح مسلم.'
+  en p92 len 7129 tail: 'idolatrous presence in the Sanctuary and its rites.\n\n---\n\n## 5) Source References\n- Ibn Hishām, as-Sīrah an-Nabawiyyah (4/190–195)\n- At-Ṭabarī, Tārīkh al-Umam wa’l-Mulūk\n- Ibn al-Qayyim, Zād al-Maʿād (3/56–60)\n- Narrations in Ṣaḥīḥ al-Bukhārī and Ṣaḥīḥ Muslim\n'
+
+== E. tr quiz 45 / 74 / 28 / 31, bn 46, tr fc 14 ==
+  tr p45: [{"question_number": 1, "question": "Suriye'den dönen Kureyş kervanını kim yönetti?", "options": ["Ebu Cehil ibn Hişam", "Ebu Süfyan ibn Harb", "el-Ahnas ibn Şurayk", "Damdām ibn 'Amr al-Ghifārī"], "correct_answer": "Ebu Süfyan ibn Harb", "explanation": "Metin, Suriye'den dönen kervanın Ebu Süfyan ibn Harb tarafından yönetildiğini belirtiyor.", "tags": ["Badr", "Quraysh", "caravan", "leaders"], "id": "Part_45__Q1"}, {"question_number": 2, "question": "Hangi iki sahabe kervan yolunu gözlemek için kuzeye gönderildi?", "options": ["Hamzah ibn 'Abd al-Muṭṭalib ve 'Alī ibn Abī Ṭālib", "Talha ibn 'U
+  tr p74: [{"question_number": 1, "question": "Bu metinde Allah Resulü Hudeybiye'den sonra hangi hükümdara hitap etmiştir?", "options": ["Havza ibn Ali", "Müseylime el-Kazzab", "Suleyt ibn Amr el-Amiri", "Halid ibn el-Velid"], "correct_answer": "Havza ibn Ali", "explanation": "Metin, Hudeybiye'den sonra hitap edilen hükümdarlar arasında Yemâme valisi Hawdha ibn `Alī'nin de olduğunu belirtiyor.", "tags": ["Hudaybiyah", "letters", "rulers", "Yamamah"], "id": "Part_74__Q1"}, {"question_number": 2, "question": "Havza ibn Ali hangi pozisyondaydı?", "options": ["Yamamah Valisi", "Mekke Valisi", "Medine Lideri
+  tr p28 Q8 id=Part_28__Q8 q="Ebu Talib geceleri Muhammed'i korumak için ne yaptı?" opts=["Önce Muhammed'i yerine yatırdı, sonra onu hareket ettirdi", "Muhammed'i her gece Mekke'den gönderdi.", "Muhammed'i sabaha kadar Kâbe'de tuttu.", ''] correct="Önce Muhammed'i yerine yatırdı, sonra onu hareket ettirdi"
+  tr p28 Q9 id=Part_28__Q9 q='' opts=['Kutsal aylarda', '', '', ''] correct='Kutsal aylarda'
+  tr p28 Q10 id=Part_28__Q10 q='' opts=['Ebu Cehil', '', '', ''] correct='Ebu Cehil'
+  tr p28 Q11 id=Part_28__Q11 q='' opts=['', 'Ebu Talib', '', 'Hamza'] correct=''
+  tr p28 Q12 id=Part_28__Q12 q='' opts=['', '', '', ''] correct=''
+  tr p28 Q13 id=Part_28__Q13 q='' opts=['', 'Boykot daha da sertleşti', "Muhammed Kureyş'e teslim edildi", "Klanlar kalıcı olarak Yesrib'e taşındı"] correct=''
+  tr p31 Q11 id=Part_31__Q11 q="Kureyş'in müttefiki olduğunu söylediği için koruma sağlamayı ilk kim reddetti?" opts=['Süheyl bin Amr', 'El-Ahnas bin Şurayk', '', 'Utbe bin Rabia'] correct='El-Ahnas bin Şurayk'
+  tr p31 Q12 id=Part_31__Q12 q="Peygamber'in Mekke'ye girebilmesi için ona koruma sağlamayı kim kabul etti?" opts=['Süheyl bin Amr', 'El-Ahnas bin Şurayk', '', 'Habib bin Amr'] correct=''
+  bn p46 Q3 id=Part_46__Q3 q='আবু হুদাইফা তার চাচাকে বাঁচানোর বিষয়ে বিস্ময় প্রকাশ করলে নবী (সাঃ) কেমন প্রতিক্রিয়া দেখিয়েছিলেন?' opts=['তিনি আবু হুদাইফার সাহসিকতার প্রশংসা করেন', '', 'তিনি তরবারি দিয়ে রসূলের চাচার মুখে আঘাত করার ধারণাকে অস্বীকার করেন', 'তিনি আবু হুযায়ফাকে যুদ্ধের ময়দান ত্যাগ করার নির্দেশ দেন'] correct='তিনি তরবারি দিয়ে রসূলের চাচার মুখে আঘাত করার ধারণাকে অস্বীকার করেন'
+  bn p46 Q7 id=Part_46__Q7 q='উমাইয়া ইবনে খালাফ এবং তার ছেলের চারপাশে জড়ো হওয়ার জন্য মুসলিমদের একটি দলকে নেতৃত্ব দিয়ে কে ডাকলেন?' opts=['উমর ইবনুল খাতাব', '', "সা'দ ইবনে মুয়াদ", ''] correct=''
+  bn p46 Q8 id=Part_46__Q8 q='আবদ আল-রহমান ইবন আউফ পরে কি বলেছিলেন যে তিনি উমাইয়ার সাথে ঘটনাটি হারিয়েছিলেন?' opts=['', '', 'তার বন্দী এবং গনীমতের অংশ', ''] correct='তার বন্দী এবং গনীমতের অংশ'
+  bn p46 Q10 id=Part_46__Q10 q="বদরের দিনে সা'দ ইবনে মু'আয (রাঃ) কোন অবস্থানে ছিলেন?" opts=['', 'নবী (সাঃ) এর চারপাশে প্রহরীদের নেতা', '', ''] correct='নবী (সাঃ) এর চারপাশে প্রহরীদের নেতা'
+  bn p76 Q3 id=Part_76__Q3 q='ওমানের শাসকদের কাছে নবী কার মাধ্যমে তাঁর চিঠি পাঠিয়েছিলেন?' opts=['আমর ইবনুল আস্', 'আবু বকর রা', '', 'খালিদ ইবনুল ওয়ালিদ'] correct='আমর ইবনুল আস্'
+  bn p83 Q13 id=Part_83__Q13 q='আবু সুফিয়ান কাকে তার জন্য সুপারিশ করতে চেয়েছিলেন যখন নবী (সাঃ) তার অনুরোধ না করেন?' opts=['', 'খালিদ ইবনুল ওয়ালিদ', 'আবু বকর আল-সিদ্দিক', 'যায়েদ ইবনে হারিসাহ রা'] correct='আবু বকর আল-সিদ্দিক'
+  bn p84 Q13 id=Part_84__Q13 q='কাকে কাবাঘরে আরোহণ করে আযান দেওয়ার নির্দেশ দেওয়া হয়েছিল?' opts=['', 'উসমান খ. তলহ', 'আমর খ. আল-আস', 'ওয়াহশী'] correct=''
+  tr fc p14 full[:3]: [{"id": "Part_14__13", "file": "seerah", "card_number": 13, "side1": "Muhammed'in kavmi ona hangi unvanı verdi?", "side2": "Ona güvenilir anlamına gelen \"el-Emin\" unvanını verdiler.", "tags": ["seerah", "titles", "character"]}, {"id": "Part_14__4", "file": "seerah", "card_number": 4, "side1": "Kureyşliler neyi yeniden inşa ediyordu?", "side2": "Kureyşliler Kabe'yi yeniden inşa ediyorlardı.", "tags": ["seerah", "quraysh", "kaabah"]}, {"id": "Part_14__14", "file": "seerah", "card_number": 14, "s
+  id p10 card Part_10__16 side1='Apa yang berulang kali mengganggu kegiatan perekonomian di Arab?' side2=''
+  id p10 card Part_10__4 side1='Apa yang biasa terjadi dengan permusuhan pada bulan suci?' side2=''
+  id p10 card Part_10__22 side1='Minum anggur menjadi sumber puisi mereka apa?' side2=''
+  id p10 card Part_10__6 side1='Sebutkan satu pasar tempat orang Arab berkumpul selama bulan suci.' side2=''
+  id p10 card Part_10__9 side1='Bagaimanakah gambaran umum kerajinan dan industri kecil di Arab?' side2=''
+  id p10 card Part_10__18 side1='Di antara siapakah yang paling banyak mengalami kemiskinan, kelaparan, dan kelangkaan?' side2=''
+  tr p28 card Part_28__7 side1="Boykot paktı Banu Haşim ve Banu el-Muttalib'e hangi sosyal kısıtlamaları getirdi?" side2=''
+  tr p28 card Part_28__6 side1='' side2=''
+  tr p32 card Part_32__36 side1='' side2=''
+  tr p32 card Part_32__21 side1='' side2=''
+  tr p32 card Part_32__9 side1='' side2=''
+  tr p32 card Part_32__48 side1='' side2=''
+  tr p32 card Part_32__17 side1='' side2=''
+  tr p32 card Part_32__67 side1='' side2=''
+  tr p53 card Part_53__36 side1="Kureyş liderlerinin Ebva'daki mezara saygısızlık yapılması önerisine cevabı ne oldu?" side2=''
+
+== F. placeholder tokens (X....x etc.) in app packs, web shells and lesson packs ==
+  app assets/i18n/id.json ui['welcomeTagline'] = 'Pelajari kehidupan\nNabi Muhammad XSawsx\ndalam 100 bagian terstruktur'
+  app assets/i18n/id.json ui['wivesChildrenHousehold'] = 'Istri, anak, dan rumah tangga Nabi XSawsx'
+  app assets/i18n/id.json phrases['The Household of the Prophet ﷺ'] = 'Rumah Tangga Nabi XSawsx'
+  app assets/i18n/id.json phrases['Wives, children, and household of the Prophet ﷺ'] = 'Istri, anak, dan rumah tangga Nabi XSawsx'
+  app assets/i18n/id.json phrases['The last wife the Prophet ﷺ married.'] = 'Istri terakhir yang dinikahi Nabi XSawsx.'
+  web data/i18n/shell/id.json phrases['The Household of the Prophet ﷺ'] = 'Rumah Tangga Nabi XSawsx'
+  web data/i18n/shell/id.json phrases['The household or family of the Prophet ﷺ.'] = 'Rumah tangga atau keluarga Nabi XSawsx.'
+  web data/i18n/shell/id.json phrases['The moon was split as a sign during the lifetime of the Prop'] = 'Terbelahnya bulan sebagai tanda pada masa Nabi XSawsx.'
+  web data/i18n/shell/id.json phrases['The coming of the Prophet ﷺ near the Hour'] = 'Kedatangan Nabi XSawsx Mendekati Hari Kiamat'
+  web data/i18n/shell/id.json phrases['The Prophet ﷺ indicated that his coming and the Hour are clo'] = 'Nabi XSawsx mengisyaratkan kedatangannya dan Hari Kiamat sudah dekat, bagaikan dua jari.'
+  web data/i18n/shell/id.json phrases['Prophet ﷺ'] = 'Nabi XSawsx'
+  web data/i18n/shell/id.json phrases['Did you know the Prophet ﷺ said the mountain Uhud loves the '] = 'Tahukah anda Nabi XSawsx bersabda gunung Uhud mencintai orang mukmin dan mereka menyukainy'
+  web data/i18n/shell/id.json phrases['The Prophet ﷺ at times wore a black turban.'] = 'Nabi XSawsx kadang-kadang mengenakan sorban hitam.'
+  web data/i18n/shell/id.json phrases['Did you know the Prophet ﷺ said he does not eat while reclin'] = 'Tahukah anda Nabi XSawsx bersabda tidak makan sambil berbaring?'
+  web data/i18n/shell/id.json phrases['Did you know the Prophet ﷺ said the two Sunnah before Fajr a'] = 'Tahukah anda Nabi XSawsx mengatakan dua sunah sebelum Subuh lebih baik dari dunia dan sega'
+  web data/i18n/shell/id.json phrases['The Prophet ﷺ said the two Sunnah before Fajr are better tha'] = 'Nabi XSawsx bersabda dua sunnah sebelum Subuh lebih baik dari dunia dan segala isinya.'
+  web data/i18n/shell/id.json phrases['Did you know the Prophet ﷺ said, "Fatimah is a part of me"?'] = 'Tahukah anda Nabi XSawsx bersabda, “Fatimah adalah bagian dari diriku”?'
+  web data/i18n/shell/id.json phrases['Did you know the Prophet ﷺ said, "I am the master of the chi'] = 'Tahukah anda Nabi XSawsx bersabda, “Akulah penguasa anak Adam” di hari kiamat tanpa menyom'
+  web data/i18n/shell/id.json phrases['Did you know the Prophet ﷺ emphasized bathing on Friday, say'] = 'Tahukah anda Nabi XSawsx menekankan mandi pada hari Jumat, mengatakan wajib bagi setiap or'
+  web data/i18n/shell/id.json phrases['Did you know the Prophet ﷺ disliked sleeping before ‘Isha an'] = 'Tahukah anda Nabi XSawsx tidak menyukai tidur sebelum Isya dan ngobrol setelahnya?'
+  web data/i18n/shell/id.json phrases['Did you know the Prophet ﷺ warned that lying about him leads'] = 'Tahukah anda Nabi XSawsx memperingatkan bahwa berbohong tentang dirinya membawa siksa nera'
+  web data/i18n/shell/id.json phrases['The Prophet ﷺ warned that lying about him leads to punishmen'] = 'Nabi XSawsx memperingatkan bahwa berbohong tentang dirinya membawa siksa neraka.'
+  web data/i18n/shell/id.json phrases['Did you know the Prophet ﷺ would say before sleeping, "In Yo'] = 'Tahukah anda Nabi XSawsx sebelum tidur bersabda, “Dengan Nama-Mu ya Allah, aku mati dan ak'
+  web data/i18n/shell/id.json phrases['The Prophet ﷺ used to fast much of Sha‘ban in preparation fo'] = 'Nabi XSawsx biasa berpuasa sebagian besar pada bulan Sya’ban sebagai persiapan menyambut R'
+  web data/i18n/shell/id.json phrases['Did you know the Prophet ﷺ commonly washed each limb three t'] = 'Tahukah anda Nabi XSawsx biasa membasuh masing-masing anggota tubuh sebanyak tiga kali saa'
+  web data/i18n/shell/id.json phrases['Did you know the Prophet ﷺ said travel is a portion of torme'] = 'Tahukah anda Nabi XSawsx bersabda bahwa perjalanan adalah sebagian dari siksa, maka segera'
+  web data/i18n/shell/id.json phrases['The Prophet ﷺ said travel is a portion of torment, so return'] = 'Nabi XSawsx bersabda perjalanan adalah sebagian dari siksa, maka segeralah kembali setelah'
+  web data/i18n/shell/id.json phrases['Did you know the Prophet ﷺ allowed wiping over leather socks'] = 'Tahukah anda Nabi XSawsx membolehkan mengusap kaos kaki kulit (khuffs) untuk berwudhu?'
+  web data/i18n/shell/id.json phrases['Did you know the Prophet ﷺ stood in night prayer until his f'] = 'Tahukah anda Nabi XSawsx berdiri shalat malam sampai kakinya bengkak?'
+  web data/i18n/shell/id.json phrases['the Prophet ﷺ would lie on his right side after the two sunn'] = 'Nabi XSawsx akan berbaring miring ke kanan setelah dua sunah Subuh'
+  web data/i18n/shell/id.json phrases["the Prophet ﷺ allowed envy only in two cases: Qur'an and cha"] = 'Nabi XSawsx membolehkan dengki hanya dalam dua hal: Alquran dan sedekah dengan harta'
+  web data/i18n/shell/id.json phrases['Did you know the Prophet ﷺ was the most generous of people, '] = 'Tahukah anda Nabi XSawsx adalah orang yang paling dermawan, apalagi di bulan Ramadhan?'
+  web data/i18n/shell/id.json phrases['the Prophet ﷺ taught that a short Friday sermon and longer p'] = 'Nabi XSawsx mengajarkan bahwa khutbah jumat yang singkat dan salat yang panjang menandakan'
+  web data/i18n/shell/id.json phrases['the Prophet ﷺ would supplicate, “O Allah, place light in my '] = 'Nabi XSawsx akan berdoa, “Ya Allah, jadikanlah cahaya di hatiku dan di pandanganku”'
+  web data/i18n/shell/id.json phrases['The Prophet ﷺ would perform ablution with a mudd of water an'] = "Nabi XSawsx akan berwudhu dengan air lumpur dan mandi dengan sa'."
+  web data/i18n/shell/id.json phrases['Did you know the Prophet ﷺ urged taking suhoor, saying there'] = 'Tahukah anda Nabi XSawsx menghimbau untuk sahur, katanya ada keberkahan pada sahur?'
+  web data/i18n/shell/id.json phrases['Did you know the Prophet ﷺ used to bathe on Fridays before t'] = 'Tahukah anda Nabi XSawsx biasa mandi pada hari jumat sebelum sholat?'
+  web data/i18n/shell/id.json phrases['Did you know the Prophet ﷺ said he did not eat while reclini'] = 'Tahukah anda Nabi XSawsx bersabda tidak makan sambil berbaring?'
+  web data/i18n/shell/id.json phrases['Did you know the Prophet ﷺ warned that whoever lies about hi'] = 'Tahukah anda Nabi XSawsx memperingatkan bahwa siapa pun yang berbohong tentang dirinya den'
+  web data/i18n/shell/id.json phrases['The Prophet ﷺ warned that whoever lies about him intentional'] = 'Nabi XSawsx memperingatkan, siapa pun yang dengan sengaja berdusta tentang dirinya hendakn'
+  web data/i18n/shell/id.json phrases["The Prophet ﷺ used to fast most of the month of Sha'ban."] = "Nabi XSawsx biasa berpuasa hampir sepanjang bulan Sya'ban."
+  web data/i18n/shell/id.json phrases['Many companions drank from a small bowl of milk, and the Pro'] = 'Banyak sahabat yang minum dari semangkuk kecil susu, dan Nabi XSawsx meminumnya terakhir s'
+  web data/i18n/shell/zh.json phrases["Cancelled — you'll keep access until {date}."] = '已取消 — 您将在 [[日期]] 之前保持访问权限。'
+  web data/i18n/shell/ru.json phrases[' differently: some scholars counted her among the wives of t'] = 'по-разному: одни ученые причисляли ее к женам Пророка [[САВ]], а другие считали ее из числ'
+  web data/i18n/shell/hi.json phrases["Cancelled — you'll keep access until {date}."] = 'रद्द - आप [[तारीख]] तक पहुंच बनाए रखेंगे।'
+  web data/i18n/shell/hi.json phrases['Completed: {n}/{m} Resources'] = 'पूर्ण: [[एन]]/[[एम]] संसाधन'
+  web data/i18n/shell/hi.json phrases['{n}% through'] = '[[एन]]% के माध्यम से'
+  web data/i18n/shell/ur.json phrases["Cancelled — you'll keep access until {date}."] = 'منسوخ کر دیا گیا — آپ [[تاریخ]] تک رسائی برقرار رکھیں گے۔'
+  web data/i18n/shell/bn.json phrases['ʿAlī رضي الله عنه fut envoyé au Yémen pour la daʿwa et le ju'] = "আলি XRadiallahx fut envoyé au Yémen pour la da'wa et le jugement."
+  web data/i18n/shell/bn.json phrases["Cancelled — you'll keep access until {date}."] = 'বাতিল — আপনি [[তারিখ]] পর্যন্ত অ্যাক্সেস রাখবেন।'
+  web data/i18n/shell/bn.json phrases[' differently: some scholars counted her among the wives of t'] = 'ভিন্নভাবে: কিছু পণ্ডিত তাকে নবী [[সা.]]-এর স্ত্রীদের মধ্যে গণ্য করেছেন, আবার অন্যরা তাকে ত'
+  web data/i18n/shell/bn.json phrases['Completed: {n}/{m} Resources'] = 'সম্পূর্ণ: {n}/[[মি]] সম্পদ'
+  web data/i18n/shell/fa.json phrases["Cancelled — you'll keep access until {date}."] = 'لغو شد - تا [[تاریخ]] دسترسی خواهید داشت.'
+  lesson data id: {'XSawsx': [21, 25, 29, 44, 58, 87, 96, 99, 100]}
+
+== G. known Indonesian errors the app patches on screen; same strings in prod/head packs ==
+  id 'khitan Nabi SAW' in prod: parts [15]
+  id 'muncullah bidadari' in prod: parts [15]
+  id 'melihat bidadari' in prod: parts [16]
+  id 'AKU AKU AKU' in prod: parts [8, 14, 15, 17, 30, 34, 36, 43, 45, 46, 58, 60, 62, 63, 65, 74, 77, 78, 79, 83, 84, 85, 88, 89, 90, 91, 93, 97, 98]
+  id 'Pecahnya wahyu' in prod: parts [15]
+  id 'bidadari' in prod: parts [15, 16]
+  id 'bidadari' in head: parts [16]
+  id 'khitan' in prod: parts [15]
+  id 'khitan' in head: parts [13]
+  ms 'khatan' in prod: parts [13]
+  ms 'khatan' in head: parts [13]
+  -- headings where English has a Roman numeral but the translation starts with something else (part 15):
+     en: ['## Lesson Overview', '## Lesson Purpose', '## I. Prelude to Prophethood', '## II. The First Revelation ', '## III. Immediate Aftermath ', '## IV. The Resumption of Rev', '## V. Divine Comfort and Con', '## Important Terms', '## Key Takeaways']
+     ar: ['## نظرة عامة على الدرس', '## هدف الدرس', '## أولًا: تمهيد النبوة: الخل', '## ثانيًا: أول الوحي في غار ', '## ثالثًا: ما بعد الوحي مباش', '## رابعًا: استئناف الوحي وال', '## خامسًا: التسلية الإلهية و', '## مصطلحات مهمة', '## أهم الخلاصات']
+     fr: ['## Aperçu de la Leçon', '## Objectif de la Leçon', '## I. Prélude à la Prophétie', '## II. La Première Révélatio', '## III. Suite Immédiate et S', '## IV. La Reprise de la Révé', '## V. Consolation Divine et ', '## Termes Importants', '## Points Clés à Retenir']
+     id: ['## Ikhtisar Pelajaran', '## Tujuan Pelajaran', '## I. Pendahuluan Kenabian: ', '## II. Wahyu Pertama di Gua ', '## AKU AKU AKU. Dampak Seger', '##IV. Dimulainya Kembali Wah', '## V. Penghiburan dan Pengua', '## Ketentuan Penting', '## Poin Penting']
+     ms: ['## Gambaran Keseluruhan Pela', '## Tujuan Pelajaran', '## I. Mukadimah Kenabian: Pe', '## II. Wahyu Pertama di Gua ', '## III. Selepas serta-merta ', '## IV. Penyambungan semula W', '## V. Keselesaan dan Pengesa', '## Syarat Penting', '## Ambilan Utama']
+     zh: ['## 课程概述', '## 课程目的', '## I. 成为先知的前奏：隐居和准备', '## 二.希拉洞穴中的第一个启示', '## 三.立即的善后和关键支持', '## 四.启示录的恢复与公开呼吁', '## V. 神圣的安慰和确认', '## 重要条款', '## 要点']
+     ru: ['## Обзор урока', '## Цель урока', '## I. Прелюдия к пророчеству', '## II. Первое откровение в п', '## III. Немедленные последст', '## IV. Возобновление открове', '## V. Божественное утешение ', '## Важные условия', '## Ключевые выводы']
+     sw: ['## Muhtasari wa Somo', '## Kusudi la Somo', '## I. Dibaji ya Utume: Kuten', '##II. Ufunuo wa Kwanza katik', '##III. Athari za Haraka na U', '##IV. Kuanza tena kwa Ufunuo', '## V. Faraja ya Kimungu na K', '## Masharti Muhimu', '## Mambo Muhimu ya Kuchukua']
+     es: ['## Descripción general de la', '## Propósito de la lección', '## I. Preludio a la Profecía', '##II. La Primera Revelación ', '##III. Consecuencias inmedia', '##IV. La reanudación de la r', '## V. Consuelo Divino y Conf', '## Términos importantes', '## Conclusiones clave']
+     de: ['## Lektionsübersicht', '## Unterrichtszweck', '## I. Vorspiel zum Propheten', '## II. Die erste Offenbarung', '## III. Unmittelbare Folgen ', '## IV. Die Wiederaufnahme de', '## V. Göttlicher Trost und B', '## Wichtige Begriffe', '## Wichtige Erkenntnisse']
+     tr: ['## Derse Genel Bakış', '## Dersin Amacı', '## I. Peygamberliğe Giriş: İ', '## II. Hira Mağarasında İlk ', '##III. Hemen Sonrası ve Önem', '## IV. Vahiy ve Kamu Çağrısı', '## V. İlahi Teselli ve Onay', '## Önemli Şartlar', '## Temel Çıkarımlar']
+     hi: ['## पाठ अवलोकन', '## पाठ का उद्देश्य', '## I. पैगम्बरत्व की प्रस्ताव', '## द्वितीय. हीरा की गुफा में', '## तृतीय. तत्काल परिणाम और म', '## चतुर्थ. रहस्योद्घाटन की ब', '## वी. दिव्य आराम और पुष्टि', '## महत्वपूर्ण शर्तें', '## चाबी छीनना']
+     ur: ['## سبق کا جائزہ', '## سبق کا مقصد', '## I. نبوت کا پیش خیمہ: خلوت', '## II غار حرا میں پہلا نزول', '## III۔ فوری بعد اور اہم مدد', '## چہارم وحی اور عوامی دعوت ', '## V. الہی راحت اور تصدیق', '## اہم شرائط', '## اہم نکات']
+     bn: ['## পাঠ ওভারভিউ', '## পাঠের উদ্দেশ্য', '## I. নবুওয়াতের ভূমিকা: নির', '## II. হেরা গুহায় প্রথম ওহী', '## III. অবিলম্বে পরবর্তী এবং', '## IV। উদ্ঘাটন এবং পাবলিক কল', '## ভি. ঐশ্বরিক সান্ত্বনা এবং', '## গুরুত্বপূর্ণ শর্তাবলী', '## মূল টেকওয়ে']
+     fa: ['## مروری بر درس', '## هدف درس', '## اول. مقدمه نبوت: عزلت و آ', '## II. اولین مکاشفه در غار ح', '## III. پیامدهای فوری و پشتی', '## IV. از سرگیری وحی و فراخو', '## V. آسایش و تایید الهی', '## شرایط مهم', '## نکات کلیدی']
+
+== H. sample reading: part 15 (free), 50, 88 - first 420 chars of lesson + 2 key facts + quiz Q1 ==
+--- p15 en ---
+# The Onset of Revelation: A Synthesis of Early Events
+
+## Lesson Overview
+
+These notes summarize foundational events at the beginning of Qur’anic revelation: the Prophet’s ﷺ seclusion, the first revelation in Hira, the pause, the resumption with the public call, and early divine consolation.
+
+## Lesson Purpose
+
+- Understand the sequence of early revelatory events.
+- Recognize the support of Khadijah and the testimon
+FACTS: ['He approached the age of forty.', 'He would leave Makkah with simple provisions of food and water and head toward the surrounding hills and ravines.']
+Q1: As he neared the age of forty, where did he most frequently go for retreat according to early seerah accounts? ['The Cave of Hira on Mount al-Nur', 'The Cave of Thawr near Madinah', "The Ka'bah in central Makkah", "A valley near Ta'if"] -> The Cave of Hira on Mount al-Nur
+--- p15 ar ---
+# بدء الوحي: تلخيص للأحداث المبكرة
+
+## نظرة عامة على الدرس
+
+تلخّص هذه الملاحظات الأحداث التأسيسية عند بدء الوحي القرآني: اعتكاف النبي ﷺ، وأول الوحي في حراء، والفتور، ثم استئنافه مع الدعوة العامة، والتسلية الإلهية المبكرة.
+
+## هدف الدرس
+
+- فهم تسلسل أحداث الوحي المبكرة.
+- إدراك دعم خديجة وشهادة ورقة بن نوفل.
+- ملاحظة كيف وجّهت السور المبكرة النبي ﷺ وطمأنته وقادت مهمته.
+
+---
+
+## أولًا: تمهيد النبوة: الخلوة والإعداد
+
+لم
+FACTS: ['اقترب من سن الأربعين.', 'كان يخرج من مكة بزاد يسير من طعام وماء ويتجه إلى الجبال والشعاب المحيطة.']
+Q1: كلما اقترب من الأربعين، أين كان يكثر الخلوة حسب روايات السيرة المبكرة؟ ['غار حراء في جبل النور', 'غار ثور قرب المدينة', 'الكعبة وسط مكة', 'وادٍ قرب الطائف'] -> غار حراء في جبل النور
+--- p15 fr ---
+# Le Début de la Révélation : Une Synthèse des Événements Précoces
+
+## Aperçu de la Leçon
+
+Ces notes résument les événements fondateurs au début de la révélation coranique : la retraite du Prophète ﷺ, la première révélation à Ḥirāʾ, la pause, la reprise avec l'appel public, et la consolation divine précoce.
+
+## Objectif de la Leçon
+
+- Comprendre la séquence des premiers événements révélatoires.
+- Reconnaître le souti
+FACTS: ["Il approcha l'âge de quarante ans.\r", "Il quittait Makkah avec de simples provisions de nourriture et d'eau et se dirigeait vers les collines et ravins environnants.\r"]
+Q1: Selon les premiers récits de sīrah, où allait-il le plus souvent se retirer à l'approche de l'âge de quarante ans ? ['La grotte de Hira sur le mont al-Nur', 'La grotte de Thawr près de Médine', 'La Kaabah au centre de La Mecque', 'Une vallée près de Taif'] -> La grotte de Hira sur le mont al-Nur
+--- p15 id ---
+# Permulaan Wahyu: Sintesis Peristiwa Awal
+
+## Ikhtisar Pelajaran
+
+Catatan-catatan ini merangkum peristiwa-peristiwa mendasar pada awal turunnya wahyu Al-Qur’an: khitan Nabi SAW, turunnya wahyu pertama di Hira, jeda, dimulainya kembali seruan umum, dan penghiburan ilahi awal.
+
+## Tujuan Pelajaran
+
+- Memahami urutan peristiwa pewahyuan awal.
+- Mengakui dukungan Khadijah dan kesaksian Waraqah bin Naufal.
+- Perhatikan b
+FACTS: ['Dia mendekati usia empat puluh.', 'Dia akan meninggalkan Makkah dengan bekal makanan dan air sederhana dan menuju ke bukit dan jurang di sekitarnya.']
+Q1: Ketika beliau mendekati usia empat puluh tahun, menurut catatan seerah awal, kemana beliau paling sering pergi untuk retret? ['Gua Hira di Gunung al-Nur', 'Gua Thawr dekat Madinah', "Ka'bah di pusat Makkah", 'Sebuah lembah dekat Thaif'] -> Gua Hira di Gunung al-Nur
+--- p15 ms ---
+# Permulaan Wahyu: Sintesis Peristiwa Awal
+
+## Gambaran Keseluruhan Pelajaran
+
+Nota-nota ini meringkaskan peristiwa asas pada permulaan wahyu Al-Quran: pengasingan Nabi SAW, wahyu pertama di Hira, jeda, penyambungan semula dengan panggilan awam, dan penghiburan awal Ilahi.
+
+## Tujuan Pelajaran
+
+- Memahami urutan peristiwa wahyu awal.
+- Mengiktiraf sokongan Khadijah dan penyaksian Waraqah ibn Nawfal.
+- Perhatikan baga
+FACTS: ['Dia menghampiri usia empat puluh tahun.', 'Dia akan meninggalkan Makkah dengan bekalan makanan dan air yang mudah dan menuju ke arah bukit-bukit dan lurah di sekelilingnya.']
+Q1: Apabila dia menghampiri usia empat puluh tahun, ke manakah dia paling kerap pergi berundur mengikut akaun seerah awal? ['Gua Hira di Gunung al-Nur', 'Gua Thawr dekat Madinah', "Ka'bah di tengah Makkah", "Sebuah lembah berhampiran Ta'if"] -> Gua Hira di Gunung al-Nur
+--- p15 zh ---
+# 启示录的开始：早期事件的综合
+
+## 课程概述
+
+这些注释总结了《古兰经》启示开始时的基本事件：先知的 ﷺ 隐居、希拉的第一次启示、暂停、公开召唤的恢复以及早期的神圣安慰。
+
+## 课程目的
+
+- 了解早期启示事件的顺序。
+- 认可哈迪彻的支持和瓦拉卡·伊本·诺法勒的证词。
+- 注意早期的古兰经如何指导、安抚和指导先知的 ﷺ 使命。
+
+---
+
+## I. 成为先知的前奏：隐居和准备
+
+当真主的使者 ﷺ 年近四十时，他的性情发生了深刻的转变。他喜爱隐居和沉思，促使他从麦加撤退到附近的山丘和峡谷。
+
+- 撤退到希拉：
+  - 他最常去的目的地是努尔山上的希拉洞。
+  - 他会带来简单的食物和水，以便连续几个晚上进行灵修，特别是在斋月期间。
+- 动机和目的：
+  - 他的内心因马坎社会盛行的偶像崇拜、不公正和道德败坏而深感不安。
+  - 由于缺乏详细的改革计划，他转向崇拜和沉思。
+  - 这一时期被描述为神圣引导的准备，为先知的
+FACTS: ['他已经年近四十了。', '他会带着简单的食物和水离开麦加，前往周围的山丘和峡谷。']
+Q1: 根据早期的西拉记载，当他年近四十时，他最常去哪里闭关？ ['努尔山上的希拉洞穴', '麦地那附近的 Thawr 洞穴', '麦加中部的天房', '塔伊夫附近的山谷'] -> 努尔山上的希拉洞穴
+--- p15 ru ---
+# Начало откровения: синтез ранних событий
+
+## Обзор урока
+
+В этих заметках суммируются основополагающие события в начале коранического откровения: уединение Пророка, первое откровение в Хире, пауза, возобновление публичного призыва и раннее божественное утешение.
+
+## Цель урока
+
+- Понять последовательность ранних событий откровения.
+- Признайте поддержку Хадиджи и свидетельство Вараки ибн Науфала.
+- Обратите внимани
+FACTS: ['Он приближался к сорока годам.', 'Он покидал Мекку с простым запасом еды и воды и направлялся к окружающим холмам и ущельям.']
+Q1: Согласно ранним сообщениям о сирах, куда он чаще всего отправлялся на ретрит, когда ему исполнилось сорок лет? ['Пещера Хира на горе ан-Нур', 'Пещера Таур недалеко от Медины', 'Кааба в центре Мекки', 'Долина недалеко от Таифа'] -> Пещера Хира на горе ан-Нур
+--- p15 sw ---
+# Mwanzo wa Ufunuo: Muunganisho wa Matukio ya Mapema
+
+## Muhtasari wa Somo
+
+Maelezo haya yanatoa muhtasari wa matukio ya msingi mwanzoni mwa ufunuo wa Qur’an: Kujitenga kwa Mtume ﷺ, ufunuo wa kwanza katika Hira, kusimama, kuanza tena kwa wito wa umma, na faraja ya mapema ya Mungu.
+
+## Kusudi la Somo
+
+- Kuelewa mlolongo wa matukio ya mapema ya ufunuo.
+- Tambua uungwaji mkono wa Khadijah na ushuhuda wa Waraqah ibn Nawf
+FACTS: ['Alikaribia umri wa miaka arobaini.', 'Alikuwa akiondoka Makka na mahitaji rahisi ya chakula na maji na kuelekea kwenye vilima vilivyoizunguka na mabonde.']
+Q1: Alipokaribia umri wa miaka arobaini, ni wapi mara nyingi alienda kwa mafungo kulingana na akaunti za mapema za seerah? ['Pango la Hira kwenye Mlima al-Nur', 'Pango la Thawr karibu na Madina', "Ka'bah katikati ya Makka", "Bonde karibu na Ta'if"] -> Pango la Hira kwenye Mlima al-Nur
+--- p15 es ---
+# El inicio del Apocalipsis: una síntesis de los primeros acontecimientos
+
+## Descripción general de la lección
+
+Estas notas resumen los eventos fundamentales al comienzo de la revelación coránica: la reclusión del Profeta, la primera revelación en Hira, la pausa, la reanudación del llamado público y el temprano consuelo divino.
+
+## Propósito de la lección
+
+- Comprender la secuencia de los primeros acontecimientos re
+FACTS: ['Se acercaba a los cuarenta años.', 'Saldría de La Meca con provisiones sencillas de comida y agua y se dirigiría hacia las colinas y barrancos circundantes.']
+Q1: A medida que se acercaba a la edad de cuarenta años, ¿adónde iba con más frecuencia para retirarse según los primeros relatos de Sirah? ['La cueva de Hira en el monte al-Nur', 'La cueva de Thawr cerca de Medina', 'La Kaaba en el centro de La Meca', 'Un valle cerca de Taif'] -> La cueva de Hira en el monte al-Nur
+--- p15 de ---
+# Der Beginn der Offenbarung: Eine Synthese früher Ereignisse
+
+## Lektionsübersicht
+
+Diese Notizen fassen grundlegende Ereignisse zu Beginn der Koranoffenbarung zusammen: die Abgeschiedenheit des Propheten ﷺ, die erste Offenbarung in Hira, die Pause, die Wiederaufnahme mit dem öffentlichen Aufruf und den frühen göttlichen Trost.
+
+## Unterrichtszweck
+
+- Verstehen Sie die Abfolge früher Offenbarungsereignisse.
+- Anerke
+FACTS: ['Er näherte sich seinem vierzigsten Lebensjahr.', 'Er verließ Mekka mit einfachen Vorräten an Nahrung und Wasser und machte sich auf den Weg zu den umliegenden Hügeln und Schluchten.']
+Q1: Wohin zog er sich laut frühen Seerah-Berichten am häufigsten zurück, als er sich seinem vierzigsten Lebensjahr näherte? ['Die Höhle von Hira auf dem Berg al-Nur', 'Die Höhle von Thawr in der Nähe von Medina', "Die Ka'bah im Zentrum von Mekka", 'Ein Tal in der Nähe von Taif'] -> Die Höhle von Hira auf dem Berg al-Nur
+--- p15 tr ---
+# Vahyin Başlangıcı: İlk Olayların Bir Sentezi
+
+## Derse Genel Bakış
+
+Bu notlar, Kur'an vahyinin başlangıcındaki temel olayları özetlemektedir: Peygamber'in ﷺ inzivası, Hira'daki ilk vahiy, duraklama, halka açık çağrıyla yeniden başlama ve erken ilahi teselli.
+
+## Dersin Amacı
+
+- İlk vahiy olaylarının sırasını anlayın.
+- Hatice'nin desteğini ve Varaka ibn Nevfel'in tanıklığını tanıyın.
+- İlk surelerin Peygamber'in ﷺ 
+FACTS: ['Kırk yaşına yaklaştı.', "Basit yiyecek ve su erzaklarıyla Mekke'den ayrılacak ve çevredeki tepelere ve vadilere doğru yola çıkacaktı."]
+Q1: İlk siyer kayıtlarına göre kırk yaşına yaklaştığında inzivaya çekilmek için en sık nereye giderdi? ["Nur Dağı'ndaki Hira Mağarası", 'Medine yakınlarındaki Sevr Mağarası', "Mekke'nin merkezindeki Kabe", "Ta'if yakınlarında bir vadi"] -> Nur Dağı'ndaki Hira Mağarası
+--- p15 hi ---
+# रहस्योद्घाटन की शुरुआत: प्रारंभिक घटनाओं का संश्लेषण
+
+## पाठ अवलोकन
+
+ये नोट कुरान के रहस्योद्घाटन की शुरुआत में मूलभूत घटनाओं का सारांश देते हैं: पैगंबर का ﷺ एकांत, हीरा में पहला रहस्योद्घाटन, विराम, सार्वजनिक आह्वान के साथ फिर से शुरू होना और प्रारंभिक दिव्य सांत्वना।
+
+## पाठ का उद्देश्य
+
+- प्रारंभिक रहस्योद्घाटन घटनाओं के अनुक्रम को समझें।
+- ख़दीजा के समर्थन और वरकाह इब्न नवाफ़ल की गवाही को पहचानें।
+- ध्यान दें क
+FACTS: ['वह चालीस वर्ष की आयु के करीब पहुंच गया।', 'वह भोजन और पानी के साधारण प्रावधानों के साथ मक्का छोड़ देगा और आसपास की पहाड़ियों और घाटियों की ओर चला जाएगा।']
+Q1: जैसे ही वह चालीस वर्ष की आयु के करीब पहुंचे, प्रारंभिक सीरा वृत्तांतों के अनुसार वह सबसे अधिक बार एकांतवास के लिए कहाँ जाते थे? ['माउंट अल-नूर पर हीरा की गुफा', 'मदीना के पास थावर की गुफा', 'मध्य मक्का में काबा', 'ताइफ़ के पास एक घाटी'] -> माउंट अल-नूर पर हीरा की गुफा
+--- p15 ur ---
+# مکاشفہ کا آغاز: ابتدائی واقعات کی ترکیب
+
+## سبق کا جائزہ
+
+یہ نوٹ قرآنی نزول کے آغاز میں بنیادی واقعات کا خلاصہ کرتے ہیں: پیغمبر کا ﷺ خلوت، حیرہ میں پہلی وحی، وقفہ، عوامی دعوت کے ساتھ دوبارہ آغاز، اور ابتدائی الہی تسلی۔
+
+## سبق کا مقصد
+
+- ابتدائی انکشافی واقعات کی ترتیب کو سمجھیں۔
+- خدیجہ کی حمایت اور ورقہ بن نوفل کی گواہی کو تسلیم کرنا۔
+- نوٹ کریں کہ کس طرح ابتدائی سورتوں نے پیغمبر کے ﷺ مشن کی رہنمائی، یقین دہانی ا
+FACTS: ['وہ چالیس سال کی عمر کو پہنچ گیا۔', 'وہ کھانا اور پانی کے آسان انتظامات کے ساتھ مکہ سے نکلتا اور ارد گرد کی پہاڑیوں اور گھاٹیوں کی طرف روانہ ہوتا۔']
+Q1: جب وہ چالیس سال کی عمر کے قریب پہنچا تو سیرۃ کے ابتدائی واقعات کے مطابق وہ اکثر اعتکاف کے لیے کہاں جاتا تھا؟ ['کوہ نور پر غار حرا', 'مدینہ منورہ کے قریب غار ثور', 'مرکزی مکہ میں خانہ کعبہ', 'طائف کے قریب ایک وادی'] -> کوہ نور پر غار حرا
+--- p15 bn ---
+# উদ্ঘাটনের সূত্রপাত: প্রাথমিক ঘটনাগুলির সংশ্লেষণ
+
+## পাঠ ওভারভিউ
+
+এই নোটগুলি কোরানের উদ্ঘাটনের শুরুতে মৌলিক ঘটনাগুলিকে সংক্ষিপ্ত করে: নবীর ﷺ নির্জনতা, হীরাতে প্রথম প্রকাশ, বিরতি, জনসাধারণের আহ্বানের সাথে পুনরুদ্ধার এবং প্রাথমিক স্বর্গীয় সান্ত্বনা।
+
+## পাঠের উদ্দেশ্য
+
+- প্রারম্ভিক উদ্ঘাটন ঘটনা ক্রম বুঝতে.
+- খাদিজার সমর্থন এবং ওয়ারাকা ইবনে নওফালের সাক্ষ্য স্বীকার করুন।
+- লক্ষ্য করুন কিভাবে প্রথম দিকের সূরাগুলি নবীর 
+FACTS: ['বয়স চল্লিশের কাছাকাছি।', 'তিনি খাদ্য ও পানির সহজ ব্যবস্থা নিয়ে মক্কা ছেড়ে পার্শ্ববর্তী পাহাড় ও গিরিখাতের দিকে যেতেন।']
+Q1: তার বয়স চল্লিশের কাছাকাছি হওয়ার সাথে সাথে সেরাহের প্রাথমিক বিবরণ অনুসারে তিনি প্রায়শই কোথায় পিছু হটতেন? ['আল-নূর পর্বতের হেরা গুহা', 'মদীনার কাছে সাওর গুহা', 'মধ্য মক্কার কাবাঘর', 'তায়েফের কাছে একটি উপত্যকা'] -> আল-নূর পর্বতের হেরা গুহা
+--- p15 fa ---
+# شروع مکاشفه: ترکیبی از وقایع اولیه
+
+## مروری بر درس
+
+این یادداشت ها وقایع اساسی در آغاز وحی قرآنی را خلاصه می کند: عزلت ﷺ پیامبر، اولین وحی در حیره، مکث، از سرگیری دعوت عمومی، و تسلی اولیه الهی.
+
+## هدف درس
+
+- توالی وقایع وحیانی اولیه را درک کنید.
+- حمایت خدیجه و شهادت ورقه بن نوفل را بشناسید.
+- توجه داشته باشید که سوره های اولیه چگونه مأموریت ﷺ پیامبر را هدایت، اطمینان و هدایت کردند.
+
+---
+
+## اول. مقدمه نبوت: عزلت
+FACTS: ['او به چهل سالگی نزدیک شد.', 'او مکه را با آذوقه و آب ساده ترک می کرد و به سمت تپه ها و دره های اطراف می رفت.']
+Q1: با نزدیک شدن به سن چهل سالگی، طبق روایات اولیه سیره، بیشتر به کجا می رفت؟ ['غار حیره در کوه النور', 'غار ثور در نزدیکی مدینه', 'کعبه در مرکز مکه', 'دره ای نزدیک طائف'] -> غار حیره در کوه النور
+--- p50 en ---
+# Strategic Analysis of Post-Badr Conflicts: Banu Qaynuqa and the Sawiq Expedition
+
+## Lesson Overview
+
+Following the victory at the Battle of Badr, the situation in and around Madinah shifted. The community faced internal and external challenges that needed careful management.
+
+This lesson covers two key events in the second year after the Hijrah:
+- The breach of covenant by the Banu Qaynuqa tribe, their provocation
+FACTS: ['Banu Qaynuqa lived within Madinah in quarters known by their name.', 'Banu Qaynuqa were craftsmen working as goldsmiths, armorers, and makers of household tools.']
+Q1: Where did Banu Qaynuqa live? ['On the outskirts of Madinah among Banu Nadir', 'Within Madinah in quarters known by their name', "In Makkah near the Ka'bah", 'In Khaybar from the beginning'] -> Within Madinah in quarters known by their name
+--- p50 ar ---
+# تحليل استراتيجي لصراعات ما بعد بدر: بنو قينقاع وغزوة السويق
+
+## نظرة عامة على الدرس
+
+عقب النصر في غزوة بدر تحوّل الوضع في المدينة وحولها. وواجهت الجماعة تحدّيات داخلية وخارجية احتاجت تدبيراً حذراً.
+
+يتناول هذا الدرس حدثين رئيسين في السنة الثانية بعد الهجرة:
+- خرق بني قينقاع للعهد، واستفزازاتهم، والحصار الناتج، وإخراجهم من المدينة.
+- غزوة السويق، غارة ثأرية لقريش بقيادة أبي سفيان، أظهرت تفضيلاً للغارات السريعة على ا
+FACTS: ['سكن بنو قينقاع داخل المدينة في أحياء تُعرف بأسمائهم.', 'كان بنو قينقاع حرفيين يعملون صاغة وصنّاع سلاح وصنّاع أدوات منزلية.']
+Q1: أين كان يعيش بنو قينقاع؟ ['في أطراف المدينة بين بني النضير', 'داخل المدينة في أحياء تُعرف بأسمائهم', 'في مكة قرب الكعبة', 'في خيبر من أول الأمر'] -> داخل المدينة في أحياء تُعرف بأسمائهم
+--- p50 fr ---
+# Analyse stratégique des conflits post-Badr : Banu Qaynuqa et l'expédition de Sawiq
+
+## Aperçu de la leçon
+
+Après la victoire à la bataille de Badr, la situation à Madinah et alentour évolua. La communauté fut confrontée à des défis internes et externes qui exigeaient une gestion soigneuse.
+
+Cette leçon couvre deux événements clés de la deuxième année après la Hijrah :
+- La rupture du pacte par la tribu de Banu Qayn
+FACTS: ['Banu Qaynuqa vivaient au sein de Madinah dans des quartiers connus sous leur nom.', "Banu Qaynuqa étaient des artisans travaillant comme orfèvres, armuriers et fabricants d'outils ménagers."]
+Q1: Où Banū Qaynuqāʿ vivait-elle ? ['À la périphérie de Médine parmi Banū an-Naḍīr', "À l'intérieur de Médine dans des quartiers connus sous leur nom", 'À La Mecque près de la Kaʿbah', 'À Khaybar dès le début'] -> À l'intérieur de Médine dans des quartiers connus sous leur nom
+--- p50 id ---
+# Analisis Strategis Konflik Pasca Badar: Bani Qaynuqa dan Ekspedisi Sawiq
+
+## Ikhtisar Pelajaran
+
+Menyusul kemenangan dalam Perang Badar, situasi di Madinah dan sekitarnya berubah. Masyarakat menghadapi tantangan internal dan eksternal yang memerlukan pengelolaan yang cermat.
+
+Pelajaran ini mencakup dua peristiwa penting di tahun kedua setelah Hijrah:
+- Pelanggaran perjanjian oleh suku Banu Qaynuqa, provokasi mereka
+FACTS: ['Bani Qaynuqa tinggal di Madinah di wilayah yang dikenal dengan namanya.', 'Bani Qaynuqa adalah pengrajin yang bekerja sebagai pandai emas, pembuat baju besi, dan pembuat peralatan rumah tangga.']
+Q1: Dimana Bani Qaynuqa tinggal? ['Di pinggiran Madinah di kalangan Bani Nadir', 'Di Madinah di wilayah-wilayah yang dikenal dengan namanya', "Di Makkah dekat Ka'bah", 'Di Khaybar sejak awal'] -> Di Madinah di wilayah-wilayah yang dikenal dengan namanya
+--- p50 ms ---
+# Analisis Strategik Konflik Pasca Badr: Banu Qaynuqa dan Ekspedisi Sawiq
+
+## Gambaran Keseluruhan Pelajaran
+
+Selepas kemenangan dalam Perang Badar, keadaan di dalam dan sekitar Madinah berubah. Komuniti menghadapi cabaran dalaman dan luaran yang memerlukan pengurusan yang teliti.
+
+Pelajaran ini merangkumi dua peristiwa penting pada tahun kedua selepas Hijrah:
+- Pelanggaran perjanjian oleh suku Bani Qaynuqa, provokas
+FACTS: ['Bani Qaynuqa tinggal di Madinah di kawasan yang dikenali dengan nama mereka.', 'Bani Qaynuqa adalah tukang yang bekerja sebagai tukang emas, baju besi, dan pembuat peralatan rumah tangga.']
+Q1: Di manakah Bani Qaynuqa tinggal? ['Di pinggir Madinah antara Bani Nadir', 'Di dalam Madinah di kawasan yang dikenali dengan nama mereka', 'Di Makkah dekat Kaabah', 'Di Khaybar sejak awal'] -> Di dalam Madinah di kawasan yang dikenali dengan nama mereka
+--- p50 zh ---
+# 巴德尔后冲突的战略分析：Banu Qaynuqa 和 Sawiq 探险队
+
+## 课程概述
+
+巴德尔战役胜利后，麦地那及其周边地区的局势发生了变化。该社区面临着内部和外部的挑战，需要认真管理。
+
+本课涵盖迁徙后第二年的两个关键事件：
+- 巴努卡努卡部落违反盟约，进行挑衅，导致围困，并将他们驱逐出麦地那。
+- 萨维克远征是阿布·苏菲扬领导下的古莱什人的报复性袭击，这表明他们更喜欢快速袭击而不是公开战斗，并突显了穆斯林社区的警惕性和快速反应。
+
+这些事件共同说明了保护和统一麦地那的一个重要阶段。
+
+## 课程目的
+
+- 了解早期麦地那如何处理巴德尔之后的内部契约违反和外部袭击。
+- 确定导致Banu Qaynuqa 围困和Sawiq 远征的事件顺序。
+- 对准备情况、条约和社区安全进行实际观察。
+
+> 历史注释：
+> 有关具体细节（例如人数、持续时间和路线）的报告可能因 Seerah 来源而异。这里的叙述遵循众所周知的叙述，没有
+FACTS: ['巴努·卡努卡 (Banu Qaynuqa) 住在麦地那的以他们的名字命名的住宅区。', '巴努卡努卡 (Banu Qaynuqa) 是金匠、军械匠和家用工具制造商的工匠。']
+Q1: 巴努·卡努卡住在哪里？ ['位于麦地那郊区巴努纳迪尔 (Banu Nadir) 之间', '在麦地那的以他们的名字命名的宿舍里', '在麦加天房附近', '从一开始就在海巴尔'] -> 在麦地那的以他们的名字命名的宿舍里
+--- p50 ru ---
+# Стратегический анализ конфликтов после Бадра: Бану Кайнука и экспедиция Савика
+
+## Обзор урока
+
+После победы в битве при Бадре ситуация в Медине и вокруг нее изменилась. Сообщество столкнулось с внутренними и внешними проблемами, которые требовали тщательного решения.
+
+В этом уроке рассматриваются два ключевых события второго года после Хиджры:
+- Нарушение завета племенем Бану Кайнука, их провокации, последующая ос
+FACTS: ['Бану Кайнука жили в Медине в кварталах, известных под своим названием.', 'Бану Кайнука были мастерами, работавшими ювелирами, оружейниками и производителями домашних инструментов.']
+Q1: Где жила Бану Кайнука? ['На окраине Медины среди Бану Надир.', 'В Медине, в кварталах, известных по своему названию.', 'В Мекке возле Каабы', 'В Хайбаре с самого начала'] -> В Медине, в кварталах, известных по своему названию.
+--- p50 sw ---
+# Uchambuzi wa kimkakati wa Migogoro ya Baada ya Badr: Banu Qaynuqa na Msafara wa Sawiq
+
+## Muhtasari wa Somo
+
+Kufuatia ushindi katika Vita vya Badr, hali ndani na nje ya Madina ilibadilika. Jumuiya ilikabiliwa na changamoto za ndani na nje ambazo zilihitaji usimamizi makini.
+
+Somo hili linahusu matukio mawili muhimu katika mwaka wa pili baada ya Hijrah:
+- Kuvunja ahadi kwa kabila la Banu Qaynuqa, uchochezi wao, kuzi
+FACTS: ['Banu Qaynuqa waliishi ndani ya Madinah katika sehemu zinazojulikana kwa jina lao.', 'Banu Qaynuqa walikuwa mafundi wakifanya kazi kama mafundi wa dhahabu, watunza silaha, na watengenezaji wa zana za nyumbani.']
+Q1: Banu Qaynuqa aliishi wapi? ['Kwenye viunga vya Madinah miongoni mwa Banu Nadir', 'Ndani ya Madinah katika sehemu zinazojulikana kwa majina yao', "Huko Makka karibu na Ka'aba", 'Katika Khaybar tangu mwanzo'] -> Ndani ya Madinah katika sehemu zinazojulikana kwa majina yao
+--- p50 es ---
+# Análisis estratégico de los conflictos post-Badr: Banu Qaynuqa y la expedición Sawiq
+
+## Descripción general de la lección
+
+Tras la victoria en la batalla de Badr, la situación en Medina y sus alrededores cambió. La comunidad enfrentó desafíos internos y externos que requerían una gestión cuidadosa.
+
+Esta lección cubre dos eventos clave en el segundo año después de la Hégira:
+- El incumplimiento del pacto por parte
+FACTS: ['Banu Qaynuqa vivía dentro de Medina en barrios conocidos por su nombre.', 'Los Banu Qaynuqa eran artesanos que trabajaban como orfebres, armeros y fabricantes de herramientas domésticas.']
+Q1: ¿Dónde vivía Banu Qaynuqa? ['En las afueras de Medina entre Banu Nadir', 'Dentro de Medina en barrios conocidos por su nombre', "En La Meca cerca de la Ka'bah", 'En Khaybar desde el principio.'] -> Dentro de Medina en barrios conocidos por su nombre
+--- p50 de ---
+# Strategische Analyse von Post-Badr-Konflikten: Banu Qaynuqa und die Sawiq-Expedition
+
+## Lektionsübersicht
+
+Nach dem Sieg in der Schlacht von Badr veränderte sich die Lage in und um Medina. Die Gemeinde sah sich internen und externen Herausforderungen gegenüber, die eine sorgfältige Bewältigung erforderten.
+
+Diese Lektion behandelt zwei Schlüsselereignisse im zweiten Jahr nach der Hijrah:
+- Der Vertragsbruch durch 
+FACTS: ['Die Banu Qaynuqa lebten in Medina in Vierteln, die unter ihrem Namen bekannt waren.', 'Banu Qaynuqa waren Handwerker, die als Goldschmiede, Waffenschmied und Hersteller von Haushaltswerkzeugen arbeiteten.']
+Q1: Wo lebte Banu Qaynuqa? ['Am Rande von Medina, inmitten der Banu Nadir', 'Innerhalb von Medina in Vierteln, die unter ihrem Namen bekannt sind', "In Mekka in der Nähe der Ka'bah", 'In Khaybar von Anfang an'] -> Innerhalb von Medina in Vierteln, die unter ihrem Namen bekannt sind
+--- p50 tr ---
+# Bedir Sonrası Çatışmaların Stratejik Analizi: Banu Qaynuqa ve Sawiq Seferi
+
+## Derse Genel Bakış
+
+Bedir Savaşı'nın kazanılmasının ardından Medine ve çevresinde durum değişti. Topluluk, dikkatli yönetim gerektiren iç ve dış zorluklarla karşı karşıya kaldı.
+
+Bu ders Hicretten sonraki ikinci yılda yaşanan iki önemli olayı kapsamaktadır:
+- Beni Kaynuka kabilesinin ahdini bozması, tahrikleri, kuşatılması ve Medine'den s
+FACTS: ["Banu Kaynuka, Medine'de kendi adlarıyla bilinen mahallelerde yaşıyordu.", 'Banu Qaynuqa kuyumculuk, zırhçılık ve ev aletleri yapımcısı olarak çalışan zanaatkarlardı.']
+Q1: Banu Kaynuka nerede yaşıyordu? ["Medine'nin eteklerinde Banu Nadir arasında", "Medine'de kendi adlarıyla bilinen mahallelerde", "Mekke'de Kabe yakınında", "Başlangıçtan itibaren Hayber'de"] -> Medine'de kendi adlarıyla bilinen mahallelerde
+--- p50 hi ---
+# बद्र के बाद के संघर्षों का रणनीतिक विश्लेषण: बानू कयनुका और साविक अभियान
+
+## पाठ अवलोकन
+
+बद्र की लड़ाई में जीत के बाद, मदीना और उसके आसपास की स्थिति बदल गई। समुदाय को आंतरिक और बाहरी चुनौतियों का सामना करना पड़ा जिनके लिए सावधानीपूर्वक प्रबंधन की आवश्यकता थी।
+
+यह पाठ हिजड़ा के बाद दूसरे वर्ष की दो प्रमुख घटनाओं को शामिल करता है:
+- बानू कयनुका जनजाति द्वारा वाचा का उल्लंघन, उनके उकसावे, परिणामी घेराबंदी, और मदीना से
+FACTS: ['बानू कयनुका मदीना के भीतर उनके नाम से जाने जाने वाले क्वार्टर में रहते थे।', 'बानू कयनुका सुनार, हथियार बनाने वाले और घरेलू उपकरणों के निर्माता के रूप में काम करने वाले कारीगर थे।']
+Q1: बानू कयनुका कहाँ रहते थे? ['मदीना के बाहरी इलाके में बनू नादिर के बीच', 'मदीना के भीतर उनके नाम से जाने जाने वाले क्वार्टर', 'मक्का में काबा के पास', 'ख़ैबर में शुरू से'] -> मदीना के भीतर उनके नाम से जाने जाने वाले क्वार्टर
+--- p50 ur ---
+#بدر کے بعد کے تنازعات کا تزویراتی تجزیہ: بنو قینقاع اور مہم صویق
+
+## سبق کا جائزہ
+
+جنگ بدر میں فتح کے بعد مدینہ اور اس کے اطراف کے حالات بدل گئے۔ کمیونٹی کو اندرونی اور بیرونی چیلنجوں کا سامنا کرنا پڑا جن کے لیے محتاط انتظام کی ضرورت تھی۔
+
+یہ سبق ہجرت کے دوسرے سال کے دو اہم واقعات کا احاطہ کرتا ہے:
+- بنو قینقاع قبیلہ کی طرف سے عہد شکنی، ان کی اشتعال انگیزی، اس کے نتیجے میں محاصرہ، اور ان کی مدینہ سے بے دخلی۔
+- Saviq
+FACTS: ['بنو قینقاع مدینہ کے اندر ان کے نام سے مشہور کوارٹروں میں رہتے تھے۔', 'بنو قینقاع کاریگر تھے جو سنار، زرہ باز اور گھریلو اوزار بنانے کا کام کرتے تھے۔']
+Q1: بنو قینقاع کہاں رہتے تھے؟ ['مدینہ کے مضافات میں بنو نضیر کے درمیان', 'مدینہ کے اندر ان کے نام سے مشہور چوتھائیوں میں', 'مکہ مکرمہ میں خانہ کعبہ کے قریب', 'خیبر میں شروع سے'] -> مدینہ کے اندر ان کے نام سے مشہور چوتھائیوں میں
+--- p50 bn ---
+# বদর-পরবর্তী সংঘর্ষের কৌশলগত বিশ্লেষণ: বনু কাইনুকা এবং সাওক অভিযান
+
+## পাঠ ওভারভিউ
+
+বদরের যুদ্ধে বিজয়ের পর মদীনার আশেপাশের পরিস্থিতির পরিবর্তন ঘটে। সম্প্রদায়টি অভ্যন্তরীণ এবং বাহ্যিক চ্যালেঞ্জের মুখোমুখি হয়েছিল যার জন্য সতর্ক ব্যবস্থাপনার প্রয়োজন ছিল।
+
+এই পাঠটি হিজরতের পরে দ্বিতীয় বছরে দুটি গুরুত্বপূর্ণ ঘটনাকে কভার করে:
+- বনু কাইনুকা গোত্র কর্তৃক চুক্তি ভঙ্গ, তাদের উস্কানি, ফলে অবরোধ এবং মদীনা থেকে তাদের বহিষ্ক
+FACTS: ['বনু কাইনুকা মদীনার মধ্যে তাদের নামে পরিচিত কোয়ার্টারে বসবাস করতেন।', 'বনু কাইনুকা স্বর্ণকার, বর্মবাহী এবং গৃহস্থালীর সরঞ্জাম প্রস্তুতকারী হিসাবে কাজ করত।']
+Q1: বনু কায়নুকা কোথায় থাকতেন? ['মদীনার উপকণ্ঠে বনু নাদিরের মধ্যে', 'মদীনার মধ্যে তাদের নামে পরিচিত কোয়ার্টার', 'মক্কায় কাবার কাছে', 'শুরু থেকেই খায়বারে'] -> মদীনার মধ্যে তাদের নামে পরিচিত কোয়ার্টার
+--- p50 fa ---
+# تحلیل راهبردی درگیری های پس از بدر: بنی قینوقع و غزوه سویق
+
+## مروری بر درس
+
+پس از پیروزی در جنگ بدر، اوضاع مدینه و اطراف آن تغییر کرد. جامعه با چالش های داخلی و خارجی مواجه بود که نیاز به مدیریت دقیق داشت.
+
+این درس دو رویداد کلیدی را در سال دوم پس از هجرت پوشش می دهد:
+- عهدشکنی قبیله بنی قینوقع و تحریکات آنان و محاصره و اخراج آنان از مدینه.
+- لشکرکشی ساویق، یک حمله تلافی جویانه توسط قریش به رهبری ابوسفیان، که نشان
+FACTS: ['بنی قینوقه در مدینه در محله\u200cهایی که به نام آنها معروف است، زندگی می\u200cکردند.', 'بنی قینوقه صنعتگرانی بودند که به عنوان زرگری، زره پوش و سازندگان ابزار خانگی کار می کردند.']
+Q1: بنی قینوقه کجا زندگی می کرد؟ ['در حومه مدینه در میان بنی نضیر', 'در مدینه در محله هایی که به نام آنها معروف است', 'در مکه نزدیک کعبه', 'در خیبر از ابتدا'] -> در مدینه در محله هایی که به نام آنها معروف است
+--- p88 en ---
+# Strategic Consolidation of Arabia in the Ninth Year A.H.
+
+## Lesson Purpose
+- Map how leadership from Madīnah combined daʿwah missions with security expeditions in 9 A.H.
+- Track key emissaries, targeted regions, and outcomes that shaped the Arabian Peninsula.
+
+## Overview
+Following the conquest of Makkah in 8 A.H., the Islamic leadership in Madīnah entered a new phase centered on consolidation and outreach. In 9 A
+FACTS: ['After returning from his long journey that culminated in the conquest of Makkah and the campaigns of Ḥunayn and Ṭāʾif, the Messenger of Allāh ﷺ remained in Madīnah.', 'There he received delegations, dispatched envoys, and appointed callers and teachers.']
+Q1: When did the Messenger of Allah ﷺ return to Madinah after the conquest of Makkah and the campaigns of Hunayn and Ta'if? ['During the closing days of the eighth year after the Hijrah', 'At the beginning of the seventh year after the Hijrah', 'In Muharram of the tenth year after the Hijrah', 'In Ramadan of the ninth year after the Hijrah'] -> During the closing days of the eighth year after the Hijrah
+--- p88 ar ---
+# التثبيت الاستراتيجي للجزيرة في السنة التاسعة للهجرة
+
+## هدف الدرس
+- رسم كيف جمعت القيادة من المدينة بين بعثات الدعوة وسرايا الأمن سنة ٩ هـ.
+- تتبّع الرسل الرئيسيين والمناطق المستهدفة والنتائج التي شكّلت الجزيرة العربية.
+
+## نظرة عامة
+بعد فتح مكة سنة ٨ هـ دخلت القيادة الإسلامية في المدينة مرحلة جديدة محورها التثبيت والانتشار. وفي ٩ هـ استُخدم نهج مزدوج:
+- بعث رسل موثوقين لتعليم الإسلام وتنظيم جمع الصدقة والجزية وتأم
+FACTS: ['بعد عودته من رحلته الطويلة التي خُتمت بفتح مكة وغزوتي حنين والطائف أقام رسول الله ﷺ في المدينة.', 'هناك استقبل الوفود وبعث الرسل وعيّن الدعاة والمعلمين.']
+Q1: متى عاد رسول الله ﷺ إلى المدينة بعد فتح مكة وغزوات حنين والطائف؟ ['في أواخر السنة الثامنة من الهجرة', 'في أول السنة السابعة من الهجرة', 'في محرم من السنة العاشرة من الهجرة', 'في رمضان من السنة التاسعة من الهجرة'] -> في أواخر السنة الثامنة من الهجرة
+--- p88 fr ---
+# Consolidation stratégique de l'Arabie en l'an 9 de l'Hégire
+
+## Objectif de la leçon
+- Cartographier comment le leadership de Médine combina missions de daʿwah et expéditions de sécurité en l'an 9 de l'Hégire.
+- Suivre les émissaires clés, les régions ciblées et les résultats qui façonnèrent la péninsule arabique.
+
+## Vue d'ensemble
+Après la conquête de La Mecque en l'an 8 de l'Hégire, le leadership islamique à Méd
+FACTS: ["Après son retour d'un long voyage qui culmina dans la conquête de La Mecque et les campagnes de Ḥunayn et Ṭāʾif, le Messager d'Allah ﷺ demeura à Médine.", 'Là, il reçut des délégations, envoya des émissaires et nomma des prédicateurs et des enseignants.']
+Q1: Quand le Messager d’Allāh ﷺ revint-il à Madinah après la conquête de Makkah et les campagnes de Ḥunayn et de Ṭāʾif ? ['Durant les derniers jours de la huitième année après l’Hégire', 'Au début de la septième année après l’Hégire', 'En Muḥarram de la dixième année après l’Hégire', 'En Ramaḍān de la neuvième année après l’Hégire'] -> Durant les derniers jours de la huitième année après l’Hégire
+--- p88 id ---
+# Konsolidasi Strategis Arab pada Tahun Kesembilan H.
+
+## Tujuan Pelajaran
+- Memetakan bagaimana kepemimpinan dari Madinah menggabungkan misi dakwah dengan ekspedisi keamanan pada tahun 9 H.
+- Melacak utusan utama, wilayah sasaran, dan hasil yang membentuk Semenanjung Arab.
+
+## Ikhtisar
+Setelah penaklukan Makkah pada tahun 8 H, kepemimpinan Islam di Madinah memasuki fase baru yang berpusat pada konsolidasi dan penjan
+FACTS: ['Setelah kembali dari perjalanan panjangnya yang berpuncak pada penaklukan Makkah dan kampanye Ḥunayn dan Ṭāʾif, Rasulullah ﷺ tetap tinggal di Madīnah.', 'Di sana ia menerima delegasi, mengirim utusan, dan menunjuk penelepon dan guru.']
+Q1: Kapan Rasulullah ﷺ kembali ke Madinah setelah penaklukan Makkah dan kampanye Hunayn dan Thaif? ['Pada hari-hari penutup tahun kedelapan setelah Hijrah', 'Pada awal tahun ketujuh setelah Hijrah', 'Pada bulan Muharram tahun kesepuluh setelah Hijrah', 'Pada bulan Ramadhan tahun kesembilan setelah Hijrah'] -> Pada hari-hari penutup tahun kedelapan setelah Hijrah
+--- p88 ms ---
+# Penggabungan Strategik Tanah Arab pada Tahun Kesembilan Hijrah.
+
+## Tujuan Pelajaran
+- Petakan bagaimana kepimpinan dari Madīnah menggabungkan misi dakwah dengan ekspedisi keselamatan pada 9 A.H.
+- Jejaki utusan utama, kawasan sasaran dan hasil yang membentuk Semenanjung Arab.
+
+## Gambaran Keseluruhan
+Selepas penaklukan Makkah pada tahun 8 Hijrah, kepimpinan Islam di Madinah memasuki fasa baru yang berpaksikan peny
+FACTS: ['Selepas pulang dari perjalanan panjangnya yang memuncak dengan penaklukan Makkah dan kempen Ḥunayn dan Ṭāʾif, Rasulullah ﷺ kekal di Madinah.', 'Di sana dia menerima delegasi, menghantar utusan, dan melantik pemanggil dan guru.']
+Q1: Bilakah Rasulullah ﷺ kembali ke Madinah selepas penaklukan Makkah dan kempen Hunayn dan Taif? ['Pada hari-hari penutup tahun kelapan selepas Hijrah', 'Pada awal tahun ketujuh selepas Hijrah', 'Pada Muharram tahun kesepuluh selepas Hijrah', 'Pada Ramadan tahun kesembilan selepas Hijrah'] -> Pada hari-hari penutup tahun kelapan selepas Hijrah
+--- p88 zh ---
+# 阿拉伯半岛战略整合第九年 A.H.
+
+## 课程目的
+- 绘制回历九年麦地那领导层如何将宣教使命与安全探险结合起来的地图
+- 追踪塑造阿拉伯半岛的关键使者、目标地区和成果。
+
+## 概述
+伊斯兰历 8 年征服麦加后，麦地那的伊斯兰领导层进入了一个以巩固和外展为中心的新阶段。在伊斯兰历 9 日，使用了配对方法：
+- 派遣值得信赖的使者传授伊斯兰教，组织募集施舍（ṣadaqah）和贡品（jizyah），并确保效忠。
+- 派遣军事排 (sarāyā) 结束无法无天的行为，消除偶像崇拜，并解决持续存在的敌意。
+
+这一阶段促进了伊斯兰教在部落中的广泛接受、镇压叛乱以及在麦地那中央领导下出现更加统一的秩序，这与《古兰经》中《古兰经》的描述一致。
+
+---
+
+## 一、征服后战略：新的扩张阶段
+在胡奈因和塔伊夫的胜利以及征服麦加之后，安拉的使者 ﷺ 返回了麦地那。主要战争让位于巩固，其特点是：
+——接待代表团。
+- 派遣特使、教师和来访者
+FACTS: ['真主的使者 ﷺ 结束了最终征服麦加以及胡奈因和塔伊夫战役的长途旅行归来后，仍留在麦地那。', '他在那里接待代表团、派遣使节、任命来访者和教师。']
+Q1: 真主的使者 ﷺ 在征服麦加以及胡奈因和塔伊夫战役后何时返回麦地那？ ['迁徙后第八年的最后几天', '迁徙后第七年年初', '迁徙后第十年的穆哈兰姆 (Muharram)', '迁徙后第九年的斋月'] -> 迁徙后第八年的最后几天
+--- p88 ru ---
+# Стратегическая консолидация Аравии в девятом году хиджры.
+
+## Цель урока
+- Нарисуйте, как руководство Медины совмещало миссии призыва с экспедициями по обеспечению безопасности в 9 году хиджры.
+- Отслеживайте ключевых эмиссаров, целевые регионы и результаты, которые сформировали Аравийский полуостров.
+
+## Обзор
+После завоевания Мекки в 8 году хиджры исламское руководство в Медине вступило в новую фазу, сосредоточен
+FACTS: ['Вернувшись из своего долгого путешествия, кульминацией которого стало завоевание Мекки и кампании Хунайна и Таифа, Посланник Аллаха ﷺ остался в Медине.', 'Там он принимал делегации, отправлял послов, назначал посетителей и учителей.']
+Q1: Когда Посланник Аллаха ﷺ вернулся в Медину после завоевания Мекки и походов Хунайна и Таифа? ['В последние дни восьмого года после хиджры', 'В начале седьмого года после хиджры', 'В Мухарраме десятого года после Хиджры', 'В Рамадан девятого года после Хиджры'] -> В последние дни восьмого года после хиджры
+--- p88 sw ---
+# Ujumuishaji wa Kimkakati wa Uarabuni katika Mwaka wa Tisa A.H.
+
+## Kusudi la Somo
+- Ramani jinsi uongozi kutoka Madīnah ulivyochanganya misheni ya daʿwah na misafara ya usalama mnamo 9 A.H.
+- Fuatilia wajumbe wakuu, maeneo yaliyolengwa, na matokeo yaliyounda Rasi ya Arabia.
+
+## Muhtasari
+Kufuatia kutekwa kwa Makka mnamo mwaka wa 8 A.H., uongozi wa Kiislamu huko Madīnah uliingia katika awamu mpya iliyojikita katika 
+FACTS: ['Baada ya kurejea kutoka katika safari yake ndefu iliyoishia kwa kutekwa Makka na kampeni za Ḥunayn na Ṭāʾif, Mtume wa Mwenyezi Mungu ﷺ alibaki Madīnah.', 'Huko alipokea wajumbe, kutuma wajumbe, na kuwaweka wapigaji simu na walimu.']
+Q1: Ni lini Mtume wa Mwenyezi Mungu ﷺ alirejea Madina baada ya kutekwa Makka na kampeni za Hunayn na Ta'if? ['Katika siku za kufunga mwaka wa nane baada ya Hijrah', 'Mwanzoni mwa mwaka wa saba baada ya Hijrah', 'Katika Muharram ya mwaka wa kumi baada ya Hijrah', 'Katika Ramadhani ya mwaka wa tisa baada ya Hijrah'] -> Katika siku za kufunga mwaka wa nane baada ya Hijrah
+--- p88 es ---
+# Consolidación estratégica de Arabia en el noveno año d.H.
+
+## Propósito de la lección
+- Mapee cómo el liderazgo de Madīnah combinó las misiones daʿwah con expediciones de seguridad en el año 9 A.H.
+- Realice un seguimiento de los emisarios clave, las regiones objetivo y los resultados que dieron forma a la Península Arábiga.
+
+## Descripción general
+Tras la conquista de La Meca en el año 8 d.H., el liderazgo islámic
+FACTS: ['Después de regresar de su largo viaje que culminó con la conquista de La Meca y las campañas de Ḥunayn y Ṭāʾif, el Mensajero de Allāh ﷺ permaneció en Medina.', 'Allí recibió delegaciones, envió enviados y nombró visitantes y maestros.']
+Q1: ¿Cuándo regresó el Mensajero de Allah ﷺ a Medina después de la conquista de La Meca y las campañas de Hunayn y Ta'if? ['Durante los últimos días del octavo año después de la Hégira', 'Al comienzo del séptimo año después de la Hégira', 'En Muharram del décimo año después de la Hégira', 'En el Ramadán del noveno año después de la Hégira'] -> Durante los últimos días del octavo año después de la Hégira
+--- p88 de ---
+# Strategische Konsolidierung Arabiens im neunten Jahr n. Chr.
+
+## Unterrichtszweck
+- Zeichnen Sie auf, wie die Führung von Medina im Jahr 9 n. Chr. Daʿwah-Missionen mit Sicherheitsexpeditionen kombinierte.
+- Verfolgen Sie wichtige Abgesandte, Zielregionen und Ergebnisse, die die Arabische Halbinsel geprägt haben.
+
+## Übersicht
+Nach der Eroberung Mekkas im Jahr 8 n. Chr. trat die islamische Führung in Medina in eine 
+FACTS: ['Nach der Rückkehr von seiner langen Reise, die in der Eroberung von Mekka und den Feldzügen von Ḥunayn und Ṭāʾif gipfelte, blieb der Gesandte Allahs ﷺ in Medina.', 'Dort empfing er Delegationen, entsandte Gesandte und ernannte Besucher und Lehrer.']
+Q1: Wann kehrte der Gesandte Allahs ﷺ nach der Eroberung von Mekka und den Feldzügen von Hunayn und Taif nach Medina zurück? ['In den letzten Tagen des achten Jahres nach der Hijrah', 'Zu Beginn des siebten Jahres nach der Hijrah', 'Im Muharram des zehnten Jahres nach der Hijrah', 'Im Ramadan des neunten Jahres nach der Hijrah'] -> In den letzten Tagen des achten Jahres nach der Hijrah
+--- p88 tr ---
+# Hicri Dokuzuncu Yılda Arabistan'ın Stratejik Güçlendirilmesi.
+
+## Dersin Amacı
+- Medineli liderlerin davet misyonlarını Hicri 9'da güvenlik seferleriyle nasıl birleştirdiğini haritalayın.
+- Arap Yarımadasını şekillendiren önemli temsilcileri, hedeflenen bölgeleri ve sonuçları takip edin.
+
+## Genel Bakış
+Hicri 8'de Mekke'nin fethinin ardından Medine'deki İslami liderlik, konsolidasyon ve yayılma merkezli yeni bir aş
+FACTS: ["Allah'ın Elçisi ﷺ, Mekke'nin fethi ve Huneyn ile Tâif'in seferleriyle sonuçlanan uzun yolculuğundan döndükten sonra Medine'de kaldı.", 'Orada heyetleri kabul etti, elçiler gönderdi ve çağrıcılar ve öğretmenler atadı.']
+Q1: Allah Resulü ﷺ, Mekke'nin fethinden ve Huneyn ve Taif seferlerinden sonra ne zaman Medine'ye döndü? ['Hicretten sonraki sekizinci yılın kapanış günlerinde', 'Hicretten sonraki yedinci yılın başında', 'Hicretin onuncu yılının Muharrem ayında', 'Hicretin dokuzuncu yılının Ramazan ayında'] -> Hicretten sonraki sekizinci yılın kapanış günlerinde
+--- p88 hi ---
+# नौवें वर्ष ए.एच. में अरब का रणनीतिक सुदृढ़ीकरण।
+
+## पाठ का उद्देश्य
+- मानचित्र कैसे मदीना के नेतृत्व ने 9 हिजरी में दावा मिशन को सुरक्षा अभियानों के साथ जोड़ा।
+- प्रमुख दूतों, लक्षित क्षेत्रों और अरब प्रायद्वीप को आकार देने वाले परिणामों को ट्रैक करें।
+
+## अवलोकन
+8 हिजरी में मक्का की विजय के बाद, मदीना में इस्लामी नेतृत्व ने एकीकरण और पहुंच पर केंद्रित एक नए चरण में प्रवेश किया। 9 हिजरी में, एक युग्मित दृष्टिकोण का
+FACTS: ['अपनी लंबी यात्रा से लौटने के बाद, जो मक्का की विजय और ज़ुनैनी और सैफ़ के अभियानों में समाप्त हुई, अल्लाह के दूत ﷺ मदीना में रहे।', 'वहां उन्होंने प्रतिनिधिमंडलों का स्वागत किया, दूत भेजे, और कॉल करने वालों और शिक्षकों को नियुक्त किया।']
+Q1: मक्का की विजय और हुनैन और ताइफ़ के अभियानों के बाद अल्लाह के दूत ﷺ मदीना कब लौटे? ['हिजरत के बाद आठवें वर्ष के समापन दिनों के दौरान', 'हिज्र के बाद सातवें वर्ष की शुरुआत में', 'हिज्र के बाद दसवें वर्ष के मुहर्रम में', 'हिजरत के बाद नौवें वर्ष के रमज़ान में'] -> हिजरत के बाद आठवें वर्ष के समापन दिनों के दौरान
+--- p88 ur ---
+# نویں سال ہجری میں عرب کا تزویراتی استحکام
+
+## سبق کا مقصد
+- نقشہ بنائیں کہ مدینہ کی قیادت نے 9 ہجری میں دعوتی مشن کو حفاظتی مہمات کے ساتھ کس طرح جوڑ دیا۔
+- کلیدی سفیروں، ھدف شدہ علاقوں اور جزیرہ نما عرب کی شکل دینے والے نتائج کا سراغ لگائیں۔
+
+## جائزہ
+8 ہجری میں فتح مکہ کے بعد، مدینہ میں اسلامی قیادت ایک نئے مرحلے میں داخل ہوئی جس کا مرکز استحکام اور رسائی پر تھا۔ 9 ہجری میں، ایک جوڑا طریقہ استعمال کیا گیا تھا:
+- ا
+FACTS: ['اپنے طویل سفر سے واپسی کے بعد جو فتح مکہ اور حنین اور طائف کی مہمات پر اختتام پذیر ہوا، رسول اللہ صلی اللہ علیہ وسلم مدینہ منورہ میں ہی رہے۔', 'وہاں اس نے وفود وصول کیے، ایلچی روانہ کیے، اور کال کرنے والے اور اساتذہ مقرر کیے تھے۔']
+Q1: فتح مکہ اور حنین اور طائف کی مہمات کے بعد رسول اللہ صلی اللہ علیہ وسلم کب مدینہ واپس آئے؟ ['ہجری کے بعد آٹھویں سال کے اختتامی دنوں میں', 'ہجری کے بعد ساتویں سال کے شروع میں', 'ہجری کے بعد دسویں سال کے محرم میں', 'ہجری کے بعد نویں سال کے رمضان میں'] -> ہجری کے بعد آٹھویں سال کے اختتامی دنوں میں
+--- p88 bn ---
+# নবম বছরে আরবের কৌশলগত একীকরণ
+
+## পাঠের উদ্দেশ্য
+- 9 হিজরিতে মদীনার নেতৃত্ব কীভাবে নিরাপত্তা অভিযানের সাথে দাওয়াহ মিশনকে একত্রিত করেছিল তা মানচিত্র করুন।
+- মূল দূত, লক্ষ্যযুক্ত অঞ্চল এবং আরব উপদ্বীপকে আকৃতি দেওয়ার ফলাফলগুলি ট্র্যাক করুন৷
+
+## ওভারভিউ
+8 হিজরিতে মক্কা বিজয়ের পর, মদীনায় ইসলামী নেতৃত্ব একীভূতকরণ এবং প্রচারের উপর কেন্দ্রীভূত একটি নতুন পর্যায়ে প্রবেশ করে। 9 হিজরিতে, একটি জোড়া পদ্ধতি ব্যবহার করা হয়েছ
+FACTS: ['মক্কা বিজয় এবং হুনাইন ও তাফাফের অভিযানে পরিণত হওয়া দীর্ঘ সফর থেকে ফিরে আসার পর আল্লাহর রাসূল ﷺ মদীনায় থেকে যান।', 'সেখানে তিনি প্রতিনিধিদল গ্রহণ করেন, দূত প্রেরণ করেন এবং আহ্বানকারী ও শিক্ষক নিয়োগ করেন।']
+Q1: মক্কা বিজয় এবং হুনাইন ও তায়েফ অভিযানের পর আল্লাহর রাসূল ﷺ কখন মদীনায় ফিরে আসেন? ['হিজরতের পর অষ্টম বর্ষের শেষ দিনগুলোতে', 'হিজরতের পর সপ্তম বছরের শুরুতে', 'হিজরতের পর দশম বছরের মহররমে', 'হিজরতের পর নবম বছরের রমজানে'] -> হিজরতের পর অষ্টম বর্ষের শেষ দিনগুলোতে
+--- p88 fa ---
+# تحکیم راهبردی عربستان در سال نهم هجری قمری
+
+## هدف درس
+- ترسیم کنید که رهبری مدینه چگونه مأموریت های دعوت را با لشکرکشی های امنیتی در سال 9 هجری ترکیب کرد.
+- فرستادگان کلیدی، مناطق مورد هدف و نتایجی را که شبه جزیره عربستان را شکل دادند، ردیابی کنید.
+
+## بررسی اجمالی
+پس از فتح مکه در سال 8 هجری قمری، رهبری اسلامی در مدینه وارد مرحله جدیدی شد که محور آن تحکیم و گسترش بود. در سال 9 هجری از رویکرد زوجی استفاده شد:
+- اع
+FACTS: ['رسول خدا صلی الله علیه و آله پس از بازگشت از سفر طولانی خود که به فتح مکه و غزوه های حنین و طائف ختم شد، در مدینه ماند.', 'در آنجا هیأت\u200cهایی را پذیرفت، فرستادگانی فرستاد و دعوت\u200cکنندگان و معلمانی را منصوب کرد.']
+Q1: رسول خدا (ص) پس از فتح مکه و غزوه حنین و طائف چه زمانی به مدینه بازگشت؟ ['در روزهای پایانی سال هشتم پس از هجرت', 'در آغاز سال هفتم پس از هجرت', 'در محرم سال دهم بعد از هجرت', 'در رمضان سال نهم بعد از هجرت'] -> در روزهای پایانی سال هشتم پس از هجرت

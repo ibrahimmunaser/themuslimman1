@@ -9,6 +9,7 @@ import 'package:seerah_app/l10n/salah_phrases.dart';
 import '../models/dua.dart';
 import '../models/prayer_alert_mode.dart';
 import '../models/prayer_day_times.dart';
+import '../models/prayer_response.dart';
 import '../models/prayer_settings.dart';
 import '../models/salah_prayer.dart';
 import '../models/scheduled_reminder.dart';
@@ -169,6 +170,15 @@ class PrayerSchedulerService {
   /// How long after a prayer enters the missed-prayer follow-up fires,
   /// provided the prayer window is still open at that point.
   static const Duration followUpDelay = Duration(minutes: 20);
+
+  /// True when the user already answered, declined, or completed [prayer]
+  /// on the day of [prayerTime]. That call must not be scheduled again.
+  bool _callAlreadySettled(SalahPrayer prayer, DateTime prayerTime) {
+    if (repository.isPrayerCompleted(prayerTime, prayer)) return true;
+    final response = repository.prayerResponse(prayerTime, prayer);
+    return response == PrayerResponseState.answered ||
+        response == PrayerResponseState.declined;
+  }
 
   /// How long after the final scheduled prayer the refresh safety
   /// notification fires (only if no reschedule happened by then).
@@ -334,6 +344,9 @@ class PrayerSchedulerService {
       if (settings.alertFor(prayer.name) == PrayerAlertMode.silent) {
         continue;
       }
+      // Answer and Decline already settled this prayer. A later reschedule
+      // must not put the "you have not answered" call back on the clock.
+      if (_callAlreadySettled(prayer, prayerTime)) continue;
       final followUpAt = prayerTime.add(followUpDelay);
       if (nextPrayerTime == null ||
           !followUpAt.isAfter(current) ||

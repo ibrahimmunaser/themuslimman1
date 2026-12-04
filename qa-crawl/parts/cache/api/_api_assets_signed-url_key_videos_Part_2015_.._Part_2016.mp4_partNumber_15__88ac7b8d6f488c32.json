@@ -1,0 +1,1 @@
+{"path": "/api/assets/signed-url?key=videos/Part%2015/../Part%2016.mp4&partNumber=15", "status": 400, "headers": {"content-type": "application/json", "cache-control": "private, no-store", "x-vercel-cache": "MISS"}, "body": "{\"error\":\"Invalid key\"}", "fetched_at": 1796057392.95554}

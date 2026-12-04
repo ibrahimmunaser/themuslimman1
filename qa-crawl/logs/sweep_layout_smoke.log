@@ -1,0 +1,400 @@
+Resolving dependencies...
+Downloading packages...
+  adhan_dart 2.0.1 (2.0.2 available)
+  archive 4.0.9 (4.7.1 available)
+  async 2.12.0 (2.13.1 available)
+  cached_network_image 3.4.1 (4.0.7 available)
+  cached_network_image_platform_interface 4.1.1 (5.0.4 available)
+  cached_network_image_web 1.3.1 (2.0.5 available)
+  checked_yaml 2.0.3 (2.0.4 available)
+  chewie 1.12.1 (1.18.1 available)
+  cli_util 0.4.2 (0.6.2 available)
+  clock 1.1.2 (1.1.3 available)
+  cross_file 0.3.5+4 (0.4.0 available)
+  crypto 3.0.7 (3.0.8 available)
+  cupertino_icons 1.0.8 (2.0.0 available)
+  dbus 0.7.12 (0.8.1 available)
+  device_info_plus 12.4.0 (13.3.0 available)
+  device_info_plus_platform_interface 7.0.3 (8.1.0 available)
+  dio 5.9.2 (5.11.1 available)
+  dio_web_adapter 2.1.2 (2.2.2 available)
+  flutter_cache_manager 3.4.1 (3.5.0 available)
+  flutter_lints 5.0.0 (6.0.0 available)
+  flutter_local_notifications 19.5.0 (23.0.4 available)
+  flutter_local_notifications_linux 6.0.0 (9.0.0 available)
+  flutter_local_notifications_platform_interface 9.1.0 (13.0.0 available)
+  flutter_local_notifications_windows 1.0.3 (4.0.1 available)
+  flutter_markdown_plus 1.0.7 (1.0.12 available)
+  flutter_native_splash 2.4.6 (2.4.8 available)
+  flutter_riverpod 2.6.1 (3.5.0 available)
+  flutter_secure_storage 9.2.4 (11.2.0 available)
+  flutter_secure_storage_linux 1.2.3 (3.0.3 available)
+  flutter_secure_storage_macos 3.1.3 (4.0.0 available)
+  flutter_secure_storage_platform_interface 1.1.2 (2.1.1 available)
+  flutter_secure_storage_web 1.2.1 (2.1.1 available)
+  flutter_secure_storage_windows 3.1.2 (4.2.2 available)
+  flutter_shaders 0.1.3 (0.1.5 available)
+  geocoding 4.0.0 (5.0.1 available)
+  geocoding_android 4.0.1 (5.1.0 available)
+  geocoding_platform_interface 3.2.0 (5.0.0 available)
+  geolocator 14.0.2 (14.1.2 available)
+  geolocator_linux 0.2.4 (0.2.6 available)
+  go_router 14.8.1 (18.1.4 available)
+  google_fonts 6.3.2 (9.0.0 available)
+  gsettings 0.2.8 (0.2.9 available)
+  html 0.15.6 (0.15.7 available)
+  image 4.8.0 (4.13.1 available)
+  in_app_purchase 3.3.0 (3.3.1 available)
+  in_app_purchase_android 0.5.2 (0.5.5 available)
+  in_app_purchase_platform_interface 1.4.0 (1.4.1 available)
+  in_app_purchase_storekit 0.4.4 (0.4.17 available)
+  intl 0.20.2 (0.20.3 available)
+  js 0.6.7 (0.7.2 available)
+  json_annotation 4.9.0 (4.12.0 available)
+  lints 5.1.1 (6.1.0 available)
+  markdown 7.3.0 (7.3.1 available)
+  matcher 0.12.19 (0.12.20 available)
+  material_color_utilities 0.13.0 (0.13.1 available)
+  meta 1.18.0 (1.19.0 available)
+  mime 2.0.0 (2.1.0 available)
+  octo_image 2.1.0 (2.1.5 available)
+  package_info_plus 9.0.1 (10.2.2 available)
+  package_info_plus_platform_interface 3.2.1 (4.1.0 available)
+  path_provider_android 2.2.19 (2.3.1 available)
+  path_provider_foundation 2.4.2 (2.6.0 available)
+  path_provider_linux 2.2.1 (2.2.2 available)
+  path_provider_platform_interface 2.1.2 (2.1.3 available)
+  petitparser 6.1.0 (7.1.0 available)
+  platform 3.1.6 (3.2.0 available)
+  posix 6.5.0 (6.5.4 available)
+  riverpod 2.6.1 (3.5.0 available)
+  sentry 10.6.0 (10.7.0 available)
+  sentry_flutter 10.6.0 (10.7.0 available)
+  share_plus 12.0.2 (13.3.1 available)
+  share_plus_platform_interface 6.1.0 (7.2.0 available)
+  shared_preferences 2.5.3 (2.5.6 available)
+  shared_preferences_android 2.4.13 (2.5.5 available)
+  shared_preferences_foundation 2.5.4 (2.6.2 available)
+  shared_preferences_platform_interface 2.4.1 (2.4.2 available)
+  shimmer 3.0.0 (4.0.0 available)
+  source_span 1.10.1 (1.10.2 available)
+  sqflite 2.4.2 (2.4.6 available)
+  sqflite_android 2.4.1 (2.4.6 available)
+  sqflite_common 2.5.5 (2.5.17 available)
+  sqflite_darwin 2.4.2 (2.4.6 available)
+  sqflite_platform_interface 2.4.0 (2.4.4 available)
+  stack_trace 1.12.1 (1.12.2 available)
+  synchronized 3.3.1 (3.6.1+1 available)
+  test_api 0.7.11 (0.7.15 available)
+  timezone 0.10.1 (0.11.2 available)
+  url_launcher 6.3.2 (6.3.3 available)
+  url_launcher_android 6.3.32 (6.3.35 available)
+  url_launcher_ios 6.4.1 (6.4.2 available)
+  url_launcher_linux 3.2.2 (3.2.3 available)
+  url_launcher_macos 3.2.5 (3.2.6 available)
+  url_launcher_windows 3.1.5 (3.1.6 available)
+  uuid 4.5.3 (4.6.0 available)
+  vector_math 2.2.0 (2.4.4 available)
+  video_player 2.10.1 (2.14.1 available)
+  video_player_android 2.8.15 (2.13.0 available)
+  video_player_avfoundation 2.8.4 (2.12.5 available)
+  video_player_platform_interface 6.6.0 (6.9.0 available)
+  vm_service 14.3.1 (15.4.0 available)
+  wakelock_plus 1.4.0 (1.8.2 available)
+  wakelock_plus_platform_interface 1.3.0 (1.7.0 available)
+  web 1.1.1 (1.1.2 available)
+  webview_flutter 4.13.0 (4.14.1 available)
+  webview_flutter_android 4.10.1 (4.14.1 available)
+  webview_flutter_platform_interface 2.14.0 (2.15.1 available)
+  webview_flutter_wkwebview 3.23.0 (3.27.2 available)
+  win32 5.13.0 (6.4.0 available)
+  win32_registry 2.1.0 (3.0.3 available)
+  xml 6.5.0 (7.1.0 available)
+  yaml 3.1.3 (3.1.4 available)
+Got dependencies!
+111 packages have newer versions incompatible with dependency constraints.
+Try `flutter pub outdated` for more information.
+Launching qa_harness/sweep_main.dart on sdk gphone64 x86 64 in debug mode...
+Running Gradle task 'assembleDebug'...                          
+Running Gradle task 'assembleDebug'...                             43.5s
+√ Built build\app\outputs\flutter-apk\app-debug.apk
+Installing build\app\outputs\flutter-apk\app-debug.apk...        2,116ms
+I/FlutterActivityAndFragmentDelegate( 6989): If you are attempting to set --enable-dart-profiling via Intent extras to launch a Flutter component outside of using the Flutter CLI, note that support for setting engine flags on Android via Intent will soon be dropped; see https://github.com/flutter/flutter/issues/180686 for more information on this breaking change. To migrate, set --enable-dart-profiling or any other flags specified via Intent extras on the command line instead or see https://github.com/flutter/flutter/blob/main/docs/engine/Flutter-Android-Engine-Flags.md for alternative methods.
+D/FlutterJNI( 6989): Beginning load of flutter...
+D/FlutterJNI( 6989): flutter (null) was loaded normally!
+I/flutter ( 6989): [IMPORTANT:flutter/shell/common/shell.cc(528)] [Action Required]: Impeller opt-out deprecated.
+I/flutter ( 6989):     The application opted out of Impeller by either using the
+I/flutter ( 6989):     `--no-enable-impeller` flag or the
+I/flutter ( 6989):     `io.flutter.embedding.android.EnableImpeller` `AndroidManifest.xml` entry.
+I/flutter ( 6989):     These options are going to go away in an upcoming Flutter release. Remove
+I/flutter ( 6989):     the explicit opt-out. If you need to opt-out, please report a bug describing
+I/flutter ( 6989):     the issue.
+I/flutter ( 6989): 
+I/flutter ( 6989):     https://github.com/flutter/flutter/issues/new?template=02_bug.yml
+I/flutter ( 6989): 
+D/FlutterGeolocator( 6989): Attaching Geolocator to activity
+D/FlutterRenderer( 6989): Width is zero. 0,0
+Syncing files to device sdk gphone64 x86 64...                  
+W/HWUI    ( 6989): Unknown dataspace 0
+W/uslimman.seerah( 6989): Verification of void com.baseflow.geolocator.GeolocatorLocationService.obtainWakeLocks(com.baseflow.geolocator.location.ForegroundNotificationOptions) took 141.038ms (623.94 bytecodes/s) (3560B approximate peak alloc)
+D/FlutterGeolocator( 6989): Creating service.
+D/FlutterGeolocator( 6989): Binding to location service.
+I/Choreographer( 6989): Skipped 59 frames!  The application may be doing too much work on its main thread.
+I/uslimman.seerah( 6989): Compiler allocated 5174KB to compile void android.view.ViewRootImpl.performTraversals()
+I/WindowExtensionsImpl( 6989): Initializing Window Extensions, vendor API level=6, activity embedding enabled=true
+D/FlutterRenderer( 6989): Width is zero. 0,0
+D/FlutterJNI( 6989): Sending viewport metrics to the engine.
+W/HWUI    ( 6989): Failed to choose config with EGL_SWAP_BEHAVIOR_PRESERVED, retrying without...
+W/HWUI    ( 6989): Failed to initialize 101010-2 format, error = EGL_SUCCESS
+Syncing files to device sdk gphone64 x86 64...                   1,104ms
+
+Flutter run key commands.
+r Hot reload. 
+R Hot restart.
+h List all available interactive commands.
+d Detach (terminate "flutter run" but leave application running).
+c Clear the screen
+q Quit (terminate the application on the device).
+
+A Dart VM Service on sdk gphone64 x86 64 is available at: http://127.0.0.1:25081/xX6tuqRuark=/
+The Flutter DevTools debugger and profiler on sdk gphone64 x86 64 is available at: http://127.0.0.1:25081/xX6tuqRuark=/devtools/?uri=ws://127.0.0.1:25081/xX6tuqRuark=/ws
+I/Gralloc4( 6989): mapper 4.x is not supported
+D/FlutterGeolocator( 6989): Geolocator foreground service connected
+D/FlutterGeolocator( 6989): Initializing Geolocator services
+D/FlutterGeolocator( 6989): Flutter engine connected. Connected engine count 1
+D/FlutterJNI( 6989): Sending viewport metrics to the engine.
+I/Choreographer( 6989): Skipped 84 frames!  The application may be doing too much work on its main thread.
+D/ProfileInstaller( 6989): Installing profile for com.themuslimman.seerah
+W/WindowOnBackDispatcher( 6989): sendCancelIfRunning: isInProgress=false callback=io.flutter.embedding.android.FlutterActivity$1@6e5b1e
+I/flutter ( 6989): [AppLog][info] Notification environment {notifications_permitted: true, exact_alarms_available: true, notifications_enabled_setting: true, call_screen_enabled: true, dua_enabled: false, platform: android}
+D/EGL_emulation( 6989): app_time_stats: avg=113.03ms min=10.54ms max=364.14ms count=12
+W/BillingClient( 6989): getSkuDetails() failed for queryProductDetailsAsync. Response code: 2
+W/BillingClient( 6989): getSkuDetails() failed for queryProductDetailsAsync. Response code: 2
+I/flutter ( 6989): [IAP] products not found in store: [seerah_monthly_individual, seerah_monthly_family, seerah_lifetime_individual, seerah_lifetime_family, com.themuslimman.seerah.monthly.individual, com.themuslimman.seerah.monthly.family, com.themuslimman.seerah.lifetime.individual, com.themuslimman.seerah.lifetime.family]
+D/EGL_emulation( 6989): app_time_stats: avg=80.00ms min=28.34ms max=160.97ms count=13
+D/EGL_emulation( 6989): app_time_stats: avg=103.21ms min=43.23ms max=278.11ms count=10
+I/flutter ( 6989): [AppLog][info] Reminders rescheduled {total_scheduled: 80, primary_count: 33, snooze_count: 0, follow_up_count: 33, voluntary_requested: 13, voluntary_scheduled: 13, dua_enabled: false, dua_requested: 0, dua_scheduled: 0, dua_full_screen: false, dua_times: 1, dua_anchor: maghrib, dua_lead_minutes: 40, dua_custom_minute: null, next_dua_minutes_from_now: null, pending_cap: null}
+I/flutter ( 6989): [AppLog][info] Salah controller ready {boot_ms: 4815}
+W/LibraryVersion( 6989): Failed to get app version for libraryName: shared-installation-id
+W/LibraryVersion( 6989): Failed to get app version for libraryName: shared-remote-config
+D/MLKit RemoteConfigRestC( 6989): Got remote config.
+D/nativeloader( 6989): Load /data/app/~~625Bod5goHerz7pNmlpaWQ==/com.themuslimman.seerah-Q62p-EDndVKCBsk6nLl3Xg==/base.apk!/lib/x86_64/libtranslate_jni.so using ns clns-7 from class loader (caller=/data/app/~~625Bod5goHerz7pNmlpaWQ==/com.themuslimman.seerah-Q62p-EDndVKCBsk6nLl3Xg==/base.apk!classes23.dex): ok
+I/native  ( 6989): I0000 00:00:1796058175.846152    7109 package.cc:81] Load: No checksum: /data/user/0/com.themuslimman.seerah/no_backup/com.google.mlkit.translate.models/ar_en/merged_dict_ar_en_25_both.bin
+I/native  ( 6989): I0000 00:00:1796058175.916444    7109 package.cc:81] Load: No checksum: /data/user/0/com.themuslimman.seerah/no_backup/com.google.mlkit.translate.models/ar_en/merged_dict_ar_en_25_from_en.bin
+I/native  ( 6989): I0000 00:00:1796058175.917220    7109 package.cc:81] Load: No checksum: /data/user/0/com.themuslimman.seerah/no_backup/com.google.mlkit.translate.models/ar_en/merged_dict_ar_en_25_update.bin
+E/native  ( 6989): E0000 00:00:1796058175.922121    7109 varwidtharray.h:243] Unable to mlock filter data: -1
+E/native  ( 6989): E0000 00:00:1796058175.922439    7109 varwidtharray.h:243] Unable to mlock filter data: -1
+E/native  ( 6989): E0000 00:00:1796058175.922464    7109 varwidtharray.h:243] Unable to mlock filter data: -1
+I/native  ( 6989): I0000 00:00:1796058175.922482    7109 offline_lm_approx_map.cc:47] 3518384 bytes actually loaded.
+W/native  ( 6989): W0000 00:00:1796058175.930196    7109 universal_preproc_segment_mobile.cc:39] unknown argument: 'SAFT_SLIM'
+W/native  ( 6989): W0000 00:00:1796058175.930303    7109 universal_preproc_segment_mobile.cc:39] unknown argument: 'SAFT_SLIM'
+W/native  ( 6989): W0000 00:00:1796058175.930398    7109 universal_preproc_segment_mobile.cc:39] unknown argument: 'SAFT_SLIM'
+W/native  ( 6989): W0000 00:00:1796058175.930437    7109 universal_preproc_segment_mobile.cc:39] unknown argument: 'SAFT_SLIM'
+I/native  ( 6989): I0000 00:00:1796058175.939810    7109 offline_feature_functions.cc:109] offline lm loaded for language: ARABIC
+I/native  ( 6989): I0000 00:00:1796058175.939913    7109 offline_feature_functions.cc:109] offline lm loaded for language: ARABIC
+I/native  ( 6989): I0000 00:00:1796058175.939951    7109 offline_feature_functions.cc:109] offline lm loaded for language: ARABIC
+I/native  ( 6989): I0000 00:00:1796058175.939978    7109 offline_feature_functions.cc:109] offline lm loaded for language: ARABIC
+I/native  ( 6989): I0000 00:00:1796058175.962799    7109 inference_session_encoder_util.cc:86] Creating sessions for 4 pipelines...
+I/native  ( 6989): I0000 00:00:1796058175.962897    7109 inference_session_encoder_util.cc:90] Creating session for pipeline 'encoder_embed_ids_0'...
+I/tflite  ( 6989): Initialized TensorFlow Lite runtime.
+I/tflite  ( 6989): Created TensorFlow Lite XNNPACK delegate for CPU.
+I/native  ( 6989): I0000 00:00:1796058175.968734    7109 inference_session_encoder_util.cc:90] Creating session for pipeline 'encoder_swizzled_birnn_0'...
+I/native  ( 6989): I0000 00:00:1796058175.971859    7109 inference_session_encoder_util.cc:90] Creating session for pipeline 'encoder_swizzled_birnn_1'...
+I/native  ( 6989): I0000 00:00:1796058175.974605    7109 inference_session_encoder_util.cc:90] Creating session for pipeline 'encoder_swizzled_birnn_2'...
+I/native  ( 6989): I0000 00:00:1796058175.975369    7109 decoder.cc:121] Creating decoder
+I/native  ( 6989): I0000 00:00:1796058175.975433    7109 inference_session_encoder_util.cc:86] Creating sessions for 3 pipelines...
+I/native  ( 6989): I0000 00:00:1796058175.975455    7109 inference_session_encoder_util.cc:90] Creating session for pipeline 'decoder_init_0'...
+I/native  ( 6989): I0000 00:00:1796058175.976871    7109 inference_session_encoder_util.cc:90] Creating session for pipeline 'decoder_step_embed_ids_0'...
+I/native  ( 6989): I0000 00:00:1796058175.978131    7109 inference_session_encoder_util.cc:90] Creating session for pipeline 'decoder_step_0'...
+W/native  ( 6989): W0000 00:00:1796058175.994580    7109 preproc_subsentence_splitter.cc:274] Option 'split_hierarchically' is ignored.
+I/native  ( 6989): I0000 00:00:1796058176.005100    7109 wordpiece_preprocessor.cc:48] Model loaded from pb string. Verifying symbols.
+I/native  ( 6989): I0000 00:00:1796058176.006092    7109 wordpiece_preprocessor.cc:83] Symbols=5998 chars=401
+I/native  ( 6989): I0000 00:00:1796058176.006295    7109 preproc_subsentence_splitter.cc:342] Final todo: upp_offline:b2a:lc:subsentence_splitter_tokenizer
+W/native  ( 6989): W0000 00:00:1796058176.014838    7109 preproc_subsentence_splitter.cc:274] Option 'split_hierarchically' is ignored.
+I/native  ( 6989): I0000 00:00:1796058176.028801    7109 wordpiece_preprocessor.cc:48] Model loaded from pb string. Verifying symbols.
+I/native  ( 6989): I0000 00:00:1796058176.029691    7109 wordpiece_preprocessor.cc:83] Symbols=5998 chars=401
+I/native  ( 6989): I0000 00:00:1796058176.031227    7109 preproc_subsentence_splitter.cc:342] Final todo: upp_offline:b2a:lc:subsentence_splitter_tokenizer
+I/native  ( 6989): I0000 00:00:1796058176.036117    7109 wordpiece_preprocessor.cc:48] Model loaded from pb string. Verifying symbols.
+I/native  ( 6989): I0000 00:00:1796058176.036764    7109 wordpiece_preprocessor.cc:83] Symbols=5998 chars=401
+I/native  ( 6989): I0000 00:00:1796058176.045807    7109 wordpiece_preprocessor.cc:48] Model loaded from pb string. Verifying symbols.
+I/native  ( 6989): I0000 00:00:1796058176.046284    7109 wordpiece_preprocessor.cc:83] Symbols=3998 chars=401
+I/native  ( 6989): I0000 00:00:1796058176.049253    7109 uniform_model.cc:316] Instantiating UniformModel for language=en src_script= tgt_script= top_k=1 model_store= version=, method_type=METHOD_UNSPECIFIED service=translate_ondevice model_path= resource_to_file_handle_map.size=0 rapid_response=
+I/native  ( 6989): I1130 12:02:56.049948    7109 builtin.cc:17] Registering prefix: /memfile//
+I/native  ( 6989): I1130 12:02:56.049999    7109 builtin.cc:17] Registering prefix: /memfile//
+I/native  ( 6989): I1130 12:02:56.050351    7109 icutranslitruleloader.cc:52] Mounting default icu rules
+I/native  ( 6989): I1130 12:02:56.050821    7109 uniform_model.cc:66] Read the config for 85 input language-scripts from: /memfile/nlp/sweet/translit/api/config/default.binarypb
+I/native  ( 6989): I1130 12:02:56.050889    7109 uniform_model.cc:66] Read the config for 4 input language-scripts from: /memfile/nlp/sweet/translit/api/config/translate_ondevice.binarypb
+I/native  ( 6989): I1130 12:02:56.051272    7109 uniform_model.cc:316] Instantiating UniformModel for language=ar src_script= tgt_script= top_k=1 model_store= version=, method_type=METHOD_UNSPECIFIED service=translate_ondevice model_path= resource_to_file_handle_map.size=0 rapid_response=
+I/native  ( 6989): I1130 12:02:56.051325    7109 uniform_model.cc:66] Read the config for 85 input language-scripts from: /memfile/nlp/sweet/translit/api/config/default.binarypb
+I/native  ( 6989): I1130 12:02:56.051348    7109 uniform_model.cc:66] Read the config for 4 input language-scripts from: /memfile/nlp/sweet/translit/api/config/translate_ondevice.binarypb
+W/pool-9-thread-1( 6989): type=1400 audit(0.0:128): avc:  denied  { read } for  name="version" dev="proc" ino=4026532032 scontext=u:r:untrusted_app:s0:c213,c256,c512,c768 tcontext=u:object_r:proc_version:s0 tclass=file permissive=0 app=com.themuslimman.seerah
+I/native  ( 6989): I1130 12:02:56.051921    7109 uniform_model.cc:151] Resolved Method Type: METHOD_FST
+I/native  ( 6989): I1130 12:02:56.052796    7109 uniform_model.cc:316] Instantiating UniformModel for language=ar src_script= tgt_script= top_k=1 model_store= version=, method_type=METHOD_UNSPECIFIED service=translate_ondevice model_path= resource_to_file_handle_map.size=0 rapid_response=
+I/native  ( 6989): I1130 12:02:56.053070    7109 uniform_model.cc:66] Read the config for 85 input language-scripts from: /memfile/nlp/sweet/translit/api/config/default.binarypb
+I/native  ( 6989): I1130 12:02:56.053097    7109 uniform_model.cc:66] Read the config for 4 input language-scripts from: /memfile/nlp/sweet/translit/api/config/translate_ondevice.binarypb
+I/native  ( 6989): I1130 12:02:56.053446    7109 uniform_model.cc:151] Resolved Method Type: METHOD_FST
+I/native  ( 6989): I1130 12:02:56.053499    7109 uniform_model.cc:316] Instantiating UniformModel for language=ar src_script= tgt_script= top_k=1 model_store=compact version=, method_type=METHOD_UNSPECIFIED service=translate_ondevice model_path=/data/user/0/com.themuslimman.seerah/no_backup/com.google.mlkit.translate.models/ar_en/translit_ar resource_to_file_handle_map.size=0 rapid_response=
+I/native  ( 6989): I1130 12:02:56.053527    7109 uniform_model.cc:66] Read the config for 85 input language-scripts from: /memfile/nlp/sweet/translit/api/config/default.binarypb
+I/native  ( 6989): I1130 12:02:56.053559    7109 uniform_model.cc:66] Read the config for 4 input language-scripts from: /memfile/nlp/sweet/translit/api/config/translate_ondevice.binarypb
+I/native  ( 6989): I1130 12:02:56.053886    7109 uniform_model.cc:151] Resolved Method Type: METHOD_FST
+I/native  ( 6989): I1130 12:02:56.053906    7109 uniform_model.cc:235] Resolved Model Path: /data/user/0/com.themuslimman.seerah/no_backup/com.google.mlkit.translate.models/ar_en/translit_ar
+I/native  ( 6989): I1130 12:02:56.053948    7109 fst_translit_model.cc:88] Loading decoder from: /data/user/0/com.themuslimman.seerah/no_backup/com.google.mlkit.translate.models/ar_en/translit_ar/model.fst
+I/native  ( 6989): I1130 12:02:56.085098    7109 fst_decoder.cc:205] Loaded FST #0 with 24589 states (inverted: true).
+I/native  ( 6989): I1130 12:02:56.090449    7109 dictionary.cc:274] Dictionary build date: 20191024
+D/native  ( 6989): I1130 12:02:56.106598    7109 mergeddicttrans.cc:1860] The current system has NMT.
+D/native  ( 6989): I1130 12:02:56.106692    7109 mergeddicttrans.cc:1866] Sentence #0: Near New York City, New York
+D/native  ( 6989): I1130 12:02:56.106817    7109 mergeddicttrans.cc:1918] To be translated by NMT.
+I/native  ( 6989): I1130 12:02:56.151944    7109 mergeddicttrans.cc:1827] Sentence #0: Near New York City, New York
+I/native  ( 6989): I1130 12:02:56.152036    7109 mergeddicttrans.cc:1828] 
+I/native  ( 6989): Source language: en, target language: ar
+I/native  ( 6989): 
+I/native  ( 6989): Has period trick: 0
+I/native  ( 6989): 
+I/native  ( 6989): Full translation: بالقرب من مدينة نيويورك، نيويورك
+I/native  ( 6989): Translate Instance: 
+I/native  ( 6989): Query (raw): Near New York City, New York
+I/native  ( 6989): Query (after preprocess): near new york city , new york
+I/native  ( 6989): Query ids (after tokenizer): 461 105 2587 290 4 105 2587 2
+I/native  ( 6989): Translation ids: 1355 6 790 1553 125 1106 3 1553 125 1106 2
+I/native  ( 6989): Translation (after detokenizer): بالقرب من مدينة نيويورك , نيويورك
+I/native  ( 6989): Alignment probability:
+I/native  ( 6989): 	بالقرب	من	مدينة	نيويورك	,	نيويورك
+I/native  ( 6989): near	0.729412	0.321569	0.0156863	0.00653595	0.0117647	0.00130719
+I/native  ( 6989): new	0.0470588	0.188235	0.454902	0.322876	0.0392157	0.00130719
+I/native  ( 6989): york	0	0.00784314	0.00392157	0.564706	0	0.0117647
+I/native  ( 6989): city	0.141176	0.321569	0.454902	0.0117647	0.0392157	0.00261438
+I/native  ( 6989): ,	0.00392157	0.0196078	0.00392157	0.00915033	0.592157	0.0104575
+I/native  ( 6989): new	0.027451	0.0352941	0.0156863	0.00392157	0.2	0.299346
+I/native  ( 6989): york	0	0.00392157	0	0.00784314	0	0.594771
+I/native  ( 6989): Translation (before postprocess): بالقرب من مدينة نيويورك , نيويورك
+D/EGL_emulation( 6989): app_time_stats: avg=211.71ms min=14.80ms max=601.53ms count=6
+D/EGL_emulation( 6989): app_time_stats: avg=570.68ms min=135.43ms max=1005.93ms count=2
+D/EGL_emulation( 6989): app_time_stats: avg=1114.98ms min=1114.98ms max=1114.98ms count=1
+I/flutter ( 6989): [AppLog][info] Reminders rescheduled {total_scheduled: 80, primary_count: 33, snooze_count: 0, follow_up_count: 33, voluntary_requested: 13, voluntary_scheduled: 13, dua_enabled: false, dua_requested: 0, dua_scheduled: 0, dua_full_screen: false, dua_times: 1, dua_anchor: maghrib, dua_lead_minutes: 40, dua_custom_minute: null, next_dua_minutes_from_now: null, pending_cap: null}
+D/EGL_emulation( 6989): app_time_stats: avg=618.89ms min=287.13ms max=950.65ms count=2
+W/WindowOnBackDispatcher( 6989): sendCancelIfRunning: isInProgress=false callback=io.flutter.embedding.android.FlutterActivity$1@6e5b1e
+W/WindowOnBackDispatcher( 6989): sendCancelIfRunning: isInProgress=false callback=io.flutter.embedding.android.FlutterActivity$1@6e5b1e
+D/EGL_emulation( 6989): app_time_stats: avg=55.83ms min=8.46ms max=285.80ms count=18
+W/WindowOnBackDispatcher( 6989): sendCancelIfRunning: isInProgress=false callback=io.flutter.embedding.android.FlutterActivity$1@6e5b1e
+W/WindowOnBackDispatcher( 6989): sendCancelIfRunning: isInProgress=false callback=io.flutter.embedding.android.FlutterActivity$1@6e5b1e
+W/WindowOnBackDispatcher( 6989): sendCancelIfRunning: isInProgress=false callback=io.flutter.embedding.android.FlutterActivity$1@6e5b1e
+D/EGL_emulation( 6989): app_time_stats: avg=66.15ms min=9.78ms max=367.27ms count=15
+W/WindowOnBackDispatcher( 6989): sendCancelIfRunning: isInProgress=false callback=io.flutter.embedding.android.FlutterActivity$1@6e5b1e
+D/EGL_emulation( 6989): app_time_stats: avg=17.26ms min=13.15ms max=35.65ms count=58
+D/EGL_emulation( 6989): app_time_stats: avg=16.61ms min=14.01ms max=19.95ms count=61
+D/EGL_emulation( 6989): app_time_stats: avg=19.05ms min=3.86ms max=85.10ms count=54
+W/WindowOnBackDispatcher( 6989): sendCancelIfRunning: isInProgress=false callback=io.flutter.embedding.android.FlutterActivity$1@6e5b1e
+D/EGL_emulation( 6989): app_time_stats: avg=40.89ms min=11.88ms max=329.81ms count=26
+W/WindowOnBackDispatcher( 6989): sendCancelIfRunning: isInProgress=false callback=io.flutter.embedding.android.FlutterActivity$1@6e5b1e
+D/EGL_emulation( 6989): app_time_stats: avg=52.89ms min=13.62ms max=360.79ms count=19
+I/flutter ( 6989): [Progress] track event failed: DioException [bad response]: This exception was thrown because the response has a status code of 401 and RequestOptions.validateStatus was configured to throw for this status code.
+I/flutter ( 6989): The status code of 401 has the following meaning: "Client error - the request contains bad syntax or cannot be fulfilled"
+I/flutter ( 6989): Read more about status codes at https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+I/flutter ( 6989): In order to resolve this exception you typically have either to verify and fix your request code or you have to fix the server code.
+I/flutter ( 6989): 
+W/WindowOnBackDispatcher( 6989): sendCancelIfRunning: isInProgress=false callback=io.flutter.embedding.android.FlutterActivity$1@6e5b1e
+D/EGL_emulation( 6989): app_time_stats: avg=46.86ms min=13.35ms max=330.73ms count=24
+W/WindowOnBackDispatcher( 6989): sendCancelIfRunning: isInProgress=false callback=io.flutter.embedding.android.FlutterActivity$1@6e5b1e
+W/WindowOnBackDispatcher( 6989): sendCancelIfRunning: isInProgress=false callback=io.flutter.embedding.android.FlutterActivity$1@6e5b1e
+D/EGL_emulation( 6989): app_time_stats: avg=41.95ms min=3.58ms max=364.33ms count=27
+W/WindowOnBackDispatcher( 6989): sendCancelIfRunning: isInProgress=false callback=io.flutter.embedding.android.FlutterActivity$1@6e5b1e
+W/WindowOnBackDispatcher( 6989): sendCancelIfRunning: isInProgress=false callback=io.flutter.embedding.android.FlutterActivity$1@6e5b1e
+W/WindowOnBackDispatcher( 6989): sendCancelIfRunning: isInProgress=false callback=io.flutter.embedding.android.FlutterActivity$1@6e5b1e
+D/EGL_emulation( 6989): app_time_stats: avg=23.47ms min=5.28ms max=209.79ms count=39
+W/WindowOnBackDispatcher( 6989): sendCancelIfRunning: isInProgress=false callback=io.flutter.embedding.android.FlutterActivity$1@6e5b1e
+W/WindowOnBackDispatcher( 6989): sendCancelIfRunning: isInProgress=false callback=io.flutter.embedding.android.FlutterActivity$1@6e5b1e
+W/WindowOnBackDispatcher( 6989): sendCancelIfRunning: isInProgress=false callback=io.flutter.embedding.android.FlutterActivity$1@6e5b1e
+I/flutter ( 6989): [Progress] track event failed: DioException [bad response]: This exception was thrown because the response has a status code of 401 and RequestOptions.validateStatus was configured to throw for this status code.
+I/flutter ( 6989): The status code of 401 has the following meaning: "Client error - the request contains bad syntax or cannot be fulfilled"
+I/flutter ( 6989): Read more about status codes at https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+I/flutter ( 6989): In order to resolve this exception you typically have either to verify and fix your request code or you have to fix the server code.
+I/flutter ( 6989): 
+D/EGL_emulation( 6989): app_time_stats: avg=39.97ms min=13.10ms max=379.28ms count=25
+W/WindowOnBackDispatcher( 6989): sendCancelIfRunning: isInProgress=false callback=io.flutter.embedding.android.FlutterActivity$1@6e5b1e
+W/WindowOnBackDispatcher( 6989): sendCancelIfRunning: isInProgress=false callback=io.flutter.embedding.android.FlutterActivity$1@6e5b1e
+W/WindowOnBackDispatcher( 6989): sendCancelIfRunning: isInProgress=false callback=io.flutter.embedding.android.FlutterActivity$1@6e5b1e
+W/WindowOnBackDispatcher( 6989): sendCancelIfRunning: isInProgress=false callback=io.flutter.embedding.android.FlutterActivity$1@6e5b1e
+D/EGL_emulation( 6989): app_time_stats: avg=36.25ms min=12.91ms max=349.41ms count=28
+D/EGL_emulation( 6989): app_time_stats: avg=58.64ms min=12.15ms max=244.78ms count=18
+I/flutter ( 6989): QA_SWEEP progress 10/28 13s
+W/WindowOnBackDispatcher( 6989): sendCancelIfRunning: isInProgress=false callback=io.flutter.embedding.android.FlutterActivity$1@6e5b1e
+W/WindowOnBackDispatcher( 6989): sendCancelIfRunning: isInProgress=false callback=io.flutter.embedding.android.FlutterActivity$1@6e5b1e
+D/EGL_emulation( 6989): app_time_stats: avg=46.35ms min=6.88ms max=135.12ms count=23
+D/FlutterJNI( 6989): Sending viewport metrics to the engine.
+W/InteractionJankMonitor( 6989): Initializing without READ_DEVICE_CONFIG permission. enabled=false, interval=1, missedFrameThreshold=3, frameTimeThreshold=64, package=com.themuslimman.seerah
+V/MediaPlayer( 6989): resetDrmState:  mDrmInfo=null mDrmProvisioningThread=null mPrepareDrmInProgress=false mActiveDrmScheme=false
+V/MediaPlayer( 6989): cleanDrmObj: mDrmObj=null mDrmSessionId=null
+D/EGL_emulation( 6989): app_time_stats: avg=113.56ms min=53.36ms max=311.62ms count=9
+D/EGL_emulation( 6989): app_time_stats: avg=69.31ms min=52.77ms max=89.72ms count=15
+D/EGL_emulation( 6989): app_time_stats: avg=95.53ms min=70.78ms max=169.60ms count=11
+W/WindowOnBackDispatcher( 6989): sendCancelIfRunning: isInProgress=false callback=io.flutter.embedding.android.FlutterActivity$1@6e5b1e
+D/FlutterJNI( 6989): Sending viewport metrics to the engine.
+D/EGL_emulation( 6989): app_time_stats: avg=3195.63ms min=5.39ms max=22520.93ms count=8
+V/MediaPlayer( 6989): resetDrmState:  mDrmInfo=null mDrmProvisioningThread=null mPrepareDrmInProgress=false mActiveDrmScheme=false
+V/MediaPlayer( 6989): cleanDrmObj: mDrmObj=null mDrmSessionId=null
+V/MediaPlayer( 6989): resetDrmState:  mDrmInfo=null mDrmProvisioningThread=null mPrepareDrmInProgress=false mActiveDrmScheme=false
+V/MediaPlayer( 6989): cleanDrmObj: mDrmObj=null mDrmSessionId=null
+D/FlutterJNI( 6989): Sending viewport metrics to the engine.
+D/EGL_emulation( 6989): app_time_stats: avg=29.02ms min=11.56ms max=180.86ms count=34
+D/EGL_emulation( 6989): app_time_stats: avg=18.75ms min=10.54ms max=31.36ms count=53
+D/EGL_emulation( 6989): app_time_stats: avg=21.09ms min=12.34ms max=56.11ms count=47
+W/WindowOnBackDispatcher( 6989): sendCancelIfRunning: isInProgress=false callback=io.flutter.embedding.android.FlutterActivity$1@6e5b1e
+W/WindowOnBackDispatcher( 6989): sendCancelIfRunning: isInProgress=false callback=io.flutter.embedding.android.FlutterActivity$1@6e5b1e
+W/WindowOnBackDispatcher( 6989): sendCancelIfRunning: isInProgress=false callback=io.flutter.embedding.android.FlutterActivity$1@6e5b1e
+D/EGL_emulation( 6989): app_time_stats: avg=77.47ms min=10.43ms max=229.00ms count=14
+D/EGL_emulation( 6989): app_time_stats: avg=37.25ms min=3.45ms max=381.25ms count=26
+W/WindowOnBackDispatcher( 6989): sendCancelIfRunning: isInProgress=false callback=io.flutter.embedding.android.FlutterActivity$1@6e5b1e
+W/WindowOnBackDispatcher( 6989): sendCancelIfRunning: isInProgress=false callback=io.flutter.embedding.android.FlutterActivity$1@6e5b1e
+W/WindowOnBackDispatcher( 6989): sendCancelIfRunning: isInProgress=false callback=io.flutter.embedding.android.FlutterActivity$1@6e5b1e
+D/EGL_emulation( 6989): app_time_stats: avg=14.99ms min=2.97ms max=68.59ms count=56
+D/EGL_emulation( 6989): app_time_stats: avg=6.43ms min=2.26ms max=20.46ms count=60
+D/EGL_emulation( 6989): app_time_stats: avg=3.06ms min=2.11ms max=5.49ms count=61
+W/WindowOnBackDispatcher( 6989): sendCancelIfRunning: isInProgress=false callback=io.flutter.embedding.android.FlutterActivity$1@6e5b1e
+D/EGL_emulation( 6989): app_time_stats: avg=28.17ms min=2.70ms max=328.78ms count=36
+D/EGL_emulation( 6989): app_time_stats: avg=38.31ms min=12.44ms max=333.48ms count=31
+W/WindowOnBackDispatcher( 6989): sendCancelIfRunning: isInProgress=false callback=io.flutter.embedding.android.FlutterActivity$1@6e5b1e
+W/WindowOnBackDispatcher( 6989): sendCancelIfRunning: isInProgress=false callback=io.flutter.embedding.android.FlutterActivity$1@6e5b1e
+D/EGL_emulation( 6989): app_time_stats: avg=36.53ms min=10.31ms max=370.82ms count=28
+W/WindowOnBackDispatcher( 6989): sendCancelIfRunning: isInProgress=false callback=io.flutter.embedding.android.FlutterActivity$1@6e5b1e
+W/WindowOnBackDispatcher( 6989): sendCancelIfRunning: isInProgress=false callback=io.flutter.embedding.android.FlutterActivity$1@6e5b1e
+D/EGL_emulation( 6989): app_time_stats: avg=34.81ms min=1.83ms max=332.74ms count=27
+I/flutter ( 6989): QA_SWEEP progress 20/28 30s
+W/WindowOnBackDispatcher( 6989): sendCancelIfRunning: isInProgress=false callback=io.flutter.embedding.android.FlutterActivity$1@6e5b1e
+W/WindowOnBackDispatcher( 6989): sendCancelIfRunning: isInProgress=false callback=io.flutter.embedding.android.FlutterActivity$1@6e5b1e
+W/WindowOnBackDispatcher( 6989): sendCancelIfRunning: isInProgress=false callback=io.flutter.embedding.android.FlutterActivity$1@6e5b1e
+D/EGL_emulation( 6989): app_time_stats: avg=27.43ms min=3.16ms max=349.67ms count=42
+W/WindowOnBackDispatcher( 6989): sendCancelIfRunning: isInProgress=false callback=io.flutter.embedding.android.FlutterActivity$1@6e5b1e
+W/WindowOnBackDispatcher( 6989): sendCancelIfRunning: isInProgress=false callback=io.flutter.embedding.android.FlutterActivity$1@6e5b1e
+W/WindowOnBackDispatcher( 6989): sendCancelIfRunning: isInProgress=false callback=io.flutter.embedding.android.FlutterActivity$1@6e5b1e
+W/WindowOnBackDispatcher( 6989): sendCancelIfRunning: isInProgress=false callback=io.flutter.embedding.android.FlutterActivity$1@6e5b1e
+D/EGL_emulation( 6989): app_time_stats: avg=22.42ms min=2.18ms max=336.54ms count=33
+W/WindowOnBackDispatcher( 6989): sendCancelIfRunning: isInProgress=false callback=io.flutter.embedding.android.FlutterActivity$1@6e5b1e
+W/WindowOnBackDispatcher( 6989): sendCancelIfRunning: isInProgress=false callback=io.flutter.embedding.android.FlutterActivity$1@6e5b1e
+W/WindowOnBackDispatcher( 6989): sendCancelIfRunning: isInProgress=false callback=io.flutter.embedding.android.FlutterActivity$1@6e5b1e
+D/EGL_emulation( 6989): app_time_stats: avg=34.50ms min=10.54ms max=233.39ms count=29
+W/WindowOnBackDispatcher( 6989): sendCancelIfRunning: isInProgress=false callback=io.flutter.embedding.android.FlutterActivity$1@6e5b1e
+D/EGL_emulation( 6989): app_time_stats: avg=61.94ms min=13.01ms max=188.50ms count=17
+W/WindowOnBackDispatcher( 6989): sendCancelIfRunning: isInProgress=false callback=io.flutter.embedding.android.FlutterActivity$1@6e5b1e
+D/EGL_emulation( 6989): app_time_stats: avg=54.12ms min=24.28ms max=123.72ms count=20
+D/FlutterJNI( 6989): Sending viewport metrics to the engine.
+D/EGL_emulation( 6989): app_time_stats: avg=690.65ms min=8.55ms max=17436.44ms count=26
+V/MediaPlayer( 6989): resetDrmState:  mDrmInfo=null mDrmProvisioningThread=null mPrepareDrmInProgress=false mActiveDrmScheme=false
+V/MediaPlayer( 6989): cleanDrmObj: mDrmObj=null mDrmSessionId=null
+D/EGL_emulation( 6989): app_time_stats: avg=61.65ms min=48.68ms max=141.35ms count=17
+D/EGL_emulation( 6989): app_time_stats: avg=71.38ms min=58.60ms max=86.00ms count=15
+W/WindowOnBackDispatcher( 6989): sendCancelIfRunning: isInProgress=false callback=io.flutter.embedding.android.FlutterActivity$1@6e5b1e
+D/FlutterJNI( 6989): Sending viewport metrics to the engine.
+D/EGL_emulation( 6989): app_time_stats: avg=132.83ms min=4.91ms max=2699.81ms count=23
+V/MediaPlayer( 6989): resetDrmState:  mDrmInfo=null mDrmProvisioningThread=null mPrepareDrmInProgress=false mActiveDrmScheme=false
+V/MediaPlayer( 6989): cleanDrmObj: mDrmObj=null mDrmSessionId=null
+V/MediaPlayer( 6989): resetDrmState:  mDrmInfo=null mDrmProvisioningThread=null mPrepareDrmInProgress=false mActiveDrmScheme=false
+V/MediaPlayer( 6989): cleanDrmObj: mDrmObj=null mDrmSessionId=null
+D/EGL_emulation( 6989): app_time_stats: avg=92.69ms min=69.37ms max=139.17ms count=11
+D/FlutterJNI( 6989): Sending viewport metrics to the engine.
+D/EGL_emulation( 6989): app_time_stats: avg=19.37ms min=9.44ms max=93.32ms count=51
+D/EGL_emulation( 6989): app_time_stats: avg=19.69ms min=12.83ms max=31.46ms count=50
+W/WindowOnBackDispatcher( 6989): sendCancelIfRunning: isInProgress=false callback=io.flutter.embedding.android.FlutterActivity$1@6e5b1e
+D/EGL_emulation( 6989): app_time_stats: avg=24.90ms min=3.95ms max=108.17ms count=39
+I/flutter ( 6989): QA_SWEEP progress 28/28 42s
+I/flutter ( 6989): QA_SWEEP_DONE /storage/emulated/0/Android/data/com.themuslimman.seerah/files/qa/layout_smoke 28
+W/WindowOnBackDispatcher( 6989): sendCancelIfRunning: isInProgress=false callback=io.flutter.embedding.android.FlutterActivity$1@6e5b1e

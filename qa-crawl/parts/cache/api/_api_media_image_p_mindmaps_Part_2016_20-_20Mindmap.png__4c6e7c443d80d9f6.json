@@ -1,0 +1,1 @@
+{"path": "/api/media/image?p=mindmaps/Part%2016%20-%20Mindmap.png", "status": 410, "headers": {"content-type": "text/plain;charset=UTF-8", "cache-control": "public, max-age=0, must-revalidate", "x-vercel-cache": "MISS"}, "body": "Deprecated: use the direct R2 signed URL returned by getPartAssetUrls()", "fetched_at": 1796057393.6884856}

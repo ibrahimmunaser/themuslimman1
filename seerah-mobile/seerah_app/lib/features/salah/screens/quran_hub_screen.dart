@@ -234,7 +234,7 @@ class _QuranHubScreenState extends State<QuranHubScreen> {
           const ImanHeartButton(),
           IconButton(
             icon: const Icon(Icons.text_fields_rounded),
-            tooltip: qc(context, 'fontTitle'),
+            tooltip: qc(context, 'textSizeTitle'),
             onPressed: () => showQuranFontPicker(context),
           ),
           IconButton(

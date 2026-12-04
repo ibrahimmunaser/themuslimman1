@@ -1,0 +1,485 @@
+== FREE PART (15) MEDIA PER LANGUAGE ==
+en:
+   videoUrl                   n=1   ok=1   type=video/mp4 bytes(min/max)=698823069/698823069 first=videos/Part 15.mp4
+   audioUrl                   n=1   ok=1   type=audio/mpeg bytes(min/max)=7575212/7575212 first=audio/Part 15.mp3
+   mindmapUrl                 n=1   ok=1   type=image/webp bytes(min/max)=257166/257166 first=mindmaps/Part 15 - Mindmap.webp
+   thumbnailUrl               n=1   ok=1   type=image/jpeg bytes(min/max)=33119/33119 first=thumbnails/part-15-thumb.jpg
+   slide:presented:medium     n=14  ok=14  type=image/webp bytes(min/max)=14142/115456 first=slides-presented/Part 15/Part_15_Slide_001_watermarked-medium.webp
+   slide:presented:thumb      n=14  ok=14  type=image/webp bytes(min/max)=936/5586 first=slides-presented/Part 15/Part_15_Slide_001_watermarked-thumb.webp
+   slide:detailed:medium      n=10  ok=10  type=image/webp bytes(min/max)=25272/96956 first=slides-detailed/Part 15 Watermark/Part_15_Slide_001_watermarked-medium.webp
+   slide:detailed:thumb       n=10  ok=10  type=image/webp bytes(min/max)=1642/4260 first=slides-detailed/Part 15 Watermark/Part_15_Slide_001_watermarked-thumb.webp
+   slide:facts:medium         n=13  ok=13  type=image/webp bytes(min/max)=20318/90628 first=slides-facts/Part 15/Part_15_Slide_001-medium.webp
+   slide:facts:thumb          n=13  ok=13  type=image/webp bytes(min/max)=978/4374 first=slides-facts/Part 15/Part_15_Slide_001-thumb.webp
+   infographic:concise        n=1   ok=1   type=image/webp bytes(min/max)=1357528/1357528 first=Infographics-Concise/Part 15 - Infographic.webp
+   infographic:standard       n=1   ok=1   type=image/webp bytes(min/max)=1494320/1494320 first=Infographics-Standard/Part 15 - Infographic.webp
+   infographic:bentoGrid      n=1   ok=1   type=image/webp bytes(min/max)=1723334/1723334 first=Infographics-Bento-Grid/Part 15.webp
+ar:
+   videoUrl                   n=1   ok=1   type=video/mp4 bytes(min/max)=131125449/131125449 first=arabic/videos/015_Part 15_with_title.mp4
+   audioUrl                   n=1   ok=1   type=audio/mpeg bytes(min/max)=12030891/12030891 first=arabic/audio/015_Part 15_with_title.mp3
+   thumbnailUrl               n=1   ok=1   type=image/jpeg bytes(min/max)=21624/21624 first=arabic/thumbnails/part-15-thumb.jpg
+   slide:presented:medium     n=14  ok=14  type=image/webp bytes(min/max)=44000/110172 first=arabic/slides/Part 15/part_015_page_001-medium.webp
+   slide:presented:thumb      n=14  ok=14  type=image/webp bytes(min/max)=2208/6218 first=arabic/slides/Part 15/part_015_page_001-thumb.webp
+   infographic:concise        n=1   ok=1   type=image/webp bytes(min/max)=458446/458446 first=arabic/infographics/Part 15.webp
+fr:
+   videoUrl                   n=1   ok=1   type=video/mp4 bytes(min/max)=81055179/81055179 first=french/videos/Final_Part_15_Full.mp4
+   audioUrl                   n=1   ok=1   type=audio/mpeg bytes(min/max)=10077843/10077843 first=french/audio/Part 15.mp3
+   thumbnailUrl               n=1   ok=1   type=image/jpeg bytes(min/max)=31456/31456 first=french/thumbnails/part-15-thumb.jpg
+   slide:presented:medium     n=13  ok=13  type=image/png bytes(min/max)=4397752/12036326 first=french/slides/Part 15/part_015_page_001_image_001_watermarked.png
+   infographic:concise        n=1   ok=1   type=image/png bytes(min/max)=40976745/40976745 first=french/infographics/Part 15_watermarked.png
+id:
+   videoUrl                   n=1   ok=1   type=video/mp4 bytes(min/max)=103349938/103349938 first=Indonesian/videos/Final_Part_15_Full.mp4
+   audioUrl                   n=1   ok=1   type=audio/mpeg bytes(min/max)=14403603/14403603 first=Indonesian/audio/Part 15.mp3
+   thumbnailUrl               n=1   ok=1   type=image/jpeg bytes(min/max)=13498/13498 first=Indonesian/thumbnails/part-15-thumb.jpg
+   slide:presented:medium     n=15  ok=15  type=image/png bytes(min/max)=3775327/8102171 first=Indonesian/slidedecks/Part 15/part_015_page_001_image_001_watermarked.png
+   infographic:concise        n=1   ok=1   type=image/png bytes(min/max)=54771472/54771472 first=Indonesian/infographics/Part 15_watermarked.png
+ms:
+   videoUrl                   n=1   ok=1   type=video/mp4 bytes(min/max)=97003297/97003297 first=Malaysian/videos/Final_Part_15_Full.mp4
+   audioUrl                   n=1   ok=1   type=audio/mpeg bytes(min/max)=9848979/9848979 first=Malaysian/audio/Part 15.mp3
+   thumbnailUrl               n=1   ok=1   type=image/jpeg bytes(min/max)=31920/31920 first=Malaysian/thumbnails/part-15-thumb.jpg
+   slide:presented:medium     n=15  ok=15  type=image/png bytes(min/max)=4563357/11908420 first=Malaysian/slidedecks/Part 15/part_015_page_001_image_001_watermarked.png
+   infographic:concise        n=1   ok=1   type=image/png bytes(min/max)=42985593/42985593 first=Malaysian/infographics/Part 15_watermarked.png
+zh:
+   videoUrl                   n=1   ok=1   type=video/mp4 bytes(min/max)=75750900/75750900 first=chinese/videos/Final_Part_15_Full.mp4
+   audioUrl                   n=1   ok=1   type=audio/mpeg bytes(min/max)=8889747/8889747 first=chinese/audio/Part 15.mp3
+   thumbnailUrl               n=1   ok=1   type=image/jpeg bytes(min/max)=25675/25675 first=chinese/thumbnails/part-15-thumb.jpg
+   slide:presented:medium     n=15  ok=15  type=image/png bytes(min/max)=2689056/8876717 first=chinese/slidedecks/Part 15/part_015_page_001_image_001_watermarked.png
+   infographic:concise        n=1   ok=1   type=image/png bytes(min/max)=33808476/33808476 first=chinese/infographics/Part 15_watermarked.png
+ru:
+   videoUrl                   n=1   ok=1   type=video/mp4 bytes(min/max)=68750951/68750951 first=russian/videos/Final_Part_15_Full.mp4
+   audioUrl                   n=1   ok=1   type=audio/mpeg bytes(min/max)=7062675/7062675 first=russian/audio/Part 15.mp3
+   thumbnailUrl               n=1   ok=1   type=image/jpeg bytes(min/max)=28666/28666 first=russian/thumbnails/part-15-thumb.jpg
+   slide:presented:medium     n=15  ok=15  type=image/png bytes(min/max)=5456468/11125302 first=russian/slidedecks/Part 15/part_015_page_001_image_001_watermarked.png
+   infographic:concise        n=1   ok=1   type=image/png bytes(min/max)=41677184/41677184 first=russian/infographics/Part 15_watermarked.png
+sw:
+   videoUrl                   n=1   ok=1   type=video/mp4 bytes(min/max)=79489404/79489404 first=Kiswahili/videos/Final_Part_15_Full.mp4
+   audioUrl                   n=1   ok=1   type=audio/mpeg bytes(min/max)=8909715/8909715 first=Kiswahili/audio/Part 15.mp3
+   thumbnailUrl               n=1   ok=1   type=image/jpeg bytes(min/max)=39421/39421 first=Kiswahili/thumbnails/part-15-thumb.jpg
+   slide:presented:medium     n=10  ok=10  type=image/png bytes(min/max)=4525531/15374664 first=Kiswahili/slidedecks/Part 15/part_015_page_001_image_001_watermarked.png
+   infographic:concise        n=1   ok=1   type=image/png bytes(min/max)=35732352/35732352 first=Kiswahili/infographics/Part 15_watermarked.png
+es:
+   videoUrl                   n=1   ok=1   type=video/mp4 bytes(min/max)=82338469/82338469 first=spanish/videos/Final_Part_15_Full.mp4
+   audioUrl                   n=1   ok=1   type=audio/mpeg bytes(min/max)=7766547/7766547 first=spanish/audio/Part 15.mp3
+   thumbnailUrl               n=1   ok=1   type=image/jpeg bytes(min/max)=23768/23768 first=spanish/thumbnails/part-15-thumb.jpg
+   slide:presented:medium     n=15  ok=15  type=image/png bytes(min/max)=3916921/11019500 first=spanish/slidedecks/Part 15/part_015_page_001_image_001_watermarked.png
+   infographic:concise        n=1   ok=1   type=image/png bytes(min/max)=38415299/38415299 first=spanish/infographics/Part 15_watermarked.png
+de:
+   videoUrl                   n=1   ok=1   type=video/mp4 bytes(min/max)=90189573/90189573 first=german/videos/Final_Part_15_Full.mp4
+   audioUrl                   n=1   ok=1   type=audio/mpeg bytes(min/max)=11293587/11293587 first=german/audio/Part 15.mp3
+   thumbnailUrl               n=1   ok=1   type=image/jpeg bytes(min/max)=34565/34565 first=german/thumbnails/part-15-thumb.jpg
+   slide:presented:medium     n=15  ok=15  type=image/png bytes(min/max)=5027839/8439861 first=german/slidedecks/Part 15/part_015_page_001_image_001_watermarked.png
+   infographic:concise        n=1   ok=1   type=image/png bytes(min/max)=50574029/50574029 first=german/infographics/Part 15_watermarked.png
+tr:
+   videoUrl                   n=1   ok=1   type=video/mp4 bytes(min/max)=91585247/91585247 first=Turkish/videos/Final_Part_15_Full.mp4
+   audioUrl                   n=1   ok=1   type=audio/mpeg bytes(min/max)=11921811/11921811 first=Turkish/audio/Part 15.mp3
+   thumbnailUrl               n=1   ok=1   type=image/jpeg bytes(min/max)=23734/23734 first=Turkish/thumbnails/part-15-thumb.jpg
+   slide:presented:medium     n=15  ok=15  type=image/png bytes(min/max)=4357502/9930090 first=Turkish/slidedecks/Part 15/part_015_page_001_image_001_watermarked.png
+   infographic:concise        n=1   ok=1   type=image/png bytes(min/max)=32700919/32700919 first=Turkish/infographics/Part 15_watermarked.png
+hi:
+   videoUrl                   n=1   ok=1   type=video/mp4 bytes(min/max)=64631997/64631997 first=hindi/videos/Final_Part_15_Full.mp4
+   audioUrl                   n=1   ok=1   type=audio/mpeg bytes(min/max)=7523859/7523859 first=hindi/audio/Part 15.mp3
+   thumbnailUrl               n=1   ok=1   type=image/jpeg bytes(min/max)=28647/28647 first=hindi/thumbnails/part-15-thumb.jpg
+   slide:presented:medium     n=15  ok=15  type=image/png bytes(min/max)=4895827/10829049 first=hindi/slidedecks/Part 15/part_015_page_001_image_001_watermarked.png
+   infographic:concise        n=1   ok=1   type=image/png bytes(min/max)=35595147/35595147 first=hindi/infographics/Part 15_watermarked.png
+ur:
+   videoUrl                   n=1   ok=1   type=video/mp4 bytes(min/max)=88777501/88777501 first=urdu/videos/Final_Part_15_Full.mp4
+   audioUrl                   n=1   ok=1   type=audio/mpeg bytes(min/max)=10163091/10163091 first=urdu/audio/Part 15.mp3
+   thumbnailUrl               n=1   ok=1   type=image/jpeg bytes(min/max)=13465/13465 first=urdu/thumbnails/part-15-thumb.jpg
+   slide:presented:medium     n=15  ok=15  type=image/png bytes(min/max)=3789664/13777329 first=urdu/slidedecks/Part 15/part_015_page_001_image_001_watermarked.png
+   infographic:concise        n=1   ok=1   type=image/png bytes(min/max)=32093942/32093942 first=urdu/infographics/Part 15_watermarked.png
+bn:
+   videoUrl                   n=1   ok=1   type=video/mp4 bytes(min/max)=58351327/58351327 first=bengali/videos/Final_Part_15_Full.mp4
+   audioUrl                   n=1   ok=1   type=audio/mpeg bytes(min/max)=7230099/7230099 first=bengali/audio/Part 15.mp3
+   thumbnailUrl               n=1   ok=1   type=image/jpeg bytes(min/max)=26239/26239 first=bengali/thumbnails/part-15-thumb.jpg
+   slide:presented:medium     n=15  ok=15  type=image/png bytes(min/max)=3304072/8791342 first=bengali/slidedecks/Part 15/part_015_page_001_image_001_watermarked.png
+   infographic:concise        n=1   ok=1   type=image/png bytes(min/max)=34712499/34712499 first=bengali/infographics/Part 15_watermarked.png
+fa:
+   videoUrl                   n=1   ok=1   type=video/mp4 bytes(min/max)=79363309/79363309 first=Persian/videos/Final_Part_15_Full.mp4
+   audioUrl                   n=1   ok=1   type=audio/mpeg bytes(min/max)=8705427/8705427 first=Persian/audio/Part 15.mp3
+   thumbnailUrl               n=1   ok=1   type=image/jpeg bytes(min/max)=25921/25921 first=Persian/thumbnails/part-15-thumb.jpg
+   slide:presented:medium     n=15  ok=15  type=image/png bytes(min/max)=4619703/12765864 first=Persian/slidedecks/Part 15/part_015_page_001_image_001_watermarked.png
+   infographic:concise        n=1   ok=1   type=image/png bytes(min/max)=39489196/39489196 first=Persian/infographics/Part 15_watermarked.png
+
+== URL GUESSING CHECKS ==
+  free part URL, signed, ranged GET (control) -> 206 video/mp4 
+  free part URL with query string removed (unsigned), HEAD -> 400 text/plain;charset=UTF-8 
+      https://seerah-media.d2007223c5060a913929bbb0ca792824.r2.cloudflarestorage.com/videos/Part%2015.mp4
+  free part URL with query string removed (unsigned), ranged GET -> 400 application/xml <?xml version="1.0" encoding="UTF-8"?><Error><Code>InvalidArgument</Code><Message>Authorization</Message></Error>
+      https://seerah-media.d2007223c5060a913929bbb0ca792824.r2.cloudflarestorage.com/videos/Part%2015.mp4
+  free part signed URL, HEAD (control: signature is bound to GET) -> 403 text/plain;charset=UTF-8 
+  part 15 signature re-used on the Part 16 key, HEAD only -> 403 text/plain;charset=UTF-8 
+      https://seerah-media.d2007223c5060a913929bbb0ca792824.r2.cloudflarestorage.com/videos/Part%2016.mp4?<part-15 signature>
+  guessed Part 16 key, unsigned, HEAD only -> 400 text/plain;charset=UTF-8 
+      https://seerah-media.d2007223c5060a913929bbb0ca792824.r2.cloudflarestorage.com/videos/Part%2016.mp4
+
+== SIBLING ROUTES (anonymous) ==
+  401 /api/access/check
+       application/json | {"error":"Authentication required"}
+  401 /api/mobile-progress/get
+       application/json | {"error":"Unauthorized"}
+  200 /api/preview/part1
+       application/json | {"title":"The First Revelation","subtitle":"Iqra! — The Night That Changed the World","videoUrl":"https://seerah-media.d2007223c5060a913929bbb0ca792824.r2.cloudflarestorage.com/videos/Part%2015.mp4?<sig>
+  200 /api/preview/part1?lang=ar
+       application/json | {"title":"الوحي الأول","subtitle":"اقرأ! — الليلة التي غيّرت العالم","videoUrl":"https://seerah-media.d2007223c5060a913929bbb0ca792824.r2.cloudflarestorage.com/arabic/videos/015_Part%2015_with_title.mp4?<sig>
+  200 /api/preview/part1?lang=bn
+       application/json | {"title":"প্রথম উদ্ঘাটন","subtitle":"ইকরা! - সেই রাত্রি যা বিশ্বকে বদলে দিয়েছে","videoUrl":"https://seerah-media.d2007223c5060a913929bbb0ca792824.r2.cloudflarestorage.com/bengali/videos/Final_Part_15_Full.mp4?<sig>
+  200 /api/preview/part1?lang=fr
+       application/json | {"title":"La première révélation","subtitle":"Iqra ! — La nuit qui changea le monde","videoUrl":"https://seerah-media.d2007223c5060a913929bbb0ca792824.r2.cloudflarestorage.com/french/videos/Final_Part_15_Full.mp4?<sig>
+  302 /api/thumbnails/15
+       None | 
+       Location: https://seerah-media.d2007223c5060a913929bbb0ca792824.r2.cloudflarestorage.com/slides-presented/Part%2015/Part_15_Slide_001_watermarked.png?<sig>
+  401 /api/thumbnails/16
+       application/json | {"error":"Authentication required"}
+  401 /api/thumbnails/1
+       application/json | {"error":"Authentication required"}
+  401 /api/part/16/warm
+       application/json | {"error":"Authentication required"}
+  401 /api/assets/signed-url?key=videos/Part%2016.mp4&partNumber=16
+       application/json | {"error":"Authentication required"}
+  400 /api/assets/signed-url?key=videos/Part%2016.mp4&partNumber=15
+       application/json | {"error":"Invalid key"}
+  200 /api/assets/signed-url?key=videos/Part%2015.mp4&partNumber=15
+       application/json | {"url":"https://seerah-media.d2007223c5060a913929bbb0ca792824.r2.cloudflarestorage.com/videos/Part%2015.mp4?<sig>
+  401 /api/assets/signed-url?key=arabic/videos/016_Part%2016_with_title.mp4&partNumber=16
+       application/json | {"error":"Authentication required"}
+  401 /api/assets/signed-url?key=slides-presented/Part%2016/Part_16_Slide_001_watermarked.png&partNumber=16
+       application/json | {"error":"Authentication required"}
+  400 /api/assets/signed-url?key=videos/Part%2015/../Part%2016.mp4&partNumber=15
+       application/json | {"error":"Invalid key"}
+  200 /api/assets/signed-url?key=videos/Part%2015%20Part%2016.mp4&partNumber=15
+       application/json | {"url":"https://seerah-media.d2007223c5060a913929bbb0ca792824.r2.cloudflarestorage.com/videos/Part%2015%20Part%2016.mp4?<sig>
+  401 /api/r2/asset?key=videos/Part%2016.mp4
+       application/json | {"error":"Authentication required"}
+  401 /api/r2/asset?key=arabic/videos/016_Part%2016_with_title.mp4
+       application/json | {"error":"Authentication required"}
+  403 /api/r2/asset?key=videos/Part%2015/../Part%2016.mp4
+       text/plain;charset=UTF-8 | Forbidden
+  307 /api/r2/asset?key=videos/Part%2015%20Part%2016.mp4
+       None | 
+       Location: https://seerah-media.d2007223c5060a913929bbb0ca792824.r2.cloudflarestorage.com/videos/Part%2015%20Part%2016.mp4?<sig>
+  410 /api/media/video/16
+       text/plain;charset=UTF-8 | Deprecated: use the direct R2 public URL returned by getPartAssetUrls()
+  410 /api/media/audio/16
+       text/plain;charset=UTF-8 | Deprecated: use the direct R2 public URL returned by getPartAssetUrls()
+  410 /api/media/image?p=mindmaps/Part%2016%20-%20Mindmap.png
+       text/plain;charset=UTF-8 | Deprecated: use the direct R2 signed URL returned by getPartAssetUrls()
+  403 /api/debug/part-content?partNumber=16
+       application/json | {"error":"Not available"}
+  403 /api/stress-test/all-parts?start=16&end=16
+       application/json | {"error":"Not available"}
+  200 /api/health
+       application/json | {"status":"ok","database":"connected"}
+
+== EDGE CASES ==
+  401 /api/part/0/content                                            {"error":"Authentication required"}
+  401 /api/part/0/assets                                             {"error":"Authentication required"}
+  400 /api/infographics/0                                            {"error":"Invalid partNumber"}
+  401 /api/part/101/content                                          {"error":"Authentication required"}
+  401 /api/part/101/assets                                           {"error":"Authentication required"}
+  400 /api/infographics/101                                          {"error":"Invalid partNumber"}
+  401 /api/part/-1/content                                           {"error":"Authentication required"}
+  401 /api/part/-1/assets                                            {"error":"Authentication required"}
+  400 /api/infographics/-1                                           {"error":"Invalid partNumber"}
+  400 /api/part/abc/content                                          {"error":"Invalid part number"}
+  400 /api/part/abc/assets                                           {"error":"Invalid part number"}
+  400 /api/infographics/abc                                          {"error":"Invalid partNumber"}
+  200 /api/part/15abc/content                                        # The Onset of Revelation: A Synthesis o [== English response]
+  200 /api/part/15abc/assets                                         videos/Part 15.mp4 [== English response]
+  200 /api/infographics/15abc                                        Infographics-Concise/Part 15 - Infographic.webp [== English response]
+  401 /api/part/16abc/content                                        {"error":"Authentication required"}
+  401 /api/part/16abc/assets                                         {"error":"Authentication required"}
+  401 /api/infographics/16abc                                        {"error":"Authentication required"}
+  401 /api/part/1.5/content                                          {"error":"Authentication required"}
+  401 /api/part/1.5/assets                                           {"error":"Authentication required"}
+  401 /api/infographics/1.5                                          {"error":"Authentication required"}
+  200 /api/part/15.9/content                                         # The Onset of Revelation: A Synthesis o [== English response]
+  200 /api/part/15.9/assets                                          videos/Part 15.mp4 [== English response]
+  200 /api/infographics/15.9                                         Infographics-Concise/Part 15 - Infographic.webp [== English response]
+  200 /api/part/015/content                                          # The Onset of Revelation: A Synthesis o [== English response]
+  200 /api/part/015/assets                                           videos/Part 15.mp4 [== English response]
+  200 /api/infographics/015                                          Infographics-Concise/Part 15 - Infographic.webp [== English response]
+  200 /api/part/%2015/content                                        # The Onset of Revelation: A Synthesis o [== English response]
+  200 /api/part/%2015/assets                                         videos/Part 15.mp4 [== English response]
+  200 /api/infographics/%2015                                        Infographics-Concise/Part 15 - Infographic.webp [== English response]
+  401 /api/part/1e2/content                                          {"error":"Authentication required"}
+  401 /api/part/1e2/assets                                           {"error":"Authentication required"}
+  401 /api/infographics/1e2                                          {"error":"Authentication required"}
+  401 /api/part/99999999999999999999/content                         {"error":"Authentication required"}
+  401 /api/part/99999999999999999999/assets                          {"error":"Authentication required"}
+  400 /api/infographics/99999999999999999999                         {"error":"Invalid partNumber"}
+  401 /api/part/0x0f/content                                         {"error":"Authentication required"}
+  401 /api/part/0x0f/assets                                          {"error":"Authentication required"}
+  400 /api/infographics/0x0f                                         {"error":"Invalid partNumber"}
+  400 /api/part/15%00/content                                        Bad request  BAD_REQUEST  cle1::fkmws-1796057398217-0c20f2ef54d6 
+  400 /api/part/15%00/assets                                         Bad request  BAD_REQUEST  cle1::c4qt6-1796057398221-2e36bd89290f 
+  400 /api/infographics/15%00                                        Bad request  BAD_REQUEST  cle1::6rf8s-1796057398340-895de154e827 
+  404 /api/slides/part-0                                             {"error":"Part not found"}
+  404 /api/flashcards/part-0                                         {"error":"Part not found"}
+  404 /api/quiz/part-0                                               {"error":"Part not found"}
+  404 /api/slides/part-101                                           {"error":"Part not found"}
+  404 /api/flashcards/part-101                                       {"error":"Part not found"}
+  404 /api/quiz/part-101                                             {"error":"Part not found"}
+  404 /api/slides/part-abc                                           {"error":"Part not found"}
+  404 /api/flashcards/part-abc                                       {"error":"Part not found"}
+  404 /api/quiz/part-abc                                             {"error":"Part not found"}
+  404 /api/slides/15                                                 {"error":"Part not found"}
+  404 /api/flashcards/15                                             {"error":"Part not found"}
+  404 /api/quiz/15                                                   {"error":"Part not found"}
+  404 /api/slides/part-015                                           {"error":"Part not found"}
+  404 /api/flashcards/part-015                                       {"error":"Part not found"}
+  404 /api/quiz/part-015                                             {"error":"Part not found"}
+  404 /api/slides/PART-15                                            {"error":"Part not found"}
+  404 /api/flashcards/PART-15                                        {"error":"Part not found"}
+  404 /api/quiz/PART-15                                              {"error":"Part not found"}
+  404 /api/slides/part-15abc                                         {"error":"Part not found"}
+  404 /api/flashcards/part-15abc                                     {"error":"Part not found"}
+  404 /api/quiz/part-15abc                                           {"error":"Part not found"}
+  404 /api/slides/part-15%20                                         {"error":"Part not found"}
+  404 /api/flashcards/part-15%20                                     {"error":"Part not found"}
+  404 /api/quiz/part-15%20                                           {"error":"Part not found"}
+  404 /api/slides/part--15                                           {"error":"Part not found"}
+  404 /api/flashcards/part--15                                       {"error":"Part not found"}
+  404 /api/quiz/part--15                                             {"error":"Part not found"}
+  404 /api/slides/part-16abc                                         {"error":"Part not found"}
+  404 /api/flashcards/part-16abc                                     {"error":"Part not found"}
+  404 /api/quiz/part-16abc                                           {"error":"Part not found"}
+  404 /api/slides/part-1.5                                           {"error":"Part not found"}
+  404 /api/flashcards/part-1.5                                       {"error":"Part not found"}
+  404 /api/quiz/part-1.5                                             {"error":"Part not found"}
+  200 /api/part/15/content?lang=xx                                   # The Onset of Revelation: A Synthesis o [== English response]
+  200 /api/part/15/assets?lang=xx                                    videos/Part 15.mp4 [== English response]
+  200 /api/slides/part-15?lang=xx                                    slides-presented/Part 15/Part_15_Slide_001_waterma [== English response]
+  200 /api/flashcards/part-15?lang=xx                                What happened to revelation after Waraqa [== English response]
+  200 /api/quiz/part-15?lang=xx                                      As he neared the age of forty, where did [== English response]
+  200 /api/infographics/15?lang=xx                                   Infographics-Concise/Part 15 - Infographic.webp [== English response]
+  200 /api/part/15/content?lang=EN                                   # The Onset of Revelation: A Synthesis o [== English response]
+  200 /api/part/15/assets?lang=EN                                    videos/Part 15.mp4 [== English response]
+  200 /api/slides/part-15?lang=EN                                    slides-presented/Part 15/Part_15_Slide_001_waterma [== English response]
+  200 /api/flashcards/part-15?lang=EN                                What happened to revelation after Waraqa [== English response]
+  200 /api/quiz/part-15?lang=EN                                      As he neared the age of forty, where did [== English response]
+  200 /api/infographics/15?lang=EN                                   Infographics-Concise/Part 15 - Infographic.webp [== English response]
+  200 /api/part/15/content?lang=AR                                   # The Onset of Revelation: A Synthesis o [== English response]
+  200 /api/part/15/assets?lang=AR                                    videos/Part 15.mp4 [== English response]
+  200 /api/slides/part-15?lang=AR                                    slides-presented/Part 15/Part_15_Slide_001_waterma [== English response]
+  200 /api/flashcards/part-15?lang=AR                                What happened to revelation after Waraqa [== English response]
+  200 /api/quiz/part-15?lang=AR                                      As he neared the age of forty, where did [== English response]
+  200 /api/infographics/15?lang=AR                                   Infographics-Concise/Part 15 - Infographic.webp [== English response]
+  200 /api/part/15/content?lang=Fr                                   # The Onset of Revelation: A Synthesis o [== English response]
+  200 /api/part/15/assets?lang=Fr                                    videos/Part 15.mp4 [== English response]
+  200 /api/slides/part-15?lang=Fr                                    slides-presented/Part 15/Part_15_Slide_001_waterma [== English response]
+  200 /api/flashcards/part-15?lang=Fr                                What happened to revelation after Waraqa [== English response]
+  200 /api/quiz/part-15?lang=Fr                                      As he neared the age of forty, where did [== English response]
+  200 /api/infographics/15?lang=Fr                                   Infographics-Concise/Part 15 - Infographic.webp [== English response]
+  200 /api/part/15/content?lang=en-US                                # The Onset of Revelation: A Synthesis o [== English response]
+  200 /api/part/15/assets?lang=en-US                                 videos/Part 15.mp4 [== English response]
+  200 /api/slides/part-15?lang=en-US                                 slides-presented/Part 15/Part_15_Slide_001_waterma [== English response]
+  200 /api/flashcards/part-15?lang=en-US                             What happened to revelation after Waraqa [== English response]
+  200 /api/quiz/part-15?lang=en-US                                   As he neared the age of forty, where did [== English response]
+  200 /api/infographics/15?lang=en-US                                Infographics-Concise/Part 15 - Infographic.webp [== English response]
+  200 /api/part/15/content?lang=                                     # The Onset of Revelation: A Synthesis o [== English response]
+  200 /api/part/15/assets?lang=                                      videos/Part 15.mp4 [== English response]
+  200 /api/slides/part-15?lang=                                      slides-presented/Part 15/Part_15_Slide_001_waterma [== English response]
+  200 /api/flashcards/part-15?lang=                                  What happened to revelation after Waraqa [== English response]
+  200 /api/quiz/part-15?lang=                                        As he neared the age of forty, where did [== English response]
+  200 /api/infographics/15?lang=                                     Infographics-Concise/Part 15 - Infographic.webp [== English response]
+  200 /api/part/15/content?lang=ar,en                                # The Onset of Revelation: A Synthesis o [== English response]
+  200 /api/part/15/assets?lang=ar,en                                 videos/Part 15.mp4 [== English response]
+  200 /api/slides/part-15?lang=ar,en                                 slides-presented/Part 15/Part_15_Slide_001_waterma [== English response]
+  200 /api/flashcards/part-15?lang=ar,en                             What happened to revelation after Waraqa [== English response]
+  200 /api/quiz/part-15?lang=ar,en                                   As he neared the age of forty, where did [== English response]
+  200 /api/infographics/15?lang=ar,en                                Infographics-Concise/Part 15 - Infographic.webp [== English response]
+  200 /api/part/15/content?lang=zh-CN                                # The Onset of Revelation: A Synthesis o [== English response]
+  200 /api/part/15/assets?lang=zh-CN                                 videos/Part 15.mp4 [== English response]
+  200 /api/slides/part-15?lang=zh-CN                                 slides-presented/Part 15/Part_15_Slide_001_waterma [== English response]
+  200 /api/flashcards/part-15?lang=zh-CN                             What happened to revelation after Waraqa [== English response]
+  200 /api/quiz/part-15?lang=zh-CN                                   As he neared the age of forty, where did [== English response]
+  200 /api/infographics/15?lang=zh-CN                                Infographics-Concise/Part 15 - Infographic.webp [== English response]
+  200 /api/part/15/content?lang=zh_CN                                # The Onset of Revelation: A Synthesis o [== English response]
+  200 /api/part/15/assets?lang=zh_CN                                 videos/Part 15.mp4 [== English response]
+  200 /api/slides/part-15?lang=zh_CN                                 slides-presented/Part 15/Part_15_Slide_001_waterma [== English response]
+  200 /api/flashcards/part-15?lang=zh_CN                             What happened to revelation after Waraqa [== English response]
+  200 /api/quiz/part-15?lang=zh_CN                                   As he neared the age of forty, where did [== English response]
+  200 /api/infographics/15?lang=zh_CN                                Infographics-Concise/Part 15 - Infographic.webp [== English response]
+  200 /api/part/15/content?lang=he                                   # The Onset of Revelation: A Synthesis o [== English response]
+  200 /api/part/15/assets?lang=he                                    videos/Part 15.mp4 [== English response]
+  200 /api/slides/part-15?lang=he                                    slides-presented/Part 15/Part_15_Slide_001_waterma [== English response]
+  200 /api/flashcards/part-15?lang=he                                What happened to revelation after Waraqa [== English response]
+  200 /api/quiz/part-15?lang=he                                      As he neared the age of forty, where did [== English response]
+  200 /api/infographics/15?lang=he                                   Infographics-Concise/Part 15 - Infographic.webp [== English response]
+  200 /api/part/15/content?lang=%D8%B9%D8%B1%D8%A8%D9%8A             # The Onset of Revelation: A Synthesis o [== English response]
+  200 /api/part/15/assets?lang=%D8%B9%D8%B1%D8%A8%D9%8A              videos/Part 15.mp4 [== English response]
+  200 /api/slides/part-15?lang=%D8%B9%D8%B1%D8%A8%D9%8A              slides-presented/Part 15/Part_15_Slide_001_waterma [== English response]
+  200 /api/flashcards/part-15?lang=%D8%B9%D8%B1%D8%A8%D9%8A          What happened to revelation after Waraqa [== English response]
+  200 /api/quiz/part-15?lang=%D8%B9%D8%B1%D8%A8%D9%8A                As he neared the age of forty, where did [== English response]
+  200 /api/infographics/15?lang=%D8%B9%D8%B1%D8%A8%D9%8A             Infographics-Concise/Part 15 - Infographic.webp [== English response]
+  200 /api/part/15/content?lang=ar%20                                # The Onset of Revelation: A Synthesis o [== English response]
+  200 /api/part/15/assets?lang=ar%20                                 videos/Part 15.mp4 [== English response]
+  200 /api/slides/part-15?lang=ar%20                                 slides-presented/Part 15/Part_15_Slide_001_waterma [== English response]
+  200 /api/flashcards/part-15?lang=ar%20                             What happened to revelation after Waraqa [== English response]
+  200 /api/quiz/part-15?lang=ar%20                                   As he neared the age of forty, where did [== English response]
+  200 /api/infographics/15?lang=ar%20                                Infographics-Concise/Part 15 - Infographic.webp [== English response]
+  200 /api/part/15/content?lang=xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx...(326 chars) # The Onset of Revelation: A Synthesis o [== English response]
+  200 /api/part/15/assets?lang=xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx...(325 chars) videos/Part 15.mp4 [== English response]
+  200 /api/slides/part-15?lang=xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx...(325 chars) slides-presented/Part 15/Part_15_Slide_001_waterma [== English response]
+  200 /api/flashcards/part-15?lang=xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx...(329 chars) What happened to revelation after Waraqa [== English response]
+  200 /api/quiz/part-15?lang=xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx...(323 chars) As he neared the age of forty, where did [== English response]
+  200 /api/infographics/15?lang=xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx...(326 chars) Infographics-Concise/Part 15 - Infographic.webp [== English response]
+  200 /api/part/15/content?lang=ar&lang=en                           # بدء الوحي: تلخيص للأحداث المبكرة  ## ن [== Arabic response]
+  200 /api/part/15/content?lang=en&lang=ar                           # The Onset of Revelation: A Synthesis o [== English response]
+  200 /api/part/15/assets?lang=ar&lang=en                            arabic/videos/015_Part 15_with_title.mp4 [== Arabic response]
+  200 /api/part/15/assets?lang=en&lang=ar                            videos/Part 15.mp4 [== English response]
+  200 /api/slides/part-15?lang=ar&lang=en                            arabic/slides/Part 15/part_015_page_001-medium.web [== Arabic response]
+  200 /api/slides/part-15?lang=en&lang=ar                            slides-presented/Part 15/Part_15_Slide_001_waterma [== English response]
+  200 /api/flashcards/part-15?lang=ar&lang=en                        ماذا حدث للوحي بعد وفاة ورقة؟ [== Arabic response]
+  200 /api/flashcards/part-15?lang=en&lang=ar                        What happened to revelation after Waraqa [== English response]
+  200 /api/quiz/part-15?lang=ar&lang=en                              كلما اقترب من الأربعين، أين كان يكثر الخ [== Arabic response]
+  200 /api/quiz/part-15?lang=en&lang=ar                              As he neared the age of forty, where did [== English response]
+  200 /api/infographics/15?lang=ar&lang=en                           arabic/infographics/Part 15.webp [== Arabic response]
+  200 /api/infographics/15?lang=en&lang=ar                           Infographics-Concise/Part 15 - Infographic.webp [== English response]
+  401 /api/part/16/content?lang=xx                                   {"error":"Authentication required"}
+  401 /api/part/16/assets?lang=xx                                    {"error":"Authentication required"}
+  401 /api/slides/part-16?lang=xx                                    {"error":"Authentication required"}
+  401 /api/flashcards/part-16?lang=xx                                {"error":"Authentication required"}
+  401 /api/quiz/part-16?lang=xx                                      {"error":"Authentication required"}
+  401 /api/infographics/16?lang=xx                                   {"error":"Authentication required"}
+  401 /api/part/16/content?lang=EN                                   {"error":"Authentication required"}
+  401 /api/part/16/assets?lang=EN                                    {"error":"Authentication required"}
+  401 /api/slides/part-16?lang=EN                                    {"error":"Authentication required"}
+  401 /api/flashcards/part-16?lang=EN                                {"error":"Authentication required"}
+  401 /api/quiz/part-16?lang=EN                                      {"error":"Authentication required"}
+  401 /api/infographics/16?lang=EN                                   {"error":"Authentication required"}
+  401 /api/part/16/content?lang=                                     {"error":"Authentication required"}
+  401 /api/part/16/assets?lang=                                      {"error":"Authentication required"}
+  401 /api/slides/part-16?lang=                                      {"error":"Authentication required"}
+  401 /api/flashcards/part-16?lang=                                  {"error":"Authentication required"}
+  401 /api/quiz/part-16?lang=                                        {"error":"Authentication required"}
+  401 /api/infographics/16?lang=                                     {"error":"Authentication required"}
+
+== PAID GATE ==
+  status by endpoint: {('content', 401): 1485, ('assets', 401): 495, ('slides', 401): 495, ('flashcards', 401): 495, ('quiz', 401): 495, ('infographics', 401): 495}
+  distinct bodies: {'{"error":"Authentication required"}': 3960}
+  cache-control: {'public, max-age=0, must-revalidate': 3960}
+
+== LIVE PART 15: counts per language ==
+  en quiz=14 cidx=01202121111002 fc=6/13/19 slides=14/10/13 infog=csb assets=videoUrl,audioUrl,mindmapUrl,thumbnailUrl content(brief/facts/guide/report)=6621/1826/None/6945 factLines=25
+  ar quiz=14 cidx=01202121111002 fc=6/13/19 slides=14/0/0 infog=c-- assets=videoUrl,audioUrl,thumbnailUrl content(brief/facts/guide/report)=4193/1115/None/None factLines=25
+  fr quiz=14 cidx=01202121111002 fc=6/13/19 slides=13/0/0 infog=c-- assets=videoUrl,audioUrl,thumbnailUrl content(brief/facts/guide/report)=7301/1957/None/None factLines=25
+  id quiz=14 cidx=01202121111002 fc=6/13/19 slides=15/0/0 infog=c-- assets=videoUrl,audioUrl,thumbnailUrl content(brief/facts/guide/report)=6708/1868/None/None factLines=23
+  ms quiz=14 cidx=01202121111002 fc=6/13/19 slides=15/0/0 infog=c-- assets=videoUrl,audioUrl,thumbnailUrl content(brief/facts/guide/report)=6706/1856/None/None factLines=23
+  zh quiz=14 cidx=01202121111002 fc=6/13/19 slides=15/0/0 infog=c-- assets=videoUrl,audioUrl,thumbnailUrl content(brief/facts/guide/report)=2488/693/None/None factLines=23
+  ru quiz=14 cidx=01202121111002 fc=6/13/19 slides=15/0/0 infog=c-- assets=videoUrl,audioUrl,thumbnailUrl content(brief/facts/guide/report)=6269/1659/None/None factLines=23
+  sw quiz=14 cidx=01202121111002 fc=6/13/19 slides=10/0/0 infog=c-- assets=videoUrl,audioUrl,thumbnailUrl content(brief/facts/guide/report)=6424/1815/None/None factLines=23
+  es quiz=14 cidx=01202121111002 fc=6/13/19 slides=15/0/0 infog=c-- assets=videoUrl,audioUrl,thumbnailUrl content(brief/facts/guide/report)=6983/1797/None/None factLines=23
+  de quiz=14 cidx=01202121111002 fc=6/13/19 slides=15/0/0 infog=c-- assets=videoUrl,audioUrl,thumbnailUrl content(brief/facts/guide/report)=7433/1929/None/None factLines=23
+  tr quiz=14 cidx=01202121111002 fc=6/13/19 slides=15/0/0 infog=c-- assets=videoUrl,audioUrl,thumbnailUrl content(brief/facts/guide/report)=6215/1608/None/None factLines=23
+  hi quiz=14 cidx=01202121111002 fc=6/13/19 slides=15/0/0 infog=c-- assets=videoUrl,audioUrl,thumbnailUrl content(brief/facts/guide/report)=6404/1758/None/None factLines=23
+  ur quiz=14 cidx=01202121111002 fc=6/13/19 slides=15/0/0 infog=c-- assets=videoUrl,audioUrl,thumbnailUrl content(brief/facts/guide/report)=5932/1659/None/None factLines=23
+  bn quiz=14 cidx=01202121111002 fc=6/13/19 slides=15/0/0 infog=c-- assets=videoUrl,audioUrl,thumbnailUrl content(brief/facts/guide/report)=6274/1669/None/None factLines=23
+  fa quiz=14 cidx=01202121111002 fc=6/13/19 slides=15/0/0 infog=c-- assets=videoUrl,audioUrl,thumbnailUrl content(brief/facts/guide/report)=5147/1368/None/None factLines=23
+  preview: lang=en title='The First Revelation' subtitle='Iqra! — The Night That Changed the World' video=videos/Part 15.mp4
+  preview: lang=ar title='الوحي الأول' subtitle='اقرأ! — الليلة التي غيّرت العالم' video=arabic/videos/015_Part 15_with_title.mp4
+  preview: lang=bn title='প্রথম উদ্ঘাটন' subtitle='ইকরা! - সেই রাত্রি যা বিশ্বকে বদলে দিয়েছে' video=bengali/videos/Final_Part_15_Full.mp4
+  preview: lang=fr title='La première révélation' subtitle='Iqra ! — La nuit qui changea le monde' video=french/videos/Final_Part_15_Full.mp4
+
+== ENGLISH title vs lesson H1 (shift check) ==
+    1 The Pre-Islamic Arabian Context                            | Briefing: The Pre-Islamic Arabian Context
+    2 Arab Tribes and Their Migrations                           | Briefing on the Genealogy and Migrations of Arab Tribes
+    3 Political Structures in Pre-Islamic Yemen                  | Rulership and Political Dynamics in Pre-Islamic Arabia: A Focus on Yemen
+    4 The Kingdom of Hirah                                       | Rulership in Hirah: The Dynamics of a Persian-Arab Client Kingdom
+    5 The Ghassanids of Syria                                    | Briefing on Pre-Islamic Rulership in Geographical Syria
+    6 Makkah's Guardians Before Islam                            | Rulership and Custodianship in Pre-Islamic Makkah
+    7 From Monotheism to Idolatry                                | Religious Practices of Pre-Islamic Arabia: The Shift from Monotheism to Idolatry
+    8 The Religious Landscape of Pre-Islamic Arabia              | Religious Landscape of Pre-Islamic Arabia
+    9 Pre-Islamic Arabian Society                                | Briefing on Pre-Islamic Arabian Society
+   10 The Socio-Economic World Before Islam                      | Socio-Economic and Ethical Landscape of Pre-Islamic Arabia
+   11 The Lineage of the Prophet ﷺ                               | The Lineage of Prophet Muhammad ﷺ: An Analysis of Genealogical Certainty
+   12 The Family of Hashim                                       | Briefing on the Prophetic Family: The Lineage of Hashim
+   13 The Early Life of the Prophet ﷺ                            | The Early Life of the Prophet Muhammad ﷺ: A Briefing
+   14 The Character of Muhammad ﷺ Before Prophethood             | Part 14: The Pre-Prophetic Character of Prophet Muhammad ﷺ
+   15 The First Revelation                                       | The Onset of Revelation: A Synthesis of Early Events
+   16 The Nature of Prophetic Revelation                         | The Nature and Commencement of Prophetic Revelation
+   17 The Early Phases of the Call to Islam                      | Briefing Document: The Early Phases of the Call to Islam
+   18 The Islamic Call and the Establishment of Prayer           | Briefing on the Early Islamic Call and the Establishment of Prayer
+   19 The Transition to Open Preaching                           | The Transition to Open Preaching
+   20 The Public Proclamation in Makkah                          | The Open Proclamation in Makkah and the Reaction of Quraysh
+   21 Quraysh's Opposition Strategies                            | Opposition Strategies of the Quraysh Against Early Islam
+   22 The Persecution of Early Muslims                           | Part 22 — Briefing Document: Persecution of Early Muslims in Makkah
+   23 Early Muslim Strategies: Secrecy and Migration             | Analysis of Early Muslim Strategies in Makkah: Secrecy, Community Building, and Migration
+   24 Quraysh's Campaign Against Islam in Abyssinia              | Quraysh's Failed Campaigns Against Early Islam: Abyssinia and Makkah
+   25 The Escalation of Hostilities in Makkah                    | Briefing on the Escalation of Hostilities Against the Prophet ﷺ in Makkah
+   26 The Conversions of Hamzah and Umar رضي الله عنهما          | The Conversions of Ḥamzah and ‘Umar: A Turning Point for Islam in Makkah
+   27 Quraysh's Shifting Strategies and Clan Politics            | Quraysh's Shifting Strategies and Clan Protection in Makkah
+   28 The Quraysh Boycott of Banu Hashim                         | The Quraysh Boycott of Banu Hashim and Banu al-Muttalib
+   29 The Final Negotiations in Makkah                           | The Final Negotiation in Makkah
+   30 The Year of Grief                                          | The Year of Grief: A Period of Loss and Escalating Hardship
+   31 The Journey to Taif                                        | The Journey to Taif: Rejection, Divine Intervention, and Renewed Resolve
+   32 Pre-Hijrah Da'wah in Makkah                                | Briefing on Pre-Hijrah Da'wah Efforts in Makkah
+   33 The Eleventh Year of Prophethood                           | Briefing on Key Events in the Eleventh Year of Prophethood
+   34 The Isra and Mi'raj                                        | The Isra and Miraj: A Divine Journey and Its Enduring Significance
+   35 The First Pledge of Aqabah                                 | Spread of Islam in Yathrib: The First Aqabah Pledge and the Mission of Musab bin Umair
+   36 The Second Pledge of Aqabah                                | The Second Aqabah Pledge: A Covenant of Protection and Sacrifice
+   37 The Quraysh Plot and the Decision to Migrate               | Briefing: The Migration to Madinah and the Quraysh Plot
+   38 The Migration to Madinah                                   | The Migration (Hijrah) of the Prophet from Makkah to Madinah
+   39 The Foundation of the Madinan Community                    | Madinah: The Foundation of a New Community
+   40 The Foundation of Islamic Society in Madinah               | Foundation of the Islamic Society in Madinah
+   41 The Charter and Ethical Foundations of Madinah             | Forging a New Society: The Charter and Ethical Foundations of Madinah
+   42 The Pact of Madinah                                        | The Pact of Madīnah: An Analysis of Inter-Community Relations
+   43 The Transition to Armed Defense                            | The Transition to Armed Defense in Early Madīnah
+   44 Pre-Badr Military and Political Developments               | Pre-Badr Military and Political Developments
+   45 The Battle of Badr                                         | The Battle of Badr: A Synthesis of Events and Core Themes
+   46 The Battle of Badr: A Redefinition of Loyalty              | The Battle of Badr: A Redefinition of Loyalty
+   47 The Aftermath of Badr                                      | The Aftermath of the Battle of Badr: Events and Consequences
+   48 The Strategic Environment After Badr                       | The Strategic Environment and Muslim Response After the Battle of Badr
+   49 The Political and Social Landscape After Badr              | The Political and Social Landscape of Madinah After the Battle of Badr
+   50 Post-Badr Conflicts: Banu Qaynuqa and the Sawiq Expedition | Strategic Analysis of Post-Badr Conflicts: Banu Qaynuqa and the Sawiq Expedition
+   51 Early Community Actions in the Third Year AH               | Briefing Document: Analysis of Early Muslim Community Actions in 3 AH
+   52 Military Confrontations Preceding Uhud                     | Military and Economic Confrontations Preceding the Battle of Uhud
+   53 The Battle of Uhud: Mobilization and Strategy              | The Battle of Uhud: Mobilization and Strategic Deliberation
+   54 Preparations for the Battle of Uhud                        | Strategic Preparations and Army Composition Prior to the Battle of Uhud
+   55 Force Dispositions at Uhud                                 | Strategic Preparations and Force Dispositions for the Battle of Uhud
+   56 The Opening of the Battle of Uhud                          | Analysis of a Decisive Battle Engagement
+   57 The Great Reversal at Uhud                                 | The Battle of Uhud: A Synthesis of Events and Responses
+   58 The Defense of the Prophet ﷺ at Uhud                       | The Defense of the Prophet ﷺ at the Battle of Uhud: A Synthesis of Key Events
+   59 The Aftermath of the Battle of Uhud                        | Briefing on the Aftermath of the Battle of Uhud
+   60 The Expedition of Hamra' al-Asad                           | Briefing on the Expedition of Hamrā’ al-Asad
+   61 Post-Uhud Military Engagements                             | Briefing Document: Analysis of the Battle of Uḥud and Subsequent Military Engagements
+   62 Military and Diplomatic Developments in Years 4–5 AH       | Briefing on Military and Diplomatic Developments: The Fourth and Fifth Years After Hijrah
+   63 The Battle of the Confederates                             | Part 63: The Battle of the Confederates (Al-Aḥzāb) — Briefing Document
+   64 The Expedition Against Banu Quraydhah                      | Briefing: The Expedition Against Banu Qurayẓah
+   65 The Ghazwah of Banu al-Mustaliq                            | The Ghazwah of Banū al-Muṣṭaliq: A Turning Point in Exposing Internal Sedition and Affirmi
+   66 Strategic and Diplomatic Operations in 6 AH                | Strategic and Diplomatic Operations in 6 AH: A Briefing Document
+   67 The Treaty of al-Hudaybiyah                                | The Treaty of al-Ḥudaybiyah: A Strategic Turning Point
+   68 The Socio-Political Impact of Hudaybiyah                   | The Socio-Political Impact of the Al-Hudaybiyah Treaty
+   69 Post-Hudaybiyah Strategy and Diplomatic Outreach           | Briefing: Post-Hudaybiyah Islamic Strategy and Diplomatic Outreach
+   70 Correspondence with Egypt: The Muqawqas                    | Diplomatic Correspondence with the Muqawqas of Egypt
+   71 Letters to Kisra and Yemen's Leadership                    | The Letter to Kisrā and the Conversion of Yemen's Leadership
+   72 The Prophetic Letter to Heraclius                          | The Prophetic Letter to Heraclius and the Hasmā Incident: An Analysis of Diplomacy, Prophe
+   73 Correspondence with al-Bahrayn                             | Diplomatic Correspondence and Governance in Early Islām: The Case of al-Baḥrayn
+   74 Correspondence with Yamamah                                | The Correspondence with Ḥawdha ibn ʿAlī of Yamāmah
+   75 The Letter to al-Harith al-Ghassani                        | Briefing on the Prophetic Letter to al-Ḥārith al-Ghassānī
+   76 Prophetic Diplomacy: The Kings of Oman                     | Prophetic Diplomacy: The Invitation to the Kings of ʿOmān
+   77 The Dhu Qarad Expedition                                   | Briefing: The Dhu Qarad Expedition
+   78 The Conquest of Khaybar                                    | Briefing: The Conquest of Khaybar
+   79 The Khaybar Campaign: Strategic Analysis                   | The Khaybar Campaign: A Strategic and Thematic Analysis
+   80 Conquest of Khaybar: Aftermath and Legacy                  | Briefing on the Conquest of Khaybar and Its Aftermath
+   81 Post-Coalition Military Campaigns                          | Briefing on Post-Coalition Military Campaigns
+   82 Northern Expeditions in the 8th Year AH                    | Briefing on Northern Expeditions in the 8th Year After Hijrah
+   83 The Road to the Conquest of Makkah                         | Briefing Document: The Conquest of Makkah and the Dissolution of the Treaty of al-Ḥudaybiy
+   84 The Conquest of Makkah                                     | The Conquest of Makkah: A Strategic and Ideological Analysis
+   85 The Battles of Hunayn and Ta'if                            | The Third Stage of the Prophetic Mission: The Battles of Ḥunayn and Ṭā’if
+   86 The Distribution at al-Ji'ranah                            | Briefing: The Distribution of Booty at al-Jiʿrānah and the Address to the Anṣār
+   87 Post-Hunayn: The Hawazin Delegation                        | Briefing on Post-Ḥunayn Events: The Hawāzin Delegation and Return to Madīnah
+   88 Strategic Consolidation in the 9th Year AH                 | Strategic Consolidation of Arabia in the Ninth Year A.H.
+   89 The Tabuk Expedition: A Response to Byzantium              | The Expedition of Tabūk: A Strategic Response to Byzantine Expansionism
+   90 The Tabuk Expedition: Jaysh al-Usrah                       | The Expedition to Tabūk: An Analysis of “Jaysh al-ʿUsrah”
+   91 The Tabuk Expedition: Consequences and Revelations         | The Tabūk Expedition and Its Consequences
+   92 The Proclamation of Bara'ah                                | The Pilgrimage of the Ninth Year and the Proclamation of Barā’ah
+   93 The Prophet's Military Campaigns: Leadership and Ethics    | Analysis of the Prophet’s Military Campaigns: Leadership, Purpose, and Ethics
+   94 The Mass Embrace of Islam                                  | The Mass Embrace of Islam Following the Conquest of Makkah
+   95 The Year of Delegations                                    | Briefing Document: The Delegations to Madinah
+   96 The Impact and Legacy of the Islamic Call                  | The Success and Impact of the Islamic Call
+   97 The Farewell Pilgrimage                                    | The Farewell Pilgrimage: A Synthesis of its Core Themes and Events
+   98 The Expedition of Usamah ibn Zayd                          | Briefing: The Expedition of Usāmah ibn Zayd
+   99 The Final Days of the Prophet ﷺ                            | Final Days and Passing of the Messenger of Allah ﷺ
+  100 The Household of the Prophet ﷺ                             | The Household of the Prophet Muhammad ﷺ
+
+English totals: 1363 quiz questions; flashcards easy/medium/full [915, 2135, 3207]; questions per part min/max 10/16

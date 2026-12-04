@@ -1,0 +1,48 @@
+marker: 11
+by lang: {'en': 2, 'fr': 7, 'tr': 1, 'sw': 1}
+by source: {'app_strings': 2, 'salah.morePhrases': 1, 'salah.extraPhrases': 1, 'dua_entries': 2, 'facts.facts': 5}
+
+[en] app_strings | refundInstantCancel | L876
+   EN: {refund}  ·  Instant access  ·  One-time payment
+   en: {refund}  ·  Instant access  ·  One-time payment
+   -> double space: '  '
+[en] app_strings | nPartsTapToOpen | L2066
+   EN: {n} parts  •  Tap any part to open {type}
+   en: {n} parts  •  Tap any part to open {type}
+   -> double space: '  '
+[fr] salah.morePhrases | Exact alarms are unavailable on this device, so reminders may arrive a | L265
+   EN: Exact alarms are unavailable on this device, so reminders may arrive a few minutes late. Allow "Alarms & reminders" in system settings for on-the-minute timing.
+   fr: Les alarmes exactes sont indisponibles sur cet appareil ; les rappels peuvent arriver avec quelques minutes de retard. Autorisez « Alarmes et rappels » dans les réglages système pour une heure précise.
+   -> space before punctuation: ' ; '
+[fr] salah.extraPhrases | Off — the call screen only covers the screen when your phone is locked | L3230
+   EN: Off — the call screen only covers the screen when your phone is locked; otherwise it's just a notification you have to tap. Turn this on for a reliable takeover every time.
+   fr: Désactivé — l’écran d’appel ne couvre l’écran que si le téléphone est verrouillé ; sinon ce n’est qu’une notification à toucher. Activez ceci pour un affichage fiable à chaque fois.
+   -> space before punctuation: ' ; '
+[fr] dua_entries | after_salah_tasbih_tahmid_takbir | L26
+   EN: If anyone extols Allah after every prayer thirty-three times, and praises Allah thirty-three times, and declares His Greatness thirty-three times, ninety-nine times in all, and says to complete a hundred: "There is no god but Allah, having no partner with Him, to Him belongs sovereignty and to Him i
+   fr: Gloire à Dieu, louange à Dieu, Dieu est le plus grand (trente-trois fois chacune). Puis, pour compléter cent : il n'y a de divinité que Dieu, Seul, sans associé ; à Lui la royauté, à Lui la louange, et Il est capable de toute chose.
+   -> space before punctuation: ' ; '
+[tr] dua_entries | after_salah_tasbih_tahmid_takbir | L26
+   EN: If anyone extols Allah after every prayer thirty-three times, and praises Allah thirty-three times, and declares His Greatness thirty-three times, ninety-nine times in all, and says to complete a hundred: "There is no god but Allah, having no partner with Him, to Him belongs sovereignty and to Him i
+   tr: Kim, her namazın ardından otuz üç defa Allah’ı tesbih eder, otuz üç defa Allah’a hamt eder, otuz üç defa Allah’ı tekbir ederse, bu toplamda doksan dokuz olur. Yüze tamamlamak için de, „Lâ ilâhe illallahu vahdehû lâ şerîke leh, lehu’l-mulku ve lehu’l-hamdu ve huve alâ kulli şey’in kadîr“ derse, günah
+   -> unbalanced “” (1 vs 0)
+[fr] facts.facts | facts#35.clean_fact | L0
+   EN: The Prophet ﷺ playfully said to a child, "O Abu Umayr, what happened to the little bird?"
+   fr: Le Prophète ﷺ dit d'un ton ludique à un enfant : « Ô Abu Umayr, qu'est-il arrivé au petit oiseau ?
+   -> unbalanced «» (1 vs 0)
+[sw] facts.facts | facts#74.clean_fact | L0
+   EN: The Prophet ﷺ praised the Ashʿari tribe for sharing, saying, "They are from me and I am from them."
+   sw: Mtume ﷺ amewasifu kabila la Ash’ari kwa kushirikisha, akasema, “Hao wametokana na mimi na mimi natokana nao.
+   -> unbalanced “” (1 vs 0)
+[fr] facts.facts | facts#222.clean_fact | L0
+   EN: the Prophet ﷺ stood for a passing Jewish funeral and said, 'Is it not a soul?'
+   fr: le Prophète ﷺ représentait un enterrement juif passager et dit : « N'est-ce pas une âme ?
+   -> unbalanced «» (1 vs 0)
+[fr] facts.facts | facts#226.clean_fact | L0
+   EN: The Prophet ﷺ playfully addressed a child with a kunya, saying, "O Abu Umair, what did the little bird do?"
+   fr: Le Prophète ﷺ s'adressa de manière ludique à un enfant avec une kunya, en disant : « Ô Abu Umair, qu'a fait le petit oiseau ?
+   -> unbalanced «» (1 vs 0)
+[fr] facts.facts | facts#239.clean_fact | L0
+   EN: The Prophet ﷺ never criticized food; if he desired it he ate it, and if not he left it.
+   fr: Le Prophète ﷺ n'a jamais critiqué la nourriture ; s'il le désirait, il le mangeait, et sinon il le laissait.
+   -> space before punctuation: ' ; '

@@ -1,0 +1,445 @@
+files: 183, auto-translating (hide Text + localized_text): 69
+hide Text WITHOUT localized_text import: ['lib/core/widgets/localized_text.dart', 'lib/core/widgets/subscription_legal_text.dart', 'lib/features/salah/guard_main.dart', 'lib/features/salah/widgets/prayer_alert_button.dart']
+
+NOT auto-translating but importing material (plain Text):
+  lib/core/theme/app_colors.dart
+  lib/core/theme/app_theme.dart
+  lib/core/theme/theme_options.dart
+  lib/core/utils/system_insets.dart
+  lib/core/widgets/adaptive_icons.dart
+  lib/core/widgets/animated_splash.dart
+  lib/core/widgets/app_logo.dart
+  lib/core/widgets/localized_text.dart
+  lib/core/widgets/subscription_legal_text.dart
+  lib/features/auth/widgets/auth_field.dart
+  lib/features/dua_library/screens/dua_category_screen.dart
+  lib/features/dua_library/screens/dua_entry_detail_screen.dart
+  lib/features/dua_library/screens/dua_library_home_screen.dart
+  lib/features/dua_library/screens/dua_sections_screen.dart
+  lib/features/dua_library/screens/dua_subcategory_screen.dart
+  lib/features/reference/data/reference_data.dart
+  lib/features/salah/guard_main.dart
+  lib/features/salah/navigation.dart
+  lib/features/salah/quran_section.dart
+  lib/features/salah/state/app_controller.dart
+  lib/features/salah/utils/app_theme.dart
+  lib/features/salah/utils/quran_fonts.dart
+  lib/features/salah/utils/system_ui.dart
+  lib/features/salah/widgets/dua_animations.dart
+  lib/features/salah/widgets/prayer_alert_button.dart
+
+== keys used in code but missing from table: 0
+
+== dynamic (non-literal) key calls: 24
+  lib/core/widgets/subscription_legal_text.dart:66  t(…, widget . compact ? subLegalCompact : subLegalFull)
+  lib/core/widgets/ui_kit.dart:908  t(…, current . labelKey)
+  lib/core/widgets/ui_kit.dart:1021  t(…, option . labelKey)
+  lib/features/auth/screens/signup_screen.dart:92  tv(…, result . verificationEmailFailed ? verifyEmailFailedBody : verifyEmailSentBody)
+  lib/features/course/widgets/read_tab.dart:173  t(…, k)
+  lib/features/home/screens/landing_screen.dart:868  t(…, plan . nameKey)
+  lib/features/home/screens/landing_screen.dart:888  t(…, plan . badgeKey !)
+  lib/features/home/screens/landing_screen.dart:902  t(…, plan . descriptionKey)
+  lib/features/onboarding/screens/intro_screen.dart:593  t(…, option . labelKey)
+  lib/features/pricing/screens/pricing_screen.dart:817  t(…, plan . nameKey)
+  lib/features/pricing/screens/pricing_screen.dart:837  t(…, plan . badgeKey !)
+  lib/features/pricing/screens/pricing_screen.dart:851  t(…, plan . descriptionKey)
+  lib/features/profile/screens/legal_text_screen.dart:44  t(…, titleKey)
+  lib/features/profile/screens/legal_text_screen.dart:75  t(…, titleKey)
+  lib/features/profile/screens/profile_screen.dart:48  t(…, titleKey)
+  lib/features/profile/screens/profile_screen.dart:315  t(…, auth . isAnonymous ? exitGuestMode : signOut)
+  lib/features/profile/screens/profile_screen.dart:454  t(…, isAnonymous ? exitGuestModeQuestion : signOutQuestion)
+  lib/features/profile/screens/profile_screen.dart:469  t(…, isAnonymous ? exitGuestMode : signOut)
+  lib/features/profiles/screens/profiles_screen.dart:233  t(…, labelKey)
+  lib/features/resources/screens/resources_screen.dart:38  t(…, titleKey)
+  lib/features/resources/screens/resources_screen.dart:39  t(…, descKey)
+  lib/features/salah/utils/quran_fonts.dart:88  qc(…, v . descriptionKey)
+  lib/features/salah/utils/quran_l10n.dart:21  tq(…, key)
+  lib/l10n/app_strings.dart:4059  t(…, key)
+
+== dead app_strings keys (no literal reference anywhere in lib/): 73
+  navHome (L15)  'Home'
+  navLessons (L19)  'Lessons'
+  navResources (L20)  'Resources'
+  navReference (L21)  'Reference'
+  qiblaShort (L23)  'Qibla'
+  nextPrayer (L29)  'Next prayer'
+  delete (L342)  'Delete'
+  clear (L345)  'Clear'
+  partsLabel (L363)  'Parts'
+  welcomeFormats (L420)  'Watch, listen, or read'
+  choosePlan (L505)  'Choose your plan'
+  includedLifetime (L553)  'Cancel anytime'
+  alreadyLearningSignIn (L584)  'Already learning on another device? Sign in'
+  oneLearnerPayOnce (L632)  '1 learner • pay once, own forever'
+  oneLearnerCancelAnytime (L637)  '1 learner • cancel anytime'
+  payOnce (L642)  'pay once'
+  oneTimePayment (L658)  'One-time payment'
+  getFullAccess (L666)  'Get Full Access'
+  benefitVideos (L720)  'Video lessons & visual summaries'
+  benefitFlashcards (L737)  'Flashcards & quizzes'
+  benefit15Languages (L754)  '15 languages'
+  watchPart1 (L846)  'Watch the First Revelation'
+  refundInstantCancel (L876)  '{refund}  ·  Instant access  ·  One-time payment'
+  includedCancelAnytime (L911)  'Cancel anytime, no lock-in'
+  monthlyVsLifetime (L916)  'Monthly vs lifetime'
+  lowerUpfrontCost (L921)  'Lower upfront cost'
+  cancelFromStoreAccount (L926)  'Cancel anytime from your store account'
+  payOnceKeepForever (L931)  'Pay once, keep access forever'
+  oneTime (L936)  'one-time'
+  bestLongTermValue (L954)  'Best long-term value if you plan to study for years'
+  faqCancelAnytimeQ (L987)  'Can I cancel anytime?'
+  faqCancelAnytimeA (L992)  'Existing monthly subscriptions can still be canceled anytime from your'
+  faqMonthlyVsLifetimeQ (L1018)  "What's the difference between monthly and lifetime?"
+  faqMonthlyVsLifetimeA (L1022)  'New purchases are lifetime only — pay once, access forever. Existing m'
+  createAccountSyncDevices (L1160)  'Create account to sync across devices (optional)'
+  agreeTermsPrefix (L1265)  'By continuing you agree to our Terms of Use (EULA) and Privacy Policy.'
+  assalamAlaykum (L1361)  'As-salamu alaykum,'
+  dashboardIntro (L1367)  'Continue your journey through the life of the Prophet ﷺ.'
+  dashboardFreeIntro (L1372)  'Part 15, The First Revelation, is free — begin the Seerah today.'
+  continueLearningTitle (L1411)  'Continue Learning'
+  pickUpWhereLeftOff (L1417)  'Pick up where you left off'
+  myProgress (L1440)  'My Progress'
+  unlockAllParts (L1441)  'Unlock All {n} Parts'
+  unlockAllPartsBody (L1446)  'Get full access to the Seerah course — videos, reading notes, flashcar'
+  courseOverview (L1454)  'Course Overview'
+  allErasOfSeerah (L1459)  'All {n} eras of the Seerah'
+  slidesPartN (L1513)  'Slides — Part {n}'
+  infographicsPartN (L1518)  'Infographics — Part {n}'
+  mindmapPartN (L1533)  'Mindmap — Part {n}'
+  partNotAvailable (L1538)  "Part {n} isn't available right now. Please try again."
+  fullVideoLecture (L1557)  'Full video lecture'
+  watchCompleteLesson (L1562)  'Watch the complete lesson with visuals'
+  audioLesson (L1568)  'Audio lesson'
+  studyNotes (L1570)  'Study notes'
+  visualPresentation (L1593)  'Visual presentation'
+  visualSummary (L1603)  'Visual summary'
+  visualOverviewConcepts (L1625)  'Visual overview of key concepts'
+  practiceReview (L1630)  'Practice & Review'
+  spacedRepetitionCards (L1640)  'Spaced-repetition cards'
+  reviewFlipCards (L1645)  'Review key facts with flip cards'
+  testYourKnowledge (L1651)  'Test your knowledge'
+  mcqInstantFeedback (L1656)  'Multiple-choice questions with instant feedback'
+  lifetimeAccessTitle (L1711)  'Lifetime access'
+  noSubscriptionNoRenewal (L1716)  'No subscription. No renewal.'
+  videoUnavailable (L1764)  'Video unavailable'
+  studyGuide (L1794)  'Study Guide'
+  slideN (L1921)  'Slide {n}'
+  referenceLibrary (L2073)  'Reference Library'
+  notFound (L2103)  'Not Found'
+  keyPeople (L2137)  'Key People'
+  duaSourceQuran (L3979)  'Qur’an'
+  duaSourceAuthenticHadith (L3996)  'Authentic hadith'
+  duaSourceGeneralSuggested (L4013)  'General / suggested wording'
+
+== keys only referenced indirectly (literal elsewhere / interpolated prefix): 61
+  themeBlackGold   ['lib/core/theme/theme_options.dart']
+  themeEmeraldNight   ['lib/core/theme/theme_options.dart']
+  themeMidnightBlue   ['lib/core/theme/theme_options.dart']
+  themeRoyalPlum   ['lib/core/theme/theme_options.dart']
+  themeWarmMocha   ['lib/core/theme/theme_options.dart']
+  themeIvoryForest   ['lib/core/theme/theme_options.dart']
+  themeSoftSage   ['lib/core/theme/theme_options.dart']
+  themeSandTerracotta   ['lib/core/theme/theme_options.dart']
+  themeObsidianSilver   ['lib/core/theme/theme_options.dart']
+  themeOceanTeal   ['lib/core/theme/theme_options.dart']
+  themeBurgundyRose   ['lib/core/theme/theme_options.dart']
+  themePearlSapphire   ['lib/core/theme/theme_options.dart']
+  themeBlushRosewood   ['lib/core/theme/theme_options.dart']
+  themeOliveLinen   ['lib/core/theme/theme_options.dart']
+  themeLavenderMist   ['lib/core/theme/theme_options.dart']
+  themePetalPink   ['lib/core/theme/theme_options.dart']
+  themePeachBloom   ['lib/core/theme/theme_options.dart']
+  parts   ['lib/core/data/parts_data.dart', 'lib/features/course/screens/course_screen.dart', 'lib/features/progress/screens/progress_screen.dart']
+  planMonthly   ['lib/features/home/screens/landing_screen.dart', 'lib/features/pricing/screens/pricing_screen.dart']
+  planLifetime   ['lib/features/home/screens/landing_screen.dart', 'lib/features/pricing/screens/pricing_screen.dart']
+  mostPopular   ['lib/features/home/screens/landing_screen.dart', 'lib/features/pricing/screens/pricing_screen.dart']
+  recommended   ['lib/features/home/screens/landing_screen.dart', 'lib/features/pricing/screens/pricing_screen.dart']
+  cancelAnytime   ['lib/features/home/screens/landing_screen.dart', 'lib/features/pricing/screens/pricing_screen.dart']
+  lifetimeAccessCaption   ['lib/features/home/screens/landing_screen.dart', 'lib/features/pricing/screens/pricing_screen.dart']
+  onceSuffix   ['lib/features/home/screens/landing_screen.dart', 'lib/features/pricing/screens/pricing_screen.dart']
+  verifyEmailFailedBody   ['lib/features/auth/screens/signup_screen.dart']
+  verifyEmailSentBody   ['lib/features/auth/screens/signup_screen.dart']
+  reference   ['lib/features/course/widgets/prophet_facts_section.dart']
+  quickAccess   ['lib/features/salah/screens/quran_hub_screen.dart']
+  briefing   ['lib/features/course/screens/part_screen.dart', 'lib/features/course/widgets/read_tab.dart', 'lib/features/resources/screens/resources_screen.dart']
+  videos   ['lib/features/resources/screens/resources_screen.dart']
+  watchFullVideoLesson   ['lib/features/resources/screens/resources_screen.dart']
+  audio   ['lib/features/course/screens/part_screen.dart', 'lib/features/course/widgets/audio_tab.dart', 'lib/features/resources/screens/resources_screen.dart']
+  listenEveryLessonGo   ['lib/features/resources/screens/resources_screen.dart']
+  briefings   ['lib/features/resources/screens/resources_screen.dart']
+  inDepthStudyNotes   ['lib/features/resources/screens/resources_screen.dart']
+  essentialFactsNumbered   ['lib/features/resources/screens/resources_screen.dart']
+  detailedSlideDecks   ['lib/features/resources/screens/resources_screen.dart']
+  visualSummaryEachPart   ['lib/features/resources/screens/resources_screen.dart']
+  mindmaps   ['lib/features/resources/screens/resources_screen.dart']
+  visualOverviewsConnecting   ['lib/features/resources/screens/resources_screen.dart']
+  spacedRepFlipCards   ['lib/features/resources/screens/resources_screen.dart']
+  quizzes   ['lib/features/resources/screens/resources_screen.dart']
+  testKnowledgeAfterLesson   ['lib/features/resources/screens/resources_screen.dart']
+  terms   ['lib/core/widgets/legal_web_screen.dart', 'lib/features/profile/screens/profile_screen.dart']
+  exitGuestMode   ['lib/features/profile/screens/profile_screen.dart']
+  exitGuestModeQuestion   ['lib/features/profile/screens/profile_screen.dart']
+  signOut   ['lib/features/profile/screens/profile_screen.dart']
+  signOutQuestion   ['lib/features/profile/screens/profile_screen.dart']
+  avatarBook   ['lib/features/profiles/screens/profiles_screen.dart']
+  avatarMoon   ['lib/features/profiles/screens/profiles_screen.dart']
+  avatarStar   ['lib/features/profiles/screens/profiles_screen.dart']
+  avatarFlower   ['lib/features/profiles/screens/profiles_screen.dart']
+  avatarMosque   ['lib/features/profiles/screens/profiles_screen.dart']
+  avatarLion   ['lib/features/profiles/screens/profiles_screen.dart']
+  avatarLeaf   ['lib/features/profiles/screens/profiles_screen.dart']
+  avatarTarget   ['lib/features/profiles/screens/profiles_screen.dart']
+  avatarTrophy   ['lib/features/profiles/screens/profiles_screen.dart']
+  avatarSparkle   ['lib/features/profiles/screens/profiles_screen.dart']
+  subLegalCompact   ['lib/core/widgets/subscription_legal_text.dart']
+  subLegalFull   ['lib/core/widgets/subscription_legal_text.dart']
+
+== dead quran keys: ['hasanatCounted']
+
+== English fallbacks and whether the Text wrapper rescues them: 82
+  navSeerah (L16) EN='Seerah'
+      langs(5)=id ms sw es de  en_in_salah_tables=False tv_only=False
+      used: seerah_hub_screen.dart[auto], app_shell.dart[auto]
+  navQuran (L17) EN='Quran'
+      langs(12)=id ms zh ru sw es de tr hi ur bn fa  en_in_salah_tables=True tv_only=False
+      used: app_shell.dart[auto]
+  navSalah (L18) EN='Salah'
+      langs(12)=id ms zh ru sw es de tr hi ur bn fa  en_in_salah_tables=True tv_only=False
+      used: app_shell.dart[auto]
+  qiblaShort (L23) EN='Qibla'
+      langs(13)=fr id ms zh ru sw es de tr hi ur bn fa  en_in_salah_tables=True tv_only=False
+      used: UNUSED
+  continuePartNamed (L24) EN='Continue Part {n}: {title}'
+      langs(12)=id ms zh ru sw es de tr hi ur bn fa  en_in_salah_tables=False tv_only=True
+      used: dashboard_screen.dart[auto]
+  nextPrayer (L29) EN='Next prayer'
+      langs(12)=id ms zh ru sw es de tr hi ur bn fa  en_in_salah_tables=False tv_only=False
+      used: UNUSED
+  prayerTimesUnavailable (L34) EN='Set your location to see prayer times'
+      langs(12)=id ms zh ru sw es de tr hi ur bn fa  en_in_salah_tables=False tv_only=False
+      used: dashboard_screen.dart[auto]
+  nOfNCompleted (L39) EN='{done} of {total} parts completed'
+      langs(12)=id ms zh ru sw es de tr hi ur bn fa  en_in_salah_tables=False tv_only=True
+      used: course_screen.dart[auto]
+  appearance (L48) EN='Appearance'
+      langs(12)=id ms zh ru sw es de tr hi ur bn fa  en_in_salah_tables=False tv_only=False
+      used: ui_kit.dart[auto]
+  ok (L344) EN='OK'
+      langs(2)=ms de  en_in_salah_tables=False tv_only=False
+      used: profile_screen.dart[auto]
+  welcomeTitleLine1 (L400) EN='Complete Seerah'
+      langs(12)=id ms zh ru sw es de tr hi ur bn fa  en_in_salah_tables=False tv_only=False
+      used: dashboard_screen.dart[auto], welcome_screen.dart[auto]
+  welcomeTour (L435) EN='Welcome Tour'
+      langs(12)=id ms zh ru sw es de tr hi ur bn fa  en_in_salah_tables=False tv_only=False
+      used: profile_screen.dart[auto]
+  jazakAllahKhayran (L520) EN='JazakAllahu Khayran!'
+      langs(5)=id ms sw es de  en_in_salah_tables=False tv_only=False
+      used: landing_screen.dart[auto], pricing_screen.dart[auto]
+  alreadyLearningPrompt (L589) EN='Already learning on another device?'
+      langs(12)=id ms zh ru sw es de tr hi ur bn fa  en_in_salah_tables=False tv_only=False
+      used: landing_screen.dart[auto]
+  oneTimePayment (L658) EN='One-time payment'
+      langs(12)=id ms zh ru sw es de tr hi ur bn fa  en_in_salah_tables=False tv_only=False
+      used: UNUSED
+  getFullAccess (L666) EN='Get Full Access'
+      langs(12)=id ms zh ru sw es de tr hi ur bn fa  en_in_salah_tables=False tv_only=False
+      used: UNUSED
+  includedCancelAnytime (L911) EN='Cancel anytime, no lock-in'
+      langs(12)=id ms zh ru sw es de tr hi ur bn fa  en_in_salah_tables=False tv_only=False
+      used: UNUSED
+  createAccountSyncDevices (L1160) EN='Create account to sync across devices (optional)'
+      langs(12)=id ms zh ru sw es de tr hi ur bn fa  en_in_salah_tables=False tv_only=False
+      used: UNUSED
+  forgotPasswordPrompt (L1325) EN="Enter your email and we'll send you a reset link"
+      langs(12)=id ms zh ru sw es de tr hi ur bn fa  en_in_salah_tables=False tv_only=False
+      used: login_screen.dart[auto]
+  sendResetLink (L1330) EN='Send Reset Link'
+      langs(12)=id ms zh ru sw es de tr hi ur bn fa  en_in_salah_tables=False tv_only=False
+      used: login_screen.dart[auto]
+  resetLinkSent (L1335) EN="If an account exists with this email, you'll receive a link to reset your passwo"
+      langs(12)=id ms zh ru sw es de tr hi ur bn fa  en_in_salah_tables=False tv_only=False
+      used: login_screen.dart[auto]
+  resetLinkHint (L1343) EN='Check your spam folder, and make sure the email is correct.'
+      langs(12)=id ms zh ru sw es de tr hi ur bn fa  en_in_salah_tables=False tv_only=False
+      used: login_screen.dart[auto]
+  backToSignIn (L1348) EN='Back to Sign In'
+      langs(12)=id ms zh ru sw es de tr hi ur bn fa  en_in_salah_tables=False tv_only=False
+      used: login_screen.dart[auto]
+  resetEmailFailed (L1353) EN='Could not send the reset email. Please try again.'
+      langs(12)=id ms zh ru sw es de tr hi ur bn fa  en_in_salah_tables=False tv_only=False
+      used: login_screen.dart[auto]
+  assalamAlaykum (L1361) EN='As-salamu alaykum,'
+      langs(5)=id ms sw es de  en_in_salah_tables=False tv_only=False
+      used: UNUSED
+  student (L1366) EN='Student'
+      langs(1)=de  en_in_salah_tables=False tv_only=False
+      used: certificate_screen.dart[auto], profile_screen.dart[auto]
+  freePartStartDescription (L1378) EN='Begin with the First Revelation — the night in Cave Hira — then follow the Seera'
+      langs(12)=id ms zh ru sw es de tr hi ur bn fa  en_in_salah_tables=False tv_only=False
+      used: continue_learning_card.dart[auto]
+  eras (L1386) EN='Eras'
+      langs(2)=ms es  en_in_salah_tables=False tv_only=False
+      used: progress_screen.dart[auto]
+  freeSample (L1406) EN='Free sample'
+      langs(12)=id ms zh ru sw es de tr hi ur bn fa  en_in_salah_tables=False tv_only=False
+      used: seerah_hub_screen.dart[auto]
+  infographics (L1598) EN='Infographics'
+      langs(1)=sw  en_in_salah_tables=False tv_only=False
+      used: visuals_tab.dart[auto]
+  flashcards (L1635) EN='Flashcards'
+      langs(1)=sw  en_in_salah_tables=False tv_only=False
+      used: part_screen.dart[auto]
+  quiz (L1650) EN='Quiz'
+      langs(1)=de  en_in_salah_tables=False tv_only=False
+      used: part_screen.dart[auto]
+  getTheFullCourse (L1687) EN='Get the full course'
+      langs(12)=id ms zh ru sw es de tr hi ur bn fa  en_in_salah_tables=False tv_only=False
+      used: part_screen.dart[auto]
+  lockedNavBody (L1694) EN='Pick a plan to unlock Lessons, Resources, Reference, and Progress — The First Re'
+      langs(12)=id ms zh ru sw es de tr hi ur bn fa  en_in_salah_tables=False tv_only=False
+      used: app_shell.dart[auto]
+  briefing (L1771) EN='Briefing'
+      langs(1)=de  en_in_salah_tables=False tv_only=False
+      used: part_screen.dart[auto], read_tab.dart[auto], resources_screen.dart[auto]
+  medium (L1824) EN='Medium'
+      langs(1)=de  en_in_salah_tables=False tv_only=False
+      used: flashcards_tab.dart[auto]
+  question (L1828) EN='QUESTION'
+      langs(1)=fr  en_in_salah_tables=False tv_only=False
+      used: flashcards_tab.dart[auto]
+  pause (L1960) EN='Pause'
+      langs(2)=fr de  en_in_salah_tables=False tv_only=False
+      used: audio_tab.dart[auto]
+  standard (L1985) EN='Standard'
+      langs(3)=fr ms de  en_in_salah_tables=False tv_only=False
+      used: infographics_tab.dart[auto]
+  videos (L2005) EN='Videos'
+      langs(1)=de  en_in_salah_tables=False tv_only=False
+      used: resources_screen.dart[auto]
+  audio (L2011) EN='Audio'
+      langs(5)=fr id ms es de  en_in_salah_tables=False tv_only=False
+      used: part_screen.dart[auto], audio_tab.dart[auto], resources_screen.dart[auto], guard_app_presets.dart[plain]
+  briefings (L2017) EN='Briefings'
+      langs(2)=fr de  en_in_salah_tables=False tv_only=False
+      used: resources_screen.dart[auto]
+  mindmaps (L2038) EN='Mindmaps'
+      langs(2)=sw de  en_in_salah_tables=False tv_only=False
+      used: resources_screen.dart[auto]
+  guest (L2482) EN='Guest'
+      langs(13)=fr id ms zh ru sw es de tr hi ur bn fa  en_in_salah_tables=False tv_only=False
+      used: profile_screen.dart[auto]
+  currentPassword (L2511) EN='Current password'
+      langs(12)=id ms zh ru sw es de tr hi ur bn fa  en_in_salah_tables=False tv_only=False
+      used: change_password_screen.dart[auto]
+  enterCurrentPassword (L2516) EN='Enter current password'
+      langs(12)=id ms zh ru sw es de tr hi ur bn fa  en_in_salah_tables=False tv_only=False
+      used: change_password_screen.dart[auto]
+  newPasswordField (L2521) EN='New password'
+      langs(12)=id ms zh ru sw es de tr hi ur bn fa  en_in_salah_tables=False tv_only=False
+      used: change_password_screen.dart[auto]
+  atLeast8Chars (L2526) EN='At least 8 characters'
+      langs(12)=id ms zh ru sw es de tr hi ur bn fa  en_in_salah_tables=False tv_only=False
+      used: change_password_screen.dart[auto]
+  confirmNewPassword (L2531) EN='Confirm new password'
+      langs(12)=id ms zh ru sw es de tr hi ur bn fa  en_in_salah_tables=False tv_only=False
+      used: change_password_screen.dart[auto]
+  reenterNewPassword (L2536) EN='Re-enter new password'
+      langs(12)=id ms zh ru sw es de tr hi ur bn fa  en_in_salah_tables=False tv_only=False
+      used: change_password_screen.dart[auto]
+  passwordsMatch (L2541) EN='Passwords match'
+      langs(12)=id ms zh ru sw es de tr hi ur bn fa  en_in_salah_tables=False tv_only=False
+      used: change_password_screen.dart[auto]
+  passwordsDontMatch (L2546) EN="Passwords don't match"
+      langs(12)=id ms zh ru sw es de tr hi ur bn fa  en_in_salah_tables=False tv_only=False
+      used: change_password_screen.dart[auto]
+  updatePasswordButton (L2551) EN='Update Password'
+      langs(12)=id ms zh ru sw es de tr hi ur bn fa  en_in_salah_tables=False tv_only=False
+      used: change_password_screen.dart[auto]
+  passwordUpdatedSuccess (L2556) EN='Password updated successfully.'
+      langs(12)=id ms zh ru sw es de tr hi ur bn fa  en_in_salah_tables=False tv_only=False
+      used: change_password_screen.dart[auto]
+  saving (L2561) EN='Saving…'
+      langs(12)=id ms zh ru sw es de tr hi ur bn fa  en_in_salah_tables=False tv_only=False
+      used: change_password_screen.dart[auto]
+  couldNotUpdatePassword (L2562) EN='Could not update password. Please try again.'
+      langs(12)=id ms zh ru sw es de tr hi ur bn fa  en_in_salah_tables=False tv_only=False
+      used: auth_provider.dart[plain]
+  currentPlan (L2572) EN='Current Plan'
+      langs(12)=id ms zh ru sw es de tr hi ur bn fa  en_in_salah_tables=False tv_only=False
+      used: profile_screen.dart[auto]
+  individualPlan (L2577) EN='Individual Plan'
+      langs(12)=id ms zh ru sw es de tr hi ur bn fa  en_in_salah_tables=False tv_only=False
+      used: profile_screen.dart[auto]
+  familyPlan (L2582) EN='Family Plan'
+      langs(12)=id ms zh ru sw es de tr hi ur bn fa  en_in_salah_tables=False tv_only=False
+      used: profile_screen.dart[auto]
+  lifetimeAccess (L2587) EN='Lifetime access'
+      langs(12)=id ms zh ru sw es de tr hi ur bn fa  en_in_salah_tables=False tv_only=False
+      used: profile_screen.dart[auto]
+  renewsOn (L2592) EN='Renews {date}'
+      langs(12)=id ms zh ru sw es de tr hi ur bn fa  en_in_salah_tables=False tv_only=True
+      used: profile_screen.dart[auto]
+  cancelsOn (L2597) EN='Cancels {date}'
+      langs(12)=id ms zh ru sw es de tr hi ur bn fa  en_in_salah_tables=False tv_only=True
+      used: profile_screen.dart[auto]
+  billedViaAppStore (L2602) EN='Billed through the App Store — see Settings for the exact amount.'
+      langs(12)=id ms zh ru sw es de tr hi ur bn fa  en_in_salah_tables=False tv_only=False
+      used: profile_screen.dart[auto]
+  billedViaPlayStore (L2607) EN='Billed through Google Play — see your subscriptions for the exact amount.'
+      langs(12)=id ms zh ru sw es de tr hi ur bn fa  en_in_salah_tables=False tv_only=False
+      used: profile_screen.dart[auto]
+  accountSettings (L2614) EN='Account settings'
+      langs(12)=id ms zh ru sw es de tr hi ur bn fa  en_in_salah_tables=False tv_only=False
+      used: profiles_screen.dart[auto]
+  exitGuestMode (L2619) EN='Exit Guest Mode'
+      langs(12)=id ms zh ru sw es de tr hi ur bn fa  en_in_salah_tables=False tv_only=False
+      used: profile_screen.dart[auto]
+  exitGuestModeQuestion (L2624) EN='Exit Guest Mode?'
+      langs(12)=id ms zh ru sw es de tr hi ur bn fa  en_in_salah_tables=False tv_only=False
+      used: profile_screen.dart[auto]
+  legal (L2641) EN='Legal'
+      langs(3)=id es de  en_in_salah_tables=False tv_only=False
+      used: profile_screen.dart[auto]
+  faqQPayment (L2884) EN='What payment options are available?'
+      langs(12)=id ms zh ru sw es de tr hi ur bn fa  en_in_salah_tables=False tv_only=False
+      used: help_faq_screen.dart[auto]
+  faqAPayment (L2889) EN='You can view current pricing and manage your plan anytime from Billing & Subscri'
+      langs(12)=id ms zh ru sw es de tr hi ur bn fa  en_in_salah_tables=False tv_only=False
+      used: help_faq_screen.dart[auto]
+  legalLastUpdated (L3186) EN='Last updated: {date}'
+      langs(12)=id ms zh ru sw es de tr hi ur bn fa  en_in_salah_tables=False tv_only=True
+      used: legal_text_screen.dart[auto]
+  versionLabel (L3239) EN='Version {v}'
+      langs(2)=fr de  en_in_salah_tables=False tv_only=True
+      used: profile_screen.dart[auto]
+  couldNotOpenEmailApp (L3257) EN='Could not open an email app. Please email us at {email}.'
+      langs(12)=id ms zh ru sw es de tr hi ur bn fa  en_in_salah_tables=False tv_only=True
+      used: contact_us_screen.dart[auto]
+  name (L3335) EN='Name'
+      langs(1)=de  en_in_salah_tables=True tv_only=False
+      used: profiles_screen.dart[auto]
+  avatarLion (L3361) EN='Lion'
+      langs(1)=fr  en_in_salah_tables=False tv_only=False
+      used: profiles_screen.dart[auto]
+  avatarTarget (L3363) EN='Target'
+      langs(1)=id  en_in_salah_tables=False tv_only=False
+      used: profiles_screen.dart[auto]
+  avatarSparkle (L3365) EN='Sparkle'
+      langs(1)=sw  en_in_salah_tables=False tv_only=False
+      used: profiles_screen.dart[auto]
+  theMuslimMan (L3691) EN='The Muslim Man'
+      langs(13)=fr id ms zh ru sw es de tr hi ur bn fa  en_in_salah_tables=False tv_only=False
+      used: app_logo.dart[plain]
+  duaTabTitle (L3700) EN='Dua'
+      langs(2)=sw tr  en_in_salah_tables=False tv_only=False
+      used: dua_library_home_screen.dart[plain], app_shell.dart[auto]
+  markAsRead (L3954) EN='Mark as read'
+      langs(13)=fr id ms zh ru sw es de tr hi ur bn fa  en_in_salah_tables=False tv_only=False
+      used: dua_entry_detail_screen.dart[plain]
+  tapToCount (L3958) EN='Tap to count'
+      langs(13)=fr id ms zh ru sw es de tr hi ur bn fa  en_in_salah_tables=False tv_only=False
+      used: dua_entry_detail_screen.dart[plain]
+  duaSourceQuran (L3979) EN='Qur’an'
+      langs(1)=sw  en_in_salah_tables=False tv_only=False
+      used: UNUSED

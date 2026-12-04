@@ -1,0 +1,1 @@
+{"path": "/api/infographics/0x0f", "status": 400, "headers": {"content-type": "application/json", "cache-control": "public, max-age=0, must-revalidate", "x-vercel-cache": "MISS"}, "body": "{\"error\":\"Invalid partNumber\"}", "fetched_at": 1796057398.0851405}

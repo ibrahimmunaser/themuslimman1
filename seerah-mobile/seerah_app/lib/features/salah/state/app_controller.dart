@@ -458,6 +458,42 @@ class AppController extends ChangeNotifier with WidgetsBindingObserver {
     });
   }
 
+  /// How long after the calculated prayer time the foreground call waits,
+  /// so it lines up with the notification instead of racing ahead of it.
+  static const Duration prayerWatchGrace = Duration(seconds: 2);
+
+  /// Delay until the foreground call for a prayer at [prayerAt]. Negative
+  /// when that moment has already passed by more than [prayerWatchGrace].
+  static Duration prayerWatchDelay({
+    required DateTime prayerAt,
+    required DateTime now,
+  }) => prayerAt.difference(now) + prayerWatchGrace;
+
+  /// True once this prayer's call is finished for today: the user answered,
+  /// or the prayer is already marked complete. A second call must not open.
+  bool callAlreadySettled(SalahPrayer prayer) {
+    if (_settings.periodMode) return true;
+    final now = nowInUserZone();
+    if (_settledToday(prayer, now)) return true;
+    if (repository.isPrayerCompleted(now, prayer)) return true;
+    return repository.prayerResponse(now, prayer) ==
+        PrayerResponseState.answered;
+  }
+
+  final Set<String> _settledCalls = {};
+
+  String _dayKey(DateTime now) =>
+      '${now.year.toString().padLeft(4, '0')}-'
+      '${now.month.toString().padLeft(2, '0')}-'
+      '${now.day.toString().padLeft(2, '0')}';
+
+  bool _settledToday(SalahPrayer prayer, DateTime now) =>
+      _settledCalls.contains('${_dayKey(now)}|${prayer.name}');
+
+  void _rememberSettled(SalahPrayer prayer) {
+    _settledCalls.add('${_dayKey(nowInUserZone())}|${prayer.name}');
+  }
+
   /// Arms a timer for the next prayer so the incoming call screen can be
   /// auto-presented (zero taps) if the app is still in the foreground when
   /// the prayer enters. Re-armed after every reschedule and after each fire.
@@ -471,17 +507,19 @@ class AppController extends ChangeNotifier with WidgetsBindingObserver {
     _prayerWatchTimer?.cancel();
     final next = nextPrayer;
     if (next == null) return;
-    final delay =
-        next.value.difference(nowInUserZone()) +
-        // Slightly after the minute so the OS notification (exact alarm) and
-        // persisted bookkeeping agree the prayer has entered.
-        const Duration(seconds: 2);
+    // Slightly after the minute so the OS notification (exact alarm) and
+    // persisted bookkeeping agree the prayer has entered.
+    final delay = prayerWatchDelay(
+      prayerAt: next.value,
+      now: nowInUserZone(),
+    );
     if (delay.isNegative) return;
     _prayerWatchTimer = Timer(delay, () {
       final prayer = next.key;
       // Only while visible, and only if this occurrence has no response yet
       // (e.g. answered already from the notification banner).
       if (_inForeground &&
+          !callAlreadySettled(prayer) &&
           repository.prayerResponse(nowInUserZone(), prayer) == null) {
         onPrayerEntered?.call(prayer);
       }
@@ -746,6 +784,14 @@ class AppController extends ChangeNotifier with WidgetsBindingObserver {
     await recalculateAndReschedule();
   }
 
+  /// Saves a display-only change, such as Quran text size. Prayer reminders
+  /// stay on the schedule they already have.
+  Future<void> saveAppearance(PrayerSettings updated) async {
+    _settings = updated;
+    notifyListeners();
+    await repository.saveSettings(_settings);
+  }
+
   // ---------------------------------------------------- du'a for loved ones
 
   /// The people the user wants to be reminded to make du'a for (stored on
@@ -881,6 +927,9 @@ class AppController extends ChangeNotifier with WidgetsBindingObserver {
   /// to pray). Cancels the pending "You have not answered yet" follow-up —
   /// they did answer. Completion is confirmed later, never immediately.
   Future<void> markPrayerAnswered(SalahPrayer prayer) async {
+    // Remember before any await, so a second trigger that arrives while
+    // this save is still running cannot open the call again.
+    _rememberSettled(prayer);
     await repository.savePrayerResponse(
       nowInUserZone(),
       prayer,
@@ -891,6 +940,9 @@ class AppController extends ChangeNotifier with WidgetsBindingObserver {
     // Remove the delivered notification if the answer came from the
     // auto-presented (foreground) call screen; no-op otherwise.
     await _cancelDeliveredPrimary(prayer);
+    // The native alarm may still be holding a "show the call" flag. Drop
+    // it so the next resume does not open the same prayer again.
+    await notificationService.consumePendingIncomingCall();
     notifyListeners();
   }
 
@@ -955,22 +1007,22 @@ class AppController extends ChangeNotifier with WidgetsBindingObserver {
     return null;
   }
 
-  /// Cancels the follow-up for the prayer window that is currently open
-  /// (i.e. the prayer already entered but its follow-up has not fired yet).
-  /// Follow-ups for future days remain scheduled.
+  /// Cancels this prayer's follow-ups for the next day. Later days stay,
+  /// and a reschedule will not put today's follow-up back once the call
+  /// has been answered or declined.
   Future<void> cancelCurrentFollowUp(SalahPrayer prayer) async {
-    final followUpMillis = PrayerSchedulerService.followUpDelay.inMilliseconds;
     final reminders = repository.loadScheduledReminders();
     final nowMillis = DateTime.now().millisecondsSinceEpoch;
+    final horizon = nowMillis + const Duration(hours: 24).inMilliseconds;
     final remaining = <ScheduledReminder>[];
     var changed = false;
     for (final r in reminders) {
-      final isCurrentWindowFollowUp =
+      final isPendingFollowUp =
           r.kind == ReminderKind.followUp &&
           r.prayer == prayer &&
-          r.scheduledAtMillis > nowMillis &&
-          r.scheduledAtMillis - followUpMillis <= nowMillis;
-      if (isCurrentWindowFollowUp) {
+          r.scheduledAtMillis >= nowMillis - 5000 &&
+          r.scheduledAtMillis <= horizon;
+      if (isPendingFollowUp) {
         await notificationService.cancel(r.notificationId);
         changed = true;
       } else {

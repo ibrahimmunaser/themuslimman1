@@ -1,0 +1,340 @@
+total 179
+  directional icon                         37
+  Alignment.*Left/Right                    34
+  MainAxisAlignment/Row with physical order 23
+  arrow glyph in string                    23
+  EdgeInsets.only(left/right)              16
+  TextDirection.ltr forced                 14
+  toUpperCase() on UI text                 10
+  Positioned(left/right)                   9
+  EdgeInsets.fromLTRB (asymmetric)         6
+  TextAlign.left/right                     4
+  BorderRadius.only(…Left/Right)           2
+  Border(left/right)                       1
+
+Directional-aware APIs used anywhere: 16
+
+per file:
+    16 lib/features/salah/screens/full_quran_screen.dart  {'TextAlign.left/right': 1, 'EdgeInsets.fromLTRB (asymmetric)': 1, 'Alignment.*Left/Right': 4, 'directional icon': 2, 'arrow glyph in string': 2, 'MainAxisAlignment/Row with physical order': 6}
+    12 lib/features/salah/screens/settings_screen.dart  {'EdgeInsets.only(left/right)': 1, 'directional icon': 11}
+    10 lib/features/profile/screens/profile_screen.dart  {'EdgeInsets.only(left/right)': 2, 'Alignment.*Left/Right': 2, 'directional icon': 1, 'toUpperCase() on UI text': 5}
+    10 lib/features/reference/screens/reference_detail_screen.dart  {'TextAlign.left/right': 1, 'EdgeInsets.only(left/right)': 2, 'Positioned(left/right)': 1, 'arrow glyph in string': 6}
+     7 lib/core/widgets/ui_kit.dart  {'Alignment.*Left/Right': 4, 'TextDirection.ltr forced': 1, 'toUpperCase() on UI text': 2}
+     7 lib/features/course/screens/part_screen.dart  {'EdgeInsets.fromLTRB (asymmetric)': 1, 'Alignment.*Left/Right': 2, 'Positioned(left/right)': 1, 'BorderRadius.only(…Left/Right)': 2, 'TextDirection.ltr forced': 1}
+     7 lib/features/salah/screens/surah_reader_screen.dart  {'TextAlign.left/right': 1, 'Alignment.*Left/Right': 2, 'directional icon': 2, 'MainAxisAlignment/Row with physical order': 2}
+     6 lib/features/course/widgets/read_tab.dart  {'EdgeInsets.only(left/right)': 3, 'EdgeInsets.fromLTRB (asymmetric)': 1, 'Border(left/right)': 1, 'directional icon': 1}
+     6 lib/features/salah/screens/juz_reader_screen.dart  {'TextAlign.left/right': 1, 'Alignment.*Left/Right': 2, 'MainAxisAlignment/Row with physical order': 3}
+     6 lib/features/salah/screens/quran_hub_screen.dart  {'Alignment.*Left/Right': 2, 'directional icon': 3, 'MainAxisAlignment/Row with physical order': 1}
+     5 lib/features/dua_library/screens/dua_entry_detail_screen.dart  {'EdgeInsets.fromLTRB (asymmetric)': 1, 'Alignment.*Left/Right': 1, 'directional icon': 2, 'MainAxisAlignment/Row with physical order': 1}
+     5 lib/features/tour/app_tour.dart  {'Positioned(left/right)': 4, 'directional icon': 1}
+     4 lib/core/widgets/adaptive_icons.dart  {'directional icon': 4}
+     4 lib/core/widgets/animated_splash.dart  {'TextDirection.ltr forced': 2, 'MainAxisAlignment/Row with physical order': 2}
+     4 lib/features/course/widgets/video_tab.dart  {'EdgeInsets.fromLTRB (asymmetric)': 1, 'Positioned(left/right)': 1, 'TextDirection.ltr forced': 1, 'MainAxisAlignment/Row with physical order': 1}
+     4 lib/features/dua_library/data/content/daily_life_content.dart  {'arrow glyph in string': 4}
+     4 lib/features/dua_library/data/content/occasions_content.dart  {'arrow glyph in string': 4}
+     4 lib/features/dua_library/data/content/salah_remembrance_content.dart  {'arrow glyph in string': 4}
+     4 lib/features/home/screens/landing_screen.dart  {'EdgeInsets.only(left/right)': 1, 'Alignment.*Left/Right': 1, 'TextDirection.ltr forced': 1, 'MainAxisAlignment/Row with physical order': 1}
+     4 lib/features/salah/widgets/prayer_call_scene.dart  {'EdgeInsets.only(left/right)': 1, 'Alignment.*Left/Right': 2, 'toUpperCase() on UI text': 1}
+     3 lib/features/course/widgets/flashcards_tab.dart  {'EdgeInsets.only(left/right)': 1, 'directional icon': 2}
+     3 lib/features/dashboard/screens/dashboard_screen.dart  {'directional icon': 3}
+     3 lib/features/pricing/screens/pricing_screen.dart  {'Alignment.*Left/Right': 1, 'TextDirection.ltr forced': 1, 'MainAxisAlignment/Row with physical order': 1}
+     3 lib/features/profiles/screens/profiles_screen.dart  {'Positioned(left/right)': 2, 'toUpperCase() on UI text': 1}
+     3 lib/features/resources/screens/resources_screen.dart  {'EdgeInsets.only(left/right)': 1, 'Alignment.*Left/Right': 2}
+     3 lib/features/salah/screens/dua_card_screen.dart  {'TextDirection.ltr forced': 1, 'MainAxisAlignment/Row with physical order': 2}
+     3 lib/features/salah/screens/qibla_screen.dart  {'Alignment.*Left/Right': 2, 'TextDirection.ltr forced': 1}
+     2 lib/features/certificate/screens/certificate_screen.dart  {'Alignment.*Left/Right': 2}
+     2 lib/features/course/widgets/audio_tab.dart  {'Alignment.*Left/Right': 2}
+     2 lib/features/course/widgets/prophet_facts_section.dart  {'TextDirection.ltr forced': 1, 'toUpperCase() on UI text': 1}
+     2 lib/features/dua_library/screens/dua_library_home_screen.dart  {'EdgeInsets.only(left/right)': 1, 'directional icon': 1}
+     2 lib/features/dua_library/screens/dua_sections_screen.dart  {'directional icon': 2}
+     2 lib/features/profile/screens/contact_us_screen.dart  {'TextDirection.ltr forced': 1, 'MainAxisAlignment/Row with physical order': 1}
+     2 lib/features/profile/screens/legal_text_screen.dart  {'EdgeInsets.only(left/right)': 2}
+     2 lib/features/salah/screens/home_screen.dart  {'arrow glyph in string': 2}
+     2 lib/features/salah/widgets/dua_animations.dart  {'TextDirection.ltr forced': 1, 'MainAxisAlignment/Row with physical order': 1}
+     1 lib/core/widgets/profile_avatar_button.dart  {'EdgeInsets.only(left/right)': 1}
+     1 lib/features/auth/screens/login_screen.dart  {'Alignment.*Left/Right': 1}
+     1 lib/features/auth/screens/signup_screen.dart  {'Alignment.*Left/Right': 1}
+     1 lib/features/course/screens/seerah_hub_screen.dart  {'directional icon': 1}
+     1 lib/features/dua_library/screens/dua_category_screen.dart  {'directional icon': 1}
+     1 lib/features/home/screens/welcome_screen.dart  {'EdgeInsets.fromLTRB (asymmetric)': 1}
+     1 lib/features/salah/guard_main.dart  {'TextDirection.ltr forced': 1}
+     1 lib/features/salah/screens/debug_prayer_screen.dart  {'arrow glyph in string': 1}
+     1 lib/features/salah/utils/quran_fonts.dart  {'MainAxisAlignment/Row with physical order': 1}
+     1 lib/features/salah/widgets/prayer_alert_button.dart  {'Alignment.*Left/Right': 1}
+     1 lib/main.dart  {'TextDirection.ltr forced': 1}
+
+
+full list:
+
+### lib/core/widgets/adaptive_icons.dart
+   21  directional icon                   isIOS ? Icons.arrow_back_ios_new_rounded : Icons.arrow_back_rounded,
+   21  directional icon                   isIOS ? Icons.arrow_back_ios_new_rounded : Icons.arrow_back_rounded,
+   39  directional icon                   isIOS ? Icons.arrow_forward_ios_rounded : Icons.chevron_right_rounded,
+   39  directional icon                   isIOS ? Icons.arrow_forward_ios_rounded : Icons.chevron_right_rounded,
+
+### lib/core/widgets/animated_splash.dart
+  179  TextDirection.ltr forced           textDirection: TextDirection.ltr,
+  194  TextDirection.ltr forced           textDirection: TextDirection.ltr,
+  179  MainAxisAlignment/Row with physical order textDirection: TextDirection.ltr,
+  194  MainAxisAlignment/Row with physical order textDirection: TextDirection.ltr,
+
+### lib/core/widgets/profile_avatar_button.dart
+   21  EdgeInsets.only(left/right)        padding: const EdgeInsets.only(right: 10),
+
+### lib/core/widgets/ui_kit.dart
+   22  Alignment.*Left/Right              begin: Alignment.topLeft,
+   23  Alignment.*Left/Right              end: Alignment.bottomRight,
+   43  Alignment.*Left/Right              begin: Alignment.topLeft,
+   44  Alignment.*Left/Right              end: Alignment.bottomRight,
+  735  TextDirection.ltr forced           : TextDirection.ltr,
+  162  toUpperCase() on UI text           eyebrow.toUpperCase(),
+  659  toUpperCase() on UI text           rtl ? t(lang, 'language') : t(lang, 'language').toUpperCase(),
+
+### lib/features/auth/screens/login_screen.dart
+  246  Alignment.*Left/Right              alignment: Alignment.centerRight,
+
+### lib/features/auth/screens/signup_screen.dart
+  153  Alignment.*Left/Right              alignment: Alignment.topLeft,
+
+### lib/features/certificate/screens/certificate_screen.dart
+  164  Alignment.*Left/Right              begin: Alignment.topLeft,
+  165  Alignment.*Left/Right              end: Alignment.bottomRight,
+
+### lib/features/course/screens/part_screen.dart
+  777  EdgeInsets.fromLTRB (asymmetric)   padding: const EdgeInsets.fromLTRB(20, 16, 16, 16),
+  287  Alignment.*Left/Right              begin: Alignment.topLeft,
+  288  Alignment.*Left/Right              end: Alignment.bottomRight,
+  761  Positioned(left/right)             Positioned(
+  770  BorderRadius.only(…Left/Right)     topLeft: Radius.circular(16),
+  771  BorderRadius.only(…Left/Right)     bottomLeft: Radius.circular(16),
+  279  TextDirection.ltr forced           textDirection: isRtl ? TextDirection.rtl : TextDirection.ltr,
+
+### lib/features/course/screens/seerah_hub_screen.dart
+  185  directional icon                   const Icon(Icons.chevron_right_rounded,
+
+### lib/features/course/widgets/audio_tab.dart
+  253  Alignment.*Left/Right              begin: Alignment.topLeft,
+  254  Alignment.*Left/Right              end: Alignment.bottomRight,
+
+### lib/features/course/widgets/flashcards_tab.dart
+  115  EdgeInsets.only(left/right)        padding: const EdgeInsets.only(right: 6, bottom: 10),
+  242  directional icon                   icon: Icons.arrow_back,
+  248  directional icon                   icon: Icons.arrow_forward,
+
+### lib/features/course/widgets/prophet_facts_section.dart
+  260  TextDirection.ltr forced           textDirection: rtl ? TextDirection.rtl : TextDirection.ltr,
+  143  toUpperCase() on UI text           return (translated ?? base).toUpperCase();
+
+### lib/features/course/widgets/read_tab.dart
+  154  EdgeInsets.only(left/right)        listBulletPadding: const EdgeInsets.only(right: 8),
+  190  EdgeInsets.only(left/right)        padding: const EdgeInsets.only(right: 8),
+  588  EdgeInsets.only(left/right)        margin: const EdgeInsets.only(top: 1, right: 12),
+  575  EdgeInsets.fromLTRB (asymmetric)   padding: const EdgeInsets.fromLTRB(12, 10, 14, 10),
+  144  Border(left/right)                 border: Border(
+  415  directional icon                   Icon(Icons.format_list_bulleted, size: 18, color: AppColors.gold),
+
+### lib/features/course/widgets/video_tab.dart
+  709  EdgeInsets.fromLTRB (asymmetric)   padding: const EdgeInsets.fromLTRB(8, 28, 4, 0),
+  693  Positioned(left/right)             Positioned(
+  473  TextDirection.ltr forced           textDirection: TextDirection.ltr,
+  473  MainAxisAlignment/Row with physical order textDirection: TextDirection.ltr,
+
+### lib/features/dashboard/screens/dashboard_screen.dart
+  142  directional icon                   Icons.chevron_right_rounded,
+  231  directional icon                   Icon(Icons.chevron_right_rounded, color: AppColors.gold),
+  308  directional icon                   Icon(Icons.chevron_right_rounded, color: AppColors.gold),
+
+### lib/features/dua_library/data/content/daily_life_content.dart
+  264  arrow glyph in string              translation: '«Прошу у Тебя прощения (Гуфрана-ка)».',
+  344  arrow glyph in string              'ru': DuaLanguageText(translation: '«С именем Аллаха».'),
+  544  arrow glyph in string              'ru': DuaLanguageText(translation: '«С именем Аллаха».'),
+  677  arrow glyph in string              'ru': DuaLanguageText(translation: '«С именем Аллаха».'),
+
+### lib/features/dua_library/data/content/occasions_content.dart
+  414  arrow glyph in string              'Qu\'Allah te fasse miséricorde. Celui qui éternue dit « Louange à Allah », et ceci est la réponse.',
+  418  arrow glyph in string              'Да помилует тебя Аллах. Чихнувший говорит «Хвала Аллаху», и это ответ.',
+  420  arrow glyph in string              'Que Allah tenga misericordia de ti. Quien estornuda dice «Alabado sea Allah», y esta es la respuesta.',
+  426  arrow glyph in string              'خداوند به تو رحم کند. عطسه کننده «الحمدلله» می‌گوید، و این پاسخ آن است.',
+
+### lib/features/dua_library/data/content/salah_remembrance_content.dart
+  284  arrow glyph in string              'Il n\'y a de force ni de puissance qu\'en Allah. On dit cela au lieu de répéter « Venez à la prière » et « Venez à la réussite ».',
+  288  arrow glyph in string              'Нет мощи и силы, кроме как от Аллаха. Это говорят вместо повторения «Спешите на молитву» и «Спешите к успеху».',
+  290  arrow glyph in string              'No hay poder ni fuerza sino en Allah. Se dice esto en lugar de repetir «Venid a la oración» y «Venid al éxito».',
+  296  arrow glyph in string              'هیچ نیرو و توانی نیست جز به خداوند. به جای تکرار «بشتابید به نماز» و «بشتابید به رستگاری» این را بگویید.',
+
+### lib/features/dua_library/screens/dua_category_screen.dart
+   43  directional icon                   Icons.chevron_right_rounded,
+
+### lib/features/dua_library/screens/dua_entry_detail_screen.dart
+  250  EdgeInsets.fromLTRB (asymmetric)   padding: const EdgeInsets.fromLTRB(22, 4, 12, 16),
+  255  Alignment.*Left/Right              alignment: Alignment.centerRight,
+  103  directional icon                   icon: Icons.chevron_left_rounded,
+  131  directional icon                   icon: Icons.chevron_right_rounded,
+  285  MainAxisAlignment/Row with physical order textDirection: TextDirection.rtl,
+
+### lib/features/dua_library/screens/dua_library_home_screen.dart
+   52  EdgeInsets.only(left/right)        padding: const EdgeInsets.only(left: 4, bottom: 6, top: 4),
+  162  directional icon                   Icon(Icons.chevron_right_rounded, color: AppColors.gold),
+
+### lib/features/dua_library/screens/dua_sections_screen.dart
+   50  directional icon                   Icons.chevron_right_rounded,
+  108  directional icon                   Icons.chevron_right_rounded,
+
+### lib/features/home/screens/landing_screen.dart
+  353  EdgeInsets.only(left/right)        padding: const EdgeInsets.only(right: 4),
+  931  Alignment.*Left/Right              alignment: Alignment.centerRight,
+  949  TextDirection.ltr forced           textDirection: TextDirection.ltr,
+  949  MainAxisAlignment/Row with physical order textDirection: TextDirection.ltr,
+
+### lib/features/home/screens/welcome_screen.dart
+  157  EdgeInsets.fromLTRB (asymmetric)   padding: const EdgeInsets.fromLTRB(20, 4, 8, 0),
+
+### lib/features/pricing/screens/pricing_screen.dart
+  871  Alignment.*Left/Right              alignment: Alignment.centerRight,
+  889  TextDirection.ltr forced           textDirection: TextDirection.ltr,
+  889  MainAxisAlignment/Row with physical order textDirection: TextDirection.ltr,
+
+### lib/features/profile/screens/contact_us_screen.dart
+  182  TextDirection.ltr forced           ? Directionality(textDirection: TextDirection.ltr, child: subtitleText)
+  182  MainAxisAlignment/Row with physical order ? Directionality(textDirection: TextDirection.ltr, child: subtitleText)
+
+### lib/features/profile/screens/legal_text_screen.dart
+  115  EdgeInsets.only(left/right)        padding: const EdgeInsets.only(bottom: 10, left: 4),
+  125  EdgeInsets.only(left/right)        padding: EdgeInsets.only(top: 6, right: 8),
+
+### lib/features/profile/screens/profile_screen.dart
+ 1053  EdgeInsets.only(left/right)        padding: const EdgeInsets.only(left: 4, bottom: 8),
+ 1156  EdgeInsets.only(left/right)        margin: const EdgeInsets.only(left: 64),
+  601  Alignment.*Left/Right              begin: Alignment.topLeft,
+  602  Alignment.*Left/Right              end: Alignment.bottomRight,
+  304  directional icon                   Icons.logout_rounded,
+  581  toUpperCase() on UI text           return '${parts[0][0]}${parts[1][0]}'.toUpperCase();
+  583  toUpperCase() on UI text           return name[0].toUpperCase();
+  585  toUpperCase() on UI text           if (email != null && email.isNotEmpty) return email[0].toUpperCase();
+  753  toUpperCase() on UI text           : '$major ${currency.toUpperCase()}';
+ 1055  toUpperCase() on UI text           text.toUpperCase(),
+
+### lib/features/profiles/screens/profiles_screen.dart
+  369  Positioned(left/right)             Positioned(
+  382  Positioned(left/right)             Positioned(
+  361  toUpperCase() on UI text           ? profile.displayName[0].toUpperCase()
+
+### lib/features/reference/screens/reference_detail_screen.dart
+  648  TextAlign.left/right               textAlign: TextAlign.right,
+  339  EdgeInsets.only(left/right)        padding: const EdgeInsets.only(right: 8),
+  603  EdgeInsets.only(left/right)        padding: const EdgeInsets.only(right: 8),
+  200  Positioned(left/right)             Positioned(
+  815  arrow glyph in string              'كلاب ← مرة ← كعب ← لؤي ← غالب ← فهر (قريش)',
+  816  arrow glyph in string              '... ← كنانة ← خزيمة ← مدركة ← إلياس ← مضر ← نزار ← معد ← عدنان',
+  817  arrow glyph in string              '... ← إبراهيم ؑ',
+  826  arrow glyph in string              'Kilab → Murrah → Ka\'b → Luayy → Ghalib → Fihr (Quraysh)',
+  827  arrow glyph in string              '... → Kinanah → Khuzaymah → Mudrika → Ilyas → Mudar → Nizar → Ma\'add → Adnan',
+  828  arrow glyph in string              '... → Ibrahim ؑ',
+
+### lib/features/resources/screens/resources_screen.dart
+  532  EdgeInsets.only(left/right)        margin: const EdgeInsets.only(right: 8),
+  665  Alignment.*Left/Right              begin: Alignment.topLeft,
+  666  Alignment.*Left/Right              end: Alignment.bottomRight,
+
+### lib/features/salah/guard_main.dart
+  108  TextDirection.ltr forced           : TextDirection.ltr,
+
+### lib/features/salah/screens/debug_prayer_screen.dart
+  104  arrow glyph in string              'Adjustments: ${settings.manualAdjustments.map((k, v) => MapEntry(k.displayName, v))}',
+
+### lib/features/salah/screens/dua_card_screen.dart
+  677  TextDirection.ltr forced           textDirection: TextDirection.ltr,
+  660  MainAxisAlignment/Row with physical order textDirection: TextDirection.rtl,
+  677  MainAxisAlignment/Row with physical order textDirection: TextDirection.ltr,
+
+### lib/features/salah/screens/full_quran_screen.dart
+ 1103  TextAlign.left/right               textAlign: TextAlign.right,
+ 1038  EdgeInsets.fromLTRB (asymmetric)   padding: const EdgeInsets.fromLTRB(16, 12, 8, 12),
+  609  Alignment.*Left/Right              begin: Alignment.topLeft,
+  610  Alignment.*Left/Right              end: Alignment.bottomRight,
+ 1041  Alignment.*Left/Right              begin: Alignment.topLeft,
+ 1042  Alignment.*Left/Right              end: Alignment.bottomRight,
+ 1149  directional icon                   icon: const Icon(Icons.arrow_back),
+ 1163  directional icon                   icon: const Icon(Icons.arrow_forward),
+  274  arrow glyph in string              [surahMeaning(meta, quranLang(context)), qc(context, 'versesCount', {'n': meta.verseCount})].where((s) => s.isNotEmpty).join(' \u2022 '),
+  628  arrow glyph in string              '${meta.number}. ${[surahTitle(meta, quranLang(context)), surahMeaning(meta, quranLang(context))].where((s) => s.isNotEmpty).join(' \u2022 ')}',
+  279  MainAxisAlignment/Row with physical order textDirection: TextDirection.rtl,
+  619  MainAxisAlignment/Row with physical order textDirection: TextDirection.rtl,
+  649  MainAxisAlignment/Row with physical order textDirection: TextDirection.rtl,
+  715  MainAxisAlignment/Row with physical order textDirection: TextDirection.rtl,
+ 1088  MainAxisAlignment/Row with physical order textDirection: TextDirection.rtl,
+ 1104  MainAxisAlignment/Row with physical order textDirection: TextDirection.rtl,
+
+### lib/features/salah/screens/home_screen.dart
+  349  arrow glyph in string              'duha' => 'Duha',
+  350  arrow glyph in string              'qiyam' => 'Qiyam',
+
+### lib/features/salah/screens/juz_reader_screen.dart
+  324  TextAlign.left/right               textAlign: TextAlign.right,
+  217  Alignment.*Left/Right              begin: Alignment.topLeft,
+  218  Alignment.*Left/Right              end: Alignment.bottomRight,
+  161  MainAxisAlignment/Row with physical order textDirection: TextDirection.rtl,
+  227  MainAxisAlignment/Row with physical order textDirection: TextDirection.rtl,
+  325  MainAxisAlignment/Row with physical order textDirection: TextDirection.rtl,
+
+### lib/features/salah/screens/qibla_screen.dart
+  326  Alignment.*Left/Right              begin: Alignment.topLeft,
+  327  Alignment.*Left/Right              end: Alignment.bottomRight,
+  501  TextDirection.ltr forced           textDirection: rtl ? TextDirection.rtl : TextDirection.ltr,
+
+### lib/features/salah/screens/quran_hub_screen.dart
+  330  Alignment.*Left/Right              begin: Alignment.topLeft,
+  331  Alignment.*Left/Right              end: Alignment.bottomRight,
+  620  directional icon                   trailing: Icon(Icons.chevron_right, color: AppColors.gold),
+  639  directional icon                   trailing: Icon(Icons.chevron_right, color: AppColors.gold),
+  817  directional icon                   trailing: Icon(Icons.chevron_right, color: AppColors.gold),
+  749  MainAxisAlignment/Row with physical order textDirection: TextDirection.rtl,
+
+### lib/features/salah/screens/settings_screen.dart
+ 1355  EdgeInsets.only(left/right)        padding: const EdgeInsets.only(left: 4, bottom: 8),
+  240  directional icon                   trailing: const Icon(Icons.chevron_right),
+  256  directional icon                   trailing: const Icon(Icons.chevron_right),
+  272  directional icon                   trailing: const Icon(Icons.chevron_right),
+  393  directional icon                   trailing: const Icon(Icons.chevron_right),
+  408  directional icon                   trailing: const Icon(Icons.chevron_right),
+  415  directional icon                   trailing: const Icon(Icons.chevron_right),
+  767  directional icon                   trailing: const Icon(Icons.chevron_right),
+ 1034  directional icon                   trailing: const Icon(Icons.chevron_right),
+ 1176  directional icon                   trailing: const Icon(Icons.chevron_right),
+ 1218  directional icon                   trailing: isGranted ? null : const Icon(Icons.chevron_right),
+ 1322  directional icon                   trailing: const Icon(Icons.chevron_right),
+
+### lib/features/salah/screens/surah_reader_screen.dart
+  849  TextAlign.left/right               textAlign: TextAlign.right,
+  930  Alignment.*Left/Right              begin: Alignment.topLeft,
+  931  Alignment.*Left/Right              end: Alignment.bottomRight,
+  628  directional icon                   icon: const Icon(Icons.arrow_back),
+  652  directional icon                   icon: const Icon(Icons.arrow_forward),
+  167  MainAxisAlignment/Row with physical order textDirection: TextDirection.rtl,
+  850  MainAxisAlignment/Row with physical order textDirection: TextDirection.rtl,
+
+### lib/features/salah/utils/quran_fonts.dart
+   92  MainAxisAlignment/Row with physical order textDirection: TextDirection.rtl,
+
+### lib/features/salah/widgets/dua_animations.dart
+  725  TextDirection.ltr forced           textDirection: TextDirection.ltr,
+  725  MainAxisAlignment/Row with physical order textDirection: TextDirection.ltr,
+
+### lib/features/salah/widgets/prayer_alert_button.dart
+  104  Alignment.*Left/Right              alignment: Alignment.bottomRight,
+
+### lib/features/salah/widgets/prayer_call_scene.dart
+  767  EdgeInsets.only(left/right)        padding: EdgeInsets.only(
+ 2784  Alignment.*Left/Right              begin: Alignment.topLeft,
+ 2785  Alignment.*Left/Right              end: Alignment.bottomRight,
+  787  toUpperCase() on UI text           prayerLabel.toUpperCase(),
+
+### lib/features/tour/app_tour.dart
+  196  Positioned(left/right)             Positioned(
+  213  Positioned(left/right)             return Positioned(
+  221  Positioned(left/right)             return Positioned(
+  228  Positioned(left/right)             return Positioned(
+  411  directional icon                   trailing: Icon(Icons.chevron_right, color: AppColors.textMuted),
+
+### lib/main.dart
+  462  TextDirection.ltr forced           : TextDirection.ltr,

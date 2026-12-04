@@ -1,0 +1,64 @@
+directional icon: c/widgets/adaptive_icons.dart:21,39; f/course/screens/seerah_hub_screen.dart:185; f/course/widgets/flashcards_tab.dart:242,248; f/course/widgets/read_tab.dart:415; f/dashboard/screens/dashboard_screen.dart:142,231,308; f/dua_library/screens/dua_category_screen.dart:43; f/dua_library/screens/dua_entry_detail_screen.dart:103,131; f/dua_library/screens/dua_library_home_screen.dart:162; f/dua_library/screens/dua_sections_screen.dart:50,108; f/profile/screens/profile_screen.dart:304; f/salah/screens/full_quran_screen.dart:1149,1163; f/salah/screens/quran_hub_screen.dart:620,639,817; f/salah/screens/settings_screen.dart:240,256,272,393,408,415,767,1034,1176,1218,1322; f/salah/screens/surah_reader_screen.dart:628,652; f/tour/app_tour.dart:411
+TextDirection.ltr forced: c/widgets/animated_splash.dart:179,194; c/widgets/ui_kit.dart:735; f/course/screens/part_screen.dart:279; f/course/widgets/prophet_facts_section.dart:260; f/course/widgets/video_tab.dart:473; f/home/screens/landing_screen.dart:949; f/pricing/screens/pricing_screen.dart:889; f/profile/screens/contact_us_screen.dart:182; f/salah/guard_main.dart:108; f/salah/screens/dua_card_screen.dart:677; f/salah/screens/qibla_screen.dart:501; f/salah/widgets/dua_animations.dart:725; lib/main.dart:462
+MainAxisAlignment/Row with physical order: c/widgets/animated_splash.dart:179,194; f/course/widgets/video_tab.dart:473; f/dua_library/screens/dua_entry_detail_screen.dart:285; f/home/screens/landing_screen.dart:949; f/pricing/screens/pricing_screen.dart:889; f/profile/screens/contact_us_screen.dart:182; f/salah/screens/dua_card_screen.dart:660,677; f/salah/screens/full_quran_screen.dart:279,619,649,715,1088,1104; f/salah/screens/juz_reader_screen.dart:161,227,325; f/salah/screens/quran_hub_screen.dart:749; f/salah/screens/surah_reader_screen.dart:167,850; f/salah/utils/quran_fonts.dart:92; f/salah/widgets/dua_animations.dart:725
+EdgeInsets.only(left/right): c/widgets/profile_avatar_button.dart:21; f/course/widgets/flashcards_tab.dart:115; f/course/widgets/read_tab.dart:154,190,588; f/dua_library/screens/dua_library_home_screen.dart:52; f/home/screens/landing_screen.dart:353; f/profile/screens/legal_text_screen.dart:115,125; f/profile/screens/profile_screen.dart:1053,1156; f/reference/screens/reference_detail_screen.dart:339,603; f/resources/screens/resources_screen.dart:532; f/salah/screens/settings_screen.dart:1355; f/salah/widgets/prayer_call_scene.dart:767
+Alignment.*Left/Right: c/widgets/ui_kit.dart:22,23,43,44; f/auth/screens/login_screen.dart:246; f/auth/screens/signup_screen.dart:153; f/certificate/screens/certificate_screen.dart:164,165; f/course/screens/part_screen.dart:287,288; f/course/widgets/audio_tab.dart:253,254; f/dua_library/screens/dua_entry_detail_screen.dart:255; f/home/screens/landing_screen.dart:931; f/pricing/screens/pricing_screen.dart:871; f/profile/screens/profile_screen.dart:601,602; f/resources/screens/resources_screen.dart:665,666; f/salah/screens/full_quran_screen.dart:609,610,1041,1042; f/salah/screens/juz_reader_screen.dart:217,218; f/salah/screens/qibla_screen.dart:326,327; f/salah/screens/quran_hub_screen.dart:330,331; f/salah/screens/surah_reader_screen.dart:930,931; f/salah/widgets/prayer_alert_button.dart:104; f/salah/widgets/prayer_call_scene.dart:2784,2785
+toUpperCase() on UI text: c/widgets/ui_kit.dart:162,659; f/course/widgets/prophet_facts_section.dart:143; f/profile/screens/profile_screen.dart:581,583,585,753,1055; f/profiles/screens/profiles_screen.dart:361; f/salah/widgets/prayer_call_scene.dart:787
+EdgeInsets.fromLTRB (asymmetric): f/course/screens/part_screen.dart:777; f/course/widgets/read_tab.dart:575; f/course/widgets/video_tab.dart:709; f/dua_library/screens/dua_entry_detail_screen.dart:250; f/home/screens/welcome_screen.dart:157; f/salah/screens/full_quran_screen.dart:1038
+Positioned(left/right): f/course/screens/part_screen.dart:761; f/course/widgets/video_tab.dart:693; f/profiles/screens/profiles_screen.dart:369,382; f/reference/screens/reference_detail_screen.dart:200; f/tour/app_tour.dart:196,213,221,228
+BorderRadius.only(…Left/Right): f/course/screens/part_screen.dart:770,771
+Border(left/right): f/course/widgets/read_tab.dart:144
+arrow glyph in string: f/dua_library/data/content/daily_life_content.dart:264,344,544,677; f/dua_library/data/content/occasions_content.dart:414,418,420,426; f/dua_library/data/content/salah_remembrance_content.dart:284,288,290,296; f/reference/screens/reference_detail_screen.dart:815,816,817,826,827,828; f/salah/screens/debug_prayer_screen.dart:104; f/salah/screens/full_quran_screen.dart:274,628; f/salah/screens/home_screen.dart:349,350
+TextAlign.left/right: f/reference/screens/reference_detail_screen.dart:648; f/salah/screens/full_quran_screen.dart:1103; f/salah/screens/juz_reader_screen.dart:324; f/salah/screens/surah_reader_screen.dart:849
+
+lib/core/widgets/animated_splash.dart:179 [TextDirection.] textDirection: TextDirection.ltr,
+lib/core/widgets/animated_splash.dart:194 [TextDirection.] textDirection: TextDirection.ltr,
+lib/core/widgets/ui_kit.dart:735 [TextDirection.] : TextDirection.ltr,
+lib/core/widgets/ui_kit.dart:162 [toUpperCase() ] eyebrow.toUpperCase(),
+lib/core/widgets/ui_kit.dart:659 [toUpperCase() ] rtl ? t(lang, 'language') : t(lang, 'language').toUpperCase(),
+lib/features/course/screens/part_screen.dart:279 [TextDirection.] textDirection: isRtl ? TextDirection.rtl : TextDirection.ltr,
+lib/features/course/widgets/prophet_facts_section.dart:260 [TextDirection.] textDirection: rtl ? TextDirection.rtl : TextDirection.ltr,
+lib/features/course/widgets/prophet_facts_section.dart:143 [toUpperCase() ] return (translated ?? base).toUpperCase();
+lib/features/course/widgets/video_tab.dart:473 [TextDirection.] textDirection: TextDirection.ltr,
+lib/features/dua_library/data/content/daily_life_content.dart:264 [arrow glyph in] translation: '«Прошу у Тебя прощения (Гуфрана-ка)».',
+lib/features/dua_library/data/content/daily_life_content.dart:344 [arrow glyph in] 'ru': DuaLanguageText(translation: '«С именем Аллаха».'),
+lib/features/dua_library/data/content/daily_life_content.dart:544 [arrow glyph in] 'ru': DuaLanguageText(translation: '«С именем Аллаха».'),
+lib/features/dua_library/data/content/daily_life_content.dart:677 [arrow glyph in] 'ru': DuaLanguageText(translation: '«С именем Аллаха».'),
+lib/features/dua_library/data/content/occasions_content.dart:414 [arrow glyph in] 'Qu\'Allah te fasse miséricorde. Celui qui éternue dit « Louange à Allah », et ceci est la réponse.',
+lib/features/dua_library/data/content/occasions_content.dart:418 [arrow glyph in] 'Да помилует тебя Аллах. Чихнувший говорит «Хвала Аллаху», и это ответ.',
+lib/features/dua_library/data/content/occasions_content.dart:420 [arrow glyph in] 'Que Allah tenga misericordia de ti. Quien estornuda dice «Alabado sea Allah», y esta es la respuesta.',
+lib/features/dua_library/data/content/occasions_content.dart:426 [arrow glyph in] 'خداوند به تو رحم کند. عطسه کننده «الحمدلله» می‌گوید، و این پاسخ آن است.',
+lib/features/dua_library/data/content/salah_remembrance_content.dart:284 [arrow glyph in] 'Il n\'y a de force ni de puissance qu\'en Allah. On dit cela au lieu de répéter « Venez à la prière » et « Ve
+lib/features/dua_library/data/content/salah_remembrance_content.dart:288 [arrow glyph in] 'Нет мощи и силы, кроме как от Аллаха. Это говорят вместо повторения «Спешите на молитву» и «Спешите к успеху»
+lib/features/dua_library/data/content/salah_remembrance_content.dart:290 [arrow glyph in] 'No hay poder ni fuerza sino en Allah. Se dice esto en lugar de repetir «Venid a la oración» y «Venid al éxito
+lib/features/dua_library/data/content/salah_remembrance_content.dart:296 [arrow glyph in] 'هیچ نیرو و توانی نیست جز به خداوند. به جای تکرار «بشتابید به نماز» و «بشتابید به رستگاری» این را بگویید.',
+lib/features/home/screens/landing_screen.dart:949 [TextDirection.] textDirection: TextDirection.ltr,
+lib/features/pricing/screens/pricing_screen.dart:889 [TextDirection.] textDirection: TextDirection.ltr,
+lib/features/profile/screens/contact_us_screen.dart:182 [TextDirection.] ? Directionality(textDirection: TextDirection.ltr, child: subtitleText)
+lib/features/profile/screens/profile_screen.dart:581 [toUpperCase() ] return '${parts[0][0]}${parts[1][0]}'.toUpperCase();
+lib/features/profile/screens/profile_screen.dart:583 [toUpperCase() ] return name[0].toUpperCase();
+lib/features/profile/screens/profile_screen.dart:585 [toUpperCase() ] if (email != null && email.isNotEmpty) return email[0].toUpperCase();
+lib/features/profile/screens/profile_screen.dart:753 [toUpperCase() ] : '$major ${currency.toUpperCase()}';
+lib/features/profile/screens/profile_screen.dart:1055 [toUpperCase() ] text.toUpperCase(),
+lib/features/profiles/screens/profiles_screen.dart:361 [toUpperCase() ] ? profile.displayName[0].toUpperCase()
+lib/features/reference/screens/reference_detail_screen.dart:648 [TextAlign.left] textAlign: TextAlign.right,
+lib/features/reference/screens/reference_detail_screen.dart:815 [arrow glyph in] 'كلاب ← مرة ← كعب ← لؤي ← غالب ← فهر (قريش)',
+lib/features/reference/screens/reference_detail_screen.dart:816 [arrow glyph in] '... ← كنانة ← خزيمة ← مدركة ← إلياس ← مضر ← نزار ← معد ← عدنان',
+lib/features/reference/screens/reference_detail_screen.dart:817 [arrow glyph in] '... ← إبراهيم ؑ',
+lib/features/reference/screens/reference_detail_screen.dart:826 [arrow glyph in] 'Kilab → Murrah → Ka\'b → Luayy → Ghalib → Fihr (Quraysh)',
+lib/features/reference/screens/reference_detail_screen.dart:827 [arrow glyph in] '... → Kinanah → Khuzaymah → Mudrika → Ilyas → Mudar → Nizar → Ma\'add → Adnan',
+lib/features/reference/screens/reference_detail_screen.dart:828 [arrow glyph in] '... → Ibrahim ؑ',
+lib/features/salah/guard_main.dart:108 [TextDirection.] : TextDirection.ltr,
+lib/features/salah/screens/debug_prayer_screen.dart:104 [arrow glyph in] 'Adjustments: ${settings.manualAdjustments.map((k, v) => MapEntry(k.displayName, v))}',
+lib/features/salah/screens/dua_card_screen.dart:677 [TextDirection.] textDirection: TextDirection.ltr,
+lib/features/salah/screens/full_quran_screen.dart:1103 [TextAlign.left] textAlign: TextAlign.right,
+lib/features/salah/screens/full_quran_screen.dart:274 [arrow glyph in] [surahMeaning(meta, quranLang(context)), qc(context, 'versesCount', {'n': meta.verseCount})].where((s) => s.is
+lib/features/salah/screens/full_quran_screen.dart:628 [arrow glyph in] '${meta.number}. ${[surahTitle(meta, quranLang(context)), surahMeaning(meta, quranLang(context))].where((s) =>
+lib/features/salah/screens/home_screen.dart:349 [arrow glyph in] 'duha' => 'Duha',
+lib/features/salah/screens/home_screen.dart:350 [arrow glyph in] 'qiyam' => 'Qiyam',
+lib/features/salah/screens/juz_reader_screen.dart:324 [TextAlign.left] textAlign: TextAlign.right,
+lib/features/salah/screens/qibla_screen.dart:501 [TextDirection.] textDirection: rtl ? TextDirection.rtl : TextDirection.ltr,
+lib/features/salah/screens/surah_reader_screen.dart:849 [TextAlign.left] textAlign: TextAlign.right,
+lib/features/salah/widgets/dua_animations.dart:725 [TextDirection.] textDirection: TextDirection.ltr,
+lib/features/salah/widgets/prayer_call_scene.dart:787 [toUpperCase() ] prayerLabel.toUpperCase(),
+lib/main.dart:462 [TextDirection.] : TextDirection.ltr,

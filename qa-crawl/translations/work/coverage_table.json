@@ -1,0 +1,1248 @@
+{
+ "app_strings": {
+  "en": {
+   "total": 629,
+   "translated": 629
+  },
+  "ar": {
+   "total": 629,
+   "translated": 629
+  },
+  "fr": {
+   "total": 629,
+   "translated": 617,
+   "same_as_en": 10,
+   "missing": 2
+  },
+  "id": {
+   "total": 629,
+   "translated": 569,
+   "missing": 52,
+   "same_as_en": 8
+  },
+  "ms": {
+   "total": 629,
+   "translated": 568,
+   "missing": 52,
+   "same_as_en": 9
+  },
+  "zh": {
+   "total": 629,
+   "translated": 575,
+   "missing": 51,
+   "same_as_en": 3
+  },
+  "ru": {
+   "total": 629,
+   "translated": 575,
+   "missing": 51,
+   "same_as_en": 3
+  },
+  "sw": {
+   "total": 629,
+   "translated": 566,
+   "missing": 52,
+   "same_as_en": 11
+  },
+  "es": {
+   "total": 629,
+   "translated": 569,
+   "missing": 52,
+   "same_as_en": 8
+  },
+  "de": {
+   "total": 629,
+   "translated": 558,
+   "missing": 52,
+   "same_as_en": 19
+  },
+  "tr": {
+   "total": 629,
+   "translated": 574,
+   "missing": 51,
+   "same_as_en": 4
+  },
+  "hi": {
+   "total": 629,
+   "translated": 575,
+   "missing": 51,
+   "same_as_en": 3
+  },
+  "ur": {
+   "total": 629,
+   "translated": 575,
+   "missing": 51,
+   "same_as_en": 3
+  },
+  "bn": {
+   "total": 629,
+   "translated": 575,
+   "missing": 51,
+   "same_as_en": 3
+  },
+  "fa": {
+   "total": 629,
+   "translated": 575,
+   "missing": 51,
+   "same_as_en": 3
+  }
+ },
+ "pack.ui-orphan": {
+  "en": {
+   "total": 2,
+   "missing": 2
+  },
+  "ar": {
+   "total": 2,
+   "missing": 2
+  },
+  "fr": {
+   "total": 2,
+   "translated": 2
+  },
+  "id": {
+   "total": 2,
+   "translated": 2
+  },
+  "ms": {
+   "total": 2,
+   "translated": 2
+  },
+  "zh": {
+   "total": 2,
+   "translated": 2
+  },
+  "ru": {
+   "total": 2,
+   "translated": 2
+  },
+  "sw": {
+   "total": 2,
+   "translated": 2
+  },
+  "es": {
+   "total": 2,
+   "translated": 2
+  },
+  "de": {
+   "total": 2,
+   "translated": 2
+  },
+  "tr": {
+   "total": 2,
+   "translated": 2
+  },
+  "hi": {
+   "total": 2,
+   "translated": 2
+  },
+  "ur": {
+   "total": 2,
+   "translated": 2
+  },
+  "bn": {
+   "total": 2,
+   "translated": 2
+  },
+  "fa": {
+   "total": 2,
+   "translated": 2
+  }
+ },
+ "pack.phrases": {
+  "en": {
+   "total": 727,
+   "translated": 727
+  },
+  "fr": {
+   "total": 727,
+   "translated": 646,
+   "same_as_en": 81
+  },
+  "id": {
+   "total": 727,
+   "translated": 692,
+   "same_as_en": 35
+  },
+  "ms": {
+   "total": 727,
+   "translated": 653,
+   "same_as_en": 74
+  },
+  "zh": {
+   "total": 727,
+   "translated": 725,
+   "same_as_en": 2
+  },
+  "ru": {
+   "total": 727,
+   "translated": 726,
+   "same_as_en": 1
+  },
+  "sw": {
+   "total": 727,
+   "translated": 623,
+   "same_as_en": 104
+  },
+  "es": {
+   "total": 727,
+   "translated": 655,
+   "same_as_en": 72
+  },
+  "de": {
+   "total": 727,
+   "translated": 631,
+   "same_as_en": 96
+  },
+  "tr": {
+   "total": 727,
+   "translated": 716,
+   "same_as_en": 11
+  },
+  "hi": {
+   "total": 727,
+   "translated": 725,
+   "same_as_en": 2
+  },
+  "ur": {
+   "total": 727,
+   "translated": 724,
+   "same_as_en": 3
+  },
+  "bn": {
+   "total": 727,
+   "translated": 716,
+   "same_as_en": 11
+  },
+  "fa": {
+   "total": 727,
+   "translated": 719,
+   "same_as_en": 8
+  }
+ },
+ "salah._p": {
+  "en": {
+   "total": 94,
+   "translated": 94
+  },
+  "ar": {
+   "total": 94,
+   "translated": 94
+  },
+  "fr": {
+   "total": 94,
+   "translated": 94
+  },
+  "id": {
+   "total": 94,
+   "translated": 94
+  },
+  "ms": {
+   "total": 94,
+   "translated": 94
+  },
+  "zh": {
+   "total": 94,
+   "translated": 94
+  },
+  "ru": {
+   "total": 94,
+   "translated": 94
+  },
+  "sw": {
+   "total": 94,
+   "translated": 94
+  },
+  "es": {
+   "total": 94,
+   "translated": 94
+  },
+  "de": {
+   "total": 94,
+   "translated": 94
+  },
+  "tr": {
+   "total": 94,
+   "translated": 94
+  },
+  "hi": {
+   "total": 94,
+   "translated": 94
+  },
+  "ur": {
+   "total": 94,
+   "translated": 94
+  },
+  "bn": {
+   "total": 94,
+   "translated": 94
+  },
+  "fa": {
+   "total": 94,
+   "translated": 94
+  }
+ },
+ "salah.morePhrases": {
+  "en": {
+   "total": 117,
+   "translated": 117
+  },
+  "ar": {
+   "total": 117,
+   "translated": 117
+  },
+  "fr": {
+   "total": 117,
+   "translated": 117
+  },
+  "id": {
+   "total": 117,
+   "translated": 117
+  },
+  "ms": {
+   "total": 117,
+   "translated": 117
+  },
+  "zh": {
+   "total": 117,
+   "translated": 117
+  },
+  "ru": {
+   "total": 117,
+   "translated": 117
+  },
+  "sw": {
+   "total": 117,
+   "translated": 117
+  },
+  "es": {
+   "total": 117,
+   "translated": 117
+  },
+  "de": {
+   "total": 117,
+   "translated": 117
+  },
+  "tr": {
+   "total": 117,
+   "translated": 117
+  },
+  "hi": {
+   "total": 117,
+   "translated": 117
+  },
+  "ur": {
+   "total": 117,
+   "translated": 117
+  },
+  "bn": {
+   "total": 117,
+   "translated": 117
+  },
+  "fa": {
+   "total": 117,
+   "translated": 117
+  }
+ },
+ "salah.notifPhrases": {
+  "en": {
+   "total": 7,
+   "translated": 7
+  },
+  "ar": {
+   "total": 7,
+   "translated": 7
+  },
+  "fr": {
+   "total": 7,
+   "translated": 7
+  },
+  "id": {
+   "total": 7,
+   "translated": 7
+  },
+  "ms": {
+   "total": 7,
+   "translated": 7
+  },
+  "zh": {
+   "total": 7,
+   "translated": 7
+  },
+  "ru": {
+   "total": 7,
+   "translated": 7
+  },
+  "sw": {
+   "total": 7,
+   "translated": 7
+  },
+  "es": {
+   "total": 7,
+   "translated": 7
+  },
+  "de": {
+   "total": 7,
+   "translated": 7
+  },
+  "tr": {
+   "total": 7,
+   "translated": 7
+  },
+  "hi": {
+   "total": 7,
+   "translated": 7
+  },
+  "ur": {
+   "total": 7,
+   "translated": 7
+  },
+  "bn": {
+   "total": 7,
+   "translated": 7
+  },
+  "fa": {
+   "total": 7,
+   "translated": 7
+  }
+ },
+ "salah.extraPhrases": {
+  "en": {
+   "total": 247,
+   "translated": 247
+  },
+  "ar": {
+   "total": 247,
+   "translated": 247
+  },
+  "fr": {
+   "total": 247,
+   "translated": 247
+  },
+  "id": {
+   "total": 247,
+   "translated": 247
+  },
+  "ms": {
+   "total": 247,
+   "translated": 247
+  },
+  "zh": {
+   "total": 247,
+   "translated": 247
+  },
+  "ru": {
+   "total": 247,
+   "translated": 247
+  },
+  "sw": {
+   "total": 247,
+   "translated": 247
+  },
+  "es": {
+   "total": 247,
+   "translated": 247
+  },
+  "de": {
+   "total": 247,
+   "translated": 247
+  },
+  "tr": {
+   "total": 247,
+   "translated": 247
+  },
+  "hi": {
+   "total": 247,
+   "translated": 247
+  },
+  "ur": {
+   "total": 247,
+   "translated": 247
+  },
+  "bn": {
+   "total": 247,
+   "translated": 247
+  },
+  "fa": {
+   "total": 247,
+   "translated": 247
+  }
+ },
+ "salah.templates": {
+  "en": {
+   "total": 48,
+   "translated": 48
+  },
+  "ar": {
+   "total": 48,
+   "translated": 48
+  },
+  "fr": {
+   "total": 48,
+   "translated": 45,
+   "missing": 3
+  },
+  "id": {
+   "total": 48,
+   "translated": 45,
+   "missing": 3
+  },
+  "ms": {
+   "total": 48,
+   "translated": 45,
+   "missing": 3
+  },
+  "zh": {
+   "total": 48,
+   "translated": 48
+  },
+  "ru": {
+   "total": 48,
+   "translated": 48
+  },
+  "sw": {
+   "total": 48,
+   "translated": 45,
+   "missing": 3
+  },
+  "es": {
+   "total": 48,
+   "translated": 35,
+   "missing": 13
+  },
+  "de": {
+   "total": 48,
+   "translated": 33,
+   "missing": 15
+  },
+  "tr": {
+   "total": 48,
+   "translated": 47,
+   "missing": 1
+  },
+  "hi": {
+   "total": 48,
+   "translated": 47,
+   "missing": 1
+  },
+  "ur": {
+   "total": 48,
+   "translated": 48
+  },
+  "bn": {
+   "total": 48,
+   "translated": 47,
+   "missing": 1
+  },
+  "fa": {
+   "total": 48,
+   "translated": 48
+  }
+ },
+ "quran_strings": {
+  "en": {
+   "total": 59,
+   "translated": 59
+  },
+  "ar": {
+   "total": 59,
+   "translated": 59
+  },
+  "fr": {
+   "total": 59,
+   "translated": 59
+  },
+  "id": {
+   "total": 59,
+   "translated": 59
+  },
+  "ms": {
+   "total": 59,
+   "translated": 59
+  },
+  "zh": {
+   "total": 59,
+   "translated": 59
+  },
+  "ru": {
+   "total": 59,
+   "translated": 59
+  },
+  "sw": {
+   "total": 59,
+   "translated": 59
+  },
+  "es": {
+   "total": 59,
+   "translated": 59
+  },
+  "de": {
+   "total": 59,
+   "translated": 59
+  },
+  "tr": {
+   "total": 59,
+   "translated": 59
+  },
+  "hi": {
+   "total": 59,
+   "translated": 59
+  },
+  "ur": {
+   "total": 59,
+   "translated": 59
+  },
+  "bn": {
+   "total": 59,
+   "translated": 59
+  },
+  "fa": {
+   "total": 59,
+   "translated": 59
+  }
+ },
+ "dua_taxonomy": {
+  "en": {
+   "total": 120,
+   "translated": 120
+  },
+  "ar": {
+   "total": 120,
+   "translated": 120
+  },
+  "fr": {
+   "total": 120,
+   "translated": 120
+  },
+  "id": {
+   "total": 120,
+   "translated": 120
+  },
+  "ms": {
+   "total": 120,
+   "translated": 120
+  },
+  "zh": {
+   "total": 120,
+   "translated": 120
+  },
+  "ru": {
+   "total": 120,
+   "translated": 120
+  },
+  "sw": {
+   "total": 120,
+   "translated": 120
+  },
+  "es": {
+   "total": 120,
+   "translated": 120
+  },
+  "de": {
+   "total": 120,
+   "translated": 120
+  },
+  "tr": {
+   "total": 120,
+   "translated": 120
+  },
+  "hi": {
+   "total": 120,
+   "translated": 120
+  },
+  "ur": {
+   "total": 120,
+   "translated": 120
+  },
+  "bn": {
+   "total": 120,
+   "translated": 120
+  },
+  "fa": {
+   "total": 120,
+   "translated": 120
+  }
+ },
+ "dua_composed": {
+  "en": {
+   "total": 23,
+   "translated": 23
+  },
+  "ar": {
+   "total": 23,
+   "translated": 23
+  },
+  "fr": {
+   "total": 23,
+   "translated": 23
+  },
+  "id": {
+   "total": 23,
+   "translated": 23
+  },
+  "ms": {
+   "total": 23,
+   "translated": 23
+  },
+  "zh": {
+   "total": 23,
+   "translated": 23
+  },
+  "ru": {
+   "total": 23,
+   "translated": 23
+  },
+  "sw": {
+   "total": 23,
+   "translated": 23
+  },
+  "es": {
+   "total": 23,
+   "translated": 23
+  },
+  "de": {
+   "total": 23,
+   "translated": 23
+  },
+  "tr": {
+   "total": 23,
+   "translated": 23
+  },
+  "hi": {
+   "total": 23,
+   "translated": 23
+  },
+  "ur": {
+   "total": 23,
+   "translated": 23
+  },
+  "bn": {
+   "total": 23,
+   "translated": 23
+  },
+  "fa": {
+   "total": 23,
+   "translated": 23
+  }
+ },
+ "dua_entries": {
+  "en": {
+   "total": 95,
+   "translated": 95
+  },
+  "ar": {
+   "total": 95,
+   "translated": 95
+  },
+  "fr": {
+   "total": 95,
+   "translated": 74,
+   "missing": 21
+  },
+  "id": {
+   "total": 95,
+   "translated": 74,
+   "missing": 21
+  },
+  "ms": {
+   "total": 95,
+   "translated": 74,
+   "missing": 21
+  },
+  "zh": {
+   "total": 95,
+   "translated": 74,
+   "missing": 21
+  },
+  "ru": {
+   "total": 95,
+   "translated": 74,
+   "missing": 21
+  },
+  "sw": {
+   "total": 95,
+   "translated": 74,
+   "missing": 21
+  },
+  "es": {
+   "total": 95,
+   "translated": 74,
+   "missing": 21
+  },
+  "de": {
+   "total": 95,
+   "translated": 74,
+   "missing": 21
+  },
+  "tr": {
+   "total": 95,
+   "translated": 74,
+   "missing": 21
+  },
+  "hi": {
+   "total": 95,
+   "translated": 74,
+   "missing": 21
+  },
+  "ur": {
+   "total": 95,
+   "translated": 74,
+   "missing": 21
+  },
+  "bn": {
+   "total": 95,
+   "translated": 74,
+   "missing": 21
+  },
+  "fa": {
+   "total": 95,
+   "translated": 74,
+   "missing": 21
+  }
+ },
+ "facts.facts": {
+  "en": {
+   "total": 317,
+   "translated": 317
+  },
+  "ar": {
+   "total": 317,
+   "translated": 317
+  },
+  "fr": {
+   "total": 317,
+   "translated": 317
+  },
+  "id": {
+   "total": 317,
+   "translated": 317
+  },
+  "ms": {
+   "total": 317,
+   "translated": 317
+  },
+  "zh": {
+   "total": 317,
+   "translated": 317
+  },
+  "ru": {
+   "total": 317,
+   "translated": 317
+  },
+  "sw": {
+   "total": 317,
+   "translated": 317
+  },
+  "es": {
+   "total": 317,
+   "translated": 317
+  },
+  "de": {
+   "total": 317,
+   "translated": 317
+  },
+  "tr": {
+   "total": 317,
+   "translated": 317
+  },
+  "hi": {
+   "total": 317,
+   "translated": 317
+  },
+  "ur": {
+   "total": 317,
+   "translated": 317
+  },
+  "bn": {
+   "total": 317,
+   "translated": 317
+  },
+  "fa": {
+   "total": 317,
+   "translated": 317
+  }
+ },
+ "facts.miracles": {
+  "en": {
+   "total": 67,
+   "translated": 67
+  },
+  "ar": {
+   "total": 67,
+   "translated": 67
+  },
+  "fr": {
+   "total": 67,
+   "translated": 67
+  },
+  "id": {
+   "total": 67,
+   "translated": 67
+  },
+  "ms": {
+   "total": 67,
+   "translated": 67
+  },
+  "zh": {
+   "total": 67,
+   "translated": 67
+  },
+  "ru": {
+   "total": 67,
+   "translated": 67
+  },
+  "sw": {
+   "total": 67,
+   "translated": 67
+  },
+  "es": {
+   "total": 67,
+   "translated": 67
+  },
+  "de": {
+   "total": 67,
+   "translated": 67
+  },
+  "tr": {
+   "total": 67,
+   "translated": 67
+  },
+  "hi": {
+   "total": 67,
+   "translated": 67
+  },
+  "ur": {
+   "total": 67,
+   "translated": 67
+  },
+  "bn": {
+   "total": 67,
+   "translated": 67
+  },
+  "fa": {
+   "total": 67,
+   "translated": 67
+  }
+ },
+ "facts.prophecies": {
+  "en": {
+   "total": 100,
+   "translated": 100
+  },
+  "ar": {
+   "total": 100,
+   "translated": 100
+  },
+  "fr": {
+   "total": 100,
+   "translated": 100
+  },
+  "id": {
+   "total": 100,
+   "translated": 100
+  },
+  "ms": {
+   "total": 100,
+   "translated": 100
+  },
+  "zh": {
+   "total": 100,
+   "translated": 100
+  },
+  "ru": {
+   "total": 100,
+   "translated": 100
+  },
+  "sw": {
+   "total": 100,
+   "translated": 100
+  },
+  "es": {
+   "total": 100,
+   "translated": 100
+  },
+  "de": {
+   "total": 100,
+   "translated": 100
+  },
+  "tr": {
+   "total": 100,
+   "translated": 100
+  },
+  "hi": {
+   "total": 100,
+   "translated": 100
+  },
+  "ur": {
+   "total": 100,
+   "translated": 100
+  },
+  "bn": {
+   "total": 100,
+   "translated": 100
+  },
+  "fa": {
+   "total": 100,
+   "translated": 100
+  }
+ },
+ "facts.headings": {
+  "en": {
+   "total": 3,
+   "translated": 3
+  },
+  "ar": {
+   "total": 3,
+   "translated": 3
+  },
+  "fr": {
+   "total": 3,
+   "translated": 3
+  },
+  "id": {
+   "total": 3,
+   "translated": 3
+  },
+  "ms": {
+   "total": 3,
+   "translated": 3
+  },
+  "zh": {
+   "total": 3,
+   "translated": 3
+  },
+  "ru": {
+   "total": 3,
+   "translated": 3
+  },
+  "sw": {
+   "total": 3,
+   "translated": 3
+  },
+  "es": {
+   "total": 3,
+   "translated": 3
+  },
+  "de": {
+   "total": 3,
+   "translated": 3
+  },
+  "tr": {
+   "total": 3,
+   "translated": 3
+  },
+  "hi": {
+   "total": 3,
+   "translated": 3
+  },
+  "ur": {
+   "total": 3,
+   "translated": 3
+  },
+  "bn": {
+   "total": 3,
+   "translated": 3
+  },
+  "fa": {
+   "total": 3,
+   "translated": 3
+  }
+ },
+ "parts_data": {
+  "en": {
+   "total": 208,
+   "translated": 208
+  },
+  "ar": {
+   "total": 208,
+   "translated": 208
+  },
+  "fr": {
+   "total": 208,
+   "translated": 208
+  },
+  "id": {
+   "total": 208,
+   "translated": 208
+  },
+  "ms": {
+   "total": 208,
+   "translated": 207,
+   "same_as_en": 1
+  },
+  "zh": {
+   "total": 208,
+   "translated": 208
+  },
+  "ru": {
+   "total": 208,
+   "translated": 208
+  },
+  "sw": {
+   "total": 208,
+   "translated": 208
+  },
+  "es": {
+   "total": 208,
+   "translated": 208
+  },
+  "de": {
+   "total": 208,
+   "translated": 208
+  },
+  "tr": {
+   "total": 208,
+   "translated": 208
+  },
+  "hi": {
+   "total": 208,
+   "translated": 208
+  },
+  "ur": {
+   "total": 208,
+   "translated": 208
+  },
+  "bn": {
+   "total": 208,
+   "translated": 208
+  },
+  "fa": {
+   "total": 208,
+   "translated": 208
+  }
+ },
+ "reference_data": {
+  "en": {
+   "total": 353,
+   "translated": 353
+  },
+  "ar": {
+   "total": 353,
+   "translated": 326,
+   "missing": 27
+  },
+  "fr": {
+   "total": 353,
+   "translated": 305,
+   "same_as_en": 48
+  },
+  "id": {
+   "total": 353,
+   "translated": 336,
+   "same_as_en": 17
+  },
+  "ms": {
+   "total": 353,
+   "translated": 303,
+   "same_as_en": 50
+  },
+  "zh": {
+   "total": 353,
+   "translated": 351,
+   "same_as_en": 2
+  },
+  "ru": {
+   "total": 353,
+   "translated": 353
+  },
+  "sw": {
+   "total": 353,
+   "translated": 274,
+   "same_as_en": 79
+  },
+  "es": {
+   "total": 353,
+   "translated": 302,
+   "same_as_en": 51
+  },
+  "de": {
+   "total": 353,
+   "translated": 299,
+   "same_as_en": 54
+  },
+  "tr": {
+   "total": 353,
+   "translated": 347,
+   "same_as_en": 6
+  },
+  "hi": {
+   "total": 353,
+   "translated": 353
+  },
+  "ur": {
+   "total": 353,
+   "translated": 353
+  },
+  "bn": {
+   "total": 353,
+   "translated": 346,
+   "same_as_en": 7
+  },
+  "fa": {
+   "total": 353,
+   "translated": 353
+  }
+ },
+ "surah_names": {
+  "en": {
+   "total": 114,
+   "translated": 114
+  },
+  "ar": {
+   "total": 114,
+   "translated": 114
+  },
+  "fr": {
+   "total": 114,
+   "translated": 114
+  },
+  "id": {
+   "total": 114,
+   "translated": 114
+  },
+  "ms": {
+   "total": 114,
+   "translated": 114
+  },
+  "zh": {
+   "total": 114,
+   "translated": 114
+  },
+  "ru": {
+   "total": 114,
+   "translated": 114
+  },
+  "sw": {
+   "total": 114,
+   "translated": 114
+  },
+  "es": {
+   "total": 114,
+   "translated": 114
+  },
+  "de": {
+   "total": 114,
+   "translated": 114
+  },
+  "tr": {
+   "total": 114,
+   "translated": 114
+  },
+  "hi": {
+   "total": 114,
+   "translated": 114
+  },
+  "ur": {
+   "total": 114,
+   "translated": 114
+  },
+  "bn": {
+   "total": 114,
+   "translated": 114
+  },
+  "fa": {
+   "total": 114,
+   "translated": 114
+  }
+ }
+}

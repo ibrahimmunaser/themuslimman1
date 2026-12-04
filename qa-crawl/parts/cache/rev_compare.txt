@@ -1,0 +1,35 @@
+LIVE part 15 vs revisions (True = identical)
+lang origin/main  brief facts quiz fc working tree brief facts quiz fc
+en   True  True  True  True       True  False True  True      
+ar   True  True  True  True       True  False True  True      
+fr   True  True  True  True       True  False True  True      
+id   True  True  True  True       False False True  True      
+ms   True  True  True  True       True  False True  True      
+zh   True  True  True  True       True  False True  True      
+ru   True  True  True  True       True  False True  True      
+sw   True  True  True  True       True  False True  True      
+es   True  True  True  True       True  False True  True      
+de   True  True  True  True       True  False True  True      
+tr   True  True  True  True       True  False True  True      
+hi   True  True  True  True       True  False True  True      
+ur   True  True  True  True       True  False True  True      
+bn   True  True  True  True       True  False True  True      
+fa   True  True  True  True       True  False True  True      
+matches out of 60: origin/main 60, working tree 44
+
+HOW THE UNPUSHED COMMIT CHANGES THE DATA (parts whose text differs, origin/main -> working tree)
+  en: briefing 0 parts, key facts 100 parts, quiz 0 parts, flashcards 0 parts
+  ar: briefing 0 parts, key facts 100 parts, quiz 0 parts, flashcards 0 parts
+  fr: briefing 0 parts, key facts 100 parts, quiz 0 parts, flashcards 0 parts
+  id: briefing 30 parts, key facts 100 parts, quiz 0 parts, flashcards 1 parts
+  ms: briefing 0 parts, key facts 100 parts, quiz 0 parts, flashcards 0 parts
+  zh: briefing 0 parts, key facts 100 parts, quiz 0 parts, flashcards 0 parts
+  ru: briefing 0 parts, key facts 100 parts, quiz 0 parts, flashcards 0 parts
+  sw: briefing 0 parts, key facts 100 parts, quiz 0 parts, flashcards 0 parts
+  es: briefing 0 parts, key facts 100 parts, quiz 0 parts, flashcards 0 parts
+  de: briefing 0 parts, key facts 100 parts, quiz 0 parts, flashcards 0 parts
+  tr: briefing 0 parts, key facts 100 parts, quiz 0 parts, flashcards 0 parts
+  hi: briefing 0 parts, key facts 100 parts, quiz 0 parts, flashcards 0 parts
+  ur: briefing 0 parts, key facts 100 parts, quiz 0 parts, flashcards 0 parts
+  bn: briefing 0 parts, key facts 100 parts, quiz 0 parts, flashcards 0 parts
+  fa: briefing 0 parts, key facts 100 parts, quiz 0 parts, flashcards 0 parts

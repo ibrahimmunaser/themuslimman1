@@ -1,0 +1,15 @@
+XSawsx in web shell id phrases: 37, ui: 0
+heading-not-rendered pairs (no space or fullwidth #): 234; per lang {'id': 27, 'zh': 60, 'ru': 1, 'sw': 31, 'es': 29, 'tr': 28, 'hi': 14, 'ur': 30, 'bn': 7, 'fa': 7}
+free part 15 langs affected: ['es', 'id', 'sw', 'tr']
+id flashcards differing in working tree: [16]; empty backs p10 prod 6 head 6
+en p38 facts markers: {'[pbuh]': 22, '[R]': 32, '[r]': 0}
+en p38 briefing markers: {'[pbuh]': 0, '[R]': 36, '[r]': 0}
+presented deck total bytes per lang (MB): {'en': 1.0, 'ar': 0.9, 'fr': 92.0, 'id': 79.4, 'ms': 125.5, 'zh': 91.9, 'ru': 122.7, 'sw': 80.4, 'es': 91.8, 'de': 101.9, 'tr': 104.6, 'hi': 96.3, 'ur': 117.4, 'bn': 110.4, 'fa': 124.4}
+en p78 Israel-like words: ['e Prophet ﷺ marched via Mount Isrāʾ and encamped in the', 'marched forth by way of Mount Isrāʾ.\\nHe encamped in the val', '", "To avoid passing by Mount Isra\'"], "correct_answer": "']
+hi p78 context: ['ीकरण को अवरुद्ध करना: पैगंबर ﷺ ने माउंट इज़राइल के माध्यम से मार्च किया और अर']
+401 body '{"error":"Authentication required"}' length 35
+fact lines prod: {'en': 4506, 'ar': 4506, 'id': 4120, 'tr': 4109}
+zh p15 Q13 live: ['杜哈章', '古兰经', '古兰经', '玛利亚古兰经']
+id p34 caller ctx: ['Tuhanku,” dan menerima perintah tersebut. Seorang penelepon kemudian mengumumkan bahwa sh']
+ur p34 caller ctx: ['امنے شرمندہ ہوں\\" اور حکم قبول کیا۔ اس کے بعد ایک کال کرنے والے نے اعلان کیا کہ روزانہ پانچ ']
+en p34 caller ctx: ['amed before my Lord,” and accepted the command. A caller then announced that five dail']

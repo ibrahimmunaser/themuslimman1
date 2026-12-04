@@ -267,14 +267,14 @@ class _IncomingSalahScreenState extends State<IncomingSalahScreen>
 
   @override
   void didChangeAppLifecycleState(AppLifecycleState state) {
-    // If the app leaves the foreground unexpectedly (call, task switch,
-    // screen lock), the "incoming call" must fall silent like a real one.
-    if (state == AppLifecycleState.paused ||
-        state == AppLifecycleState.inactive ||
-        state == AppLifecycleState.detached ||
-        state == AppLifecycleState.hidden) {
-      _stopAlerting();
-    }
+    // Don't stop the athan on lifecycle changes. Like a real phone call,
+    // the athan should continue playing even when the app is backgrounded,
+    // the screen locks, or the notification appears. Only explicit user
+    // action (Answer/Decline) or disposal should stop it.
+    //
+    // The old logic stopped alerting on ANY pause/inactive transition, which
+    // caused the athan to cut off immediately on devices where showing the
+    // full-screen notification triggered a brief lifecycle change.
   }
 
   @override
@@ -296,8 +296,13 @@ class _IncomingSalahScreenState extends State<IncomingSalahScreen>
     // still missing status/nav insets (that was the scroll glitch).
     restoreAppSystemUi();
     HapticFeedback.selectionClick();
-    // The caller records the answered state and shows the gentle completion
-    // prompt later.
+    // Record the answer before the screen closes. Closing the screen
+    // resumes the app, and that resume must already know this prayer
+    // was answered so it cannot open the call a second time.
+    if (widget.voluntaryKey == null && !widget.preview) {
+      await _controller?.markPrayerAnswered(widget.prayer);
+    }
+    if (!mounted) return;
     Navigator.of(context).pop(IncomingSalahResult.prayNow);
   }
 
@@ -325,7 +330,11 @@ class _IncomingSalahScreenState extends State<IncomingSalahScreen>
 
   @override
   Widget build(BuildContext context) {
-    final theme = AppTheme.forPrayer(widget.prayer);
+    final theme = widget.voluntaryKey == 'duha'
+        ? PrayerPalette.duha
+        : widget.voluntaryKey == 'qiyam'
+        ? PrayerPalette.qiyam
+        : AppTheme.forPrayer(widget.prayer);
     // While the pause is running, neither button nor the back gesture
     // can leave the screen. Both unlock when the third vibration ends.
     return PopScope(
@@ -346,8 +355,10 @@ class _IncomingSalahScreenState extends State<IncomingSalahScreen>
           dawn:
               widget.voluntaryKey == null &&
               widget.prayer == SalahPrayer.fajr,
-          // Isha, and the night prayer that shares its sky.
           night: widget.prayer == SalahPrayer.isha,
+          // The two voluntary prayers have scenes of their own.
+          duha: widget.voluntaryKey == 'duha',
+          qiyam: widget.voluntaryKey == 'qiyam',
           dusk: widget.prayer == SalahPrayer.maghrib,
           afternoon: widget.prayer == SalahPrayer.asr,
           noon: widget.prayer == SalahPrayer.dhuhr,
