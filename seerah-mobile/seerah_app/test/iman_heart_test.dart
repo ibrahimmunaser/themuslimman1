@@ -6,6 +6,7 @@ import 'package:seerah_app/core/providers/part_provider.dart';
 import 'package:seerah_app/core/theme/app_colors.dart';
 import 'package:seerah_app/core/theme/theme_options.dart';
 import 'package:seerah_app/features/dua_library/providers/tasbeeh_provider.dart';
+import 'package:seerah_app/features/iman_heart/iman_heart_celebration.dart';
 import 'package:seerah_app/features/iman_heart/iman_heart_service.dart';
 import 'package:seerah_app/features/iman_heart/iman_heart_widgets.dart';
 import 'package:seerah_app/features/salah/models/salah_prayer.dart';
@@ -16,6 +17,8 @@ const _keys = [
   'imanHeartTitle',
   'imanHeartSubtitle',
   'imanHeartFull',
+  'imanHeartPreview',
+  'imanHeartPreviewHint',
   'imanHeartPrayed',
   'imanHeartQuran',
   'imanHeartTasbeeh',
@@ -251,6 +254,216 @@ void main() {
       }
       await flush();
       expect(_heart.today.tasbeehRounds, 2);
+    });
+  });
+
+  group('the full-heart celebration', () {
+    Future<void> fill() async {
+      for (final prayer in SalahPrayer.values) {
+        await _heart.setPrayer(prayer.name, true);
+      }
+      for (var i = 0; i < ImanHeartRules.verseGoal; i++) {
+        await _heart.addVerse();
+      }
+      await _heart.addTasbeehRound();
+      await _heart.addTasbeehRound();
+      await _heart.addLesson(15);
+    }
+
+    test('it is ready when the heart fills, once a day', () async {
+      _heart.clock = () => DateTime(2026, 12, 4, 20);
+      await _heart.setPrayer('fajr', true);
+      expect(_heart.celebrationPending, isFalse);
+      await fill();
+      expect(_heart.celebrationPending, isTrue);
+
+      // Taking a prayer back before it plays cancels it.
+      await _heart.setPrayer('isha', false);
+      await _heart.setPrayer('maghrib', false);
+      expect(_heart.celebrationPending, isFalse);
+      await _heart.setPrayer('isha', true);
+      await _heart.setPrayer('maghrib', true);
+      expect(_heart.celebrationPending, isTrue);
+
+      // Once it has played, filling again the same day stays quiet.
+      await _heart.markCelebrated();
+      expect(_heart.celebrationPending, isFalse);
+      await _heart.setPrayer('isha', false);
+      await _heart.setPrayer('maghrib', false);
+      expect(_heart.today.isFull, isFalse);
+      await _heart.setPrayer('isha', true);
+      await _heart.setPrayer('maghrib', true);
+      expect(_heart.today.isFull, isTrue);
+      expect(_heart.celebrationPending, isFalse);
+
+      // Also after the app is reopened the same day.
+      final prefs = await SharedPreferences.getInstance();
+      final saved = {
+        for (final key in prefs.getKeys()) key: prefs.get(key)!,
+      };
+      _heart.resetForTest();
+      SharedPreferences.setMockInitialValues(saved);
+      _heart.clock = () => DateTime(2026, 12, 4, 22);
+      await _heart.load();
+      await _heart.setPrayer('isha', false);
+      await _heart.setPrayer('maghrib', false);
+      expect(_heart.today.isFull, isFalse);
+      await _heart.setPrayer('isha', true);
+      await _heart.setPrayer('maghrib', true);
+      expect(_heart.today.isFull, isTrue);
+      expect(_heart.celebrationPending, isFalse);
+
+      // The next day it plays again.
+      _heart.clock = () => DateTime(2026, 12, 5, 20);
+      await fill();
+      expect(_heart.celebrationPending, isTrue);
+    });
+
+    for (final option in kCourseLangOptions) {
+      testWidgets('${option.code}: it takes over the screen, then leaves', (
+        tester,
+      ) async {
+        final lang = option.code;
+        tester.view.physicalSize = const Size(320, 568);
+        tester.view.devicePixelRatio = 1;
+        addTearDown(tester.view.reset);
+        await tester.runAsync(_heart.load);
+        await tester.pumpWidget(
+          ProviderScope(
+            overrides: [
+              courseLangProvider.overrideWith(
+                (ref) => CourseLangNotifier.fixed(lang),
+              ),
+            ],
+            child: MediaQuery(
+              data: const MediaQueryData(
+                size: Size(320, 568),
+                textScaler: TextScaler.linear(1.3),
+              ),
+              child: Directionality(
+                textDirection: option.rtl
+                    ? TextDirection.rtl
+                    : TextDirection.ltr,
+                child: const Stack(
+                  fit: StackFit.expand,
+                  children: [ImanHeartCelebration()],
+                ),
+              ),
+            ),
+          ),
+        );
+        final screen = find.byKey(const ValueKey('iman-heart-celebration'));
+        expect(screen, findsNothing);
+
+        await tester.runAsync(fill);
+        await tester.runAsync(
+          () => Future<void>.delayed(const Duration(milliseconds: 800)),
+        );
+        await tester.pump();
+        expect(screen, findsOneWidget);
+        expect(_heart.celebrationPending, isFalse);
+
+        // Through the spin, the landing, and the words.
+        for (var i = 0; i < 12; i++) {
+          await tester.pump(const Duration(milliseconds: 300));
+          expect(tester.takeException(), isNull, reason: '$lang frame $i');
+        }
+        final words = find.byKey(
+          const ValueKey('iman-heart-celebration-text'),
+        );
+        expect(tester.widget<Text>(words).data, t(lang, 'imanHeartFull'));
+        final box = tester.getRect(words);
+        expect(box.left, greaterThanOrEqualTo(0));
+        expect(box.right, lessThanOrEqualTo(320));
+        expect(box.bottom, lessThanOrEqualTo(568));
+
+        // It ends by itself.
+        await tester.pump(const Duration(seconds: 3));
+        await tester.pump();
+        expect(screen, findsNothing);
+      });
+    }
+
+    testWidgets('the preview plays it and today still counts', (tester) async {
+      await tester.runAsync(_heart.load);
+      await tester.pumpWidget(
+        ProviderScope(
+          overrides: [
+            courseLangProvider.overrideWith(
+              (ref) => CourseLangNotifier.fixed('en'),
+            ),
+          ],
+          child: const MaterialApp(
+            home: Scaffold(
+              body: Column(
+                children: [
+                  ImanHeartPreviewTile(),
+                  Expanded(child: ImanHeartCelebration()),
+                ],
+              ),
+            ),
+          ),
+        ),
+      );
+      await tester.pump();
+      await tester.tap(find.byKey(const ValueKey('iman-heart-preview')));
+      await tester.pump();
+      expect(_heart.celebrationPreview, 1);
+      expect(
+        find.byKey(const ValueKey('iman-heart-celebration')),
+        findsOneWidget,
+      );
+      expect(find.text(t('en', 'imanHeartPreview')), findsOneWidget);
+      expect(_heart.celebrationPending, isFalse);
+
+      await tester.pump(const Duration(seconds: 6));
+      await tester.pump();
+      expect(
+        find.byKey(const ValueKey('iman-heart-celebration')),
+        findsNothing,
+      );
+
+      await tester.runAsync(fill);
+      expect(_heart.celebrationPending, isTrue);
+      await tester.runAsync(
+        () => Future<void>.delayed(const Duration(milliseconds: 800)),
+      );
+      await tester.pump();
+      await tester.pump(const Duration(seconds: 6));
+      await tester.pump();
+    });
+
+    testWidgets('a tap closes it early', (tester) async {
+      await tester.runAsync(_heart.load);
+      await tester.pumpWidget(
+        ProviderScope(
+          overrides: [
+            courseLangProvider.overrideWith(
+              (ref) => CourseLangNotifier.fixed('en'),
+            ),
+          ],
+          child: const Directionality(
+            textDirection: TextDirection.ltr,
+            child: Stack(
+              fit: StackFit.expand,
+              children: [ImanHeartCelebration()],
+            ),
+          ),
+        ),
+      );
+      await tester.runAsync(fill);
+      await tester.runAsync(
+        () => Future<void>.delayed(const Duration(milliseconds: 800)),
+      );
+      await tester.pump();
+      await tester.pump(const Duration(milliseconds: 1500));
+      final screen = find.byKey(const ValueKey('iman-heart-celebration'));
+      expect(screen, findsOneWidget);
+      await tester.tap(screen);
+      await tester.pump();
+      await tester.pump(const Duration(milliseconds: 400));
+      await tester.pump();
+      expect(screen, findsNothing);
     });
   });
 

@@ -92,6 +92,84 @@
         android:allowBackup="false"
         android:fullBackupContent="false"
         android:dataExtractionRules="@xml/data_extraction_rules">
+        <!-- Home-screen widgets (see widgets/SeerahWidgets.kt). -->
+        <receiver
+            android:name=".widgets.PrayerWidgetProvider"
+            android:exported="true"
+            android:label="@string/hw_name_prayer">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE"/>
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/hw_prayer_info"/>
+        </receiver>
+        <receiver
+            android:name=".widgets.QuranWidgetProvider"
+            android:exported="true"
+            android:label="@string/hw_name_quran">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE"/>
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/hw_quran_info"/>
+        </receiver>
+        <receiver
+            android:name=".widgets.DuaWidgetProvider"
+            android:exported="true"
+            android:label="@string/hw_name_dua">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE"/>
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/hw_dua_info"/>
+        </receiver>
+        <receiver
+            android:name=".widgets.LovedWidgetProvider"
+            android:exported="true"
+            android:label="@string/hw_name_loved">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE"/>
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/hw_loved_info"/>
+        </receiver>
+        <receiver
+            android:name=".widgets.NameWidgetProvider"
+            android:exported="true"
+            android:label="@string/hw_name_name">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE"/>
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/hw_name_info"/>
+        </receiver>
+        <receiver
+            android:name=".widgets.SeerahWidgetProvider"
+            android:exported="true"
+            android:label="@string/hw_name_seerah">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE"/>
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/hw_seerah_info"/>
+        </receiver>
+        <receiver
+            android:name=".widgets.TasbeehWidgetProvider"
+            android:exported="true"
+            android:label="@string/hw_name_tasbeeh">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE"/>
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/hw_tasbeeh_info"/>
+        </receiver>
         <activity
             android:name=".MainActivity"
             android:exported="true"

@@ -53,65 +53,189 @@ class ImanHeartPainter extends CustomPainter {
     this.ripple = 0,
   });
 
+  /// The liquid's top edge: a soft wave across [box] at height [surface].
+  Path _liquid(Rect box, double surface, double wave, double phase) {
+    final path = Path()..moveTo(box.left, surface);
+    const steps = 24;
+    for (var i = 0; i <= steps; i++) {
+      final f = i / steps;
+      path.lineTo(
+        box.left + box.width * f,
+        surface + math.sin((f + phase) * math.pi * 2) * wave,
+      );
+    }
+    return path
+      ..lineTo(box.right, box.bottom)
+      ..lineTo(box.left, box.bottom)
+      ..close();
+  }
+
   @override
   void paint(Canvas canvas, Size size) {
-    final stroke = math.max(1.4, size.shortestSide * 0.055);
-    final box = (Offset.zero & size).deflate(stroke);
+    final s = size.shortestSide;
+    // The large heart is drawn as glass. The small app-bar heart keeps
+    // the same look with fewer layers so it stays crisp.
+    final glass = s >= 60;
+    final stroke = glass ? s * 0.024 : math.max(1.4, s * 0.055);
+    final box = (Offset.zero & size).deflate(glass ? s * 0.05 : stroke);
     final heart = imanHeartPath(box);
     final level = fill.clamp(0.0, 1.0);
+    const white = Color(0xFFFFFFFF);
 
-    if (level >= 1) {
+    // The glow around the heart. Stronger the fuller it is.
+    if (glass || level >= 1) {
       canvas.drawPath(
         heart,
         Paint()
-          ..color = accentLight.withValues(alpha: 0.55)
-          ..maskFilter = MaskFilter.blur(BlurStyle.normal, stroke * 2.2),
+          ..color = accentLight.withValues(
+            alpha: glass ? 0.30 + level * 0.30 : 0.55,
+          )
+          ..maskFilter = MaskFilter.blur(
+            BlurStyle.normal,
+            glass ? s * 0.10 : stroke * 2.2,
+          ),
       );
     }
 
-    canvas.drawPath(heart, Paint()..color = empty);
+    if (glass) {
+      // A thin halo, the heart's shape drawn a little larger.
+      final halo = imanHeartPath(
+        Rect.fromCenter(
+          center: box.center.translate(0, -box.height * 0.01),
+          width: box.width * 1.20,
+          height: box.height * 1.20,
+        ),
+      );
+      canvas.drawPath(
+        halo,
+        Paint()
+          ..style = PaintingStyle.stroke
+          ..strokeWidth = math.max(1.0, s * 0.009)
+          ..color = accentLight.withValues(alpha: 0.38),
+      );
 
+      // The light pooling under the tip.
+      final tip = Offset(box.center.dx, box.top + box.height * 0.97);
+      canvas.drawOval(
+        Rect.fromCenter(center: tip, width: s * 0.72, height: s * 0.07),
+        Paint()
+          ..color = accentLight.withValues(alpha: 0.55)
+          ..maskFilter = MaskFilter.blur(BlurStyle.normal, s * 0.035),
+      );
+      canvas.drawOval(
+        Rect.fromCenter(center: tip, width: s * 0.30, height: s * 0.022),
+        Paint()
+          ..color = white.withValues(alpha: 0.75)
+          ..maskFilter = MaskFilter.blur(BlurStyle.normal, s * 0.012),
+      );
+    }
+
+    // The glass body.
+    canvas.drawPath(heart, Paint()..color = empty);
+    if (glass) {
+      canvas.drawPath(
+        heart,
+        Paint()
+          ..shader = RadialGradient(
+            center: const Alignment(-0.35, -0.55),
+            radius: 1.0,
+            colors: [
+              white.withValues(alpha: 0.30),
+              accentLight.withValues(alpha: 0.16),
+              accent.withValues(alpha: 0.10),
+            ],
+            stops: const [0, 0.55, 1],
+          ).createShader(box),
+      );
+    }
+
+    canvas.save();
+    canvas.clipPath(heart);
     if (level > 0) {
-      canvas.save();
-      canvas.clipPath(heart);
       // The heart's shape spans 4% to 94% of the box height.
       final bottom = box.top + box.height * 0.94;
       final top = box.top + box.height * 0.04;
       final surface = bottom - (bottom - top) * level;
       final wave = level >= 1 ? 0.0 : box.height * 0.035;
-      final liquid = Path()..moveTo(box.left, surface);
-      const steps = 16;
-      for (var i = 1; i <= steps; i++) {
-        final f = i / steps;
-        liquid.lineTo(
-          box.left + box.width * f,
-          surface + math.sin((f + ripple) * math.pi * 2) * wave,
+      if (glass && wave > 0) {
+        // The far side of the surface, paler, seen through the glass.
+        canvas.drawPath(
+          _liquid(box, surface - wave * 1.1, wave * 0.9, ripple + 0.5),
+          Paint()
+            ..color = Color.lerp(accentLight, white, 0.45)!
+                .withValues(alpha: 0.80),
         );
       }
-      liquid
-        ..lineTo(box.right, box.bottom)
-        ..lineTo(box.left, box.bottom)
-        ..close();
+      final liquid = _liquid(box, surface, wave, ripple);
       canvas.drawPath(
         liquid,
         Paint()
           ..shader = LinearGradient(
             begin: Alignment.topCenter,
             end: Alignment.bottomCenter,
-            colors: [accentLight, accent, accentDark],
-          ).createShader(box),
+            colors: glass
+                ? [
+                    Color.lerp(accentLight, white, 0.15)!,
+                    accentLight,
+                    accent,
+                  ]
+                : [accentLight, accent, accentDark],
+          ).createShader(
+            glass
+                ? Rect.fromLTRB(box.left, surface, box.right, bottom)
+                : box,
+          ),
       );
-      canvas.restore();
     }
+    if (glass) {
+      // Light caught just inside the rim.
+      canvas.drawPath(
+        heart,
+        Paint()
+          ..style = PaintingStyle.stroke
+          ..strokeWidth = s * 0.11
+          ..color = white.withValues(alpha: 0.26)
+          ..maskFilter = MaskFilter.blur(BlurStyle.normal, s * 0.045),
+      );
+    }
+    canvas.restore();
 
-    canvas.drawPath(
-      heart,
-      Paint()
-        ..style = PaintingStyle.stroke
-        ..strokeWidth = stroke
-        ..strokeJoin = StrokeJoin.round
-        ..color = accent,
-    );
+    // The rim.
+    final rim = Paint()
+      ..style = PaintingStyle.stroke
+      ..strokeWidth = stroke
+      ..strokeJoin = StrokeJoin.round;
+    if (glass) {
+      rim.shader = LinearGradient(
+        begin: Alignment.topLeft,
+        end: Alignment.bottomRight,
+        colors: [
+          white.withValues(alpha: 0.95),
+          Color.lerp(accentLight, white, 0.35)!,
+          accentLight,
+        ],
+      ).createShader(box);
+    } else {
+      rim.color = accent;
+    }
+    canvas.drawPath(heart, rim);
+
+    if (glass) {
+      // The bright streak on the left lobe.
+      double x(double f) => box.left + box.width * f;
+      double y(double f) => box.top + box.height * f;
+      canvas.drawPath(
+        Path()
+          ..moveTo(x(0.085), y(0.33))
+          ..cubicTo(x(0.075), y(0.20), x(0.15), y(0.115), x(0.26), y(0.105)),
+        Paint()
+          ..style = PaintingStyle.stroke
+          ..strokeWidth = s * 0.032
+          ..strokeCap = StrokeCap.round
+          ..color = white.withValues(alpha: 0.80)
+          ..maskFilter = MaskFilter.blur(BlurStyle.normal, s * 0.006),
+      );
+    }
   }
 
   @override
@@ -278,6 +402,144 @@ class _ImanHeartState extends State<ImanHeart>
     final f = (at - start) / length;
     if (f <= 0 || f >= 1) return 0;
     return math.sin(f * math.pi);
+  }
+}
+
+/// A heart with the iman heart's life that fills as [progress] runs from
+/// 0 to 1: it beats, its surface moves, mini hearts rise around it, and it
+/// pops with a burst when it becomes full.
+class LivingHeart extends StatefulWidget {
+  final double size;
+
+  /// Runs from 0 (empty) to 1 (full).
+  final Animation<double> progress;
+
+  /// Shows the heart full, whatever [progress] says.
+  final bool full;
+  final Color accent;
+  final Color accentLight;
+  final Color accentDark;
+  final Color empty;
+
+  const LivingHeart({
+    super.key,
+    required this.progress,
+    required this.accent,
+    required this.accentLight,
+    required this.accentDark,
+    required this.empty,
+    this.full = false,
+    this.size = 84,
+  });
+
+  @override
+  State<LivingHeart> createState() => _LivingHeartState();
+}
+
+class _LivingHeartState extends State<LivingHeart>
+    with TickerProviderStateMixin {
+  late final AnimationController _life = AnimationController(
+    vsync: this,
+    duration: const Duration(seconds: 8),
+  );
+
+  /// The pop and the flying mini hearts when the heart becomes full.
+  late final AnimationController _burst = AnimationController(
+    vsync: this,
+    duration: const Duration(milliseconds: 1500),
+    value: 1,
+  );
+  bool _wasFull = false;
+
+  bool get _isFull => widget.full || widget.progress.value >= 1;
+
+  @override
+  void initState() {
+    super.initState();
+    _wasFull = _isFull;
+    widget.progress.addListener(_onProgress);
+  }
+
+  @override
+  void didChangeDependencies() {
+    super.didChangeDependencies();
+    final still = MediaQuery.maybeDisableAnimationsOf(context) ?? false;
+    if (still) {
+      _life.stop();
+    } else if (!_life.isAnimating) {
+      _life.repeat();
+    }
+  }
+
+  @override
+  void didUpdateWidget(LivingHeart old) {
+    super.didUpdateWidget(old);
+    if (old.progress != widget.progress) {
+      old.progress.removeListener(_onProgress);
+      widget.progress.addListener(_onProgress);
+    }
+    _onProgress();
+  }
+
+  void _onProgress() {
+    final full = _isFull;
+    if (full && !_wasFull) _burst.forward(from: 0);
+    _wasFull = full;
+  }
+
+  @override
+  void dispose() {
+    widget.progress.removeListener(_onProgress);
+    _life.dispose();
+    _burst.dispose();
+    super.dispose();
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final size = Size.square(widget.size);
+    return AnimatedBuilder(
+      animation: Listenable.merge([widget.progress, _life, _burst]),
+      builder: (context, _) {
+        final fill = _isFull ? 1.0 : widget.progress.value.clamp(0.0, 1.0);
+        final life = _life.value;
+        // The heart beats faster and stronger the fuller it gets.
+        final beatAt = (life * 8) % 1;
+        final breath =
+            _ImanHeartState._pulse(beatAt, 0.00, 0.16) +
+            _ImanHeartState._pulse(beatAt, 0.20, 0.14) * 0.55;
+        final pop = math.sin(_burst.value * math.pi);
+        return Stack(
+          clipBehavior: Clip.none,
+          alignment: Alignment.center,
+          children: [
+            CustomPaint(
+              size: size,
+              painter: _MiniHeartsPainter(
+                life: life,
+                burst: _burst.value,
+                fill: fill,
+                color: widget.accentLight,
+              ),
+            ),
+            Transform.scale(
+              scale: 1 + breath * (0.05 + fill * 0.05) + pop * 0.22,
+              child: CustomPaint(
+                size: size,
+                painter: ImanHeartPainter(
+                  fill: fill,
+                  ripple: (life * 4) % 1,
+                  accent: widget.accent,
+                  accentLight: widget.accentLight,
+                  accentDark: widget.accentDark,
+                  empty: widget.empty,
+                ),
+              ),
+            ),
+          ],
+        );
+      },
+    );
   }
 }
 

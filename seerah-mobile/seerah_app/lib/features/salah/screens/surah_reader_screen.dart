@@ -86,6 +86,9 @@ class _SurahReaderScreenState extends State<SurahReaderScreen> {
   /// Meaning beside the Arabic, instead of stacked under it.
   bool _sideBySide = false;
 
+  /// Once opened, tafsir stays open on every verse until it is closed.
+  bool _tafsirOpen = false;
+
   /// Saved Arabic and translation sizes. Set at the start of [build] so
   /// the lazy verse list can read it without calling Provider there.
   QuranReadingMetrics _metrics = const QuranReadingMetrics();
@@ -1174,7 +1177,12 @@ class _SurahReaderScreenState extends State<SurahReaderScreen> {
                 const Spacer(),
               ],
             ),
-            _TafsirSection(surah: _surahNumber, verse: verse.numberInSurah),
+            _TafsirSection(
+              surah: _surahNumber,
+              verse: verse.numberInSurah,
+              expanded: _tafsirOpen,
+              onToggle: () => setState(() => _tafsirOpen = !_tafsirOpen),
+            ),
           ],
         ),
       ),
@@ -1248,20 +1256,49 @@ class _SurahHeader extends StatelessWidget {
 }
 
 /// Expandable per-verse tafsir loaded lazily from local assets with a
-/// cached network fallback.
+/// cached network fallback. [expanded] is shared across verses: opening
+/// it once keeps it open as the reader moves, until they close it.
 class _TafsirSection extends StatefulWidget {
   final int surah;
   final int verse;
+  final bool expanded;
+  final VoidCallback onToggle;
 
-  const _TafsirSection({required this.surah, required this.verse});
+  const _TafsirSection({
+    required this.surah,
+    required this.verse,
+    required this.expanded,
+    required this.onToggle,
+  });
 
   @override
   State<_TafsirSection> createState() => _TafsirSectionState();
 }
 
 class _TafsirSectionState extends State<_TafsirSection> {
-  bool _expanded = false;
   Future<String?>? _future;
+  String? _loadedKey;
+
+  @override
+  void didChangeDependencies() {
+    super.didChangeDependencies();
+    _loadIfOpen();
+  }
+
+  @override
+  void didUpdateWidget(_TafsirSection oldWidget) {
+    super.didUpdateWidget(oldWidget);
+    _loadIfOpen();
+  }
+
+  void _loadIfOpen() {
+    if (!widget.expanded) return;
+    final lang = quranLang(context);
+    final key = '${widget.surah}:${widget.verse}:$lang';
+    if (_loadedKey == key && _future != null) return;
+    _loadedKey = key;
+    _future = TafsirService.instance.getTafsir(widget.surah, widget.verse, lang);
+  }
 
   @override
   Widget build(BuildContext context) {
@@ -1270,16 +1307,7 @@ class _TafsirSectionState extends State<_TafsirSection> {
       children: [
         InkWell(
           borderRadius: BorderRadius.circular(10),
-          onTap: () {
-            setState(() {
-              _expanded = !_expanded;
-              _future ??= TafsirService.instance.getTafsir(
-                widget.surah,
-                widget.verse,
-                quranLang(context),
-              );
-            });
-          },
+          onTap: widget.onToggle,
           child: Padding(
             padding: const EdgeInsets.symmetric(vertical: 8),
             child: Row(
@@ -1300,7 +1328,7 @@ class _TafsirSectionState extends State<_TafsirSection> {
                 ),
                 const Spacer(),
                 Icon(
-                  _expanded ? Icons.expand_less : Icons.expand_more,
+                  widget.expanded ? Icons.expand_less : Icons.expand_more,
                   size: 20,
                   color: AppColors.gold,
                 ),
@@ -1308,7 +1336,7 @@ class _TafsirSectionState extends State<_TafsirSection> {
             ),
           ),
         ),
-        if (_expanded)
+        if (widget.expanded)
           FutureBuilder<String?>(
             future: _future,
             builder: (context, snapshot) {

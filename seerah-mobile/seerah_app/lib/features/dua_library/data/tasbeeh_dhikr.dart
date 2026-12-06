@@ -9,6 +9,7 @@ library;
 import '../models/dua_library_models.dart';
 import 'content/cited_dua.dart';
 import 'dua_entries.dart';
+import 'dua_reading.dart';
 
 /// Used when a dhikr has no narrated number of its own.
 const kTasbeehDefaultGoal = 33;
@@ -148,17 +149,7 @@ DuaEntry tasbeehDhikrById(String? id) {
   return kTasbeehDhikr.first;
 }
 
-/// The Latin reading line under the Arabic, or null when the app is in
-/// Arabic and none is needed.
-String? tasbeehReadingLine(DuaEntry entry, String lang) {
-  if (lang == 'id') {
-    final indonesian = entry.idTransliteration?.trim();
-    if (indonesian != null && indonesian.isNotEmpty) return indonesian;
-  }
-  final own = entry.texts[lang]?.transliteration?.trim();
-  if (own != null && own.isNotEmpty) return own;
-  if (lang == 'ar') return null;
-  final english = entry.texts['en']?.transliteration?.trim();
-  if (english == null || english.isEmpty) return null;
-  return english;
-}
+/// The reading line under the Arabic, written in the app language's own
+/// script, or null when the language reads Arabic itself.
+String? tasbeehReadingLine(DuaEntry entry, String lang) =>
+    duaReadingLine(entry, lang);

@@ -5,6 +5,8 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:seerah_app/core/providers/part_provider.dart';
 import 'package:seerah_app/core/theme/app_colors.dart';
 import 'package:seerah_app/core/theme/theme_options.dart';
+import 'package:seerah_app/features/dua_library/data/allah_name_meanings.dart';
+import 'package:seerah_app/features/dua_library/data/allah_name_meanings_id.dart';
 import 'package:seerah_app/features/dua_library/data/allah_names.dart';
 import 'package:seerah_app/features/dua_library/screens/allah_names_screen.dart';
 import 'package:seerah_app/features/salah/hijri/hijri_dates.dart';
@@ -65,6 +67,40 @@ void main() {
         expect(text.trim(), isNotEmpty, reason: '$key ${option.code}');
         expect(text, isNot(key), reason: '$key ${option.code}');
       }
+    }
+  });
+
+  test('name meanings follow the selected language', () {
+    expect(kAllahNameMeaningsId, hasLength(99));
+    expect(allahNameMeaning('id', kAllahNames.first), 'Yang Maha Pengasih');
+    expect(allahNameMeaning('en', kAllahNames.first), 'The Most Merciful');
+    expect(allahNameMeaning('fr', kAllahNames.first), 'Le Tout-Miséricordieux');
+    expect(allahNameMeaning('fr', kAllahNames[1]), 'Le Très-Miséricordieux');
+    expect(allahNameMeaning('de', kAllahNames.first), 'der Erbarmer');
+    expect(
+      allahNameMeaning('es', kAllahNames.first),
+      'El Compasivo con toda la creación',
+    );
+    expect(allahNameMeaning('bn', kAllahNames.first), 'পরম দয়ালু');
+    expect(allahNameMeaning('bn', kAllahNames[66]), 'এক');
+    expect(allahNameMeaning('ru', kAllahNames.first), 'Милостивый');
+    expect(allahNameMeaning('ur', kAllahNames.first), 'نہایت مہربان');
+    expect(allahNameMeaning('fa', kAllahNames.first), 'بخشاینده');
+    expect(allahNameMeaning('ms', kAllahNames.first), startsWith('Yang Maha'));
+    expect(allahNameMeaning('zh', kAllahNames.first), '至慈者');
+    expect(allahNameMeaning('tr', kAllahNames[66]), 'Tek');
+    expect(
+      allahNameMeaning('ar', kAllahNames.first).startsWith('كثير الرحمة'),
+      isTrue,
+    );
+    // These two lists are not complete, so they stay in English.
+    expect(allahNameMeaning('hi', kAllahNames.first), 'The Most Merciful');
+    expect(allahNameMeaning('sw', kAllahNames.first), 'The Most Merciful');
+    for (final code in kAllahNameMeanings.keys) {
+      final list = kAllahNameMeanings[code]!;
+      expect(list, hasLength(99), reason: code);
+      expect(list.every((s) => s.trim().isNotEmpty), isTrue, reason: code);
+      expect(list.first, isNot('The Most Merciful'), reason: code);
     }
   });
 

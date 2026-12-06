@@ -17,6 +17,7 @@ import '../../../core/providers/auth_provider.dart';
 import '../../../core/providers/iap_provider.dart';
 import '../../../core/providers/profiles_provider.dart';
 import '../../../core/theme/app_colors.dart';
+import '../../iman_heart/iman_heart_celebration.dart';
 import '../../tour/app_tour.dart';
 import '../../../core/utils/system_insets.dart';
 import '../../../core/utils/webview_nav_policy.dart';

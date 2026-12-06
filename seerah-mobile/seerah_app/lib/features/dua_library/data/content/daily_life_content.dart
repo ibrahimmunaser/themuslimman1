@@ -19,6 +19,9 @@
 ///  - All other entries here have Arabic + English verified (most
 ///    directly from HadeethEnc); remaining languages are intentionally
 ///    left unverified ("translation pending") rather than guessed.
+///    Indonesian for the ones that were still English comes from the
+///    published Hisnul Muslim translation (Mahrus Ali, IslamHouse) or
+///    from HadeethEnc's Indonesian text, cited on each entry.
 ///  - Clothing and "Stopping somewhere" (Travel) were originally deferred
 ///    to a later pass; both are now seeded below with web-cited hadiths
 ///    (Sunan Abi Dawud 4023 / 4020, Jami' at-Tirmidhi 1767, and Sahih
@@ -52,8 +55,12 @@ const beforeSleeping = DuaEntry(
       translation: 'With Your name, O Allah, I die and I live.',
       transliteration: 'Bismika Allahumma amutu wa ahya.',
     ),
+    // Hisnul Muslim no. 105 (Mahrus Ali, IslamHouse).
+    'id': DuaLanguageText(
+      translation: 'Dengan nama-Mu, ya Allah, aku mati dan hidup.',
+    ),
   },
-  verifiedLanguages: {'ar', 'en'},
+  verifiedLanguages: {'ar', 'en', 'id'},
   subcategoryIds: ['before_sleeping'],
 );
 
@@ -81,8 +88,14 @@ const uponWaking = DuaEntry(
           'Al-hamdu lillahil-ladhi ahyana ba\u2019da ma '
           'amatana, wa ilayhin-nushur.',
     ),
+    // Hisnul Muslim no. 1 (Mahrus Ali, IslamHouse).
+    'id': DuaLanguageText(
+      translation:
+          'Segala puji bagi Allah Yang membangunkan kami setelah '
+          'ditidurkan-Nya dan kepada-Nya kami dibangkitkan.',
+    ),
   },
-  verifiedLanguages: {'ar', 'en'},
+  verifiedLanguages: {'ar', 'en', 'id'},
   subcategoryIds: ['upon_waking'],
 );
 
@@ -118,8 +131,19 @@ const wakingDuringNight = DuaEntry(
           'Al-hamdu lillahi wa subhanallahi wa la ilaha illallahu '
           'wallahu akbar wa la hawla wa la quwwata illa billah.',
     ),
+    // Hisnul Muslim no. 2 (Mahrus Ali), in the clause order of Bukhari
+    // 1154. The longer ending in that book (al-Aliyy and "ampunilah
+    // dosaku") is a different narration, so it is left out.
+    'id': DuaLanguageText(
+      translation:
+          'Tiada Tuhan selain Allah, Yang Maha Esa, tiada sekutu '
+          'bagi-Nya. Bagi-Nya kerajaan dan pujian. Dia-lah Yang Maha '
+          'Kuasa atas segala sesuatu. Segala puji bagi Allah, Maha suci '
+          'Allah, tiada Tuhan selain Allah, Allah Maha Besar, tiada daya '
+          'dan kekuatan kecuali dengan pertolongan Allah.',
+    ),
   },
-  verifiedLanguages: {'ar', 'en'},
+  verifiedLanguages: {'ar', 'en', 'id'},
   subcategoryIds: ['waking_during_night'],
 );
 
@@ -153,8 +177,15 @@ const afterFrighteningDream = DuaEntry(
           "\u2019iqabihi wa sharri \u2019ibadihi, wa min hamazatish-"
           'shayatini wa an yahdurun.',
     ),
+    // Hisnul Muslim no. 113 (Mahrus Ali, IslamHouse).
+    'id': DuaLanguageText(
+      translation:
+          'Aku berlindung dengan kalimat Allah yang sempurna dari '
+          'kemarahan, siksaan dan kejahatan hamba-hamba-Nya dan dari '
+          'godaan setan serta jangan sampai setan mendatangiku.',
+    ),
   },
-  verifiedLanguages: {'ar', 'en'},
+  verifiedLanguages: {'ar', 'en', 'id'},
   subcategoryIds: ['after_frightening_dream'],
 );
 
@@ -561,8 +592,15 @@ const gettingDressed = DuaEntry(
           "Al-hamdu lillahil-ladhi kasani hadhath-thawba wa "
           'razaqanihi min ghayri hawlin minni wa la quwwah.',
     ),
+    // Hisnul Muslim no. 5 (Mahrus Ali, IslamHouse).
+    'id': DuaLanguageText(
+      translation:
+          'Segala puji bagi Allah Yang telah memberikan pakaian ini '
+          'kepadaku sebagai rezeki dari-Nya tanpa daya dan kekuatan '
+          'dariku.',
+    ),
   },
-  verifiedLanguages: {'ar', 'en'},
+  verifiedLanguages: {'ar', 'en', 'id'},
   subcategoryIds: ['getting_dressed'],
 );
 
@@ -599,8 +637,17 @@ const wearingNewClothes = DuaEntry(
           "as\u2019aluka min khayrihi wa khayri ma suni\u2019a lahu, wa "
           "a\u2019udhu bika min sharrihi wa sharri ma suni\u2019a lahu.",
     ),
+    // Hisnul Muslim no. 6 (Mahrus Ali, IslamHouse).
+    'id': DuaLanguageText(
+      translation:
+          'Ya Allah, hanya milik-Mu segala puji, Engkaulah yang memberi '
+          'pakaian ini kepadaku. Aku mohon kepada-Mu untuk memperoleh '
+          'kebaikannya dan kebaikan yang ia diciptakan karenanya. Aku '
+          'berlindung kepada-Mu dari kejahatannya dan kejahatan yang ia '
+          'diciptakan karenanya.',
+    ),
   },
-  verifiedLanguages: {'ar', 'en'},
+  verifiedLanguages: {'ar', 'en', 'id'},
   subcategoryIds: ['wearing_new_clothes'],
 );
 
@@ -842,8 +889,13 @@ const forgotBismillah = DuaEntry(
       translation: 'In the name of Allah, at its beginning and its end.',
       transliteration: 'Bismillahi awwalahu wa akhirahu.',
     ),
+    // Hisnul Muslim no. 178 (Mahrus Ali, IslamHouse).
+    'id': DuaLanguageText(
+      translation:
+          'Dengan menyebut nama Allah, pada awalnya dan akhirnya.',
+    ),
   },
-  verifiedLanguages: {'ar', 'en'},
+  verifiedLanguages: {'ar', 'en', 'id'},
   subcategoryIds: ['forgot_bismillah'],
 );
 
@@ -990,8 +1042,14 @@ const someoneFeedsYou = DuaEntry(
           'Allahumma barik lahum fima razaqtahum, waghfir '
           'lahum warhamhum.',
     ),
+    // Hisnul Muslim no. 182 (Mahrus Ali, IslamHouse).
+    'id': DuaLanguageText(
+      translation:
+          'Ya Allah! Berilah berkah apa yang Engkau rezekikan kepada '
+          'mereka, ampunilah dan belas kasihanilah mereka.',
+    ),
   },
-  verifiedLanguages: {'ar', 'en'},
+  verifiedLanguages: {'ar', 'en', 'id'},
   subcategoryIds: ['someone_feeds_you'],
 );
 
@@ -1021,8 +1079,14 @@ const breakingTheFast = DuaEntry(
           'Dhahaba az-zama\u2019u, wabtallatil-\u2019uruqu, '
           'wa thabatal-ajru in sha\u2019a Allah.',
     ),
+    // Hisnul Muslim no. 176 (Mahrus Ali, IslamHouse).
+    'id': DuaLanguageText(
+      translation:
+          'Telah hilang rasa haus, dan urat-urat telah basah serta '
+          'pahala akan tetap, insya Allah.',
+    ),
   },
-  verifiedLanguages: {'ar', 'en'},
+  verifiedLanguages: {'ar', 'en', 'id'},
   subcategoryIds: ['breaking_the_fast', 'breaking_the_fast_ramadan'],
 );
 
@@ -1328,8 +1392,14 @@ const stoppingSomewhere = DuaEntry(
           "A\u2019udhu bikalimatillahit-tammati min sharri "
           'ma khalaq.',
     ),
+    // HadeethEnc 5932, the parenthetical meaning of this wording.
+    'id': DuaLanguageText(
+      translation:
+          'Aku berlindung pada kalimat-kalimat Allah yang sempurna dari '
+          'kejahatan semua makhluk yang Dia ciptakan.',
+    ),
   },
-  verifiedLanguages: {'ar', 'en'},
+  verifiedLanguages: {'ar', 'en', 'id'},
   subcategoryIds: ['stopping_somewhere'],
 );
 

@@ -20,6 +20,38 @@ const _order = [
 ];
 
 const Map<String, List<String>> extraPhrases = {
+  'Hide names on the home screen widget': [
+    'إخفاء الأسماء في ودجت الشاشة الرئيسية',
+    'Masquer les noms sur le widget d\u2019accueil',
+    'Ocultar nombres en el widget de inicio',
+    'Namen im Startbildschirm-Widget ausblenden',
+    'Ana ekran widget\u2019ında isimleri gizle',
+    'ہوم اسکرین ویجیٹ پر نام چھپائیں',
+    'Sembunyikan nama di widget layar utama',
+    'Sembunyikan nama pada widget skrin utama',
+    'होम स्क्रीन विजेट पर नाम छिपाएँ',
+    'হোম স্ক্রিন উইজেটে নাম লুকান',
+    'پنهان کردن نام‌ها در ویجت صفحه اصلی',
+    'Скрывать имена в виджете на главном экране',
+    '在主屏幕小组件上隐藏姓名',
+    'Ficha majina kwenye wijeti ya skrini ya kwanza',
+  ],
+  'The widget says "Someone you love" instead of a name.': [
+    'يعرض الودجت «شخص تحبه» بدل الاسم.',
+    'Le widget affiche « Un être cher » au lieu d\u2019un nom.',
+    'El widget muestra «Alguien que amas» en lugar del nombre.',
+    'Das Widget zeigt „Ein lieber Mensch“ statt eines Namens.',
+    'Widget, isim yerine «Sevdiğin biri» yazar.',
+    'ویجیٹ نام کی جگہ «کوئی پیارا» دکھاتا ہے۔',
+    'Widget menampilkan «Orang yang kamu sayangi» sebagai ganti nama.',
+    'Widget memaparkan «Orang yang anda sayangi» ganti nama.',
+    'विजेट नाम की जगह «कोई अपना» दिखाता है।',
+    'উইজেটে নামের বদলে «প্রিয় কেউ» দেখায়।',
+    'ویجت به‌جای نام، «یکی از عزیزانت» را نشان می‌دهد.',
+    'Виджет показывает «Близкий человек» вместо имени.',
+    '小组件会显示“你所爱的人”，而不是姓名。',
+    'Wijeti inaonyesha «Mtu unayempenda» badala ya jina.',
+  ],
   'Duas & Dhikr': [
     'الأدعية والأذكار',
     'Invocations et Dhikr',
@@ -3179,6 +3211,22 @@ const Map<String, List<String>> extraPhrases = {
     '宣礼 3',
     'Adhana 3',
   ],
+  'Adhan 4': [
+    'أذان 4',
+    'Adhan 4',
+    'Adhan 4',
+    'Adhan 4',
+    'Ezan 4',
+    'اذان 4',
+    'Azan 4',
+    'Azan 4',
+    'अज़ान 4',
+    'আজান 4',
+    'اذان 4',
+    'Азан 4',
+    '宣礼 4',
+    'Adhana 4',
+  ],
   'On — reminders can reach you. Each prayer\'s symbol chooses what kind.': [
     'مفعّل — تصل إليك التذكيرات. رمز كل صلاة يختار نوعها.',
     'Activé — les rappels peuvent vous parvenir. Le symbole de chaque prière choisit le type.',
@@ -5366,6 +5414,29 @@ String compassWord(String lang, String code) {
   final t = _compass[lang];
   if (t == null || !RegExp(r'^[NESW]{1,3}$').hasMatch(code)) return code;
   final letters = code.split('').map((c) => t['NESW'.indexOf(c)]).toList();
+  // Indonesian names the diagonal from the east-west side: Timur Laut,
+  // not Utara-Timur. "UT" read like a typo on the Qibla card.
+  if (lang == 'id') {
+    const idPoints = {
+      'N': 'Utara',
+      'NNE': 'Utara Timur Laut',
+      'NE': 'Timur Laut',
+      'ENE': 'Timur Timur Laut',
+      'E': 'Timur',
+      'ESE': 'Timur Tenggara',
+      'SE': 'Tenggara',
+      'SSE': 'Selatan Tenggara',
+      'S': 'Selatan',
+      'SSW': 'Selatan Barat Daya',
+      'SW': 'Barat Daya',
+      'WSW': 'Barat Barat Daya',
+      'W': 'Barat',
+      'WNW': 'Barat Barat Laut',
+      'NW': 'Barat Laut',
+      'NNW': 'Utara Barat Laut',
+    };
+    return idPoints[code] ?? code;
+  }
   if (lang == 'zh') {
     if (code.length == 3) {
       // NNE -> 北东北, ENE -> 东北东 (dominant, other, dominant).

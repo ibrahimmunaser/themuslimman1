@@ -8,6 +8,7 @@ import '../../../core/providers/part_provider.dart';
 import '../../../core/theme/app_colors.dart';
 import '../../../core/widgets/ui_kit.dart';
 import '../../../l10n/app_strings.dart';
+import '../../iman_heart/iman_heart_celebration.dart';
 import '../../tour/app_tour.dart';
 import 'profile_screen.dart';
 

@@ -5,50 +5,18 @@ import '../../../core/providers/part_provider.dart' show courseLangProvider;
 import '../../../core/theme/app_colors.dart';
 import '../../../l10n/app_strings.dart';
 import '../../../l10n/salah_phrases.dart';
+import '../data/dua_citation.dart';
+import '../data/dua_reading.dart';
 import '../models/dua_library_models.dart';
 import 'allah_names_screen.dart';
 import '../providers/dua_favorites_provider.dart';
 
-/// Latin reading line under the Arabic. The selected language's own
-/// spelling wins. Until a language has one, the English transliteration
-/// is the reading aid.
-String? _readingLine(DuaEntry entry, String lang, DuaLanguageText shown) {
-  if (lang == 'id') {
-    final indonesian = entry.idTransliteration?.trim();
-    if (indonesian != null && indonesian.isNotEmpty) return indonesian;
-  }
-  final own = shown.transliteration?.trim();
-  if (own != null && own.isNotEmpty) return own;
-  if (lang == 'ar') return null;
-  final english = entry.texts['en']?.transliteration?.trim();
-  if (english == null || english.isEmpty) return null;
-  return english;
-}
+/// The reading line under the Arabic, written in the reader's own script.
+String? _readingLine(DuaEntry entry, String lang, DuaLanguageText shown) =>
+    duaReadingLine(entry, lang);
 
 /// Citation lines keep the collection name and number. Only the English
 /// "narrated by" lead-in is written in the app language.
-String _localizedSource(String lang, String source) {
-  const narrated = <String, String>{
-    'ar': 'رواه',
-    'fr': 'rapporté par',
-    'es': 'narrado por',
-    'de': 'überliefert von',
-    'tr': 'rivayet eden',
-    'ur': 'راوی',
-    'id': 'diriwayatkan oleh',
-    'ms': 'diriwayatkan oleh',
-    'hi': 'वर्णन',
-    'bn': 'বর্ণনা',
-    'fa': 'روایت',
-    'ru': 'передал',
-    'zh': '传述',
-    'sw': 'alipokea',
-  };
-  final word = narrated[lang];
-  if (word == null) return source;
-  return source.replaceAll('narrated by', word);
-}
-
 /// One du'a at a time, as a card: Arabic, transliteration, translation, and
 /// the source. [entries] are the group you can move through, such as every
 /// du'a under "Upon breaking fast".
@@ -368,7 +336,7 @@ class _DuaCard extends ConsumerWidget {
                           ),
                           const SizedBox(height: 16),
                           Text(
-                            _localizedSource(lang, entry.source),
+                            localizeDuaSource(lang, entry.source),
                             textAlign: TextAlign.center,
                             style: TextStyle(
                               fontSize: 13.5,

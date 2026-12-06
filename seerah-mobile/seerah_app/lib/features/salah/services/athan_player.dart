@@ -14,7 +14,7 @@ import '../models/prayer_settings.dart';
 /// the vibration pattern it plays alongside.
 ///
 /// Which recording plays is the user's choice (see [AthanSound] /
-/// [PrayerSettings.athanSound]); defaults to the CC0 Wikimedia recording.
+/// [PrayerSettings.athanSound]); defaults to the Cambridge recording.
 class AthanPlayer {
   static const _defaultAssetPath = 'audio/athan.mp3';
 

@@ -10,9 +10,12 @@ import 'package:seerah_app/core/widgets/localized_text.dart';
 import 'package:vibration/vibration.dart';
 
 import '../../../core/providers/part_provider.dart';
+import '../../../l10n/app_strings.dart';
 import '../../../l10n/dua_composed_phrases.dart';
 import '../../../l10n/salah_phrases.dart';
+import '../../../l10n/translit_dua.dart';
 import '../../iman_heart/iman_heart_service.dart';
+import '../../iman_heart/iman_heart_widgets.dart';
 import '../models/dua.dart';
 import '../widgets/dua_animations.dart';
 
@@ -52,7 +55,18 @@ class DuaCardScreen extends ConsumerStatefulWidget {
     this.vibrationEnabled = true,
     this.ameenEnabled = true,
     this.countsForHeart = true,
+    this.autoScroll = true,
+    this.forYourself,
   });
+
+  /// When off, the du'a stays where it is and the person can scroll it.
+  /// On, the words glide with the heart.
+  final bool autoScroll;
+
+  /// When set, this card is a du'a for the person holding the phone.
+  /// It uses the same heart, countdown, and vibration as a loved one,
+  /// and [people] is ignored.
+  final DuaText? forYourself;
 
   /// Whether finishing a person's du'a adds to today's iman heart. Off
   /// for the tour's preview of this card.
@@ -192,6 +206,7 @@ class _DuaCardScreenState extends ConsumerState<DuaCardScreen>
   /// until the scroll view has laid out (and whenever there's nothing to
   /// scroll, e.g. a short du'a that already fits on screen).
   void _syncScroll() {
+    if (!widget.autoScroll) return;
     if (!_scrollController.hasClients) return;
     final max = _scrollController.position.maxScrollExtent;
     if (max <= 0) return;
@@ -247,7 +262,11 @@ class _DuaCardScreenState extends ConsumerState<DuaCardScreen>
         ? widget.seconds
         : _heartSeconds;
     if (_progress.value * widget.seconds < needed - 0.05) return;
-    ImanHeartService.instance.addDuaPerson(_order[_index]?.id ?? 'everyone');
+    ImanHeartService.instance.addDuaPerson(
+      widget.forYourself != null
+          ? 'yourself'
+          : (_order[_index]?.id ?? 'everyone'),
+    );
   }
 
   void _advance() {
@@ -282,10 +301,13 @@ class _DuaCardScreenState extends ConsumerState<DuaCardScreen>
     final dayIndex =
         DateTime.utc(now.year, now.month, now.day).millisecondsSinceEpoch ~/
         Duration.millisecondsPerDay;
-    final ownWords =
+    final self = widget.forYourself;
+    final ownWords = self == null &&
         (person?.displayMode ?? DuaDisplayMode.suggested) ==
         DuaDisplayMode.ownWords;
-    final duas = ownWords
+    final duas = self != null
+        ? [self]
+        : ownWords
         ? const <DuaText>[]
         : duaTextsFor(person, dayIndex: dayIndex, seconds: widget.seconds);
     final subtitle = person == null ? null : _subtitleFor(person, lang);
@@ -320,7 +342,9 @@ class _DuaCardScreenState extends ConsumerState<DuaCardScreen>
                     DuaTextZone(
                       zones: _textZones,
                       child: Text(
-                        person == null
+                        self != null
+                            ? t(lang, 'forYourself')
+                            : person == null
                             ? 'Du\'a for your loved ones'
                             : 'Make du\'a for',
                         textAlign: TextAlign.center,
@@ -407,29 +431,15 @@ class _DuaCardScreenState extends ConsumerState<DuaCardScreen>
                               textZones: _textZones,
                               duas: duas,
                               controller: _scrollController,
+                              autoScroll: widget.autoScroll,
+                              readingIsLocalized: widget.forYourself != null,
                             ),
                     ),
                     const SizedBox(height: 12),
-                    _ProgressRing(
+                    _FillingHeart(
                       palette: palette,
                       controller: _progress,
-                      seconds: widget.seconds,
                       done: _done,
-                    ),
-                    const SizedBox(height: 10),
-                    // Kept (invisibly) once done so nothing below shifts.
-                    Opacity(
-                      opacity: _done ? 0 : 1,
-                      child: DuaTextZone(
-                        zones: _textZones,
-                        child: Text(
-                          'seconds remaining',
-                          textAlign: TextAlign.center,
-                          maxLines: 1,
-                          overflow: TextOverflow.ellipsis,
-                          style: TextStyle(fontSize: 14, color: palette.muted),
-                        ),
-                      ),
                     ),
                     const SizedBox(height: 20),
                     if (widget.ameenEnabled || _done)
@@ -650,13 +660,20 @@ class _SuggestedDuas extends StatelessWidget {
     required this.textZones,
     required this.duas,
     required this.controller,
+    required this.autoScroll,
+    this.readingIsLocalized = false,
   });
+
+  /// True when the reading line was already written in the app language's
+  /// script (the for-yourself text), so it is shown as is.
+  final bool readingIsLocalized;
 
   final DuaPalette palette;
   final _Typography type;
   final DuaTextZones textZones;
   final List<DuaText> duas;
   final ScrollController controller;
+  final bool autoScroll;
 
   @override
   Widget build(BuildContext context) {
@@ -666,7 +683,9 @@ class _SuggestedDuas extends StatelessWidget {
         zones: textZones,
         child: SingleChildScrollView(
           controller: controller,
-          physics: const NeverScrollableScrollPhysics(),
+          physics: autoScroll
+              ? const NeverScrollableScrollPhysics()
+              : const ClampingScrollPhysics(),
           padding: const EdgeInsets.only(top: 20),
           child: Column(
             mainAxisSize: MainAxisSize.min,
@@ -691,13 +710,16 @@ class _SuggestedDuas extends StatelessWidget {
                   ),
                   const SizedBox(height: 6),
                 ],
-                if (d.transliteration.isNotEmpty && !type.readsArabic) ...[
-                  // Latin letters whatever the app language: always read
-                  // left to right.
+                if (d.transliteration.isNotEmpty &&
+                    !translitIsHidden(type.lang)) ...[
+                  // Written in the app language's own script. The
+                  // for-yourself text arrives already converted.
                   Directionality(
                     textDirection: TextDirection.ltr,
                     child: Text(
-                      d.transliteration,
+                      readingIsLocalized
+                          ? d.transliteration
+                          : transliterateFor(type.lang, d.transliteration),
                       textAlign: TextAlign.center,
                       style: TextStyle(
                         fontSize: 13,
@@ -778,60 +800,32 @@ class _DotProgress extends StatelessWidget {
   }
 }
 
-/// The countdown: seconds left in the middle of a thin ring whose arc (in
-/// the theme's accent) grows as the time passes.
-class _ProgressRing extends StatelessWidget {
-  const _ProgressRing({
+/// A heart that starts empty and is full when the card's time is over.
+/// Thirty seconds and one minute both finish on a full heart, because the
+/// fill follows the whole timer, not a fixed number of seconds.
+class _FillingHeart extends StatelessWidget {
+  const _FillingHeart({
     required this.palette,
     required this.controller,
-    required this.seconds,
     required this.done,
   });
 
   final DuaPalette palette;
   final AnimationController controller;
-  final int seconds;
   final bool done;
-
-  static const _size = 86.0;
 
   @override
   Widget build(BuildContext context) {
-    return AnimatedBuilder(
-      animation: controller,
-      builder: (context, _) {
-        final remaining = (seconds * (1 - controller.value)).ceil();
-        return SizedBox(
-          width: _size,
-          height: _size,
-          child: Stack(
-            alignment: Alignment.center,
-            children: [
-              SizedBox(
-                width: _size,
-                height: _size,
-                child: CircularProgressIndicator(
-                  value: done ? 1 : controller.value,
-                  strokeWidth: 3,
-                  strokeCap: StrokeCap.round,
-                  color: palette.accent,
-                  backgroundColor: palette.muted.withValues(alpha: 0.28),
-                ),
-              ),
-              done
-                  ? Icon(Icons.check_rounded, color: palette.accent, size: 32)
-                  : Text(
-                      '$remaining',
-                      style: TextStyle(
-                        fontSize: 28,
-                        fontWeight: FontWeight.w500,
-                        color: palette.text,
-                      ),
-                    ),
-            ],
-          ),
-        );
-      },
+    // Same living heart as the iman heart: it beats, its surface moves,
+    // mini hearts rise around it, and it pops when it is full.
+    return LivingHeart(
+      size: 88,
+      progress: controller,
+      full: done,
+      accent: palette.accent,
+      accentLight: Color.lerp(palette.accent, palette.bright, 0.55)!,
+      accentDark: Color.lerp(palette.accent, palette.background, 0.35)!,
+      empty: Color.lerp(palette.background, palette.text, 0.10)!,
     );
   }
 }

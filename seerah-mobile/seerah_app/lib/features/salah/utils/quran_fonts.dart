@@ -185,10 +185,25 @@ class _QuranTextSettingsState extends State<QuranTextSettings> {
           shrinkWrap: true,
           padding: const EdgeInsets.fromLTRB(20, 0, 20, 12),
           children: [
-            Text(
-              qc(context, 'textSizeTitle'),
-              textAlign: TextAlign.center,
-              style: const TextStyle(fontSize: 18, fontWeight: FontWeight.w700),
+            Row(
+              children: [
+                IconButton(
+                  tooltip: MaterialLocalizations.of(context).backButtonTooltip,
+                  icon: const Icon(Icons.arrow_back),
+                  onPressed: () => Navigator.of(context).pop(),
+                ),
+                Expanded(
+                  child: Text(
+                    qc(context, 'textSizeTitle'),
+                    textAlign: TextAlign.center,
+                    style: const TextStyle(
+                      fontSize: 18,
+                      fontWeight: FontWeight.w700,
+                    ),
+                  ),
+                ),
+                const SizedBox(width: 48),
+              ],
             ),
             const SizedBox(height: 12),
             _Preview(

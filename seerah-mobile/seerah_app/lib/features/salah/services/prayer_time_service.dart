@@ -469,6 +469,20 @@ class PrayerTimeService {
         adhan.CalculationMethodParameters.algerian(),
       CalculationMethodOption.russia =>
         adhan.CalculationMethodParameters.russia(),
+      CalculationMethodOption.dubai => adhan.CalculationMethodParameters.dubai(),
+      CalculationMethodOption.france =>
+        adhan.CalculationMethodParameters.france(),
+      CalculationMethodOption.jordan =>
+        adhan.CalculationMethodParameters.jordan(),
+      CalculationMethodOption.kuwait =>
+        adhan.CalculationMethodParameters.kuwait(),
+      CalculationMethodOption.moonsightingCommittee =>
+        adhan.CalculationMethodParameters.moonsightingCommittee(),
+      CalculationMethodOption.morocco =>
+        adhan.CalculationMethodParameters.morocco(),
+      CalculationMethodOption.portugal =>
+        adhan.CalculationMethodParameters.portugal(),
+      CalculationMethodOption.qatar => adhan.CalculationMethodParameters.qatar(),
       CalculationMethodOption.custom => adhan.CalculationParameters(
         method: adhan.CalculationMethod.other,
         fajrAngle: settings.customFajrAngle,

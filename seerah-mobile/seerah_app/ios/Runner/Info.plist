@@ -96,5 +96,23 @@
 		     ported from the standalone app. -->
 		<key>ScreenTimeGuardEnabled</key>
 		<false/>
+		<!-- Home-screen widgets open the app with seerahwidget://<kind>
+		     (e.g. seerahwidget://prayer). The home_widget plugin hands that
+		     to Dart, which opens the right screen. Flutter's own deep-link
+		     routing is turned off so go_router does not also try to treat
+		     the link as a page address. The app has no other deep links. -->
+		<key>FlutterDeepLinkingEnabled</key>
+		<false/>
+		<key>CFBundleURLTypes</key>
+		<array>
+			<dict>
+				<key>CFBundleURLName</key>
+				<string>com.themuslimman.seerah.widget</string>
+				<key>CFBundleURLSchemes</key>
+				<array>
+					<string>seerahwidget</string>
+				</array>
+			</dict>
+		</array>
 	</dict>
 </plist>

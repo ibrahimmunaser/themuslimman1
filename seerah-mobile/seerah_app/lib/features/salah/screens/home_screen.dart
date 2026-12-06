@@ -465,7 +465,8 @@ class _TodayCard extends StatelessWidget {
             !compact && constraints.maxHeight.isFinite;
         final rowCount = controller.voluntaryTimes == null ? 5 : 7;
         // Chrome above the rows: card padding, the Today header, and the gap.
-        const chrome = 64.0;
+        // The Qibla chip is a solid button, so the header is a little taller.
+        const chrome = 72.0;
         final listSpace = bounded
             ? (constraints.maxHeight - chrome).clamp(0.0, 10000.0)
             : rowCount * 52.0;
@@ -533,33 +534,36 @@ class _TodayCard extends StatelessWidget {
                 KeyedSubtree(
                   key: AppTourTargets.qibla,
                   child: Material(
-                  color: AppColors.gold.withValues(alpha: 0.12),
+                  color: AppColors.gold,
+                  elevation: 2,
+                  shadowColor: const Color(0x66000000),
                   borderRadius: BorderRadius.circular(20),
                   child: InkWell(
                     onTap: () => Navigator.of(context).push(
                       MaterialPageRoute(builder: (_) => const QiblaScreen()),
                     ),
                     borderRadius: BorderRadius.circular(20),
+                    splashColor: AppColors.onGold.withValues(alpha: 0.24),
                     child: Padding(
                       padding: const EdgeInsets.symmetric(
-                        horizontal: 10,
-                        vertical: 6,
+                        horizontal: 12,
+                        vertical: 7,
                       ),
                       child: Row(
                         mainAxisSize: MainAxisSize.min,
                         children: [
                           Icon(
-                            Icons.explore_outlined,
-                            size: 16,
-                            color: AppColors.gold,
+                            Icons.explore,
+                            size: 18,
+                            color: AppColors.onGold,
                           ),
                           const SizedBox(width: 6),
                           Text(
                             'Qibla',
                             style: TextStyle(
-                              color: AppColors.gold,
-                              fontSize: 13,
-                              fontWeight: FontWeight.w700,
+                              color: AppColors.onGold,
+                              fontSize: 14,
+                              fontWeight: FontWeight.w800,
                             ),
                           ),
                         ],

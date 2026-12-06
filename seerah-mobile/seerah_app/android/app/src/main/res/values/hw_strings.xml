@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="hw_name_prayer">Next prayer</string>
+    <string name="hw_desc_prayer">See the next prayer time and how long until it.</string>
+    <string name="hw_name_quran">Continue reading</string>
+    <string name="hw_desc_quran">Open the Qur\'an where you stopped.</string>
+    <string name="hw_name_dua">Du\'a for today</string>
+    <string name="hw_desc_dua">A sourced du\'a for each day.</string>
+    <string name="hw_name_loved">Remember a loved one</string>
+    <string name="hw_desc_loved">A gentle reminder to make du\'a for someone you love.</string>
+    <string name="hw_name_name">Name of Allah</string>
+    <string name="hw_desc_name">One of the 99 Names each day, with its meaning.</string>
+    <string name="hw_name_seerah">Daily Seerah</string>
+    <string name="hw_desc_seerah">Your next Seerah lesson and progress.</string>
+    <string name="hw_name_tasbeeh">Tasbeeh</string>
+    <string name="hw_desc_tasbeeh">Your chosen dhikr and saved count.</string>
+</resources>

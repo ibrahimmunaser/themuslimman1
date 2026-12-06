@@ -299,11 +299,14 @@ class AppController extends ChangeNotifier with WidgetsBindingObserver {
     // passive: they never show a permission prompt. Prompts happen only on
     // explicit user actions ("Use current location" buttons).
     if (_settings.locationSource == LocationSource.device) {
-      await _refreshDeviceLocation(silent: true, mayPrompt: false);
+      await _refreshDeviceLocation(
+        silent: true,
+        mayPrompt: false,
+        followPlace: false,
+      );
     }
-    // A location already saved, including one entered before this choice
-    // existed, picks up its country's method. A method chosen in Settings
-    // is left as it is.
+    // A location already saved picks up its place's method, Asr rule, and
+    // high-latitude rule. A choice made in Settings is left as it is.
     await _applyCountryMethod();
 
     if (AppSplash.playing) {
@@ -384,6 +387,7 @@ class AppController extends ChangeNotifier with WidgetsBindingObserver {
     // app was backgrounded (e.g. the user just came back from Settings),
     // so the Home banner below clears itself without needing a restart.
     unawaited(refreshReliableCallScreenPermission());
+    unawaited(_refreshNotificationPermission());
 
     // Timezone may have changed while the app was backgrounded (travel/DST
     // zone updates), and the day may have rolled over.
@@ -420,16 +424,17 @@ class AppController extends ChangeNotifier with WidgetsBindingObserver {
           result.latitude!,
           result.longitude!,
         );
-        _settings = _settings.copyWith(
-          latitude: result.latitude,
-          longitude: result.longitude,
-          locationLabel: nearest == null
-              ? _coordinatesLabel(result.latitude!, result.longitude!)
-              : 'Near ${nearest.shortLabel}',
-          calculationMethod: _methodForPlace(
-            nearest?.country,
-            countryCode: nearest?.countryCode,
+        _settings = _conventionForPlace(
+          _settings.copyWith(
+            latitude: result.latitude,
+            longitude: result.longitude,
+            locationLabel: nearest == null
+                ? _coordinatesLabel(result.latitude!, result.longitude!)
+                : 'Near ${nearest.shortLabel}',
           ),
+          country: nearest?.country,
+          countryCode: nearest?.countryCode,
+          onlyIfAutomatic: false,
         );
         await repository.saveSettings(_settings);
         needsReschedule = true;
@@ -644,7 +649,11 @@ class AppController extends ChangeNotifier with WidgetsBindingObserver {
 
   /// Explicit user action: may show the OS permission prompt.
   Future<LocationResultStatus> useCurrentLocation() async {
-    final status = await _refreshDeviceLocation(silent: false, mayPrompt: true);
+    final status = await _refreshDeviceLocation(
+      silent: false,
+      mayPrompt: true,
+      followPlace: true,
+    );
     await recalculateAndReschedule();
     return status;
   }
@@ -652,6 +661,7 @@ class AppController extends ChangeNotifier with WidgetsBindingObserver {
   Future<LocationResultStatus> _refreshDeviceLocation({
     required bool silent,
     required bool mayPrompt,
+    required bool followPlace,
   }) async {
     final result = mayPrompt
         ? await locationService.getCurrentLocation()
@@ -662,18 +672,19 @@ class AppController extends ChangeNotifier with WidgetsBindingObserver {
       // when the user is physically at the location.
       final detectedTimezone = await timezoneService.detectTimezone();
       final nearest = await _nearestCity(result.latitude!, result.longitude!);
-      _settings = _settings.copyWith(
-        latitude: result.latitude,
-        longitude: result.longitude,
-        locationLabel: nearest == null
-            ? _coordinatesLabel(result.latitude!, result.longitude!)
-            : 'Near ${nearest.shortLabel}',
-        locationSource: LocationSource.device,
-        timezone: detectedTimezone,
-        calculationMethod: _methodForPlace(
-          nearest?.country,
-          countryCode: nearest?.countryCode,
+      _settings = _conventionForPlace(
+        _settings.copyWith(
+          latitude: result.latitude,
+          longitude: result.longitude,
+          locationLabel: nearest == null
+              ? _coordinatesLabel(result.latitude!, result.longitude!)
+              : 'Near ${nearest.shortLabel}',
+          locationSource: LocationSource.device,
+          timezone: detectedTimezone,
         ),
+        country: nearest?.country,
+        countryCode: nearest?.countryCode,
+        onlyIfAutomatic: !followPlace,
       );
       await repository.saveSettings(_settings);
     }
@@ -690,16 +701,17 @@ class AppController extends ChangeNotifier with WidgetsBindingObserver {
             timezoneService.isValidTimezone(city.timezone)
         ? city.timezone
         : timezoneService.timezoneForCoordinates(city.latitude, city.longitude);
-    _settings = _settings.copyWith(
-      latitude: city.latitude,
-      longitude: city.longitude,
-      locationLabel: city.label,
-      locationSource: LocationSource.manualCity,
-      timezone: timezone,
-      calculationMethod: _methodForPlace(
-        city.country,
-        countryCode: city.countryCode,
+    _settings = _conventionForPlace(
+      _settings.copyWith(
+        latitude: city.latitude,
+        longitude: city.longitude,
+        locationLabel: city.label,
+        locationSource: LocationSource.manualCity,
+        timezone: timezone,
       ),
+      country: city.country,
+      countryCode: city.countryCode,
+      onlyIfAutomatic: false,
     );
     await repository.saveSettings(_settings);
     await recalculateAndReschedule();
@@ -713,51 +725,95 @@ class AppController extends ChangeNotifier with WidgetsBindingObserver {
     final resolved =
         timezone ?? timezoneService.timezoneForCoordinates(latitude, longitude);
     final nearest = await _nearestCity(latitude, longitude);
-    _settings = _settings.copyWith(
-      latitude: latitude,
-      longitude: longitude,
-      locationLabel: nearest == null
-          ? _coordinatesLabel(latitude, longitude)
-          : 'Near ${nearest.shortLabel}',
-      locationSource: LocationSource.manualCoordinates,
-      timezone: resolved,
-      calculationMethod: _methodForPlace(
-        nearest?.country,
-        countryCode: nearest?.countryCode,
+    _settings = _conventionForPlace(
+      _settings.copyWith(
+        latitude: latitude,
+        longitude: longitude,
+        locationLabel: nearest == null
+            ? _coordinatesLabel(latitude, longitude)
+            : 'Near ${nearest.shortLabel}',
+        locationSource: LocationSource.manualCoordinates,
+        timezone: resolved,
       ),
+      country: nearest?.country,
+      countryCode: nearest?.countryCode,
+      onlyIfAutomatic: false,
     );
     await repository.saveSettings(_settings);
     await recalculateAndReschedule();
   }
 
-  /// The method for this place, or the current one when the person has
-  /// chosen a method themselves or the country cannot be told.
-  CalculationMethodOption _methodForPlace(
-    String? country, {
-    String? countryCode,
+  /// Fills in the calculation method, Asr method, and high-latitude rule
+  /// for this place.
+  ///
+  /// [onlyIfAutomatic] leaves a Settings choice alone. Choosing a city or
+  /// using the current location passes false, so the place wins.
+  PrayerSettings _conventionForPlace(
+    PrayerSettings settings, {
+    required String? country,
+    required String? countryCode,
+    required bool onlyIfAutomatic,
   }) {
-    if (_settings.calculationMethodChosenManually) {
-      return _settings.calculationMethod;
+    final latitude = settings.latitude;
+    var method = settings.calculationMethod;
+    var methodManual = settings.calculationMethodChosenManually;
+    var asr = settings.asrMethod;
+    var asrManual = settings.asrMethodChosenManually;
+    var high = settings.highLatitudeRule;
+    var highManual = settings.highLatitudeRuleChosenManually;
+
+    final suggestedMethod = PrayerSettings.suggestMethodForCountry(
+      country,
+      countryCode: countryCode,
+    );
+    if (suggestedMethod != null && (!onlyIfAutomatic || !methodManual)) {
+      method = suggestedMethod;
+      if (!onlyIfAutomatic) methodManual = false;
     }
-    return PrayerSettings.suggestMethodForCountry(
-          country,
-          countryCode: countryCode,
-        ) ??
-        _settings.calculationMethod;
+
+    final suggestedAsr = PrayerSettings.suggestAsrMethodForCountry(
+      country,
+      countryCode: countryCode,
+    );
+    if (suggestedAsr != null && (!onlyIfAutomatic || !asrManual)) {
+      asr = suggestedAsr;
+      if (!onlyIfAutomatic) asrManual = false;
+    }
+
+    if (latitude != null && (!onlyIfAutomatic || !highManual)) {
+      high = PrayerSettings.suggestHighLatitudeRule(latitude);
+      if (!onlyIfAutomatic) highManual = false;
+    }
+
+    return settings.copyWith(
+      calculationMethod: method,
+      calculationMethodChosenManually: methodManual,
+      asrMethod: asr,
+      asrMethodChosenManually: asrManual,
+      highLatitudeRule: high,
+      highLatitudeRuleChosenManually: highManual,
+    );
   }
 
-  /// Applies the country's method to a location that is already saved.
+  /// Applies the saved place's convention where Settings has not overridden it.
   Future<void> _applyCountryMethod() async {
-    if (_settings.calculationMethodChosenManually || !_settings.hasLocation) {
-      return;
-    }
+    if (!_settings.hasLocation) return;
     final nearest = await _nearestCity(
       _settings.latitude!,
       _settings.longitude!,
     );
-    final method = PrayerSettings.suggestMethodForCountry(nearest?.country);
-    if (method == null || method == _settings.calculationMethod) return;
-    _settings = _settings.copyWith(calculationMethod: method);
+    final next = _conventionForPlace(
+      _settings,
+      country: nearest?.country,
+      countryCode: nearest?.countryCode,
+      onlyIfAutomatic: true,
+    );
+    if (next.calculationMethod == _settings.calculationMethod &&
+        next.asrMethod == _settings.asrMethod &&
+        next.highLatitudeRule == _settings.highLatitudeRule) {
+      return;
+    }
+    _settings = next;
     await repository.saveSettings(_settings);
   }
 
@@ -813,24 +869,40 @@ class AppController extends ChangeNotifier with WidgetsBindingObserver {
 
   // ------------------------------------------------------------ notifications
 
-  /// Requests notification permission from a clear user action (the
-  /// "Notifications are not permitted" settings row).
+  /// The Notifications row in Salah settings.
   ///
-  /// [initialize] already calls [NotificationScheduler.requestPermissions]
-  /// once at app launch, so by the time this row is visible and tappable,
-  /// the OS has very likely already shown its one-time system prompt and
-  /// the user already dismissed/denied it. On Android in particular, the
-  /// OS then silently refuses to show the prompt again — the plugin call
-  /// just returns false with no UI at all, which looks like the button
-  /// does nothing. To guarantee the tap always does *something* visible,
-  /// fall back to opening the app's OS settings page when permission is
-  /// still missing after asking again.
+  /// When reminders are already allowed, the row opens this app's system
+  /// notification page. Asking again would return immediately and look like
+  /// the tap did nothing. When they are not allowed, ask once; if Android
+  /// will not show the prompt, open that same page.
   Future<void> requestNotificationPermission() async {
+    final already = await notificationService.areNotificationsEnabled();
+    if (already) {
+      _notificationsPermitted = true;
+      notifyListeners();
+      await _openSystemNotificationSettings();
+      return;
+    }
     _notificationsPermitted = await notificationService.requestPermissions();
     notifyListeners();
     if (!_notificationsPermitted) {
-      await locationService.openAppSettings();
+      await _openSystemNotificationSettings();
     }
+  }
+
+  Future<void> _refreshNotificationPermission() async {
+    final permitted = await notificationService.areNotificationsEnabled();
+    if (permitted == _notificationsPermitted) return;
+    _notificationsPermitted = permitted;
+    notifyListeners();
+  }
+
+  Future<void> _openSystemNotificationSettings() async {
+    if (!kIsWeb && Platform.isAndroid) {
+      await notificationService.openNotificationSettings();
+      return;
+    }
+    await locationService.openAppSettings();
   }
 
   /// Requests AlarmKit authorization from a clear user action. Does not

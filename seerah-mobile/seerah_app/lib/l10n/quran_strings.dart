@@ -303,7 +303,7 @@ const _tr = <String, List<String>>{
     'Bersih, banyak dipakai di aplikasi Al-Qur’an',
     'Atas bawah',
     'Berdampingan',
-    'Loncat ke ayat',
+    'Lompat ke ayat',
     'Nomor ayat',
     'Ayat {from}–{to}',
     'Masukkan nomor dari {from} sampai {to}.',
@@ -311,7 +311,7 @@ const _tr = <String, List<String>>{
     'Arab dan terjemahan, masing-masing sendiri',
     'Arab',
     'Terjemahan',
-    'Beginilah tampilan terjemahan saat kamu membaca.',
+    'Beginilah tampilan terjemahan saat Anda membaca.',
   ],
   'ms': [
     'Al-Quran', 'Sasaran harian', 'Tetapkan sasaran harian', 'Ayat sehari',

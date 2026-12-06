@@ -1,4 +1,4 @@
-import 'dart:async' show Timer, unawaited;
+import 'dart:async' show StreamSubscription, Timer, unawaited;
 import 'dart:io' show Platform;
 
 import 'package:flutter/foundation.dart';
@@ -10,6 +10,7 @@ import 'package:intl/date_symbol_data_local.dart';
 import 'package:flutter_localizations/flutter_localizations.dart';
 import 'package:flutter_native_splash/flutter_native_splash.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:home_widget/home_widget.dart';
 import 'package:in_app_purchase_storekit/in_app_purchase_storekit.dart';
 import 'package:provider/provider.dart' as provider_pkg;
 import 'package:sentry_flutter/sentry_flutter.dart';
@@ -23,12 +24,16 @@ import 'core/providers/dua_feature_intro_provider.dart';
 import 'core/providers/iap_provider.dart';
 import 'core/providers/onboarding_provider.dart';
 import 'core/providers/part_provider.dart';
+import 'core/providers/progress_provider.dart';
 import 'core/providers/welcome_provider.dart';
 import 'core/router/app_router.dart';
 import 'core/sentry_filter.dart';
 import 'core/theme/app_colors.dart';
 import 'core/theme/app_theme.dart';
 import 'core/widgets/animated_splash.dart';
+import 'features/home_widgets/home_widget_links.dart';
+import 'features/home_widgets/home_widget_service.dart';
+import 'features/iman_heart/iman_heart_celebration.dart';
 import 'features/salah/salah_section.dart';
 import 'features/salah/state/app_controller.dart';
 
@@ -277,6 +282,8 @@ class _SeerahAppState extends ConsumerState<SeerahApp>
     // are processed even if the user never visits the pricing screen.
     ref.read(iapProvider);
 
+    _startHomeWidgets();
+
     // Eagerly initialize the Salah controller (prayer-time calculation +
     // reminder/incoming-call-alarm scheduling) at app startup, exactly like
     // the IAPNotifier fix above — previously this only happened the first
@@ -328,8 +335,39 @@ class _SeerahAppState extends ConsumerState<SeerahApp>
     );
   }
 
+  StreamSubscription<Uri?>? _widgetClicks;
+
+  /// Home-screen widgets: keep them current, and open the right screen when
+  /// one is tapped (from a cold start or while the app is running).
+  void _startHomeWidgets() {
+    if (kIsWeb || !(Platform.isAndroid || Platform.isIOS)) return;
+    HomeWidgetService.register(
+      () => HomeWidgetService.sync(
+        lang: ref.read(courseLangProvider),
+        progress: ref.read(progressProvider).valueOrNull,
+      ),
+    );
+    // Wait for the opening animation so the first frames stay smooth.
+    unawaited(
+      AppSplash.settled.then(
+        (_) => HomeWidgetService.requestSync(delay: const Duration(seconds: 2)),
+      ),
+    );
+    HomeWidget.initiallyLaunchedFromHomeWidget().then((uri) {
+      if (uri != null && mounted) {
+        unawaited(HomeWidgetLinks.open(uri, ref.read(routerProvider), ref));
+      }
+    }).catchError((Object _) {});
+    _widgetClicks = HomeWidget.widgetClicked.listen((uri) {
+      if (mounted) {
+        unawaited(HomeWidgetLinks.open(uri, ref.read(routerProvider), ref));
+      }
+    });
+  }
+
   @override
   void dispose() {
+    _widgetClicks?.cancel();
     WidgetsBinding.instance.removeObserver(this);
     super.dispose();
   }
@@ -338,6 +376,12 @@ class _SeerahAppState extends ConsumerState<SeerahApp>
   void didChangeAppLifecycleState(AppLifecycleState state) {
     if (state == AppLifecycleState.resumed) {
       ref.read(authProvider.notifier).refreshAccessOnResume();
+      HomeWidgetService.requestSync();
+    } else if (state == AppLifecycleState.paused ||
+        state == AppLifecycleState.hidden) {
+      // Leaving the app: what the widgets show should match what was just
+      // read, counted or opened.
+      HomeWidgetService.requestSync(delay: Duration.zero);
     }
   }
 
@@ -393,6 +437,11 @@ class _SeerahAppState extends ConsumerState<SeerahApp>
     // how many screens read AppColors.xxx directly instead of via
     // Theme.of(context).
     final themeId = ref.watch(appThemeProvider);
+
+    // The widgets follow the language, the theme and the Seerah progress.
+    ref.listen(courseLangProvider, (_, _) => HomeWidgetService.requestSync());
+    ref.listen(appThemeProvider, (_, _) => HomeWidgetService.requestSync());
+    ref.listen(progressProvider, (_, _) => HomeWidgetService.requestSync());
 
     return MaterialApp.router(
       title: 'The Muslim Man',
@@ -473,6 +522,8 @@ class _SeerahAppState extends ConsumerState<SeerahApp>
               fit: StackFit.expand,
               children: [
                 wrapped,
+                // The full-screen moment when today's heart fills.
+                const ImanHeartCelebration(),
                 if (!_splashDone)
                   AnimatedSplash(
                     onDone: () {

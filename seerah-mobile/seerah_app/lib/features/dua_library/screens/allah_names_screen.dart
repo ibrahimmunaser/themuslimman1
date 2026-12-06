@@ -11,6 +11,8 @@ import '../../../l10n/app_strings.dart';
 import '../../../l10n/course_numbers.dart';
 import '../../../l10n/quran_strings.dart';
 import '../../salah/screens/surah_reader_screen.dart';
+import '../data/allah_name_font.dart';
+import '../data/allah_name_readings.dart';
 import '../data/allah_names.dart';
 import '../data/dua_entries.dart';
 import '../models/dua_library_models.dart';
@@ -19,9 +21,12 @@ import 'dua_entry_detail_screen.dart';
 String _nameNumber(String lang, int n) =>
     lang == 'zh' ? '$n' : formatCourseNumber(lang, n);
 
-/// The calligraphic face bundled with the app, so the names never wait
-/// on a download.
+/// The calligraphic face bundled with the app, used until the theme-colored
+/// copy of it has loaded.
 const _nameFont = 'Amiri Quran Gold';
+
+String _nameFontFor(WidgetRef ref) =>
+    ref.watch(allahNameFontProvider).valueOrNull ?? _nameFont;
 
 /// An eight-point star: two squares, one turned an eighth of a turn.
 Path _starPath(Offset center, double radius, double turn) {
@@ -268,7 +273,9 @@ class _AllahNamesScreenState extends ConsumerState<AllahNamesScreen> {
       if (q.isEmpty) return true;
       return name.arabic.contains(_query.trim()) ||
           name.transliteration.toLowerCase().contains(q) ||
+          allahNameReading(lang, name).toLowerCase().contains(q) ||
           name.meaning.toLowerCase().contains(q) ||
+          allahNameMeaning(lang, name).toLowerCase().contains(q) ||
           '${name.number}' == q;
     }).toList();
     final scale = MediaQuery.textScalerOf(context).scale(1);
@@ -285,7 +292,7 @@ class _AllahNamesScreenState extends ConsumerState<AllahNamesScreen> {
           SliverToBoxAdapter(
             child: Padding(
               padding: const EdgeInsets.fromLTRB(16, 4, 16, 12),
-              child: _Banner(lang: lang),
+              child: _Banner(lang: lang, fontFamily: _nameFontFor(ref)),
             ),
           ),
           SliverToBoxAdapter(
@@ -325,6 +332,7 @@ class _AllahNamesScreenState extends ConsumerState<AllahNamesScreen> {
                 key: ValueKey('allah-name-tile-${names[index].number}'),
                 name: names[index],
                 lang: lang,
+                fontFamily: _nameFontFor(ref),
                 order: index,
               ),
             ),
@@ -338,8 +346,9 @@ class _AllahNamesScreenState extends ConsumerState<AllahNamesScreen> {
 /// The top of the list: the ornament turning beside what this page is.
 class _Banner extends StatelessWidget {
   final String lang;
+  final String fontFamily;
 
-  const _Banner({required this.lang});
+  const _Banner({required this.lang, required this.fontFamily});
 
   @override
   Widget build(BuildContext context) {
@@ -361,15 +370,20 @@ class _Banner extends StatelessWidget {
         children: [
           _Ornament(
             size: 92,
-            child: Text(
-              'الله',
-              textDirection: TextDirection.rtl,
-              textScaler: TextScaler.noScaling,
-              style: TextStyle(
-                fontFamily: _nameFont,
-                fontSize: 26,
-                height: 1.5,
-                color: AppColors.textPrimary,
+            child: Transform.translate(
+              // The letters sit low in the font box, so a plain center
+              // leaves the name under the middle of the circle.
+              offset: const Offset(0, -11),
+              child: Text(
+                'الله',
+                textDirection: TextDirection.rtl,
+                textScaler: TextScaler.noScaling,
+                style: TextStyle(
+                  fontFamily: fontFamily,
+                  fontSize: 26,
+                  height: 1,
+                  color: AppColors.textPrimary,
+                ),
               ),
             ),
           ),
@@ -395,12 +409,14 @@ class _Banner extends StatelessWidget {
 class _NameTile extends StatelessWidget {
   final AllahName name;
   final String lang;
+  final String fontFamily;
   final int order;
 
   const _NameTile({
     super.key,
     required this.name,
     required this.lang,
+    required this.fontFamily,
     required this.order,
   });
 
@@ -455,7 +471,7 @@ class _NameTile extends StatelessWidget {
                             textDirection: TextDirection.rtl,
                             textScaler: TextScaler.noScaling,
                             style: TextStyle(
-                              fontFamily: _nameFont,
+                              fontFamily: fontFamily,
                               fontSize: 30,
                               height: 1.5,
                               color: AppColors.textPrimary,
@@ -466,7 +482,7 @@ class _NameTile extends StatelessWidget {
                     ),
                     const SizedBox(height: 4),
                     Text(
-                      name.transliteration,
+                      allahNameLabel(lang, name),
                       maxLines: 1,
                       overflow: TextOverflow.ellipsis,
                       textAlign: TextAlign.center,
@@ -479,7 +495,7 @@ class _NameTile extends StatelessWidget {
                     const SizedBox(height: 2),
                     Expanded(
                       child: Text(
-                        name.meaning,
+                        allahNameMeaning(lang, name),
                         maxLines: 2,
                         overflow: TextOverflow.ellipsis,
                         textAlign: TextAlign.center,
@@ -522,8 +538,12 @@ class _AllahNameScreenState extends ConsumerState<AllahNameScreen> {
     super.dispose();
   }
 
-  void _go(int index) {
+  void _go(int index, {bool jump = false}) {
     HapticFeedback.selectionClick();
+    if (jump) {
+      _pages.jumpToPage(index);
+      return;
+    }
     _pages.animateToPage(
       index,
       duration: const Duration(milliseconds: 320),
@@ -551,7 +571,11 @@ class _AllahNameScreenState extends ConsumerState<AllahNameScreen> {
               itemCount: count,
               onPageChanged: (index) => setState(() => _index = index),
               itemBuilder: (context, index) =>
-                  _NamePage(name: kAllahNames[index], lang: lang),
+                  _NamePage(
+                    name: kAllahNames[index],
+                    lang: lang,
+                    fontFamily: _nameFontFor(ref),
+                  ),
             ),
           ),
           SafeArea(
@@ -563,7 +587,9 @@ class _AllahNameScreenState extends ConsumerState<AllahNameScreen> {
                   IconButton(
                     key: const ValueKey('allah-name-previous'),
                     tooltip: tq(lang, 'previous'),
-                    onPressed: _index > 0 ? () => _go(_index - 1) : null,
+                    onPressed: () => _index > 0
+                        ? _go(_index - 1)
+                        : _go(count - 1, jump: true),
                     icon: const BackButtonIcon(),
                     color: AppColors.gold,
                   ),
@@ -582,9 +608,9 @@ class _AllahNameScreenState extends ConsumerState<AllahNameScreen> {
                   IconButton(
                     key: const ValueKey('allah-name-next'),
                     tooltip: tq(lang, 'next'),
-                    onPressed: _index < count - 1
-                        ? () => _go(_index + 1)
-                        : null,
+                    onPressed: () => _index < count - 1
+                        ? _go(_index + 1)
+                        : _go(0, jump: true),
                     icon: Transform.flip(
                       flipX: true,
                       child: const BackButtonIcon(),
@@ -604,8 +630,13 @@ class _AllahNameScreenState extends ConsumerState<AllahNameScreen> {
 class _NamePage extends StatelessWidget {
   final AllahName name;
   final String lang;
+  final String fontFamily;
 
-  const _NamePage({required this.name, required this.lang});
+  const _NamePage({
+    required this.name,
+    required this.lang,
+    required this.fontFamily,
+  });
 
   void _openVerse(BuildContext context) {
     final parts = name.quran!.split(':');
@@ -643,7 +674,12 @@ class _NamePage extends StatelessWidget {
                 opacity: value.clamp(0.0, 1.0),
                 child: Transform.scale(scale: 0.7 + value * 0.3, child: child),
               ),
-              child: SizedBox(
+              child: Transform.translate(
+                // Amiri draws the letters low in their box, so a plain
+                // center leaves the name sitting under the middle of
+                // the frame.
+                offset: Offset(0, -ornament * 0.055),
+                child: SizedBox(
                 width: ornament * 0.52,
                 child: FittedBox(
                   fit: BoxFit.scaleDown,
@@ -652,9 +688,9 @@ class _NamePage extends StatelessWidget {
                     textDirection: TextDirection.rtl,
                     textScaler: TextScaler.noScaling,
                     style: TextStyle(
-                      fontFamily: _nameFont,
+                      fontFamily: fontFamily,
                       fontSize: 56,
-                      height: 1.5,
+                      height: 1,
                       color: AppColors.textPrimary,
                       shadows: [
                         Shadow(
@@ -669,11 +705,13 @@ class _NamePage extends StatelessWidget {
             ),
           ),
         ),
+        ),
         const SizedBox(height: 6),
         Center(child: _StarBadge(label: _nameNumber(lang, name.number), size: 40)),
         const SizedBox(height: 10),
+        if (allahNameReading(lang, name).isNotEmpty)
         Text(
-          name.transliteration,
+          allahNameReading(lang, name),
           textAlign: TextAlign.center,
           style: TextStyle(
             fontSize: 24,
@@ -683,7 +721,7 @@ class _NamePage extends StatelessWidget {
         ),
         const SizedBox(height: 6),
         Text(
-          name.meaning,
+          allahNameMeaning(lang, name),
           textAlign: TextAlign.center,
           style: TextStyle(
             fontSize: 19,
@@ -692,7 +730,7 @@ class _NamePage extends StatelessWidget {
             color: AppColors.textPrimary,
           ),
         ),
-        if (lang != 'en') ...[
+        if (!allahNamesUseLocalMeaning(lang)) ...[
           const SizedBox(height: 6),
           Text(
             t(lang, 'duaTranslationPending'),
@@ -902,7 +940,7 @@ class NamesInDua extends ConsumerWidget {
             for (final name in names)
               ActionChip(
                 key: ValueKey('dua-name-${name.number}'),
-                label: Text(name.transliteration),
+                label: Text(allahNameLabel(lang, name)),
                 backgroundColor: AppColors.card,
                 side: BorderSide(color: AppColors.gold.withValues(alpha: 0.6)),
                 onPressed: () => Navigator.of(context).push(

@@ -255,7 +255,7 @@ final istighfarAfterSalam = DuaEntry(
   sourceType: DuaSourceType.authenticHadith,
   repetitions: 3,
   subcategoryIds: ['seeking_forgiveness_after_salah'],
-  verifiedLanguages: {'ar', 'en'},
+  verifiedLanguages: {'ar', 'en', 'id'},
   texts: {
     'ar': const DuaLanguageText(translation: 'أَسْتَغْفِرُ اللَّهَ...'),
     'en': const DuaLanguageText(
@@ -266,6 +266,13 @@ final istighfarAfterSalam = DuaEntry(
       transliteration:
           'Astaghfirullah (3x). Allahumma anta as-salamu, wa minka '
           'as-salamu, tabarakta ya dha-l-jalali wa-l-ikram.',
+    ),
+    // Hisnul Muslim no. 66 (Mahrus Ali, IslamHouse).
+    'id': const DuaLanguageText(
+      translation:
+          'Aku minta ampun kepada Allah (dibaca tiga kali). Ya Allah, '
+          'Engkau pemberi keselamatan, dan dari-Mu keselamatan, Maha '
+          'Suci Engkau, wahai Tuhan Yang Maha Agung dan Maha Mulia.',
     ),
   },
 );
@@ -318,7 +325,7 @@ final ayatulKursiAfterSalah = DuaEntry(
       'Hisn al-Muslim',
   sourceType: DuaSourceType.quran,
   subcategoryIds: ['other_adhkar_after_salah'],
-  verifiedLanguages: {'ar', 'en'},
+  verifiedLanguages: {'ar', 'en', 'id'},
   texts: {
     'ar': const DuaLanguageText(
       translation:
@@ -346,6 +353,21 @@ final ayatulKursiAfterSalah = DuaEntry(
           'wa-l-ard, wa la ya\u2019uduhu hifdhuhuma, wa Huwa-l-\u2019Aliyyu-l-'
           '\u2019Adhim.',
     ),
+    // Hisnul Muslim no. 71 (Mahrus Ali, IslamHouse), plus its note that
+    // this is read after every obligatory prayer.
+    'id': const DuaLanguageText(
+      translation:
+          'Allah, tidak ada Tuhan (yang berhak disembah), melainkan Dia '
+          'yang hidup kekal, lagi terus menerus mengurus (makhluk-Nya). '
+          'Tidak mengantuk dan tidak tidur. Kepunyaan-Nya apa yang di '
+          'langit dan di bumi. Tiada yang dapat memberi syafaat di sisi '
+          'Allah tanpa seizin-Nya. Allah mengetahui apa-apa yang ada di '
+          'hadapan mereka dan di belakang mereka. Dan mereka tidak '
+          'mengetahui apa-apa dari ilmu Allah, melainkan apa yang '
+          'dikehendaki-Nya. Kursi Allah meliputi langit dan bumi. Dan '
+          'Allah tidak merasa berat memelihara keduanya. Dan Allah Maha '
+          'Tinggi lagi Maha Besar. Dibaca setiap selesai salat fardu.',
+    ),
   },
 );
 
@@ -367,7 +389,7 @@ final threeQulsAfterSalah = DuaEntry(
   sourceType: DuaSourceType.quran,
   repetitions: 1,
   subcategoryIds: ['other_adhkar_after_salah'],
-  verifiedLanguages: {'ar', 'en'},
+  verifiedLanguages: {'ar', 'en', 'id'},
   texts: {
     'ar': const DuaLanguageText(translation: 'سورة الإخلاص، الفلق، الناس'),
     'en': const DuaLanguageText(
@@ -385,6 +407,15 @@ final threeQulsAfterSalah = DuaEntry(
           'sharri-l-waswasi-l-khannas. Alladhi yuwaswisu fi suduri-n-nas. '
           'Mina-l-jinnati wa-n-nas.',
     ),
+    // Hisnul Muslim no. 70 (Mahrus Ali): these three surahs are read
+    // after every obligatory prayer. The three-times note matches the
+    // English already on this entry.
+    'id': const DuaLanguageText(
+      translation:
+          'Bacalah surah Al-Ikhlas, Al-Falaq, dan An-Nas masing-masing '
+          'sekali setiap selesai salat fardu (tiga kali masing-masing '
+          'setelah Subuh dan Magrib, menurut sebagian riwayat).',
+    ),
   },
 );
 
@@ -398,7 +429,7 @@ final subhanallahBeforeSleepingNote = DuaEntry(
   source: 'Sahih Muslim 596 (narrated by Ka\u2019b ibn \u2019Ujrah)',
   sourceType: DuaSourceType.authenticHadith,
   subcategoryIds: ['tasbih_tahmid_takbir'],
-  verifiedLanguages: {'ar', 'en'},
+  verifiedLanguages: {'ar', 'en', 'id'},
   texts: {
     'ar': const DuaLanguageText(translation: 'مُعَقِّبَاتٌ لَا يَخِيبُ قَائِلُهُنَّ...'),
     'en': const DuaLanguageText(
@@ -410,6 +441,17 @@ final subhanallahBeforeSleepingNote = DuaEntry(
           'times \u2014 an authentic alternative count to the 33/33/33+tahlil '
           'form above; either is correct Sunnah.',
       transliteration: 'Subhanallah. Alhamdulillah. Allahu Akbar.',
+    ),
+    // HadeethEnc 6259. The last sentence is this entry's own note that
+    // either count is Sunnah.
+    'id': const DuaLanguageText(
+      translation:
+          'Ada beberapa zikir pengiring, tidak akan rugi orang yang '
+          'mengucapkannya atau melakukannya di akhir setiap salat wajib, '
+          'yaitu 33 kali tasbih (Subhanallah), 33 kali tahmid '
+          '(Alhamdulillah), dan 34 kali takbir (Allahu Akbar). Ini '
+          'hitungan lain yang sahih, selain 33 kali, 33 kali, 33 kali '
+          'lalu tahlil. Keduanya adalah sunnah.',
     ),
   },
 );

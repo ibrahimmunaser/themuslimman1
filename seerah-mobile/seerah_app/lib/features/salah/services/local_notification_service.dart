@@ -270,6 +270,11 @@ class LocalNotificationService implements NotificationScheduler {
   Future<void> requestIncomingCallOverlayPermission() =>
       _incomingCallAlarm.requestOverlayPermission();
 
+  /// Opens this app's notification page in system settings. Android only;
+  /// other platforms use the general app-settings page from the caller.
+  Future<void> openNotificationSettings() =>
+      _incomingCallAlarm.openNotificationSettings();
+
   /// Consumes a pending call (a prayer, or a du'a reminder with the
   /// full-screen takeover on) recorded by the native direct-launch alarm,
   /// if the app was just force-foregrounded (or is cold-starting into) one.

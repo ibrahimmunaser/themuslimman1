@@ -784,7 +784,7 @@ class _QuranHubScreenState extends State<QuranHubScreen> {
             side: BorderSide(color: AppColors.gold, width: 1),
           ),
           child: ListTile(
-            onTap: () => _openReader(juz.startSurah, verse: juz.startVerse),
+            onTap: () => _openJuz(juzList, index),
             leading: Container(
               width: 38,
               height: 38,

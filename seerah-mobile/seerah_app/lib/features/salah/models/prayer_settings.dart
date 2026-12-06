@@ -24,6 +24,14 @@ enum CalculationMethodOption {
   tunisia('Tunisia Ministry of Religious Affairs'),
   algeria('Algeria Ministry of Religious Affairs'),
   russia('Spiritual Administration of Muslims of Russia'),
+  dubai('Dubai (UAE)'),
+  france('France (Musulmans de France)'),
+  jordan('Jordan (Ministry of Awqaf)'),
+  kuwait('Kuwait'),
+  moonsightingCommittee('Moonsighting Committee'),
+  morocco('Morocco (Ministry of Awqaf)'),
+  portugal('Portugal (Lisbon)'),
+  qatar('Qatar'),
   custom('Custom Sunni Angles');
 
   final String displayName;
@@ -92,17 +100,22 @@ enum QuranFontOption {
 /// license; both are bundled in the app, so switching is instant and works
 /// offline.
 enum AthanSound {
-  wikimediaCc0(
+  cambridge(
     'Adhan 1',
+    'assets/audio/athan_cambridge.mp3',
+    'Cambridge Central Mosque',
+  ),
+  wikimediaCc0(
+    'Adhan 2',
     'assets/audio/athan.mp3',
     'Public domain (CC0), via Wikimedia Commons',
   ),
   aaqibAzeez(
-    'Adhan 2',
+    'Adhan 3',
     'assets/audio/athan_aaqib_azeez.mp3',
     'Aaqib Azeez — CC BY-SA 4.0, via Wikimedia Commons',
   ),
-  adhan3('Adhan 3', 'assets/audio/athan_3.mp3', 'Bundled recording');
+  adhan3('Adhan 4', 'assets/audio/athan_3.mp3', 'Bundled recording');
 
   final String displayName;
   final String assetPath;
@@ -119,7 +132,7 @@ enum AthanSound {
     for (final v in AthanSound.values) {
       if (v.name == name) return v;
     }
-    return AthanSound.wikimediaCc0;
+    return AthanSound.cambridge;
   }
 }
 
@@ -148,12 +161,21 @@ class PrayerSettings {
 
   final CalculationMethodOption calculationMethod;
 
-  /// True once the person picks a method in Settings. Until then, setting a
-  /// location chooses the method from that place's country.
+  /// True once the person picks a method in Settings. Choosing a city clears
+  /// it, so the new place's method is used.
   final bool calculationMethodChosenManually;
 
   final AsrMethod asrMethod;
+
+  /// True once the person picks an Asr method in Settings. Choosing a city
+  /// clears it.
+  final bool asrMethodChosenManually;
+
   final HighLatitudeRuleOption highLatitudeRule;
+
+  /// True once the person picks a high-latitude rule in Settings. Choosing a
+  /// city clears it.
+  final bool highLatitudeRuleChosenManually;
 
   /// Custom angles, used only when [calculationMethod] is custom.
   final double customFajrAngle;
@@ -188,6 +210,11 @@ class PrayerSettings {
   /// Which bundled Athan recording to play. Only effective while
   /// [athanEnabled] (and [callScreenEnabled]) are also on.
   final AthanSound athanSound;
+
+  /// Set once after the Cambridge recording became the default. Phones
+  /// still on the old default recording move to the Cambridge one once.
+  /// Choosing another recording after that stays chosen.
+  final bool cambridgeDefaultApplied;
 
   /// Opt-in gentle notifications when the Duha window opens / the last third
   /// of the night begins. Off by default; plain notifications only — never
@@ -271,7 +298,9 @@ class PrayerSettings {
     this.calculationMethod = CalculationMethodOption.isna,
     this.calculationMethodChosenManually = false,
     this.asrMethod = AsrMethod.standard,
+    this.asrMethodChosenManually = false,
     this.highLatitudeRule = HighLatitudeRuleOption.middleOfTheNight,
+    this.highLatitudeRuleChosenManually = false,
     this.customFajrAngle = 18.0,
     this.customIshaAngle = 17.0,
     this.manualAdjustments = const {},
@@ -279,7 +308,8 @@ class PrayerSettings {
     this.callScreenEnabled = true,
     this.pauseBeforeDismissing = false,
     this.athanEnabled = true,
-    this.athanSound = AthanSound.wikimediaCc0,
+    this.athanSound = AthanSound.cambridge,
+    this.cambridgeDefaultApplied = false,
     this.duhaReminderEnabled = false,
     this.qiyamReminderEnabled = false,
     this.duaReminderEnabled = false,
@@ -387,6 +417,19 @@ class PrayerSettings {
     );
   }
 
+  /// Moves a phone that still has the old default recording onto the
+  /// Cambridge recording, once. A recording someone picks after that
+  /// stays chosen.
+  PrayerSettings applyCambridgeDefault() {
+    if (cambridgeDefaultApplied) return this;
+    return copyWith(
+      athanSound: athanSound == AthanSound.wikimediaCc0
+          ? AthanSound.cambridge
+          : athanSound,
+      cambridgeDefaultApplied: true,
+    );
+  }
+
   PrayerSettings withCycledAlert(String key) {
     final next = Map<String, PrayerAlertMode>.from(prayerAlerts);
     next[key] = alertFor(key).next;
@@ -442,7 +485,9 @@ class PrayerSettings {
     CalculationMethodOption? calculationMethod,
     bool? calculationMethodChosenManually,
     AsrMethod? asrMethod,
+    bool? asrMethodChosenManually,
     HighLatitudeRuleOption? highLatitudeRule,
+    bool? highLatitudeRuleChosenManually,
     double? customFajrAngle,
     double? customIshaAngle,
     Map<SalahPrayer, int>? manualAdjustments,
@@ -451,6 +496,7 @@ class PrayerSettings {
     bool? pauseBeforeDismissing,
     bool? athanEnabled,
     AthanSound? athanSound,
+    bool? cambridgeDefaultApplied,
     bool? duhaReminderEnabled,
     bool? qiyamReminderEnabled,
     bool? duaReminderEnabled,
@@ -484,7 +530,11 @@ class PrayerSettings {
       calculationMethodChosenManually: calculationMethodChosenManually ??
           this.calculationMethodChosenManually,
       asrMethod: asrMethod ?? this.asrMethod,
+      asrMethodChosenManually:
+          asrMethodChosenManually ?? this.asrMethodChosenManually,
       highLatitudeRule: highLatitudeRule ?? this.highLatitudeRule,
+      highLatitudeRuleChosenManually: highLatitudeRuleChosenManually ??
+          this.highLatitudeRuleChosenManually,
       customFajrAngle: customFajrAngle ?? this.customFajrAngle,
       customIshaAngle: customIshaAngle ?? this.customIshaAngle,
       manualAdjustments: manualAdjustments ?? this.manualAdjustments,
@@ -494,6 +544,8 @@ class PrayerSettings {
           pauseBeforeDismissing ?? this.pauseBeforeDismissing,
       athanEnabled: athanEnabled ?? this.athanEnabled,
       athanSound: athanSound ?? this.athanSound,
+      cambridgeDefaultApplied:
+          cambridgeDefaultApplied ?? this.cambridgeDefaultApplied,
       duhaReminderEnabled: duhaReminderEnabled ?? this.duhaReminderEnabled,
       qiyamReminderEnabled: qiyamReminderEnabled ?? this.qiyamReminderEnabled,
       duaReminderEnabled: duaReminderEnabled ?? this.duaReminderEnabled,
@@ -532,7 +584,9 @@ class PrayerSettings {
       'calculationMethod': calculationMethod.name,
       'calculationMethodChosenManually': calculationMethodChosenManually,
       'asrMethod': asrMethod.name,
+      'asrMethodChosenManually': asrMethodChosenManually,
       'highLatitudeRule': highLatitudeRule.name,
+      'highLatitudeRuleChosenManually': highLatitudeRuleChosenManually,
       'customFajrAngle': customFajrAngle,
       'customIshaAngle': customIshaAngle,
       'manualAdjustments': manualAdjustments.map(
@@ -543,6 +597,7 @@ class PrayerSettings {
       'pauseBeforeDismissing': pauseBeforeDismissing,
       'athanEnabled': athanEnabled,
       'athanSound': athanSound.name,
+      'cambridgeDefaultApplied': cambridgeDefaultApplied,
       'duhaReminderEnabled': duhaReminderEnabled,
       'qiyamReminderEnabled': qiyamReminderEnabled,
       'duaReminderEnabled': duaReminderEnabled,
@@ -613,11 +668,15 @@ class PrayerSettings {
         json['asrMethod'],
         AsrMethod.standard,
       ),
+      asrMethodChosenManually:
+          json['asrMethodChosenManually'] as bool? ?? false,
       highLatitudeRule: enumByName(
         HighLatitudeRuleOption.values,
         json['highLatitudeRule'],
         HighLatitudeRuleOption.middleOfTheNight,
       ),
+      highLatitudeRuleChosenManually:
+          json['highLatitudeRuleChosenManually'] as bool? ?? false,
       customFajrAngle: (json['customFajrAngle'] as num?)?.toDouble() ?? 18.0,
       customIshaAngle: (json['customIshaAngle'] as num?)?.toDouble() ?? 17.0,
       manualAdjustments: adjustments,
@@ -628,6 +687,8 @@ class PrayerSettings {
       pauseBeforeDismissing: json['pauseBeforeDismissing'] as bool? ?? false,
       athanEnabled: json['athanEnabled'] as bool? ?? true,
       athanSound: AthanSound.fromName(json['athanSound'] as String?),
+      cambridgeDefaultApplied:
+          json['cambridgeDefaultApplied'] as bool? ?? false,
       duhaReminderEnabled: json['duhaReminderEnabled'] as bool? ?? false,
       qiyamReminderEnabled: json['qiyamReminderEnabled'] as bool? ?? false,
       duaReminderEnabled: json['duaReminderEnabled'] as bool? ?? false,
@@ -707,30 +768,62 @@ class PrayerSettings {
     );
   }
 
-  /// The calculation method used for [country] until the person picks one
+  /// The calculation method for [country] until the person picks one
   /// themselves. [countryCode] is the ISO code, which wins over the name
   /// because a phone in another language still returns the same code.
   ///
+  /// A country is mapped to its own religious authority when that authority
+  /// has a Sunni method in the prayer library. Everyone else uses the
+  /// Muslim World League. Sect-specific methods are never suggested.
+  ///
   /// Returns null when the place has no country, so the current method is
-  /// left alone. A known country without its own method here uses the
-  /// Muslim World League.
+  /// left alone.
   static CalculationMethodOption? suggestMethodForCountry(
     String? country, {
     String? countryCode,
   }) {
     const byCode = <String, CalculationMethodOption>{
+      'US': CalculationMethodOption.isna,
+      'CA': CalculationMethodOption.isna,
       'ID': CalculationMethodOption.kemenag,
       'MY': CalculationMethodOption.jakim,
+      'BN': CalculationMethodOption.jakim,
       'SG': CalculationMethodOption.muis,
       'TR': CalculationMethodOption.diyanet,
+      'CY': CalculationMethodOption.diyanet,
       'EG': CalculationMethodOption.egyptian,
+      'SY': CalculationMethodOption.egyptian,
+      'LB': CalculationMethodOption.egyptian,
+      'IQ': CalculationMethodOption.egyptian,
+      'LY': CalculationMethodOption.egyptian,
+      'SD': CalculationMethodOption.egyptian,
+      'SS': CalculationMethodOption.egyptian,
+      'PS': CalculationMethodOption.egyptian,
       'PK': CalculationMethodOption.karachi,
+      'IN': CalculationMethodOption.karachi,
+      'BD': CalculationMethodOption.karachi,
+      'AF': CalculationMethodOption.karachi,
+      'NP': CalculationMethodOption.karachi,
       'SA': CalculationMethodOption.ummAlQura,
+      'BH': CalculationMethodOption.ummAlQura,
+      'YE': CalculationMethodOption.ummAlQura,
+      'AE': CalculationMethodOption.dubai,
+      'KW': CalculationMethodOption.kuwait,
+      'QA': CalculationMethodOption.qatar,
+      'JO': CalculationMethodOption.jordan,
+      'MA': CalculationMethodOption.morocco,
+      'EH': CalculationMethodOption.morocco,
       'TN': CalculationMethodOption.tunisia,
       'DZ': CalculationMethodOption.algeria,
       'RU': CalculationMethodOption.russia,
-      'US': CalculationMethodOption.isna,
-      'CA': CalculationMethodOption.isna,
+      'FR': CalculationMethodOption.france,
+      'PT': CalculationMethodOption.portugal,
+      'GB': CalculationMethodOption.moonsightingCommittee,
+      'IE': CalculationMethodOption.moonsightingCommittee,
+      'IM': CalculationMethodOption.moonsightingCommittee,
+      'JE': CalculationMethodOption.moonsightingCommittee,
+      'GG': CalculationMethodOption.moonsightingCommittee,
+      'GI': CalculationMethodOption.moonsightingCommittee,
     };
     final code = countryCode?.trim().toUpperCase();
     if (code != null && code.isNotEmpty) {
@@ -739,20 +832,129 @@ class PrayerSettings {
     final name = country?.trim().toLowerCase() ?? '';
     if (name.isEmpty) return null;
     const byName = <String, CalculationMethodOption>{
+      'united states': CalculationMethodOption.isna,
+      'canada': CalculationMethodOption.isna,
       'indonesia': CalculationMethodOption.kemenag,
       'malaysia': CalculationMethodOption.jakim,
+      'brunei': CalculationMethodOption.jakim,
       'singapore': CalculationMethodOption.muis,
       'turkey': CalculationMethodOption.diyanet,
       'türkiye': CalculationMethodOption.diyanet,
+      'cyprus': CalculationMethodOption.diyanet,
       'egypt': CalculationMethodOption.egyptian,
+      'syria': CalculationMethodOption.egyptian,
+      'lebanon': CalculationMethodOption.egyptian,
+      'iraq': CalculationMethodOption.egyptian,
+      'libya': CalculationMethodOption.egyptian,
+      'sudan': CalculationMethodOption.egyptian,
+      'south sudan': CalculationMethodOption.egyptian,
+      'palestinian territory': CalculationMethodOption.egyptian,
       'pakistan': CalculationMethodOption.karachi,
+      'india': CalculationMethodOption.karachi,
+      'bangladesh': CalculationMethodOption.karachi,
+      'afghanistan': CalculationMethodOption.karachi,
+      'nepal': CalculationMethodOption.karachi,
       'saudi arabia': CalculationMethodOption.ummAlQura,
+      'bahrain': CalculationMethodOption.ummAlQura,
+      'yemen': CalculationMethodOption.ummAlQura,
+      'united arab emirates': CalculationMethodOption.dubai,
+      'kuwait': CalculationMethodOption.kuwait,
+      'qatar': CalculationMethodOption.qatar,
+      'jordan': CalculationMethodOption.jordan,
+      'morocco': CalculationMethodOption.morocco,
+      'western sahara': CalculationMethodOption.morocco,
       'tunisia': CalculationMethodOption.tunisia,
       'algeria': CalculationMethodOption.algeria,
       'russia': CalculationMethodOption.russia,
-      'united states': CalculationMethodOption.isna,
-      'canada': CalculationMethodOption.isna,
+      'france': CalculationMethodOption.france,
+      'portugal': CalculationMethodOption.portugal,
+      'united kingdom': CalculationMethodOption.moonsightingCommittee,
+      'ireland': CalculationMethodOption.moonsightingCommittee,
+      'isle of man': CalculationMethodOption.moonsightingCommittee,
+      'jersey': CalculationMethodOption.moonsightingCommittee,
+      'guernsey': CalculationMethodOption.moonsightingCommittee,
+      'gibraltar': CalculationMethodOption.moonsightingCommittee,
     };
     return byName[name] ?? CalculationMethodOption.muslimWorldLeague;
+  }
+
+  /// Asr shadow length for [country]. Hanafi timetables use twice the
+  /// object's shadow. Shafi'i, Maliki, and Hanbali timetables use one
+  /// shadow length, which is [AsrMethod.standard].
+  ///
+  /// Returns null when the place has no country.
+  static AsrMethod? suggestAsrMethodForCountry(
+    String? country, {
+    String? countryCode,
+  }) {
+    const hanafiCodes = {
+      'AF',
+      'AL',
+      'AZ',
+      'BD',
+      'BA',
+      'BG',
+      'CN',
+      'CY',
+      'IN',
+      'KZ',
+      'XK',
+      'KG',
+      'ME',
+      'MK',
+      'NP',
+      'PK',
+      'RU',
+      'RS',
+      'TJ',
+      'TR',
+      'TM',
+      'UZ',
+    };
+    final code = countryCode?.trim().toUpperCase();
+    if (code != null && code.isNotEmpty) {
+      return hanafiCodes.contains(code) ? AsrMethod.hanafi : AsrMethod.standard;
+    }
+    final name = country?.trim().toLowerCase() ?? '';
+    if (name.isEmpty) return null;
+    const hanafiNames = {
+      'afghanistan',
+      'albania',
+      'azerbaijan',
+      'bangladesh',
+      'bosnia and herzegovina',
+      'bulgaria',
+      'china',
+      'cyprus',
+      'india',
+      'kazakhstan',
+      'kosovo',
+      'kyrgyzstan',
+      'montenegro',
+      'north macedonia',
+      'nepal',
+      'pakistan',
+      'russia',
+      'serbia',
+      'tajikistan',
+      'turkey',
+      'türkiye',
+      'turkmenistan',
+      'uzbekistan',
+    };
+    return hanafiNames.contains(name) ? AsrMethod.hanafi : AsrMethod.standard;
+  }
+
+  /// High-latitude fallback for [latitude].
+  ///
+  /// Above 48 degrees north or south, Fajr and Isha angles are often never
+  /// reached. The prayer library recommends one seventh of the night there.
+  /// Closer to the equator, the middle of the night is the right fallback
+  /// and it rarely has to step in.
+  static HighLatitudeRuleOption suggestHighLatitudeRule(double latitude) {
+    if (latitude.abs() > 48) {
+      return HighLatitudeRuleOption.seventhOfTheNight;
+    }
+    return HighLatitudeRuleOption.middleOfTheNight;
   }
 }

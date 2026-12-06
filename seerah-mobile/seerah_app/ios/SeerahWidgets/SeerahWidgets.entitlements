@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<!-- Lets the widget read what the app saves. The same group must be on
+	     the app's own entitlements (the setup script adds it) and enabled for
+	     both bundle IDs in the Apple Developer portal. No Apple approval is
+	     needed for App Groups. -->
+	<key>com.apple.security.application-groups</key>
+	<array>
+		<string>group.com.themuslimman.seerah</string>
+	</array>
+</dict>
+</plist>

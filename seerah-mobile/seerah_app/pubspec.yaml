@@ -85,6 +85,7 @@ dependencies:
   scrollable_positioned_list: ^0.3.8
   confetti: ^0.8.0
   google_mlkit_translation: ^1.0.3
+  home_widget: ^0.10.0
 
 dev_dependencies:
   flutter_test:
@@ -163,9 +164,12 @@ flutter:
     #   Azeez, CC BY-SA 4.0,
     #   https://commons.wikimedia.org/wiki/File:The_Adhan_-_Muslim_Call_to_Prayer_-_Aaqib_Azeez.mp3
     # - athan_3.mp3: third selectable Athan (user-supplied recording).
+    # - athan_cambridge.mp3: adhan recorded at Cambridge Central Mosque.
+    #   This is the default.
     - assets/audio/athan.mp3
     - assets/audio/athan_aaqib_azeez.mp3
     - assets/audio/athan_3.mp3
+    - assets/audio/athan_cambridge.mp3
 
   fonts:
     # "Amiri Quran" re-themed: upstream (aliftype/amiri, also what

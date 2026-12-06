@@ -1,11 +1,16 @@
+import 'dart:io' show Platform;
+
+import 'package:flutter/foundation.dart' show kIsWeb;
 import 'package:flutter/material.dart' hide Text;
 import 'package:provider/provider.dart';
+import 'package:shared_preferences/shared_preferences.dart';
 import 'package:seerah_app/core/widgets/localized_text.dart';
 
 import '../../../core/theme/app_colors.dart';
 import '../../../l10n/salah_phrases.dart';
+import '../../home_widgets/home_widget_service.dart'
+    show HomeWidgetService, kHideLovedNamesOnWidgetKey;
 import '../models/dua.dart';
-import '../models/scheduled_reminder.dart';
 import '../state/app_controller.dart';
 import '../utils/formatting.dart';
 import 'dua_card_screen.dart';
@@ -38,54 +43,17 @@ class DuaRemindersScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final controller = context.watch<AppController>();
-    final settings = controller.settings;
     final people = controller.duaPeople;
-    final enabled = settings.duaReminderEnabled;
-    final nextDua = controller.scheduledReminders
-        .where((r) => r.kind == ReminderKind.dua)
-        .fold<ScheduledReminder?>(
-          null,
-          (best, r) =>
-              best == null || r.scheduledAtMillis < best.scheduledAtMillis
-              ? r
-              : best,
-        );
 
     return Scaffold(
-      appBar: AppBar(
-        title: const Text('Du\'a for loved ones'),
-        actions: [
-          IconButton(
-            tooltip: translateSalah(salahLang, 'Settings'),
-            icon: const Icon(Icons.settings_outlined),
-            onPressed: () => Navigator.of(context).push(
-              MaterialPageRoute(builder: (_) => const _DuaSettingsScreen()),
-            ),
-          ),
-        ],
-      ),
-      body: ListView(
-        padding: const EdgeInsets.fromLTRB(16, 8, 16, 24),
+      appBar: AppBar(title: const Text('Du\'a for loved ones')),
+      body: Column(
         children: [
+          Expanded(
+            child: ListView(
+              padding: const EdgeInsets.fromLTRB(16, 8, 16, 16),
+              children: [
           const _HadithCard(),
-          const SizedBox(height: 16),
-          FilledButton.icon(
-            style: FilledButton.styleFrom(
-              backgroundColor: AppColors.gold,
-              foregroundColor: Colors.black,
-              minimumSize: const Size.fromHeight(52),
-            ),
-            icon: const Icon(Icons.favorite, color: Colors.black),
-            label: const Text(
-              'Make dua now',
-              style: TextStyle(
-                color: Colors.black,
-                fontWeight: FontWeight.w700,
-                fontSize: 16,
-              ),
-            ),
-            onPressed: () => _openCard(context, controller),
-          ),
           const SizedBox(height: 16),
           const _SectionHeader('Your loved ones'),
           Card(
@@ -131,24 +99,32 @@ class DuaRemindersScreen extends StatelessWidget {
             ),
           ),
           const SizedBox(height: 16),
-          const _SectionHeader('Reminders'),
-          Card(
-            child: ListTile(
-              title: const Text('Next reminder'),
-              subtitle: Text(
-                !enabled
-                    ? 'Off'
-                    : nextDua == null
-                    ? 'None scheduled'
-                    : formatDateTime(nextDua.scheduledAt.toLocal()),
-              ),
-              trailing: TextButton(
-                onPressed: () => Navigator.of(context).push(
-                  MaterialPageRoute(builder: (_) => const _DuaSettingsScreen()),
-                ),
-                child: const Text('Edit'),
-              ),
+          const _DuaSettingsBody(),
+              ],
             ),
+          ),
+          SafeArea(
+            top: false,
+            child: Padding(
+            padding: const EdgeInsets.fromLTRB(16, 0, 16, 12),
+            child: FilledButton.icon(
+              style: FilledButton.styleFrom(
+                backgroundColor: AppColors.gold,
+                foregroundColor: Colors.black,
+                minimumSize: const Size.fromHeight(52),
+              ),
+              icon: const Icon(Icons.favorite, color: Colors.black),
+              label: const Text(
+                'Make dua now',
+                style: TextStyle(
+                  color: Colors.black,
+                  fontWeight: FontWeight.w700,
+                  fontSize: 16,
+                ),
+              ),
+              onPressed: () => _openCard(context, controller),
+            ),
+          ),
           ),
         ],
       ),
@@ -256,23 +232,74 @@ class _OpenHourKeypadState extends State<_OpenHourKeypad> {
   Widget build(BuildContext context) => widget.child;
 }
 
-class _DuaSettingsScreen extends StatelessWidget {
-  const _DuaSettingsScreen();
+/// Keeps loved ones' names off the home-screen widget.
+class _WidgetNamesSwitch extends StatefulWidget {
+  const _WidgetNamesSwitch();
+
+  @override
+  State<_WidgetNamesSwitch> createState() => _WidgetNamesSwitchState();
+}
+
+class _WidgetNamesSwitchState extends State<_WidgetNamesSwitch> {
+  bool _hide = false;
+
+  @override
+  void initState() {
+    super.initState();
+    SharedPreferences.getInstance().then((prefs) {
+      final hide = prefs.getBool(kHideLovedNamesOnWidgetKey) ?? false;
+      if (mounted && hide != _hide) setState(() => _hide = hide);
+    });
+  }
+
+  Future<void> _set(bool value) async {
+    setState(() => _hide = value);
+    final prefs = await SharedPreferences.getInstance();
+    await prefs.setBool(kHideLovedNamesOnWidgetKey, value);
+    HomeWidgetService.requestSync(delay: const Duration(milliseconds: 300));
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    return SwitchListTile(
+      title: const Text('Hide names on the home screen widget'),
+      subtitle: Text(
+        'The widget says "Someone you love" instead of a name.',
+        style: _hint,
+      ),
+      value: _hide,
+      onChanged: _set,
+    );
+  }
+}
+
+class _DuaSettingsBody extends StatelessWidget {
+  const _DuaSettingsBody();
 
   @override
   Widget build(BuildContext context) {
     final controller = context.watch<AppController>();
     final settings = controller.settings;
     final notificationsOn = settings.notificationsEnabled;
-    return Scaffold(
-      appBar: AppBar(title: const Text('Settings')),
-      body: ListView(
-        padding: const EdgeInsets.fromLTRB(16, 8, 16, 24),
-        children: [
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.stretch,
+      children: [
           const _SectionHeader('Reminders'),
           Card(
             child: Column(
               children: [
+                SwitchListTile(
+                  title: const Text('Open full screen'),
+                  subtitle: Text(
+                    'Opens full screen on its own, like the prayer call screen.',
+                    style: _hint,
+                  ),
+                  value: settings.duaFullScreenEnabled,
+                  onChanged: (v) => controller.updateSettings(
+                    settings.copyWith(duaFullScreenEnabled: v),
+                  ),
+                ),
+                const Divider(height: 1),
                 SwitchListTile(
                   title: const Text('Enable reminders'),
                   subtitle: Text(
@@ -308,18 +335,6 @@ class _DuaSettingsScreen extends StatelessWidget {
                   leading: Icon(Icons.add_circle_outline, color: AppColors.gold),
                   title: const Text('Add reminder'),
                   onTap: () => _addTime(context, controller),
-                ),
-                const Divider(height: 1),
-                SwitchListTile(
-                  title: const Text('Open full screen'),
-                  subtitle: Text(
-                    'Opens full screen on its own, like the prayer call screen.',
-                    style: _hint,
-                  ),
-                  value: settings.duaFullScreenEnabled,
-                  onChanged: (v) => controller.updateSettings(
-                    settings.copyWith(duaFullScreenEnabled: v),
-                  ),
                 ),
               ],
             ),
@@ -371,11 +386,14 @@ class _DuaSettingsScreen extends StatelessWidget {
                     settings.copyWith(duaAmeenEnabled: v),
                   ),
                 ),
+                if (!kIsWeb && (Platform.isAndroid || Platform.isIOS)) ...[
+                  const Divider(height: 1),
+                  const _WidgetNamesSwitch(),
+                ],
               ],
             ),
           ),
         ],
-      ),
     );
   }
 

@@ -1,3 +1,21 @@
+import 'allah_name_meanings.dart';
+import 'allah_name_meanings_id.dart';
+import 'allah_name_meanings_sw_hi.dart';
+
+/// True when the name's meaning is written in [lang].
+bool allahNamesUseLocalMeaning(String lang) =>
+    lang == 'en' ||
+    lang == 'id' ||
+    kAllahNameMeanings.containsKey(lang) ||
+    kAllahNameMeaningsSwHi.containsKey(lang);
+
+/// The meaning shown for [name] in [lang].
+String allahNameMeaning(String lang, AllahName name) {
+  if (lang == 'id') return kAllahNameMeaningsId[name.number - 1];
+  final list = kAllahNameMeanings[lang] ?? kAllahNameMeaningsSwHi[lang];
+  if (list != null) return list[name.number - 1];
+  return name.meaning;
+}
 /// The ninety-nine names in the hadith recorded in
 /// Jami' at-Tirmidhi 3507, in that order.
 ///

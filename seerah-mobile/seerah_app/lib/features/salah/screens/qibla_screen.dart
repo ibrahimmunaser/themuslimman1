@@ -1,5 +1,6 @@
 import 'dart:math' as math;
 
+import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart' hide Text;
 import 'package:seerah_app/core/widgets/localized_text.dart';
 import 'package:flutter/services.dart';
@@ -8,6 +9,7 @@ import 'package:provider/provider.dart';
 
 import '../state/app_controller.dart';
 import '../utils/app_strings.dart';
+import '../utils/qibla_direction.dart';
 import '../widgets/place_text.dart';
 import '../../../core/theme/app_colors.dart';
 import '../../../l10n/course_langs.dart';
@@ -36,8 +38,11 @@ Stream<double?> _demoHeading(double qibla) async* {
 
 /// Compass screen pointing toward the Kaaba in Makkah.
 ///
-/// Combines the device magnetometer heading (via flutter_compass) with the
-/// great-circle initial bearing from the user's saved location to the Kaaba.
+/// Combines the device compass heading with the great-circle bearing from
+/// the saved city to the Kaaba. Android reports magnetic north, so that
+/// heading is corrected by the city's declination before it is compared
+/// with the true-north bearing. A different city gets a different correction
+/// and a different bearing, and both still aim at Makkah.
 class QiblaScreen extends StatefulWidget {
   const QiblaScreen({super.key});
 
@@ -46,42 +51,19 @@ class QiblaScreen extends StatefulWidget {
 }
 
 class _QiblaScreenState extends State<QiblaScreen> {
-  // Kaaba coordinates, Masjid al-Haram, Makkah.
-  static const double _kaabaLat = 21.4225;
-  static const double _kaabaLng = 39.8262;
-
   // Alignment tolerance in degrees for the "facing Qibla" state.
   static const double _alignedTolerance = 5.0;
 
   bool _wasAligned = false;
 
-  double _degToRad(double deg) => deg * math.pi / 180.0;
-  double _radToDeg(double rad) => rad * 180.0 / math.pi;
-
-  /// Initial great-circle bearing from (lat, lng) to the Kaaba, in degrees
-  /// clockwise from true North, normalized to [0, 360).
-  double _qiblaBearing(double lat, double lng) {
-    final phi1 = _degToRad(lat);
-    final phi2 = _degToRad(_kaabaLat);
-    final deltaLambda = _degToRad(_kaabaLng - lng);
-    final y = math.sin(deltaLambda) * math.cos(phi2);
-    final x =
-        math.cos(phi1) * math.sin(phi2) -
-        math.sin(phi1) * math.cos(phi2) * math.cos(deltaLambda);
-    return (_radToDeg(math.atan2(y, x)) + 360.0) % 360.0;
-  }
-
-  /// Haversine distance to the Kaaba in kilometers.
-  double _distanceToKaabaKm(double lat, double lng) {
-    const earthRadiusKm = 6371.0;
-    final dPhi = _degToRad(_kaabaLat - lat);
-    final dLambda = _degToRad(_kaabaLng - lng);
-    final a =
-        math.pow(math.sin(dPhi / 2), 2) +
-        math.cos(_degToRad(lat)) *
-            math.cos(_degToRad(_kaabaLat)) *
-            math.pow(math.sin(dLambda / 2), 2);
-    return earthRadiusKm * 2 * math.atan2(math.sqrt(a), math.sqrt(1 - a));
+  /// Android's compass is magnetic north. iOS already reports true north.
+  /// The qibla bearing is from true north, so Android has to add the
+  /// declination of the selected city or the arrow misses Makkah.
+  double _trueHeading(double reported, double lat, double lng) {
+    if (kIsWeb || defaultTargetPlatform != TargetPlatform.android) {
+      return reported;
+    }
+    return trueHeadingDegrees(reported, lat, lng);
   }
 
   String _compassPoint(double bearing) {
@@ -124,15 +106,16 @@ class _QiblaScreenState extends State<QiblaScreen> {
   }
 
   Widget _buildCompass(double lat, double lng, String? locationLabel) {
-    final qibla = _qiblaBearing(lat, lng);
-    final distanceKm = _distanceToKaabaKm(lat, lng).round();
+    final qibla = qiblaBearingDegrees(lat, lng);
+    final distanceKm = kaabaDistanceKm(lat, lng).round();
 
     return StreamBuilder<double?>(
       stream: _kCaptureDemo
           ? _demoHeading(qibla)
           : FlutterCompass.events?.map((e) => e.heading),
       builder: (context, snapshot) {
-        final heading = snapshot.data;
+        final reported = snapshot.data;
+        final heading = reported == null ? null : _trueHeading(reported, lat, lng);
 
         if (snapshot.connectionState == ConnectionState.waiting) {
           return const Center(child: CircularProgressIndicator());

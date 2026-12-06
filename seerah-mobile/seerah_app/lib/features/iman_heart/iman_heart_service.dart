@@ -144,6 +144,40 @@ class ImanHeartService extends ChangeNotifier {
   /// Goes up by one each time the heart gains, so widgets can pulse.
   int get gains => _gains;
 
+  static const _celebratedKey = 'iman_heart_celebrated_v1';
+
+  /// The day the full-heart celebration was last shown.
+  String _celebrated = '';
+  bool _celebrationPending = false;
+
+  /// Goes up each time the Account screen asks to preview the celebration.
+  /// A preview does not count as today's celebration.
+  int _preview = 0;
+  int get celebrationPreview => _preview;
+
+  /// True from the moment the heart fills until the celebration is
+  /// shown. It happens once a day.
+  bool get celebrationPending => _celebrationPending && today.isFull;
+
+  /// Plays the celebration from the Account screen, without using up
+  /// today's real one.
+  void previewCelebration() {
+    _preview++;
+    notifyListeners();
+  }
+
+  /// Call when the celebration starts, so it does not repeat today.
+  Future<void> markCelebrated() async {
+    _celebrationPending = false;
+    _celebrated = today.date;
+    try {
+      final prefs = await SharedPreferences.getInstance();
+      await prefs.setString(_celebratedKey, _celebrated);
+    } catch (_) {
+      // Kept in memory for this visit.
+    }
+  }
+
   bool get loaded => _loaded;
 
   String _dateKey(DateTime d) =>
@@ -164,6 +198,7 @@ class ImanHeartService extends ChangeNotifier {
   Future<void> _load() async {
     try {
       final prefs = await SharedPreferences.getInstance();
+      _celebrated = prefs.getString(_celebratedKey) ?? '';
       final raw = prefs.getString(_key);
       if (raw != null) {
         final saved = ImanHeartDay.fromJson(
@@ -197,6 +232,11 @@ class ImanHeartService extends ChangeNotifier {
     if (identical(after, before)) return;
     _day = after;
     if (after.points > before.points) _gains++;
+    if (!after.isFull) {
+      _celebrationPending = false;
+    } else if (!before.isFull && _celebrated != after.date) {
+      _celebrationPending = true;
+    }
     notifyListeners();
     try {
       final prefs = await SharedPreferences.getInstance();
@@ -251,6 +291,9 @@ class ImanHeartService extends ChangeNotifier {
     _loaded = false;
     _loading = null;
     _gains = 0;
+    _celebrated = '';
+    _celebrationPending = false;
+    _preview = 0;
     clock = DateTime.now;
   }
 }

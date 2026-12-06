@@ -224,7 +224,7 @@ final allahummaBikaAmsayna = DuaEntry(
   sourceType: DuaSourceType.authenticHadith,
   repetitions: 1,
   subcategoryIds: ['evening_adhkar'],
-  verifiedLanguages: {'ar', 'en'},
+  verifiedLanguages: {'ar', 'en', 'id'},
   texts: {
     'ar': const DuaLanguageText(
       translation:
@@ -239,6 +239,16 @@ final allahummaBikaAmsayna = DuaEntry(
       transliteration:
           'Bika amsayna, wa bika asbahna, wa bika nahya, wa bika namutu, '
           'wa ilayka-l-masir.',
+    ),
+    // HadeethEnc 5490: the evening wording, with the al-masir ending
+    // this entry's Arabic uses.
+    'id': const DuaLanguageText(
+      translation:
+          'Dengan pertolongan dan rahmat-Mu kami memasuki sore hari, '
+          'dengan pertolongan dan rahmat-Mu kami memasuki pagi hari, '
+          'dengan pertolongan dan rahmat-Mu kami hidup, dengan '
+          'pertolongan dan rahmat-Mu kami mati, dan hanya kepada-Mu '
+          'semua makhluk kembali.',
     ),
   },
 );
@@ -262,7 +272,7 @@ final asbahnaWaAsbahaMulkuLillah = DuaEntry(
   sourceType: DuaSourceType.authenticHadith,
   repetitions: 1,
   subcategoryIds: ['morning_adhkar'],
-  verifiedLanguages: {'ar', 'en'},
+  verifiedLanguages: {'ar', 'en', 'id'},
   texts: {
     'ar': const DuaLanguageText(
       translation:
@@ -289,6 +299,20 @@ final asbahnaWaAsbahaMulkuLillah = DuaEntry(
           'bika min al-kasali wa su\u2019i-l-kibar. Rabbi a\u2019udhu bika min '
           '\u2019adhabin fi-n-nari wa \u2019adhabin fi-l-qabr.',
     ),
+    // Hisnul Muslim no. 77 (Mahrus Ali, IslamHouse).
+    'id': const DuaLanguageText(
+      translation:
+          'Kami telah memasuki waktu pagi, kerajaan milik Allah, segala '
+          'puji bagi Allah. Tidak ada Tuhan yang berhak disembah selain '
+          'Allah Yang Maha Esa, tiada sekutu bagi-Nya. Bagi-Nya kerajaan '
+          'dan bagi-Nya pujian. Dia-lah yang Maha Kuasa atas segala '
+          'sesuatu. Ya Tuhanku, aku mohon kepada-Mu kebaikan hari ini '
+          'dan kebaikan sesudahnya. Aku berlindung kepada-Mu dari '
+          'kejahatan hari ini dan kejahatan sesudahnya. Wahai Tuhanku, '
+          'aku berlindung kepada-Mu dari kemalasan dan kejelekan di hari '
+          'tua. Wahai Tuhanku, aku berlindung kepada-Mu dari siksaan di '
+          'neraka dan siksaan di kubur.',
+    ),
   },
 );
 
@@ -310,7 +334,7 @@ final amsaynaWaAmsaMulkuLillah = DuaEntry(
   sourceType: DuaSourceType.authenticHadith,
   repetitions: 1,
   subcategoryIds: ['evening_adhkar'],
-  verifiedLanguages: {'ar', 'en'},
+  verifiedLanguages: {'ar', 'en', 'id'},
   texts: {
     'ar': const DuaLanguageText(
       translation:
@@ -337,6 +361,21 @@ final amsaynaWaAmsaMulkuLillah = DuaEntry(
           'bika min al-kasali wa su\u2019i-l-kibar. Rabbi a\u2019udhu bika min '
           '\u2019adhabin fi-n-nari wa \u2019adhabin fi-l-qabr.',
     ),
+    // HadeethEnc 3008, the evening wording of Muslim 2723.
+    'id': const DuaLanguageText(
+      translation:
+          'Kami memasuki waktu sore hari dan segala kekuasaan hanya '
+          'milik Allah, segala puji hanya milik Allah. Tidak ada Ilah '
+          'yang berhak disembah selain Allah Yang Maha Esa tidak ada '
+          'sekutu bagi-Nya. Bagi-Nya-lah segala kekuasaan dan bagi-Nya-lah '
+          'segala puji dan Dia-lah Yang Maha Kuasa atas segala sesuatu. '
+          'Ya Rabbku, aku memohon kepada-Mu kebaikan yang ada di malam '
+          'ini dan kebaikan yang terdapat setelahnya. Aku berlindung '
+          'kepada-Mu dari kejelekan yang ada di malam ini dan kejelekan '
+          'yang terdapat setelahnya. Wahai Rabbku, aku berlindung '
+          'kepadamu dari kemalasan dan kejelekan umur tua. Wahai Rabbku, '
+          'aku berlindung kepada-Mu dari siksa neraka dan azab kubur.',
+    ),
   },
 );
 
@@ -356,7 +395,7 @@ final sayyidAlIstighfarMorningEvening = DuaEntry(
   sourceType: DuaSourceType.authenticHadith,
   repetitions: 1,
   subcategoryIds: ['morning_adhkar', 'evening_adhkar'],
-  verifiedLanguages: {'ar', 'en'},
+  verifiedLanguages: {'ar', 'en', 'id'},
   texts: {
     'ar': const DuaLanguageText(
       translation: 'اللَّهُمَّ أَنْتَ رَبِّي لاَ إِلَهَ إِلَّا أَنْتَ...',
@@ -375,6 +414,17 @@ final sayyidAlIstighfarMorningEvening = DuaEntry(
           'a\u2019udhu bika min sharri ma sana\u2019tu, abu\u2019u laka '
           'bini\u2019matika \u2019alayya, wa abu\u2019u laka bidhanbi, faghfir li, '
           'fa innahu la yaghfiru-dh-dhunuba illa anta.',
+    ),
+    // Hisnul Muslim no. 79 (Mahrus Ali, IslamHouse).
+    'id': const DuaLanguageText(
+      translation:
+          'Ya Allah, Engkau adalah Tuhanku, tiada Tuhan yang berhak '
+          'disembah kecuali Engkau, Engkaulah yang menciptakan aku. Aku '
+          'adalah hamba-Mu. Aku akan setia pada perjanjianku dengan-Mu '
+          'semampuku. Aku berlindung kepada-Mu dari kejelekan yang aku '
+          'perbuat. Aku mengakui nikmat-Mu kepadaku dan aku mengakui '
+          'dosaku, oleh karena itu, ampunilah dosaku. Sesungguhnya tiada '
+          'yang dapat mengampuni dosa kecuali Engkau.',
     ),
   },
 );
@@ -401,7 +451,7 @@ final threeQulsMorningEvening = DuaEntry(
   sourceType: DuaSourceType.quran,
   repetitions: 3,
   subcategoryIds: ['morning_adhkar', 'evening_adhkar'],
-  verifiedLanguages: {'ar', 'en'},
+  verifiedLanguages: {'ar', 'en', 'id'},
   texts: {
     'ar': const DuaLanguageText(
       translation: 'سورة الإخلاص، الفلق، الناس — ثلاث مرات',
@@ -422,6 +472,13 @@ final threeQulsMorningEvening = DuaEntry(
           'sharri-l-waswasi-l-khannas. Alladhi yuwaswisu fi suduri-n-nas. '
           'Mina-l-jinnati wa-n-nas.',
     ),
+    // Hisnul Muslim no. 76 (Mahrus Ali, IslamHouse).
+    'id': const DuaLanguageText(
+      translation:
+          'Siapa yang membacanya (surah Al Ikhlas, surah Al Falaq dan '
+          'surah An Nas), tiga kali setiap pagi dan petang maka '
+          'dicukupkan baginya dari segala sesuatu.',
+    ),
   },
 );
 
@@ -441,7 +498,7 @@ final bismillahProtectionMorningEvening = DuaEntry(
   sourceType: DuaSourceType.authenticHadith,
   repetitions: 3,
   subcategoryIds: ['morning_adhkar', 'evening_adhkar'],
-  verifiedLanguages: {'ar', 'en'},
+  verifiedLanguages: {'ar', 'en', 'id'},
   texts: {
     'ar': const DuaLanguageText(
       translation:
@@ -456,6 +513,13 @@ final bismillahProtectionMorningEvening = DuaEntry(
       transliteration:
           'Bismillahi-lladhi la yadurru ma\u2019a ismihi shay\u2019un fi-l-ardi '
           'wa la fi-s-sama\u2019i wa huwa-s-Sami\u2019u-l-\u2019Alim.',
+    ),
+    // HadeethEnc 6093.
+    'id': const DuaLanguageText(
+      translation:
+          'Dengan nama Allah yang tidak akan berbahaya sesuatu pun di '
+          'bumi dan di langit bersama nama-Nya, dan Dia Maha Mendengar '
+          'lagi Maha Mengetahui.',
     ),
   },
 );

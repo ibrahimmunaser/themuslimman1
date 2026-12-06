@@ -215,7 +215,7 @@ class _GuardShieldScreenState extends State<GuardShieldScreen> {
       final prefs = await SharedPreferences.getInstance();
       await prefs.reload();
       final raw = prefs.getString(PrayerSettingsRepository.settingsKey);
-      if (raw == null) return (true, AthanSound.wikimediaCc0); // default
+      if (raw == null) return (true, AthanSound.cambridge); // default
       final json = jsonDecode(raw) as Map<String, dynamic>;
       final alerts = json['prayerAlerts'];
       final playsAthan = alerts is Map

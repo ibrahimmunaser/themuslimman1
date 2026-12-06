@@ -117,6 +117,16 @@ class IncomingCallAlarmService {
     }
   }
 
+  /// Opens this app's system notification settings.
+  Future<void> openNotificationSettings() async {
+    if (!isSupported) return;
+    try {
+      await _channel.invokeMethod('openNotificationSettings');
+    } catch (e) {
+      debugPrint('IncomingCallAlarm openNotificationSettings failed: $e');
+    }
+  }
+
   /// Opens Android's "Display over other apps" system settings screen for
   /// this app, so the user can grant the permission [hasOverlayPermission]
   /// checks for.

@@ -6,6 +6,7 @@ import '../../iman_heart/iman_heart_widgets.dart';
 import '../../../core/theme/app_colors.dart';
 import '../../../l10n/app_strings.dart';
 import '../../salah/screens/dua_reminders_screen.dart';
+import 'dua_for_yourself_screen.dart';
 import '../data/dua_entries.dart';
 import '../models/dua_library_models.dart';
 import '../providers/dua_favorites_provider.dart';
@@ -98,6 +99,15 @@ class DuaLibraryHomeScreen extends ConsumerWidget {
             ),
             const SizedBox(height: 10),
           ],
+          _LibraryCard(
+            icon: Icons.person_rounded,
+            title: t(lang, 'forYourself'),
+            subtitle: t(lang, 'forYourselfSubtitle'),
+            onTap: () => Navigator.of(context).push(
+              MaterialPageRoute(builder: (_) => const DuaForYourselfScreen()),
+            ),
+          ),
+          const SizedBox(height: 10),
           _LibraryCard(
             tourKey: AppTourTargets.duaLoved,
             icon: Icons.favorite_rounded,

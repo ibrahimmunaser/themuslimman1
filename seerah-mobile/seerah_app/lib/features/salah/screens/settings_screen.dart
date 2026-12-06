@@ -291,7 +291,10 @@ class _SettingsScreenState extends State<SettingsScreen> with RouteAware {
                         selected: settings.asrMethod,
                         labelOf: (v) => v.displayName,
                         onSelected: (v) => controller.updateSettings(
-                          settings.copyWith(asrMethod: v),
+                          settings.copyWith(
+                            asrMethod: v,
+                            asrMethodChosenManually: true,
+                          ),
                         ),
                       ),
                     ),
@@ -307,7 +310,10 @@ class _SettingsScreenState extends State<SettingsScreen> with RouteAware {
                         selected: settings.highLatitudeRule,
                         labelOf: (v) => v.displayName,
                         onSelected: (v) => controller.updateSettings(
-                          settings.copyWith(highLatitudeRule: v),
+                          settings.copyWith(
+                            highLatitudeRule: v,
+                            highLatitudeRuleChosenManually: true,
+                          ),
                         ),
                       ),
                     ),
@@ -437,22 +443,6 @@ class _SettingsScreenState extends State<SettingsScreen> with RouteAware {
                       ),
                       trailing: const Icon(Icons.chevron_right),
                       onTap: () => showAthanSoundPicker(context),
-                    ),
-                    const Divider(height: 1),
-                    ListTile(
-                      title: const Text('Snooze duration'),
-                      subtitle: Text('${settings.snoozeMinutes} minutes'),
-                      trailing: const Icon(Icons.chevron_right),
-                      onTap: () => _pickEnum<int>(
-                        context: context,
-                        title: 'Snooze duration',
-                        values: const [5, 10, 15, 20, 30],
-                        selected: settings.snoozeMinutes,
-                        labelOf: (v) => '$v minutes',
-                        onSelected: (v) => controller.updateSettings(
-                          settings.copyWith(snoozeMinutes: v),
-                        ),
-                      ),
                     ),
                     if (alarmKitAvailable) ...[
                       const Divider(height: 1),
@@ -744,7 +734,7 @@ class _SettingsScreenState extends State<SettingsScreen> with RouteAware {
                           ),
                           const SizedBox(height: 4),
                           Text(
-                            'See each prayer\'s full-screen call.',
+                            'Hear the adhan on each prayer\'s call screen.',
                             style: TextStyle(
                               fontSize: 13,
                               color: Theme.of(
@@ -916,7 +906,13 @@ class _SettingsScreenState extends State<SettingsScreen> with RouteAware {
   Future<void> _previewReminder(SalahPrayer prayer) async {
     await Navigator.of(context).push<IncomingSalahResult>(
       MaterialPageRoute(
-        builder: (_) => IncomingSalahScreen(prayer: prayer, preview: true),
+        builder: (_) => IncomingSalahScreen(
+          prayer: prayer,
+          preview: true,
+          // The preview is for hearing the call. It plays the adhan even
+          // when that prayer's saved reminder is a beep or silent.
+          forcedMode: PrayerAlertMode.fullScreenAthan,
+        ),
         fullscreenDialog: true,
       ),
     );
@@ -929,6 +925,7 @@ class _SettingsScreenState extends State<SettingsScreen> with RouteAware {
           prayer: key == 'duha' ? SalahPrayer.fajr : SalahPrayer.isha,
           voluntaryKey: key,
           preview: true,
+          forcedMode: PrayerAlertMode.fullScreenAthan,
         ),
         fullscreenDialog: true,
       ),

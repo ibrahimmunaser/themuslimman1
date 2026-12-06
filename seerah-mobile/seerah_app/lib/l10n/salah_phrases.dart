@@ -1308,7 +1308,7 @@ const Map<String, List<String>> _p = {
     'Gebetserinnerungen pausieren. Koran, Dua und Sira bleiben offen.',
     'Namaz hatırlatmaları durur. Kur’an, dua ve Siyer açık kalır.',
     'نماز کی یاددہانی رک جاتی ہے۔ قرآن، دعا اور سیرت کھلے رہتے ہیں۔',
-    'Pengingat salat dijeda. Al-Qur’an, doa, dan Sirah tetap terbuka.',
+    'Pengingat salat dijeda. Al-Qur’an, doa, dan Seerah tetap terbuka.',
     'Peringatan solat dijeda. Al-Quran, doa, dan Sirah kekal terbuka.',
     'नमाज़ की याद दिलाना रुक जाता है। क़ुरआन, दुआ और सीरह खुले रहते हैं।',
     'নামাজের স্মরণ বন্ধ থাকে। কুরআন, দোয়া ও সীরাহ খোলা থাকে।',

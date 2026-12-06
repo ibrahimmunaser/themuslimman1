@@ -23,10 +23,31 @@ void main() {
   test('a similar country name does not take another country\'s method', () {
     expect(method('Turkmenistan'), CalculationMethodOption.muslimWorldLeague);
     expect(
-      method('United Arab Emirates'),
+      method('United States of America'),
       CalculationMethodOption.muslimWorldLeague,
     );
-    expect(method('United Kingdom'), CalculationMethodOption.muslimWorldLeague);
+  });
+
+  test('each country with its own authority uses that method', () {
+    expect(method('United Arab Emirates'), CalculationMethodOption.dubai);
+    expect(method('Kuwait'), CalculationMethodOption.kuwait);
+    expect(method('Qatar'), CalculationMethodOption.qatar);
+    expect(method('Bahrain'), CalculationMethodOption.ummAlQura);
+    expect(method('Jordan'), CalculationMethodOption.jordan);
+    expect(method('Morocco'), CalculationMethodOption.morocco);
+    expect(method('France'), CalculationMethodOption.france);
+    expect(method('Portugal'), CalculationMethodOption.portugal);
+    expect(
+      method('United Kingdom'),
+      CalculationMethodOption.moonsightingCommittee,
+    );
+    expect(method('India'), CalculationMethodOption.karachi);
+    expect(method('Bangladesh'), CalculationMethodOption.karachi);
+    expect(method('Syria'), CalculationMethodOption.egyptian);
+    expect(method('Cyprus'), CalculationMethodOption.diyanet);
+    expect(method('Brunei'), CalculationMethodOption.jakim);
+    expect(method('Germany'), CalculationMethodOption.muslimWorldLeague);
+    expect(method('Iran'), CalculationMethodOption.muslimWorldLeague);
   });
 
   test('the ISO code wins over a translated country name', () {
@@ -38,8 +59,52 @@ void main() {
   });
 
   test('a known country without its own method uses Muslim World League', () {
-    expect(method('France'), CalculationMethodOption.muslimWorldLeague);
-    expect(method('Anywhere', code: 'FR'), CalculationMethodOption.muslimWorldLeague);
+    expect(method('Germany'), CalculationMethodOption.muslimWorldLeague);
+    expect(method('Anywhere', code: 'DE'), CalculationMethodOption.muslimWorldLeague);
+  });
+
+  test('the ISO code picks the method over a translated country name', () {
+    expect(method('France', code: 'AE'), CalculationMethodOption.dubai);
+    expect(method('Anywhere', code: 'GB'), CalculationMethodOption.moonsightingCommittee);
+  });
+
+  AsrMethod? asr(String? country, {String? code}) =>
+      PrayerSettings.suggestAsrMethodForCountry(country, countryCode: code);
+
+  test('Asr follows the timetable used in that country', () {
+    expect(asr('Pakistan'), AsrMethod.hanafi);
+    expect(asr('Turkey'), AsrMethod.hanafi);
+    expect(asr('India'), AsrMethod.hanafi);
+    expect(asr('Russia'), AsrMethod.hanafi);
+    expect(asr('Bosnia and Herzegovina'), AsrMethod.hanafi);
+    expect(asr('Turkmenistan'), AsrMethod.hanafi);
+    expect(asr('Saudi Arabia'), AsrMethod.standard);
+    expect(asr('Indonesia'), AsrMethod.standard);
+    expect(asr('Egypt'), AsrMethod.standard);
+    expect(asr('United States'), AsrMethod.standard);
+    expect(asr('Sri Lanka'), AsrMethod.standard);
+    expect(asr('باكستان', code: 'PK'), AsrMethod.hanafi);
+    expect(asr('États-Unis', code: 'US'), AsrMethod.standard);
+    expect(asr(null), isNull);
+  });
+
+  test('high latitudes use one seventh of the night', () {
+    expect(
+      PrayerSettings.suggestHighLatitudeRule(42.3),
+      HighLatitudeRuleOption.middleOfTheNight,
+    );
+    expect(
+      PrayerSettings.suggestHighLatitudeRule(51.5),
+      HighLatitudeRuleOption.seventhOfTheNight,
+    );
+    expect(
+      PrayerSettings.suggestHighLatitudeRule(-54.8),
+      HighLatitudeRuleOption.seventhOfTheNight,
+    );
+    expect(
+      PrayerSettings.suggestHighLatitudeRule(48),
+      HighLatitudeRuleOption.middleOfTheNight,
+    );
   });
 
   test('no country leaves the choice unset', () {
