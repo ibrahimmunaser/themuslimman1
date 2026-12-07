@@ -85,6 +85,25 @@ class _FakeScheduler implements NotificationScheduler {
   }
 
   @override
+  Future<void> scheduleMyselfReminder({
+    required int id,
+    required tz.TZDateTime scheduledAt,
+    required String title,
+    required String body,
+    bool fullScreen = false,
+  }) async {}
+
+  @override
+  Future<void> scheduleIndividualDuaReminder({
+    required int id,
+    required tz.TZDateTime scheduledAt,
+    required String title,
+    required String body,
+    required String topicId,
+    bool fullScreen = false,
+  }) async {}
+
+  @override
   Future<void> cancel(int id) async {}
 
   @override
@@ -135,6 +154,36 @@ Future<(PrayerSchedulerService, _FakeScheduler)> _build(
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
   TimezoneService.ensureInitialized();
+
+  test('du\'a for yourself is off until the reminder is turned on', () async {
+    final (offService, _) = await _build(const SchedulingPolicy.android());
+    final off = await offService.rescheduleAll(_nyc);
+    expect(off.where((r) => r.kind == ReminderKind.myself), isEmpty);
+
+    final (onService, _) = await _build(const SchedulingPolicy.android());
+    final on = await onService.rescheduleAll(
+      _nyc.copyWith(myselfReminderEnabled: true),
+    );
+    final mine = on.where((r) => r.kind == ReminderKind.myself).toList();
+    expect(mine, isNotEmpty);
+    expect(mine.every((r) => r.notificationId % 20 == 18), isTrue);
+    expect(on.where((r) => r.kind == ReminderKind.individual), isEmpty);
+    final ids = on.map((r) => r.notificationId).toList();
+    expect(ids.toSet().length, ids.length);
+  });
+
+  test('an individual du\'a reminder is separate from the guided one', () async {
+    final (service, _) = await _build(const SchedulingPolicy.android());
+    final scheduled = await service.rescheduleAll(
+      _nyc.copyWith(individualDuaReminderEnabled: true),
+    );
+    final mine = scheduled.where((r) => r.kind == ReminderKind.individual);
+    expect(mine, isNotEmpty);
+    expect(mine.every((r) => r.notificationId % 20 == 19), isTrue);
+    expect(scheduled.where((r) => r.kind == ReminderKind.myself), isEmpty);
+    final ids = scheduled.map((r) => r.notificationId).toList();
+    expect(ids.toSet().length, ids.length);
+  });
 
   test('off by default: no du\'a reminders are scheduled', () async {
     final (service, fake) = await _build(const SchedulingPolicy.android());

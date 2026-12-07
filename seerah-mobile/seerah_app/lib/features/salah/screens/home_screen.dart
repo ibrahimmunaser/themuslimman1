@@ -948,7 +948,7 @@ class _RingTimeLabel extends StatelessWidget {
     'de': {'h': 'Std', 'm': 'Min', 's': 's'},
     'tr': {'h': 'sa', 'm': 'dk', 's': 'sn'},
     'ur': {'h': 'گھ', 'm': 'م', 's': 'س'},
-    'id': {'h': 'j', 'm': 'm', 's': 'd'},
+    'id': {'h': 'j', 'm': 'mnt', 's': 'dtk'},
     'ms': {'h': 'j', 'm': 'min', 's': 's'},
     'hi': {'h': 'घं', 'm': 'मि', 's': 'से'},
     'bn': {'h': 'ঘ', 'm': 'মি', 's': 'সে'},

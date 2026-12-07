@@ -90,54 +90,53 @@ void main() {
       expect(_heart.today.isFull, isFalse);
     });
 
-    test('the five prayers fill half of it, and not all of it', () async {
+    test('each prayer is one ninth, so five prayers are not the whole heart', () async {
       for (final prayer in SalahPrayer.values) {
         await _heart.setPrayer(prayer.name, true);
       }
-      expect(_heart.today.points, 50);
-      expect(_heart.today.fill, 0.5);
+      expect(_heart.today.points, 5);
+      expect(_heart.today.fill, 5 / 9);
       expect(_heart.today.isFull, isFalse);
       // Marking the same prayer again adds nothing.
       await _heart.setPrayer('fajr', true);
-      expect(_heart.today.points, 50);
+      expect(_heart.today.points, 5);
     });
 
-    test('the other worship fills the half the prayers do not', () async {
+    test('the other four parts finish the heart', () async {
       for (final prayer in SalahPrayer.values) {
         await _heart.setPrayer(prayer.name, true);
       }
-      for (var i = 0; i < ImanHeartRules.verseGoal; i++) {
-        await _heart.addVerse();
-      }
-      await _heart.addTasbeehRound();
+      await _heart.addVerse();
       await _heart.addTasbeehRound();
       await _heart.addLesson(15);
+      await _heart.addDuaPerson('mama');
+      expect(_heart.today.points, 9);
       expect(_heart.today.isFull, isTrue);
     });
 
-    test('everything except salah stops at its limit', () async {
+    test('each part other than a prayer stops at one ninth', () async {
       for (var i = 0; i < 60; i++) {
         await _heart.addVerse();
       }
-      expect(_heart.today.quranPoints, ImanHeartRules.sourceLimit);
+      expect(_heart.today.quranPoints, 1);
 
       for (var i = 0; i < 9; i++) {
         await _heart.addTasbeehRound();
       }
-      expect(_heart.today.tasbeehPoints, ImanHeartRules.sourceLimit);
+      expect(_heart.today.tasbeehPoints, 1);
 
       for (var part = 1; part <= 5; part++) {
         await _heart.addLesson(part);
       }
-      expect(_heart.today.seerahPoints, ImanHeartRules.sourceLimit);
+      expect(_heart.today.seerahPoints, 1);
 
       for (final person in ['a', 'b', 'c', 'd', 'e']) {
         await _heart.addDuaPerson(person);
       }
-      expect(_heart.today.duaPoints, ImanHeartRules.sourceLimit);
+      expect(_heart.today.duaPoints, 1);
 
       // Without salah the heart is not full.
-      expect(_heart.today.points, 80);
+      expect(_heart.today.points, 4);
       expect(_heart.today.isFull, isFalse);
     });
 
@@ -172,7 +171,7 @@ void main() {
       _heart.clock = () => DateTime(2026, 12, 3, 21);
       await _heart.setPrayer('isha', true);
       await _heart.addLesson(15);
-      expect(_heart.today.points, 30);
+      expect(_heart.today.points, 2);
 
       // Reopening the app the same day keeps it.
       final saved = (await SharedPreferences.getInstance()).getString(
@@ -182,7 +181,7 @@ void main() {
       SharedPreferences.setMockInitialValues({'iman_heart_day_v1': saved!});
       _heart.clock = () => DateTime(2026, 12, 3, 23, 59);
       await _heart.load();
-      expect(_heart.today.points, 30);
+      expect(_heart.today.points, 2);
       expect(_heart.untilMidnight, const Duration(minutes: 1));
 
       // After midnight it is empty.
@@ -266,8 +265,8 @@ void main() {
         await _heart.addVerse();
       }
       await _heart.addTasbeehRound();
-      await _heart.addTasbeehRound();
       await _heart.addLesson(15);
+      await _heart.addDuaPerson('mama');
     }
 
     test('it is ready when the heart fills, once a day', () async {
@@ -493,8 +492,8 @@ void main() {
             await _heart.addVerse();
           }
           await _heart.addTasbeehRound();
-          await _heart.addTasbeehRound();
           await _heart.addLesson(15);
+          await _heart.addDuaPerson('mama');
         });
         await _settle(tester);
         expect(_heart.today.isFull, isTrue);
@@ -574,16 +573,16 @@ void main() {
             expect(row, findsOneWidget);
           }
 
-          // Full heart shows the full message. Prayers are half, so the
-          // other worship has to fill the rest.
+          // Full heart shows the full message. The other four parts
+          // have to join the five prayers.
           await tester.runAsync(() async {
             await _heart.setPrayer('isha', true);
             for (var i = 0; i < ImanHeartRules.verseGoal; i++) {
               await _heart.addVerse();
             }
             await _heart.addTasbeehRound();
-            await _heart.addTasbeehRound();
             await _heart.addLesson(15);
+            await _heart.addDuaPerson('mama');
           });
           await _settle(tester);
           expect(find.text(t(lang, 'imanHeartFull')), findsOneWidget);

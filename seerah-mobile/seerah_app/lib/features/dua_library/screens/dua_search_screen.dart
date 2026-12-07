@@ -5,6 +5,7 @@ import 'package:seerah_app/core/widgets/localized_text.dart';
 import '../../../core/providers/part_provider.dart' show courseLangProvider;
 import '../../../core/theme/app_colors.dart';
 import '../../../l10n/salah_phrases.dart';
+import '../data/dua_citation.dart';
 import '../data/dua_entries.dart';
 import '../models/dua_library_models.dart';
 import 'dua_entry_detail_screen.dart';
@@ -88,7 +89,7 @@ class _DuaSearchScreenState extends ConsumerState<DuaSearchScreen> {
                       overflow: TextOverflow.ellipsis,
                     ),
                     subtitle: Text(
-                      e.source,
+                      localizeDuaSource(lang, e.source),
                       style: TextStyle(fontSize: 12.5, color: AppColors.textMuted),
                     ),
                     onTap: () => Navigator.of(context).push(

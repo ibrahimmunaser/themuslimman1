@@ -54,7 +54,7 @@ const Map<String, List<String>> _words = {
   'someoneYouLove': [
     'Someone you love', 'شخص تحبه', 'Un être cher', 'Alguien que amas',
     'Ein lieber Mensch', 'Sevdiğin biri', 'کوئی پیارا',
-    'Orang yang kamu sayangi', 'Orang yang anda sayangi', 'कोई अपना',
+    'Orang yang Anda sayangi', 'Orang yang anda sayangi', 'कोई अपना',
     'প্রিয় কেউ', 'یکی از عزیزانت', 'Близкий человек', '你所爱的人',
     'Mtu unayempenda',
   ],

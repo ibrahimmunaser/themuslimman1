@@ -10,6 +10,7 @@ import 'package:seerah_app/features/dua_library/providers/tasbeeh_provider.dart'
 import 'package:seerah_app/features/dua_library/screens/tasbeeh_screen.dart';
 import 'package:seerah_app/features/dua_library/widgets/tasbeeh_beads.dart';
 import 'package:seerah_app/l10n/app_strings.dart';
+import 'package:seerah_app/l10n/translit_dua.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 const _keys = [
@@ -105,7 +106,16 @@ void main() {
             isNotEmpty,
             reason: '${entry.id} in $lang',
           );
-          if (lang != 'ar') {
+          // Arabic, Urdu and Persian readers read the Arabic script itself, so
+          // the app hides the Latin reading for them on purpose
+          // (translitIsHidden). Everyone else gets a reading line.
+          if (translitIsHidden(lang)) {
+            expect(
+              tasbeehReadingLine(entry, lang),
+              isNull,
+              reason: '${entry.id} in $lang',
+            );
+          } else {
             expect(
               tasbeehReadingLine(entry, lang),
               isNotNull,

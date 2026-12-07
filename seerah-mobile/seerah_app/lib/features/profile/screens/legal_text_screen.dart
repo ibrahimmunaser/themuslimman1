@@ -83,7 +83,7 @@ class LegalTextScreen extends ConsumerWidget {
                       Text(
                         // "Last updated" label translates; the date itself is
                         // plain data, same source as the website's lastUpdated.
-                        tv(lang, 'legalLastUpdated', const {'date': 'May 2026'}),
+                        tv(lang, 'legalLastUpdated', const {'date': 'December 2026'}),
                         style: TextStyle(color: AppColors.textMuted, fontSize: 12),
                       ),
                     ],
@@ -166,7 +166,7 @@ List<LegalSection> privacySections() => const [
         heading: '2. Data We Collect',
         paragraphs: [
           'Account Data: When you create an account, we collect your name and email address. This is required to provide access to your purchased content and to send essential account communications (email verification, password resets, purchase confirmation).',
-          'Purchase Data: We record what plan you purchased and when, to manage your access rights. Payment details (card numbers, billing address) are collected and stored entirely by Stripe — we never see or store your payment card information.',
+          'Purchase Data: We record what plan you purchased, when, and whether you bought it on our website or through the Apple App Store or Google Play, to manage your access rights. For store purchases, Apple or Google sends us a purchase confirmation (the product purchased, a transaction or purchase identifier, and the purchase and renewal status), which we use to verify and manage your access. Payment details (card numbers, billing address) are collected and stored entirely by the payment processor — Stripe for website purchases, Apple or Google for store purchases — and we never see or store your payment card information.',
           'Progress Data: We track your course progress (which parts you have viewed, quiz scores, completion status) to power your dashboard, progress reports, and personalized experience.',
           'Support Data: If you contact us through the contact form or by email, we store your message to respond to your request. This data is not shared with third parties.',
         ],
@@ -174,7 +174,8 @@ List<LegalSection> privacySections() => const [
       LegalSection(
         heading: '3. Payment Processing',
         paragraphs: [
-          "Payments are processed by Stripe. When you check out, your payment information goes directly to Stripe's secure servers. We receive a confirmation from Stripe once payment is complete but never handle your raw payment data. Stripe's privacy policy applies to the payment process.",
+          "Website purchases are processed by Stripe. When you check out on our website, your payment information goes directly to Stripe's secure servers. We receive a confirmation from Stripe once payment is complete but never handle your raw payment data. Stripe's privacy policy applies to the payment process.",
+          "Purchases made in the Complete Seerah app are processed by Apple (App Store) or Google (Google Play). Your payment information is handled by Apple or Google under their own terms and privacy policies, and we never receive your card details or store account credentials. We receive only the purchase confirmation described above.",
         ],
       ),
       LegalSection(
@@ -239,7 +240,7 @@ List<LegalSection> termsSections() => const [
       LegalSection(
         heading: '2. Digital Course Access',
         paragraphs: [
-          'Access to the Course is provided on a recurring monthly subscription basis. Upon successful payment, you receive personal, non-transferable access to the Course content for the duration of your active billing period. Your subscription automatically renews each month until you cancel. All content is delivered digitally through this platform. No physical materials are shipped.',
+          'Access to the Course is provided either as a recurring monthly subscription or, where offered, as a one-time purchase of lifetime access. Upon successful payment, you receive personal, non-transferable access to the Course content. With a monthly subscription, access lasts for your active billing period, and the subscription automatically renews each month until you cancel. All content is delivered digitally through this platform. No physical materials are shipped.',
           'Customers who purchased a one-time, lifetime-access plan prior to its discontinuation keep the lifetime access granted under the terms in effect at the time of that purchase. "Lifetime access" for those customers means access for as long as this platform operates. We reserve the right to discontinue the platform with reasonable notice if we are unable to maintain it.',
         ],
       ),
@@ -272,14 +273,18 @@ List<LegalSection> termsSections() => const [
       LegalSection(
         heading: '6. Payment Terms',
         paragraphs: [
-          'All prices are in USD. Payments are processed securely through Stripe. Your payment details are handled by Stripe and are not stored on our servers. By completing a purchase, you authorize the charge to your payment method.',
+          'Website purchases. Payments made on themuslimman.com are processed securely through Stripe. Your payment details are handled by Stripe and are not stored on our servers.',
+          "App Store and Google Play purchases. If you buy inside the Complete Seerah app, the purchase is made through the Apple App Store (iPhone and iPad) or Google Play (Android). Apple or Google processes the payment and charges your store account, and the store's own terms apply to that purchase.",
+          "The applicable price, currency, taxes and renewal terms are displayed at checkout, either on our website or on the store's purchase screen. Prices and currencies can differ by country, platform and store, and may change over time. The amount shown at checkout is the amount you will be charged. By completing a purchase, you authorize the charge to your payment method or store account.",
+          'Cancelling a subscription. Cancelling stops future renewals; it does not by itself refund a charge that has already been made. A subscription bought on our website can be cancelled from the Billing page of your account. A subscription bought through the App Store or Google Play must be cancelled in your store account settings, at least 24 hours before the end of the current period. Deleting the app or your account here does not cancel a store subscription.',
           'Access is granted only after payment is confirmed. In rare cases, access may be delayed briefly while payment processing completes.',
         ],
       ),
       LegalSection(
         heading: '7. Refund Policy',
         paragraphs: [
-          "We offer a 7-Day Clarity Guarantee. If the course is not what you expected, contact us within 7 days of purchase for a full refund. See our Refund Policy on themuslimman.com for full details and conditions.",
+          "Website purchases. We offer a 7-Day Clarity Guarantee. If the course is not what you expected, contact us within 7 days of purchase for a full refund to your original payment method. See our Refund Policy on themuslimman.com for full details and conditions.",
+          'App Store and Google Play purchases. These are billed and refunded by Apple or Google, not by us, so we cannot issue the refund ourselves. Request it through Apple (reportaproblem.apple.com) or Google Play (Payments & subscriptions in the Play app, or Google Play support), under their refund policies and time limits. If you have any problem with your purchase, contact us and we will help where we can.',
         ],
       ),
       LegalSection(

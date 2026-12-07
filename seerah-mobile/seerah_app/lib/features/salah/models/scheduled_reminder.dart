@@ -28,6 +28,14 @@ enum ReminderKind {
   /// opens the timed du'a card. Placeholder [ScheduledReminder.prayer] like
   /// [voluntary]. Declared last so older persisted kinds are unaffected.
   dua,
+
+  /// Opt-in guided "du'a for yourself" reminder. A plain notification whose
+  /// tap opens that du'a. Declared last so older persisted kinds are unaffected.
+  myself,
+
+  /// Opt-in reminder for one individual du'a. Declared last so older
+  /// persisted kinds are unaffected.
+  individual,
 }
 
 /// A scheduled local notification, persisted so it can be cancelled later.

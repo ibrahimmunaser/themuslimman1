@@ -891,8 +891,7 @@ const forgotBismillah = DuaEntry(
     ),
     // Hisnul Muslim no. 178 (Mahrus Ali, IslamHouse).
     'id': DuaLanguageText(
-      translation:
-          'Dengan menyebut nama Allah, pada awalnya dan akhirnya.',
+      translation: 'Dengan menyebut nama Allah, pada awalnya dan akhirnya.',
     ),
   },
   verifiedLanguages: {'ar', 'en', 'id'},

@@ -33,8 +33,9 @@ export default function RefundPage() {
             <ShieldCheck className="w-10 h-10 text-gold mx-auto mb-3" />
             <h2 className="text-lg font-bold text-text mb-2">7-Day Clarity Guarantee</h2>
             <p className="text-text-secondary text-sm leading-relaxed max-w-lg mx-auto">
-              If the course is not what you expected, email us within 7 days of your purchase date and we
-              will issue a full refund — no questions asked.
+              If you bought on this website and the course is not what you expected, email us within 7 days of
+              your purchase date and we will issue a full refund — no questions asked. Purchases made in the
+              App Store or Google Play are refunded through Apple or Google (see below).
             </p>
           </div>
 
@@ -52,6 +53,19 @@ export default function RefundPage() {
                 within 7 days of your purchase. Include the email address you used to purchase.
                 We will process your refund within 3–5 business days. Refunds are returned to your
                 original payment method via Stripe.
+              </p>
+            </section>
+
+            <section>
+              <h2 className="text-base font-semibold text-text mb-2">Purchases Made in the App Store or Google Play</h2>
+              <p>
+                The 7-Day Clarity Guarantee above applies to purchases made on this website (processed by Stripe).
+                A purchase made inside the Complete Seerah app is billed by Apple or Google, so they hold the funds
+                and we cannot issue that refund ourselves. Request it through Apple (reportaproblem.apple.com) or
+                Google Play (Payments &amp; subscriptions in the Play app, or Google Play support), under their refund
+                policies and time limits. If you have any problem with an app purchase,{" "}
+                <Link href="/contact" className="text-gold hover:underline">contact us</Link>{" "}
+                and we will help where we can.
               </p>
             </section>
 

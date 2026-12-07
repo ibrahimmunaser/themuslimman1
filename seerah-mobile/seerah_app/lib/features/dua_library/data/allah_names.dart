@@ -16,6 +16,7 @@ String allahNameMeaning(String lang, AllahName name) {
   if (list != null) return list[name.number - 1];
   return name.meaning;
 }
+
 /// The ninety-nine names in the hadith recorded in
 /// Jami' at-Tirmidhi 3507, in that order.
 ///
@@ -122,8 +123,20 @@ const kAllahNames = <AllahName>[
   AllahName(81, 'المنتقم', 'Al-Muntaqim', 'The Avenger', null),
   AllahName(82, 'العفو', "Al-'Afuww", 'The Pardoner', '4:149'),
   AllahName(83, 'الرؤوف', "Ar-Ra'uf", 'The Kind', '2:143'),
-  AllahName(84, 'مالك الملك', 'Malik al-Mulk', 'Owner of all Sovereignty', '3:26'),
-  AllahName(85, 'ذو الجلال والإكرام', 'Dhul-Jalali wal-Ikram', 'Lord of Majesty and Honor', '55:27'),
+  AllahName(
+    84,
+    'مالك الملك',
+    'Malik al-Mulk',
+    'Owner of all Sovereignty',
+    '3:26',
+  ),
+  AllahName(
+    85,
+    'ذو الجلال والإكرام',
+    'Dhul-Jalali wal-Ikram',
+    'Lord of Majesty and Honor',
+    '55:27',
+  ),
   AllahName(86, 'المقسط', 'Al-Muqsit', 'The Equitable', null),
   AllahName(87, 'الجامع', "Al-Jami'", 'The Gatherer', null),
   AllahName(88, 'الغني', 'Al-Ghani', 'The Self-Sufficient', '22:64'),
@@ -145,10 +158,7 @@ final _arabicLetter = RegExp('[\u0621-\u064A]');
 /// Drops vowel marks and unifies the alef forms, so a name
 /// still matches a du'a that is written with marks.
 String normalizeArabic(String input) {
-  final stripped = input.replaceAll(
-    RegExp('[\u064B-\u0652\u0670\u0640]'),
-    '',
-  );
+  final stripped = input.replaceAll(RegExp('[\u064B-\u0652\u0670\u0640]'), '');
   return stripped
       .replaceAll('أ', 'ا')
       .replaceAll('إ', 'ا')
@@ -167,8 +177,7 @@ bool arabicContainsName(String text, String name) {
     if (i < 0) return false;
     final beforeOk = i == 0 || !_arabicLetter.hasMatch(hay[i - 1]);
     final after = i + needle.length;
-    final afterOk =
-        after >= hay.length || !_arabicLetter.hasMatch(hay[after]);
+    final afterOk = after >= hay.length || !_arabicLetter.hasMatch(hay[after]);
     if (beforeOk && afterOk) return true;
     start = i + 1;
   }
@@ -179,4 +188,3 @@ List<AllahName> namesInArabic(String arabic) => [
   for (final name in kAllahNames)
     if (arabicContainsName(arabic, name.arabic)) name,
 ];
-

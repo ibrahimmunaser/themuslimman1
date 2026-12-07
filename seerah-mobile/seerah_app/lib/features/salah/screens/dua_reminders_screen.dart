@@ -295,9 +295,19 @@ class _DuaSettingsBody extends StatelessWidget {
                     style: _hint,
                   ),
                   value: settings.duaFullScreenEnabled,
-                  onChanged: (v) => controller.updateSettings(
-                    settings.copyWith(duaFullScreenEnabled: v),
-                  ),
+                  onChanged: (v) async {
+                    // Same permission as the prayer call screen. Without it
+                    // Android only shows a banner, so ask for it right here.
+                    if (v &&
+                        !kIsWeb &&
+                        Platform.isAndroid &&
+                        !controller.callScreenOverlayPermitted) {
+                      await controller.acceptOverlayGuidance();
+                    }
+                    await controller.updateSettings(
+                      settings.copyWith(duaFullScreenEnabled: v),
+                    );
+                  },
                 ),
                 const Divider(height: 1),
                 SwitchListTile(
@@ -310,11 +320,21 @@ class _DuaSettingsBody extends StatelessWidget {
                         : 'A gentle notification. Tap it to open a quiet moment to make du\'a.',
                     style: _hint,
                   ),
-                  value: notificationsOn && settings.duaReminderEnabled,
+                  // Shown on only when the phone really lets this app notify.
+                  value:
+                      notificationsOn &&
+                      controller.notificationsPermitted &&
+                      settings.duaReminderEnabled,
                   onChanged: notificationsOn
-                      ? (v) => controller.updateSettings(
-                          settings.copyWith(duaReminderEnabled: v),
-                        )
+                      ? (v) async {
+                          if (v && !controller.notificationsPermitted) {
+                            await controller.requestNotificationPermission();
+                            if (!controller.notificationsPermitted) return;
+                          }
+                          await controller.updateSettings(
+                            settings.copyWith(duaReminderEnabled: v),
+                          );
+                        }
                       : null,
                 ),
                 for (var i = 0; i < settings.duaTimes.length; i++) ...[

@@ -246,8 +246,9 @@ void main() {
     });
 
     test('textFor() flags non-verified languages as pending', () {
-      final entry = duaEntryById('after_salah_istighfar')!;
-      // Only verified in ar/en per after_salah_content.dart.
+      // after_salah_istighfar used to be the example here, but French is
+      // verified for it now. This entry is verified in Arabic and English only.
+      final entry = duaEntryById('myself_short_opening')!;
       final frResult = entry.textFor('fr');
       expect(frResult.isPending, isTrue);
       expect(frResult.text.translation, entry.texts['en']!.translation);

@@ -4,7 +4,10 @@ import 'package:flutter/foundation.dart';
 import 'package:timezone/timezone.dart' as tz;
 
 import 'package:seerah_app/core/app_log.dart';
+import 'package:seerah_app/l10n/app_strings.dart';
 import 'package:seerah_app/l10n/salah_phrases.dart';
+
+import '../../dua_library/data/dua_myself_topics.dart';
 
 import '../models/dua.dart';
 import '../models/prayer_alert_mode.dart';
@@ -100,6 +103,14 @@ class SchedulingPolicy {
   final int duaDays;
   final int? maxDuaReminders;
 
+  /// Most "du'a for yourself" reminders that may be pending at once.
+  /// Null means uncapped. They share the [duaDays] horizon.
+  final int? maxMyselfReminders;
+
+  /// Most individual-du'a reminders that may be pending at once.
+  /// Null means uncapped. They share the [duaDays] horizon.
+  final int? maxIndividualDuaReminders;
+
   const SchedulingPolicy({
     required this.daysToSchedule,
     int? baselineDays,
@@ -108,6 +119,8 @@ class SchedulingPolicy {
     int? voluntaryDays,
     int? duaDays,
     this.maxDuaReminders,
+    this.maxMyselfReminders,
+    this.maxIndividualDuaReminders,
   }) : baselineDays = baselineDays ?? daysToSchedule,
        voluntaryDays = voluntaryDays ?? daysToSchedule,
        duaDays = duaDays ?? daysToSchedule;
@@ -135,6 +148,8 @@ class SchedulingPolicy {
         // every launch/resume, so the horizon keeps rolling forward.
         duaDays: 2,
         maxDuaReminders: 6,
+        maxMyselfReminders: 4,
+        maxIndividualDuaReminders: 4,
       );
 
   /// The policy for the current platform.
@@ -400,6 +415,22 @@ class PrayerSchedulerService {
       usedIds: usedIds,
     );
 
+    final myself = _myselfReminders(
+      settings,
+      days: days,
+      current: current,
+      location: location,
+      usedIds: usedIds,
+    );
+
+    final individual = _individualDuaReminders(
+      settings,
+      days: days,
+      current: current,
+      location: location,
+      usedIds: usedIds,
+    );
+
     // Enforce the pending cap dynamically:
     //   reserved slots = carried snoozes (actual count) + one refresh
     //   warning + voluntary reminders + the short-horizon follow-ups;
@@ -416,7 +447,9 @@ class PrayerSchedulerService {
           carriedSnoozes.length -
           refreshSlot -
           voluntary.length -
-          dua.length;
+          dua.length -
+          myself.length -
+          individual.length;
 
       final baselineCutoffMillis = current
           .add(Duration(days: policy.baselineDays))
@@ -609,6 +642,72 @@ class PrayerSchedulerService {
       if (duaResults[i]) persistedDua.add(dua[i].reminder);
     }
 
+    final persistedMyself = <ScheduledReminder>[];
+    final myselfResults = await Future.wait(
+      myself.map((r) async {
+        try {
+          await notificationScheduler.scheduleMyselfReminder(
+            id: r.notificationId,
+            scheduledAt: tz.TZDateTime.from(r.scheduledAt, location),
+            title: translateSalah(salahLang, "Make du'a for yourself"),
+            body: translateSalah(
+              salahLang,
+              "Take a moment to make du'a for yourself.",
+            ),
+            fullScreen: settings.myselfFullScreenEnabled,
+          );
+          return true;
+        } catch (e) {
+          debugPrint('Myself reminder failed: $e');
+          AppLog.error('Du\'a-for-yourself reminder scheduling failed', {
+            'error_type': e.runtimeType.toString(),
+            'error': e.toString(),
+            'full_screen': settings.myselfFullScreenEnabled,
+          });
+          return false;
+        }
+      }),
+    );
+    for (var i = 0; i < myself.length; i++) {
+      if (myselfResults[i]) persistedMyself.add(myself[i]);
+    }
+
+    final persistedIndividual = <ScheduledReminder>[];
+    final individualResults = await Future.wait(
+      individual.map((entry) async {
+        final topic = kDuaMyselfTopics
+            .where((item) => item.id == entry.topicId)
+            .firstOrNull;
+        try {
+          await notificationScheduler.scheduleIndividualDuaReminder(
+            id: entry.reminder.notificationId,
+            scheduledAt: tz.TZDateTime.from(entry.reminder.scheduledAt, location),
+            title: topic == null
+                ? translateSalah(salahLang, "Make du'a for yourself")
+                : t(salahLang, topic.titleKey),
+            body: translateSalah(
+              salahLang,
+              "Take a moment to make du'a for yourself.",
+            ),
+            topicId: entry.topicId,
+            fullScreen: settings.individualDuaFullScreenEnabled,
+          );
+          return true;
+        } catch (e) {
+          debugPrint('Individual dua reminder failed: $e');
+          AppLog.error('Individual du\'a reminder scheduling failed', {
+            'error_type': e.runtimeType.toString(),
+            'error': e.toString(),
+            'full_screen': settings.individualDuaFullScreenEnabled,
+          });
+          return false;
+        }
+      }),
+    );
+    for (var i = 0; i < individual.length; i++) {
+      if (individualResults[i]) persistedIndividual.add(individual[i].reminder);
+    }
+
     // Safety net: if the user never opens the app again, tell them the
     // schedule is about to run out instead of going silent. Rescheduling
     // (which happens on every launch/resume/settings change) pushes this
@@ -618,6 +717,8 @@ class PrayerSchedulerService {
       ...carriedSnoozes,
       ...persistedVoluntary,
       ...persistedDua,
+      ...persistedMyself,
+      ...persistedIndividual,
       ...followUps,
     ];
     if (persistedPrimaries.isNotEmpty) {
@@ -671,6 +772,14 @@ class PrayerSchedulerService {
       'dua_scheduled': persistedDua.length,
       'dua_full_screen': settings.duaFullScreenEnabled,
       'dua_times': settings.duaTimes.length,
+      'myself_enabled': settings.myselfReminderEnabled,
+      'myself_requested': myself.length,
+      'myself_scheduled': persistedMyself.length,
+      'myself_full_screen': settings.myselfFullScreenEnabled,
+      'individual_enabled': settings.individualDuaReminderEnabled,
+      'individual_requested': individual.length,
+      'individual_scheduled': persistedIndividual.length,
+      'individual_full_screen': settings.individualDuaFullScreenEnabled,
       'dua_anchor': settings.duaAnchor.name,
       'dua_lead_minutes': settings.duaLeadMinutes,
       'dua_custom_minute': settings.duaCustomMinuteOfDay,
@@ -856,6 +965,182 @@ class PrayerSchedulerService {
           a.reminder.scheduledAtMillis.compareTo(b.reminder.scheduledAtMillis),
     );
     final cap = policy.maxDuaReminders;
+    if (cap != null && out.length > cap) {
+      out.removeRange(cap, out.length);
+    }
+    return out;
+  }
+
+  /// Upcoming "du'a for yourself" reminders. Same times as the loved-ones
+  /// reminders (minutes before a prayer, a set clock time, or the last
+  /// third of the night), with no person attached.
+  List<ScheduledReminder> _myselfReminders(
+    PrayerSettings settings, {
+    required List<PrayerDayTimes> days,
+    required tz.TZDateTime current,
+    required tz.Location location,
+    required Set<int> usedIds,
+  }) {
+    if (!settings.myselfReminderEnabled || settings.myselfTimes.isEmpty) {
+      return const [];
+    }
+    final horizon = current.add(Duration(days: policy.duaDays));
+    final out = <ScheduledReminder>[];
+
+    void add(DateTime at) {
+      final time = tz.TZDateTime.from(at, location);
+      if (!time.isAfter(current) || time.isAfter(horizon)) return;
+      final id = LocalNotificationService.myselfNotificationIdFor(time);
+      if (!usedIds.add(id)) return;
+      out.add(
+        ScheduledReminder(
+          notificationId: id,
+          prayer: SalahPrayer.fajr,
+          scheduledAtMillis: time.millisecondsSinceEpoch,
+          kind: ReminderKind.myself,
+        ),
+      );
+    }
+
+    SalahPrayer? anchorPrayer(DuaAnchor anchor) => switch (anchor) {
+      DuaAnchor.fajr => SalahPrayer.fajr,
+      DuaAnchor.dhuhr => SalahPrayer.dhuhr,
+      DuaAnchor.asr => SalahPrayer.asr,
+      DuaAnchor.maghrib => SalahPrayer.maghrib,
+      DuaAnchor.isha => SalahPrayer.isha,
+      DuaAnchor.lastThird => null,
+    };
+
+    for (final choice in settings.myselfTimes) {
+      if (choice.isClock) {
+        for (final day in days) {
+          final clock = day.timeFor(SalahPrayer.dhuhr);
+          add(
+            DateTime(
+              clock.year,
+              clock.month,
+              clock.day,
+              choice.minuteOfDay ~/ 60,
+              choice.minuteOfDay % 60,
+            ),
+          );
+        }
+        continue;
+      }
+      if (choice.anchor.isLastThird) {
+        final firstDay = DateTime(current.year, current.month, current.day - 1);
+        for (var i = 0; i <= policy.duaDays; i++) {
+          final date = DateTime(firstDay.year, firstDay.month, firstDay.day + i);
+          final night = prayerTimeService.qiyamForNight(settings, date);
+          if (night != null) add(night.start);
+        }
+        continue;
+      }
+      final prayer = anchorPrayer(choice.anchor)!;
+      final lead = Duration(minutes: choice.leadMinutes);
+      for (final day in days) {
+        add(day.timeFor(prayer).subtract(lead));
+      }
+    }
+
+    out.sort((a, b) => a.scheduledAtMillis.compareTo(b.scheduledAtMillis));
+    final cap = policy.maxMyselfReminders;
+    if (cap != null && out.length > cap) {
+      out.removeRange(cap, out.length);
+    }
+    return out;
+  }
+
+  /// One individual du'a per chosen time. The topic rotates by day so the
+  /// same du'a is not always first. Feelings are skipped, because those
+  /// need a choice before a du'a can open.
+  List<({ScheduledReminder reminder, String topicId})> _individualDuaReminders(
+    PrayerSettings settings, {
+    required List<PrayerDayTimes> days,
+    required tz.TZDateTime current,
+    required tz.Location location,
+    required Set<int> usedIds,
+  }) {
+    final topics = [
+      for (final topic in kDuaMyselfSessionTopics)
+        if (topic.entryId != null) topic,
+    ];
+    if (!settings.individualDuaReminderEnabled ||
+        settings.individualDuaTimes.isEmpty ||
+        topics.isEmpty) {
+      return const [];
+    }
+    final horizon = current.add(Duration(days: policy.duaDays));
+    final out = <({ScheduledReminder reminder, String topicId})>[];
+
+    void add(DateTime at, DateTime dayDate, int slot) {
+      final time = tz.TZDateTime.from(at, location);
+      if (!time.isAfter(current) || time.isAfter(horizon)) return;
+      final id = LocalNotificationService.individualDuaNotificationIdFor(time);
+      if (!usedIds.add(id)) return;
+      final epochDay =
+          DateTime.utc(dayDate.year, dayDate.month, dayDate.day)
+              .millisecondsSinceEpoch ~/
+          Duration.millisecondsPerDay;
+      out.add((
+        reminder: ScheduledReminder(
+          notificationId: id,
+          prayer: SalahPrayer.fajr,
+          scheduledAtMillis: time.millisecondsSinceEpoch,
+          kind: ReminderKind.individual,
+        ),
+        topicId: topics[(epochDay + slot) % topics.length].id,
+      ));
+    }
+
+    SalahPrayer? anchorPrayer(DuaAnchor anchor) => switch (anchor) {
+      DuaAnchor.fajr => SalahPrayer.fajr,
+      DuaAnchor.dhuhr => SalahPrayer.dhuhr,
+      DuaAnchor.asr => SalahPrayer.asr,
+      DuaAnchor.maghrib => SalahPrayer.maghrib,
+      DuaAnchor.isha => SalahPrayer.isha,
+      DuaAnchor.lastThird => null,
+    };
+
+    for (var slot = 0; slot < settings.individualDuaTimes.length; slot++) {
+      final choice = settings.individualDuaTimes[slot];
+      if (choice.isClock) {
+        for (final day in days) {
+          final clock = day.timeFor(SalahPrayer.dhuhr);
+          add(
+            DateTime(
+              clock.year,
+              clock.month,
+              clock.day,
+              choice.minuteOfDay ~/ 60,
+              choice.minuteOfDay % 60,
+            ),
+            day.date,
+            slot,
+          );
+        }
+        continue;
+      }
+      if (choice.anchor.isLastThird) {
+        final firstDay = DateTime(current.year, current.month, current.day - 1);
+        for (var i = 0; i <= policy.duaDays; i++) {
+          final date = DateTime(firstDay.year, firstDay.month, firstDay.day + i);
+          final night = prayerTimeService.qiyamForNight(settings, date);
+          if (night != null) add(night.start, date, slot);
+        }
+        continue;
+      }
+      final prayer = anchorPrayer(choice.anchor)!;
+      final lead = Duration(minutes: choice.leadMinutes);
+      for (final day in days) {
+        add(day.timeFor(prayer).subtract(lead), day.date, slot);
+      }
+    }
+
+    out.sort(
+      (a, b) => a.reminder.scheduledAtMillis.compareTo(b.reminder.scheduledAtMillis),
+    );
+    final cap = policy.maxIndividualDuaReminders;
     if (cap != null && out.length > cap) {
       out.removeRange(cap, out.length);
     }

@@ -831,7 +831,7 @@ const Map<String, List<String>> morePhrases = {
     'Portugal (Lissabon)',
     'Portekiz (Lizbon)',
     'پرتگال (لسبن)',
-    'Portugal (Lisbon)',
+    'Portugal (Lisboa)',
     'Portugal (Lisbon)',
     'पुर्तगाल (लिस्बन)',
     'পর্তুগাল (লিসবন)',
@@ -2178,7 +2178,7 @@ String translateSalahDynamic(String lang, String text) {
     var date = '${m.group(2)}, ${m.group(3)} ${m.group(4)}';
     try {
       final now = DateTime.now();
-      date = DateFormat('EEE, MMM d', lang).format(
+      date = DateFormat.MMMEd(lang).format(
         DateTime(
           now.year,
           mons.indexOf(m.group(3)!) + 1,
@@ -2188,13 +2188,17 @@ String translateSalahDynamic(String lang, String text) {
     } catch (_) {}
     return '${translateSalah(lang, m.group(1)!)} • $date • ${translateSalah(lang, m.group(5)!)}';
   }
+  // Indonesian writes a decimal comma and puts a space before the unit:
+  // "1,2 jt", "2 mnt".
+  final idStyle = lang == 'id';
+  String idNumber(String n) => idStyle ? '${n.replaceAll('.', ',')} ' : n;
   m = RegExp(r'^(\d+(?:\.\d+)?)([KM])$').firstMatch(text);
   if (m != null) {
-    return '${m.group(1)}${m.group(2) == 'K' ? _kWord[i] : _mWord[i]}';
+    return '${idNumber(m.group(1)!)}${m.group(2) == 'K' ? _kWord[i] : _mWord[i]}';
   }
   m = RegExp(r'^(\d+(?:\.\d+)?)([hm])$').firstMatch(text);
   if (m != null) {
-    return '${m.group(1)}${m.group(2) == 'h' ? _hWord[i] : _minShort[i]}';
+    return '${idNumber(m.group(1)!)}${m.group(2) == 'h' ? _hWord[i] : _minShort[i]}';
   }
   m = RegExp(r'^(\d+) minutes$').firstMatch(text);
   if (m != null) return '${m.group(1)} ${_minWord[i]}';
@@ -2631,7 +2635,7 @@ const _minShort = [
   'Min',
   'dk',
   'منٹ',
-  'm',
+  'mnt',
   'm',
   'मि',
   'মি',

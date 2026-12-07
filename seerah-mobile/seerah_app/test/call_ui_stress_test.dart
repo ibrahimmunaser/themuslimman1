@@ -71,6 +71,25 @@ class _FakeScheduler implements NotificationScheduler {
   }) async {}
 
   @override
+  Future<void> scheduleMyselfReminder({
+    required int id,
+    required tz.TZDateTime scheduledAt,
+    required String title,
+    required String body,
+    bool fullScreen = false,
+  }) async {}
+
+  @override
+  Future<void> scheduleIndividualDuaReminder({
+    required int id,
+    required tz.TZDateTime scheduledAt,
+    required String title,
+    required String body,
+    required String topicId,
+    bool fullScreen = false,
+  }) async {}
+
+  @override
   Future<void> cancel(int id) async {}
 
   @override

@@ -1137,8 +1137,7 @@ const Map<String, Map<String, String>> _kStrings = {
         'Perangkat ini sudah memiliki akses kursus. Buat akun gratis untuk menyimpannya pada pembelian ini, atau masuk dan kami akan menautkan pembelian yang terverifikasi ke akun itu untuk aplikasi dan situs web.',
     'ms':
         'Peranti ini sudah mempunyai akses kursus. Cipta akaun percuma untuk mengekalkannya pada pembelian ini, atau log masuk dan kami akan menghubungkan pembelian yang disahkan ke akaun itu untuk aplikasi dan laman web.',
-    'zh':
-        '此设备已拥有课程访问权限。创建免费账户以保留在此次购买上，或登录，我们会把已验证的购买关联到该账户，以便在应用和网站上使用。',
+    'zh': '此设备已拥有课程访问权限。创建免费账户以保留在此次购买上，或登录，我们会把已验证的购买关联到该账户，以便在应用和网站上使用。',
     'ru':
         'На этом устройстве уже есть доступ к курсу. Создайте бесплатную учётную запись, чтобы сохранить его за этой покупкой, или войдите — мы привяжем проверенную покупку к этой учётной записи для приложения и сайта.',
     'sw':
@@ -4129,22 +4128,853 @@ const Map<String, Map<String, String>> _kStrings = {
     'bn': 'দুনিয়া ও আখিরাত',
     'fa': 'دنیا و آخرت',
   },
+  'duaMyselfEverythingBadge': {
+    'en': 'At your own pace',
+    'ar': 'على مهلك',
+    'fr': 'À votre rythme',
+    'id': 'Sesuai waktu Anda',
+    'ms': 'Ikut rentak anda',
+    'zh': '按自己的节奏',
+    'ru': 'В своём темпе',
+    'sw': 'Kwa kasi yako',
+    'es': 'A tu ritmo',
+    'de': 'In deinem Tempo',
+    'tr': 'Kendi hızında',
+    'hi': 'अपनी गति से',
+    'ur': 'اپنی رفتار سے',
+    'bn': 'নিজের গতিতে',
+    'fa': 'با آهنگ خودتان',
+  },
+  'duaMyselfIndividualHeading': {
+    'en': 'Individual dua',
+    'ar': 'دعاء واحد',
+    'fr': 'Doua individuelle',
+    'id': 'Doa satu per satu',
+    'ms': 'Doa satu persatu',
+    'zh': '单独的祈祷',
+    'ru': 'Отдельное дуа',
+    'sw': 'Dua moja',
+    'es': 'Dua individual',
+    'de': 'Einzelnes Bittgebet',
+    'tr': 'Tek dua',
+    'hi': 'अलग दुआ',
+    'ur': 'الگ دعا',
+    'bn': 'আলাদা দোয়া',
+    'fa': 'دعای جدا',
+  },
   'duaMyselfEverything': {
-    'en': 'Make Dua for Everything',
-    'ar': 'ادعُ في كل هذه الموضوعات',
-    'fr': 'Faire une doua pour tout',
-    'id': 'Berdoa untuk semuanya',
-    'ms': 'Berdoa untuk semuanya',
-    'zh': '为这一切祈祷',
-    'ru': 'Дуа обо всём этом',
-    'sw': 'Omba dua kwa yote',
-    'es': 'Hacer dua por todo',
-    'de': 'Dua für all das',
-    'tr': 'Hepsi için dua et',
-    'hi': 'इन सब के लिए दुआ',
-    'ur': 'ان سب کے لیے دعا',
-    'bn': 'এসবের জন্য দোয়া',
-    'fa': 'دعا برای همه این‌ها',
+    'en': 'Start a Guided Dua',
+    'ar': 'ابدأ دعاءً موجَّهًا',
+    'fr': 'Commencer une doua guidée',
+    'id': 'Mulai doa terpandu',
+    'ms': 'Mulakan doa berpandu',
+    'zh': '开始一段引导祈祷',
+    'ru': 'Начать дуа с подсказками',
+    'sw': 'Anza dua inayoongozwa',
+    'es': 'Empezar una dua guiada',
+    'de': 'Ein geführtes Bittgebet beginnen',
+    'tr': 'Yönlendirmeli duaya başla',
+    'hi': 'मार्गदर्शित दुआ शुरू करें',
+    'ur': 'رہنمائی والی دعا شروع کریں',
+    'bn': 'পরিচালিত দোয়া শুরু করুন',
+    'fa': 'شروع دعای راهنما',
+  },
+  'duaMyselfEverythingBody': {
+    'en': 'A selection of duas for different parts of your life.',
+    'ar': 'مجموعة من الأدعية لجوانب مختلفة من حياتك.',
+    'fr': 'Une sélection de douas pour différentes parties de votre vie.',
+    'id': 'Pilihan doa untuk berbagai bagian hidup Anda.',
+    'ms': 'Pilihan doa untuk pelbagai bahagian hidup anda.',
+    'zh': '为生活的不同方面准备的一些祈祷。',
+    'ru': 'Подборка дуа для разных сторон вашей жизни.',
+    'sw': 'Duas zilizochaguliwa kwa sehemu mbalimbali za maisha yako.',
+    'es': 'Una selección de duas para distintas partes de tu vida.',
+    'de':
+        'Eine Auswahl von Bittgebeten für verschiedene Bereiche deines Lebens.',
+    'tr': 'Hayatının farklı yanları için seçilmiş dualar.',
+    'hi': 'आपकी ज़िंदगी के अलग-अलग हिस्सों के लिए कुछ दुआएँ।',
+    'ur': 'آپ کی زندگی کے مختلف حصوں کے لیے چند دعائیں۔',
+    'bn': 'আপনার জীবনের বিভিন্ন অংশের জন্য কিছু দোয়া।',
+    'fa': 'گزیده‌ای از دعاها برای بخش‌های مختلف زندگی‌تان.',
+  },
+  'duaMyselfOrChoose': {
+    'en': 'Or choose what\u2019s on your heart.',
+    'ar': 'أو اختر ما في قلبك.',
+    'fr': 'Ou choisissez ce qui est sur votre cœur.',
+    'id': 'Atau pilih apa yang ada di hati Anda.',
+    'ms': 'Atau pilih apa yang ada di hati anda.',
+    'zh': '或者，选择此刻心上的事。',
+    'ru': 'Или выберите то, что у вас на сердце.',
+    'sw': 'Au chagua lililo moyoni mwako.',
+    'es': 'O elige lo que tienes en el corazón.',
+    'de': 'Oder wähle, was dir auf dem Herzen liegt.',
+    'tr': 'Ya da kalbinde olanı seç.',
+    'hi': 'या चुनें कि दिल पर क्या है।',
+    'ur': 'یا چنیں کہ دل پر کیا ہے۔',
+    'bn': 'অথবা বেছে নিন হৃদয়ে কী আছে।',
+    'fa': 'یا آنچه بر دل دارید را انتخاب کنید.',
+  },
+  'duaMyselfOwnWords': {
+    'en': 'In your own words',
+    'ar': 'بكلماتك',
+    'fr': 'Avec vos mots',
+    'id': 'Dengan kata-kata Anda',
+    'ms': 'Dengan kata-kata anda',
+    'zh': '用自己的话',
+    'ru': 'Своими словами',
+    'sw': 'Kwa maneno yako',
+    'es': 'Con tus palabras',
+    'de': 'In deinen eigenen Worten',
+    'tr': 'Kendi sözlerinle',
+    'hi': 'अपने शब्दों में',
+    'ur': 'اپنے الفاظ میں',
+    'bn': 'নিজের কথায়',
+    'fa': 'با کلمات خودتان',
+  },
+  'duaMyselfSuggestion': {
+    'en': 'Suggestion',
+    'ar': 'اقتراح',
+    'fr': 'Proposition',
+    'id': 'Saran',
+    'ms': 'Cadangan',
+    'zh': '建议',
+    'ru': 'Подсказка',
+    'sw': 'Pendekezo',
+    'es': 'Sugerencia',
+    'de': 'Vorschlag',
+    'tr': 'Öneri',
+    'hi': 'सुझाव',
+    'ur': 'تجویز',
+    'bn': 'পরামর্শ',
+    'fa': 'پیشنهاد',
+  },
+  'duaMyselfAuto': {
+    'en': 'Auto-advance',
+    'ar': 'انتقال تلقائي',
+    'fr': 'Avance automatique',
+    'id': 'Lanjut otomatis',
+    'ms': 'Maju automatik',
+    'zh': '自动继续',
+    'ru': 'Само переход',
+    'sw': 'Endelea kiotomatiki',
+    'es': 'Avance automático',
+    'de': 'Automatisch weiter',
+    'tr': 'Kendiliğinden ilerle',
+    'hi': 'अपने आप आगे',
+    'ur': 'خود آگے',
+    'bn': 'নিজে এগোবে',
+    'fa': 'پیشروی خودکار',
+  },
+  'duaMyselfPrevious': {
+    'en': 'Previous',
+    'ar': 'السابق',
+    'fr': 'Précédent',
+    'id': 'Sebelumnya',
+    'ms': 'Sebelum ini',
+    'zh': '上一个',
+    'ru': 'Предыдущее',
+    'sw': 'Iliyotangulia',
+    'es': 'Anterior',
+    'de': 'Vorherige',
+    'tr': 'Önceki',
+    'hi': 'पिछली',
+    'ur': 'پچھلی',
+    'bn': 'আগেরটি',
+    'fa': 'قبلی',
+  },
+  'duaMyselfBackToDua': {
+    'en': 'Back to the du\'a',
+    'ar': 'ارجع إلى الدعاء',
+    'fr': 'Revenir à la doua',
+    'id': 'Kembali ke doa',
+    'ms': 'Kembali kepada doa',
+    'zh': '返回这段祈祷',
+    'ru': 'Вернуться к дуа',
+    'sw': 'Rudi kwenye dua',
+    'es': 'Volver a la dua',
+    'de': 'Zurück zum Bittgebet',
+    'tr': 'Duaya dön',
+    'hi': 'दुआ पर वापस',
+    'ur': 'دعا پر واپس',
+    'bn': 'দোয়ায় ফিরুন',
+    'fa': 'بازگشت به دعا',
+  },
+  'duaMyselfReadHadith': {
+    'en': 'Read the full hadith',
+    'ar': 'اقرأ الحديث كاملاً',
+    'fr': 'Lire le hadith en entier',
+    'id': 'Baca hadis selengkapnya',
+    'ms': 'Baca hadis penuh',
+    'zh': '阅读完整圣训',
+    'ru': 'Прочитать хадис целиком',
+    'sw': 'Soma hadithi yote',
+    'es': 'Leer el hadiz completo',
+    'de': 'Den ganzen Hadith lesen',
+    'tr': 'Hadisin tamamını oku',
+    'hi': 'पूरी हदीस पढ़ें',
+    'ur': 'پوری حدیث پڑھیں',
+    'bn': 'পুরো হাদিস পড়ুন',
+    'fa': 'حدیث کامل را بخوانید',
+  },
+  'duaMyselfReadRest': {
+    'en': 'Read the rest',
+    'ar': 'اقرأ الباقي',
+    'fr': 'Lire la suite',
+    'id': 'Baca lanjutannya',
+    'ms': 'Baca yang selebihnya',
+    'zh': '阅读其余部分',
+    'ru': 'Прочитать остальное',
+    'sw': 'Soma vilivyobaki',
+    'es': 'Leer el resto',
+    'de': 'Den Rest lesen',
+    'tr': 'Devamını oku',
+    'hi': 'बाकी पढ़ें',
+    'ur': 'باقی پڑھیں',
+    'bn': 'বাকি অংশ পড়ুন',
+    'fa': 'ادامه را بخوانید',
+  },
+  'duaMyselfPauseScroll': {
+    'en': 'Pause scrolling',
+    'ar': 'أوقف التمرير',
+    'fr': 'Arrêter le défilement',
+    'id': 'Jeda guliran',
+    'ms': 'Jeda tatalan',
+    'zh': '暂停滚动',
+    'ru': 'Остановить прокрутку',
+    'sw': 'Sitisha usogezaji',
+    'es': 'Pausar el desplazamiento',
+    'de': 'Scrollen anhalten',
+    'tr': 'Kaydırmayı durdur',
+    'hi': 'स्क्रॉल रोकें',
+    'ur': 'سکرول روکیں',
+    'bn': 'স্ক্রল থামান',
+    'fa': 'توقف حرکت متن',
+  },
+  'duaMyselfResumeScroll': {
+    'en': 'Resume scrolling',
+    'ar': 'تابع التمرير',
+    'fr': 'Reprendre le défilement',
+    'id': 'Lanjutkan guliran',
+    'ms': 'Sambung tatalan',
+    'zh': '继续滚动',
+    'ru': 'Продолжить прокрутку',
+    'sw': 'Endelea kusogeza',
+    'es': 'Reanudar el desplazamiento',
+    'de': 'Scrollen fortsetzen',
+    'tr': 'Kaydırmaya devam et',
+    'hi': 'स्क्रॉल फिर चलाएँ',
+    'ur': 'سکرول دوبارہ چلائیں',
+    'bn': 'স্ক্রল চালু করুন',
+    'fa': 'ادامهٔ حرکت متن',
+  },
+  'duaMyselfYunusTitle': {
+    'en': 'The du\'a of Yunus in distress',
+    'ar': 'دعاء يونس في الكرب',
+    'fr': 'La doua de Yunus dans la détresse',
+    'id': 'Doa Yunus dalam kesempitan',
+    'ms': 'Doa Yunus ketika sempit',
+    'zh': '尤努斯在困苦中的祈祷',
+    'ru': 'Дуа Юнуса в беде',
+    'sw': 'Dua ya Yunus katika dhiki',
+    'es': 'La dua de Yunus en la angustia',
+    'de': 'Das Bittgebet von Yunus in der Bedrängnis',
+    'tr': 'Yunus\'un sıkıntıdaki duası',
+    'hi': 'मुसीबत में यूनुस की दुआ',
+    'ur': 'تنگی میں یونس کی دعا',
+    'bn': 'সংকটে ইউনুসের দোয়া',
+    'fa': 'دعای یونس در سختی',
+  },
+  'duaMyselfHealingTitle': {
+    'en': 'A du\'a asking Allah for healing',
+    'ar': 'دعاء تطلب به الشفاء من الله',
+    'fr': 'Une doua pour demander à Allah la guérison',
+    'id': 'Doa memohon kesembuhan kepada Allah',
+    'ms': 'Doa memohon kesembuhan daripada Allah',
+    'zh': '向真主祈求治愈的祈祷',
+    'ru': 'Дуа с просьбой к Аллаху об исцелении',
+    'sw': 'Dua ya kuomba uponyaji kwa Mwenyezi Mungu',
+    'es': 'Una dua pidiendo a Allah la curación',
+    'de': 'Ein Bittgebet an Allah um Heilung',
+    'tr': 'Allah\'tan şifa dilemek için bir dua',
+    'hi': 'अल्लाह से शिफ़ा माँगने की दुआ',
+    'ur': 'اللہ سے شفا مانگنے کی دعا',
+    'bn': 'আল্লাহর কাছে আরোগ্য চাওয়ার দোয়া',
+    'fa': 'دعایی برای شفا خواستن از خداوند',
+  },
+  'duaMyselfHalalTitle': {
+    'en': 'Asking for enough through what is halal',
+    'ar': 'طلب الكفاية بما أحل الله',
+    'fr': 'Demander de suffire par ce qui est licite',
+    'id': 'Memohon kecukupan dari yang halal',
+    'ms': 'Memohon kecukupan melalui yang halal',
+    'zh': '求真主以合法之物使你足够',
+    'ru': 'Просить достатка через дозволенное',
+    'sw': 'Kuomba ukitosheke kwa halali',
+    'es': 'Pedir lo suficiente a través de lo lícito',
+    'de': 'Um Genüge durch das Erlaubte bitten',
+    'tr': 'Helal olanla yetinmeyi dilemek',
+    'hi': 'हलाल से काफ़ी होने की दुआ',
+    'ur': 'حلال سے کفایت مانگنا',
+    'bn': 'হালালের মাধ্যমে যথেষ্টতা চাওয়া',
+    'fa': 'درخواست کفایت از راه حلال',
+  },
+  'duaMyselfStoppingTitle': {
+    'en': 'When stopping at a place',
+    'ar': 'عند النزول في مكان',
+    'fr': 'En s\'arrêtant quelque part',
+    'id': 'Saat singgah di suatu tempat',
+    'ms': 'Apabila berhenti di suatu tempat',
+    'zh': '在一处停留时',
+    'ru': 'Когда останавливаешься где-то',
+    'sw': 'Unaposimama mahali',
+    'es': 'Al detenerse en un lugar',
+    'de': 'Beim Anhalten an einem Ort',
+    'tr': 'Bir yerde durunca',
+    'hi': 'कहीं रुकने पर',
+    'ur': 'کسی جگہ ٹھہرنے پر',
+    'bn': 'কোথাও থামলে',
+    'fa': 'هنگام توقف در جایی',
+  },
+  'duaMyselfHardPraiseTitle': {
+    'en': 'Praising Allah even when things are difficult',
+    'ar': 'حمد الله حتى حين يشتد الأمر',
+    'fr': 'Louer Allah même quand c\'est difficile',
+    'id': 'Memuji Allah meski keadaan sulit',
+    'ms': 'Memuji Allah walaupun keadaan sukar',
+    'zh': '即便艰难也赞美真主',
+    'ru': 'Хвала Аллаху, даже когда трудно',
+    'sw': 'Kumsifu Mwenyezi Mungu hata mambo yakiwa magumu',
+    'es': 'Alabar a Allah incluso cuando es difícil',
+    'de': 'Allah loben, auch wenn es schwer ist',
+    'tr': 'Zor olsa da Allah\'a hamd etmek',
+    'hi': 'मुश्किल में भी अल्लाह की तारीफ़',
+    'ur': 'مشکل میں بھی اللہ کی حمد',
+    'bn': 'কঠিন সময়েও আল্লাহর প্রশংসা',
+    'fa': 'ستایش خداوند حتی وقتی کار دشوار است',
+  },
+  'duaMyselfNoteGrateful': {
+    'en':
+        'The Prophet ﷺ took Mu\'adh\'s hand, told him that he loved him, and taught him to say this after every prayer.',
+    'ar':
+        'أخذ النبي ﷺ بيد معاذ، وأخبره أنه يحبه، وعلّمه أن يقول هذا بعد كل صلاة.',
+    'fr':
+        'Le Prophète ﷺ prit la main de Mu\'adh, lui dit qu\'il l\'aimait, et lui apprit à dire ceci après chaque prière.',
+    'id':
+        'Nabi ﷺ memegang tangan Mu\'adz, mengatakan bahwa beliau mencintainya, dan mengajarinya doa ini setelah setiap salat.',
+    'ms':
+        'Nabi ﷺ memegang tangan Mu\'adz, memberitahu bahawa Baginda mengasihinya, dan mengajarinya doa ini selepas setiap solat.',
+    'zh': '先知 ﷺ 握住穆阿兹的手，告诉他他爱他，并教他在每次礼拜后念这段。',
+    'ru':
+        'Пророк ﷺ взял Муаза за руку, сказал, что любит его, и научил говорить это после каждой молитвы.',
+    'sw':
+        'Mtume ﷺ alimshika Muadh mkono, akamwambia anampenda, na akamfundisha kusema hii baada ya kila swala.',
+    'es':
+        'El Profeta ﷺ tomó la mano de Mu\'adh, le dijo que lo amaba y le enseñó a decir esto después de cada oración.',
+    'de':
+        'Der Prophet ﷺ nahm Mu\'adh bei der Hand, sagte ihm, dass er ihn liebe, und lehrte ihn, dies nach jedem Gebet zu sagen.',
+    'tr':
+        'Peygamber ﷺ Muaz\'ın elini tuttu, onu sevdiğini söyledi ve bunu her namazdan sonra söylemesini öğretti.',
+    'hi':
+        'नबी ﷺ ने मुआज़ का हाथ पकड़ा, कहा कि वे उनसे मुहब्बत करते हैं, और हर नमाज़ के बाद यह पढ़ना सिखाया।',
+    'ur':
+        'نبی ﷺ نے معاذ کا ہاتھ پکڑا، بتایا کہ وہ ان سے محبت کرتے ہیں، اور ہر نماز کے بعد یہ پڑھنا سکھایا۔',
+    'bn':
+        'নবী ﷺ মুআযের হাত ধরে বললেন তিনি তাকে ভালোবাসেন, এবং প্রতি নামাজের পর এটি বলতে শেখালেন।',
+    'fa':
+        'پیامبر ﷺ دست معاذ را گرفت، گفت که او را دوست دارد، و آموخت که این را پس از هر نماز بگوید.',
+  },
+  'duaMyselfNoteWorried': {
+    'en':
+        'Yunus, peace be upon him, called with these words in the darkness, and Allah answered him and rescued him from anguish.',
+    'ar':
+        'نادى يونس عليه السلام بهذه الكلمات في الظلمات، فاستجاب الله له ونجّاه من الغم.',
+    'fr':
+        'Yunus, que la paix soit sur lui, appela avec ces mots dans les ténèbres, et Allah l\'exauça et le délivra de l\'angoisse.',
+    'id':
+        'Yunus, alaihissalam, menyeru dengan kata-kata ini dalam kegelapan, lalu Allah mengabulkannya dan menyelamatkannya dari kesedihan.',
+    'ms':
+        'Yunus, alaihissalam, menyeru dengan kata-kata ini dalam kegelapan, lalu Allah memperkenankannya dan menyelamatkannya daripada kesedihan.',
+    'zh': '尤努斯（愿他平安）在黑暗中这样呼求，真主应答了他，并把他从忧苦中救出。',
+    'ru':
+        'Юнус, мир ему, воззвал этими словами во тьме, и Аллах ответил ему и спас его от тоски.',
+    'sw':
+        'Yunus, amani iwe juu yake, aliomba kwa maneno haya gizani, na Mwenyezi Mungu akamwitikia na kumwokoa kutoka katika dhiki.',
+    'es':
+        'Yunus, la paz sea con él, llamó con estas palabras en la oscuridad, y Allah le respondió y lo rescató de la angustia.',
+    'de':
+        'Yunus, Friede sei auf ihm, rief mit diesen Worten in der Dunkelheit, und Allah erhörte ihn und rettete ihn aus dem Kummer.',
+    'tr':
+        'Yunus, aleyhisselam, karanlıkta bu sözlerle çağırdı. Allah onu kabul etti ve sıkıntıdan kurtardı.',
+    'hi':
+        'यूनुस, उन पर सलाम हो, ने अंधेरे में ये शब्द कहे, और अल्लाह ने उनकी सुनी और उन्हें ग़म से निकाल लिया।',
+    'ur':
+        'یونس علیہ السلام نے اندھیروں میں یہ کلمات کہے، اللہ نے ان کی دعا قبول کی اور انہیں غم سے نکالا۔',
+    'bn':
+        'ইউনুস আলাইহিস সালাম অন্ধকারে এই কথাগুলো বলে ডাকলেন, আল্লাহ তার ডাকে সাড়া দিলেন এবং তাকে দুঃখ থেকে উদ্ধার করলেন।',
+    'fa':
+        'یونس، درود بر او، در تاریکی‌ها با این کلمات ندا داد، و خداوند او را اجابت کرد و از اندوه نجات داد.',
+  },
+  'duaMyselfNoteSad': {
+    'en':
+        'These are the opening words of a longer du\'a the Prophet ﷺ used to say.',
+    'ar': 'هذه بداية دعاء أطول كان النبي ﷺ يقوله.',
+    'fr':
+        'Ce sont les premiers mots d\'une doua plus longue que le Prophète ﷺ avait l\'habitude de dire.',
+    'id':
+        'Ini adalah awal dari doa yang lebih panjang yang biasa diucapkan Nabi ﷺ.',
+    'ms':
+        'Ini ialah permulaan doa yang lebih panjang yang biasa dibaca oleh Nabi ﷺ.',
+    'zh': '这是先知 ﷺ 常念的一段较长祈祷的开头。',
+    'ru': 'Это начало более длинного дуа, которое Пророк ﷺ часто произносил.',
+    'sw':
+        'Haya ni maneno ya kwanza ya dua ndefu ambayo Mtume ﷺ alikuwa akiisema.',
+    'es':
+        'Estas son las primeras palabras de una dua más larga que el Profeta ﷺ solía decir.',
+    'de':
+        'Das sind die ersten Worte eines längeren Bittgebets, das der Prophet ﷺ zu sprechen pflegte.',
+    'tr':
+        'Bunlar, Peygamber ﷺ\'in söylediği daha uzun bir duanın ilk sözleridir.',
+    'hi': 'ये एक लंबी दुआ के शुरू के शब्द हैं जो नबी ﷺ पढ़ा करते थे।',
+    'ur': 'یہ ایک لمبی دعا کے شروع کے الفاظ ہیں جو نبی ﷺ پڑھا کرتے تھے۔',
+    'bn': 'এগুলো একটি দীর্ঘ দোয়ার শুরুর কথা, যা নবী ﷺ বলতেন।',
+    'fa': 'این آغاز دعای بلندتری است که پیامبر ﷺ می‌گفت.',
+  },
+  'duaMyselfNoteSadMore': {
+    'en':
+        'The rest asks refuge from inability and laziness, from cowardice and miserliness, from the burden of debt, and from being overpowered by people.',
+    'ar':
+        'وباقي الدعاء استعاذة من العجز والكسل، والجبن والبخل، وضَلَع الدَّين، وغلبة الرجال.',
+    'fr':
+        'La suite demande protection contre l\'incapacité et la paresse, la lâcheté et l\'avarice, le poids de la dette, et le fait d\'être dominé par les gens.',
+    'id':
+        'Lanjutannya memohon perlindungan dari lemah dan malas, takut dan kikir, beban utang, dan dikuasai orang.',
+    'ms':
+        'Selebihnya memohon perlindungan daripada lemah dan malas, penakut dan bakhil, beban hutang, dan dikuasai manusia.',
+    'zh': '后面求护佑免于无能与懒惰、怯懦与吝啬、债务的重压，以及被人制伏。',
+    'ru':
+        'Дальше — убежище от бессилия и лени, трусости и скупости, бремени долга и того, чтобы люди взяли верх.',
+    'sw':
+        'Kilichobaki ni kujikinga na uwezo pungufu na uvivu, woga na ubakhili, mzigo wa deni, na watu kukushinda.',
+    'es':
+        'Lo demás pide refugio de la incapacidad y la pereza, la cobardía y la tacañería, la carga de la deuda y que las personas te dominen.',
+    'de':
+        'Der Rest sucht Schutz vor Unvermögen und Trägheit, Feigheit und Geiz, der Last der Schulden und davor, von Menschen überwältigt zu werden.',
+    'tr':
+        'Devamı acizlikten, tembellikten, korkaklıktan, cimrilikten, borç yükünden ve insanların ezmesinden sığınmadır.',
+    'hi':
+        'आगे अक्षमता और आलस, कायरता और कंजूसी, क़र्ज़ के बोझ, और लोगों के दबाने से पनाह माँगी गई है।',
+    'ur':
+        'آگے عاجزی اور سستی، بزدلی اور بخل، قرض کے بوجھ، اور لوگوں کے دبانے سے پناہ مانگی گئی ہے۔',
+    'bn':
+        'বাকি অংশে অক্ষমতা ও অলসতা, ভীরুতা ও কৃপণতা, ঋণের বোঝা এবং মানুষের চাপ থেকে আশ্রয় চাওয়া হয়েছে।',
+    'fa':
+        'ادامه، پناه از ناتوانی و تنبلی، ترس و بخل، بار بدهی، و چیرگی مردم است.',
+  },
+  'duaMyselfNoteAngry': {
+    'en':
+        'The Prophet ﷺ taught these words when he saw a man overcome by anger.',
+    'ar': 'علّم النبي ﷺ هذه الكلمات حين رأى رجلاً قد اشتد به الغضب.',
+    'fr':
+        'Le Prophète ﷺ enseigna ces mots en voyant un homme submergé par la colère.',
+    'id':
+        'Nabi ﷺ mengajarkan kata-kata ini ketika melihat seorang lelaki dikuasai marah.',
+    'ms':
+        'Nabi ﷺ mengajar kata-kata ini apabila melihat seorang lelaki dikuasai marah.',
+    'zh': '先知 ﷺ 看见一个人被愤怒压倒时，教了这句话。',
+    'ru':
+        'Пророк ﷺ научил этим словам, увидев человека, которого охватил гнев.',
+    'sw': 'Mtume ﷺ alifundisha maneno haya alipomwona mtu amezidiwa na hasira.',
+    'es':
+        'El Profeta ﷺ enseñó estas palabras al ver a un hombre vencido por la ira.',
+    'de':
+        'Der Prophet ﷺ lehrte diese Worte, als er einen Mann sah, den der Zorn überwältigt hatte.',
+    'tr': 'Peygamber ﷺ öfkeye kapılmış bir adam görünce bu sözleri öğretti.',
+    'hi':
+        'नबी ﷺ ने ये शब्द तब सिखाए जब उन्होंने एक आदमी को ग़ुस्से से बेक़ाबू देखा।',
+    'ur':
+        'نبی ﷺ نے یہ کلمات اس وقت سکھائے جب انہوں نے ایک آدمی کو غصے سے مغلوب دیکھا۔',
+    'bn': 'নবী ﷺ একজন মানুষকে রাগে আচ্ছন্ন দেখে এই কথাগুলো শেখালেন।',
+    'fa':
+        'پیامبر ﷺ این کلمات را وقتی آموخت که مردی را دید خشم بر او چیره شده بود.',
+  },
+  'duaMyselfNoteAfraid': {
+    'en':
+        'Believers said this when they were warned that people had gathered against them.',
+    'ar': 'قالها المؤمنون حين حُذِّروا أن الناس قد جمعوا لهم.',
+    'fr':
+        'Des croyants dirent cela lorsqu\'on les avertit que des gens s\'étaient rassemblés contre eux.',
+    'id':
+        'Orang-orang beriman mengucapkannya ketika diperingatkan bahwa orang-orang telah berkumpul untuk menyerang mereka.',
+    'ms':
+        'Orang beriman mengucapkannya apabila diberi amaran bahawa orang ramai telah berkumpul menentang mereka.',
+    'zh': '信士们在被警告有人聚集起来对付他们时说了这句话。',
+    'ru':
+        'Верующие сказали это, когда их предупредили, что люди собрались против них.',
+    'sw':
+        'Waumini walisema hivi walipoonywa kwamba watu wamekusanyika kuwapinga.',
+    'es':
+        'Los creyentes dijeron esto cuando se les advirtió que la gente se había reunido contra ellos.',
+    'de':
+        'Gläubige sagten dies, als sie gewarnt wurden, dass sich Leute gegen sie gesammelt hatten.',
+    'tr':
+        'Müminler, insanların kendilerine karşı toplandığı uyarılınca bunu söylediler.',
+    'hi':
+        'मोमिनों ने यह तब कहा जब उन्हें चेतावनी दी गई कि लोग उनके खिलाफ जमा हो गए हैं।',
+    'ur':
+        'مومنوں نے یہ تب کہا جب انہیں خبر دی گئی کہ لوگ ان کے خلاف جمع ہو گئے ہیں۔',
+    'bn':
+        'মুমিনরা এটি বলেছিল যখন তাদের সতর্ক করা হয়েছিল যে লোকেরা তাদের বিরুদ্ধে জড়ো হয়েছে।',
+    'fa':
+        'مؤمنان این را گفتند وقتی هشدار داده شد که مردم علیه آنان گرد آمده‌اند.',
+  },
+  'duaMyselfNoteSick': {
+    'en': 'The Prophet ﷺ said this when someone in his household was ill.',
+    'ar': 'كان النبي ﷺ يقول هذا إذا مرض أحد من أهله.',
+    'fr':
+        'Le Prophète ﷺ disait ceci lorsque quelqu\'un de sa famille était malade.',
+    'id': 'Nabi ﷺ mengucapkan ini ketika ada orang di rumahnya yang sakit.',
+    'ms': 'Nabi ﷺ mengucapkan ini apabila seseorang dalam keluarganya sakit.',
+    'zh': '先知 ﷺ 在家里有人生病时念这段。',
+    'ru': 'Пророк ﷺ говорил это, когда кто-то из его семьи болел.',
+    'sw': 'Mtume ﷺ alisema hivi mtu wa nyumbani kwake alipokuwa mgonjwa.',
+    'es': 'El Profeta ﷺ decía esto cuando alguien de su casa estaba enfermo.',
+    'de': 'Der Prophet ﷺ sagte dies, wenn jemand aus seinem Haus krank war.',
+    'tr': 'Peygamber ﷺ evinden biri hastalanınca bunu söylerdi.',
+    'hi': 'नबी ﷺ यह तब पढ़ते थे जब उनके घर में कोई बीमार होता।',
+    'ur': 'نبی ﷺ یہ تب پڑھتے تھے جب ان کے گھر میں کوئی بیمار ہوتا۔',
+    'bn': 'নবী ﷺ এটি বলতেন যখন তাঁর ঘরের কেউ অসুস্থ হতেন।',
+    'fa': 'پیامبر ﷺ این را می‌گفت وقتی کسی از خانواده‌اش بیمار می‌شد.',
+  },
+  'duaMyselfNotePain': {
+    'en': 'Place your hand where it hurts.',
+    'ar': 'ضع يدك على موضع الألم.',
+    'fr': 'Posez votre main là où vous avez mal.',
+    'id': 'Letakkan tangan Anda di tempat yang sakit.',
+    'ms': 'Letakkan tangan anda di tempat yang sakit.',
+    'zh': '把手放在疼痛的地方。',
+    'ru': 'Положите руку туда, где болит.',
+    'sw': 'Weka mkono wako mahali unapohisi maumivu.',
+    'es': 'Pon la mano donde te duele.',
+    'de': 'Lege deine Hand dorthin, wo es weh tut.',
+    'tr': 'Elini acıyan yere koy.',
+    'hi': 'हाथ वहाँ रखें जहाँ दर्द हो।',
+    'ur': 'ہاتھ وہاں رکھیں جہاں درد ہو۔',
+    'bn': 'যেখানে ব্যথা, সেখানে হাত রাখুন।',
+    'fa': 'دستتان را جایی بگذارید که درد می‌کند.',
+  },
+  'duaMyselfPainThree': {
+    'en': 'Say three times',
+    'ar': 'قُلها ثلاث مرات',
+    'fr': 'Dites-le trois fois',
+    'id': 'Ucapkan tiga kali',
+    'ms': 'Ucapkan tiga kali',
+    'zh': '念三遍',
+    'ru': 'Скажите три раза',
+    'sw': 'Sema mara tatu',
+    'es': 'Dilo tres veces',
+    'de': 'Sag es dreimal',
+    'tr': 'Üç kez söyle',
+    'hi': 'तीन बार कहें',
+    'ur': 'تین بار کہیں',
+    'bn': 'তিনবার বলুন',
+    'fa': 'سه بار بگویید',
+  },
+  'duaMyselfPainSeven': {
+    'en': 'Then say seven times',
+    'ar': 'ثم قُلها سبع مرات',
+    'fr': 'Puis dites-le sept fois',
+    'id': 'Lalu ucapkan tujuh kali',
+    'ms': 'Kemudian ucapkan tujuh kali',
+    'zh': '然后念七遍',
+    'ru': 'Затем скажите семь раз',
+    'sw': 'Kisha sema mara saba',
+    'es': 'Después dilo siete veces',
+    'de': 'Dann sag es siebenmal',
+    'tr': 'Sonra yedi kez söyle',
+    'hi': 'फिर सात बार कहें',
+    'ur': 'پھر سات بار کہیں',
+    'bn': 'তারপর সাতবার বলুন',
+    'fa': 'سپس هفت بار بگویید',
+  },
+  'duaMyselfBismillah': {
+    'en': 'In the name of Allah.',
+    'ar': 'بسم الله.',
+    'fr': 'Au nom d\'Allah.',
+    'id': 'Dengan nama Allah.',
+    'ms': 'Dengan nama Allah.',
+    'zh': '奉真主之名。',
+    'ru': 'С именем Аллаха.',
+    'sw': 'Kwa jina la Mwenyezi Mungu.',
+    'es': 'En el nombre de Allah.',
+    'de': 'Im Namen Allahs.',
+    'tr': 'Allah\'ın adıyla.',
+    'hi': 'अल्लाह के नाम से।',
+    'ur': 'اللہ کے نام سے۔',
+    'bn': 'আল্লাহর নামে।',
+    'fa': 'به نام خداوند.',
+  },
+  'duaMyselfPainWords': {
+    'en':
+        'I seek refuge in Allah and in His power from the evil of what I feel and what I fear.',
+    'ar': 'أعوذ بالله وقدرته من شر ما أجد وأحاذر.',
+    'fr':
+        'Je cherche refuge auprès d\'Allah et de Sa puissance contre le mal de ce que je ressens et de ce que je redoute.',
+    'id':
+        'Aku berlindung kepada Allah dan kekuasaan-Nya dari keburukan apa yang kurasakan dan yang kuwaspadai.',
+    'ms':
+        'Aku berlindung kepada Allah dan kekuasaan-Nya daripada kejahatan apa yang kurasa dan yang kuwaspadai.',
+    'zh': '我求真主及其大能护佑，免受我所感觉和所防范之事的伤害。',
+    'ru':
+        'Я прибегаю к Аллаху и Его мощи от зла того, что чувствую и чего остерегаюсь.',
+    'sw':
+        'Najikinga kwa Mwenyezi Mungu na uwezo Wake na uovu wa ninachohisi na ninachojihadhari.',
+    'es':
+        'Me refugio en Allah y en Su poder del mal de lo que siento y de lo que temo.',
+    'de':
+        'Ich suche Schutz bei Allah und Seiner Macht vor dem Übel dessen, was ich spüre und wovor ich mich hüte.',
+    'tr':
+        'Hissettiğim ve sakındığım şeyin şerrinden Allah\'a ve kudretine sığınırım.',
+    'hi':
+        'जो मैं महसूस करता हूँ और जिससे बचता हूँ, उसकी बुराई से अल्लाह और उसकी क़ुदरत की पनाह चाहता हूँ।',
+    'ur':
+        'جو میں محسوس کرتا ہوں اور جس سے بچتا ہوں، اس کے شر سے اللہ اور اس کی قدرت کی پناہ چاہتا ہوں۔',
+    'bn':
+        'আমি যা অনুভব করি ও যা থেকে সতর্ক থাকি, তার অনিষ্ট থেকে আল্লাহ ও তাঁর ক্ষমতার আশ্রয় চাই।',
+    'fa':
+        'از شر آنچه احساس می‌کنم و از آن می‌پرهیزم، به خداوند و قدرتش پناه می‌برم.',
+  },
+  'duaMyselfNoteSayyid': {
+    'en':
+        'The Prophet ﷺ described this as the best way to ask Allah for forgiveness.',
+    'ar': 'وصف النبي ﷺ هذا بأنه أفضل ما يُستغفر به الله.',
+    'fr':
+        'Le Prophète ﷺ a décrit ceci comme la meilleure façon de demander pardon à Allah.',
+    'id': 'Nabi ﷺ menyebut ini cara terbaik meminta ampunan kepada Allah.',
+    'ms':
+        'Nabi ﷺ menyifatkan ini sebagai cara terbaik memohon ampun kepada Allah.',
+    'zh': '先知 ﷺ 说，这是向真主求饶恕最好的方式。',
+    'ru': 'Пророк ﷺ назвал это лучшим способом просить у Аллаха прощения.',
+    'sw':
+        'Mtume ﷺ alieleza hii kuwa njia bora ya kumwomba Mwenyezi Mungu msamaha.',
+    'es':
+        'El Profeta ﷺ describió esto como la mejor forma de pedir perdón a Allah.',
+    'de':
+        'Der Prophet ﷺ beschrieb dies als die beste Weise, Allah um Vergebung zu bitten.',
+    'tr':
+        'Peygamber ﷺ bunu Allah\'tan bağışlanma dilemenin en üstün yolu olarak anlattı.',
+    'hi': 'नबी ﷺ ने इसे अल्लाह से माफ़ी माँगने का सबसे अच्छा तरीक़ा बताया।',
+    'ur': 'نبی ﷺ نے اسے اللہ سے مغفرت مانگنے کا بہترین طریقہ بتایا۔',
+    'bn': 'নবী ﷺ এটিকে আল্লাহর কাছে ক্ষমা চাওয়ার সর্বোত্তম উপায় বলেছেন।',
+    'fa': 'پیامبر ﷺ این را بهترین راه آمرزش خواستن از خداوند دانست.',
+  },
+  'duaMyselfNoteSayyidMore': {
+    'en':
+        'Whoever says it during the day with firm faith in it, and dies that day before evening, will be among the people of Paradise. Whoever says it at night with firm faith in it, and dies before morning, will be among the people of Paradise.',
+    'ar':
+        'من قالها في النهار موقنًا بها فمات من يومه قبل أن يمسي فهو من أهل الجنة. ومن قالها في الليل موقنًا بها فمات قبل أن يصبح فهو من أهل الجنة.',
+    'fr':
+        'Quiconque la dit le jour avec une foi ferme, et meurt ce jour-là avant le soir, sera parmi les gens du Paradis. Quiconque la dit la nuit avec une foi ferme, et meurt avant le matin, sera parmi les gens du Paradis.',
+    'id':
+        'Siapa yang mengucapkannya di siang hari dengan keyakinan, lalu meninggal hari itu sebelum sore, ia termasuk penghuni surga. Siapa yang mengucapkannya di malam hari dengan keyakinan, lalu meninggal sebelum pagi, ia termasuk penghuni surga.',
+    'ms':
+        'Sesiapa yang membacanya pada siang hari dengan yakin, lalu meninggal hari itu sebelum petang, dia termasuk ahli syurga. Sesiapa yang membacanya pada malam hari dengan yakin, lalu meninggal sebelum pagi, dia termasuk ahli syurga.',
+    'zh': '谁在白天确信地念它，并在当晚之前去世，谁就属于天堂的人。谁在夜间确信地念它，并在清晨之前去世，谁就属于天堂的人。',
+    'ru':
+        'Кто скажет это днём с твёрдой верой и умрёт в тот день до вечера, будет из обитателей Рая. Кто скажет это ночью с твёрдой верой и умрёт до утра, будет из обитателей Рая.',
+    'sw':
+        'Atakayesema hii mchana akiwa na yakini, kisha akafa siku hiyo kabla ya jioni, atakuwa miongoni mwa watu wa Peponi. Atakayesema hii usiku akiwa na yakini, kisha akafa kabla ya asubuhi, atakuwa miongoni mwa watu wa Peponi.',
+    'es':
+        'Quien la diga de día con fe firme y muera ese día antes de la tarde estará entre la gente del Paraíso. Quien la diga de noche con fe firme y muera antes de la mañana estará entre la gente del Paraíso.',
+    'de':
+        'Wer es am Tag mit fester Überzeugung spricht und an diesem Tag vor dem Abend stirbt, gehört zu den Leuten des Paradieses. Wer es nachts mit fester Überzeugung spricht und vor dem Morgen stirbt, gehört zu den Leuten des Paradieses.',
+    'tr':
+        'Kim onu gündüz, ona kesin inanarak söyler ve o gün akşamdan önce ölürse cennet ehline dahil olur. Kim onu gece, ona kesin inanarak söyler ve sabah olmadan ölürse cennet ehline dahil olur.',
+    'hi':
+        'जो इसे दिन में पक्के यक़ीन के साथ कहे और उस दिन शाम से पहले मर जाए, वह जन्नत वालों में से होगा। जो इसे रात में पक्के यक़ीन के साथ कहे और सुबह से पहले मर जाए, वह जन्नत वालों में से होगा।',
+    'ur':
+        'جو اسے دن میں پختہ یقین کے ساتھ کہے اور اسی دن شام سے پہلے مر جائے، وہ جنت والوں میں سے ہوگا۔ جو اسے رات میں پختہ یقین کے ساتھ کہے اور صبح سے پہلے مر جائے، وہ جنت والوں میں سے ہوگا۔',
+    'bn':
+        'যে এটি দিনে দৃঢ় বিশ্বাস নিয়ে বলে এবং সেই দিন সন্ধ্যার আগে মারা যায়, সে জান্নাতের লোকদের অন্তর্ভুক্ত হবে। যে এটি রাতে দৃঢ় বিশ্বাস নিয়ে বলে এবং সকালের আগে মারা যায়, সে জান্নাতের লোকদের অন্তর্ভুক্ত হবে।',
+    'fa':
+        'هر کس آن را در روز با یقین بگوید و همان روز پیش از شب بمیرد، از اهل بهشت است. هر کس آن را در شب با یقین بگوید و پیش از صبح بمیرد، از اهل بهشت است.',
+  },
+  'duaMyselfNoteForgiveness': {
+    'en':
+        'The Prophet ﷺ said that he sought Allah\'s forgiveness and turned to Him more than seventy times a day.',
+    'ar': 'قال النبي ﷺ إنه يستغفر الله ويتوب إليه في اليوم أكثر من سبعين مرة.',
+    'fr':
+        'Le Prophète ﷺ a dit qu\'il demandait pardon à Allah et revenait à Lui plus de soixante-dix fois par jour.',
+    'id':
+        'Nabi ﷺ bersabda bahwa beliau memohon ampunan Allah dan bertobat kepada-Nya lebih dari tujuh puluh kali sehari.',
+    'ms':
+        'Nabi ﷺ bersabda bahawa Baginda memohon ampun kepada Allah dan bertaubat kepada-Nya lebih daripada tujuh puluh kali sehari.',
+    'zh': '先知 ﷺ 说，他每天向真主求饶恕并向他忏悔七十多次。',
+    'ru':
+        'Пророк ﷺ сказал, что просит у Аллаха прощения и обращается к Нему с покаянием более семидесяти раз в день.',
+    'sw':
+        'Mtume ﷺ alisema kuwa anamwomba Mwenyezi Mungu msamaha na kumtubsia zaidi ya mara sabini kwa siku.',
+    'es':
+        'El Profeta ﷺ dijo que pedía perdón a Allah y volvía a Él más de setenta veces al día.',
+    'de':
+        'Der Prophet ﷺ sagte, dass er Allah mehr als siebzigmal am Tag um Vergebung bitte und zu Ihm umkehre.',
+    'tr':
+        'Peygamber ﷺ günde yetmişten fazla Allah\'tan bağışlanma dilediğini ve O\'na tövbe ettiğini söyledi.',
+    'hi':
+        'नबी ﷺ ने कहा कि वे दिन में सत्तर से ज़्यादा बार अल्लाह से माफ़ी माँगते और उसकी ओर लौटते हैं।',
+    'ur':
+        'نبی ﷺ نے فرمایا کہ وہ دن میں ستر سے زیادہ بار اللہ سے مغفرت مانگتے اور اس کی طرف توبہ کرتے ہیں۔',
+    'bn':
+        'নবী ﷺ বলেছেন, তিনি দিনে সত্তরবারের বেশি আল্লাহর ক্ষমা চান এবং তাঁর কাছে তওবা করেন।',
+    'fa':
+        'پیامبر ﷺ فرمود که در روز بیش از هفتاد بار از خداوند آمرزش می‌خواهد و به سوی او توبه می‌کند.',
+  },
+  'duaMyselfNoteDebt': {
+    'en':
+        'This asks Allah for refuge from the burden of debt, among other hardships. It is not a promise that a debt will be paid.',
+    'ar':
+        'هذا استعاذة بالله من ضَلَع الدَّين، مع شدائد أخرى. وليس وعدًا بأن الدين سيُقضى.',
+    'fr':
+        'Ceci demande à Allah protection contre le poids de la dette, parmi d\'autres épreuves. Ce n\'est pas une promesse que la dette sera payée.',
+    'id':
+        'Ini memohon perlindungan Allah dari beban utang, di antara kesulitan lain. Ini bukan janji bahwa utang akan lunas.',
+    'ms':
+        'Ini memohon perlindungan Allah daripada beban hutang, antara kesusahan lain. Ini bukan janji bahawa hutang akan selesai.',
+    'zh': '这是在其他困苦之中，向真主求护佑免于债务的重压。它不是债务一定还清的许诺。',
+    'ru':
+        'Это просьба об убежище у Аллаха от бремени долга среди других тягот. Это не обещание, что долг будет выплачен.',
+    'sw':
+        'Hii ni kuomba hifadhi kwa Mwenyezi Mungu dhidi ya mzigo wa deni, pamoja na matatizo mengine. Si ahadi kwamba deni litalipwa.',
+    'es':
+        'Esto pide a Allah refugio frente a la carga de la deuda, entre otras dificultades. No es una promesa de que la deuda se pagará.',
+    'de':
+        'Das bittet Allah um Schutz vor der Last der Schulden, neben anderen Nöten. Es ist kein Versprechen, dass eine Schuld beglichen wird.',
+    'tr':
+        'Bu, başka sıkıntılarla birlikte borç yükünden Allah\'a sığınmadır. Borcun ödeneceğine dair bir söz değildir.',
+    'hi':
+        'यह दूसरे कष्टों के साथ क़र्ज़ के बोझ से अल्लाह की पनाह माँगता है। यह वादा नहीं कि क़र्ज़ चुका दिया जाएगा।',
+    'ur':
+        'یہ دوسری تکلیفوں کے ساتھ قرض کے بوجھ سے اللہ کی پناہ مانگتا ہے۔ یہ وعدہ نہیں کہ قرض ادا ہو جائے گا۔',
+    'bn':
+        'এটি অন্য কষ্টের সঙ্গে ঋণের বোঝা থেকে আল্লাহর আশ্রয় চায়। এটি প্রতিশ্রুতি নয় যে ঋণ শোধ হয়ে যাবে।',
+    'fa':
+        'این در کنار سختی‌های دیگر، پناه خواستن از خداوند در برابر بار بدهی است. وعده نیست که بدهی پرداخت شود.',
+  },
+  'duaMyselfNoteGuidance': {
+    'en':
+        'The Prophet ﷺ told \'Ali to picture guidance as finding the right road, and steadfastness as an arrow flying straight.',
+    'ar':
+        'قال النبي ﷺ لعلي أن يتصوّر الهدى كهداية الطريق، والسداد كسداد السهم.',
+    'fr':
+        'Le Prophète ﷺ dit à Ali de voir la guidance comme trouver le bon chemin, et la justesse comme une flèche qui file droit.',
+    'id':
+        'Nabi ﷺ menyuruh Ali membayangkan petunjuk seperti menemukan jalan yang benar, dan ketepatan seperti anak panah yang melesat lurus.',
+    'ms':
+        'Nabi ﷺ menyuruh Ali membayangkan petunjuk seperti menemui jalan yang betul, dan ketepatan seperti anak panah yang terbang lurus.',
+    'zh': '先知 ﷺ 告诉阿里：想到引导时，想着找对道路；想到端正时，想着箭笔直飞出。',
+    'ru':
+        'Пророк ﷺ сказал Али представлять руководство как верную дорогу, а твёрдость — как стрелу, летящую прямо.',
+    'sw':
+        'Mtume ﷺ alimwambia Ali afikirie uongofu kama kupata njia sahihi, na unyofu kama mshale unaoruka sawa.',
+    'es':
+        'El Profeta ﷺ le dijo a Ali que imagine la guía como encontrar el camino correcto, y la firmeza como una flecha que vuela recta.',
+    'de':
+        'Der Prophet ﷺ sagte Ali, er solle Leitung als den richtigen Weg sehen und Geradheit als einen Pfeil, der gerade fliegt.',
+    'tr':
+        'Peygamber ﷺ Ali\'ye, hidayeti doğru yolu bulmak, istikameti de düz giden bir ok gibi düşünmesini söyledi.',
+    'hi':
+        'नबी ﷺ ने अली से कहा कि हिदायत को सही रास्ता पाने जैसा समझें, और सीधे रहने को सीधे उड़ते तीर जैसा।',
+    'ur':
+        'نبی ﷺ نے علی سے کہا کہ ہدایت کو صحیح راستہ پانے جیسا سمجھیں، اور سیدھے رہنے کو سیدھے اڑتے تیر جیسا۔',
+    'bn':
+        'নবী ﷺ আলিকে বললেন, হিদায়াতকে সঠিক পথ পাওয়ার মতো ভাবতে, আর স্থিরতাকে সোজা উড়ে যাওয়া তীরের মতো।',
+    'fa':
+        'پیامبر ﷺ به علی گفت هدایت را مانند یافتن راه درست ببیند، و استقامت را مانند تیری که راست می‌رود.',
+  },
+  'duaMyselfNoteProvision': {
+    'en':
+        '\'Ali, may Allah be pleased with him, taught this to someone who could not meet a payment he owed.',
+    'ar': 'علّمها علي رضي الله عنه لمن لم يستطع وفاء ما عليه.',
+    'fr':
+        'Ali, qu\'Allah l\'agrée, enseigna ceci à quelqu\'un qui ne pouvait pas payer ce qu\'il devait.',
+    'id':
+        'Ali, semoga Allah meridainya, mengajarkan ini kepada orang yang tidak mampu membayar kewajibannya.',
+    'ms':
+        'Ali, semoga Allah meredainya, mengajar ini kepada orang yang tidak mampu menjelaskan bayaran yang terhutang.',
+    'zh': '阿里（愿真主喜悦他）把这段教给了一个还不起所欠款项的人。',
+    'ru':
+        'Али, да будет доволен им Аллах, научил этому того, кто не мог выплатить свой долг.',
+    'sw':
+        'Ali, Allah amridhie, alimfundisha mtu ambaye hakuweza kulipa deni alilodaiwa.',
+    'es':
+        'Ali, que Allah esté complacido con él, enseñó esto a alguien que no podía pagar lo que debía.',
+    'de':
+        'Ali, möge Allah mit ihm zufrieden sein, lehrte dies jemanden, der eine geschuldete Zahlung nicht leisten konnte.',
+    'tr':
+        'Ali, Allah ondan razı olsun, bunu ödemesi gereken borcu karşılayamayan birine öğretti.',
+    'hi':
+        'अली, अल्लाह उनसे राज़ी हो, ने यह उसे सिखाया जो अपनी देनी पूरी नहीं कर पा रहा था।',
+    'ur':
+        'علی رضی اللہ عنہ نے یہ اسے سکھایا جو اپنی ادائیگی پوری نہیں کر پا رہا تھا۔',
+    'bn':
+        'আলি রাদিয়াল্লাহু আনহু এটি তাকে শেখালেন যে তার পাওনা পরিশোধ করতে পারছিল না।',
+    'fa':
+        'علی، خداوند از او خشنود باد، این را به کسی آموخت که نمی‌توانست بدهی‌اش را بپردازد.',
+  },
+  'duaMyselfNoteProtection': {
+    'en':
+        'The Prophet ﷺ said that whoever says this on arriving somewhere is not harmed until they leave that place.',
+    'ar':
+        'قال النبي ﷺ إن من قال هذا حين ينزل منزلاً لا يضره شيء حتى يرتحل منه.',
+    'fr':
+        'Le Prophète ﷺ a dit que celui qui dit ceci en arrivant quelque part n\'est pas atteint par un mal jusqu\'à ce qu\'il reparte.',
+    'id':
+        'Nabi ﷺ bersabda bahwa siapa yang mengucapkan ini saat tiba di suatu tempat tidak akan ditimpa mudarat sampai ia pergi dari sana.',
+    'ms':
+        'Nabi ﷺ bersabda bahawa sesiapa yang membaca ini apabila tiba di suatu tempat tidak akan ditimpa mudarat sehingga dia beredar dari situ.',
+    'zh': '先知 ﷺ 说，谁到达一处时念这段，直到离开都不会受到伤害。',
+    'ru':
+        'Пророк ﷺ сказал, что кто скажет это, остановившись где-то, тому ничто не повредит, пока он не покинет это место.',
+    'sw':
+        'Mtume ﷺ alisema kwamba atakayesema hii anapofika mahali hapati madhara mpaka aondoke hapo.',
+    'es':
+        'El Profeta ﷺ dijo que quien diga esto al llegar a un lugar no sufrirá daño hasta que se marche.',
+    'de':
+        'Der Prophet ﷺ sagte, dass dem, der dies beim Ankommen an einem Ort spricht, nichts schadet, bis er wieder aufbricht.',
+    'tr':
+        'Peygamber ﷺ, bir yere varınca bunu söyleyen kimseye oradan ayrılana kadar bir şeyin zarar vermeyeceğini söyledi.',
+    'hi':
+        'नबी ﷺ ने कहा कि जो कहीं पहुँचकर यह कहे, वहाँ से जाने तक उसे कोई नुक़सान नहीं पहुँचता।',
+    'ur':
+        'نبی ﷺ نے فرمایا کہ جو کہیں پہنچ کر یہ کہے، وہاں سے روانہ ہونے تک اسے کوئی نقصان نہیں پہنچتا۔',
+    'bn':
+        'নবী ﷺ বলেছেন, যে কোথাও পৌঁছে এটি বলে, সেখান থেকে না যাওয়া পর্যন্ত তার কোনো ক্ষতি হয় না।',
+    'fa':
+        'پیامبر ﷺ فرمود هر کس هنگام رسیدن به جایی این را بگوید، تا از آنجا نرود چیزی به او زیان نمی‌رساند.',
+  },
+  'duaMyselfNoteHereafter': {
+    'en':
+        'Anas reported that this was the supplication the Prophet ﷺ made most often.',
+    'ar': 'روى أنس أن هذا كان أكثر دعاء النبي ﷺ.',
+    'fr':
+        'Anas a rapporté que c\'était l\'invocation que le Prophète ﷺ faisait le plus souvent.',
+    'id':
+        'Anas meriwayatkan bahwa ini adalah doa yang paling sering diucapkan Nabi ﷺ.',
+    'ms':
+        'Anas meriwayatkan bahawa ini ialah doa yang paling kerap dibaca oleh Nabi ﷺ.',
+    'zh': '艾奈斯传述，这是先知 ﷺ 念得最多的祈祷。',
+    'ru':
+        'Анас передал, что это было дуа, которое Пророк ﷺ произносил чаще всего.',
+    'sw': 'Anas alisimulia kwamba hii ndiyo dua ambayo Mtume ﷺ alisema zaidi.',
+    'es':
+        'Anas transmitió que esta era la súplica que el Profeta ﷺ hacía con más frecuencia.',
+    'de':
+        'Anas berichtete, dass dies das Bittgebet war, das der Prophet ﷺ am häufigsten sprach.',
+    'tr':
+        'Enes, bunun Peygamber ﷺ\'in en çok yaptığı dua olduğunu rivayet etti.',
+    'hi': 'अनस ने बताया कि यह वह दुआ थी जो नबी ﷺ सबसे ज़्यादा पढ़ते थे।',
+    'ur': 'انس نے بتایا کہ یہ وہ دعا تھی جو نبی ﷺ سب سے زیادہ مانگتے تھے۔',
+    'bn': 'আনাস বর্ণনা করেছেন, এটি সেই দোয়া যা নবী ﷺ সবচেয়ে বেশি করতেন।',
+    'fa': 'انس روایت کرد که این دعایی بود که پیامبر ﷺ بیش از همه می‌گفت.',
   },
   'duaMyselfEverythingHint': {
     'en': 'The 99 names, then each du\'a, on one scrolling page.',
@@ -4156,7 +4986,8 @@ const Map<String, Map<String, String>> _kStrings = {
     'ru': '99 имён, затем каждая дуа, на одной прокручиваемой странице.',
     'sw': 'Majina 99, kisha kila dua, kwenye ukurasa mmoja unaosogea.',
     'es': 'Los 99 nombres, luego cada dua, en una página que se desplaza.',
-    'de': 'Die 99 Namen, dann jedes Bittgebet, auf einer Seite, die weiterläuft.',
+    'de':
+        'Die 99 Namen, dann jedes Bittgebet, auf einer Seite, die weiterläuft.',
     'tr': '99 isim, sonra her dua, kendi kendine kayan tek sayfada.',
     'hi': '99 नाम, फिर हर दुआ, एक पन्ने पर जो खुद नीचे जाता है।',
     'ur': '99 نام، پھر ہر دعا، ایک صفحے پر جو خود نیچے جاتا ہے۔',
@@ -4266,7 +5097,8 @@ const Map<String, Map<String, String>> _kStrings = {
     'fa': 'در نام‌های خدا بیندیش',
   },
   'duaMyselfReflectBeforeHint': {
-    'en': 'Do this before each du\'a. Turn it off to open the du\'a right away.',
+    'en':
+        'Do this before each du\'a. Turn it off to open the du\'a right away.',
     'ar': 'يظهر قبل كل دعاء. أوقفها لفتح الدعاء مباشرة.',
     'fr': 'Avant chaque doua. Désactivez pour ouvrir la doua tout de suite.',
     'id': 'Sebelum setiap doa. Matikan untuk langsung membuka doa.',
@@ -4299,22 +5131,142 @@ const Map<String, Map<String, String>> _kStrings = {
     'bn': 'আরবি দেখান',
     'fa': 'عربی را نشان بده',
   },
+  'duaMyselfGuidedArabicHint': {
+    'en': 'On the guided du\'a.',
+    'ar': 'في الدعاء الموجَّه.',
+    'fr': 'Sur la doua guidée.',
+    'id': 'Pada doa terpandu.',
+    'ms': 'Pada doa berpandu.',
+    'zh': '在引导祈祷上。',
+    'ru': 'В дуа с подсказками.',
+    'sw': 'Kwenye dua inayoongozwa.',
+    'es': 'En la dua guiada.',
+    'de': 'Beim geführten Bittgebet.',
+    'tr': 'Yönlendirmeli duada.',
+    'hi': 'मार्गदर्शित दुआ पर।',
+    'ur': 'رہنمائی والی دعا پر۔',
+    'bn': 'পরিচালিত দোয়ায়।',
+    'fa': 'در دعای راهنما.',
+  },
   'duaMyselfIndividualArabicHint': {
-    'en': 'On each du\'a. The words still scroll.',
-    'ar': 'في كل دعاء. ويبقى النص يتحرك.',
-    'fr': 'Sur chaque doua. Les mots défilent toujours.',
-    'id': 'Pada setiap doa. Kata-katanya tetap bergulir.',
-    'ms': 'Pada setiap doa. Perkataan tetap bergerak.',
-    'zh': '在每一句祈祷上。文字仍然滚动。',
-    'ru': 'В каждой дуа. Слова всё равно прокручиваются.',
-    'sw': 'Kwenye kila dua. Maneno yanaendelea kusogea.',
-    'es': 'En cada dua. Las palabras siguen desplazándose.',
-    'de': 'Bei jedem Bittgebet. Die Worte gleiten weiter.',
-    'tr': 'Her duada. Sözler yine kayar.',
-    'hi': 'हर दुआ पर। शब्द फिर भी स्क्रॉल होते हैं।',
-    'ur': 'ہر دعا پر۔ الفاظ پھر بھی چلتے رہتے ہیں۔',
-    'bn': 'প্রতিটি দোয়ায়। কথাগুলো তবুও সরে।',
-    'fa': 'در هر دعا. واژه‌ها همچنان می‌لغزند.',
+    'en': 'On each individual du\'a.',
+    'ar': 'في كل دعاء واحد.',
+    'fr': 'Sur chaque doua individuelle.',
+    'id': 'Pada setiap doa satu per satu.',
+    'ms': 'Pada setiap doa satu persatu.',
+    'zh': '在每一段单独的祈祷上。',
+    'ru': 'В каждом отдельном дуа.',
+    'sw': 'Kwenye kila dua moja.',
+    'es': 'En cada dua individual.',
+    'de': 'Bei jedem einzelnen Bittgebet.',
+    'tr': 'Her tek duada.',
+    'hi': 'हर अलग दुआ पर।',
+    'ur': 'ہر الگ دعا پر۔',
+    'bn': 'প্রতিটি আলাদা দোয়ায়।',
+    'fa': 'در هر دعای جدا.',
+  },
+  'duaMyselfShowAmeen': {
+    'en': 'Show Ameen',
+    'ar': 'أظهِر آمين',
+    'fr': 'Afficher Amine',
+    'id': 'Tampilkan Amin',
+    'ms': 'Tunjukkan Amin',
+    'zh': '显示阿敏',
+    'ru': 'Показывать аминь',
+    'sw': 'Onyesha Amina',
+    'es': 'Mostrar Amén',
+    'de': 'Amin anzeigen',
+    'tr': 'Amin\'i göster',
+    'hi': 'आमीन दिखाएँ',
+    'ur': 'آمین دکھائیں',
+    'bn': 'আমিন দেখান',
+    'fa': 'آمین را نشان بده',
+  },
+  'duaMyselfShowAmeenHint': {
+    'en': 'The Ameen button is shown on each du\'a.',
+    'ar': 'يظهر زر آمين على كل دعاء.',
+    'fr': 'Le bouton Amine est affiché sur chaque invocation.',
+    'id': 'Tombol Amin ditampilkan pada setiap doa.',
+    'ms': 'Butang Amin dipaparkan pada setiap doa.',
+    'zh': '每条祈祷上都会显示阿敏按钮。',
+    'ru': 'Кнопка «Аминь» показывается на каждой дуа.',
+    'sw': 'Kitufe cha Amina kinaonyeshwa kwenye kila dua.',
+    'es': 'El botón Amén se muestra en cada súplica.',
+    'de': 'Der Amin-Knopf wird bei jedem Bittgebet angezeigt.',
+    'tr': 'Amin düğmesi her duada gösterilir.',
+    'hi': 'हर दुआ पर आमीन बटन दिखता है।',
+    'ur': 'ہر دعا پر آمین کا بٹن دکھائی دیتا ہے۔',
+    'bn': 'প্রতিটি দোয়ায় আমিন বোতাম দেখানো হয়।',
+    'fa': 'دکمهٔ آمین در هر دعا نشان داده می‌شود.',
+  },
+  'duaMyselfLength': {
+    'en': 'How long each du\'a stays',
+    'ar': 'مدة بقاء كل دعاء',
+    'fr': 'Durée de chaque invocation',
+    'id': 'Lama setiap doa',
+    'ms': 'Tempoh setiap doa',
+    'zh': '每条祈祷的时长',
+    'ru': 'Длительность каждой дуа',
+    'sw': 'Muda wa kila dua',
+    'es': 'Duración de cada súplica',
+    'de': 'Dauer jedes Bittgebets',
+    'tr': 'Her duanın süresi',
+    'hi': 'हर दुआ कितनी देर रहे',
+    'ur': 'ہر دعا کتنی دیر رہے',
+    'bn': 'প্রতিটি দোয়া কতক্ষণ থাকবে',
+    'fa': 'مدت هر دعا',
+  },
+  'duaMyselfLengthHint': {
+    'en': 'For a single du\'a. The heart fills over this time.',
+    'ar': 'للدعاء المفرد. يمتلئ القلب خلال هذه المدة.',
+    'fr': 'Pour une invocation seule. Le cœur se remplit pendant ce temps.',
+    'id': 'Untuk satu doa. Hati terisi selama waktu ini.',
+    'ms': 'Untuk satu doa. Hati terisi sepanjang masa ini.',
+    'zh': '用于单条祈祷。心形会在这段时间内逐渐充满。',
+    'ru': 'Для отдельной дуа. За это время сердце наполняется.',
+    'sw': 'Kwa dua moja. Moyo hujaa katika muda huu.',
+    'es':
+        'Para una súplica individual. El corazón se llena durante este tiempo.',
+    'de': 'Für ein einzelnes Bittgebet. In dieser Zeit füllt sich das Herz.',
+    'tr': 'Tek bir dua için. Kalp bu sürede dolar.',
+    'hi': 'एक अकेली दुआ के लिए। इस समय में दिल भरता है।',
+    'ur': 'ایک اکیلی دعا کے لیے۔ اس وقت میں دل بھر جاتا ہے۔',
+    'bn': 'একক দোয়ার জন্য। এই সময়ে হৃদয় ভরে ওঠে।',
+    'fa': 'برای یک دعای تکی. قلب در این مدت پر می‌شود.',
+  },
+  'duaMyselfSeconds30': {
+    'en': '30 seconds',
+    'ar': '30 ثانية',
+    'fr': '30 secondes',
+    'id': '30 detik',
+    'ms': '30 saat',
+    'zh': '30 秒',
+    'ru': '30 секунд',
+    'sw': 'Sekunde 30',
+    'es': '30 segundos',
+    'de': '30 Sekunden',
+    'tr': '30 saniye',
+    'hi': '30 सेकंड',
+    'ur': '30 سیکنڈ',
+    'bn': '৩০ সেকেন্ড',
+    'fa': '۳۰ ثانیه',
+  },
+  'duaMyselfMinute1': {
+    'en': '1 minute',
+    'ar': 'دقيقة واحدة',
+    'fr': '1 minute',
+    'id': '1 menit',
+    'ms': '1 minit',
+    'zh': '1 分钟',
+    'ru': '1 минута',
+    'sw': 'Dakika 1',
+    'es': '1 minuto',
+    'de': '1 Minute',
+    'tr': '1 dakika',
+    'hi': '1 मिनट',
+    'ur': '1 منٹ',
+    'bn': '১ মিনিট',
+    'fa': '۱ دقیقه',
   },
   'duaMyselfHideAmeen': {
     'en': 'Hide Ameen',
@@ -4334,21 +5286,21 @@ const Map<String, Map<String, String>> _kStrings = {
     'fa': 'آمین را پنهان کن',
   },
   'duaMyselfHideAmeenHint': {
-    'en': 'The du\'a stays until the time ends.',
-    'ar': 'تبقى الدعاء حتى ينتهي الوقت.',
-    'fr': 'La doua reste jusqu\'à la fin du temps.',
-    'id': 'Doa tetap sampai waktunya habis.',
-    'ms': 'Doa kekal sehingga masa tamat.',
-    'zh': '祈祷会留到时间结束。',
-    'ru': 'Дуа остаётся, пока время не кончится.',
-    'sw': 'Dua inabaki hadi muda uishe.',
-    'es': 'La dua se queda hasta que acaba el tiempo.',
-    'de': 'Das Bittgebet bleibt, bis die Zeit vorbei ist.',
-    'tr': 'Dua, süre bitene kadar kalır.',
-    'hi': 'दुआ समय खत्म होने तक रहती है।',
-    'ur': 'دعا وقت ختم ہونے تک رہتی ہے۔',
-    'bn': 'দোয়া সময় শেষ না হওয়া পর্যন্ত থাকে।',
-    'fa': 'دعا تا پایان وقت می‌ماند.',
+    'en': 'The Ameen button is hidden. You can still go back.',
+    'ar': 'يُخفى زر آمين. يمكنك الرجوع.',
+    'fr': 'Le bouton Amine est masqué. Vous pouvez quand même revenir.',
+    'id': 'Tombol Amin disembunyikan. Anda tetap bisa kembali.',
+    'ms': 'Butang Amin disembunyikan. Anda masih boleh kembali.',
+    'zh': '阿敏按钮会隐藏。你仍然可以返回。',
+    'ru': 'Кнопка «Аминь» скрыта. Вернуться всё равно можно.',
+    'sw': 'Kitufe cha Amina kinafichwa. Bado unaweza kurudi.',
+    'es': 'El botón Amin se oculta. Aun puedes volver.',
+    'de': 'Der Amin-Knopf wird ausgeblendet. Zurückgehen geht trotzdem.',
+    'tr': 'Amin düğmesi gizlenir. Yine de geri dönebilirsin.',
+    'hi': 'आमीन बटन छिप जाता है। आप फिर भी वापस जा सकते हैं।',
+    'ur': 'آمین کا بٹن چھپ جاتا ہے۔ آپ پھر بھی واپس جا سکتے ہیں۔',
+    'bn': 'আমিন বোতাম লুকানো থাকে। আপনি তবু ফিরে যেতে পারেন।',
+    'fa': 'دکمهٔ آمین پنهان می‌شود. باز هم می‌توانید برگردید.',
   },
   'duaMyselfOpeningTitle': {
     'en': 'A recommended way to begin',
@@ -4368,21 +5320,35 @@ const Map<String, Map<String, String>> _kStrings = {
     'fa': 'راهی پیشنهادی برای آغاز',
   },
   'duaMyselfOpeningBody': {
-    'en': 'Praise Allah and call upon Him by His names, then send blessings on the Prophet. This is a recommended way to start, not something you must do.',
-    'ar': 'احمد الله وناده بأسمائه، ثم صلّ على النبي. هذه طريقة مستحبة للبداية، وليست صيغة واجبة.',
-    'fr': 'Loue Allah et appelle-Le par Ses noms, puis prie sur le Prophète. C\'est une façon recommandée de commencer, pas une formule obligatoire.',
-    'id': 'Puji Allah dan seru-Nya dengan nama-nama-Nya, lalu berselawat kepada Nabi. Ini cara yang dianjurkan untuk memulai, bukan rumusan yang wajib.',
-    'ms': 'Puji Allah dan seru-Nya dengan nama-nama-Nya, kemudian selawat kepada Nabi. Ini cara yang dianjurkan untuk bermula, bukan formula yang wajib.',
+    'en':
+        'Praise Allah and call upon Him by His names, then send blessings on the Prophet. This is a recommended way to start, not something you must do.',
+    'ar':
+        'احمد الله وناده بأسمائه، ثم صلّ على النبي. هذه طريقة مستحبة للبداية، وليست صيغة واجبة.',
+    'fr':
+        'Loue Allah et appelle-Le par Ses noms, puis prie sur le Prophète. C\'est une façon recommandée de commencer, pas une formule obligatoire.',
+    'id':
+        'Puji Allah dan seru-Nya dengan nama-nama-Nya, lalu berselawat kepada Nabi. Ini cara yang dianjurkan untuk memulai, bukan rumusan yang wajib.',
+    'ms':
+        'Puji Allah dan seru-Nya dengan nama-nama-Nya, kemudian selawat kepada Nabi. Ini cara yang dianjurkan untuk bermula, bukan formula yang wajib.',
     'zh': '赞美真主，以他的尊名呼唤他，然后祝福先知。这是建议的开始方式，不是必须的格式。',
-    'ru': 'Восхвали Аллаха и воззови к Нему по Его именам, затем попроси благословения Пророку. Так рекомендуют начинать. Это не обязательная формула.',
-    'sw': 'Msifu Mwenyezi Mungu na umwombe kwa majina Yake, kisha swali Nabii. Hii ni njia inayopendekezwa kuanza, si kanuni ya lazima.',
-    'es': 'Alaba a Allah e invócalo por Sus nombres, luego pide bendiciones para el Profeta. Es una forma recomendada de empezar, no una fórmula obligatoria.',
-    'de': 'Lobe Allah und rufe Ihn mit Seinen Namen an, dann bitte um Segen für den Propheten. So beginnt man empfohlen. Es ist keine Pflichtformel.',
-    'tr': 'Allah\'a hamd et ve O\'na isimleriyle dua et, sonra Peygamber\'e salat et. Bu, başlamak için tavsiye edilen bir yoldur, zorunlu bir kalıp değildir.',
-    'hi': 'अल्लाह की प्रशंसा करो और उसके नामों से उसे पुकारो, फिर नबी पर दरूद भेजो। यह शुरू करने का सुझाया तरीका है, कोई ज़रूरी फ़ॉर्मूला नहीं।',
-    'ur': 'اللہ کی حمد کرو اور اس کے ناموں سے اسے پکارو، پھر نبی پر درود بھیجو۔ یہ شروع کرنے کا پسندیدہ طریقہ ہے، کوئی لازمی طریقہ نہیں۔',
-    'bn': 'আল্লাহর প্রশংসা করুন এবং তাঁর নামে তাঁকে ডাকুন, তারপর নবীর উপর দরুদ পাঠান। এটি শুরু করার একটি সুপারিশ, বাধ্যতামূলক কোনো নিয়ম নয়।',
-    'fa': 'خدا را ستایش کن و او را با نام‌هایش بخوان، سپس بر پیامبر درود بفرست. این راهی پیشنهادی برای آغاز است، نه یک قالب واجب.',
+    'ru':
+        'Восхвали Аллаха и воззови к Нему по Его именам, затем попроси благословения Пророку. Так рекомендуют начинать. Это не обязательная формула.',
+    'sw':
+        'Msifu Mwenyezi Mungu na umwombe kwa majina Yake, kisha swali Nabii. Hii ni njia inayopendekezwa kuanza, si kanuni ya lazima.',
+    'es':
+        'Alaba a Allah e invócalo por Sus nombres, luego pide bendiciones para el Profeta. Es una forma recomendada de empezar, no una fórmula obligatoria.',
+    'de':
+        'Lobe Allah und rufe Ihn mit Seinen Namen an, dann bitte um Segen für den Propheten. So beginnt man empfohlen. Es ist keine Pflichtformel.',
+    'tr':
+        'Allah\'a hamd et ve O\'na isimleriyle dua et, sonra Peygamber\'e salat et. Bu, başlamak için tavsiye edilen bir yoldur, zorunlu bir kalıp değildir.',
+    'hi':
+        'अल्लाह की प्रशंसा करो और उसके नामों से उसे पुकारो, फिर नबी पर दरूद भेजो। यह शुरू करने का सुझाया तरीका है, कोई ज़रूरी फ़ॉर्मूला नहीं।',
+    'ur':
+        'اللہ کی حمد کرو اور اس کے ناموں سے اسے پکارو، پھر نبی پر درود بھیجو۔ یہ شروع کرنے کا پسندیدہ طریقہ ہے، کوئی لازمی طریقہ نہیں۔',
+    'bn':
+        'আল্লাহর প্রশংসা করুন এবং তাঁর নামে তাঁকে ডাকুন, তারপর নবীর উপর দরুদ পাঠান। এটি শুরু করার একটি সুপারিশ, বাধ্যতামূলক কোনো নিয়ম নয়।',
+    'fa':
+        'خدا را ستایش کن و او را با نام‌هایش بخوان، سپس بر پیامبر درود بفرست. این راهی پیشنهادی برای آغاز است، نه یک قالب واجب.',
   },
   'duaMyselfShortOpening': {
     'en': 'Short opening',
@@ -4404,17 +5370,22 @@ const Map<String, Map<String, String>> _kStrings = {
   'duaMyselfShortOpeningHint': {
     'en': 'A short, sourced supplication that asks Allah by His names.',
     'ar': 'دعاء قصير مُسند، تسأل الله فيه بأسمائه.',
-    'fr': 'Une courte invocation sourcée, où l\'on demande à Allah par Ses noms.',
-    'id': 'Doa singkat yang bersumber, meminta kepada Allah dengan nama-nama-Nya.',
-    'ms': 'Doa ringkas yang bersumber, memohon kepada Allah dengan nama-nama-Nya.',
+    'fr':
+        'Une courte invocation sourcée, où l\'on demande à Allah par Ses noms.',
+    'id':
+        'Doa singkat yang bersumber, meminta kepada Allah dengan nama-nama-Nya.',
+    'ms':
+        'Doa ringkas yang bersumber, memohon kepada Allah dengan nama-nama-Nya.',
     'zh': '一句有出处的短祈祷，以真主的尊名向他祈求。',
     'ru': 'Короткая дуа с источником: просьба к Аллаху по Его именам.',
     'sw': 'Dua fupi yenye chanzo, kumwomba Mwenyezi Mungu kwa majina Yake.',
     'es': 'Una súplica breve y con fuente, pidiendo a Allah por Sus nombres.',
     'de': 'Ein kurzes, belegtes Bittgebet, Allah bei Seinen Namen zu bitten.',
     'tr': 'Kaynaklı kısa bir dua. Allah\'tan isimleriyle ister.',
-    'hi': 'एक छोटी, स्रोत वाली दुआ, जिसमें अल्लाह से उसके नामों के साथ माँगा जाता है।',
-    'ur': 'ایک مختصر، ماخذ والی دعا، جس میں اللہ سے اس کے ناموں کے ساتھ مانگا جاتا ہے۔',
+    'hi':
+        'एक छोटी, स्रोत वाली दुआ, जिसमें अल्लाह से उसके नामों के साथ माँगा जाता है।',
+    'ur':
+        'ایک مختصر، ماخذ والی دعا، جس میں اللہ سے اس کے ناموں کے ساتھ مانگا جاتا ہے۔',
     'bn': 'একটি সংক্ষিপ্ত, উৎসসহ দোয়া, যেখানে আল্লাহকে তাঁর নামে চাওয়া হয়।',
     'fa': 'دعایی کوتاه و منبع‌دار، که در آن خدا را با نام‌هایش می‌خوانی.',
   },
@@ -4640,20 +5611,32 @@ const Map<String, Map<String, String>> _kStrings = {
     'fa': '{n} از {total}',
   },
   'duaMyselfNamesNote': {
-    'en': 'These names are from the report in Jami\' at-Tirmidhi 3507. This is not every name of Allah.',
+    'en':
+        'These names are from the report in Jami\' at-Tirmidhi 3507. This is not every name of Allah.',
     'ar': 'هذه الأسماء من الرواية في جامع الترمذي ٣٥٠٧. وليست كل أسماء الله.',
-    'fr': 'Ces noms viennent du récit dans Jami\' at-Tirmidhi 3507. Ce ne sont pas tous les noms d\'Allah.',
-    'id': 'Nama-nama ini dari riwayat dalam Jami\' at-Tirmidzi 3507. Ini bukan seluruh nama Allah.',
-    'ms': 'Nama-nama ini daripada riwayat dalam Jami\' at-Tirmidzi 3507. Ini bukan semua nama Allah.',
+    'fr':
+        'Ces noms viennent du récit dans Jami\' at-Tirmidhi 3507. Ce ne sont pas tous les noms d\'Allah.',
+    'id':
+        'Nama-nama ini dari riwayat dalam Jami\' at-Tirmidzi 3507. Ini bukan seluruh nama Allah.',
+    'ms':
+        'Nama-nama ini daripada riwayat dalam Jami\' at-Tirmidzi 3507. Ini bukan semua nama Allah.',
     'zh': '这些尊名来自提尔密济圣训集 3507。这并不是真主的全部尊名。',
-    'ru': 'Эти имена из сообщения в Джами\' ат-Тирмизи 3507. Это не все имена Аллаха.',
-    'sw': 'Majina haya yatoka katika ripoti ya Jami\' at-Tirmidhi 3507. Hayo si majina yote ya Mwenyezi Mungu.',
-    'es': 'Estos nombres vienen del relato en Jami\' at-Tirmidhi 3507. No son todos los nombres de Allah.',
-    'de': 'Diese Namen stehen im Bericht bei Jami\' at-Tirmidhi 3507. Das sind nicht alle Namen Allahs.',
-    'tr': 'Bu isimler Tirmizi 3507 rivayetindendir. Allah\'ın bütün isimleri değildir.',
-    'hi': 'ये नाम जामिअ अत-तिर्मिज़ी 3507 की रिवायत से हैं। ये अल्लाह के सारे नाम नहीं हैं।',
-    'ur': 'یہ نام جامع الترمذی 3507 کی روایت سے ہیں۔ یہ اللہ کے سارے نام نہیں ہیں۔',
-    'bn': 'এই নামগুলো জামি আত-তিরমিযী ৩৫০৭-এর বর্ণনা থেকে। এগুলো আল্লাহর সব নাম নয়।',
+    'ru':
+        'Эти имена из сообщения в Джами\' ат-Тирмизи 3507. Это не все имена Аллаха.',
+    'sw':
+        'Majina haya yatoka katika ripoti ya Jami\' at-Tirmidhi 3507. Hayo si majina yote ya Mwenyezi Mungu.',
+    'es':
+        'Estos nombres vienen del relato en Jami\' at-Tirmidhi 3507. No son todos los nombres de Allah.',
+    'de':
+        'Diese Namen stehen im Bericht bei Jami\' at-Tirmidhi 3507. Das sind nicht alle Namen Allahs.',
+    'tr':
+        'Bu isimler Tirmizi 3507 rivayetindendir. Allah\'ın bütün isimleri değildir.',
+    'hi':
+        'ये नाम जामिअ अत-तिर्मिज़ी 3507 की रिवायत से हैं। ये अल्लाह के सारे नाम नहीं हैं।',
+    'ur':
+        'یہ نام جامع الترمذی 3507 کی روایت سے ہیں۔ یہ اللہ کے سارے نام نہیں ہیں۔',
+    'bn':
+        'এই নামগুলো জামি আত-তিরমিযী ৩৫০৭-এর বর্ণনা থেকে। এগুলো আল্লাহর সব নাম নয়।',
     'fa': 'این نام‌ها از روایت جامع ترمذی ۳۵۰۷ است. این همه نام‌های خدا نیست.',
   },
   'duaMyselfChooseFeeling': {
@@ -4708,21 +5691,34 @@ const Map<String, Map<String, String>> _kStrings = {
     'fa': 'با این دعا آرام بنشین',
   },
   'duaMyselfNeedsReview': {
-    'en': 'This wording is not ready to show. It needs review before it can be read here.',
+    'en':
+        'This wording is not ready to show. It needs review before it can be read here.',
     'ar': 'هذا النص غير جاهز للعرض. يحتاج إلى مراجعة قبل أن يُقرأ هنا.',
-    'fr': 'Ce texte n\'est pas prêt à être montré. Il doit être relu avant d\'être lu ici.',
-    'id': 'Redaksi ini belum siap ditampilkan. Perlu ditinjau sebelum dibaca di sini.',
-    'ms': 'Lafaz ini belum sedia dipaparkan. Ia perlu disemak sebelum dibaca di sini.',
+    'fr':
+        'Ce texte n\'est pas prêt à être montré. Il doit être relu avant d\'être lu ici.',
+    'id':
+        'Redaksi ini belum siap ditampilkan. Perlu ditinjau sebelum dibaca di sini.',
+    'ms':
+        'Lafaz ini belum sedia dipaparkan. Ia perlu disemak sebelum dibaca di sini.',
     'zh': '这段文字还不能显示。需要核对后才能在这里诵读。',
-    'ru': 'Этот текст пока нельзя показать. Его нужно проверить, прежде чем читать здесь.',
-    'sw': 'Maneno haya hayako tayari kuonyeshwa. Yanahitaji ukaguzi kabla ya kusomwa hapa.',
-    'es': 'Este texto no está listo para mostrarse. Necesita revisión antes de leerse aquí.',
-    'de': 'Dieser Wortlaut ist noch nicht bereit. Er muss geprüft werden, bevor er hier gelesen wird.',
-    'tr': 'Bu metin göstermeye hazır değil. Burada okunmadan önce gözden geçirilmeli.',
-    'hi': 'यह शब्द अभी दिखाने के लिए तैयार नहीं। यहाँ पढ़ने से पहले समीक्षा चाहिए।',
-    'ur': 'یہ الفاظ ابھی دکھانے کے لیے تیار نہیں۔ یہاں پڑھنے سے پہلے جائزہ چاہیے۔',
-    'bn': 'এই শব্দ এখনো দেখানোর জন্য প্রস্তুত নয়। এখানে পড়ার আগে পর্যালোচনা দরকার।',
-    'fa': 'این عبارت هنوز آماده نمایش نیست. پیش از خوانده شدن اینجا باید بررسی شود.',
+    'ru':
+        'Этот текст пока нельзя показать. Его нужно проверить, прежде чем читать здесь.',
+    'sw':
+        'Maneno haya hayako tayari kuonyeshwa. Yanahitaji ukaguzi kabla ya kusomwa hapa.',
+    'es':
+        'Este texto no está listo para mostrarse. Necesita revisión antes de leerse aquí.',
+    'de':
+        'Dieser Wortlaut ist noch nicht bereit. Er muss geprüft werden, bevor er hier gelesen wird.',
+    'tr':
+        'Bu metin göstermeye hazır değil. Burada okunmadan önce gözden geçirilmeli.',
+    'hi':
+        'यह शब्द अभी दिखाने के लिए तैयार नहीं। यहाँ पढ़ने से पहले समीक्षा चाहिए।',
+    'ur':
+        'یہ الفاظ ابھی دکھانے کے لیے تیار نہیں۔ یہاں پڑھنے سے پہلے جائزہ چاہیے۔',
+    'bn':
+        'এই শব্দ এখনো দেখানোর জন্য প্রস্তুত নয়। এখানে পড়ার আগে পর্যালোচনা দরকার।',
+    'fa':
+        'این عبارت هنوز آماده نمایش نیست. پیش از خوانده شدن اینجا باید بررسی شود.',
   },
   'forLovedOnes': {
     'en': 'For Loved Ones',
@@ -4762,7 +5758,7 @@ const Map<String, Map<String, String>> _kStrings = {
     'en': 'Duas & Dhikr',
     'ar': 'الأدعية والأذكار',
     'fr': 'Invocations et Dhikr',
-    'id': 'Doa & Dzikir',
+    'id': 'Doa & Zikir',
     'ms': 'Doa & Zikir',
     'zh': '祈祷词与记念',
     'ru': 'Дуа и зикр',
@@ -5512,18 +6508,27 @@ const Map<String, Map<String, String>> _kStrings = {
   'imanHeartSubtitle': {
     'en': 'It fills as you worship today, and starts fresh every morning.',
     'ar': 'يمتلئ كلما عبدت الله اليوم، ويبدأ من جديد كل صباح.',
-    'fr': "Il se remplit à mesure que vous adorez Allah aujourd'hui, et repart à neuf chaque matin.",
-    'id': 'Hati ini terisi seiring ibadah Anda hari ini, dan mulai baru setiap pagi.',
-    'ms': 'Hati ini terisi seiring ibadah anda hari ini, dan bermula baharu setiap pagi.',
+    'fr':
+        "Il se remplit à mesure que vous adorez Allah aujourd'hui, et repart à neuf chaque matin.",
+    'id':
+        'Hati ini terisi seiring ibadah Anda hari ini, dan mulai baru setiap pagi.',
+    'ms':
+        'Hati ini terisi seiring ibadah anda hari ini, dan bermula baharu setiap pagi.',
     'zh': '今天每做一份功修，它就充盈一分；每天清晨重新开始。',
-    'ru': 'Оно наполняется с каждым вашим поклонением сегодня и начинается заново каждое утро.',
+    'ru':
+        'Оно наполняется с каждым вашим поклонением сегодня и начинается заново каждое утро.',
     'sw': 'Hujaa kadiri unavyofanya ibada leo, na huanza upya kila asubuhi.',
-    'es': 'Se llena a medida que adoras a Allah hoy, y empieza de nuevo cada mañana.',
-    'de': 'Es füllt sich mit deinem Gottesdienst heute und beginnt jeden Morgen neu.',
+    'es':
+        'Se llena a medida que adoras a Allah hoy, y empieza de nuevo cada mañana.',
+    'de':
+        'Es füllt sich mit deinem Gottesdienst heute und beginnt jeden Morgen neu.',
     'tr': 'Bugün ibadet ettikçe dolar, her sabah yeniden başlar.',
-    'hi': 'आज आप जितनी इबादत करते हैं, यह उतना भरता है, और हर सुबह नए सिरे से शुरू होता है।',
-    'ur': 'آج آپ جتنی عبادت کرتے ہیں یہ اتنا بھرتا ہے، اور ہر صبح نئے سرے سے شروع ہوتا ہے۔',
-    'bn': 'আজ আপনি যত ইবাদত করেন, এটি তত ভরে ওঠে, আর প্রতিদিন সকালে নতুন করে শুরু হয়।',
+    'hi':
+        'आज आप जितनी इबादत करते हैं, यह उतना भरता है, और हर सुबह नए सिरे से शुरू होता है।',
+    'ur':
+        'آج آپ جتنی عبادت کرتے ہیں یہ اتنا بھرتا ہے، اور ہر صبح نئے سرے سے شروع ہوتا ہے۔',
+    'bn':
+        'আজ আপনি যত ইবাদত করেন, এটি তত ভরে ওঠে, আর প্রতিদিন সকালে নতুন করে শুরু হয়।',
     'fa': 'امروز با هر عبادت شما پر می‌شود و هر صبح از نو آغاز می‌شود.',
   },
   'imanHeartFull': {

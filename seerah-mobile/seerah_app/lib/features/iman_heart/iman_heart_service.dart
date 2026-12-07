@@ -4,35 +4,38 @@ import 'package:flutter/foundation.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 /// What one day's worship adds to the heart. The heart is full at
-/// [ImanHeartRules.full].
+/// [ImanHeartRules.full], which is nine equal parts.
 ///
-/// The five prayers together fill half the heart. Qur'an, tasbeeh, a
-/// Seerah lesson, and du'a for loved ones fill the rest. Every other
-/// source stops at its own limit, so no single one can fill the heart.
+/// Each part is one of: Fajr, Dhuhr, Asr, Maghrib, Isha, reading Qur'an,
+/// one finished tasbeeh round, one finished Seerah lesson, and du'a for
+/// loved ones. Doing the same part again does not fill any more.
 class ImanHeartRules {
-  static const full = 100;
+  static const full = 9;
 
-  /// 10 points each, so five prayers are exactly half of [full].
-  static const perPrayer = 10;
+  /// One ninth each, so the five prayers are five of the nine parts.
+  static const perPrayer = 1;
   static const prayers = 5;
 
-  static const perVerse = 2;
-  static const verseGoal = 10;
+  /// The first verse read today is the Qur'an part.
+  static const perVerse = 1;
+  static const verseGoal = 1;
 
-  static const perTasbeehRound = 10;
-  static const tasbeehRoundGoal = 2;
+  /// The first finished round today is the tasbeeh part.
+  static const perTasbeehRound = 1;
+  static const tasbeehRoundGoal = 1;
 
   /// A tasbeeh round counts once it is at least this many.
   static const tasbeehRoundSize = 33;
 
-  static const perLesson = 20;
+  static const perLesson = 1;
   static const lessonGoal = 1;
 
-  static const perDuaPerson = 7;
-  static const duaPeopleGoal = 3;
+  /// The first loved one prayed for today is the du'a part.
+  static const perDuaPerson = 1;
+  static const duaPeopleGoal = 1;
 
-  /// The most any source other than salah can add.
-  static const sourceLimit = 20;
+  /// Each part other than a single prayer is worth one ninth, and no more.
+  static const sourceLimit = 1;
 }
 
 /// Everything counted toward the heart on one calendar day.

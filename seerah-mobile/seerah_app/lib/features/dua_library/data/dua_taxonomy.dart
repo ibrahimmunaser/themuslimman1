@@ -44,7 +44,10 @@ const kDuaTaxonomy = <DuaSection>[
         id: 'bathroom',
         title: 'Bathroom',
         subcategories: [
-          DuaSubcategory(id: 'before_entering_bathroom', title: 'Before entering'),
+          DuaSubcategory(
+            id: 'before_entering_bathroom',
+            title: 'Before entering',
+          ),
           DuaSubcategory(id: 'after_leaving_bathroom', title: 'After leaving'),
         ],
       ),
@@ -61,7 +64,10 @@ const kDuaTaxonomy = <DuaSection>[
         title: 'Clothing',
         subcategories: [
           DuaSubcategory(id: 'getting_dressed', title: 'Getting dressed'),
-          DuaSubcategory(id: 'wearing_new_clothes', title: 'Wearing new clothes'),
+          DuaSubcategory(
+            id: 'wearing_new_clothes',
+            title: 'Wearing new clothes',
+          ),
         ],
       ),
       DuaCategory(
@@ -82,7 +88,10 @@ const kDuaTaxonomy = <DuaSection>[
             title: 'Forgetting to say Bismillah',
           ),
           DuaSubcategory(id: 'after_eating', title: 'After eating'),
-          DuaSubcategory(id: 'someone_feeds_you', title: 'When someone feeds you'),
+          DuaSubcategory(
+            id: 'someone_feeds_you',
+            title: 'When someone feeds you',
+          ),
           DuaSubcategory(id: 'breaking_the_fast', title: 'Breaking the fast'),
         ],
       ),
@@ -130,7 +139,10 @@ const kDuaTaxonomy = <DuaSection>[
         id: 'adhan',
         title: 'Adhan',
         subcategories: [
-          DuaSubcategory(id: 'responding_to_adhan', title: 'Responding to the adhan'),
+          DuaSubcategory(
+            id: 'responding_to_adhan',
+            title: 'Responding to the adhan',
+          ),
           DuaSubcategory(id: 'after_the_adhan', title: 'After the adhan'),
         ],
       ),
@@ -192,8 +204,14 @@ const kDuaTaxonomy = <DuaSection>[
         id: 'forgiveness_repentance',
         title: 'Forgiveness & Repentance',
         subcategories: [
-          DuaSubcategory(id: 'seeking_forgiveness', title: 'Seeking forgiveness'),
-          DuaSubcategory(id: 'repenting_from_sins', title: 'Repenting from sins'),
+          DuaSubcategory(
+            id: 'seeking_forgiveness',
+            title: 'Seeking forgiveness',
+          ),
+          DuaSubcategory(
+            id: 'repenting_from_sins',
+            title: 'Repenting from sins',
+          ),
         ],
       ),
       DuaCategory(
@@ -210,7 +228,10 @@ const kDuaTaxonomy = <DuaSection>[
         id: 'knowledge',
         title: 'Knowledge',
         subcategories: [
-          DuaSubcategory(id: 'beneficial_knowledge', title: 'Beneficial knowledge'),
+          DuaSubcategory(
+            id: 'beneficial_knowledge',
+            title: 'Beneficial knowledge',
+          ),
           DuaSubcategory(
             id: 'seeking_increase_knowledge',
             title: 'Seeking increase in knowledge',
@@ -244,15 +265,24 @@ const kDuaTaxonomy = <DuaSection>[
         title: 'Health & Healing',
         subcategories: [
           DuaSubcategory(id: 'asking_for_healing', title: 'Asking for healing'),
-          DuaSubcategory(id: 'experiencing_pain', title: 'When experiencing pain'),
-          DuaSubcategory(id: 'visiting_someone_sick', title: 'Visiting someone sick'),
+          DuaSubcategory(
+            id: 'experiencing_pain',
+            title: 'When experiencing pain',
+          ),
+          DuaSubcategory(
+            id: 'visiting_someone_sick',
+            title: 'Visiting someone sick',
+          ),
         ],
       ),
       DuaCategory(
         id: 'protection',
         title: 'Protection',
         subcategories: [
-          DuaSubcategory(id: 'protection_from_harm', title: 'Protection from harm'),
+          DuaSubcategory(
+            id: 'protection_from_harm',
+            title: 'Protection from harm',
+          ),
           DuaSubcategory(
             id: 'seeking_refuge_from_evil',
             title: 'Seeking refuge from evil',
@@ -268,7 +298,10 @@ const kDuaTaxonomy = <DuaSection>[
         title: 'Gratitude & Happiness',
         subcategories: [
           DuaSubcategory(id: 'thanking_allah', title: 'Thanking Allah'),
-          DuaSubcategory(id: 'receiving_good_news', title: 'Receiving good news'),
+          DuaSubcategory(
+            id: 'receiving_good_news',
+            title: 'Receiving good news',
+          ),
         ],
       ),
       DuaCategory(
@@ -276,7 +309,10 @@ const kDuaTaxonomy = <DuaSection>[
         title: 'Marriage & Family',
         subcategories: [
           DuaSubcategory(id: 'righteous_spouse', title: 'A righteous spouse'),
-          DuaSubcategory(id: 'righteous_offspring', title: 'Righteous offspring'),
+          DuaSubcategory(
+            id: 'righteous_offspring',
+            title: 'Righteous offspring',
+          ),
           DuaSubcategory(
             id: 'blessings_for_newlyweds',
             title: 'Blessings for newlyweds',
@@ -326,7 +362,10 @@ const kDuaTaxonomy = <DuaSection>[
         id: 'death_bereavement',
         title: 'Death & Bereavement',
         subcategories: [
-          DuaSubcategory(id: 'on_hearing_of_death', title: 'On hearing of a death'),
+          DuaSubcategory(
+            id: 'on_hearing_of_death',
+            title: 'On hearing of a death',
+          ),
           DuaSubcategory(id: 'for_the_deceased', title: 'For the deceased'),
           DuaSubcategory(id: 'funeral_prayer', title: 'Funeral prayer'),
           DuaSubcategory(id: 'visiting_graves', title: 'Visiting graves'),

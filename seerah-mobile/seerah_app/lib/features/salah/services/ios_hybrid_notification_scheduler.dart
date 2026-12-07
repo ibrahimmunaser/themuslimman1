@@ -198,6 +198,42 @@ class IosHybridNotificationScheduler implements NotificationScheduler {
   }
 
   @override
+  Future<void> scheduleMyselfReminder({
+    required int id,
+    required tz.TZDateTime scheduledAt,
+    required String title,
+    required String body,
+    bool fullScreen = false,
+  }) {
+    return notifications.scheduleMyselfReminder(
+      id: id,
+      scheduledAt: scheduledAt,
+      title: title,
+      body: body,
+      fullScreen: fullScreen,
+    );
+  }
+
+  @override
+  Future<void> scheduleIndividualDuaReminder({
+    required int id,
+    required tz.TZDateTime scheduledAt,
+    required String title,
+    required String body,
+    required String topicId,
+    bool fullScreen = false,
+  }) {
+    return notifications.scheduleIndividualDuaReminder(
+      id: id,
+      scheduledAt: scheduledAt,
+      title: title,
+      body: body,
+      topicId: topicId,
+      fullScreen: fullScreen,
+    );
+  }
+
+  @override
   Future<void> cancel(int id) async {
     final alarmId = _alarmIdsByNotificationId.remove(id);
     if (alarmId != null) {

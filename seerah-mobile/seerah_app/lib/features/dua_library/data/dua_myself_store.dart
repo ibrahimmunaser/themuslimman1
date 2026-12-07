@@ -2,14 +2,16 @@ import 'package:shared_preferences/shared_preferences.dart';
 
 import 'dua_myself_topics.dart';
 
-/// Saved choices for Du'a for Myself: which opening to use, and where
-/// the names reflection left off.
+/// Saved choices for Du'a for Myself. The opening-related keys (opening style,
+/// names offset, reflect-before-dua) belong to an optional opening that is not
+/// in the current flow; they are kept so it can return later.
 class DuaMyselfStore {
   static const styleKey = 'dua_myself_opening_style';
   static const offsetKey = 'dua_myself_names_offset';
   static const reflectBeforeKey = 'dua_myself_reflect_before';
   static const individualArabicKey = 'dua_myself_individual_arabic';
   static const hideAmeenKey = 'dua_myself_hide_ameen';
+  static const individualSecondsKey = 'dua_myself_individual_seconds';
   static const arabicKey = 'dua_myself_include_arabic';
   static const readingKey = 'dua_myself_include_reading';
 
@@ -64,13 +66,31 @@ class DuaMyselfStore {
     await prefs.setBool(hideAmeenKey, value);
   }
 
+  /// How long a single du'a stays up: 30 or 60 seconds. Null until the
+  /// person picks one, so the app-wide du'a duration still applies.
+  static Future<int?> individualSeconds() async {
+    final prefs = await _prefs;
+    final value = prefs.getInt(individualSecondsKey);
+    return value == 30 || value == 60 ? value : null;
+  }
+
+  static Future<void> setIndividualSeconds(int seconds) async {
+    final prefs = await _prefs;
+    await prefs.setInt(individualSecondsKey, seconds == 60 ? 60 : 30);
+  }
+
   static Future<int> namesOffset() async {
     final prefs = await _prefs;
     return prefs.getInt(offsetKey) ?? 0;
   }
 
+  /// When on, the guided du'a also shows the Arabic.
+  /// Until this is chosen on its own, it follows the individual switch.
   static Future<bool> includeArabic() async {
     final prefs = await _prefs;
+    if (!prefs.containsKey(arabicKey)) {
+      return prefs.getBool(individualArabicKey) ?? false;
+    }
     return prefs.getBool(arabicKey) ?? false;
   }
 

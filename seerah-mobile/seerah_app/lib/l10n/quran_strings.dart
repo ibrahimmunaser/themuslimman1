@@ -27,6 +27,7 @@ const _keys = [
   'goToAyah', 'goToAyahHint', 'goToAyahRange', 'goToAyahInvalid',
   'textSizeTitle', 'textSizeSubtitle', 'arabicSize', 'translationSize',
   'textSizePreview',
+  'clearAllPhrase',
 ];
 
 const _tr = <String, List<String>>{
@@ -67,6 +68,7 @@ const _tr = <String, List<String>>{
     'Arabic',
     'Translation',
     'This is how the translation will look while you read.',
+    'clear all selected verses from whole quran',
   ],
   'ar': [
     'القرآن', 'الهدف اليومي', 'حدد الهدف اليومي', 'آيات في اليوم',
@@ -280,7 +282,7 @@ const _tr = <String, List<String>>{
   'id': [
     'Al-Qur’an', 'Target harian', 'Atur target harian', 'Ayat per hari',
     'Lanjut membaca', 'Akses cepat', 'Baru dibaca', 'Semua surah', 'Surah',
-    'Juz', 'Hari ini', 'Minggu', 'Total', 'Penanda', 'Favorit',
+    'Juz', 'Hari ini', 'Minggu ini', 'Total', 'Penanda', 'Favorit',
     'Belum ada penanda.', 'Belum ada favorit.', 'Tafsir',
     'Tafsir ayat ini belum tersedia offline.', 'Al-Qur’an lengkap',
     'Baca berkesinambungan dari Al-Fatihah hingga An-Nas', 'Lompat ke surah',
@@ -292,9 +294,9 @@ const _tr = <String, List<String>>{
     'Berikutnya', 'Mode gulir', 'Mode ayat per ayat', 'Putar bacaan',
     'Penanda', 'Favorit',     'Ketuk nomor ayat untuk menghitung hasanat',
     'Terhitung',
-    'Putar surah', 'Hapus pilihan surah',
+    'Putar surah', 'Bersihkan pilihan surah',
     'Batalkan semua ayat yang dipilih di surah ini.',
-    'Hapus ayat yang dipilih',
+    'Bersihkan pilihan ayat',
     'Ketik ini untuk membatalkan semua ayat yang dipilih di Al-Qur’an.',
     'Batalkan semua', 'Huruf Al-Qur’an',
     'Kaligrafi mushaf Utsmani tradisional',
@@ -312,6 +314,7 @@ const _tr = <String, List<String>>{
     'Arab',
     'Terjemahan',
     'Beginilah tampilan terjemahan saat Anda membaca.',
+    'bersihkan semua ayat terpilih dari seluruh quran',
   ],
   'ms': [
     'Al-Quran', 'Sasaran harian', 'Tetapkan sasaran harian', 'Ayat sehari',

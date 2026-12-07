@@ -6,6 +6,7 @@ import '../../../core/theme/app_colors.dart';
 import '../../../core/widgets/adaptive_icons.dart';
 import '../../../core/widgets/ui_kit.dart';
 import '../../../core/providers/part_provider.dart';
+import '../../../core/utils/refund_copy.dart';
 import '../../../l10n/app_strings.dart';
 
 /// Native, fully-translated replacement for the old WebView-based Help &
@@ -45,7 +46,7 @@ class HelpFaqScreen extends ConsumerWidget {
         color: AppColors.gold,
         items: [
           _FaqItem(t(lang, 'faqQPayment'), t(lang, 'faqAPayment')),
-          _FaqItem(t(lang, 'faqQRefund'), t(lang, 'faqARefund')),
+          _FaqItem(t(lang, 'faqQRefund'), refundGuaranteeAnswer(lang)),
         ],
       ),
       _FaqCategory(

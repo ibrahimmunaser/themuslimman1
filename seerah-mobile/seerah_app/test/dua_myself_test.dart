@@ -29,6 +29,19 @@ void main() {
     expect(kDuaMyselfTopics.first.isFeeling, isTrue);
   });
 
+  test('everything is each feeling, then the other topics, with no names or salawat', () {
+    final items = duaMyselfEverythingItems();
+    expect(
+      items.take(kDuaMyselfFeelings.length).map((item) => item.$2).toList(),
+      kDuaMyselfFeelings.map((feeling) => feeling.$2).toList(),
+    );
+    expect(
+      items.skip(kDuaMyselfFeelings.length).map((item) => item.$2).toList(),
+      kDuaMyselfSessionTopics.map((topic) => topic.entryId).toList(),
+    );
+    expect(items.any((item) => item.$2 == 'dhikr_salawat_ibrahim'), isFalse);
+  });
+
   test('every topic and feeling points at a real library entry', () {
     for (final topic in kDuaMyselfTopics) {
       if (topic.entryId == null) {

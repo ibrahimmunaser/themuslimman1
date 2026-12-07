@@ -16,8 +16,10 @@ final kOccasionsEntries = <DuaEntry>[
     arabic: 'اللَّهُمَّ إِنَّكَ عَفُوٌّ تُحِبُّ الْعَفْوَ فَاعْفُ عَنِّي',
     source: 'Jami\' at-Tirmidhi 3513; Sunan Ibn Majah 3850',
     sourceType: DuaSourceType.authenticHadith,
-    transliteration: 'Allahumma innaka \'Afuwwun tuhibbul-\'afwa fa\'fu \'anni.',
-    idTransliteration: 'Allāhumma innaka \'Afuwwun tuḥibbul-\'afwa fa\'fu \'annī.',
+    transliteration:
+        'Allahumma innaka \'Afuwwun tuhibbul-\'afwa fa\'fu \'anni.',
+    idTransliteration:
+        'Allāhumma innaka \'Afuwwun tuḥibbul-\'afwa fa\'fu \'annī.',
     subcategoryIds: ['laylat_al_qadr'],
     translations: [
       'O Allah, You are the Pardoner, You love to pardon, so pardon me.',
@@ -295,9 +297,11 @@ final kOccasionsEntries = <DuaEntry>[
         'إِنَّ لِلَّهِ مَا أَخَذَ، وَلَهُ مَا أَعْطَى، وَكُلٌّ عِنْدَهُ بِأَجَلٍ مُسَمًّى',
     source: 'Sahih al-Bukhari 1284; Sahih Muslim 923',
     sourceType: DuaSourceType.authenticHadith,
-    transliteration: 'Inna lillahi ma akhadha, wa lahu ma a\'ta, wa kullun \'indahu bi-ajalin musamma.',
+    transliteration:
+        'Inna lillahi ma akhadha, wa lahu ma a\'ta, wa kullun \'indahu bi-ajalin musamma.',
     subcategoryIds: ['offering_condolences'],
-    idTransliteration: 'Inna lillāhi mā akhadza, wa lahu mā a\'ṭā, wa kullun \'indahu bi-ajalin musammā.',
+    idTransliteration:
+        'Inna lillāhi mā akhadza, wa lahu mā a\'ṭā, wa kullun \'indahu bi-ajalin musammā.',
     translations: [
       'To Allah belongs what He has taken, and to Him belongs what He has given, and everything with Him has an appointed term.',
       'À Allah appartient ce qu\'Il a pris, et à Lui ce qu\'Il a donné, et toute chose auprès de Lui a un terme fixé.',
@@ -403,9 +407,11 @@ final kOccasionsEntries = <DuaEntry>[
         'سُبْحَانَ الَّذِي يُسَبِّحُ الرَّعْدُ بِحَمْدِهِ وَالْمَلَائِكَةُ مِنْ خِيفَتِهِ',
     source: 'Al-Adab al-Mufrad 723',
     sourceType: DuaSourceType.authenticHadith,
-    transliteration: 'Subhanal-ladhi yusabbihur-ra\'du bihamdihi wal-mala\'ikatu min khifatih.',
+    transliteration:
+        'Subhanal-ladhi yusabbihur-ra\'du bihamdihi wal-mala\'ikatu min khifatih.',
     subcategoryIds: ['thunder'],
-    idTransliteration: 'Subḥānal-ladzī yusabbiḥur-ra\'du biḥamdihi wal-malā\'ikatu min khīfatih.',
+    idTransliteration:
+        'Subḥānal-ladzī yusabbiḥur-ra\'du biḥamdihi wal-malā\'ikatu min khīfatih.',
     translations: [
       'Glory be to the One Whom the thunder praises, and the angels, out of fear of Him.',
       'Gloire à Celui que le tonnerre glorifie par Sa louange, ainsi que les anges, par crainte de Lui.',

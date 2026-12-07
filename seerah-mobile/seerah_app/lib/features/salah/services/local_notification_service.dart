@@ -30,6 +30,8 @@ class SalahNotificationPayload {
   static const typeRefresh = 'refresh';
   static const typeVoluntary = 'voluntary';
   static const typeDua = 'dua';
+  static const typeMyself = 'myself';
+  static const typeIndividual = 'individual';
 
   final String type;
   final SalahPrayer? prayer;
@@ -41,11 +43,15 @@ class SalahNotificationPayload {
   /// a general du'a for loved ones).
   final String? duaPersonId;
 
+  /// Only for [typeIndividual]: which individual du'a to open.
+  final String? topicId;
+
   const SalahNotificationPayload({
     required this.type,
     this.prayer,
     this.duaPersonId,
     this.voluntary,
+    this.topicId,
   });
 
   String encode() => jsonEncode({
@@ -53,6 +59,7 @@ class SalahNotificationPayload {
     'prayer': prayer?.name,
     if (duaPersonId != null) 'duaPersonId': duaPersonId,
     if (voluntary != null) 'voluntary': voluntary,
+    if (topicId != null) 'topicId': topicId,
   });
 
   static SalahNotificationPayload? decode(String? raw) {
@@ -67,6 +74,7 @@ class SalahNotificationPayload {
                 : SalahPrayer.fromName(map['prayer'] as String),
         duaPersonId: map['duaPersonId'] as String?,
         voluntary: map['voluntary'] as String?,
+        topicId: map['topicId'] as String?,
       );
     } catch (_) {
       return null;
@@ -183,6 +191,27 @@ abstract class NotificationScheduler {
     required String title,
     required String body,
     String? personId,
+    bool fullScreen = false,
+  }) async {}
+
+  /// Opt-in "du'a for yourself" reminder. Tapping it opens that du'a.
+  /// [fullScreen] uses the same call-style presentation as the loved-ones
+  /// reminder. No-op by default so older test fakes keep compiling.
+  Future<void> scheduleMyselfReminder({
+    required int id,
+    required tz.TZDateTime scheduledAt,
+    required String title,
+    required String body,
+    bool fullScreen = false,
+  }) async {}
+
+  /// Opt-in reminder for one individual du'a. [topicId] is which one opens.
+  Future<void> scheduleIndividualDuaReminder({
+    required int id,
+    required tz.TZDateTime scheduledAt,
+    required String title,
+    required String body,
+    required String topicId,
     bool fullScreen = false,
   }) async {}
 
@@ -316,6 +345,19 @@ class LocalNotificationService implements NotificationScheduler {
   static int duaNotificationIdFor(DateTime scheduledAt) {
     final minutes = scheduledAt.toUtc().millisecondsSinceEpoch ~/ 60000;
     return (minutes % 100000000) * 20 + 17;
+  }
+
+  /// Deterministic ID for a du'a-for-yourself reminder, in slot 18, so it
+  /// never collides with the loved-ones reminder in slot 17.
+  static int myselfNotificationIdFor(DateTime scheduledAt) {
+    final minutes = scheduledAt.toUtc().millisecondsSinceEpoch ~/ 60000;
+    return (minutes % 100000000) * 20 + 18;
+  }
+
+  /// Deterministic ID for one individual du'a, in slot 19.
+  static int individualDuaNotificationIdFor(DateTime scheduledAt) {
+    final minutes = scheduledAt.toUtc().millisecondsSinceEpoch ~/ 60000;
+    return (minutes % 100000000) * 20 + 19;
   }
 
   Future<void> initialize() async {
@@ -813,6 +855,61 @@ class LocalNotificationService implements NotificationScheduler {
       await _incomingCallAlarm.scheduleDua(
         id: id,
         personId: personId,
+        triggerAt: scheduledAt,
+      );
+    }
+  }
+
+  @override
+  Future<void> scheduleMyselfReminder({
+    required int id,
+    required tz.TZDateTime scheduledAt,
+    required String title,
+    required String body,
+    bool fullScreen = false,
+  }) async {
+    await _zonedSchedule(
+      id: id,
+      title: title,
+      body: body,
+      scheduledAt: scheduledAt,
+      details: _duaDetails(fullScreen: fullScreen),
+      payload: const SalahNotificationPayload(
+        type: SalahNotificationPayload.typeMyself,
+      ).encode(),
+    );
+    if (fullScreen) {
+      await _incomingCallAlarm.scheduleMyself(
+        id: id,
+        triggerAt: scheduledAt,
+      );
+    }
+  }
+
+  @override
+  Future<void> scheduleIndividualDuaReminder({
+    required int id,
+    required tz.TZDateTime scheduledAt,
+    required String title,
+    required String body,
+    required String topicId,
+    bool fullScreen = false,
+  }) async {
+    await _zonedSchedule(
+      id: id,
+      title: title,
+      body: body,
+      scheduledAt: scheduledAt,
+      details: _duaDetails(fullScreen: fullScreen),
+      payload: SalahNotificationPayload(
+        type: SalahNotificationPayload.typeIndividual,
+        topicId: topicId,
+      ).encode(),
+    );
+    if (fullScreen) {
+      await _incomingCallAlarm.scheduleIndividual(
+        id: id,
+        topicId: topicId,
         triggerAt: scheduledAt,
       );
     }

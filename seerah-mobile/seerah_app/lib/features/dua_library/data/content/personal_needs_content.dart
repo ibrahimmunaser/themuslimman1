@@ -152,10 +152,12 @@ final kPersonalNeedsEntries = <DuaEntry>[
   citedDua(
     id: 'needs_help_worship',
     title: 'Help me to remember You',
-    arabic: 'اللَّهُمَّ أَعِنِّي عَلَى ذِكْرِكَ وَشُكْرِكَ وَحُسْنِ عِبَادَتِكَ',
+    arabic:
+        'اللَّهُمَّ أَعِنِّي عَلَى ذِكْرِكَ وَشُكْرِكَ وَحُسْنِ عِبَادَتِكَ',
     source: 'Sunan Abi Dawud 1522; Sunan an-Nasa\'i 1303',
     sourceType: DuaSourceType.authenticHadith,
-    transliteration: 'Allahumma a\'inni \'ala dhikrika wa shukrika wa husni \'ibadatik.',
+    transliteration:
+        'Allahumma a\'inni \'ala dhikrika wa shukrika wa husni \'ibadatik.',
     idTransliteration:
         'Allāhumma a\'innī \'alā dzikrika wa syukrika wa ḥusni \'ibādatik.',
     subcategoryIds: ['help_with_worship'],
@@ -288,37 +290,38 @@ final kPersonalNeedsEntries = <DuaEntry>[
   ),
   citedDua(
     id: 'needs_relief_debt',
-    title: 'I seek refuge from being overcome by debt',
+    title: 'I seek refuge from the burden of debt',
     arabic:
-        'اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْهَمِّ وَالْحَزَنِ، وَأَعُوذُ بِكَ مِنَ الْعَجْزِ وَالْكَسَلِ، وَأَعُوذُ بِكَ مِنَ الْجُبْنِ وَالْبُخْلِ، وَأَعُوذُ بِكَ مِنْ غَلَبَةِ الدَّيْنِ وَقَهْرِ الرِّجَالِ',
+        'اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْهَمِّ وَالْحَزَنِ، وَالْعَجْزِ وَالْكَسَلِ، وَالْجُبْنِ وَالْبُخْلِ، وَضَلَعِ الدَّيْنِ، وَغَلَبَةِ الرِّجَالِ',
     source: 'Sahih al-Bukhari 6369',
     sourceType: DuaSourceType.authenticHadith,
     transliteration:
-        'Allahumma inni a\'udhu bika minal-hammi wal-hazan, wa a\'udhu bika minal-\'ajzi wal-kasal, wa a\'udhu bika minal-jubni wal-bukhl, wa a\'udhu bika min ghalabatid-dayni wa qahrir-rijal.',
+        'Allahumma inni a\'udhu bika minal-hammi wal-hazan, wal-\'ajzi wal-kasal, wal-jubni wal-bukhl, wa dala\'id-dayni, wa ghalabatir-rijal.',
     idTransliteration:
-        'Allāhumma innī a\'ūdzu bika minal-hammi wal-ḥazan, wa a\'ūdzu bika minal-\'ajzi wal-kasal, wa a\'ūdzu bika minal-jubni wal-bukhl, wa a\'ūdzu bika min ghalabatid-dayni wa qahrir-rijāl.',
+        'Allāhumma innī a\'ūdzu bika minal-hammi wal-ḥazan, wal-\'ajzi wal-kasal, wal-jubni wal-bukhl, wa ḍala\'id-dayni, wa ghalabatir-rijāl.',
     subcategoryIds: ['relief_from_debt'],
     translations: [
-      'O Allah, I seek refuge in You from worry and grief, from inability and laziness, from cowardice and miserliness, and from being overcome by debt and overpowered by people.',
+      'O Allah, I seek refuge in You from worry and grief, from inability and laziness, from cowardice and miserliness, from the burden of debt and from being overpowered by people.',
       'Ô Allah, je cherche refuge auprès de Toi contre le souci et la tristesse, l\'incapacité et la paresse, la lâcheté et l\'avarice, et contre le poids de la dette et la domination des gens.',
-      'Ya Allah, aku berlindung kepada-Mu dari kegelisahan dan kesedihan, dari kelemahan dan kemalasan, dari sifat pengecut dan kikir, dan dari lilitan utang serta dipaksa oleh manusia.',
-      'Ya Allah, aku berlindung kepada-Mu daripada kebimbangan dan kesedihan, kelemahan dan kemalasan, sifat pengecut dan bakhil, dan daripada diliputi hutang serta dipaksa manusia.',
-      '真主啊，我求你护佑，免于忧愁与悲伤、无能与懒惰、怯懦与吝啬，以及债务压身和被人胁迫。',
+      'Ya Allah, aku berlindung kepada-Mu dari kegelisahan dan kesedihan, dari kelemahan dan kemalasan, dari sifat pengecut dan kikir, dari beban utang dan dikuasai manusia.',
+      'Ya Allah, aku berlindung kepada-Mu daripada kebimbangan dan kesedihan, kelemahan dan kemalasan, sifat pengecut dan bakhil, daripada beban hutang dan dikuasai manusia.',
+      '真主啊，我求你护佑，免于忧愁与悲伤、无能与懒惰、怯懦与吝啬、债务的重压以及被人制伏。',
       'О Аллах, я прибегаю к Тебе от тревоги и печали, от бессилия и лени, от трусости и скупости, и от бремени долга и притеснения людьми.',
-      'Ee Mwenyezi Mungu, najikinga Kwako na hamu na huzuni, uwezo pungufu na uvivu, woga na ubakhili, na deni lililonishinda na watu kunishinda.',
-      'Oh Allah, me refugio en Ti de la preocupación y la tristeza, de la incapacidad y la pereza, de la cobardía y la tacañería, y de que me venza la deuda y me dominen las personas.',
-      'O Allah, ich suche Schutz bei Dir vor Sorge und Trauer, vor Unvermögen und Trägheit, vor Feigheit und Geiz und davor, von Schulden und von Menschen überwältigt zu werden.',
-      'Allah\'ım, kaygıdan ve üzüntüden, acizlikten ve tembellikten, korkaklıktan ve cimrilikten, borcun beni yenmesinden ve insanların beni ezmesinden Sana sığınırım.',
-      'हे अल्लाह, मैं चिंता और ग़म, अक्षमता और आलस, कायरता और कंजूसी, और क़र्ज़ के हावी होने तथा लोगों के दबाने से तेरी पनाह चाहता हूँ।',
-      'اے اللہ، میں فکر اور غم، عاجزی اور سستی، بزدلی اور بخل، اور قرض کے غالب آ جانے اور لوگوں کے دباؤ سے تیری پناہ چاہتا ہوں۔',
-      'হে আল্লাহ, আমি চিন্তা ও দুঃখ, অক্ষমতা ও অলসতা, ভীরুতা ও কৃপণতা, এবং ঋণের প্রাবল্য ও মানুষের চাপ থেকে আপনার আশ্রয় চাই।',
-      'خداوندا، از اندوه و غم، ناتوانی و تنبلی، ترس و بخل، و از چیرگی بدهی و قهر مردم به تو پناه می‌برم.',
+      'Ee Mwenyezi Mungu, najikinga Kwako na hamu na huzuni, uwezo pungufu na uvivu, woga na ubakhili, mzigo wa deni na watu kunishinda.',
+      'Oh Allah, me refugio en Ti de la preocupación y la tristeza, de la incapacidad y la pereza, de la cobardía y la tacañería, de la carga de la deuda y de que me dominen las personas.',
+      'O Allah, ich suche Schutz bei Dir vor Sorge und Trauer, vor Unvermögen und Trägheit, vor Feigheit und Geiz, vor der Last der Schulden und davor, von Menschen überwältigt zu werden.',
+      'Allah\'ım, kaygıdan ve üzüntüden, acizlikten ve tembellikten, korkaklıktan ve cimrilikten, borç yükünden ve insanların beni ezmesinden Sana sığınırım.',
+      'हे अल्लाह, मैं चिंता और ग़म, अक्षमता और आलस, कायरता और कंजूसी, क़र्ज़ के बोझ और लोगों के दबाने से तेरी पनाह चाहता हूँ।',
+      'اے اللہ، میں فکر اور غم، عاجزی اور سستی، بزدلی اور بخل، قرض کے بوجھ اور لوگوں کے دباؤ سے تیری پناہ چاہتا ہوں۔',
+      'হে আল্লাহ, আমি চিন্তা ও দুঃখ, অক্ষমতা ও অলসতা, ভীরুতা ও কৃপণতা, ঋণের বোঝা ও মানুষের চাপ থেকে আপনার আশ্রয় চাই।',
+      'خداوندا، از اندوه و غم، ناتوانی و تنبلی، ترس و بخل، از بار بدهی و چیرگی مردم به تو پناه می‌برم.',
     ],
   ),
   citedDua(
     id: 'needs_anxiety_yunus',
     title: 'The call of Yunus',
-    arabic: 'لَا إِلَهَ إِلَّا أَنْتَ سُبْحَانَكَ إِنِّي كُنْتُ مِنَ الظَّالِمِينَ',
+    arabic:
+        'لَا إِلَهَ إِلَّا أَنْتَ سُبْحَانَكَ إِنِّي كُنْتُ مِنَ الظَّالِمِينَ',
     source: 'Qur\'an 21:87',
     sourceType: DuaSourceType.quran,
     transliteration: 'La ilaha illa anta subhanaka inni kuntu minaz-zalimin.',
@@ -673,10 +676,12 @@ final kPersonalNeedsEntries = <DuaEntry>[
   citedDua(
     id: 'needs_righteous_offspring',
     title: 'Grant me good offspring',
-    arabic: 'رَبِّ هَبْ لِي مِنْ لَدُنْكَ ذُرِّيَّةً طَيِّبَةً إِنَّكَ سَمِيعُ الدُّعَاءِ',
+    arabic:
+        'رَبِّ هَبْ لِي مِنْ لَدُنْكَ ذُرِّيَّةً طَيِّبَةً إِنَّكَ سَمِيعُ الدُّعَاءِ',
     source: 'Qur\'an 3:38',
     sourceType: DuaSourceType.quran,
-    transliteration: 'Rabbi hab li min ladunka dhurriyyatan tayyibah, innaka sami\'ud-du\'a.',
+    transliteration:
+        'Rabbi hab li min ladunka dhurriyyatan tayyibah, innaka sami\'ud-du\'a.',
     idTransliteration:
         'Rabbī hab lī min ladunka dzurriyyatan ṭayyibah, innaka samī\'ud-du\'ā.',
     subcategoryIds: ['righteous_offspring'],
@@ -700,10 +705,12 @@ final kPersonalNeedsEntries = <DuaEntry>[
   citedDua(
     id: 'needs_newlyweds',
     title: 'May Allah bless you both',
-    arabic: 'بَارَكَ اللَّهُ لَكَ، وَبَارَكَ عَلَيْكَ، وَجَمَعَ بَيْنَكُمَا فِي خَيْرٍ',
+    arabic:
+        'بَارَكَ اللَّهُ لَكَ، وَبَارَكَ عَلَيْكَ، وَجَمَعَ بَيْنَكُمَا فِي خَيْرٍ',
     source: 'Sunan Abi Dawud 2130; Jami\' at-Tirmidhi 1091',
     sourceType: DuaSourceType.authenticHadith,
-    transliteration: 'Barakallahu laka, wa baraka \'alayk, wa jama\'a baynakuma fi khayr.',
+    transliteration:
+        'Barakallahu laka, wa baraka \'alayk, wa jama\'a baynakuma fi khayr.',
     idTransliteration:
         'Bārakallāhu laka, wa bāraka \'alayk, wa jama\'a baynakumā fī khayr.',
     subcategoryIds: ['blessings_for_newlyweds'],

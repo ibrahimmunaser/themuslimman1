@@ -491,21 +491,28 @@ class _FullQuranScreenState extends State<FullQuranScreen> {
     });
   }
 
+  /// The phrase shown to the user, in their language. Languages without a
+  /// translation fall back to the English phrase.
+  String get _shownPhrase => qc(context, 'clearAllPhrase');
+
+  /// Accepts the shown phrase and the English one, so a user who has the
+  /// phone in one language but types the English phrase is not blocked.
   bool _phraseMatches(String value) {
     String norm(String raw) => raw
         .trim()
         .toLowerCase()
         .replaceAll('versus', 'verses')
-        .replaceAll(RegExp(r'''[.!?,'"]+$'''), '')
+        .replaceAll(RegExp(r'''[.!?,'"’]+$'''), '')
         .replaceAll(RegExp(r'\s+'), ' ');
-    return norm(value) == _clearAllPhrase;
+    final typed = norm(value);
+    return typed == _clearAllPhrase || typed == norm(_shownPhrase);
   }
 
   Future<void> _confirmClearAll() async {
     final confirmed = await showDialog<bool>(
       context: context,
       builder: (dialogContext) => _ClearAllDialog(
-        phrase: _clearAllPhrase,
+        phrase: _shownPhrase,
         matches: _phraseMatches,
       ),
     );

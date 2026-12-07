@@ -1,4 +1,8 @@
+import 'dart:typed_data';
+import 'dart:ui' show loadFontFromList;
+
 import 'package:flutter/material.dart';
+import 'package:flutter/services.dart' show rootBundle;
 import 'package:google_fonts/google_fonts.dart';
 import 'package:provider/provider.dart';
 
@@ -15,20 +19,71 @@ import '../utils/quran_l10n.dart';
 TextStyle quranTextStyle(QuranFontOption font, TextStyle base) {
   switch (font) {
     case QuranFontOption.amiriQuran:
-      // Not GoogleFonts.amiriQuran(): upstream ships the COLR/CPAL-colored
-      // AmiriQuranColored.ttf, which bakes its diacritic/ayah-marker colors
-      // directly into the font's palette table, ignoring TextStyle.color.
-      // "Amiri Quran Gold" is a locally bundled copy with that palette
-      // patched to this app's gold instead of the original red/green — see
-      // assets/fonts/AmiriQuranGold.ttf and the pubspec `fonts:` entry.
-      return base.copyWith(fontFamily: 'Amiri Quran Gold');
+      // The letters follow [base.color]. The vowel marks are a separate
+      // color baked into the font, so they use a copy painted to that same
+      // color. See [ensureAmiriVowelColor].
+      return base.copyWith(fontFamily: amiriQuranFamily(base.color));
     case QuranFontOption.scheherazadeNew:
       return GoogleFonts.scheherazadeNew(textStyle: base);
     case QuranFontOption.lateef:
       return GoogleFonts.lateef(textStyle: base);
-    case QuranFontOption.notoNaskhArabic:
-      return GoogleFonts.notoNaskhArabic(textStyle: base);
   }
+}
+
+const _amiriBundledFamily = 'Amiri Quran Gold';
+const _amiriAsset = 'assets/fonts/AmiriQuranGold.ttf';
+
+/// White vowel marks are already in the bundled face, matching the
+/// default theme's white letters.
+const _bundledVowelColor = 0xFFFFFFFF;
+
+final _amiriFamilies = <int, String>{_bundledVowelColor: _amiriBundledFamily};
+ByteData? _amiriSource;
+
+/// Family whose vowel marks match [color]. Falls back to the bundled face
+/// until [ensureAmiriVowelColor] has finished for that color.
+String amiriQuranFamily(Color? color) {
+  final key = (color ?? const Color(_bundledVowelColor)).toARGB32();
+  return _amiriFamilies[key] ?? _amiriBundledFamily;
+}
+
+/// Loads an Amiri Quran face whose vowel marks are [color], the same color
+/// as the letters. White is already bundled, so that call does no work.
+Future<void> ensureAmiriVowelColor(Color color) async {
+  final key = color.toARGB32();
+  if (_amiriFamilies.containsKey(key)) return;
+  _amiriSource ??= await rootBundle.load(_amiriAsset);
+  final bytes = Uint8List.fromList(_amiriSource!.buffer.asUint8List());
+  _paintVowelMarks(bytes, key);
+  final family = 'Amiri Quran $key';
+  await loadFontFromList(bytes, fontFamily: family);
+  _amiriFamilies[key] = family;
+}
+
+/// Palette entry 0 is the vowel marks, stored blue, green, red, alpha.
+void _paintVowelMarks(Uint8List bytes, int argb) {
+  final data = ByteData.sublistView(bytes);
+  final numTables = data.getUint16(4);
+  var cpal = -1;
+  for (var i = 0; i < numTables; i++) {
+    final base = 12 + i * 16;
+    final tag = String.fromCharCodes([
+      data.getUint8(base),
+      data.getUint8(base + 1),
+      data.getUint8(base + 2),
+      data.getUint8(base + 3),
+    ]);
+    if (tag == 'CPAL') {
+      cpal = data.getUint32(base + 8);
+      break;
+    }
+  }
+  if (cpal < 0) return;
+  final at = cpal + data.getUint32(cpal + 8);
+  data.setUint8(at, argb & 0xFF);
+  data.setUint8(at + 1, (argb >> 8) & 0xFF);
+  data.setUint8(at + 2, (argb >> 16) & 0xFF);
+  data.setUint8(at + 3, (argb >> 24) & 0xFF);
 }
 
 /// How much bigger or smaller than the designed size the Quran Arabic and

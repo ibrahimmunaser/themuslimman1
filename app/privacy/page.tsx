@@ -11,7 +11,7 @@ export const metadata: Metadata = {
 };
 
 export default function PrivacyPage() {
-  const lastUpdated = "May 2026";
+  const lastUpdated = "December 2026";
 
   return (
     <>
@@ -49,9 +49,13 @@ export default function PrivacyPage() {
               </p>
               <p className="font-medium text-text text-sm mb-2 mt-4">Purchase Data</p>
               <p>
-                We record what plan you purchased and when, to manage your access rights. Payment details
-                (card numbers, billing address) are collected and stored entirely by Stripe — we never
-                see or store your payment card information.
+                We record what plan you purchased, when, and whether you bought it on our website or through
+                the Apple App Store or Google Play, to manage your access rights. For store purchases, Apple
+                or Google sends us a purchase confirmation (the product purchased, a transaction or purchase
+                identifier, and the purchase and renewal status), which we use to verify and manage your
+                access. Payment details (card numbers, billing address) are collected and stored entirely by
+                the payment processor — Stripe for website purchases, Apple or Google for store purchases —
+                and we never see or store your payment card information.
               </p>
               <p className="font-medium text-text text-sm mb-2 mt-4">Progress Data</p>
               <p>
@@ -68,7 +72,7 @@ export default function PrivacyPage() {
             <section>
               <h2 className="text-base font-semibold text-text mb-2">3. Payment Processing</h2>
               <p>
-                Payments are processed by{" "}
+                Website purchases are processed by{" "}
                 <a
                   href="https://stripe.com"
                   className="text-gold hover:underline"
@@ -77,9 +81,15 @@ export default function PrivacyPage() {
                 >
                   Stripe
                 </a>
-                . When you check out, your payment information goes directly to Stripe&apos;s secure servers.
-                We receive a confirmation from Stripe once payment is complete but never handle your
-                raw payment data. Stripe&apos;s privacy policy applies to the payment process.
+                . When you check out on our website, your payment information goes directly to Stripe&apos;s
+                secure servers. We receive a confirmation from Stripe once payment is complete but never
+                handle your raw payment data. Stripe&apos;s privacy policy applies to the payment process.
+              </p>
+              <p className="mt-3">
+                Purchases made in the Complete Seerah app are processed by Apple (App Store) or Google
+                (Google Play). Your payment information is handled by Apple or Google under their own terms
+                and privacy policies, and we never receive your card details or store account credentials.
+                We receive only the purchase confirmation described above.
               </p>
             </section>
 

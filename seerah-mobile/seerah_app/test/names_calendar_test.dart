@@ -7,6 +7,7 @@ import 'package:seerah_app/core/theme/app_colors.dart';
 import 'package:seerah_app/core/theme/theme_options.dart';
 import 'package:seerah_app/features/dua_library/data/allah_name_meanings.dart';
 import 'package:seerah_app/features/dua_library/data/allah_name_meanings_id.dart';
+import 'package:seerah_app/features/dua_library/data/allah_name_meanings_sw_hi.dart';
 import 'package:seerah_app/features/dua_library/data/allah_names.dart';
 import 'package:seerah_app/features/dua_library/screens/allah_names_screen.dart';
 import 'package:seerah_app/features/salah/hijri/hijri_dates.dart';
@@ -88,14 +89,23 @@ void main() {
     expect(allahNameMeaning('fa', kAllahNames.first), 'بخشاینده');
     expect(allahNameMeaning('ms', kAllahNames.first), startsWith('Yang Maha'));
     expect(allahNameMeaning('zh', kAllahNames.first), '至慈者');
-    expect(allahNameMeaning('tr', kAllahNames[66]), 'Tek');
+    expect(
+      allahNameMeaning('tr', kAllahNames[66]),
+      'Bir olan, bölünüp parçalara ayrılmayan',
+    );
     expect(
       allahNameMeaning('ar', kAllahNames.first).startsWith('كثير الرحمة'),
       isTrue,
     );
-    // These two lists are not complete, so they stay in English.
-    expect(allahNameMeaning('hi', kAllahNames.first), 'The Most Merciful');
-    expect(allahNameMeaning('sw', kAllahNames.first), 'The Most Merciful');
+    // Hindi and Swahili have their own lists now (allah_name_meanings_sw_hi).
+    for (final code in kAllahNameMeaningsSwHi.keys) {
+      final list = kAllahNameMeaningsSwHi[code]!;
+      expect(list, hasLength(99), reason: code);
+      expect(list.every((s) => s.trim().isNotEmpty), isTrue, reason: code);
+      expect(allahNameMeaning(code, kAllahNames.first), list.first);
+      expect(list.first, isNot('The Most Merciful'), reason: code);
+    }
+    expect(kAllahNameMeaningsSwHi.keys.toSet(), {'sw', 'hi'});
     for (final code in kAllahNameMeanings.keys) {
       final list = kAllahNameMeanings[code]!;
       expect(list, hasLength(99), reason: code);
@@ -196,7 +206,12 @@ void main() {
         await _settle(tester);
         await tester.tap(find.byKey(const ValueKey('allah-name-1')));
         await _settle(tester);
-        expect(find.text('Ar-Rahman'), findsWidgets);
+        // English readers get the Latin reading; Arabic readers read the
+        // Arabic itself (allahNameLabel hides the reading for them).
+        expect(
+          find.text(lang == 'en' ? 'Ar-Rahman' : kAllahNames.first.arabic),
+          findsWidgets,
+        );
         await tester.scrollUntilVisible(
           find.byKey(const ValueKey('allah-name-verse')),
           120,

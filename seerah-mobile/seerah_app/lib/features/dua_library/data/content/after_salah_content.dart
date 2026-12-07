@@ -40,8 +40,21 @@ final tasbihTahmidTakbir = DuaEntry(
   repetitions: 33,
   subcategoryIds: ['tasbih_tahmid_takbir'],
   verifiedLanguages: {
-    'ar', 'en', 'es', 'fa', 'id', 'ru', 'tr', 'ur', 'zh', 'hi', 'sw', 'de',
-    'bn', 'fr', 'ms',
+    'ar',
+    'en',
+    'es',
+    'fa',
+    'id',
+    'ru',
+    'tr',
+    'ur',
+    'zh',
+    'hi',
+    'sw',
+    'de',
+    'bn',
+    'fr',
+    'ms',
   },
   texts: {
     'ar': const DuaLanguageText(
@@ -287,7 +300,8 @@ final tahlilAfterSalah = DuaEntry(
       'وَلَهُ الْحَمْدُ، وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ، اللَّهُمَّ لَا '
       'مَانِعَ لِمَا أَعْطَيْتَ، وَلَا مُعْطِيَ لِمَا مَنَعْتَ، وَلَا يَنْفَعُ '
       'ذَا الْجَدِّ مِنْكَ الْجَدُّ',
-  source: 'Sahih al-Bukhari 844 / Sahih Muslim 593 (narrated by al-Mughirah ibn Shu\u2019bah)',
+  source:
+      'Sahih al-Bukhari 844 / Sahih Muslim 593 (narrated by al-Mughirah ibn Shu\u2019bah)',
   sourceType: DuaSourceType.authenticHadith,
   subcategoryIds: ['other_adhkar_after_salah'],
   verifiedLanguages: {'ar', 'en'},
@@ -321,7 +335,8 @@ final ayatulKursiAfterSalah = DuaEntry(
       'أَيْدِيهِمْ وَمَا خَلْفَهُمْ ۖ وَلَا يُحِيطُونَ بِشَيْءٍ مِّنْ عِلْمِهِ '
       'إِلَّا بِمَا شَاءَ ۚ وَسِعَ كُرْسِيُّهُ السَّمَاوَاتِ وَالْأَرْضَ ۖ '
       'وَلَا يَئُودُهُ حِفْظُهُمَا ۚ وَهُوَ الْعَلِيُّ الْعَظِيمُ',
-  source: 'Qur\u2019an 2:255; recitation after salah per Sunan an-Nasa\u2019i / '
+  source:
+      'Qur\u2019an 2:255; recitation after salah per Sunan an-Nasa\u2019i / '
       'Hisn al-Muslim',
   sourceType: DuaSourceType.quran,
   subcategoryIds: ['other_adhkar_after_salah'],
@@ -431,7 +446,9 @@ final subhanallahBeforeSleepingNote = DuaEntry(
   subcategoryIds: ['tasbih_tahmid_takbir'],
   verifiedLanguages: {'ar', 'en', 'id'},
   texts: {
-    'ar': const DuaLanguageText(translation: 'مُعَقِّبَاتٌ لَا يَخِيبُ قَائِلُهُنَّ...'),
+    'ar': const DuaLanguageText(
+      translation: 'مُعَقِّبَاتٌ لَا يَخِيبُ قَائِلُهُنَّ...',
+    ),
     'en': const DuaLanguageText(
       translation:
           'There are certain things, the sayer of which after every '

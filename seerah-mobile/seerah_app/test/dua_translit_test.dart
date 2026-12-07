@@ -63,7 +63,13 @@ void main() {
 
   test('whole library is translated for every language', () {
     final missing = <String>[];
+    // Entries that ship with Arabic + English only, on purpose, until a verified
+    // translation exists. They show English with the "Showing English" line
+    // (see dua_myself_opening_fallback_test). Do not machine-translate these
+    // and mark them verified; remove the id here once they are really done.
+    const knownEnglishFallback = {'myself_short_opening'};
     for (final e in kDuaEntries) {
+      if (knownEnglishFallback.contains(e.id)) continue;
       final en = e.texts['en']?.translation;
       for (final lang in _others) {
         final shown = e.textFor(lang);

@@ -114,7 +114,7 @@ class IAPState {
     // come first in Google's response order, which is undocumented and not
     // guaranteed to be the plain base plan. This app has no UI to explain a
     // multi-phase promotional price (it only ever shows one flat recurring
-    // price per plan, see AppConstants.monthlyPrice etc.), so deliberately
+    // price per plan, see the pricing note in AppConstants), so deliberately
     // prefer the base offer — identified by `offerId == null`, Play
     // Billing's convention for "the base plan's own price, no special
     // time-limited discount" — over any promotional one. Non-Android /

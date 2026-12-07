@@ -1501,9 +1501,16 @@ String translateSalah(String lang, String text) {
   // "Qibla is 56° NE of true North" / "1234 km to the Kaaba, Makkah".
   final km = RegExp(r'^(\d+) km to the Kaaba, Makkah$').firstMatch(text);
   if (km != null) {
+    // Indonesian groups thousands with a dot: 10.832 km.
+    final distance = lang == 'id'
+        ? km.group(1)!.replaceAllMapped(
+            RegExp(r'\B(?=(\d{3})+(?!\d))'),
+            (_) => '.',
+          )
+        : km.group(1)!;
     return (_kmTpl[lang] ?? '{n} km to the Kaaba, Makkah').replaceAll(
       '{n}',
-      km.group(1)!,
+      distance,
     );
   }
   final bear = RegExp(
@@ -1554,10 +1561,9 @@ String translateSalah(String lang, String text) {
       ];
       final mi = mons.indexOf(dl.group(5)!) + 1;
       final now = DateTime.now();
-      greg = DateFormat(
-        'EEE, MMM d',
-        lang,
-      ).format(DateTime(now.year, mi, int.parse(dl.group(6)!)));
+      // The skeleton puts the day before the month where that is the norm
+      // ("Min, 6 Des" in Indonesian).
+      greg = DateFormat.MMMEd(lang).format(DateTime(now.year, mi, int.parse(dl.group(6)!)));
     } catch (_) {}
     return '${dl.group(1)} $month ${dl.group(3)} $ah  •  $greg';
   }

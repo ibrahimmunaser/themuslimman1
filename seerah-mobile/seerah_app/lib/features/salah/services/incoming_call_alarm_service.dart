@@ -13,12 +13,40 @@ class PendingIncomingCall {
   final SalahPrayer? prayer;
   final String? personId;
   final bool isDua;
+  final bool isMyself;
+  final bool isIndividual;
+
+  /// Which individual du'a to open. Set only when [isIndividual] is true.
+  final String? topicId;
 
   const PendingIncomingCall.prayer(SalahPrayer this.prayer)
     : personId = null,
-      isDua = false;
+      isDua = false,
+      isMyself = false,
+      isIndividual = false,
+      topicId = null;
 
-  const PendingIncomingCall.dua(this.personId) : prayer = null, isDua = true;
+  const PendingIncomingCall.dua(this.personId)
+    : prayer = null,
+      isDua = true,
+      isMyself = false,
+      isIndividual = false,
+      topicId = null;
+
+  const PendingIncomingCall.myself()
+    : prayer = null,
+      personId = null,
+      isDua = false,
+      isMyself = true,
+      isIndividual = false,
+      topicId = null;
+
+  const PendingIncomingCall.individual(this.topicId)
+    : prayer = null,
+      personId = null,
+      isDua = false,
+      isMyself = false,
+      isIndividual = true;
 }
 
 /// Android-only bridge to a direct-launch native alarm (see
@@ -39,6 +67,8 @@ class IncomingCallAlarmService {
 
   static const _kindPrayer = 'prayer';
   static const _kindDua = 'dua';
+  static const _kindMyself = 'myself';
+  static const _kindIndividual = 'individual';
 
   bool get isSupported => !kIsWeb && Platform.isAndroid;
 
@@ -83,6 +113,42 @@ class IncomingCallAlarmService {
       });
     } catch (e) {
       debugPrint('IncomingCallAlarm scheduleDua failed: $e');
+    }
+  }
+
+  /// Same direct-launch alarm, for a du'a-for-yourself reminder.
+  Future<void> scheduleMyself({
+    required int id,
+    required DateTime triggerAt,
+  }) async {
+    if (!isSupported) return;
+    try {
+      await _channel.invokeMethod('schedule', {
+        'id': id,
+        'kind': _kindMyself,
+        'triggerAtMillis': triggerAt.toUtc().millisecondsSinceEpoch,
+      });
+    } catch (e) {
+      debugPrint('IncomingCallAlarm scheduleMyself failed: $e');
+    }
+  }
+
+  /// Same direct-launch alarm, for one individual du'a.
+  Future<void> scheduleIndividual({
+    required int id,
+    required String topicId,
+    required DateTime triggerAt,
+  }) async {
+    if (!isSupported) return;
+    try {
+      await _channel.invokeMethod('schedule', {
+        'id': id,
+        'kind': _kindIndividual,
+        'personId': topicId,
+        'triggerAtMillis': triggerAt.toUtc().millisecondsSinceEpoch,
+      });
+    } catch (e) {
+      debugPrint('IncomingCallAlarm scheduleIndividual failed: $e');
     }
   }
 
@@ -152,6 +218,12 @@ class IncomingCallAlarmService {
       if (raw == null) return null;
       if (raw['kind'] == _kindDua) {
         return PendingIncomingCall.dua(raw['personId'] as String?);
+      }
+      if (raw['kind'] == _kindMyself) {
+        return const PendingIncomingCall.myself();
+      }
+      if (raw['kind'] == _kindIndividual) {
+        return PendingIncomingCall.individual(raw['personId'] as String?);
       }
       final prayerName = raw['prayer'] as String?;
       final prayer = prayerName == null

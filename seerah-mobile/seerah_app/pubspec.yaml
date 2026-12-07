@@ -176,10 +176,10 @@ flutter:
     # google_fonts serves) is the COLR/CPAL-colored AmiriQuranColored.ttf,
     # which bakes its tajweed-style diacritic/ayah-marker colors directly
     # into the font's color palette table — not overridable via TextStyle.
-    # This is that same font with CPAL palette 0 entries 0 (diacritics,
-    # was red) and 1 (ayah-end ornament, was green) patched to
-    # AppColors.gold's default (#D4A017); entries 2/3 (orange/blue, other
-    # annotation marks) are untouched. See quran_fonts.dart.
+    # Palette entry 0 (vowel marks, was red, then gold) is white, the same
+    # as the default theme's letters. Other themes repaint that entry to
+    # the letter color at runtime. Entry 1 (ayah-end ornament) stays gold.
+    # Entries 2/3 (orange/blue) are untouched. See quran_fonts.dart.
     - family: Amiri Quran Gold
       fonts:
         - asset: assets/fonts/AmiriQuranGold.ttf

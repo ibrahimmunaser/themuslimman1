@@ -185,6 +185,12 @@ class DuaPalette {
   final Color buttonCenter;
   final Color onButton;
 
+  /// Meaning and context text: a step quieter than [text], still easy to read.
+  Color get soft => Color.lerp(text, background, 0.2)!;
+
+  /// Transliteration: between [muted] and [text].
+  Color get quiet => Color.lerp(muted, text, 0.25)!;
+
   /// How strongly soft glows are drawn. They are light on a dark page but
   /// a tint on a light one, where full strength would look smudged.
   double get glowStrength => isDark ? 1 : 0.55;
@@ -259,9 +265,23 @@ class DuaSceneBackground extends StatefulWidget {
     required this.palette,
     this.intensity = 1,
     this.textZones,
+    this.domeTop,
+    this.domeStrength = 1,
+    this.glow = 1,
   });
 
   final DuaPalette palette;
+
+  /// Y of the dome's tip. By default it sits just below the status bar. A
+  /// screen with a heading above the reading can start the dome below it, so
+  /// the lines never run behind the heading.
+  final double? domeTop;
+
+  /// 0..1 strength of the dome's lines.
+  final double domeStrength;
+
+  /// 0..1 strength of the soft glow behind the middle of the scene.
+  final double glow;
 
   /// 0..1 strength of the hands and dust. Lowered when du'a text is shown
   /// over the scene so the text stays easy to read.
@@ -316,7 +336,7 @@ class _DuaSceneBackgroundState extends State<DuaSceneBackground>
 
   @override
   Widget build(BuildContext context) {
-    final tipY = MediaQuery.paddingOf(context).top + 12;
+    final tipY = widget.domeTop ?? MediaQuery.paddingOf(context).top + 12;
     return IgnorePointer(
       child: Stack(
         fit: StackFit.expand,
@@ -324,7 +344,12 @@ class _DuaSceneBackgroundState extends State<DuaSceneBackground>
           // Static layer, painted once.
           RepaintBoundary(
             child: CustomPaint(
-              painter: _BackdropPainter(palette: widget.palette, tipY: tipY),
+              painter: _BackdropPainter(
+                palette: widget.palette,
+                tipY: tipY,
+                strength: widget.domeStrength,
+                glow: widget.glow,
+              ),
             ),
           ),
           RepaintBoundary(
@@ -349,9 +374,20 @@ class _DuaSceneBackgroundState extends State<DuaSceneBackground>
 
 /// Soft centre glow plus the dome outline.
 class _BackdropPainter extends CustomPainter {
-  _BackdropPainter({required this.palette, required this.tipY});
+  _BackdropPainter({
+    required this.palette,
+    required this.tipY,
+    this.strength = 1,
+    this.glow = 1,
+  });
 
   final DuaPalette palette;
+
+  /// 0..1 strength of the dome's lines.
+  final double strength;
+
+  /// 0..1 strength of the centre glow.
+  final double glow;
 
   /// Y of the dome's pointed tip (just below the status bar).
   final double tipY;
@@ -363,7 +399,7 @@ class _BackdropPainter extends CustomPainter {
     // A glow of the accent behind the middle of the card, fading into the
     // page colour at the edges.
     final glowCenter = Offset(size.width / 2, size.height * 0.44);
-    final glow = palette.glowStrength;
+    final glow = palette.glowStrength * this.glow;
     canvas.drawRect(
       rect,
       Paint()
@@ -386,8 +422,8 @@ class _BackdropPainter extends CustomPainter {
       Offset(0, tipY),
       Offset(0, fadeEnd),
       [
-        palette.bright.withValues(alpha: alpha),
-        palette.accent.withValues(alpha: alpha * 0.55),
+        palette.bright.withValues(alpha: alpha * strength),
+        palette.accent.withValues(alpha: alpha * strength * 0.55),
         palette.accent.withValues(alpha: 0),
       ],
       [0, 0.45, 1],
@@ -451,7 +487,10 @@ class _BackdropPainter extends CustomPainter {
 
   @override
   bool shouldRepaint(covariant _BackdropPainter oldDelegate) =>
-      oldDelegate.tipY != tipY || oldDelegate.palette != palette;
+      oldDelegate.tipY != tipY ||
+      oldDelegate.palette != palette ||
+      oldDelegate.strength != strength ||
+      oldDelegate.glow != glow;
 }
 
 /// One praying hand and the path it climbs.
@@ -1075,6 +1114,165 @@ class _HeartPainter extends CustomPainter {
   @override
   bool shouldRepaint(covariant _HeartPainter oldDelegate) =>
       oldDelegate.palette != palette;
+}
+
+/// A small glowing heart that fills from the bottom as [progress] rises
+/// from 0 to 1. The level glides to each new value, the surface ripples
+/// gently, and the heart beats. Full, it glows brightest.
+class FillingHeart extends StatefulWidget {
+  const FillingHeart({
+    super.key,
+    required this.palette,
+    required this.progress,
+    this.size = 44,
+  });
+
+  final DuaPalette palette;
+
+  /// 0 is empty, 1 is full.
+  final double progress;
+
+  /// Side of the square it occupies.
+  final double size;
+
+  @override
+  State<FillingHeart> createState() => _FillingHeartState();
+}
+
+class _FillingHeartState extends State<FillingHeart>
+    with SingleTickerProviderStateMixin {
+  late final _SceneClock _clock = _SceneClock(this);
+
+  @override
+  void didChangeDependencies() {
+    super.didChangeDependencies();
+    _clock.sync(animate: !MediaQuery.disableAnimationsOf(context));
+  }
+
+  @override
+  void dispose() {
+    _clock.dispose();
+    super.dispose();
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final animate = !MediaQuery.disableAnimationsOf(context);
+    return RepaintBoundary(
+      child: TweenAnimationBuilder<double>(
+        tween: Tween(end: widget.progress.clamp(0.0, 1.0).toDouble()),
+        duration: animate ? const Duration(milliseconds: 900) : Duration.zero,
+        curve: Curves.easeOutCubic,
+        builder: (context, level, _) => CustomPaint(
+          size: Size.square(widget.size),
+          painter: _FillingHeartPainter(
+            palette: widget.palette,
+            level: level,
+            seconds: _clock.seconds,
+          ),
+        ),
+      ),
+    );
+  }
+}
+
+class _FillingHeartPainter extends CustomPainter {
+  _FillingHeartPainter({
+    required this.palette,
+    required this.level,
+    required this.seconds,
+  }) : super(repaint: seconds);
+
+  final DuaPalette palette;
+  final double level;
+  final ValueListenable<double> seconds;
+
+  @override
+  void paint(Canvas canvas, Size size) {
+    final time = seconds.value;
+    final beat =
+        0.5 - 0.5 * math.cos(2 * math.pi * (time / pulsingHeartBeatSeconds));
+    final full = level >= 0.999;
+    final center = size.center(Offset.zero);
+    final width = size.width * 0.8;
+    final heart = _heartPath(width, width * 0.92);
+    final bounds = heart.getBounds();
+
+    canvas
+      ..save()
+      ..translate(center.dx, center.dy)
+      ..scale(1 + (full ? 0.09 : 0.05) * beat);
+
+    // Light around the heart, growing as it fills.
+    canvas.drawPath(
+      heart,
+      Paint()
+        ..style = PaintingStyle.stroke
+        ..strokeWidth = 7
+        ..strokeJoin = StrokeJoin.round
+        ..maskFilter = const MaskFilter.blur(BlurStyle.normal, 8)
+        ..color = palette.accent.withValues(
+          alpha:
+              (0.10 + 0.45 * level + 0.2 * beat * level) * palette.glowStrength,
+        ),
+    );
+
+    // The empty heart.
+    canvas.drawPath(
+      heart,
+      Paint()..color = palette.accent.withValues(alpha: 0.12),
+    );
+
+    // The fill: rises from the bottom, its surface rippling.
+    if (level > 0.001) {
+      final top = bounds.bottom - bounds.height * level;
+      final wave = full ? 0.0 : 1.4 * math.sin(math.pi * level).abs() + 0.4;
+      final surface = Path()..moveTo(bounds.left - 2, bounds.bottom + 2);
+      surface.lineTo(bounds.left - 2, top);
+      const steps = 16;
+      for (var i = 0; i <= steps; i++) {
+        final x = bounds.left - 2 + (bounds.width + 4) * i / steps;
+        surface.lineTo(
+          x,
+          top + wave * math.sin(i / steps * 2 * math.pi * 1.5 + time * 3.2),
+        );
+      }
+      surface
+        ..lineTo(bounds.right + 2, bounds.bottom + 2)
+        ..close();
+      canvas
+        ..save()
+        ..clipPath(heart)
+        ..drawPath(
+          surface,
+          Paint()
+            ..shader = ui.Gradient.linear(
+              Offset(0, bounds.bottom),
+              Offset(0, bounds.top),
+              [
+                palette.accent.withValues(alpha: 0.9),
+                Color.lerp(palette.accent, palette.bright, 0.55)!,
+              ],
+            ),
+        )
+        ..restore();
+    }
+
+    // The outline, brighter as it fills.
+    canvas.drawPath(
+      heart,
+      Paint()
+        ..style = PaintingStyle.stroke
+        ..strokeWidth = 1.8
+        ..strokeJoin = StrokeJoin.round
+        ..color = palette.bright.withValues(alpha: 0.65 + 0.35 * level),
+    );
+    canvas.restore();
+  }
+
+  @override
+  bool shouldRepaint(covariant _FillingHeartPainter oldDelegate) =>
+      oldDelegate.level != level || oldDelegate.palette != palette;
 }
 
 /// The small ornament under the name: a hairline, an eight-pointed star,

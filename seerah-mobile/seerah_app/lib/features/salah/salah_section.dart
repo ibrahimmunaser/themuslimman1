@@ -25,6 +25,11 @@ import 'models/prayer_alert_mode.dart';
 import 'models/salah_prayer.dart';
 import 'navigation.dart';
 import 'repositories/prayer_settings_repository.dart';
+import 'package:seerah_app/l10n/salah_phrases.dart';
+
+import '../dua_library/data/dua_entries.dart';
+import '../dua_library/data/dua_myself_topics.dart';
+import '../dua_library/screens/dua_myself_session_screen.dart';
 import 'screens/dua_card_screen.dart';
 import 'screens/home_screen.dart';
 import 'screens/incoming_salah_screen.dart';
@@ -242,6 +247,47 @@ class SalahBootstrap {
       }
     }
 
+    var myselfOpen = false;
+    Future<void> presentMyself() async {
+      if (myselfOpen) return;
+      myselfOpen = true;
+      try {
+        final nav = await waitForNavigator();
+        if (nav == null || !nav.mounted) return;
+        await openDuaForYourselfEverything(nav.context, salahLang);
+      } finally {
+        myselfOpen = false;
+      }
+    }
+
+    var individualOpen = false;
+    Future<void> presentIndividual(String? topicId) async {
+      if (individualOpen) return;
+      individualOpen = true;
+      try {
+        final nav = await waitForNavigator();
+        if (nav == null || !nav.mounted) return;
+        DuaMyselfTopic? topic;
+        for (final item in kDuaMyselfSessionTopics) {
+          if (item.id == topicId) topic = item;
+        }
+        topic ??= kDuaMyselfSessionTopics.cast<DuaMyselfTopic?>().firstWhere(
+          (item) => item?.entryId != null,
+          orElse: () => null,
+        );
+        final entry = duaEntryById(topic?.entryId ?? '');
+        if (entry == null || topic == null) return;
+        await openDuaForYourselfCard(
+          nav.context,
+          entry,
+          salahLang,
+          titleKey: topic.titleKey,
+        );
+      } finally {
+        individualOpen = false;
+      }
+    }
+
     Future<void> presentVoluntary(String key) async {
       final mode = controller.settings.alertFor(key);
       if (mode == PrayerAlertMode.beep) {
@@ -275,6 +321,14 @@ class SalahBootstrap {
     controller.onOpenReminder = (payload, actionId) async {
       if (payload.type == SalahNotificationPayload.typeDua) {
         await presentDuaCard(payload);
+        return;
+      }
+      if (payload.type == SalahNotificationPayload.typeMyself) {
+        await presentMyself();
+        return;
+      }
+      if (payload.type == SalahNotificationPayload.typeIndividual) {
+        await presentIndividual(payload.topicId);
         return;
       }
       if (payload.type == SalahNotificationPayload.typeRefresh ||
@@ -321,6 +375,8 @@ class SalahBootstrap {
     // Android only (see IncomingCallAlarmService): the du'a reminder's
     // native direct-launch alarm already force-foregrounded the app for
     // this personId before the user tapped anything.
+    controller.onPendingIncomingMyself = presentMyself;
+    controller.onPendingIncomingIndividual = presentIndividual;
     controller.onPendingIncomingDua = (personId) => presentDuaCard(
       SalahNotificationPayload(
         type: SalahNotificationPayload.typeDua,

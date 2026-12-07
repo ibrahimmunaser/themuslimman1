@@ -15,10 +15,14 @@ import '../data/dua_citation.dart';
 import '../data/dua_entries.dart';
 import '../data/dua_myself_store.dart';
 import '../data/dua_reading.dart';
+import '../data/dua_myself_asides.dart';
 import '../data/dua_myself_topics.dart';
 import '../models/dua_library_models.dart';
 import '../widgets/dua_myself_reading.dart';
+import 'dua_guided_screen.dart';
 
+/// Only [topic] is reachable today. The other steps are the dormant optional
+/// opening (see [DuaMyselfSessionScreen]).
 enum _Step { intro, names, short, salawat, topic }
 
 /// The heart page. Arabic, when asked for, scrolls with the meaning.
@@ -27,30 +31,37 @@ Future<void> openDuaForYourselfCard(
   DuaEntry entry,
   String lang, {
   bool replace = false,
+  String? titleKey,
 }) async {
   final showArabic =
       lang == 'ar' || await DuaMyselfStore.showIndividualArabic();
   final hideAmeen = await DuaMyselfStore.hideAmeen();
+  final chosenSeconds = await DuaMyselfStore.individualSeconds();
   if (!context.mounted) return;
   final settings = provider.Provider.of<AppController>(
     context,
     listen: false,
   ).settings;
-  final shown = entry.textFor(lang);
-  final reading = duaReadingLine(entry, lang) ?? '';
+  final aside = duaMyselfAsideFor(entry.id);
   final route = MaterialPageRoute(
     fullscreenDialog: true,
     builder: (_) => DuaCardScreen(
       people: const [],
-      seconds: settings.duaCardSeconds,
+      seconds: chosenSeconds ?? settings.duaCardSeconds,
       vibrationEnabled: settings.duaVibrationEnabled,
       ameenEnabled: !hideAmeen,
-      forYourself: DuaText(
-        arabic: showArabic ? entry.arabic : '',
-        transliteration: reading,
-        translation: shown.text.translation,
-        source: localizeDuaSource(lang, entry.source),
-      ),
+      forYourself: _cardText(entry, lang, showArabic: showArabic),
+      forYourselfTitle: titleKey == null
+          ? null
+          : t(lang, duaMyselfDisplayTitleKey(titleKey)),
+      forYourselfNote: aside?.noteKey == null ? null : t(lang, aside!.noteKey!),
+      forYourselfMore: aside?.moreKey == null ? null : t(lang, aside!.moreKey!),
+      forYourselfMoreLabel: aside?.moreLabelKey == null
+          ? null
+          : t(lang, aside!.moreLabelKey!),
+      forYourselfSteps: entry.id == 'needs_pain'
+          ? duaMyselfPainSteps(lang)
+          : const [],
     ),
   );
   final navigator = Navigator.of(context);
@@ -61,10 +72,68 @@ Future<void> openDuaForYourselfCard(
   }
 }
 
-/// The opening, the blessings on the Prophet, then the chosen du'a.
+DuaText _cardText(DuaEntry entry, String lang, {required bool showArabic}) {
+  final shown = entry.textFor(lang);
+  final reading = duaReadingLine(entry, lang) ?? '';
+  return DuaText(
+    arabic: showArabic ? entry.arabic : '',
+    transliteration: reading,
+    translation: shown.text.translation,
+    source: localizeDuaSource(lang, entry.source),
+  );
+}
+
+/// Each feeling, then every other topic, in one scroll. No names, no salawat.
 ///
-/// [topicId] null walks every topic. The opening is shown once, at the
-/// start. Nothing here makes the person wait out a timer.
+/// Same motion as a suggested du'a for a loved one: the words glide up and
+/// the heart fills. Both finish at 2 minutes. Ameen stays, unless Hide
+/// Ameen is on.
+Future<void> openDuaForYourselfEverything(
+  BuildContext context,
+  String lang,
+) async {
+  final showArabic = lang == 'ar' || await DuaMyselfStore.includeArabic();
+  if (!context.mounted) return;
+  final pages = <DuaGuidedPage>[];
+  for (final item in duaMyselfEverythingItems()) {
+    final entry = duaEntryById(item.$2);
+    if (entry == null) continue;
+    final aside = duaMyselfAsideFor(entry.id);
+    pages.add(
+      DuaGuidedPage(
+        title: t(lang, duaMyselfDisplayTitleKey(item.$1)),
+        dua: _cardText(entry, lang, showArabic: showArabic),
+        note: aside?.noteKey == null ? null : t(lang, aside!.noteKey!),
+        more: aside?.moreKey == null ? null : t(lang, aside!.moreKey!),
+        moreLabel: aside?.moreLabelKey == null
+            ? null
+            : t(lang, aside!.moreLabelKey!),
+        steps: entry.id == 'needs_pain' ? duaMyselfPainSteps(lang) : const [],
+      ),
+    );
+  }
+  if (pages.isEmpty || !context.mounted) return;
+  Navigator.of(context).push(
+    MaterialPageRoute(
+      fullscreenDialog: true,
+      builder: (_) => DuaGuidedScreen(pages: pages),
+    ),
+  );
+}
+
+/// Du'a for Myself, topic step: shows the chosen topic (or the feelings
+/// choice) and hands off to the heart page ([openDuaForYourselfCard]).
+///
+/// The flow deliberately has NO mandatory opening: the stack starts at
+/// [_Step.topic] and nothing pushes [_Step.intro], [_Step.names],
+/// [_Step.short] or [_Step.salawat], so a du'a is reached in one tap. Those
+/// steps, their strings, [DuaMyselfStore.reflectOnNames] and
+/// [DuaMyselfStore.reflectBeforeDua] are kept, unused, so an optional opening
+/// can be added later without rebuilding them. Do not wire them in as a
+/// required sequence.
+///
+/// [topicId] null walks every topic. Nothing here makes the person wait out a
+/// timer.
 class DuaMyselfSessionScreen extends ConsumerStatefulWidget {
   final String? topicId;
 
@@ -82,7 +151,6 @@ class _DuaMyselfSessionScreenState
   bool _namesStyle = true;
   List<AllahName> _window = const [];
   int _topicIndex = 0;
-  String? _feelingEntryId;
 
   bool get _everything => widget.topicId == null;
 
@@ -285,9 +353,7 @@ class _DuaMyselfSessionScreenState
             : AppColors.surface,
         shape: RoundedRectangleBorder(
           borderRadius: BorderRadius.circular(14),
-          side: BorderSide(
-            color: selected ? AppColors.gold : AppColors.border,
-          ),
+          side: BorderSide(color: selected ? AppColors.gold : AppColors.border),
         ),
         child: RadioListTile<bool>(
           value: names,
@@ -323,36 +389,24 @@ class _DuaMyselfSessionScreenState
       );
     }
     return ListView(
-      padding: const EdgeInsets.fromLTRB(20, 16, 20, 16),
+      padding: const EdgeInsets.fromLTRB(20, 12, 20, 16),
       children: [
-        DropdownButtonFormField<String>(
-          key: const ValueKey('dua-myself-feeling'),
-          initialValue: _feelingEntryId,
-          isExpanded: true,
-          dropdownColor: AppColors.surface,
-          decoration: InputDecoration(
-            labelText: t(lang, 'howAreYouFeeling'),
-            filled: true,
-            fillColor: AppColors.surface,
-            border: OutlineInputBorder(
-              borderRadius: BorderRadius.circular(14),
-            ),
+        for (final feeling in kDuaMyselfFeelings) ...[
+          _FeelingChoice(
+            title: t(lang, feeling.$1),
+            onTap: () {
+              final entry = duaEntryById(feeling.$2);
+              if (entry == null) return;
+              openDuaForYourselfCard(
+                context,
+                entry,
+                lang,
+                titleKey: feeling.$1,
+              );
+            },
           ),
-          hint: Text(t(lang, 'duaMyselfChooseFeeling')),
-          items: [
-            for (final feeling in kDuaMyselfFeelings)
-              DropdownMenuItem(
-                value: feeling.$2,
-                child: Text(t(lang, feeling.$1)),
-              ),
-          ],
-          onChanged: (value) {
-            final entry = value == null ? null : duaEntryById(value);
-            if (entry == null) return;
-            setState(() => _feelingEntryId = value);
-            openDuaForYourselfCard(context, entry, lang);
-          },
-        ),
+          const SizedBox(height: 8),
+        ],
       ],
     );
   }
@@ -415,6 +469,46 @@ class _DuaMyselfSessionScreenState
           ),
         ),
       ],
+    );
+  }
+}
+
+class _FeelingChoice extends StatelessWidget {
+  const _FeelingChoice({required this.title, required this.onTap});
+
+  final String title;
+  final VoidCallback onTap;
+
+  @override
+  Widget build(BuildContext context) {
+    return Material(
+      color: AppColors.surface,
+      shape: RoundedRectangleBorder(
+        borderRadius: BorderRadius.circular(14),
+        side: BorderSide(color: AppColors.gold.withValues(alpha: 0.45)),
+      ),
+      child: InkWell(
+        borderRadius: BorderRadius.circular(14),
+        onTap: onTap,
+        child: Padding(
+          padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 12),
+          child: Row(
+            children: [
+              Expanded(
+                child: Text(
+                  title,
+                  style: TextStyle(
+                    fontSize: 16,
+                    fontWeight: FontWeight.w700,
+                    color: AppColors.textPrimary,
+                  ),
+                ),
+              ),
+              Icon(Icons.chevron_right_rounded, color: AppColors.gold),
+            ],
+          ),
+        ),
+      ),
     );
   }
 }

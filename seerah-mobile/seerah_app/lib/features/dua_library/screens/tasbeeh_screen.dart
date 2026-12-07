@@ -10,6 +10,7 @@ import '../../../core/theme/app_colors.dart';
 import '../../../l10n/app_strings.dart';
 import '../../../l10n/course_numbers.dart';
 import '../../iman_heart/iman_heart_widgets.dart';
+import '../data/dua_citation.dart';
 import '../data/tasbeeh_dhikr.dart';
 import '../models/dua_library_models.dart';
 import '../providers/tasbeeh_provider.dart';
@@ -360,7 +361,7 @@ class _DhikrCard extends StatelessWidget {
                     ],
                     const SizedBox(height: 6),
                     Text(
-                      entry.source,
+                      localizeDuaSource(lang, entry.source),
                       textAlign: TextAlign.center,
                       textDirection: TextDirection.ltr,
                       style: TextStyle(
@@ -871,7 +872,7 @@ class _GoalSheet extends StatelessWidget {
                 padding: const EdgeInsets.only(bottom: 12),
                 child: Text(
                   '${tv(lang, 'duaRepeatTimes', {'n': tasbeehNumber(lang, narrated)})}'
-                  ' · ${entry.repetitionSource ?? entry.source}',
+                  ' · ${localizeDuaSource(lang, entry.repetitionSource ?? entry.source)}',
                   textAlign: TextAlign.center,
                   style: TextStyle(
                     fontSize: 13,

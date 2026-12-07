@@ -6,7 +6,6 @@ import '../../../core/providers/part_provider.dart' show courseLangProvider;
 import '../../../core/theme/app_colors.dart';
 import '../../../core/widgets/adaptive_icons.dart';
 import '../../../l10n/app_strings.dart';
-import '../../../l10n/course_langs.dart';
 import '../data/dua_entries.dart';
 import '../data/dua_myself_store.dart';
 import '../data/dua_myself_topics.dart';
@@ -14,9 +13,10 @@ import '../widgets/dua_myself_reading.dart';
 
 /// Make Dua for Everything on one page.
 ///
-/// The 99 names are one sentence, then the salawat, then each du'a.
-/// The page glides downward on its own, the way the loved-ones card does.
-/// A finger can take over. There is no Next button.
+/// Each feeling comes first, then every other topic. The names and the
+/// salawat are not part of this page. The list opens the heart cards
+/// instead; this page is the same duas if it is opened directly.
+/// The page glides downward on its own. A finger can take over.
 class DuaMyselfEverythingScreen extends ConsumerStatefulWidget {
   const DuaMyselfEverythingScreen({super.key});
 
@@ -129,19 +129,7 @@ class _DuaMyselfEverythingScreenState
   @override
   Widget build(BuildContext context) {
     final lang = ref.watch(courseLangProvider);
-    final align = isRtlCourseLang(lang) ? TextAlign.right : TextAlign.left;
-    final youAre = TextStyle(
-      fontSize: 22,
-      height: 1.65,
-      color: AppColors.textSecondary,
-    );
-    final nameStyle = TextStyle(
-      fontSize: 22,
-      height: 1.65,
-      fontWeight: FontWeight.w700,
-      color: AppColors.gold,
-    );
-    final salawat = duaEntryById('dhikr_salawat_ibrahim');
+    final items = duaMyselfEverythingItems();
     return Scaffold(
       appBar: AppBar(
         leading: IconButton(
@@ -156,65 +144,30 @@ class _DuaMyselfEverythingScreenState
           if (lang != 'ar') _toggles(lang),
           Expanded(
             child: NotificationListener<ScrollNotification>(
-        onNotification: _onScroll,
-        child: SingleChildScrollView(
-          controller: _scroller,
-          padding: const EdgeInsets.fromLTRB(22, 20, 22, 48),
-          child: Column(
-            crossAxisAlignment: CrossAxisAlignment.stretch,
-            children: [
-            Text.rich(
-              TextSpan(
-                children: [
-                  for (final piece in duaMyselfNamePieces(
-                    lang,
-                    includeArabicNames: _arabic,
-                  )) ...[
-                    TextSpan(text: piece.$1, style: youAre),
-                    TextSpan(text: piece.$2, style: nameStyle),
-                    if (piece.$3.isNotEmpty)
-                      TextSpan(text: piece.$3, style: youAre),
+              onNotification: _onScroll,
+              child: SingleChildScrollView(
+                controller: _scroller,
+                padding: const EdgeInsets.fromLTRB(22, 20, 22, 48),
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.stretch,
+                  children: [
+                    for (var i = 0; i < items.length; i++) ...[
+                      if (duaEntryById(items[i].$2) case final entry?) ...[
+                        if (i > 0) const SizedBox(height: 36),
+                        DuaMyselfReading(
+                          entry: entry,
+                          lang: lang,
+                          heading: t(lang, items[i].$1),
+                          translationOnly: true,
+                          includeArabic: _arabic,
+                          includeTransliteration: _reading,
+                        ),
+                      ],
+                    ],
                   ],
-                  TextSpan(text: '.', style: youAre),
-                ],
-              ),
-              textAlign: align,
-            ),
-            const SizedBox(height: 16),
-            Text(
-              t(lang, 'duaMyselfNamesNote'),
-              textAlign: align,
-              style: TextStyle(
-                fontSize: 13,
-                height: 1.4,
-                color: AppColors.textSecondary,
-              ),
-            ),
-            const SizedBox(height: 36),
-            if (salawat != null)
-              DuaMyselfReading(
-                entry: salawat,
-                lang: lang,
-                translationOnly: true,
-                includeArabic: _arabic,
-                includeTransliteration: _reading,
-              ),
-            for (final topic in kDuaMyselfSessionTopics) ...[
-              const SizedBox(height: 36),
-              if (duaEntryById(topic.entryId!) case final entry?)
-                DuaMyselfReading(
-                  entry: entry,
-                  lang: lang,
-                  heading: t(lang, topic.titleKey),
-                  translationOnly: true,
-                  includeArabic: _arabic,
-                  includeTransliteration: _reading,
                 ),
-            ],
-          ],
-          ),
-        ),
-          ),
+              ),
+            ),
           ),
         ],
       ),
@@ -226,22 +179,14 @@ class _DuaMyselfEverythingScreenState
       padding: const EdgeInsets.fromLTRB(16, 0, 16, 0),
       child: Column(
         children: [
-          _toggle(
-            t(lang, 'duaMyselfShowArabic'),
-            _arabic,
-            (value) {
-              setState(() => _arabic = value);
-              DuaMyselfStore.setIncludeArabic(value);
-            },
-          ),
-          _toggle(
-            t(lang, 'duaMyselfShowReading'),
-            _reading,
-            (value) {
-              setState(() => _reading = value);
-              DuaMyselfStore.setIncludeReading(value);
-            },
-          ),
+          _toggle(t(lang, 'duaMyselfShowArabic'), _arabic, (value) {
+            setState(() => _arabic = value);
+            DuaMyselfStore.setIncludeArabic(value);
+          }),
+          _toggle(t(lang, 'duaMyselfShowReading'), _reading, (value) {
+            setState(() => _reading = value);
+            DuaMyselfStore.setIncludeReading(value);
+          }),
         ],
       ),
     );

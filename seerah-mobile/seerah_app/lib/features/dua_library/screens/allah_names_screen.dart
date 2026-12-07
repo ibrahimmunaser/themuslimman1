@@ -35,8 +35,7 @@ Path _starPath(Offset center, double radius, double turn) {
     final start = turn + square * math.pi / 4;
     for (var corner = 0; corner < 4; corner++) {
       final angle = start + corner * math.pi / 2;
-      final point =
-          center + Offset(math.cos(angle), math.sin(angle)) * radius;
+      final point = center + Offset(math.cos(angle), math.sin(angle)) * radius;
       corner == 0
           ? path.moveTo(point.dx, point.dy)
           : path.lineTo(point.dx, point.dy);
@@ -69,14 +68,18 @@ class _OrnamentPainter extends CustomPainter {
       center,
       r * (0.80 + breath * 0.08),
       Paint()
-        ..shader = RadialGradient(
-          colors: [
-            color.withValues(alpha: 0.30 + breath * 0.12),
-            color.withValues(alpha: 0),
-          ],
-        ).createShader(
-          Rect.fromCircle(center: center, radius: r * (0.80 + breath * 0.08)),
-        ),
+        ..shader =
+            RadialGradient(
+              colors: [
+                color.withValues(alpha: 0.30 + breath * 0.12),
+                color.withValues(alpha: 0),
+              ],
+            ).createShader(
+              Rect.fromCircle(
+                center: center,
+                radius: r * (0.80 + breath * 0.08),
+              ),
+            ),
     );
 
     final line = Paint()
@@ -120,10 +123,9 @@ class _OrnamentPainter extends CustomPainter {
       (-0.10, 0.96, 0.15),
     ];
     for (final (dx, dy, phase) in sparkles) {
-      final glow = math.pow(
-        (math.sin((t * 5 + phase) * math.pi * 2) + 1) / 2,
-        2,
-      ).toDouble();
+      final glow = math
+          .pow((math.sin((t * 5 + phase) * math.pi * 2) + 1) / 2, 2)
+          .toDouble();
       final at = center + Offset(dx, dy) * r;
       final arm = r * (0.03 + glow * 0.05);
       final sparkle = Path()
@@ -570,12 +572,11 @@ class _AllahNameScreenState extends ConsumerState<AllahNameScreen> {
               controller: _pages,
               itemCount: count,
               onPageChanged: (index) => setState(() => _index = index),
-              itemBuilder: (context, index) =>
-                  _NamePage(
-                    name: kAllahNames[index],
-                    lang: lang,
-                    fontFamily: _nameFontFor(ref),
-                  ),
+              itemBuilder: (context, index) => _NamePage(
+                name: kAllahNames[index],
+                lang: lang,
+                fontFamily: _nameFontFor(ref),
+              ),
             ),
           ),
           SafeArea(
@@ -680,24 +681,25 @@ class _NamePage extends StatelessWidget {
                 // the frame.
                 offset: Offset(0, -ornament * 0.055),
                 child: SizedBox(
-                width: ornament * 0.52,
-                child: FittedBox(
-                  fit: BoxFit.scaleDown,
-                  child: Text(
-                    name.arabic,
-                    textDirection: TextDirection.rtl,
-                    textScaler: TextScaler.noScaling,
-                    style: TextStyle(
-                      fontFamily: fontFamily,
-                      fontSize: 56,
-                      height: 1,
-                      color: AppColors.textPrimary,
-                      shadows: [
-                        Shadow(
-                          color: AppColors.gold.withValues(alpha: 0.7),
-                          blurRadius: 18,
-                        ),
-                      ],
+                  width: ornament * 0.52,
+                  child: FittedBox(
+                    fit: BoxFit.scaleDown,
+                    child: Text(
+                      name.arabic,
+                      textDirection: TextDirection.rtl,
+                      textScaler: TextScaler.noScaling,
+                      style: TextStyle(
+                        fontFamily: fontFamily,
+                        fontSize: 56,
+                        height: 1,
+                        color: AppColors.textPrimary,
+                        shadows: [
+                          Shadow(
+                            color: AppColors.gold.withValues(alpha: 0.7),
+                            blurRadius: 18,
+                          ),
+                        ],
+                      ),
                     ),
                   ),
                 ),
@@ -705,20 +707,21 @@ class _NamePage extends StatelessWidget {
             ),
           ),
         ),
-        ),
         const SizedBox(height: 6),
-        Center(child: _StarBadge(label: _nameNumber(lang, name.number), size: 40)),
+        Center(
+          child: _StarBadge(label: _nameNumber(lang, name.number), size: 40),
+        ),
         const SizedBox(height: 10),
         if (allahNameReading(lang, name).isNotEmpty)
-        Text(
-          allahNameReading(lang, name),
-          textAlign: TextAlign.center,
-          style: TextStyle(
-            fontSize: 24,
-            fontWeight: FontWeight.w700,
-            color: AppColors.gold,
+          Text(
+            allahNameReading(lang, name),
+            textAlign: TextAlign.center,
+            style: TextStyle(
+              fontSize: 24,
+              fontWeight: FontWeight.w700,
+              color: AppColors.gold,
+            ),
           ),
-        ),
         const SizedBox(height: 6),
         Text(
           allahNameMeaning(lang, name),
@@ -873,10 +876,8 @@ class _DuaLink extends StatelessWidget {
       child: InkWell(
         onTap: () => Navigator.of(context).push(
           MaterialPageRoute(
-            builder: (_) => DuaEntryDetailScreen(
-              entries: entries,
-              initialIndex: index,
-            ),
+            builder: (_) =>
+                DuaEntryDetailScreen(entries: entries, initialIndex: index),
           ),
         ),
         child: Padding(

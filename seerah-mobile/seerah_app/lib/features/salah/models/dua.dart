@@ -332,6 +332,22 @@ class DuaText {
   });
 }
 
+/// One counted part of a du'a, such as a phrase said three times and then
+/// another said seven times.
+class DuaSpokenStep {
+  const DuaSpokenStep({
+    required this.label,
+    required this.arabic,
+    required this.reading,
+    required this.meaning,
+  });
+
+  final String label;
+  final String arabic;
+  final String reading;
+  final String meaning;
+}
+
 /// Four du'as (in third person, gender-matched) suggested for a living
 /// loved one. Index 0 is the original Sahih Muslim 2721 wording; the rest
 /// add variety so the card doesn't say the same thing every day.

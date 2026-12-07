@@ -24,10 +24,7 @@ class DuaMyselfTopic {
 
 /// Every topic on the Du'a for Myself list.
 const kDuaMyselfTopics = <DuaMyselfTopic>[
-  DuaMyselfTopic(
-    id: 'feeling',
-    titleKey: 'duaMyselfHowFeeling',
-  ),
+  DuaMyselfTopic(id: 'feeling', titleKey: 'duaMyselfHowFeeling'),
   DuaMyselfTopic(
     id: 'sayyid',
     titleKey: 'duaMyselfSayyid',
@@ -86,11 +83,22 @@ const kDuaMyselfFeelings = <(String key, String entryId)>[
   ('feelingInPain', 'needs_pain'),
 ];
 
-/// "Make Dua for Everything" starts at Sayyid al-Istighfar.
-/// How I'm Feeling stays on the list, but it is not part of this walk.
+/// The topics after How I'm Feeling. Make Dua for Everything says each
+/// feeling first, then these.
 final kDuaMyselfSessionTopics = kDuaMyselfTopics
     .where((topic) => !topic.isFeeling)
     .toList(growable: false);
+
+/// Heading key, then the sourced entry. Feelings come first, then every
+/// other topic. The same entry can appear twice when a feeling and a
+/// topic share it.
+List<(String headingKey, String entryId)> duaMyselfEverythingItems() {
+  return [
+    for (final feeling in kDuaMyselfFeelings) (feeling.$1, feeling.$2),
+    for (final topic in kDuaMyselfSessionTopics)
+      if (topic.entryId != null) (topic.titleKey, topic.entryId!),
+  ];
+}
 
 /// "O Allah, You are …, You are …," through the whole Tirmidhi list.
 ///

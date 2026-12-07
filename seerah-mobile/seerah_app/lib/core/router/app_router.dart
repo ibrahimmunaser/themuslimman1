@@ -62,27 +62,26 @@ final routerProvider = Provider<GoRouter>((ref) {
       // itself calls markOnboardingIntroSeen() + context.go() to leave,
       // which flips the provider and makes this check fall through on the
       // very next navigation with no extra listener wiring needed.
-      //
-      // A device still going through this funnel sees the Du'a feature as
-      // one of IntroScreen's own carousel pages (right before "The Seerah,
-      // Part by Part") rather than as the separate /whats-new/dua screen —
-      // IntroScreen's _finish() marks BOTH flags seen together, so the
-      // dua check below never fires for that device afterward either.
       if (ref.read(onboardingPendingProvider) && loc != '/intro') {
         return '/intro';
       }
 
       // One-time single-feature "what's new" spotlight — see
-      // dua_feature_intro_provider.dart. Only reached by a device that has
-      // ALREADY completed the funnel above before this update shipped
-      // (onboardingPendingProvider already false) — i.e. an existing user
-      // who already has the app, for whom this standalone screen is the
-      // first and only thing introducing the new feature. A brand-new
-      // install never hits this: it sees the same content folded into the
-      // funnel instead (see IntroScreen), and _finish() there clears this
-      // flag too so this check falls through once that funnel is done.
-      if (ref.read(duaFeatureIntroPendingProvider) &&
-          !ref.read(onboardingPendingProvider) &&
+      // dua_feature_intro_provider.dart. Checked right after the big
+      // funnel above (and only once that funnel isn't pending), so a
+      // device still mid-/intro finishes that first; a device that's
+      // already completed it (new or existing) gets sent here exactly
+      // once instead. Same self-clearing mechanism as /intro: the screen
+      // itself calls markDuaFeatureIntroSeen() + context.go(), which flips
+      // the provider and makes this check fall through on the very next
+      // navigation.
+      //
+      // Not while the big funnel is still pending: a brand-new install has
+      // BOTH flags set, and without this guard '/' -> /intro -> /whats-new/dua
+      // -> /intro loops forever ("Page not found" right after the splash).
+      // The spotlight follows once the funnel has been completed.
+      if (!ref.read(onboardingPendingProvider) &&
+          ref.read(duaFeatureIntroPendingProvider) &&
           loc != '/whats-new/dua') {
         return '/whats-new/dua';
       }

@@ -41,12 +41,11 @@ class DuaMyselfReading extends StatelessWidget {
     final align = isRtlCourseLang(lang) ? TextAlign.right : TextAlign.left;
     final showArabic = !translationOnly || lang == 'ar' || includeArabic;
     final showReading = !translationOnly || includeTransliteration;
-    final reading = showReading
-        ? _readingLine(entry, lang, shown.text)
-        : null;
+    final reading = showReading ? _readingLine(entry, lang, shown.text) : null;
     final meaning = shown.text.translation.trim();
     final showMeaning =
-        meaning.isNotEmpty && (lang != 'ar' || !showArabic) &&
+        meaning.isNotEmpty &&
+        (lang != 'ar' || !showArabic) &&
         meaning != entry.arabic.trim();
     final count = entry.repetitionLabel != null
         ? translateSalah(lang, entry.repetitionLabel!)
@@ -69,17 +68,17 @@ class DuaMyselfReading extends StatelessWidget {
           const SizedBox(height: 12),
         ],
         if (showArabic)
-        Text(
-          entry.arabic,
-          textAlign: align,
-          textDirection: TextDirection.rtl,
-          style: TextStyle(
-            fontSize: 26,
-            height: 1.8,
-            fontWeight: FontWeight.w600,
-            color: AppColors.gold,
+          Text(
+            entry.arabic,
+            textAlign: align,
+            textDirection: TextDirection.rtl,
+            style: TextStyle(
+              fontSize: 26,
+              height: 1.8,
+              fontWeight: FontWeight.w600,
+              color: AppColors.gold,
+            ),
           ),
-        ),
         if (reading != null) ...[
           const SizedBox(height: 14),
           Text(
@@ -105,6 +104,21 @@ class DuaMyselfReading extends StatelessWidget {
               color: AppColors.textPrimary,
             ),
           ),
+          // When the meaning is the English fallback, say so right under it
+          // so it is not read as the user's own language.
+          if (shown.isPending) ...[
+            const SizedBox(height: 6),
+            Text(
+              t(lang, 'duaTranslationPending'),
+              key: const ValueKey('dua-reading-english-fallback'),
+              textAlign: align,
+              style: TextStyle(
+                fontSize: 13,
+                height: 1.4,
+                color: AppColors.textSecondary,
+              ),
+            ),
+          ],
         ],
         const SizedBox(height: 12),
         Text(
@@ -124,7 +138,8 @@ class DuaMyselfReading extends StatelessWidget {
             ),
           ),
         ],
-        if (shown.isPending) ...[
+        // No meaning is shown (Arabic reading only): keep the note at the end.
+        if (shown.isPending && !showMeaning) ...[
           const SizedBox(height: 10),
           Text(
             t(lang, 'duaTranslationPending'),

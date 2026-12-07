@@ -78,8 +78,7 @@ double clampQuranTextScale(double value) {
 enum QuranFontOption {
   amiriQuran('Amiri Quran', 'Traditional Uthmani mushaf calligraphy'),
   scheherazadeNew('Scheherazade New', 'Classic Naskh style, very readable'),
-  lateef('Lateef', 'Simpler, more modern Naskh'),
-  notoNaskhArabic('Noto Naskh Arabic', 'Clean, widely used for Quran apps');
+  lateef('Lateef', 'Simpler, more modern Naskh');
 
   final String displayName;
   final String description;
@@ -91,7 +90,6 @@ enum QuranFontOption {
     QuranFontOption.amiriQuran => 'fontAmiri',
     QuranFontOption.scheherazadeNew => 'fontScheherazade',
     QuranFontOption.lateef => 'fontLateef',
-    QuranFontOption.notoNaskhArabic => 'fontNoto',
   };
 }
 
@@ -224,7 +222,9 @@ class PrayerSettings {
   final bool qiyamReminderEnabled;
 
   /// Opt-in "du'a for loved ones" reminders (the righteous-child reminder).
-  /// Off by default. Each entry in [duaTimes] fires once a day. Tapping a
+  /// Off until the first-run setup turns it on, and only when notifications
+  /// were allowed there (see [AppController.applyDuaDefaultsFromPermissions]).
+  /// Each entry in [duaTimes] fires once a day. Tapping a
   /// reminder opens a calm timed card that stays up for [duaCardSeconds].
   /// Only effective while [notificationsEnabled] is on.
   final bool duaReminderEnabled;
@@ -237,10 +237,35 @@ class PrayerSettings {
 
   /// Whether the du'a reminder opens automatically as a full-screen card
   /// (like the prayer call screen) instead of a plain notification the user
-  /// must tap. Off by default — a plain top-of-screen notification is the
+  /// must tap. Off by default (the first-run setup turns it on only when
+  /// "Display over other apps" was allowed) — a plain top-of-screen
+  /// notification is the
   /// default presentation. Only effective while [duaReminderEnabled] (and
   /// [notificationsEnabled]) are on.
   final bool duaFullScreenEnabled;
+
+  /// Opt-in reminders to make du'a for yourself. Off until the person turns
+  /// them on. Each entry in [myselfTimes] fires once a day, the same way as
+  /// [duaTimes]. Only effective while [notificationsEnabled] is on.
+  final bool myselfReminderEnabled;
+
+  /// Every daily "du'a for yourself" time. Empty means no reminder.
+  final List<DuaTime> myselfTimes;
+
+  /// Whether that reminder opens the du'a on its own, like the prayer call
+  /// screen. Off by default. Only effective while [myselfReminderEnabled]
+  /// and [notificationsEnabled] are on.
+  final bool myselfFullScreenEnabled;
+
+  /// Opt-in reminders for one du'a from the individual list. Separate from
+  /// [myselfReminderEnabled], which opens the guided du'a.
+  final bool individualDuaReminderEnabled;
+
+  /// Every daily time for an individual du'a. Empty means no reminder.
+  final List<DuaTime> individualDuaTimes;
+
+  /// Whether that reminder opens the du'a on its own.
+  final bool individualDuaFullScreenEnabled;
 
   /// How long the du'a card stays up: 30 or 60 seconds.
   final int duaCardSeconds;
@@ -316,6 +341,12 @@ class PrayerSettings {
     this.duaTimes = const [DuaTime.before()],
     this.duaWindows = const [DuaWindow.beforeMaghrib],
     this.duaFullScreenEnabled = false,
+    this.myselfReminderEnabled = false,
+    this.myselfTimes = const [DuaTime.before()],
+    this.myselfFullScreenEnabled = false,
+    this.individualDuaReminderEnabled = false,
+    this.individualDuaTimes = const [DuaTime.before()],
+    this.individualDuaFullScreenEnabled = false,
     this.duaCardSeconds = 30,
     this.duaDisplayMode = DuaDisplayMode.suggested,
     this.duaVibrationEnabled = true,
@@ -325,7 +356,7 @@ class PrayerSettings {
     this.snoozeMinutes = 10,
     this.hijriAdjustmentDays = 0,
     this.periodMode = false,
-    this.quranFont = QuranFontOption.notoNaskhArabic,
+    this.quranFont = QuranFontOption.scheherazadeNew,
     this.quranArabicScale = 1,
     this.quranTranslationScale = 1,
   });
@@ -507,6 +538,12 @@ class PrayerSettings {
     Object? duaCustomMinuteOfDay = _keep,
     List<DuaWindow>? duaWindows,
     bool? duaFullScreenEnabled,
+    bool? myselfReminderEnabled,
+    List<DuaTime>? myselfTimes,
+    bool? myselfFullScreenEnabled,
+    bool? individualDuaReminderEnabled,
+    List<DuaTime>? individualDuaTimes,
+    bool? individualDuaFullScreenEnabled,
     int? duaCardSeconds,
     DuaDisplayMode? duaDisplayMode,
     bool? duaVibrationEnabled,
@@ -558,6 +595,20 @@ class PrayerSettings {
       ),
       duaWindows: duaWindows ?? this.duaWindows,
       duaFullScreenEnabled: duaFullScreenEnabled ?? this.duaFullScreenEnabled,
+      myselfReminderEnabled:
+          myselfReminderEnabled ?? this.myselfReminderEnabled,
+      myselfTimes: myselfTimes == null
+          ? this.myselfTimes
+          : uniqueDuaTimes(myselfTimes),
+      myselfFullScreenEnabled:
+          myselfFullScreenEnabled ?? this.myselfFullScreenEnabled,
+      individualDuaReminderEnabled:
+          individualDuaReminderEnabled ?? this.individualDuaReminderEnabled,
+      individualDuaTimes: individualDuaTimes == null
+          ? this.individualDuaTimes
+          : uniqueDuaTimes(individualDuaTimes),
+      individualDuaFullScreenEnabled:
+          individualDuaFullScreenEnabled ?? this.individualDuaFullScreenEnabled,
       duaCardSeconds: duaCardSeconds ?? this.duaCardSeconds,
       duaDisplayMode: duaDisplayMode ?? this.duaDisplayMode,
       duaVibrationEnabled: duaVibrationEnabled ?? this.duaVibrationEnabled,
@@ -608,6 +659,14 @@ class PrayerSettings {
       'duaCustomMinuteOfDay': duaCustomMinuteOfDay,
       'duaWindows': duaWindows.map((w) => w.name).toList(),
       'duaFullScreenEnabled': duaFullScreenEnabled,
+      'myselfReminderEnabled': myselfReminderEnabled,
+      'myselfTimes': myselfTimes.map((time) => time.toJson()).toList(),
+      'myselfFullScreenEnabled': myselfFullScreenEnabled,
+      'individualDuaReminderEnabled': individualDuaReminderEnabled,
+      'individualDuaTimes': individualDuaTimes
+          .map((time) => time.toJson())
+          .toList(),
+      'individualDuaFullScreenEnabled': individualDuaFullScreenEnabled,
       'duaCardSeconds': duaCardSeconds,
       'duaDisplayMode': duaDisplayMode.name,
       'duaVibrationEnabled': duaVibrationEnabled,
@@ -733,6 +792,29 @@ class PrayerSettings {
         return parsed.isEmpty ? const [DuaWindow.beforeMaghrib] : parsed;
       }(),
       duaFullScreenEnabled: json['duaFullScreenEnabled'] as bool? ?? false,
+      myselfReminderEnabled: json['myselfReminderEnabled'] as bool? ?? false,
+      myselfTimes: () {
+        final raw = json['myselfTimes'];
+        if (raw is! List) return const [DuaTime.before()];
+        return uniqueDuaTimes([
+          for (final entry in raw)
+            if (DuaTime.fromJson(entry) != null) DuaTime.fromJson(entry)!,
+        ]);
+      }(),
+      myselfFullScreenEnabled:
+          json['myselfFullScreenEnabled'] as bool? ?? false,
+      individualDuaReminderEnabled:
+          json['individualDuaReminderEnabled'] as bool? ?? false,
+      individualDuaTimes: () {
+        final raw = json['individualDuaTimes'];
+        if (raw is! List) return const [DuaTime.before()];
+        return uniqueDuaTimes([
+          for (final entry in raw)
+            if (DuaTime.fromJson(entry) != null) DuaTime.fromJson(entry)!,
+        ]);
+      }(),
+      individualDuaFullScreenEnabled:
+          json['individualDuaFullScreenEnabled'] as bool? ?? false,
       duaCardSeconds: (json['duaCardSeconds'] as num?)?.toInt() == 60 ? 60 : 30,
       duaDisplayMode: DuaDisplayMode.fromName(
         json['duaDisplayMode'] as String?,
@@ -757,7 +839,7 @@ class PrayerSettings {
       quranFont: enumByName(
         QuranFontOption.values,
         json['quranFont'],
-        QuranFontOption.notoNaskhArabic,
+        QuranFontOption.scheherazadeNew,
       ),
       quranArabicScale: clampQuranTextScale(
         (json['quranArabicScale'] as num?)?.toDouble() ?? 1,

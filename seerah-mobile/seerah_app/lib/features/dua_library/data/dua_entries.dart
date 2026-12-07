@@ -27,6 +27,10 @@ final _kSeededEntries = <DuaEntry>[
   ...kSalahRemembranceEntries,
   ...kPersonalNeedsEntries,
   ...kOccasionsEntries,
+  // The Du'a for Myself opening. Only Arabic and English are verified, so
+  // every other language shows the English meaning with the existing
+  // "Showing English" line (see DuaEntry.textFor).
+  ...kMyselfOpeningEntries,
 ];
 
 /// Every entry. The older ones that had only Arabic, English and Indonesian
@@ -36,7 +40,19 @@ final kDuaEntries = <DuaEntry>[
 ];
 
 const _kFillLanguages = [
-  'fr', 'id', 'ms', 'zh', 'ru', 'sw', 'es', 'de', 'tr', 'hi', 'ur', 'bn', 'fa',
+  'fr',
+  'id',
+  'ms',
+  'zh',
+  'ru',
+  'sw',
+  'es',
+  'de',
+  'tr',
+  'hi',
+  'ur',
+  'bn',
+  'fa',
 ];
 
 DuaEntry _withAllLanguages(DuaEntry entry) {
@@ -78,9 +94,8 @@ final Map<String, DuaEntry> _kDuaEntriesById = {
   for (final e in kDuaEntries) e.id: e,
 };
 
-List<DuaEntry> duaEntriesForSubcategory(String subcategoryId) =>
-    kDuaEntries
-        .where((e) => e.subcategoryIds.contains(subcategoryId))
-        .toList(growable: false);
+List<DuaEntry> duaEntriesForSubcategory(String subcategoryId) => kDuaEntries
+    .where((e) => e.subcategoryIds.contains(subcategoryId))
+    .toList(growable: false);
 
 DuaEntry? duaEntryById(String id) => _kDuaEntriesById[id];

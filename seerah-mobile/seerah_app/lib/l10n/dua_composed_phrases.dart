@@ -186,9 +186,9 @@ const _wording = <_Wording>[
     accept:
         'Ya Allah, terimalah setiap amal baik yang kulakukan sebagai hadiah untuknya, ringankanlah bebannya, tinggikanlah derajatnya, dan kabulkanlah doa-doa yang telah ia panjatkan untukku.',
     helpShort:
-        'Bantulah aku untuk selalu sabar, lembut, dan berterima kasih kepadanya. Izinkanlah aku membahagiakan hatinya, dan karuniakanlah kepada kami berdua surga yang tertinggi. Aamiin. 🤍',
+        'Bantulah aku untuk selalu sabar, lembut, dan berterima kasih kepadanya. Izinkanlah aku membahagiakan hatinya, dan karuniakanlah kepada kami berdua surga yang tertinggi. Amin. 🤍',
     helpLong:
-        'Bantulah aku untuk selalu sabar, lembut, dan berterima kasih kepadanya, bahkan ketika aku banyak kekurangan. Izinkanlah aku membahagiakan hatinya, menjadi penyejuk matanya, dan jangan pernah menjadi sebab kesedihannya. Karuniakanlah kepada kami berdua surga yang tertinggi, bersama-sama. Aamiin. 🤍',
+        'Bantulah aku untuk selalu sabar, lembut, dan berterima kasih kepadanya, bahkan ketika aku banyak kekurangan. Izinkanlah aku membahagiakan hatinya, menjadi penyejuk matanya, dan jangan pernah menjadi sebab kesedihannya. Karuniakanlah kepada kami berdua surga yang tertinggi, bersama-sama. Amin. 🤍',
   ),
   // Malay.
   _Wording(

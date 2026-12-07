@@ -11,7 +11,7 @@ export const metadata: Metadata = {
 };
 
 export default function TermsPage() {
-  const lastUpdated = "May 2026";
+  const lastUpdated = "December 2026";
 
   return (
     <>
@@ -41,9 +41,10 @@ export default function TermsPage() {
             <section>
               <h2 className="text-base font-semibold text-text mb-2">2. Digital Course Access</h2>
               <p>
-                Access to the Course is provided on a recurring monthly subscription basis. Upon successful payment,
-                you receive personal, non-transferable access to the Course content for the duration of your active
-                billing period. Your subscription automatically renews each month until you cancel. All content is
+                Access to the Course is provided either as a recurring monthly subscription or, where offered, as a
+                one-time purchase of lifetime access. Upon successful payment, you receive personal, non-transferable
+                access to the Course content. With a monthly subscription, access lasts for your active billing
+                period, and the subscription automatically renews each month until you cancel. All content is
                 delivered digitally through this platform. No physical materials are shipped.
               </p>
               <p className="mt-3">
@@ -88,9 +89,29 @@ export default function TermsPage() {
             <section>
               <h2 className="text-base font-semibold text-text mb-2">6. Payment Terms</h2>
               <p>
-                All prices are in USD. Payments are processed securely through Stripe. Your payment details are
-                handled by Stripe and are not stored on our servers. By completing a purchase, you authorize the
-                charge to your payment method.
+                <strong className="text-text">Website purchases.</strong> Payments made on themuslimman.com are
+                processed securely through Stripe. Your payment details are handled by Stripe and are not stored on
+                our servers.
+              </p>
+              <p className="mt-3">
+                <strong className="text-text">App Store and Google Play purchases.</strong> If you buy inside the
+                Complete Seerah app, the purchase is made through the Apple App Store (iPhone and iPad) or Google Play
+                (Android). Apple or Google processes the payment and charges your store account, and the store&apos;s
+                own terms apply to that purchase.
+              </p>
+              <p className="mt-3">
+                The applicable price, currency, taxes and renewal terms are displayed at checkout, either on our
+                website or on the store&apos;s purchase screen. Prices and currencies can differ by country, platform
+                and store, and may change over time. The amount shown at checkout is the amount you will be charged.
+                By completing a purchase, you authorize the charge to your payment method or store account.
+              </p>
+              <p className="mt-3">
+                <strong className="text-text">Cancelling a subscription.</strong> Cancelling stops future renewals;
+                it does not by itself refund a charge that has already been made. A subscription bought on our
+                website can be cancelled from the Billing page of your account. A subscription bought through the App
+                Store or Google Play must be cancelled in your store account settings, at least 24 hours before the
+                end of the current period. Deleting the app or your account here does not cancel a store
+                subscription.
               </p>
               <p className="mt-3">
                 Access is granted only after payment is confirmed. In rare cases, access may be delayed briefly
@@ -101,10 +122,18 @@ export default function TermsPage() {
             <section>
               <h2 className="text-base font-semibold text-text mb-2">7. Refund Policy</h2>
               <p>
-                We offer a 7-Day Clarity Guarantee. If the course is not what you expected, contact us within
-                7 days of purchase for a full refund. See our{" "}
+                <strong className="text-text">Website purchases.</strong> We offer a 7-Day Clarity Guarantee. If the
+                course is not what you expected, contact us within 7 days of purchase for a full refund to your
+                original payment method. See our{" "}
                 <Link href="/refund" className="text-gold hover:underline">Refund Policy</Link> for full details
                 and conditions.
+              </p>
+              <p className="mt-3">
+                <strong className="text-text">App Store and Google Play purchases.</strong> These are billed and
+                refunded by Apple or Google, not by us, so we cannot issue the refund ourselves. Request it through
+                Apple (reportaproblem.apple.com) or Google Play (Payments &amp; subscriptions in the Play app, or Google
+                Play support), under their refund policies and time limits. If you have any problem with your
+                purchase, contact us and we will help where we can.
               </p>
             </section>
 

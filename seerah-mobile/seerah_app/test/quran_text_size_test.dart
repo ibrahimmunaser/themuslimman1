@@ -39,6 +39,11 @@ void main() {
     expect(legacy.quranTranslationScale, 1);
     expect(legacy.quranFont, QuranFontOption.amiriQuran);
 
+    final removed = PrayerSettings.fromJson(const {
+      'quranFont': 'notoNaskhArabic',
+    });
+    expect(removed.quranFont, QuranFontOption.scheherazadeNew);
+
     final wild = PrayerSettings.fromJson(const {
       'quranArabicScale': 9,
       'quranTranslationScale': 0.01,
@@ -217,7 +222,7 @@ Widget _sheet({
         ),
         child: Scaffold(
           body: QuranTextSettings(
-            font: QuranFontOption.notoNaskhArabic,
+            font: QuranFontOption.scheherazadeNew,
             arabicScale: arabicScale,
             translationScale: translationScale,
             onChanged: onChanged,

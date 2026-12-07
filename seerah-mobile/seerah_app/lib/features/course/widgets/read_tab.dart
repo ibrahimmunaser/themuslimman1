@@ -274,6 +274,11 @@ class _ReadTabState extends ConsumerState<ReadTab> {
   }
 }
 
+/// Everything the Read tab does to lesson text before it is drawn.
+@visibleForTesting
+String prepareLessonText(String lang, String text) =>
+    _prepareLesson(lang, prepareIndonesianText(lang, text));
+
 /// Known meaning errors in the Indonesian lesson text, corrected on screen
 /// until the published pack is replaced.
 String _prepareLesson(String lang, String text) {
@@ -289,6 +294,30 @@ String _prepareLesson(String lang, String text) {
         .replaceAll('## AKU AKU AKU.', '## III.')
         .replaceAll('Pecahnya wahyu ini', 'Jeda wahyu ini');
   }
+  // Safety net for lesson text published before the source data was fixed
+  // (the source is clean now, so these are no-ops on new data). A full-width
+  // "＃＃" heading marker, a bullet glued to the end of the sentence before it
+  // (".- **Name**"), and a "- Label:- text" whose nested-bullet line break was
+  // lost would otherwise show up as raw punctuation.
+  next = next
+      .replaceAllMapped(
+        RegExp(r'^＃+', multiLine: true),
+        (m) => '#' * m[0]!.length,
+      )
+      .replaceAllMapped(
+        RegExp(r'^(- [^\n]*?\S:)- (?=\S)', multiLine: true),
+        (m) => '${m[1]}\n  - ',
+      )
+      .replaceAllMapped(
+        RegExp(r'(?<=[.:;?!؟۔।。)”"»’])- (?=\S)'),
+        (_) => '\n- ',
+      );
+  // A heading written without the space after the hashes ("##IV. Title")
+  // would show the hashes as text.
+  next = next.replaceAllMapped(
+    RegExp(r'^(#{1,4})(?=[^#\s])', multiLine: true),
+    (m) => '${m[1]} ',
+  );
   return _labelsAsHeadings(next);
 }
 

@@ -202,5 +202,14 @@ String localizeDuaSource(String lang, String source) {
   });
   final narrated = _narratedBy[lang];
   if (narrated != null) out = out.replaceAll('narrated by', narrated);
+  // "Agreed upon" is the hadith term for a report in both Bukhari and Muslim.
+  if (lang == 'id') {
+    out = out
+        .replaceAll('Agreed upon', "Muttafaq 'alaih")
+        .replaceAll('recitation after salah per', 'bacaan setelah salat menurut')
+        .replaceAll('graded by', 'dinilai oleh')
+        .replaceAll('and others', 'dan lainnya')
+        .replaceAll(RegExp(r'\bper (?=al-)'), 'menurut ');
+  }
   return lang == 'zh' ? out : localizeNumerals(lang, out);
 }

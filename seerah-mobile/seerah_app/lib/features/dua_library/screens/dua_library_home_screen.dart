@@ -44,18 +44,18 @@ class DuaLibraryHomeScreen extends ConsumerWidget {
           KeyedSubtree(
             key: AppTourTargets.duaSearch,
             child: Card(
-            shape: RoundedRectangleBorder(
-              borderRadius: BorderRadius.circular(12),
-              side: BorderSide(color: AppColors.border),
-            ),
-            child: ListTile(
-              leading: Icon(Icons.search_rounded, color: AppColors.gold),
-              title: Text(t(lang, 'searchDuas')),
-              onTap: () => Navigator.of(context).push(
-                MaterialPageRoute(builder: (_) => const DuaSearchScreen()),
+              shape: RoundedRectangleBorder(
+                borderRadius: BorderRadius.circular(12),
+                side: BorderSide(color: AppColors.border),
+              ),
+              child: ListTile(
+                leading: Icon(Icons.search_rounded, color: AppColors.gold),
+                title: Text(t(lang, 'searchDuas')),
+                onTap: () => Navigator.of(context).push(
+                  MaterialPageRoute(builder: (_) => const DuaSearchScreen()),
+                ),
               ),
             ),
-          ),
           ),
           const SizedBox(height: 10),
           if (favoriteEntries.isNotEmpty) ...[
@@ -132,18 +132,18 @@ class DuaLibraryHomeScreen extends ConsumerWidget {
             icon: Icons.auto_awesome_rounded,
             title: t(lang, 'namesOfAllah'),
             subtitle: t(lang, 'namesOfAllahSubtitle'),
-            onTap: () => Navigator.of(context).push(
-              MaterialPageRoute(builder: (_) => const AllahNamesScreen()),
-            ),
+            onTap: () => Navigator.of(
+              context,
+            ).push(MaterialPageRoute(builder: (_) => const AllahNamesScreen())),
           ),
           const SizedBox(height: 10),
           _LibraryCard(
             icon: Icons.blur_circular_rounded,
             title: t(lang, 'tasbeehTitle'),
             subtitle: t(lang, 'tasbeehSubtitle'),
-            onTap: () => Navigator.of(context).push(
-              MaterialPageRoute(builder: (_) => const TasbeehScreen()),
-            ),
+            onTap: () => Navigator.of(
+              context,
+            ).push(MaterialPageRoute(builder: (_) => const TasbeehScreen())),
           ),
         ],
       ),
@@ -171,47 +171,47 @@ class _LibraryCard extends StatelessWidget {
     return KeyedSubtree(
       key: tourKey,
       child: Card(
-      shape: RoundedRectangleBorder(
-        borderRadius: BorderRadius.circular(14),
-        side: BorderSide(color: AppColors.gold.withValues(alpha: 0.5)),
-      ),
-      child: InkWell(
-        borderRadius: BorderRadius.circular(14),
-        onTap: onTap,
-        child: Padding(
-          padding: const EdgeInsets.all(16),
-          child: Row(
-            children: [
-              Icon(icon, color: AppColors.gold),
-              const SizedBox(width: 14),
-              Expanded(
-                child: Column(
-                  crossAxisAlignment: CrossAxisAlignment.start,
-                  children: [
-                    Text(
-                      title,
-                      style: TextStyle(
-                        fontSize: 16,
-                        fontWeight: FontWeight.w700,
-                        color: AppColors.textPrimary,
+        shape: RoundedRectangleBorder(
+          borderRadius: BorderRadius.circular(14),
+          side: BorderSide(color: AppColors.gold.withValues(alpha: 0.5)),
+        ),
+        child: InkWell(
+          borderRadius: BorderRadius.circular(14),
+          onTap: onTap,
+          child: Padding(
+            padding: const EdgeInsets.all(16),
+            child: Row(
+              children: [
+                Icon(icon, color: AppColors.gold),
+                const SizedBox(width: 14),
+                Expanded(
+                  child: Column(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [
+                      Text(
+                        title,
+                        style: TextStyle(
+                          fontSize: 16,
+                          fontWeight: FontWeight.w700,
+                          color: AppColors.textPrimary,
+                        ),
                       ),
-                    ),
-                    const SizedBox(height: 2),
-                    Text(
-                      subtitle,
-                      style: TextStyle(
-                        fontSize: 13,
-                        color: AppColors.textSecondary,
+                      const SizedBox(height: 2),
+                      Text(
+                        subtitle,
+                        style: TextStyle(
+                          fontSize: 13,
+                          color: AppColors.textSecondary,
+                        ),
                       ),
-                    ),
-                  ],
+                    ],
+                  ),
                 ),
-              ),
-              Icon(Icons.chevron_right_rounded, color: AppColors.gold),
-            ],
+                Icon(Icons.chevron_right_rounded, color: AppColors.gold),
+              ],
+            ),
           ),
         ),
-      ),
       ),
     );
   }

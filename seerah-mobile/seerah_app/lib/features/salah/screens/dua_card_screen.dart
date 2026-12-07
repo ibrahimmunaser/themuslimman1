@@ -1,4 +1,5 @@
 import 'dart:async';
+import 'dart:math' as math;
 import 'dart:io';
 
 import 'package:flutter/foundation.dart';
@@ -18,6 +19,8 @@ import '../../iman_heart/iman_heart_service.dart';
 import '../../iman_heart/iman_heart_widgets.dart';
 import '../models/dua.dart';
 import '../widgets/dua_animations.dart';
+import '../widgets/dua_reading_notes.dart';
+import '../widgets/fit_content.dart';
 
 /// How [person] is related to the user, in the app language [lang] — in
 /// the form for a woman or a man where the language has both ("Amie" /
@@ -55,18 +58,39 @@ class DuaCardScreen extends ConsumerStatefulWidget {
     this.vibrationEnabled = true,
     this.ameenEnabled = true,
     this.countsForHeart = true,
-    this.autoScroll = true,
     this.forYourself,
+    this.forYourselfPages,
+    this.forYourselfTitles,
+    this.forYourselfTitle,
+    this.forYourselfNote,
+    this.forYourselfMore,
+    this.forYourselfMoreLabel,
+    this.forYourselfSteps = const [],
   });
-
-  /// When off, the du'a stays where it is and the person can scroll it.
-  /// On, the words glide with the heart.
-  final bool autoScroll;
 
   /// When set, this card is a du'a for the person holding the phone.
   /// It uses the same heart, countdown, and vibration as a loved one,
   /// and [people] is ignored.
   final DuaText? forYourself;
+
+  /// Several du'as for the person holding the phone, stacked in one scroll.
+  /// The words and the heart finish together when [seconds] runs out.
+  /// When this is set, [forYourself] is ignored.
+  final List<DuaText>? forYourselfPages;
+
+  /// A short label above each du'a in [forYourselfPages], in the same order.
+  final List<String>? forYourselfTitles;
+
+  /// The feeling or topic the person just chose, in place of a generic label.
+  final String? forYourselfTitle;
+
+  /// Why this du'a belongs here. Kept apart from the words being recited.
+  final String? forYourselfNote;
+  final String? forYourselfMore;
+  final String? forYourselfMoreLabel;
+
+  /// Counted parts, shown instead of one combined passage.
+  final List<DuaSpokenStep> forYourselfSteps;
 
   /// Whether finishing a person's du'a adds to today's iman heart. Off
   /// for the tour's preview of this card.
@@ -101,7 +125,6 @@ class _DuaCardScreenState extends ConsumerState<DuaCardScreen>
     with SingleTickerProviderStateMixin {
   late final AnimationController _progress;
   late final List<DuaPerson?> _order;
-  final _scrollController = ScrollController();
 
   /// Where this card's text is, so the hands and hearts rising behind it
   /// fade out of the way instead of showing through the words.
@@ -126,13 +149,11 @@ class _DuaCardScreenState extends ConsumerState<DuaCardScreen>
     _order = _buildOrder();
     _progress =
         AnimationController(
-            vsync: this,
-            duration: Duration(seconds: widget.seconds),
-          )
-          ..addStatusListener((status) {
-            if (status == AnimationStatus.completed) _finishCurrent();
-          })
-          ..addListener(_syncScroll);
+          vsync: this,
+          duration: Duration(seconds: widget.seconds),
+        )..addStatusListener((status) {
+          if (status == AnimationStatus.completed) _finishCurrent();
+        });
     _progress.forward();
     if (widget.vibrationEnabled) _startVibration();
   }
@@ -195,32 +216,6 @@ class _DuaCardScreenState extends ConsumerState<DuaCardScreen>
     return pattern;
   }
 
-  /// A still moment to read the first line before the text starts gliding,
-  /// rather than scrolling the instant the card appears.
-  static const _scrollStartDelay = Duration(milliseconds: 1500);
-
-  /// Auto-scrolls the du'a text in step with [_progress] so it reaches the
-  /// last line right as the timer ends — a teleprompter, not a finger. Holds
-  /// at the top for [_scrollStartDelay] first, then covers the remaining
-  /// time to land on the last line exactly when the timer does. A no-op
-  /// until the scroll view has laid out (and whenever there's nothing to
-  /// scroll, e.g. a short du'a that already fits on screen).
-  void _syncScroll() {
-    if (!widget.autoScroll) return;
-    if (!_scrollController.hasClients) return;
-    final max = _scrollController.position.maxScrollExtent;
-    if (max <= 0) return;
-    final totalMs = widget.seconds * 1000;
-    final delayFraction = totalMs <= 0
-        ? 0.0
-        : (_scrollStartDelay.inMilliseconds / totalMs).clamp(0.0, 0.9);
-    final t = ((_progress.value - delayFraction) / (1 - delayFraction)).clamp(
-      0.0,
-      1.0,
-    );
-    _scrollController.jumpTo(max * t);
-  }
-
   /// The people to show, starting at [DuaCardScreen.startIndex] and wrapping
   /// around the full list so everyone gets their turn. An empty list is
   /// represented as a single `null` entry (the general du'a).
@@ -232,7 +227,16 @@ class _DuaCardScreenState extends ConsumerState<DuaCardScreen>
     return List.generate(n, (i) => people[(start + i) % n]);
   }
 
-  bool get _isLastPerson => _index >= _order.length - 1;
+  List<DuaText>? get _selfPages {
+    final pages = widget.forYourselfPages;
+    if (pages == null || pages.isEmpty) return null;
+    return pages;
+  }
+
+  bool get _isLastPerson {
+    if (_selfPages != null) return true;
+    return _index >= _order.length - 1;
+  }
 
   /// The current person's time is up: show a short closing line, then
   /// either rotate to the next person or, if this was the last one, leave.
@@ -263,7 +267,7 @@ class _DuaCardScreenState extends ConsumerState<DuaCardScreen>
         : _heartSeconds;
     if (_progress.value * widget.seconds < needed - 0.05) return;
     ImanHeartService.instance.addDuaPerson(
-      widget.forYourself != null
+      widget.forYourself != null || _selfPages != null
           ? 'yourself'
           : (_order[_index]?.id ?? 'everyone'),
     );
@@ -271,7 +275,6 @@ class _DuaCardScreenState extends ConsumerState<DuaCardScreen>
 
   void _advance() {
     if (!mounted) return;
-    if (_scrollController.hasClients) _scrollController.jumpTo(0);
     setState(() {
       _index++;
       _done = false;
@@ -287,7 +290,6 @@ class _DuaCardScreenState extends ConsumerState<DuaCardScreen>
     _vibrationTimer?.cancel();
     if (_usingVibrator) Vibration.cancel();
     _progress.dispose();
-    _scrollController.dispose();
     super.dispose();
   }
 
@@ -296,189 +298,270 @@ class _DuaCardScreenState extends ConsumerState<DuaCardScreen>
     final lang = ref.watch(courseLangProvider);
     final palette = DuaPalette.current();
     final type = _Typography(lang);
-    final person = _order[_index];
+    final pages = _selfPages;
+    final person = pages != null || _index >= _order.length
+        ? null
+        : _order[_index];
     final now = DateTime.now();
     final dayIndex =
         DateTime.utc(now.year, now.month, now.day).millisecondsSinceEpoch ~/
         Duration.millisecondsPerDay;
-    final self = widget.forYourself;
-    final ownWords = self == null &&
+    final self = pages != null ? null : widget.forYourself;
+    final ownWords =
+        self == null &&
+        pages == null &&
         (person?.displayMode ?? DuaDisplayMode.suggested) ==
-        DuaDisplayMode.ownWords;
-    final duas = self != null
+            DuaDisplayMode.ownWords;
+    final duas = pages != null
+        ? pages
+        : self != null
         ? [self]
         : ownWords
         ? const <DuaText>[]
         : duaTextsFor(person, dayIndex: dayIndex, seconds: widget.seconds);
     final subtitle = person == null ? null : _subtitleFor(person, lang);
-    final showsMultiple = _order.length > 1;
+    final showsMultiple = pages == null && _order.length > 1;
 
+    final selfCard = widget.forYourself != null;
+    // A du'a for yourself: no title, no divider, a calmer scene, and one
+    // connected reading group instead of three separated bands.
+    final selfMode = selfCard || pages != null;
     return PopScope(
-      canPop: widget.ameenEnabled,
+      canPop: selfCard || widget.ameenEnabled,
       child: AnnotatedRegion<SystemUiOverlayStyle>(
-      // Status bar icons that show up against the theme's page colour.
-      value: palette.isDark
-          ? SystemUiOverlayStyle.light
-          : SystemUiOverlayStyle.dark,
-      child: Scaffold(
-        backgroundColor: palette.background,
-        body: Stack(
-          children: [
-            Positioned.fill(
-              child: DuaSceneBackground(
-                palette: palette,
-                // Dimmed behind du'a text so the text stays easy to read.
-                intensity: ownWords ? 1 : 0.45,
-                textZones: _textZones,
+        // Status bar icons that show up against the theme's page colour.
+        value: palette.isDark
+            ? SystemUiOverlayStyle.light
+            : SystemUiOverlayStyle.dark,
+        child: Scaffold(
+          backgroundColor: palette.background,
+          body: Stack(
+            children: [
+              Positioned.fill(
+                child: DuaSceneBackground(
+                  palette: palette,
+                  // A du'a for yourself gets no arch and a quieter scene.
+                  // Loved-ones cards keep the arch, and the hands and hearts
+                  // at full strength in both suggested and own-words mode.
+                  intensity: 1,
+                  domeStrength: selfMode ? 0 : 1,
+                  glow: selfMode ? 0.35 : 1,
+                  textZones: _textZones,
+                ),
               ),
-            ),
-            SafeArea(
-              child: Padding(
-                padding: const EdgeInsets.fromLTRB(24, 0, 24, 20),
-                child: Column(
-                  children: [
-                    // Clears the tip of the dome.
-                    const SizedBox(height: 62),
-                    DuaTextZone(
-                      zones: _textZones,
-                      child: Text(
-                        self != null
-                            ? t(lang, 'forYourself')
-                            : person == null
-                            ? 'Du\'a for your loved ones'
-                            : 'Make du\'a for',
-                        textAlign: TextAlign.center,
-                        style: TextStyle(
-                          fontSize: 16,
-                          letterSpacing: type.labelSpacing,
-                          fontWeight: FontWeight.w500,
-                          color: palette.accent,
-                        ),
-                      ),
-                    ),
-                    if (person != null) ...[
-                      const SizedBox(height: 2),
-                      // A short name stays large on one line. A long one
-                      // wraps onto a second line at (near) full size first,
-                      // rather than squeezing everything onto one line —
-                      // which, for a long enough name, would shrink the
-                      // font to the point of being unreadable. The
-                      // FittedBox is just a safety net for the rare name
-                      // that's still too wide even wrapped.
-                      LayoutBuilder(
-                        builder: (context, constraints) => FittedBox(
-                          fit: BoxFit.scaleDown,
-                          child: DuaTextZone(
-                            zones: _textZones,
-                            // As is: a name the user typed is never
-                            // translated.
-                            child: ConstrainedBox(
-                              constraints: BoxConstraints(
-                                maxWidth: constraints.maxWidth,
-                              ),
-                              child: Text.rich(
-                                TextSpan(text: _nameFor(person, lang)),
-                                textAlign: TextAlign.center,
-                                maxLines: 2,
-                                overflow: TextOverflow.ellipsis,
-                                // Names in scripts this serif doesn't cover
-                                // fall back to the phone's own font for
-                                // that script.
-                                style: GoogleFonts.playfairDisplay(
-                                  fontSize: 60,
-                                  height: 1.15,
-                                  fontWeight: FontWeight.w500,
-                                  color: palette.text,
-                                ),
-                              ),
-                            ),
-                          ),
-                        ),
-                      ),
-                      if (subtitle != null)
+              SafeArea(
+                child: Padding(
+                  padding: const EdgeInsets.fromLTRB(24, 0, 24, 20),
+                  child: Column(
+                    children: [
+                      // Clears the tip of the arch.
+                      SizedBox(height: selfMode ? 28 : 62),
+                      // A du'a for yourself shows no feeling or topic title.
+                      // The title stays on the card as data.
+                      if (!selfMode)
                         DuaTextZone(
                           zones: _textZones,
                           child: Text(
-                            subtitle,
+                            self != null && widget.forYourselfTitle != null
+                                ? widget.forYourselfTitle!
+                                : self != null || pages != null
+                                ? t(lang, 'forYourself')
+                                : person == null
+                                ? 'Du\'a for your loved ones'
+                                : 'Make du\'a for',
                             textAlign: TextAlign.center,
+                            maxLines: 2,
                             style: TextStyle(
-                              fontSize: 16,
-                              color: palette.muted,
+                              fontSize:
+                                  self != null &&
+                                      widget.forYourselfTitle != null
+                                  ? 20
+                                  : 16,
+                              height: 1.25,
+                              // Normal spacing, in a softer gold.
+                              letterSpacing: 0,
+                              fontWeight: FontWeight.w600,
+                              color: palette.accent.withValues(alpha: 0.85),
                             ),
                           ),
                         ),
-                    ],
-                    const SizedBox(height: 14),
-                    DuaStarDivider(palette: palette),
-                    if (showsMultiple) ...[
-                      const SizedBox(height: 12),
-                      _DotProgress(
-                        palette: palette,
-                        current: _index,
-                        total: _order.length,
-                      ),
-                    ],
-                    Expanded(
-                      child: ownWords
-                          ? _OwnWordsBody(
-                              palette: palette,
-                              type: type,
-                              textZones: _textZones,
-                            )
-                          : _SuggestedDuas(
-                              palette: palette,
-                              type: type,
-                              textZones: _textZones,
-                              duas: duas,
-                              controller: _scrollController,
-                              autoScroll: widget.autoScroll,
-                              readingIsLocalized: widget.forYourself != null,
+                      if (person != null) ...[
+                        const SizedBox(height: 2),
+                        // A short name stays large on one line. A long one
+                        // wraps onto a second line at (near) full size first,
+                        // rather than squeezing everything onto one line —
+                        // which, for a long enough name, would shrink the
+                        // font to the point of being unreadable. The
+                        // FittedBox is just a safety net for the rare name
+                        // that's still too wide even wrapped.
+                        LayoutBuilder(
+                          builder: (context, constraints) => FittedBox(
+                            fit: BoxFit.scaleDown,
+                            child: DuaTextZone(
+                              zones: _textZones,
+                              // As is: a name the user typed is never
+                              // translated.
+                              child: ConstrainedBox(
+                                constraints: BoxConstraints(
+                                  maxWidth: constraints.maxWidth,
+                                ),
+                                child: Text.rich(
+                                  TextSpan(text: _nameFor(person, lang)),
+                                  textAlign: TextAlign.center,
+                                  maxLines: 2,
+                                  overflow: TextOverflow.ellipsis,
+                                  // Names in scripts this serif doesn't cover
+                                  // fall back to the phone's own font for
+                                  // that script.
+                                  style: GoogleFonts.playfairDisplay(
+                                    fontSize: 60,
+                                    height: 1.15,
+                                    fontWeight: FontWeight.w500,
+                                    color: palette.text,
+                                  ),
+                                ),
+                              ),
                             ),
-                    ),
-                    const SizedBox(height: 12),
-                    _FillingHeart(
-                      palette: palette,
-                      controller: _progress,
-                      done: _done,
-                    ),
-                    const SizedBox(height: 20),
-                    if (widget.ameenEnabled || _done)
-                      SizedBox(
-                        height: widget.ameenEnabled ? _AmeenButton.height : 28,
-                        child: _done
-                            ? Center(
-                                child: FittedBox(
-                                  fit: BoxFit.scaleDown,
-                                  child: DuaTextZone(
-                                    zones: _textZones,
-                                    child: Text(
-                                      'Ameen. May Allah accept it.',
-                                      textAlign: TextAlign.center,
-                                      maxLines: 1,
-                                      style: TextStyle(
-                                        fontSize: 17,
-                                        fontWeight: FontWeight.w600,
-                                        color: palette.accent,
+                          ),
+                        ),
+                        if (subtitle != null)
+                          DuaTextZone(
+                            zones: _textZones,
+                            child: Text(
+                              subtitle,
+                              textAlign: TextAlign.center,
+                              style: TextStyle(
+                                fontSize: 16,
+                                color: palette.muted,
+                              ),
+                            ),
+                          ),
+                      ],
+                      if (showsMultiple) ...[
+                        const SizedBox(height: 12),
+                        _DotProgress(
+                          palette: palette,
+                          current: _index,
+                          total: pages?.length ?? _order.length,
+                        ),
+                      ],
+                      if (selfMode)
+                        // The reading and the heart are one group, centred
+                        // together. A long du'a is set smaller so it all fits;
+                        // nothing scrolls and nothing is spread to the edges.
+                        Expanded(
+                          child: Center(
+                            child: Column(
+                              mainAxisSize: MainAxisSize.min,
+                              children: [
+                                Flexible(
+                                  child: _SuggestedDuas(
+                                    palette: palette,
+                                    type: type,
+                                    textZones: _textZones,
+                                    duas: duas,
+                                    steps: selfCard
+                                        ? widget.forYourselfSteps
+                                        : const [],
+                                    readingIsLocalized: true,
+                                    compact: true,
+                                    leading: selfCard
+                                        ? DuaReadingContext(
+                                            note: widget.forYourselfNote,
+                                            more: widget.forYourselfMore,
+                                            moreLabel:
+                                                widget.forYourselfMoreLabel,
+                                            noteColor: palette.muted,
+                                            linkColor: palette.accent,
+                                          )
+                                        : null,
+                                  ),
+                                ),
+                                const SizedBox(height: 4),
+                                _FillingHeart(
+                                  palette: palette,
+                                  controller: _progress,
+                                  done: _done,
+                                ),
+                              ],
+                            ),
+                          ),
+                        )
+                      else ...[
+                        Expanded(
+                          child: ownWords
+                              ? _OwnWordsBody(
+                                  palette: palette,
+                                  type: type,
+                                  textZones: _textZones,
+                                )
+                              : _SuggestedDuas(
+                                  palette: palette,
+                                  type: type,
+                                  textZones: _textZones,
+                                  duas: duas,
+                                  headings: pages == null
+                                      ? null
+                                      : widget.forYourselfTitles,
+                                  steps: selfCard
+                                      ? widget.forYourselfSteps
+                                      : const [],
+                                  readingIsLocalized:
+                                      widget.forYourself != null ||
+                                      pages != null,
+                                  // Under a bare title the reading starts
+                                  // lower, where the arch is wide enough
+                                  // for it; under a name it already is.
+                                  topGap: person == null ? 36 : 18,
+                                ),
+                        ),
+                        const SizedBox(height: 4),
+                        _FillingHeart(
+                          palette: palette,
+                          controller: _progress,
+                          done: _done,
+                        ),
+                      ],
+                      SizedBox(height: selfMode ? 16 : 20),
+                      if (widget.ameenEnabled || _done)
+                        SizedBox(
+                          height: widget.ameenEnabled
+                              ? _AmeenButton.height
+                              : 28,
+                          child: _done
+                              ? Center(
+                                  child: FittedBox(
+                                    fit: BoxFit.scaleDown,
+                                    child: DuaTextZone(
+                                      zones: _textZones,
+                                      child: Text(
+                                        'Ameen. May Allah accept it.',
+                                        textAlign: TextAlign.center,
+                                        maxLines: 1,
+                                        style: TextStyle(
+                                          fontSize: 17,
+                                          fontWeight: FontWeight.w600,
+                                          color: palette.accent,
+                                        ),
                                       ),
                                     ),
                                   ),
+                                )
+                              : _AmeenButton(
+                                  palette: palette,
+                                  label: showsMultiple && !_isLastPerson
+                                      ? 'Ameen — next'
+                                      : 'Ameen',
+                                  onPressed: _finishCurrent,
                                 ),
-                              )
-                            : _AmeenButton(
-                                palette: palette,
-                                label: showsMultiple && !_isLastPerson
-                                    ? 'Ameen — next'
-                                    : 'Ameen',
-                                onPressed: _finishCurrent,
-                              ),
-                      ),
-                  ],
+                        ),
+                    ],
+                  ),
                 ),
               ),
-            ),
-          ],
+            ],
+          ),
         ),
-      ),
       ),
     );
   }
@@ -659,105 +742,163 @@ class _SuggestedDuas extends StatelessWidget {
     required this.type,
     required this.textZones,
     required this.duas,
-    required this.controller,
-    required this.autoScroll,
+    this.headings,
+    this.steps = const [],
     this.readingIsLocalized = false,
+    this.compact = false,
+    this.leading,
+    this.topGap = 18,
   });
+
+  /// Space above the reading when it is not [compact].
+  final double topGap;
+
+  /// A short label above each entry in [duas], in the same order.
+  final List<String>? headings;
 
   /// True when the reading line was already written in the app language's
   /// script (the for-yourself text), so it is shown as is.
   final bool readingIsLocalized;
 
+  /// A du'a for yourself: the group is only as tall as its words, with even
+  /// spacing, and scrolls when it is taller than the screen.
+  final bool compact;
+
+  /// The reason for the du'a, read just above it in the same scroll.
+  final Widget? leading;
+
   final DuaPalette palette;
   final _Typography type;
   final DuaTextZones textZones;
   final List<DuaText> duas;
-  final ScrollController controller;
-  final bool autoScroll;
+  final List<DuaSpokenStep> steps;
 
   @override
   Widget build(BuildContext context) {
-    return Center(
-      // The whole window the du'a scrolls through counts as text.
-      child: DuaTextZone(
-        zones: textZones,
-        child: SingleChildScrollView(
-          controller: controller,
-          physics: autoScroll
-              ? const NeverScrollableScrollPhysics()
-              : const ClampingScrollPhysics(),
-          padding: const EdgeInsets.only(top: 20),
-          child: Column(
-            mainAxisSize: MainAxisSize.min,
-            children: [
-              for (final d in duas) ...[
-                // Composed (non-Arabic-sourced) du'as — e.g. the
-                // living-mother wording — leave arabic/transliteration/
-                // source blank; skip those blocks instead of showing
-                // empty space.
-                if (d.arabic.isNotEmpty) ...[
-                  Directionality(
-                    textDirection: TextDirection.rtl,
-                    child: Text(
-                      d.arabic,
-                      textAlign: TextAlign.center,
-                      style: TextStyle(
-                        fontSize: 30,
-                        height: 1.9,
-                        color: palette.bright,
-                      ),
-                    ),
-                  ),
-                  const SizedBox(height: 6),
-                ],
-                if (d.transliteration.isNotEmpty &&
-                    !translitIsHidden(type.lang)) ...[
-                  // Written in the app language's own script. The
-                  // for-yourself text arrives already converted.
-                  Directionality(
-                    textDirection: TextDirection.ltr,
-                    child: Text(
-                      readingIsLocalized
-                          ? d.transliteration
-                          : transliterateFor(type.lang, d.transliteration),
-                      textAlign: TextAlign.center,
-                      style: TextStyle(
-                        fontSize: 13,
-                        height: 1.4,
-                        color: palette.muted,
-                      ),
-                    ),
-                  ),
-                  const SizedBox(height: 8),
-                ],
-                // The meaning — or, for the app's own composed du'a, which
-                // has no Arabic, the du'a itself.
-                if (d.arabic.isEmpty || !type.readsArabic)
-                  Text(
-                    d.translation,
-                    textAlign: TextAlign.center,
-                    style: TextStyle(
-                      fontSize: 15,
-                      height: 1.45,
-                      fontStyle: type.emphasis,
-                      color: palette.text.withValues(alpha: 0.85),
-                    ),
-                  ),
-                if (d.source.isNotEmpty) ...[
-                  const SizedBox(height: 4),
-                  // The collection's name in the app language, but the
-                  // hadith number as printed ("920a"), so it can be looked up.
-                  Text.rich(
-                    TextSpan(text: translateSalah(type.lang, d.source)),
-                    textAlign: TextAlign.center,
-                    style: TextStyle(fontSize: 12, color: palette.muted),
-                  ),
-                ],
-                const SizedBox(height: 26),
-              ],
+    // The gaps between the parts of one du'a. A du'a for yourself keeps them
+    // even, so the Arabic, reading, meaning and source read as one group.
+    final afterArabic = compact ? 6.0 : 6.0;
+    final afterReading = compact ? 14.0 : 8.0;
+    final beforeSource = compact ? 12.0 : 4.0;
+    return _wrap(
+      context,
+      Column(
+        mainAxisSize: MainAxisSize.min,
+        children: [
+          if (leading != null) ...[leading!, const SizedBox(height: 22)],
+          for (var i = 0; i < duas.length; i++) ...[
+            if (headings != null &&
+                i < headings!.length &&
+                headings![i].isNotEmpty) ...[
+              Text(
+                headings![i],
+                textAlign: TextAlign.center,
+                style: TextStyle(
+                  fontSize: 22,
+                  fontWeight: FontWeight.w600,
+                  color: palette.text,
+                ),
+              ),
+              const SizedBox(height: 10),
             ],
-          ),
-        ),
+            if (steps.isNotEmpty && i == 0)
+              DuaSpokenStepsView(
+                steps: steps,
+                labelColor: palette.accent,
+                arabicColor: palette.bright,
+                readingColor: palette.muted,
+                meaningColor: palette.text.withValues(alpha: 0.85),
+                showReading: !translitIsHidden(type.lang),
+                meaningStyle: type.emphasis,
+              ),
+            if (steps.isEmpty && duas[i].arabic.isNotEmpty) ...[
+              Directionality(
+                textDirection: TextDirection.rtl,
+                child: Text(
+                  duas[i].arabic,
+                  textAlign: TextAlign.center,
+                  style: TextStyle(
+                    fontSize: 30,
+                    height: 1.9,
+                    color: palette.bright,
+                  ),
+                ),
+              ),
+              SizedBox(height: afterArabic),
+            ],
+            if (steps.isEmpty &&
+                duas[i].transliteration.isNotEmpty &&
+                !translitIsHidden(type.lang)) ...[
+              // Written in the app language's own script. The
+              // for-yourself text arrives already converted.
+              Directionality(
+                textDirection: TextDirection.ltr,
+                child: Text(
+                  readingIsLocalized
+                      ? duas[i].transliteration
+                      : transliterateFor(type.lang, duas[i].transliteration),
+                  textAlign: TextAlign.center,
+                  style: TextStyle(
+                    fontSize: 13,
+                    height: 1.4,
+                    color: palette.muted,
+                  ),
+                ),
+              ),
+              SizedBox(height: afterReading),
+            ],
+            // The meaning — or, for the app's own composed du'a, which
+            // has no Arabic, the du'a itself.
+            if (steps.isEmpty && (duas[i].arabic.isEmpty || !type.readsArabic))
+              Text(
+                duas[i].translation,
+                textAlign: TextAlign.center,
+                style: TextStyle(
+                  fontSize: 15,
+                  height: 1.45,
+                  fontStyle: type.emphasis,
+                  color: palette.text.withValues(alpha: 0.85),
+                ),
+              ),
+            if (duas[i].source.isNotEmpty) ...[
+              SizedBox(height: beforeSource),
+              // The collection's name in the app language, but the
+              // hadith number as printed ("920a"), so it can be looked up.
+              Text.rich(
+                TextSpan(text: translateSalah(type.lang, duas[i].source)),
+                textAlign: TextAlign.center,
+                style: TextStyle(fontSize: 12, color: palette.muted),
+              ),
+            ],
+            SizedBox(height: compact && i == duas.length - 1 ? 4 : 26),
+          ],
+        ],
+      ),
+    );
+  }
+
+  Widget _wrap(BuildContext context, Widget column) {
+    // The whole du'a counts as text. It is always set to fit the room it
+    // has: smaller if it is long, never scrolling.
+    final fitted = DuaTextZone(
+      zones: textZones,
+      child: FitContent(child: column),
+    );
+    if (compact) return fitted;
+    // The arch is narrow near its tip and widens as it comes down, so the
+    // reading is kept inside it: a little narrower than the screen, and
+    // starting low enough that no line runs into the arch.
+    final inset = math.max(
+      0.0,
+      MediaQuery.sizeOf(context).width * 0.14 - 24,
+    );
+    // Starts just under the title (or the name) instead of floating in the
+    // middle of the room, which left a big empty gap.
+    return Align(
+      alignment: Alignment.topCenter,
+      child: Padding(
+        padding: EdgeInsets.fromLTRB(inset, topGap, inset, 0),
+        child: fitted,
       ),
     );
   }

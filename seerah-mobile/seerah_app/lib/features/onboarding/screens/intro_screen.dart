@@ -19,6 +19,7 @@ import '../../../core/utils/system_insets.dart';
 import '../../../core/widgets/app_logo.dart';
 import '../../../l10n/app_strings.dart';
 import '../../tour/app_tour.dart';
+import 'setup_permissions_page.dart';
 
 /// Forced, one-time intro funnel shown before the app is usable — see
 /// onboarding_provider.dart for how app_router routes here and leaves.
@@ -55,7 +56,12 @@ class _IntroScreenState extends ConsumerState<IntroScreen> {
   final _controller = PageController();
   int _page = 0;
 
-  static const _pageCount = 3;
+  /// Language, what's new, setup (permissions + city), then the tour question.
+  static const _pageCount = 4;
+
+  /// The pages that end in "Next". Setup and the tour question have their
+  /// own buttons.
+  static const _pagesWithNext = 2;
 
   @override
   void dispose() {
@@ -110,6 +116,12 @@ class _IntroScreenState extends ConsumerState<IntroScreen> {
                   children: [
                     const _LanguagePage(),
                     const _MajorUpdatePage(),
+                    SetupPermissionsPage(
+                      onContinue: _next,
+                      applyDuaDefaults: ref.watch(
+                        onboardingIsNewInstallProvider,
+                      ),
+                    ),
                     _TourAsk(
                       onWatch: () => _leave(watchTour: true),
                       onSkip: () => _leave(watchTour: false),
@@ -117,7 +129,7 @@ class _IntroScreenState extends ConsumerState<IntroScreen> {
                   ],
                 ),
               ),
-              if (_page < _pageCount - 1)
+              if (_page < _pagesWithNext)
                 Padding(
                   padding: const EdgeInsets.fromLTRB(24, 8, 24, 16),
                   child: Row(

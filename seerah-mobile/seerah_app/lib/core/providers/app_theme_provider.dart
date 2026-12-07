@@ -1,6 +1,7 @@
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
+import '../../features/salah/utils/quran_fonts.dart';
 import '../theme/app_colors.dart';
 import '../theme/theme_options.dart';
 
@@ -17,6 +18,7 @@ Future<void> loadAppThemeFromPrefs() async {
   if (saved != null) {
     AppColors.applyTheme(themeById(saved));
   }
+  await ensureAmiriVowelColor(AppColors.textPrimary);
 }
 
 /// Holds the current theme's id. Changing it repaints [AppColors] and
@@ -33,6 +35,7 @@ class AppThemeNotifier extends StateNotifier<String> {
     final saved = prefs.getString(_appThemeKey);
     if (saved != null && saved != state) {
       AppColors.applyTheme(themeById(saved));
+      await ensureAmiriVowelColor(AppColors.textPrimary);
       state = saved;
     }
   }
@@ -40,6 +43,7 @@ class AppThemeNotifier extends StateNotifier<String> {
   Future<void> setTheme(String id) async {
     if (id == state) return;
     AppColors.applyTheme(themeById(id));
+    await ensureAmiriVowelColor(AppColors.textPrimary);
     state = id;
     final prefs = await SharedPreferences.getInstance();
     await prefs.setString(_appThemeKey, id);

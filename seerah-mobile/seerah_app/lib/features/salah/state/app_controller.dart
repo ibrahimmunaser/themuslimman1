@@ -4,6 +4,7 @@ import 'dart:io';
 import 'package:device_info_plus/device_info_plus.dart';
 import 'package:seerah_app/core/app_log.dart';
 import 'package:seerah_app/core/app_splash.dart';
+import 'package:seerah_app/core/constants/app_constants.dart';
 import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:timezone/timezone.dart' as tz;
@@ -98,6 +99,12 @@ class AppController extends ChangeNotifier with WidgetsBindingObserver {
   /// [onPendingIncomingCall].
   void Function(String? personId)? onPendingIncomingDua;
 
+  /// Same as [onPendingIncomingDua], for a guided du'a-for-yourself reminder.
+  void Function()? onPendingIncomingMyself;
+
+  /// Same path for one individual du'a. The argument is the topic id.
+  void Function(String? topicId)? onPendingIncomingIndividual;
+
   PrayerSettings _settings = const PrayerSettings();
   PrayerDayTimes? _today;
   ScheduledReminder? _nextReminder;
@@ -151,6 +158,10 @@ class AppController extends ChangeNotifier with WidgetsBindingObserver {
   String? get statusMessage => _statusMessage;
   LocationResultStatus? get lastLocationStatus => _lastLocationStatus;
   bool get notificationsPermitted => _notificationsPermitted;
+
+  /// Android: "Display over other apps" is granted, so the call screen can
+  /// pop up by itself. True where it does not apply.
+  bool get callScreenOverlayPermitted => _reliableCallScreenPermission;
 
   /// Whether AlarmKit is present on this device (iOS 26+ SDK / runtime).
   bool get alarmKitAvailable => _alarmKitAvailable;
@@ -261,7 +272,15 @@ class AppController extends ChangeNotifier with WidgetsBindingObserver {
     // and delays presentation long enough that users only see Home.
     final launch = await notificationService.getLaunchDetails();
 
-    _notificationsPermitted = await notificationService.requestPermissions();
+    // While the first-run intro is still ahead, only LOOK at the permission:
+    // the intro's "Set up your prayers" page asks for each one with an
+    // explanation, before the tour. Asking here put a system dialog on top
+    // of the language picker.
+    final introDone =
+        repository.prefs.getBool(AppConstants.keyMajorUpdateIntroSeen) ?? false;
+    _notificationsPermitted = introDone
+        ? await notificationService.requestPermissions()
+        : await notificationService.areNotificationsEnabled();
     _exactAlarmsAvailable = await notificationService.canScheduleExactAlarms();
     // The permissions that decide whether any reminder can reach the user —
     // the first thing to check when someone says "I never got a notification".
@@ -359,7 +378,11 @@ class AppController extends ChangeNotifier with WidgetsBindingObserver {
     try {
       final pending = await notificationService.consumePendingIncomingCall();
       if (pending == null) return;
-      if (pending.isDua) {
+      if (pending.isIndividual) {
+        onPendingIncomingIndividual?.call(pending.topicId);
+      } else if (pending.isMyself) {
+        onPendingIncomingMyself?.call();
+      } else if (pending.isDua) {
         onPendingIncomingDua?.call(pending.personId);
       } else if (pending.prayer != null) {
         onPendingIncomingCall?.call(pending.prayer!);
@@ -890,6 +913,45 @@ class AppController extends ChangeNotifier with WidgetsBindingObserver {
     }
   }
 
+  /// First-run setup: asks for notifications (and, on Android, exact alarms),
+  /// then writes the reminders now that they can be delivered. Unlike
+  /// [requestNotificationPermission] this never opens system settings by
+  /// itself after a "no" — the setup page shows the row as not allowed.
+  Future<void> requestReminderPermissionsForSetup() async {
+    _notificationsPermitted = await notificationService.requestPermissions();
+    _exactAlarmsAvailable = await notificationService.canScheduleExactAlarms();
+    notifyListeners();
+    if (_settings.hasLocation) await recalculateAndReschedule();
+  }
+
+  /// First-run setup, new installs only: turns the du'a reminders on if
+  /// notifications were allowed, and their full-screen takeover on if
+  /// "Display over other apps" was allowed too (the same permission the
+  /// prayer call screen uses). A switch is never left on without the
+  /// permission it needs. Anything the user declined stays off, and can be
+  /// switched on later from the du'a reminders page.
+  Future<void> applyDuaDefaultsFromPermissions() async {
+    await refreshSetupPermissions();
+    final notifications = _notificationsPermitted;
+    final overlay = !kIsWeb && Platform.isAndroid && _reliableCallScreenPermission;
+    await updateSettings(
+      _settings.copyWith(
+        duaReminderEnabled: notifications,
+        duaFullScreenEnabled: notifications && overlay,
+      ),
+    );
+  }
+
+  /// Re-reads every permission the setup page shows, for when the user comes
+  /// back from system settings.
+  Future<void> refreshSetupPermissions() async {
+    _notificationsPermitted = await notificationService
+        .areNotificationsEnabled();
+    _exactAlarmsAvailable = await notificationService.canScheduleExactAlarms();
+    await refreshReliableCallScreenPermission();
+    notifyListeners();
+  }
+
   Future<void> _refreshNotificationPermission() async {
     final permitted = await notificationService.areNotificationsEnabled();
     if (permitted == _notificationsPermitted) return;
@@ -1139,6 +1201,8 @@ class AppController extends ChangeNotifier with WidgetsBindingObserver {
         case ReminderKind.refresh:
         case ReminderKind.voluntary:
         case ReminderKind.dua:
+        case ReminderKind.myself:
+        case ReminderKind.individual:
           break;
       }
     }

@@ -84,7 +84,7 @@ const kAllahNameMeaningsId = <String>[
   'Yang Maha Memerintah',
   'Yang Maha Tinggi',
   'Yang Maha Dermawan',
-  'Yang Maha Penerima Taubat',
+  'Yang Maha Penerima Tobat',
   'Yang Maha Pemberi Balasan',
   'Yang Maha Pemaaf',
   'Yang Maha Belas Kasih',
