@@ -9,10 +9,8 @@ import { lifetimePriceMetadata, quoteFromHeaderBag } from "@/lib/request-country
 // New unified naming convention. Old STRIPE_MONTHLY_PRICE_ID / STRIPE_FAMILY_MONTHLY_PRICE_ID
 // remain as fallbacks so existing deployments continue to work before env vars are updated.
 
-const INDIVIDUAL_TRIAL_FEE_PRICE_ID  = process.env.STRIPE_PRICE_INDIVIDUAL_TRIAL_FEE ?? "";
 const INDIVIDUAL_MONTHLY_PRICE_ID    =
   process.env.STRIPE_PRICE_INDIVIDUAL_MONTHLY ?? process.env.STRIPE_MONTHLY_PRICE_ID ?? "";
-const FAMILY_TRIAL_FEE_PRICE_ID      = process.env.STRIPE_PRICE_FAMILY_TRIAL_FEE ?? "";
 const FAMILY_MONTHLY_PRICE_ID        =
   process.env.STRIPE_PRICE_FAMILY_MONTHLY ?? process.env.STRIPE_FAMILY_MONTHLY_PRICE_ID ?? "";
 const FAMILY_LIFETIME_PRICE_ID       =
@@ -21,7 +19,9 @@ const FAMILY_LIFETIME_PRICE_ID       =
 /**
  * POST /api/stripe/create-checkout-session
  *
- * Legacy Stripe Checkout Session path (trial UI). Gates mirror create-*-intent.
+ * Legacy Stripe Checkout Session path. Gates mirror create-*-intent. Trial
+ * types are rejected (410); family types are rejected (410); individual
+ * monthly and individual lifetime are the supported plans.
  */
 export async function POST(request: NextRequest) {
   try {
@@ -43,7 +43,27 @@ export async function POST(request: NextRequest) {
     }
 
     const body = await request.json() as { type?: string };
-    const checkoutType = (body.type ?? "individual-trial") as string;
+
+    // A request must name its plan. This used to default to the $1 trial, so an
+    // empty body silently started one.
+    if (typeof body.type !== "string" || body.type.trim() === "") {
+      return NextResponse.json(
+        { error: "A checkout type is required." },
+        { status: 400 },
+      );
+    }
+    const checkoutType = body.type.trim();
+
+    // The free / $1 trial is discontinued (see create-trial-intent and the
+    // /checkout redirect). Reject new trial checkouts server-side so a direct
+    // request cannot start one. Existing trial subscriptions are unaffected:
+    // they live in Stripe and are managed by the webhook, not this route.
+    if (checkoutType.endsWith("-trial")) {
+      return NextResponse.json(
+        { error: "The free trial is no longer available." },
+        { status: 410 },
+      );
+    }
 
     if (checkoutType.startsWith("family")) {
       return NextResponse.json(
@@ -111,103 +131,7 @@ export async function POST(request: NextRequest) {
 
     let session: Awaited<ReturnType<typeof stripe.checkout.sessions.create>>;
 
-    // One-trial-per-account guard for both trial types.
-    // Mirror the same check in create-trial-intent so the rule applies regardless
-    // of which checkout path is used.
-    if (checkoutType === "individual-trial" || checkoutType === "family-trial") {
-      const existingSubscription = await prisma.subscription.findFirst({
-        where: { userId: user.id },
-        select: { id: true, status: true },
-      });
-      if (existingSubscription) {
-        return NextResponse.json(
-          { error: "A trial has already been used on this account. Please choose a monthly or lifetime plan." },
-          { status: 409 }
-        );
-      }
-    }
-
     switch (checkoutType) {
-      // ── Individual trial: $1 now, 7-day access, then $9/month ──────────────
-      case "individual-trial": {
-        if (
-          !INDIVIDUAL_TRIAL_FEE_PRICE_ID.startsWith("price_") ||
-          !INDIVIDUAL_MONTHLY_PRICE_ID.startsWith("price_")
-        ) {
-          console.error(
-            "[CHECKOUT-SESSION] Individual trial price IDs not configured.",
-            "STRIPE_PRICE_INDIVIDUAL_TRIAL_FEE:", INDIVIDUAL_TRIAL_FEE_PRICE_ID,
-            "STRIPE_PRICE_INDIVIDUAL_MONTHLY:", INDIVIDUAL_MONTHLY_PRICE_ID
-          );
-          return NextResponse.json(
-            { error: "Individual trial checkout is not configured. Contact support." },
-            { status: 500 }
-          );
-        }
-        session = await stripe.checkout.sessions.create({
-          mode: "subscription",
-          customer: customerId,
-          line_items: [
-            { price: INDIVIDUAL_MONTHLY_PRICE_ID, quantity: 1 },
-            { price: INDIVIDUAL_TRIAL_FEE_PRICE_ID, quantity: 1 },
-          ],
-          subscription_data: {
-            trial_period_days: 7,
-            metadata: {
-              userId: user.id,
-              planType: "individual",
-              planId: "individualTrial",
-              isTrial: "true",
-            },
-          },
-          metadata: { userId: user.id, planType: "individual" },
-          success_url: `${appUrl}/payment/success?type=subscription&session_id={CHECKOUT_SESSION_ID}`,
-          cancel_url: `${appUrl}/checkout?plan=individual-trial`,
-          allow_promotion_codes: true,
-        });
-        break;
-      }
-
-      // ── Family trial: $1 now, 7-day family access, then $19/month ──────────
-      case "family-trial": {
-        if (
-          !FAMILY_TRIAL_FEE_PRICE_ID.startsWith("price_") ||
-          !FAMILY_MONTHLY_PRICE_ID.startsWith("price_")
-        ) {
-          console.error(
-            "[CHECKOUT-SESSION] Family trial price IDs not configured.",
-            "STRIPE_PRICE_FAMILY_TRIAL_FEE:", FAMILY_TRIAL_FEE_PRICE_ID,
-            "STRIPE_PRICE_FAMILY_MONTHLY:", FAMILY_MONTHLY_PRICE_ID
-          );
-          return NextResponse.json(
-            { error: "Family trial checkout is not configured. Contact support." },
-            { status: 500 }
-          );
-        }
-        session = await stripe.checkout.sessions.create({
-          mode: "subscription",
-          customer: customerId,
-          line_items: [
-            { price: FAMILY_MONTHLY_PRICE_ID, quantity: 1 },
-            { price: FAMILY_TRIAL_FEE_PRICE_ID, quantity: 1 },
-          ],
-          subscription_data: {
-            trial_period_days: 7,
-            metadata: {
-              userId: user.id,
-              planType: "family",
-              planId: "familyTrial",
-              isTrial: "true",
-            },
-          },
-          metadata: { userId: user.id, planType: "family" },
-          success_url: `${appUrl}/payment/success?type=family-subscription&session_id={CHECKOUT_SESSION_ID}`,
-          cancel_url: `${appUrl}/checkout?plan=family-trial`,
-          allow_promotion_codes: true,
-        });
-        break;
-      }
-
       // ── Individual lifetime: country tier, one-time ─────────────────────────
       case "individual-lifetime": {
         const lifetimeQuote = quoteFromHeaderBag((name) => request.headers.get(name));

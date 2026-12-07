@@ -359,12 +359,17 @@ export function formatSeerahContent(text: string): string {
     // ALL-CAPS heuristic is Latin-only: scripts without case (e.g. Arabic)
     // satisfy line === line.toUpperCase() for every string, which would
     // incorrectly promote every bullet/paragraph to an H2.
-    const hasLatinLetters = /[A-Za-z]/.test(line);
+    // Every letter must be an upper-case Latin one. A line in Chinese, Hindi,
+    // Bengali or Persian that merely contains a Latin token such as "[R]" or
+    // "AH" is NOT a heading: its other letters have no case, so comparing the
+    // whole line to its upper-case form wrongly promoted whole bullets to H2.
+    // Bullet lines are never headings.
+    const letters = line.match(/\p{L}/gu) ?? [];
     const isAllCapsLatin =
-      hasLatinLetters &&
-      line === line.toUpperCase() &&
-      line.length > 3 &&
-      !line.match(/^\d/);
+      letters.length > 3 &&
+      letters.every((c) => /\p{Script=Latin}/u.test(c) && c === c.toUpperCase()) &&
+      !line.match(/^\d/) &&
+      !line.match(/^[-*•]\s/);
     if (
       isAllCapsLatin ||
       line.match(/^(Executive Summary|Summary|Introduction|Conclusion|Background|Overview|Key Points|Important Notes?|Context|Analysis):?$/i)

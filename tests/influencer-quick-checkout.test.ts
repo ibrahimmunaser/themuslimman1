@@ -90,7 +90,7 @@ describe("influencerCheckoutUrl", () => {
   it("includes slug as source parameter", () => {
     const url = influencerCheckoutUrl("korra");
     expect(url).toContain("source=korra");
-    expect(url).toContain("plan=individual-monthly");
+    expect(url).toContain("plan=individual-lifetime");
     expect(url).toContain("utm_source=tiktok");
   });
 
@@ -100,9 +100,9 @@ describe("influencerCheckoutUrl", () => {
     expect(url).toContain("plan=individual-monthly");
   });
 
-  it("default plan is individual-monthly", () => {
+  it("default plan is individual-lifetime (the default since the Aug 2026 pricing change)", () => {
     const url = influencerCheckoutUrl("korra");
-    expect(url).toContain("plan=individual-monthly");
+    expect(url).toContain("plan=individual-lifetime");
   });
 });
 
@@ -147,13 +147,12 @@ describe("checkout attempt ID (influencer flow)", () => {
 // ── Plan defaults ─────────────────────────────────────────────────────────────
 
 describe("default plan selection", () => {
-  it("all influencer configs default to individual-monthly", () => {
-    // The new flow hard-codes individual-monthly as the primary offer.
-    // Verify configs don't accidentally reference a different default.
+  it("all influencer configs use the default individual-lifetime link", () => {
+    // influencerCheckoutUrl defaults to individual-lifetime; a monthly link is
+    // requested explicitly. Verify no config overrides the default.
     for (const cfg of Object.values(INFLUENCER_CONFIGS)) {
-      // No config should override to a non-monthly plan for the quick checkout offer
       const url = influencerCheckoutUrl(cfg.slug);
-      expect(url).toContain("individual-monthly");
+      expect(url).toContain("individual-lifetime");
     }
   });
 });

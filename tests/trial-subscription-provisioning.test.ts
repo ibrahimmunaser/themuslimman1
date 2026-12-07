@@ -736,9 +736,10 @@ describe("[Structural] create-trial-intent no longer creates a subscription, DB 
     expect(createTrialIntentSource).not.toContain("Resend");
   });
 
-  it("creates a SetupIntent with metadata.type = trial_setup", () => {
-    expect(createTrialIntentSource).toContain("stripe.setupIntents.create");
-    expect(createTrialIntentSource).toContain('type: "trial_setup"');
+  it("is retired: answers 410 and never touches Stripe (the free trial is no longer offered)", () => {
+    expect(createTrialIntentSource).toContain("status: 410");
+    expect(createTrialIntentSource).not.toContain("stripe.setupIntents.create");
+    expect(createTrialIntentSource).not.toContain("@/lib/stripe");
   });
 });
 
