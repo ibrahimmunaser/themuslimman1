@@ -35,7 +35,8 @@ Future<void> openDuaForYourselfCard(
 }) async {
   final showArabic =
       lang == 'ar' || await DuaMyselfStore.showIndividualArabic();
-  final hideAmeen = await DuaMyselfStore.hideAmeen();
+  final showTransliteration =
+      await DuaMyselfStore.showIndividualTransliteration();
   final chosenSeconds = await DuaMyselfStore.individualSeconds();
   if (!context.mounted) return;
   final settings = provider.Provider.of<AppController>(
@@ -49,8 +50,12 @@ Future<void> openDuaForYourselfCard(
       people: const [],
       seconds: chosenSeconds ?? settings.duaCardSeconds,
       vibrationEnabled: settings.duaVibrationEnabled,
-      ameenEnabled: !hideAmeen,
-      forYourself: _cardText(entry, lang, showArabic: showArabic),
+      forYourself: _cardText(
+        entry,
+        lang,
+        showArabic: showArabic,
+        showTransliteration: showTransliteration,
+      ),
       forYourselfTitle: titleKey == null
           ? null
           : t(lang, duaMyselfDisplayTitleKey(titleKey)),
@@ -72,9 +77,16 @@ Future<void> openDuaForYourselfCard(
   }
 }
 
-DuaText _cardText(DuaEntry entry, String lang, {required bool showArabic}) {
+DuaText _cardText(
+  DuaEntry entry,
+  String lang, {
+  required bool showArabic,
+  required bool showTransliteration,
+}) {
   final shown = entry.textFor(lang);
-  final reading = duaReadingLine(entry, lang) ?? '';
+  final reading = showTransliteration
+      ? (duaReadingLine(entry, lang) ?? '')
+      : '';
   return DuaText(
     arabic: showArabic ? entry.arabic : '',
     transliteration: reading,
@@ -86,13 +98,13 @@ DuaText _cardText(DuaEntry entry, String lang, {required bool showArabic}) {
 /// Each feeling, then every other topic, in one scroll. No names, no salawat.
 ///
 /// Same motion as a suggested du'a for a loved one: the words glide up and
-/// the heart fills. Both finish at 2 minutes. Ameen stays, unless Hide
-/// Ameen is on.
+/// the heart fills. The walk closes once the heart is full.
 Future<void> openDuaForYourselfEverything(
   BuildContext context,
   String lang,
 ) async {
   final showArabic = lang == 'ar' || await DuaMyselfStore.includeArabic();
+  final showTransliteration = await DuaMyselfStore.showGuidedTransliteration();
   if (!context.mounted) return;
   final pages = <DuaGuidedPage>[];
   for (final item in duaMyselfEverythingItems()) {
@@ -102,7 +114,12 @@ Future<void> openDuaForYourselfEverything(
     pages.add(
       DuaGuidedPage(
         title: t(lang, duaMyselfDisplayTitleKey(item.$1)),
-        dua: _cardText(entry, lang, showArabic: showArabic),
+        dua: _cardText(
+          entry,
+          lang,
+          showArabic: showArabic,
+          showTransliteration: showTransliteration,
+        ),
         note: aside?.noteKey == null ? null : t(lang, aside!.noteKey!),
         more: aside?.moreKey == null ? null : t(lang, aside!.moreKey!),
         moreLabel: aside?.moreLabelKey == null
@@ -117,6 +134,24 @@ Future<void> openDuaForYourselfEverything(
     MaterialPageRoute(
       fullscreenDialog: true,
       builder: (_) => DuaGuidedScreen(pages: pages),
+    ),
+  );
+}
+
+/// The quiet heart with no suggested words. It fills over the same length
+/// as a single du'a, then the full-heart moment plays.
+Future<void> openDuaForYourselfOwnWords(BuildContext context) async {
+  final chosenSeconds = await DuaMyselfStore.individualSeconds();
+  if (!context.mounted) return;
+  final settings = provider.Provider.of<AppController>(
+    context,
+    listen: false,
+  ).settings;
+  Navigator.of(context).push(
+    MaterialPageRoute(
+      fullscreenDialog: true,
+      builder: (_) =>
+          DuaOwnWordsScreen(seconds: chosenSeconds ?? settings.duaCardSeconds),
     ),
   );
 }
@@ -633,7 +668,7 @@ class _NamesStepState extends ConsumerState<_NamesStep>
                 textAlign: TextAlign.center,
                 style: TextStyle(
                   fontWeight: FontWeight.w700,
-                  color: AppColors.textMuted,
+                  color: AppColors.textReadable,
                 ),
               ),
               const SizedBox(height: 28),
@@ -682,7 +717,7 @@ class _NamesStepState extends ConsumerState<_NamesStep>
                 Text(
                   t(lang, 'duaTranslationPending'),
                   textAlign: TextAlign.center,
-                  style: TextStyle(fontSize: 12, color: AppColors.textMuted),
+                  style: TextStyle(fontSize: 12, color: AppColors.textReadable),
                 ),
               ],
               const SizedBox(height: 28),

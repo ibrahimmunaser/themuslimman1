@@ -1,9 +1,11 @@
 import 'package:audioplayers/audioplayers.dart';
-import 'package:flutter/material.dart';
+import 'package:flutter/material.dart' hide Text;
 import 'package:provider/provider.dart';
 
 import '../models/prayer_settings.dart';
 import '../state/app_controller.dart';
+import '../../../core/widgets/localized_text.dart';
+import 'quran_l10n.dart';
 
 /// Bottom sheet for picking which bundled Athan recording plays on the
 /// full-screen prayer call UI, with a tap-to-preview button on each option.
@@ -96,7 +98,7 @@ class _AthanSoundSheetState extends State<_AthanSoundSheet> {
                       style: const TextStyle(fontSize: 11),
                     ),
                     secondary: IconButton(
-                      tooltip: _playing == v ? 'Stop preview' : 'Preview',
+                      tooltip: sl(context, _playing == v ? 'Stop preview' : 'Preview'),
                       icon: Icon(
                         _playing == v
                             ? Icons.stop_circle_outlined

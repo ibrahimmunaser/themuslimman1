@@ -203,7 +203,7 @@ final class AlarmKitPlugin: NSObject, FlutterPlugin {
     let prayerDisplayName =
       (args["prayerDisplayName"] as? String)
       ?? "\(prayerName.prefix(1).uppercased())\(prayerName.dropFirst())"
-    let title = (args["title"] as? String) ?? "Allah Is Calling"
+    let title = (args["title"] as? String) ?? "Allah Is Calling You To Salah"
     // AlarmKit's alert UI exposes a single title string; include the prayer
     // name so both required pieces of copy appear on the system alert.
     let alertTitle = "\(title) — \(prayerDisplayName) Prayer"

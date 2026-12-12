@@ -2,6 +2,7 @@ import 'package:flutter/material.dart' hide Text;
 import 'package:flutter/material.dart' as m show Text;
 import 'package:seerah_app/core/widgets/localized_text.dart';
 import 'package:provider/provider.dart';
+import '../../../core/theme/app_colors.dart';
 import '../utils/quran_l10n.dart';
 
 import '../services/app_guard_service.dart';
@@ -78,6 +79,7 @@ class _AppGuardScreenState extends State<AppGuardScreen> {
             child: TextField(
               decoration: InputDecoration(
                 hintText: sl(context, 'Search apps'),
+                hintStyle: TextStyle(color: AppColors.textReadable),
                 prefixIcon: Icon(Icons.search),
                 filled: true,
                 isDense: true,
@@ -93,10 +95,9 @@ class _AppGuardScreenState extends State<AppGuardScreen> {
           if (snapshot.connectionState != ConnectionState.done) {
             return const Center(child: CircularProgressIndicator());
           }
-          final apps =
-              (snapshot.data ?? const [])
-                  .where((a) => a.label.toLowerCase().contains(_query))
-                  .toList();
+          final apps = (snapshot.data ?? const [])
+              .where((a) => a.label.toLowerCase().contains(_query))
+              .toList();
           if (snapshot.data == null || snapshot.data!.isEmpty) {
             return const Center(child: Text('No apps found.'));
           }
@@ -164,10 +165,7 @@ class _PresetBar extends StatelessWidget {
             selectedCount == 0
                 ? 'Quick pick — or tick apps below'
                 : '$selectedCount selected — quick pick still replaces the list',
-            style: TextStyle(
-              fontSize: 12,
-              color: Theme.of(context).hintColor,
-            ),
+            style: TextStyle(fontSize: 12, color: Theme.of(context).hintColor),
           ),
           const SizedBox(height: 8),
           Wrap(

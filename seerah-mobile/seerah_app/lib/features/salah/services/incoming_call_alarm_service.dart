@@ -170,13 +170,36 @@ class IncomingCallAlarmService {
     }
   }
 
+  /// The native alarm calls this the moment a call is recorded, including
+  /// when the app is already open (a resume never happens then).
+  void listenForPendingCall(void Function() onPending) {
+    if (!isSupported) return;
+    _channel.setMethodCallHandler((call) async {
+      if (call.method == 'onPendingCall') onPending();
+    });
+  }
+
+  /// Whether Android will actually launch a notification's full-screen
+  /// intent. On Android 14 and newer this is a separate switch from
+  /// notifications and from "Display over other apps". While it is off,
+  /// the reminder stays a banner at the top of the screen.
+  Future<bool> canUseFullScreenIntent() async {
+    if (!isSupported) return true;
+    try {
+      return await _channel.invokeMethod<bool>('canUseFullScreenIntent') ??
+          false;
+    } catch (e) {
+      debugPrint('IncomingCallAlarm canUseFullScreenIntent failed: $e');
+      return false;
+    }
+  }
+
   /// Whether "Display over other apps" is granted — without it, this alarm
   /// can only record the pending call, never force-launch the app.
   Future<bool> hasOverlayPermission() async {
     if (!isSupported) return false;
     try {
-      return await _channel.invokeMethod<bool>('hasOverlayPermission') ??
-          false;
+      return await _channel.invokeMethod<bool>('hasOverlayPermission') ?? false;
     } catch (e) {
       debugPrint('IncomingCallAlarm hasOverlayPermission failed: $e');
       return false;

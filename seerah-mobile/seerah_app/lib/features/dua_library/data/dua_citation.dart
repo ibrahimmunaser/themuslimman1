@@ -170,6 +170,129 @@ const _books = <String, List<String>>{
   ],
 };
 
+/// Names that appear on their own in a list of sources, such as "Abu Dawud /
+/// Jami' at-Tirmidhi 3391 / An-Nasa'i al-Kubra / Ibn Majah", or whose book is
+/// not one of the main ones above. Same order as [_langOrder]. Names that
+/// are part of a "Sunan ..." title are left to [_books].
+const _bareNames = <String, List<String>>{
+  'Musnad Ahmad': [
+    'مسند أحمد',
+    'Musnad Ahmad',
+    'Musnad Ahmad',
+    'Musnad Ahmad',
+    '艾哈迈德圣训集',
+    'Муснад Ахмада',
+    'Musnad Ahmad',
+    'Musnad Ahmad',
+    'Musnad Ahmad',
+    'Müsned-i Ahmed',
+    'मुसनद अहमद',
+    'مسند احمد',
+    'মুসনাদে আহমাদ',
+    'مسند احمد',
+  ],
+  "An-Nasa'i": [
+    'النسائي',
+    "An-Nasa'i",
+    "An-Nasa'i",
+    "An-Nasa'i",
+    '奈萨仪',
+    'Ан-Насаи',
+    "An-Nasa'i",
+    "An-Nasa'i",
+    "An-Nasa'i",
+    'Nesâî',
+    'अन-नसाई',
+    'نسائی',
+    'আন-নাসায়ী',
+    'نسایی',
+  ],
+  'al-Kubra': [
+    'الكبرى',
+    'al-Kubra',
+    'al-Kubra',
+    'al-Kubra',
+    '大集',
+    'аль-Кубра',
+    'al-Kubra',
+    'al-Kubra',
+    'al-Kubra',
+    'el-Kübrâ',
+    'अल-कुबरा',
+    'الکبریٰ',
+    'আল-কুবরা',
+    'الکبری',
+  ],
+  'Abu Dawud': [
+    'أبو داود',
+    'Abu Dawud',
+    'Abu Daud',
+    'Abu Daud',
+    '艾布·达乌德',
+    'Абу Дауд',
+    'Abu Dawud',
+    'Abu Dawud',
+    'Abu Dawud',
+    'Ebû Dâvûd',
+    'अबू दाऊद',
+    'ابو داؤد',
+    'আবু দাউদ',
+    'ابوداود',
+  ],
+  'Ibn Majah': [
+    'ابن ماجه',
+    'Ibn Majah',
+    'Ibnu Majah',
+    'Ibn Majah',
+    '伊本·马哲',
+    'Ибн Маджа',
+    'Ibn Majah',
+    'Ibn Maya',
+    'Ibn Madscha',
+    'İbn Mâce',
+    'इब्न माजा',
+    'ابن ماجہ',
+    'ইবনে মাজাহ',
+    'ابن ماجه',
+  ],
+};
+
+/// Scholars' gradings that follow a source, in [_langOrder].
+const _gradings = <String, List<String>>{
+  'graded Sahih by al-Albani': [
+    'صححه الألباني',
+    'jugé authentique (sahih) par al-Albani',
+    'dinilai sahih oleh al-Albani',
+    'dinilai sahih oleh al-Albani',
+    '被阿尔巴尼鉴定为可靠',
+    'признан достоверным аль-Албани',
+    'imehukumiwa kuwa sahihi na al-Albani',
+    'calificado como auténtico (sahih) por al-Albani',
+    'von al-Albani als authentisch (sahih) eingestuft',
+    'Elbânî tarafından sahih kabul edilmiştir',
+    'अल-अल्बानी द्वारा सहीह घोषित',
+    'البانی کے نزدیک صحیح',
+    'আল-আলবানী কর্তৃক সহীহ বলে গণ্য',
+    'به تصحیح البانی',
+  ],
+  'Sahih per Ibn al-Qayyim and al-Albani': [
+    'صححه ابن القيم والألباني',
+    'authentique (sahih) selon Ibn al-Qayyim et al-Albani',
+    'sahih menurut Ibn al-Qayyim dan al-Albani',
+    'sahih menurut Ibn al-Qayyim dan al-Albani',
+    '伊本·盖伊姆和阿尔巴尼判为可靠',
+    'достоверен по мнению Ибн аль-Каййима и аль-Албани',
+    'sahihi kwa mujibu wa Ibn al-Qayyim na al-Albani',
+    'auténtico (sahih) según Ibn al-Qayyim y al-Albani',
+    'authentisch (sahih) laut Ibn al-Qayyim und al-Albani',
+    'İbn Kayyim ve Elbânî’ye göre sahih',
+    'इब्न अल-क़य्यिम और अल-अल्बानी के अनुसार सहीह',
+    'ابن القیم اور البانی کے نزدیک صحیح',
+    'ইবনুল কায়্যিম ও আল-আলবানীর মতে সহীহ',
+    'به نظر ابن قیم و البانی صحیح',
+  ],
+};
+
 const _narratedBy = <String, String>{
   'ar': 'رواه',
   'fr': 'rapporté par',
@@ -200,13 +323,27 @@ String localizeDuaSource(String lang, String source) {
   _books.forEach((english, names) {
     out = out.replaceAll(english, names[index]);
   });
+  _gradings.forEach((english, words) {
+    out = out.replaceAll(english, words[index]);
+  });
+  // A name that stands alone. The lookbehind leaves a "Sunan ..." title that
+  // [_books] already wrote for this language (such as "Sunan Ibn Majah").
+  _bareNames.forEach((english, names) {
+    out = out.replaceAll(
+      RegExp('(?<!Sunan )${RegExp.escape(english)}'),
+      names[index],
+    );
+  });
   final narrated = _narratedBy[lang];
   if (narrated != null) out = out.replaceAll('narrated by', narrated);
   // "Agreed upon" is the hadith term for a report in both Bukhari and Muslim.
   if (lang == 'id') {
     out = out
         .replaceAll('Agreed upon', "Muttafaq 'alaih")
-        .replaceAll('recitation after salah per', 'bacaan setelah salat menurut')
+        .replaceAll(
+          'recitation after salah per',
+          'bacaan setelah salat menurut',
+        )
         .replaceAll('graded by', 'dinilai oleh')
         .replaceAll('and others', 'dan lainnya')
         .replaceAll(RegExp(r'\bper (?=al-)'), 'menurut ');

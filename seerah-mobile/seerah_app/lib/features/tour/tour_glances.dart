@@ -101,7 +101,10 @@ class _TourThemeReelState extends ConsumerState<TourThemeReel> {
                 const SizedBox(height: 18),
                 Container(
                   width: double.infinity,
-                  padding: const EdgeInsets.symmetric(horizontal: 18, vertical: 16),
+                  padding: const EdgeInsets.symmetric(
+                    horizontal: 18,
+                    vertical: 16,
+                  ),
                   decoration: BoxDecoration(
                     color: option.cardNav,
                     borderRadius: BorderRadius.circular(18),

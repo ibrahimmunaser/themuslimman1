@@ -161,7 +161,7 @@ class PageIntroCard extends StatelessWidget {
                 child: Text(
                   eyebrow.toUpperCase(),
                   style: TextStyle(
-                    color: AppColors.gold,
+                    color: AppColors.goldText,
                     fontSize: 11,
                     fontWeight: FontWeight.w700,
                     letterSpacing: 1.1,
@@ -231,7 +231,7 @@ class StatTile extends StatelessWidget {
               label,
               textAlign: TextAlign.center,
               style: TextStyle(
-                color: AppColors.textMuted,
+                color: AppColors.textReadable,
                 fontSize: 11,
                 fontWeight: FontWeight.w500,
                 height: 1.25,
@@ -368,6 +368,7 @@ class AppSearchField extends ConsumerWidget {
       style: TextStyle(color: AppColors.textPrimary, fontSize: 15),
       decoration: InputDecoration(
         hintText: hint ?? t(lang, 'searchEllipsis'),
+        hintStyle: TextStyle(color: AppColors.textReadable),
         prefixIcon: Icon(
           Icons.search_rounded,
           size: 22,
@@ -423,7 +424,7 @@ class GoldBadge extends StatelessWidget {
       child: Text(
         label,
         style: TextStyle(
-          color: AppColors.gold,
+          color: AppColors.goldText,
           fontSize: 10,
           fontWeight: FontWeight.w700,
         ),
@@ -566,11 +567,7 @@ class PendingPurchaseRecoveryBanner extends ConsumerWidget {
       ),
       child: Row(
         children: [
-          Icon(
-            Icons.receipt_long_rounded,
-            color: AppColors.gold,
-            size: 20,
-          ),
+          Icon(Icons.receipt_long_rounded, color: AppColors.gold, size: 20),
           const SizedBox(width: 10),
           Expanded(
             child: Text(
@@ -593,7 +590,7 @@ class PendingPurchaseRecoveryBanner extends ConsumerWidget {
             child: Text(
               t(lang, 'claim'),
               style: TextStyle(
-                color: AppColors.gold,
+                color: AppColors.goldText,
                 fontSize: 13,
                 fontWeight: FontWeight.w700,
               ),
@@ -620,11 +617,7 @@ class OfflineBanner extends ConsumerWidget {
       ),
       child: Row(
         children: [
-          Icon(
-            Icons.cloud_off_rounded,
-            size: 16,
-            color: AppColors.textMuted,
-          ),
+          Icon(Icons.cloud_off_rounded, size: 16, color: AppColors.textMuted),
           const SizedBox(width: 10),
           Expanded(
             child: Text(
@@ -933,110 +926,127 @@ class AppThemeSwitcherRow extends ConsumerWidget {
   ) {
     return showModalBottomSheet<void>(
       context: context,
-      backgroundColor: AppColors.surface,
-      shape: const RoundedRectangleBorder(
-        borderRadius: BorderRadius.vertical(top: Radius.circular(18)),
-      ),
+      // The sheet stays open while a theme is picked, so it paints its own
+      // background from the live colours instead of the ones at open time.
+      backgroundColor: Colors.transparent,
       builder: (sheetContext) {
-        return SafeArea(
-          child: ListView(
-            shrinkWrap: true,
-            padding: const EdgeInsets.fromLTRB(16, 8, 16, 16),
-            children: [
-              const SizedBox(height: 8),
-              Center(
-                child: Container(
-                  width: 36,
-                  height: 4,
-                  decoration: BoxDecoration(
-                    color: AppColors.border,
-                    borderRadius: BorderRadius.circular(2),
-                  ),
-                ),
-              ),
-              Padding(
-                padding: const EdgeInsets.fromLTRB(4, 14, 4, 12),
-                child: Text(
-                  t(lang, 'appearance'),
-                  style: TextStyle(
-                    color: AppColors.textPrimary,
-                    fontSize: 16,
-                    fontWeight: FontWeight.w700,
-                  ),
-                ),
-              ),
-              Consumer(
-                builder: (context, innerRef, _) {
-                  final selected = innerRef.watch(appThemeProvider);
-                  return GridView.builder(
-                    shrinkWrap: true,
-                    physics: const NeverScrollableScrollPhysics(),
-                    itemCount: kAppThemeOptions.length,
-                    gridDelegate: const SliverGridDelegateWithFixedCrossAxisCount(
-                      crossAxisCount: 2,
-                      childAspectRatio: 2.4,
-                      crossAxisSpacing: 10,
-                      mainAxisSpacing: 10,
+        return DecoratedBox(
+          decoration: BoxDecoration(
+            color: AppColors.surface,
+            borderRadius: const BorderRadius.vertical(top: Radius.circular(18)),
+          ),
+          child: SafeArea(
+            child: ListView(
+              shrinkWrap: true,
+              padding: const EdgeInsets.fromLTRB(16, 8, 16, 16),
+              children: [
+                const SizedBox(height: 8),
+                Center(
+                  child: Container(
+                    width: 36,
+                    height: 4,
+                    decoration: BoxDecoration(
+                      color: AppColors.border,
+                      borderRadius: BorderRadius.circular(2),
                     ),
-                    itemBuilder: (context, i) {
-                      final option = kAppThemeOptions[i];
-                      final isSelected = option.id == selected;
-                      return InkWell(
-                        borderRadius: BorderRadius.circular(14),
-                        onTap: () {
-                          innerRef.read(appThemeProvider.notifier).setTheme(option.id);
-                        },
-                        child: Container(
-                          padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 10),
-                          decoration: BoxDecoration(
-                            color: option.background,
-                            borderRadius: BorderRadius.circular(14),
-                            border: Border.all(
-                              color: isSelected ? option.accent : option.cardNav,
-                              width: isSelected ? 2 : 1,
-                            ),
+                  ),
+                ),
+                Padding(
+                  padding: const EdgeInsets.fromLTRB(4, 14, 4, 12),
+                  child: Text(
+                    t(lang, 'appearance'),
+                    style: TextStyle(
+                      color: AppColors.textPrimary,
+                      fontSize: 16,
+                      fontWeight: FontWeight.w700,
+                    ),
+                  ),
+                ),
+                Consumer(
+                  builder: (context, innerRef, _) {
+                    final selected = innerRef.watch(appThemeProvider);
+                    return GridView.builder(
+                      shrinkWrap: true,
+                      physics: const NeverScrollableScrollPhysics(),
+                      itemCount: kAppThemeOptions.length,
+                      gridDelegate:
+                          const SliverGridDelegateWithFixedCrossAxisCount(
+                            crossAxisCount: 2,
+                            childAspectRatio: 2.4,
+                            crossAxisSpacing: 10,
+                            mainAxisSpacing: 10,
                           ),
-                          child: Row(
-                            children: [
-                              Container(
-                                width: 22,
-                                height: 22,
-                                decoration: BoxDecoration(
-                                  color: option.accent,
-                                  shape: BoxShape.circle,
-                                ),
-                                child: isSelected
-                                    ? Icon(
-                                        Icons.check_rounded,
-                                        size: 14,
-                                        color: option.accent.computeLuminance() > 0.5
-                                            ? Colors.black
-                                            : Colors.white,
-                                      )
-                                    : null,
+                      itemBuilder: (context, i) {
+                        final option = kAppThemeOptions[i];
+                        final isSelected = option.id == selected;
+                        return InkWell(
+                          borderRadius: BorderRadius.circular(14),
+                          onTap: () {
+                            innerRef
+                                .read(appThemeProvider.notifier)
+                                .setTheme(option.id);
+                          },
+                          child: Container(
+                            padding: const EdgeInsets.symmetric(
+                              horizontal: 12,
+                              vertical: 10,
+                            ),
+                            decoration: BoxDecoration(
+                              color: option.background,
+                              borderRadius: BorderRadius.circular(14),
+                              border: Border.all(
+                                color: isSelected
+                                    ? option.accent
+                                    : option.cardNav,
+                                width: isSelected ? 2 : 1,
                               ),
-                              const SizedBox(width: 8),
-                              Expanded(
-                                child: Text(
-                                  t(lang, option.labelKey),
-                                  maxLines: 1,
-                                  overflow: TextOverflow.ellipsis,
-                                  style: TextStyle(
-                                    color: option.mainText,
-                                    fontSize: 12,
-                                    fontWeight: isSelected ? FontWeight.w700 : FontWeight.w500,
+                            ),
+                            child: Row(
+                              children: [
+                                Container(
+                                  width: 22,
+                                  height: 22,
+                                  decoration: BoxDecoration(
+                                    color: option.accent,
+                                    shape: BoxShape.circle,
+                                  ),
+                                  child: isSelected
+                                      ? Icon(
+                                          Icons.check_rounded,
+                                          size: 14,
+                                          color:
+                                              option.accent.computeLuminance() >
+                                                  0.5
+                                              ? Colors.black
+                                              : Colors.white,
+                                        )
+                                      : null,
+                                ),
+                                const SizedBox(width: 8),
+                                Expanded(
+                                  child: Text(
+                                    t(lang, option.labelKey),
+                                    maxLines: 1,
+                                    overflow: TextOverflow.ellipsis,
+                                    style: TextStyle(
+                                      color: option.mainText,
+                                      fontSize: 12,
+                                      fontWeight: isSelected
+                                          ? FontWeight.w700
+                                          : FontWeight.w500,
+                                    ),
                                   ),
                                 ),
-                              ),
-                            ],
+                              ],
+                            ),
                           ),
-                        ),
-                      );
-                    },
-                  );
-                },
-              ),
-            ],
+                        );
+                      },
+                    );
+                  },
+                ),
+              ],
+            ),
           ),
         );
       },

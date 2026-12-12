@@ -33,6 +33,10 @@ class IncomingCallAlarmReceiver : BroadcastReceiver() {
         if (id != -1) IncomingCallPrefs.removePendingAlarm(context, id)
 
         IncomingCallPrefs.setPendingCall(context, kind, prayer, personId)
+        // The app may already be open. startActivity then does not resume
+        // Flutter, so the call screen would never appear and the user would
+        // only see the heads-up banner. Tell Dart directly.
+        IncomingCallPlugin.dispatchPending()
 
         if (!Settings.canDrawOverlays(context)) return
 

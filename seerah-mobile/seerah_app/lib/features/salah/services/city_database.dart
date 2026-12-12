@@ -64,8 +64,11 @@ class CityDatabase {
 
     // Split "springfield, illinois" / "springfield usa" into a name part and
     // optional region/country qualifiers.
-    final commaParts =
-        q.split(',').map((p) => p.trim()).where((p) => p.isNotEmpty).toList();
+    final commaParts = q
+        .split(',')
+        .map((p) => p.trim())
+        .where((p) => p.isNotEmpty)
+        .toList();
     final namePart = commaParts.isEmpty ? q : commaParts.first;
     final qualifiers = commaParts.skip(1).toList();
     final nameTokens = namePart.split(' ').where((t) => t.isNotEmpty).toList();
@@ -308,7 +311,8 @@ final Map<int, String> _diacriticMap = () {
 List<_IndexedCity> _parseCityDatabase(Uint8List bytes) {
   // dart:io's gzip is unavailable on web.
   final text = utf8.decode(
-      kIsWeb ? GZipDecoder().decodeBytes(bytes) : gzip.decode(bytes));
+    kIsWeb ? GZipDecoder().decodeBytes(bytes) : gzip.decode(bytes),
+  );
   final lines = const LineSplitter().convert(text);
   final result = <_IndexedCity>[];
   for (final line in lines) {

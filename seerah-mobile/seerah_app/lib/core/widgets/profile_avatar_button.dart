@@ -44,7 +44,8 @@ class ProfileAvatarButton extends ConsumerWidget {
                 shape: BoxShape.circle,
                 border: Border.all(color: AppColors.gold, width: 1),
               ),
-              child: activeProfile?.avatar != null &&
+              child:
+                  activeProfile?.avatar != null &&
                       activeProfile!.avatar!.isNotEmpty
                   ? Text(
                       activeProfile.avatar!,

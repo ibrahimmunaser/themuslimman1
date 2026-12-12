@@ -9,8 +9,7 @@ import '../../core/providers/part_provider.dart' show courseLangProvider;
 import '../../core/providers/progress_provider.dart';
 import '../dua_library/data/dua_entries.dart';
 import '../dua_library/data/dua_myself_topics.dart';
-import '../dua_library/screens/allah_names_screen.dart'
-    show AllahNameScreen;
+import '../dua_library/screens/allah_names_screen.dart' show AllahNameScreen;
 import '../dua_library/screens/dua_myself_session_screen.dart'
     show openDuaForYourselfCard;
 import '../dua_library/screens/tasbeeh_screen.dart';

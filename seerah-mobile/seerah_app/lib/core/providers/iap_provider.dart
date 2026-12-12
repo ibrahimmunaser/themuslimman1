@@ -28,11 +28,13 @@ enum IAPStatus {
   purchasing,
   verifying,
   success,
+
   /// An unacknowledged purchase arrived before the user authenticated.
   /// Requires sign-in to claim. Shown as a recovery banner on the landing screen.
   pendingLink,
   error,
   cancelled,
+
   /// restorePurchases() completed — no prior purchases found.
   restoreEmpty,
 }
@@ -125,7 +127,9 @@ class IAPState {
       final idx = p.subscriptionIndex;
       if (idx == null) continue;
       final offers = p.productDetails.subscriptionOfferDetails;
-      if (offers != null && idx < offers.length && offers[idx].offerId == null) {
+      if (offers != null &&
+          idx < offers.length &&
+          offers[idx].offerId == null) {
         return p;
       }
     }
@@ -135,7 +139,8 @@ class IAPState {
   /// Resolves a plan's product by trying every candidate ID for it (current
   /// + legacy naming) — see [AppConstants.iapProductIdCandidates].
   ProductDetails? productForPlan(String canonicalId) {
-    final candidates = AppConstants.iapProductIdCandidates[canonicalId] ?? [canonicalId];
+    final candidates =
+        AppConstants.iapProductIdCandidates[canonicalId] ?? [canonicalId];
     for (final id in candidates) {
       final match = productFor(id);
       if (match != null) return match;
@@ -194,7 +199,10 @@ class IAPState {
   String storeStatusLabel(String lang) {
     if (status == IAPStatus.loading) return t(lang, 'iapLoadingPlans');
     if (!isAvailable) return t(lang, 'iapStoreUnavailable');
-    return tv(lang, 'iapPlansLoadedCount', {'loaded': loadedPlanCount, 'total': AppConstants.iapPlanCount});
+    return tv(lang, 'iapPlansLoadedCount', {
+      'loaded': loadedPlanCount,
+      'total': AppConstants.iapPlanCount,
+    });
   }
 }
 
@@ -242,6 +250,7 @@ class IAPNotifier extends StateNotifier<IAPState> {
   // concurrent purchase flow for the same product while the first one was
   // still legitimately in progress.
   static const _kPurchaseTimeout = Duration(seconds: 90);
+
   /// The product id the currently-pending buy() call is waiting on. The
   /// purchase-stream fallback timer must only be cancelled by an event for
   /// THIS product — otherwise an unrelated event arriving in the same 15s
@@ -274,16 +283,13 @@ class IAPNotifier extends StateNotifier<IAPState> {
     // Attach purchase stream before anything else — OS may deliver pending
     // purchases (e.g. subscription renewals, unacknowledged prior purchases)
     // as soon as the billing client connects.
-    _purchaseSub = _iap.purchaseStream.listen(
-      (purchases) {
-        _purchaseUpdatesChain = _purchaseUpdatesChain
-            .then((_) => _handlePurchaseUpdates(purchases))
-            .catchError((Object e, StackTrace st) {
-          debugPrint('[IAP] purchaseStream handler error: $e\n$st');
-        });
-      },
-      onError: (err) => debugPrint('[IAP] stream error: $err'),
-    );
+    _purchaseSub = _iap.purchaseStream.listen((purchases) {
+      _purchaseUpdatesChain = _purchaseUpdatesChain
+          .then((_) => _handlePurchaseUpdates(purchases))
+          .catchError((Object e, StackTrace st) {
+            debugPrint('[IAP] purchaseStream handler error: $e\n$st');
+          });
+    }, onError: (err) => debugPrint('[IAP] stream error: $err'));
 
     // Watch auth state. When the user logs in:
     //   1. Auto-execute any stored purchase intent (plan they tapped before auth).
@@ -312,12 +318,16 @@ class IAPNotifier extends StateNotifier<IAPState> {
   Future<void> _loadProducts() async {
     state = state.copyWith(status: IAPStatus.loading, isAvailable: true);
     try {
-      final response = await _iap.queryProductDetails(AppConstants.iapProductIds);
+      final response = await _iap.queryProductDetails(
+        AppConstants.iapProductIds,
+      );
       if (response.error != null) {
         debugPrint('[IAP] queryProductDetails error: ${response.error}');
       }
       if (response.notFoundIDs.isNotEmpty) {
-        debugPrint('[IAP] products not found in store: ${response.notFoundIDs}');
+        debugPrint(
+          '[IAP] products not found in store: ${response.notFoundIDs}',
+        );
       }
       state = state.copyWith(
         status: IAPStatus.idle,
@@ -381,7 +391,9 @@ class IAPNotifier extends StateNotifier<IAPState> {
     // _verifyAndLinkPurchase's error handling instead of one failure
     // aborting the rest of the queue.
     if (state.pendingLinkPurchases.isNotEmpty) {
-      for (final linkPurchase in List<PurchaseDetails>.from(state.pendingLinkPurchases)) {
+      for (final linkPurchase in List<PurchaseDetails>.from(
+        state.pendingLinkPurchases,
+      )) {
         if (!mounted) return;
         await _verifyAndLinkPurchase(linkPurchase);
       }
@@ -408,12 +420,15 @@ class IAPNotifier extends StateNotifier<IAPState> {
     if (!ready || !_ref.read(authProvider).isLoggedIn) {
       state = state.copyWith(
         status: IAPStatus.error,
-        errorMessage: _ref.read(authProvider).error ??
+        errorMessage:
+            _ref.read(authProvider).error ??
             t(_lang, 'iapCouldNotClaimPurchase'),
       );
       return;
     }
-    for (final purchase in List<PurchaseDetails>.from(state.pendingLinkPurchases)) {
+    for (final purchase in List<PurchaseDetails>.from(
+      state.pendingLinkPurchases,
+    )) {
       if (!mounted) return;
       await _verifyAndLinkPurchase(purchase);
     }
@@ -456,7 +471,9 @@ class IAPNotifier extends StateNotifier<IAPState> {
     if (!_ref.read(authProvider).isLoggedIn || !cookies.hasSessionCookie()) {
       debugPrint('[IAP] buy() missing session — ensuring before Play sheet');
       final ready = await _ref.read(authProvider.notifier).ensureSession();
-      if (!ready || !_ref.read(authProvider).isLoggedIn || !cookies.hasSessionCookie()) {
+      if (!ready ||
+          !_ref.read(authProvider).isLoggedIn ||
+          !cookies.hasSessionCookie()) {
         debugPrint('[IAP] buy() refused — no session cookie');
         state = state.copyWith(
           status: IAPStatus.error,
@@ -469,7 +486,9 @@ class IAPNotifier extends StateNotifier<IAPState> {
     state = state.copyWith(status: IAPStatus.purchasing, errorMessage: null);
     try {
       final PurchaseParam param;
-      if (!kIsWeb && Platform.isAndroid && product is GooglePlayProductDetails) {
+      if (!kIsWeb &&
+          Platform.isAndroid &&
+          product is GooglePlayProductDetails) {
         // Subscriptions require the base-plan offer token on Google Play Billing 5+.
         param = GooglePlayPurchaseParam(
           productDetails: product,
@@ -499,7 +518,9 @@ class IAPNotifier extends StateNotifier<IAPState> {
       _purchaseTimer = Timer(_kPurchaseTimeout, () {
         if (!mounted) return;
         if (state.status == IAPStatus.purchasing && !_purchaseReceivedEvent) {
-          debugPrint('[IAP] buy() timed out with no stream event — falling back to restore');
+          debugPrint(
+            '[IAP] buy() timed out with no stream event — falling back to restore',
+          );
           // Keep `_buyInFlight` and `_pendingBuyProductId` true so (a) a
           // second buy() can't start while the Play sheet may still be open
           // completing payment, and (b) the eventual stream event still
@@ -610,7 +631,8 @@ class IAPNotifier extends StateNotifier<IAPState> {
       // which is delivered as a plain `purchased` status just like a fresh
       // buy) arriving in the background while that buy() is still pending.
       final targetsPendingBuy =
-          _pendingBuyProductId != null && purchase.productID == _pendingBuyProductId;
+          _pendingBuyProductId != null &&
+          purchase.productID == _pendingBuyProductId;
       // Only defuse the buy() timeout fallback for the product it's actually
       // waiting on — an unrelated event must not silently cancel it.
       if (_pendingBuyProductId == null || targetsPendingBuy) {
@@ -633,7 +655,8 @@ class IAPNotifier extends StateNotifier<IAPState> {
           // buy's product — as a restore event so `_restoreReceivedEvents`
           // flips and we don't falsely show restoreEmpty / leave
           // `_restoreInFlight` stuck for the full timeout.
-          final isRestoreEvent = purchase.status == PurchaseStatus.restored ||
+          final isRestoreEvent =
+              purchase.status == PurchaseStatus.restored ||
               (_restoreInFlight && !targetsPendingBuy);
           // A restore event (there's only ever one restore flow, so it's
           // never "unrelated"), or a purchased event matching the buy the
@@ -642,7 +665,10 @@ class IAPNotifier extends StateNotifier<IAPState> {
           // above — must still be verified/finalized below so access is
           // correctly granted/refreshed, but must not steal the pending
           // buy's guard or clobber its purchasing/verifying UI state.
-          final affectsUiState = isRestoreEvent || targetsPendingBuy || _pendingBuyProductId == null;
+          final affectsUiState =
+              isRestoreEvent ||
+              targetsPendingBuy ||
+              _pendingBuyProductId == null;
           if (isRestoreEvent) {
             _restoreReceivedEvents = true;
             _restoreTimer?.cancel();
@@ -662,7 +688,9 @@ class IAPNotifier extends StateNotifier<IAPState> {
           // of both being simultaneously in flight.
           final restoreOnlyActive = _restoreInFlight && !_buyInFlight;
           final affectsUiState =
-              targetsPendingBuy || restoreOnlyActive || (!_buyInFlight && !_restoreInFlight);
+              targetsPendingBuy ||
+              restoreOnlyActive ||
+              (!_buyInFlight && !_restoreInFlight);
           if (targetsPendingBuy || _pendingBuyProductId == null) {
             _buyInFlight = false;
             _pendingBuyProductId = null;
@@ -691,7 +719,8 @@ class IAPNotifier extends StateNotifier<IAPState> {
           if (affectsUiState) {
             state = state.copyWith(
               status: IAPStatus.error,
-              errorMessage: purchase.error?.message ?? t(_lang, 'iapPurchaseFailedRetry'),
+              errorMessage:
+                  purchase.error?.message ?? t(_lang, 'iapPurchaseFailedRetry'),
             );
           }
           await _finalize(purchase);
@@ -699,7 +728,9 @@ class IAPNotifier extends StateNotifier<IAPState> {
         case PurchaseStatus.canceled:
           final restoreOnlyActive = _restoreInFlight && !_buyInFlight;
           final affectsUiState =
-              targetsPendingBuy || restoreOnlyActive || (!_buyInFlight && !_restoreInFlight);
+              targetsPendingBuy ||
+              restoreOnlyActive ||
+              (!_buyInFlight && !_restoreInFlight);
           if (targetsPendingBuy || _pendingBuyProductId == null) {
             _buyInFlight = false;
             _pendingBuyProductId = null;
@@ -725,7 +756,10 @@ class IAPNotifier extends StateNotifier<IAPState> {
   /// different, still-pending buy() — access is still correctly
   /// verified/granted/finalized below, but the shared [IAPState.status]
   /// that screen is keyed off of is left untouched.
-  Future<void> _completePurchase(PurchaseDetails purchase, {bool affectsUiState = true}) async {
+  Future<void> _completePurchase(
+    PurchaseDetails purchase, {
+    bool affectsUiState = true,
+  }) async {
     // Renewal transactions for an existing subscription are replayed by the
     // OS payment queue as soon as the observer attaches — which happens at
     // app startup, in parallel with AuthNotifier's own async restore of the
@@ -735,14 +769,18 @@ class IAPNotifier extends StateNotifier<IAPState> {
     // guest account for it, splitting the subscription off the real
     // (already signed-in) user's account instead of re-verifying against it.
     await _waitForAuthRestore();
-    var isLoggedIn = _ref.read(authProvider).isLoggedIn && cookies.hasSessionCookie();
+    var isLoggedIn =
+        _ref.read(authProvider).isLoggedIn && cookies.hasSessionCookie();
 
     if (!isLoggedIn) {
       // OS delivered a purchase without a session. Silently create a guest
       // session (Apple 5.1.1(v)) instead of forcing email/password login.
-      debugPrint('[IAP] purchase arrived without auth — ensuring guest session');
+      debugPrint(
+        '[IAP] purchase arrived without auth — ensuring guest session',
+      );
       final ready = await _ref.read(authProvider.notifier).ensureSession();
-      isLoggedIn = ready &&
+      isLoggedIn =
+          ready &&
           _ref.read(authProvider).isLoggedIn &&
           cookies.hasSessionCookie();
       if (!isLoggedIn) {
@@ -757,7 +795,9 @@ class IAPNotifier extends StateNotifier<IAPState> {
         // recovery queue for the user to claim later. Only the `status`
         // flip below (which WOULD steal the foreground screen's UI) stays
         // conditional.
-        if (!state.pendingLinkPurchases.any((p) => _purchaseKey(p) == _purchaseKey(purchase))) {
+        if (!state.pendingLinkPurchases.any(
+          (p) => _purchaseKey(p) == _purchaseKey(purchase),
+        )) {
           state = state.copyWith(
             pendingLinkPurchases: [...state.pendingLinkPurchases, purchase],
           );
@@ -770,7 +810,10 @@ class IAPNotifier extends StateNotifier<IAPState> {
     }
 
     if (affectsUiState) {
-      state = state.copyWith(status: IAPStatus.verifying, clearPendingIntent: true);
+      state = state.copyWith(
+        status: IAPStatus.verifying,
+        clearPendingIntent: true,
+      );
     }
     try {
       await _verifyWithBackend(purchase, affectsUiState: affectsUiState);
@@ -814,7 +857,9 @@ class IAPNotifier extends StateNotifier<IAPState> {
     try {
       await _finalize(purchase);
     } catch (e) {
-      debugPrint('[IAP] finalize after successful verification failed (access already granted): $e');
+      debugPrint(
+        '[IAP] finalize after successful verification failed (access already granted): $e',
+      );
     }
   }
 
@@ -872,10 +917,7 @@ class IAPNotifier extends StateNotifier<IAPState> {
   }
 
   /// Prefer the backend's `error` field over Dio's verbose exception dump.
-  String _verificationErrorMessage(
-    Object e, {
-    String? fallback,
-  }) {
+  String _verificationErrorMessage(Object e, {String? fallback}) {
     fallback ??= t(_lang, 'iapVerifyFailedRetry');
     if (e is DioException) {
       final data = e.response?.data;
@@ -906,7 +948,10 @@ class IAPNotifier extends StateNotifier<IAPState> {
 
   // ── Backend verification ────────────────────────────────────────────────────
 
-  Future<void> _verifyWithBackend(PurchaseDetails purchase, {bool affectsUiState = true}) async {
+  Future<void> _verifyWithBackend(
+    PurchaseDetails purchase, {
+    bool affectsUiState = true,
+  }) async {
     final productId = purchase.productID;
     final serverData = purchase.verificationData.serverVerificationData;
 
@@ -942,7 +987,9 @@ class IAPNotifier extends StateNotifier<IAPState> {
         final data = response.data as Map<String, dynamic>;
 
         if (data['success'] != true) {
-          throw Exception(data['error'] ?? t(_lang, 'iapVerificationFailedGeneric'));
+          throw Exception(
+            data['error'] ?? t(_lang, 'iapVerificationFailedGeneric'),
+          );
         }
 
         final hasAccess = data['hasAccess'] as bool? ?? false;
@@ -956,7 +1003,9 @@ class IAPNotifier extends StateNotifier<IAPState> {
         // errors. Without this, a timeout on that second call left the local
         // AuthState stale (still locked) even though this verify call had
         // already succeeded and granted access server-side.
-        _ref.read(authProvider.notifier).applyAccessUpdate(
+        _ref
+            .read(authProvider.notifier)
+            .applyAccessUpdate(
               hasAccess: hasAccess,
               isFamily: data['isFamily'] as bool?,
               // This verify call only ever runs for a purchase made through
@@ -974,7 +1023,9 @@ class IAPNotifier extends StateNotifier<IAPState> {
             );
         // Best-effort extra refresh (re-derives from /api/access/check) — no
         // longer load-bearing for this purchase's success state above.
-        unawaited(_ref.read(authProvider.notifier).refreshAccessAfterPurchase());
+        unawaited(
+          _ref.read(authProvider.notifier).refreshAccessAfterPurchase(),
+        );
         // Drop any pre-purchase profile cache (limit 1) so Profiles shows the
         // family slots right away.
         _ref.invalidate(profilesProvider);

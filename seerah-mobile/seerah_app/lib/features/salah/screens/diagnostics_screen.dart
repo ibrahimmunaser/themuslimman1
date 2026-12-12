@@ -64,10 +64,10 @@ class _DiagnosticsScreenState extends State<DiagnosticsScreen> {
         lines.add(
           android.version.sdkInt >= 34
               ? 'Full-screen intent: special access required on this Android '
-                  'version — state not queryable in-app; verify under '
-                  'Settings > Apps > Special app access.'
+                    'version — state not queryable in-app; verify under '
+                    'Settings > Apps > Special app access.'
               : 'Full-screen intent: granted at install on this Android '
-                  'version.',
+                    'version.',
         );
       } else if (!kIsWeb && Platform.isIOS) {
         final ios = await DeviceInfoPlugin().iosInfo;
@@ -120,8 +120,8 @@ class _DiagnosticsScreenState extends State<DiagnosticsScreen> {
       '${stats.daysOfCoverage.toStringAsFixed(1)}',
     );
     try {
-      final pending =
-          await controller.notificationService.pendingNotifications();
+      final pending = await controller.notificationService
+          .pendingNotifications();
       lines.add('OS pending notifications: ${pending.length}');
     } catch (e) {
       lines.add('OS pending notifications: unavailable ($e)');
@@ -191,41 +191,40 @@ class _DiagnosticsScreenState extends State<DiagnosticsScreen> {
           ),
         ],
       ),
-      body:
-          _report == null
-              ? const Center(child: CircularProgressIndicator())
-              : ListView(
-                padding: const EdgeInsets.all(16),
-                children: [
-                  Card(
-                    child: Padding(
-                      padding: const EdgeInsets.all(12),
-                      child: Text(
-                        'Use this report when debugging missed, late, '
-                        'duplicate, or stopped reminders. It includes no '
-                        'location coordinates, prayer history, or personal '
-                        'identifiers.',
-                        style: Theme.of(context).textTheme.bodySmall,
-                      ),
+      body: _report == null
+          ? const Center(child: CircularProgressIndicator())
+          : ListView(
+              padding: const EdgeInsets.all(16),
+              children: [
+                Card(
+                  child: Padding(
+                    padding: const EdgeInsets.all(12),
+                    child: Text(
+                      'Use this report when debugging missed, late, '
+                      'duplicate, or stopped reminders. It includes no '
+                      'location coordinates, prayer history, or personal '
+                      'identifiers.',
+                      style: Theme.of(context).textTheme.bodySmall,
                     ),
                   ),
-                  const SizedBox(height: 12),
-                  SelectableText(
-                    _report!,
-                    style: const TextStyle(
-                      fontFamily: 'monospace',
-                      fontSize: 12.5,
-                      height: 1.45,
-                    ),
+                ),
+                const SizedBox(height: 12),
+                SelectableText(
+                  _report!,
+                  style: const TextStyle(
+                    fontFamily: 'monospace',
+                    fontSize: 12.5,
+                    height: 1.45,
                   ),
-                  const SizedBox(height: 16),
-                  FilledButton.icon(
-                    onPressed: _copy,
-                    icon: const Icon(Icons.copy),
-                    label: const Text('Copy report'),
-                  ),
-                ],
-              ),
+                ),
+                const SizedBox(height: 16),
+                FilledButton.icon(
+                  onPressed: _copy,
+                  icon: const Icon(Icons.copy),
+                  label: const Text('Copy report'),
+                ),
+              ],
+            ),
     );
   }
 }

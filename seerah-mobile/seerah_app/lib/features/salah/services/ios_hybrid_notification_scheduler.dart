@@ -85,6 +85,7 @@ class IosHybridNotificationScheduler implements NotificationScheduler {
     bool audible = true,
     bool vibrate = false,
     bool playsAthan = false,
+    DateTime? visibleUntil,
   }) async {
     // AlarmKit always sounds. Use it for a full-screen athan. Silent,
     // beep, vibrate, and athan-only stay on a local notification so they
@@ -113,6 +114,7 @@ class IosHybridNotificationScheduler implements NotificationScheduler {
         audible: audible,
         vibrate: vibrate,
         playsAthan: playsAthan,
+        visibleUntil: visibleUntil,
       );
     }
     _alarmIdsByNotificationId.remove(id);
@@ -124,6 +126,7 @@ class IosHybridNotificationScheduler implements NotificationScheduler {
       audible: audible,
       vibrate: vibrate,
       playsAthan: playsAthan,
+      visibleUntil: visibleUntil,
     );
   }
 
@@ -135,6 +138,7 @@ class IosHybridNotificationScheduler implements NotificationScheduler {
     required bool callStyle,
     bool audible = true,
     bool vibrate = false,
+    DateTime? visibleUntil,
   }) {
     return notifications.scheduleFollowUpReminder(
       id: id,
@@ -143,6 +147,7 @@ class IosHybridNotificationScheduler implements NotificationScheduler {
       callStyle: callStyle,
       audible: audible,
       vibrate: vibrate,
+      visibleUntil: visibleUntil,
     );
   }
 
@@ -165,6 +170,7 @@ class IosHybridNotificationScheduler implements NotificationScheduler {
     bool callStyle = false,
     bool audible = true,
     bool vibrate = false,
+    DateTime? visibleUntil,
   }) {
     // Voluntary prayers stay on local notifications, never AlarmKit.
     return notifications.scheduleVoluntaryReminder(
@@ -174,6 +180,7 @@ class IosHybridNotificationScheduler implements NotificationScheduler {
       callStyle: callStyle,
       audible: audible,
       vibrate: vibrate,
+      visibleUntil: visibleUntil,
     );
   }
 

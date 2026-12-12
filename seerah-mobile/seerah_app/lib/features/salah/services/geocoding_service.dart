@@ -57,12 +57,11 @@ class GeocodingService {
         );
         if (placemarks.isNotEmpty) {
           final p = placemarks.first;
-          name =
-              p.locality?.isNotEmpty == true
-                  ? p.locality!
-                  : (p.subAdministrativeArea?.isNotEmpty == true
-                      ? p.subAdministrativeArea!
-                      : name);
+          name = p.locality?.isNotEmpty == true
+              ? p.locality!
+              : (p.subAdministrativeArea?.isNotEmpty == true
+                    ? p.subAdministrativeArea!
+                    : name);
           region = p.administrativeArea ?? '';
           country = p.country ?? '';
           countryCode = p.isoCountryCode ?? '';

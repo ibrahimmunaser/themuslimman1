@@ -10,10 +10,12 @@ class DuaMyselfStore {
   static const offsetKey = 'dua_myself_names_offset';
   static const reflectBeforeKey = 'dua_myself_reflect_before';
   static const individualArabicKey = 'dua_myself_individual_arabic';
-  static const hideAmeenKey = 'dua_myself_hide_ameen';
   static const individualSecondsKey = 'dua_myself_individual_seconds';
   static const arabicKey = 'dua_myself_include_arabic';
   static const readingKey = 'dua_myself_include_reading';
+  static const individualTransliterationKey =
+      'dua_myself_individual_transliteration';
+  static const guidedTransliterationKey = 'dua_myself_guided_transliteration';
 
   static Future<SharedPreferences> get _prefs =>
       SharedPreferences.getInstance();
@@ -52,18 +54,6 @@ class DuaMyselfStore {
   static Future<void> setShowIndividualArabic(bool value) async {
     final prefs = await _prefs;
     await prefs.setBool(individualArabicKey, value);
-  }
-
-  /// When on, a single du'a has no Ameen button.
-  /// The page stays until the time ends.
-  static Future<bool> hideAmeen() async {
-    final prefs = await _prefs;
-    return prefs.getBool(hideAmeenKey) ?? false;
-  }
-
-  static Future<void> setHideAmeen(bool value) async {
-    final prefs = await _prefs;
-    await prefs.setBool(hideAmeenKey, value);
   }
 
   /// How long a single du'a stays up: 30 or 60 seconds. Null until the
@@ -107,6 +97,28 @@ class DuaMyselfStore {
   static Future<void> setIncludeReading(bool value) async {
     final prefs = await _prefs;
     await prefs.setBool(readingKey, value);
+  }
+
+  /// When on (the default), each single du'a shows the transliteration.
+  static Future<bool> showIndividualTransliteration() async {
+    final prefs = await _prefs;
+    return prefs.getBool(individualTransliterationKey) ?? true;
+  }
+
+  static Future<void> setShowIndividualTransliteration(bool value) async {
+    final prefs = await _prefs;
+    await prefs.setBool(individualTransliterationKey, value);
+  }
+
+  /// When on (the default), the guided du'a shows the transliteration.
+  static Future<bool> showGuidedTransliteration() async {
+    final prefs = await _prefs;
+    return prefs.getBool(guidedTransliterationKey) ?? true;
+  }
+
+  static Future<void> setShowGuidedTransliteration(bool value) async {
+    final prefs = await _prefs;
+    await prefs.setBool(guidedTransliterationKey, value);
   }
 
   /// Moves the next reflection on by one set of names.

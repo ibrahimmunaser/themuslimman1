@@ -75,8 +75,7 @@ class AppGuardService {
   Future<bool> hasOverlayPermission() async {
     if (!isSupported) return false;
     try {
-      return await _channel.invokeMethod<bool>('hasOverlayPermission') ??
-          false;
+      return await _channel.invokeMethod<bool>('hasOverlayPermission') ?? false;
     } catch (e) {
       debugPrint('AppGuard hasOverlayPermission failed: $e');
       return false;
@@ -127,9 +126,7 @@ class AppGuardService {
   Future<void> setGuardedPackages(List<String> packages) async {
     if (!isSupported) return;
     try {
-      await _channel.invokeMethod('setGuardedPackages', {
-        'packages': packages,
-      });
+      await _channel.invokeMethod('setGuardedPackages', {'packages': packages});
     } catch (e) {
       debugPrint('AppGuard setGuardedPackages failed: $e');
     }

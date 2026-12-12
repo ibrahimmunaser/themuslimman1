@@ -78,7 +78,7 @@ class PartCard extends ConsumerWidget {
                       : Text(
                           formatCourseNumber(lang, part.partNumber),
                           style: TextStyle(
-                            color: dim(color),
+                            color: AppColors.textOn(color),
                             fontSize: 14,
                             fontWeight: FontWeight.w800,
                           ),
@@ -94,7 +94,7 @@ class PartCard extends ConsumerWidget {
                       part.localizedTitle(lang),
                       style: TextStyle(
                         color: isLocked
-                            ? dim(AppColors.textSecondary)
+                            ? AppColors.textSecondary
                             : AppColors.textPrimary,
                         fontSize: 14,
                         fontWeight: FontWeight.w600,
@@ -107,7 +107,7 @@ class PartCard extends ConsumerWidget {
                     Text(
                       part.localizedSubtitle(lang),
                       style: TextStyle(
-                        color: dim(AppColors.textMuted),
+                        color: AppColors.textReadable,
                         fontSize: 12,
                       ),
                       maxLines: 1,
@@ -135,11 +135,11 @@ class PartCard extends ConsumerWidget {
               else if (isLocked)
                 Icon(
                   Icons.lock_outline_rounded,
-                  color: dim(AppColors.textMuted),
+                  color: dim(AppColors.textReadable),
                   size: 18,
                 )
               else
-                ForwardChevronIcon(color: AppColors.textMuted, size: 18),
+                ForwardChevronIcon(color: AppColors.textReadable, size: 18),
             ],
           ),
         ),

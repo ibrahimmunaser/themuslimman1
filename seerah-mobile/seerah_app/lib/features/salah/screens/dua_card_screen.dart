@@ -11,13 +11,14 @@ import 'package:seerah_app/core/widgets/localized_text.dart';
 import 'package:vibration/vibration.dart';
 
 import '../../../core/providers/part_provider.dart';
+import '../../../core/theme/app_colors.dart';
 import '../../../l10n/app_strings.dart';
 import '../../../l10n/dua_composed_phrases.dart';
 import '../../../l10n/salah_phrases.dart';
 import '../../../l10n/translit_dua.dart';
 import '../../iman_heart/iman_heart_service.dart';
-import '../../iman_heart/iman_heart_widgets.dart';
 import '../models/dua.dart';
+import '../widgets/dua_ameen_heart.dart';
 import '../widgets/dua_animations.dart';
 import '../widgets/dua_reading_notes.dart';
 import '../widgets/fit_content.dart';
@@ -265,7 +266,11 @@ class _DuaCardScreenState extends ConsumerState<DuaCardScreen>
     final needed = widget.seconds < _heartSeconds
         ? widget.seconds
         : _heartSeconds;
-    if (_progress.value * widget.seconds < needed - 0.05) return;
+    // Time on screen, not the fill: a tap fills the heart at once. Holding
+    // gets through the du'a faster, so it needs that much less.
+    final onScreen =
+        DateTime.now().difference(_shownAt).inMilliseconds / 1000.0;
+    if (onScreen < needed / kDuaHoldSpeed - 0.05) return;
     ImanHeartService.instance.addDuaPerson(
       widget.forYourself != null || _selfPages != null
           ? 'yourself'
@@ -279,9 +284,49 @@ class _DuaCardScreenState extends ConsumerState<DuaCardScreen>
       _index++;
       _done = false;
     });
-    _progress
-      ..reset()
-      ..forward();
+    _progress.reset();
+    _tapping = false;
+    _shownAt = DateTime.now();
+    _runProgress();
+  }
+
+  /// True while a finger is held on the heart.
+  bool _holding = false;
+
+  /// True from a tap until this du'a is over: the heart is running to full,
+  /// and neither another tap nor a hold changes that.
+  bool _tapping = false;
+
+  /// When this du'a came up, so an Ameen pressed straight away does not count
+  /// toward the iman heart.
+  DateTime _shownAt = DateTime.now();
+
+  /// Runs the fill to the end from where it is: at the normal pace, or
+  /// [kDuaHoldSpeed] times faster while the heart is held.
+  void _runProgress() {
+    final remaining = (1 - _progress.value) * widget.seconds * 1000;
+    final ms = (remaining / (_holding ? kDuaHoldSpeed : 1)).round();
+    _progress.animateTo(
+      1,
+      duration: Duration(milliseconds: math.max(1, ms)),
+      curve: Curves.linear,
+    );
+  }
+
+  void _holdHeart(bool on) {
+    if (_holding == on) return;
+    _holding = on;
+    if (_done || _tapping || !mounted) return;
+    _runProgress();
+  }
+
+  /// A tap is the Ameen: the heart runs to full from where it is, and the du'a
+  /// moves on once it gets there. Once only: a second tap, or a hold, while it
+  /// runs changes nothing.
+  void _tapHeart() {
+    if (_done || _tapping) return;
+    _tapping = true;
+    _progress.animateTo(1, duration: kDuaTapFill, curve: Curves.easeOut);
   }
 
   @override
@@ -312,13 +357,11 @@ class _DuaCardScreenState extends ConsumerState<DuaCardScreen>
         pages == null &&
         (person?.displayMode ?? DuaDisplayMode.suggested) ==
             DuaDisplayMode.ownWords;
-    final duas = pages != null
-        ? pages
-        : self != null
+    final duas = pages ?? (self != null
         ? [self]
         : ownWords
         ? const <DuaText>[]
-        : duaTextsFor(person, dayIndex: dayIndex, seconds: widget.seconds);
+        : duaTextsFor(person, dayIndex: dayIndex, seconds: widget.seconds));
     final subtitle = person == null ? null : _subtitleFor(person, lang);
     final showsMultiple = pages == null && _order.length > 1;
 
@@ -326,6 +369,45 @@ class _DuaCardScreenState extends ConsumerState<DuaCardScreen>
     // A du'a for yourself: no title, no divider, a calmer scene, and one
     // connected reading group instead of three separated bands.
     final selfMode = selfCard || pages != null;
+    final hasAside =
+        selfCard &&
+        ((widget.forYourselfNote != null &&
+                widget.forYourselfNote!.isNotEmpty) ||
+            (widget.forYourselfMore != null &&
+                widget.forYourselfMore!.isNotEmpty));
+    // Under the heart: the closing line once the du'a is done, and before
+    // that the hint for tapping and holding. A du'a for yourself hugs the
+    // line, so a missing one leaves no gap. The other cards keep a slot so
+    // nothing jumps when the line appears.
+    final closingLine = _done
+        ? Center(
+            child: FittedBox(
+              fit: BoxFit.scaleDown,
+              child: DuaTextZone(
+                zones: _textZones,
+                child: Text(
+                  'Ameen. May Allah accept it.',
+                  textAlign: TextAlign.center,
+                  maxLines: 1,
+                  style: TextStyle(
+                    fontSize: 17,
+                    fontWeight: FontWeight.w600,
+                    color: palette.accent,
+                  ),
+                ),
+              ),
+            ),
+          )
+        : (selfMode || widget.ameenEnabled)
+        ? DuaHeartHint(
+            palette: palette,
+            lang: lang,
+            textKey: 'duaHeartTapHoldHint',
+          )
+        : const SizedBox.shrink();
+    final closing = selfMode
+        ? closingLine
+        : SizedBox(height: 28, child: closingLine);
     return PopScope(
       canPop: selfCard || widget.ameenEnabled,
       child: AnnotatedRegion<SystemUiOverlayStyle>(
@@ -346,6 +428,8 @@ class _DuaCardScreenState extends ConsumerState<DuaCardScreen>
                   intensity: 1,
                   domeStrength: selfMode ? 0 : 1,
                   glow: selfMode ? 0.35 : 1,
+                  // Your own du'a: the heart and a few soft particles only.
+                  calm: selfMode,
                   textZones: _textZones,
                 ),
               ),
@@ -354,8 +438,9 @@ class _DuaCardScreenState extends ConsumerState<DuaCardScreen>
                   padding: const EdgeInsets.fromLTRB(24, 0, 24, 20),
                   child: Column(
                     children: [
-                      // Clears the tip of the arch.
-                      SizedBox(height: selfMode ? 28 : 62),
+                      // Clears the tip of the arch. Your own du'a has no arch,
+                      // so the Arabic starts near the top.
+                      SizedBox(height: selfMode ? 12 : 62),
                       // A du'a for yourself shows no feeling or topic title.
                       // The title stays on the card as data.
                       if (!selfMode)
@@ -445,12 +530,17 @@ class _DuaCardScreenState extends ConsumerState<DuaCardScreen>
                           total: pages?.length ?? _order.length,
                         ),
                       ],
-                      if (selfMode)
-                        // The reading and the heart are one group, centred
-                        // together. A long du'a is set smaller so it all fits;
-                        // nothing scrolls and nothing is spread to the edges.
+                      if (selfMode) ...[
+                        // The reading leads: Arabic, reading, meaning, then
+                        // the reason and the source as one small block. The
+                        // heart and its line follow close underneath. The
+                        // group sits in the middle of the room it has, so a
+                        // short du'a does not leave all the empty space above
+                        // the tabs. A long one is set smaller so it fits;
+                        // nothing scrolls.
                         Expanded(
-                          child: Center(
+                          child: Align(
+                            alignment: Alignment.center,
                             child: Column(
                               mainAxisSize: MainAxisSize.min,
                               children: [
@@ -465,7 +555,7 @@ class _DuaCardScreenState extends ConsumerState<DuaCardScreen>
                                         : const [],
                                     readingIsLocalized: true,
                                     compact: true,
-                                    leading: selfCard
+                                    trailing: hasAside
                                         ? DuaReadingContext(
                                             note: widget.forYourselfNote,
                                             more: widget.forYourselfMore,
@@ -473,21 +563,27 @@ class _DuaCardScreenState extends ConsumerState<DuaCardScreen>
                                                 widget.forYourselfMoreLabel,
                                             noteColor: palette.muted,
                                             linkColor: palette.accent,
+                                            fontSize: 12.5,
                                           )
                                         : null,
                                   ),
                                 ),
-                                const SizedBox(height: 4),
+                                const SizedBox(height: 8),
                                 _FillingHeart(
                                   palette: palette,
                                   controller: _progress,
                                   done: _done,
+                                  enabled: true,
+                                  onTap: _tapHeart,
+                                  onHold: _holdHeart,
                                 ),
+                                const SizedBox(height: 2),
+                                closing,
                               ],
                             ),
                           ),
-                        )
-                      else ...[
+                        ),
+                      ] else ...[
                         Expanded(
                           child: ownWords
                               ? _OwnWordsBody(
@@ -520,41 +616,13 @@ class _DuaCardScreenState extends ConsumerState<DuaCardScreen>
                           palette: palette,
                           controller: _progress,
                           done: _done,
+                          enabled: widget.ameenEnabled,
+                          onTap: _tapHeart,
+                          onHold: _holdHeart,
                         ),
+                        const SizedBox(height: 6),
+                        closing,
                       ],
-                      SizedBox(height: selfMode ? 16 : 20),
-                      if (widget.ameenEnabled || _done)
-                        SizedBox(
-                          height: widget.ameenEnabled
-                              ? _AmeenButton.height
-                              : 28,
-                          child: _done
-                              ? Center(
-                                  child: FittedBox(
-                                    fit: BoxFit.scaleDown,
-                                    child: DuaTextZone(
-                                      zones: _textZones,
-                                      child: Text(
-                                        'Ameen. May Allah accept it.',
-                                        textAlign: TextAlign.center,
-                                        maxLines: 1,
-                                        style: TextStyle(
-                                          fontSize: 17,
-                                          fontWeight: FontWeight.w600,
-                                          color: palette.accent,
-                                        ),
-                                      ),
-                                    ),
-                                  ),
-                                )
-                              : _AmeenButton(
-                                  palette: palette,
-                                  label: showsMultiple && !_isLastPerson
-                                      ? 'Ameen — next'
-                                      : 'Ameen',
-                                  onPressed: _finishCurrent,
-                                ),
-                        ),
                     ],
                   ),
                 ),
@@ -597,73 +665,6 @@ class _DuaCardScreenState extends ConsumerState<DuaCardScreen>
   /// or else the relation in the app language [lang].
   static String _nameFor(DuaPerson person, String lang) =>
       _hasOwnName(person) ? person.name.trim() : duaRelationLabel(lang, person);
-}
-
-/// The wide pill at the bottom of the card, filled with the theme's accent.
-class _AmeenButton extends StatelessWidget {
-  const _AmeenButton({
-    required this.palette,
-    required this.label,
-    required this.onPressed,
-  });
-
-  static const height = 58.0;
-
-  final DuaPalette palette;
-  final String label;
-  final VoidCallback onPressed;
-
-  @override
-  Widget build(BuildContext context) {
-    return DecoratedBox(
-      decoration: ShapeDecoration(
-        shape: const StadiumBorder(),
-        gradient: LinearGradient(
-          colors: [
-            palette.buttonEdge,
-            palette.buttonCenter,
-            palette.buttonEdge,
-          ],
-        ),
-        shadows: [
-          BoxShadow(
-            color: palette.accent.withValues(alpha: 0.28),
-            blurRadius: 26,
-            offset: const Offset(0, 6),
-          ),
-        ],
-      ),
-      child: Material(
-        type: MaterialType.transparency,
-        shape: const StadiumBorder(),
-        clipBehavior: Clip.antiAlias,
-        child: InkWell(
-          onTap: onPressed,
-          child: SizedBox(
-            width: double.infinity,
-            height: height,
-            child: Center(
-              child: Padding(
-                padding: const EdgeInsets.symmetric(horizontal: 20),
-                child: FittedBox(
-                  fit: BoxFit.scaleDown,
-                  child: Text(
-                    label,
-                    maxLines: 1,
-                    style: TextStyle(
-                      fontSize: 19,
-                      fontWeight: FontWeight.w700,
-                      color: palette.onButton,
-                    ),
-                  ),
-                ),
-              ),
-            ),
-          ),
-        ),
-      ),
-    );
-  }
 }
 
 /// How the card sets type for the app language's script.
@@ -746,7 +747,7 @@ class _SuggestedDuas extends StatelessWidget {
     this.steps = const [],
     this.readingIsLocalized = false,
     this.compact = false,
-    this.leading,
+    this.trailing,
     this.topGap = 18,
   });
 
@@ -764,8 +765,9 @@ class _SuggestedDuas extends StatelessWidget {
   /// spacing, and scrolls when it is taller than the screen.
   final bool compact;
 
-  /// The reason for the du'a, read just above it in the same scroll.
-  final Widget? leading;
+  /// The reason for the du'a, in a small block under the meaning and above
+  /// the source (a du'a for yourself).
+  final Widget? trailing;
 
   final DuaPalette palette;
   final _Typography type;
@@ -776,16 +778,17 @@ class _SuggestedDuas extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     // The gaps between the parts of one du'a. A du'a for yourself keeps them
-    // even, so the Arabic, reading, meaning and source read as one group.
+    // even and short. The reason and the source are one block, so the gap
+    // inside that block is smaller than the gap that leads into it.
     final afterArabic = compact ? 6.0 : 6.0;
-    final afterReading = compact ? 14.0 : 8.0;
-    final beforeSource = compact ? 12.0 : 4.0;
+    final afterReading = compact ? 8.0 : 8.0;
+    final beforeSource = compact ? 8.0 : 4.0;
+    final withinCitation = compact ? 4.0 : 4.0;
     return _wrap(
       context,
       Column(
         mainAxisSize: MainAxisSize.min,
         children: [
-          if (leading != null) ...[leading!, const SizedBox(height: 22)],
           for (var i = 0; i < duas.length; i++) ...[
             if (headings != null &&
                 i < headings!.length &&
@@ -809,7 +812,8 @@ class _SuggestedDuas extends StatelessWidget {
                 readingColor: palette.muted,
                 meaningColor: palette.text.withValues(alpha: 0.85),
                 showReading: !translitIsHidden(type.lang),
-                meaningStyle: type.emphasis,
+                meaningStyle: FontStyle.normal,
+                dense: compact,
               ),
             if (steps.isEmpty && duas[i].arabic.isNotEmpty) ...[
               Directionality(
@@ -819,7 +823,7 @@ class _SuggestedDuas extends StatelessWidget {
                   textAlign: TextAlign.center,
                   style: TextStyle(
                     fontSize: 30,
-                    height: 1.9,
+                    height: compact ? 1.5 : 1.9,
                     color: palette.bright,
                   ),
                 ),
@@ -839,9 +843,9 @@ class _SuggestedDuas extends StatelessWidget {
                       : transliterateFor(type.lang, duas[i].transliteration),
                   textAlign: TextAlign.center,
                   style: TextStyle(
-                    fontSize: 13,
+                    fontSize: 13.5,
                     height: 1.4,
-                    color: palette.muted,
+                    color: Color.lerp(palette.muted, palette.text, 0.5),
                   ),
                 ),
               ),
@@ -854,23 +858,33 @@ class _SuggestedDuas extends StatelessWidget {
                 duas[i].translation,
                 textAlign: TextAlign.center,
                 style: TextStyle(
-                  fontSize: 15,
+                  fontSize: 16,
                   height: 1.45,
-                  fontStyle: type.emphasis,
-                  color: palette.text.withValues(alpha: 0.85),
+                  color: palette.text,
                 ),
               ),
-            if (duas[i].source.isNotEmpty) ...[
+            if ((trailing != null || duas[i].source.isNotEmpty) &&
+                (trailing == null || i == duas.length - 1)) ...[
               SizedBox(height: beforeSource),
-              // The collection's name in the app language, but the
-              // hadith number as printed ("920a"), so it can be looked up.
-              Text.rich(
-                TextSpan(text: translateSalah(type.lang, duas[i].source)),
-                textAlign: TextAlign.center,
-                style: TextStyle(fontSize: 12, color: palette.muted),
-              ),
+              if (trailing != null && i == duas.length - 1) trailing!,
+              if (trailing != null &&
+                  i == duas.length - 1 &&
+                  duas[i].source.isNotEmpty)
+                SizedBox(height: withinCitation),
+              if (duas[i].source.isNotEmpty)
+                // The collection's name in the app language, but the
+                // hadith number as printed ("920a"), so it can be looked up.
+                Text.rich(
+                  TextSpan(text: translateSalah(type.lang, duas[i].source)),
+                  textAlign: TextAlign.center,
+                  style: TextStyle(
+                    fontSize: 11.5,
+                    height: 1.3,
+                    color: AppColors.readableOn(palette.background, palette.muted),
+                  ),
+                ),
             ],
-            SizedBox(height: compact && i == duas.length - 1 ? 4 : 26),
+            if (!(compact && i == duas.length - 1)) const SizedBox(height: 26),
           ],
         ],
       ),
@@ -888,10 +902,7 @@ class _SuggestedDuas extends StatelessWidget {
     // The arch is narrow near its tip and widens as it comes down, so the
     // reading is kept inside it: a little narrower than the screen, and
     // starting low enough that no line runs into the arch.
-    final inset = math.max(
-      0.0,
-      MediaQuery.sizeOf(context).width * 0.14 - 24,
-    );
+    final inset = math.max(0.0, MediaQuery.sizeOf(context).width * 0.14 - 24);
     // Starts just under the title (or the name) instead of floating in the
     // middle of the room, which left a big empty gap.
     return Align(
@@ -949,24 +960,31 @@ class _FillingHeart extends StatelessWidget {
     required this.palette,
     required this.controller,
     required this.done,
+    required this.enabled,
+    required this.onTap,
+    required this.onHold,
   });
 
   final DuaPalette palette;
   final AnimationController controller;
   final bool done;
+  final bool enabled;
+  final VoidCallback onTap;
+  final ValueChanged<bool> onHold;
 
   @override
   Widget build(BuildContext context) {
     // Same living heart as the iman heart: it beats, its surface moves,
-    // mini hearts rise around it, and it pops when it is full.
-    return LivingHeart(
-      size: 88,
+    // mini hearts rise around it, and it pops when it is full. It holds
+    // the Ameen: a tap says it, and holding runs the du'a faster.
+    return DuaAmeenHeart(
+      palette: palette,
       progress: controller,
+      size: 96,
       full: done,
-      accent: palette.accent,
-      accentLight: Color.lerp(palette.accent, palette.bright, 0.55)!,
-      accentDark: Color.lerp(palette.accent, palette.background, 0.35)!,
-      empty: Color.lerp(palette.background, palette.text, 0.10)!,
+      enabled: enabled,
+      onTap: onTap,
+      onHold: onHold,
     );
   }
 }

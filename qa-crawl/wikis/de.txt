@@ -1,0 +1,320 @@
+'''Gottes schöne Namen''' ({{arS|أسْمَاءُ الله الْحُسْنَى&lrm;|DMG=asmāʾ Allāh al-ḥusnā|de=Die schönsten Namen Gottes}}) sind Namen, die im [[Koran]] vorkommen und von [[Islam|Muslimen]] als Synonyme für „[[Allah]]“ („Gott“) verwendet werden. Jeder dieser traditionellen 99 Namen steht für eine Eigenschaft [[Gott]]es.
+[[Datei:Allah names 1.svg|300px|mini|Die schönsten Namen Gottes]]
+
+== Aussagen im Koran und im Hadith ==
+Grundlage für die islamische Tradition der „schönen Namen“ Gottes ist die Aussage im Koran: „Und Gott hat die schönen Namen – ruft ihn damit an! Und achtet nicht auf jene, die seine Namen leugnen! Denn ihnen wird vergolten, was sie taten“ ([[Sure 7]]:180).
+
+Nach einem [[Hadith]], der von [[Abū Huraira]] überliefert wird, sagte der Prophet [[Mohammed]]:
+{{Zitat
+ |Text=إن لله تسعة وتسعين اسمًا، مائةً إلا واحدًا، من أحصاها دخل الجنة
+ |Sprache=ar
+ |Quelle=[[Sahīh al-Buchārī|Saḥīḥ]] des [[Al-Buchārī|Buḫārī]], Band 3, Buch 50, Nr. 894
+ |Übersetzung=Wahrlich, Gott hat neunundneunzig Namen, einen weniger als hundert. Wer sie aufzählt, geht ins Paradies.}}
+
+== Liste ==
+Zählt man alle im [[Koran]] genannten Bezeichnungen für Gott, so kommt man auf deutlich über hundert. Daher gibt es verschiedene Listen dieser 99 Namen, die voneinander abweichen. Der hundertste Name Gottes gilt in Traditionen der spekulativen und mystischen islamischen Theologie als unaussprechbar und den Menschen unbekannt – so etwa bei [[Ibn ʿArabī]].<ref>al-Futūḥāt al-Makkiyya, Kap. 2, 198 und 558; vgl. [[Annemarie Schimmel]]: ''Mystische Dimensionen des Islam'', Insel Verlag, 1985, S. 240ff; 578ff.</ref>
+
+Die verbreitetste Liste folgt insbesondere einem (von [[Abū Huraira]] überlieferten, von [[Muhammad ibn ʿĪsā at-Tirmidhī]] als unsicher eingestuften) Hadith und findet sich diesem folgend auch in weiten Teilen der [[Koranexegese|Tafsirliteratur]] (insb. zu 13:110) sowie theologischen Kompendien in den entsprechenden Abschnitten zur Attributenlehre. Zu den häufigeren Abweichungen zählt die Anführung von „Allah“ als erstem Namen, wobei dann üblicherweise der 66. und der 67. Name (al-wāḥid, al-aḥad = der Eine, Einzige) zusammengezogen werden.<ref>Vgl. z.&nbsp;B. Gardet, 714 mit Belegen u.&nbsp;a. bei [[al-Ghazālī]].</ref>
+
+{| class="wikitable sortable"
+!Nr.
+!Arabisch
+![[DMG-Umschrift]]
+!(ungefähre) Bedeutung
+|-
+| 1 || {{ar|الرَّحْمَن&lrm;|}}|| [[Rahman|ar-Raḥmān]] || der Erbarmer
+|-
+| 2 || {{ar|الرَّحِيم&lrm;|}}|| [[Rahim|ar-Raḥīm]] || der Barmherzige
+|-
+| 3 || {{ar|المَلِك&lrm;|}}|| al-Malik  || der König
+|-
+| 4 || {{ar|القُدُّوس&lrm;|}}|| al-Quddūs || der Heilige
+|-
+| 5 || {{ar|السَّلَام&lrm;|}}|| as-[[Salām]] || der Frieden
+|-
+| 6 || {{ar|المُؤْمِن&lrm;|}}|| al-[[Muʾmin]] || der Wahrer der Sicherheit
+|-
+| 7 || {{ar|المُهَيْمِن&lrm;|}}|| al-Muhaymin || der Beschützer und Bewacher
+|-
+| 8 || {{ar|العَزِيز&lrm;|}}|| [[Aziz|al-ʿAzīz]] || der Erhabene, der Ehrwürdige
+|-
+| 9 || {{ar|الجَبَّار&lrm;|}}|| al-Ǧabbār || der Allgewaltige<ref>Vgl. H. Wehr: ''Arabisches Wörterbuch.'' Wiesbaden 1968, S. 98.</ref>
+|-
+| 10 || {{ar|المُتَكَبِّر&lrm;|}}|| al-Mutakabbir || der Vornehme, der Stolze
+|-
+| 11 || {{ar|الخَالِق&lrm;|}}|| al-Ḫāliq || der Schöpfer
+|-
+| 12 || {{ar|البَارِئ&lrm;|}}|| al-Bāriʾ || der Schaffende
+|-
+| 13 || {{ar|المُصَوِّر&lrm;|}}|| al-Muṣawwir || der Formende (der jedem Ding seine Form Gebende)
+|-
+| 14 || {{ar|الغَفَّار&lrm;|}}|| al-Ġaffār || der Verzeiher
+|-
+| 15 || {{ar|القَهَّار&lrm;|}}|| al-Qahhār || der Alles-Bezwinger
+|-
+| 16 || {{ar|الوَهَّاب&lrm;|}}|| al-Wahhāb || der Geber und Verleiher
+|-
+| 17 || {{ar|الرَّزَّاق&lrm;|}}|| ar-Razzāq || der Versorger
+|-
+| 18 || {{ar|الفَتَّاح&lrm;|}}|| al-Fattāḥ || der Öffnende
+|-
+| 19 || {{ar|العَلِيم&lrm;|}}|| al-ʿAlīm  || der [[Omniszienz|Allwissende]]
+|-
+| 20 || {{ar|القَابِض&lrm;|}}|| al-Qābiḍ || der die Gaben nach Seinem Ermessen zurückhält
+|-
+| 21 || {{ar|البَاسِط&lrm;|}}|| al-Bāsiṭ || der diese Gaben aber auch ausreichend und großzügig gewährt
+|-
+| 22 || {{ar|الخَافِض&lrm;|}}|| al-Ḫāfiḍ || der Erniedriger der Hochmütigen und zu Unrecht Stolzen
+|-
+| 23 || {{ar|الرَّافِع&lrm;|}}|| ar-Rāfiʿ || der Erhöher der Demütigen und Bescheidenen
+|-
+| 24 || {{ar|المُعِزّ&lrm;|}}|| al-Muʿizz || der Verleiher von wirklicher Ehre
+|-
+| 25 || {{ar|المُذِلّ&lrm;|}}|| al-Muḏill || der Demütiger der Unterdrücker ihrer Mitmenschen
+|-
+| 26 || {{ar|السَّمِيع&lrm;|}}|| as-Samīʿ || der Hörende
+|-
+| 27 || {{ar|البَصِير&lrm;|}}|| al-Baṣīr || der Sehende
+|-
+| 28 || {{ar|الحَكَم&lrm;|}}|| al-Ḥakam || der Richter
+|-
+| 29 || {{ar|العَدِل&lrm;|}}|| al-ʿAdl || der Gerechte
+|-
+| 30 || {{ar|اللَّطِيف&lrm;|}}|| al-Laṭīf || der das Feinste in allen Dimensionen erfasst, der Feinfühlige, der Gütige
+|-
+| 31 || {{ar|الخَبِير&lrm;|}}|| al-Ḫabīr || der Kundige, der um die kleinsten Rechnungen des Herzens Wissende
+|-
+| 32 || {{ar|الحَلِيم&lrm;|}}|| al-Ḥalīm || der Nachsichtige, der Mitfühlende
+|-
+| 33 || {{ar|العَظِيم&lrm;|}}|| al-ʿAẓīm || der Großartige, der Erhabene
+|-
+| 34 || {{ar|الغَفُور&lrm;|}}|| al-Ġafūr || der immer wieder Verzeihende
+|-
+| 35 || {{ar|الشَّكُور&lrm;|}}|| aš-Šakūr || der Dankbare
+|-
+| 36 || {{ar|العَلِيّ&lrm;|}}|| al-ʿAlī || der Höchste
+|-
+| 37 || {{ar|الكَبِير&lrm;|}}|| al-Kabīr || der Große
+|-
+| 38 || {{ar|الحَفِيظ&lrm;|}}|| al-Ḥafīẓ || der Bewahrer, der Erhalter
+|-
+| 39 || {{ar|المُقِيت&lrm;|}}|| al-Muqīt || der Ernährende
+|-
+| 40 || {{ar|الحَسِيب&lrm;|}}|| al-Ḥasīb || der Berechnende
+|-
+| 41 || {{ar|الجَلِيل&lrm;|}}|| al-Ǧalīl || der Majestätische
+|-
+| 42 || {{ar|الكَرِيم&lrm;|}}|| al-Karīm || der Ehrenvolle, der Großzügige
+|-
+| 43 || {{ar|الرَّقِيب&lrm;|}}||ar-Raqīb || der Wachsame
+|-
+| 44 || {{ar|المُجِيب&lrm;|}}|| al-Muǧīb || der Erhörer der Gebete
+|-
+| 45 || {{ar|الوَاسِع&lrm;|}}|| al-Wāsiʿ || der [[Allgegenwart|Allgegenwärtige]]
+|-
+| 46 || {{ar|الحَكِيم&lrm;|}}|| al-Ḥakīm || der Weise
+|-
+| 47 || {{ar|الوَدُود&lrm;|}}|| al-Wadūd || der Liebevolle, der alles mit seiner Liebe Umfassende
+|-
+| 48 || {{ar|المَجِيد&lrm;|}}|| al-Maǧīd || der Glorreiche
+|-
+| 49 || {{ar|البَاعِث&lrm;|}}|| al-Bāʿiṯ || der die Menschen am jüngsten Tag wieder zum Leben erwecken wird
+|-
+| 50 || {{ar|الشَّهِيد&lrm;|}}|| aš-Šahīd || der Zeuge
+|-
+| 51 || {{ar|الحَقّ&lrm;|}}|| al-Ḥaqq || der Wahre
+|-
+| 52 || {{ar|الوَكِيل&lrm;|}}|| al-Wakīl ||  der Vertrauenswürdige, der Helfer und Bewacher
+|-
+| 53 || {{ar|القَوِىّ&lrm;|}}|| al-Qawwiyy || der Starke
+|-
+| 54 || {{ar|المَتِين&lrm;|}}|| al-Matīn || der Feste, der Dauerhafte, der einzig wirklich Starke
+|-
+| 55 || {{ar|الوَلِىّ&lrm;|}}|| al-Waliyy || der Schutzherr eines jeden, der seinen Schutz und seine Leitung braucht
+|-
+| 56 || {{ar|الحَمِيد&lrm;|}}|| al-Ḥamīd || der Preiswürdige, dem aller Dank gehört
+|-
+| 57 || {{ar|المُحْصِى&lrm;|}}|| al-Muḥṣī || der alles Aufzeichnende
+|-
+| 58 || {{ar|المُبْدِئ&lrm;|}}|| al-Mubdiʾ || der Beginnende, der Urheber alles Geschaffenen aus dem Nichts
+|-
+| 59 || {{ar|المُعِيد&lrm;|}}|| al-Muʿīd || der Wiederholende, der alles wieder zum Leben erwecken wird
+|-
+| 60 || {{ar|المُحْيِى&lrm;|}}|| al-Muḥyī || der Lebenspendende
+|-
+| 61 || {{ar|المُمِيت&lrm;|}}|| al-Mumīt || der Tötende (in dessen Hand der Tod ist)
+|-
+| 62 || {{ar|الحَيّ&lrm;|}}|| al-Ḥayy ||  der Lebendige
+|-
+| 63 || {{ar|القَيُّوم&lrm;|}}|| al-Qayyūm ||  der allein Stehende, der Ewige
+|-
+| 64 || {{ar|الوَاجِد&lrm;|}}|| al-Wāǧid ||  der alles Bekommende und Findende
+|-
+| 65 || {{ar|المَاجِد&lrm;|}}|| al-Māǧid || der Ruhmvolle
+|-
+| 66 || {{ar|الوَاحِد&lrm;|}}|| al-Wāḥid || der Eine
+|-
+| 67 || {{ar|الأَحَد&lrm;|}}|| al-Aḥad || der Einzige
+|-
+| 68 || {{ar|الصَمَد&lrm;|}}|| aṣ-Ṣamad || der von allem und jedem Unabhängige
+|-
+| 69 || {{ar|القَادِر&lrm;|}}|| al-Qādir ||  der Mächtige
+|-
+| 70 || {{ar|المُقْتَدِر&lrm;|}}|| al-Muqtadir ||  der alles Bestimmende
+|-
+| 71 || {{ar|المُقَدِّم&lrm;|}}|| al-Muqaddim || der Voranstellende
+|-
+| 72 || {{ar|المُؤَخِّر&lrm;|}}|| al-Muʾaḫḫir || der Aufschiebende
+|-
+| 73 || {{ar|الأَوَّل&lrm;|}}|| al-Awwal ||  Der Erste ohne Beginn
+|-
+| 74 || {{ar|الآخِر&lrm;|}}|| al-Aḫir || der Letzte ohne Ende
+|-
+| 75 || {{ar|الظَاهِر&lrm;|}}|| aẓ-Ẓāhir || der Offenbare, auf dessen Existenz alles Geschaffene klar hinweist
+|-
+| 76 || {{ar|البَاطِن&lrm;|}}|| al-Bāṭin || der Verborgene, den niemand wirklich begreifen kann
+|-
+| 77 || {{ar|الوَالِي&lrm;|}}|| al-Wālī || der einzige und absolute Herrscher
+|-
+| 78 || {{ar|المُتَعَالِي&lrm;|}}|| al-Mutaʿālī || der Reine, der Hohe
+|-
+| 79 || {{ar|البَرّ&lrm;|}}|| al-Barr || der Gute
+|-
+| 80 || {{ar|التَّوَّاب&lrm;|}}|| at-Tawwāb ||  der die Reue seiner Diener Annehmende
+|-
+| 81 || {{ar|المُنْتَقِم&lrm;|}}|| al-Muntaqim || der gerechte Vergelter
+|-
+| 82 || {{ar|العَفُوّ&lrm;|}}|| al-ʿAfuww || der Vergeber der Sünden
+|-
+| 83 || {{ar|الرَّؤُوف&lrm;|}}|| ar-Raʾūf || der Mitleidige
+|-
+| 84 || {{ar|مَالِكُ المُلْك&lrm;|}}|| Mālik al-Mulk || der Inhaber der (königlichen) Souveränität/Macht
+|-
+| 85 || {{ar|ذُو الجَلَالِ وَالإِكْرَام&lrm;|}}|| Ḏū l-ǧalāl wa-l-ikrām || derjenige, dem Majestät und Ehre gebühren
+|-
+| 86 || {{ar|المُقْسِط&lrm;|}}|| al-Muqsiṭ || der unparteiisch Richtende
+|-
+| 87 || {{ar|الجَامِع&lrm;|}}|| al-Ǧāmiʿ || der Versammelnde, der alle Menschen am jüngsten Tag versammeln wird
+|-
+| 88 || {{ar|الغَنِيّ&lrm;|}}|| al-Ġanī || der Reiche, der niemanden braucht
+|-
+| 89 || {{ar|المُغْنِي&lrm;|}}|| al-Muġnī || der Verleiher der Reichtümer
+|-
+| 90 || {{ar|المَانِع&lrm;|}}|| al-Māniʿ || der Zurückweisende, der Hindernde
+|-
+| 91 || {{ar|الضَّار&lrm;|}}|| aḍ-Ḍārr || der Schaden Zufügende
+|-
+| 92 || {{ar|النَّافِع&lrm;|}}|| an-Nāfiʿ || der Vorteil Gebende
+|-
+| 93 || {{ar|النُّور&lrm;|}}|| an-Nūr || das Licht
+|-
+| 94 || {{ar|الهَادِي&lrm;|}}|| al-Hādī || der Leitung Gebende
+|-
+| 95 || {{ar|البَدِيع&lrm;|}}|| al-Badīʿ || der Schöpfer des Neuen
+|-
+| 96 || {{ar|البَاقِي&lrm;|}}|| al-Bāqī || der ewig Bleibende
+|-
+| 97 || {{ar|الوَارِث&lrm;|}}|| al-Wāriṯ || der einzige Erbe, denn außer ihm ist nichts beständig
+|-
+| 98 || {{ar|الرَّشِيد&lrm;|}}|| ar-Rašīd || der Führung Gebende
+|-
+| 99 || {{ar|الصَّبُور&lrm;|}}|| aṣ-Ṣabūr || der Geduldige
+|-
+|}
+Die ersten beiden Namen finden sich in der [[Basmala]] („Im Namen des Allerbarmenden und Barmherzigen“).
+
+== Bedeutung in der islamischen Mystik und im Volksglauben ==
+In der islamischen [[Mystik]] knüpft sich an die schönen Namen Gottes das Konzept von der Annahme von den göttlichen Charaktereigenschaften (''taḫalluq bi-aḫlāq Allāh'') durch den Mystiker. Hierbei soll sich der Mystiker die verschiedenen Namen Gottes vergegenwärtigen und versuchen, die dadurch repräsentierten Eigenschaften selbst anzueignen. Die Frage, wie die Menschen dieses Konzept verwirklichen können, ist Gegenstand von [[al-Ghazālī]]s Traktat ''al-Maqṣad al-asnā fī šarḥ asmāʾ Allāh al-ḥusnā'' ("Das glänzendste Ziel bei der Erklärung der schönsten Namen Gottes").<ref>Vgl. dazu [[William Chittick|William C. Chittick]]: ''The Sufi Path of Knowledge: Ibn al-'Arabi's Metaphysics of Imagination''. State Univ. of New York Press, Albany, NY, 1989, S. 283–286.</ref> [[Nadschm ad-Dīn al-Kubrā]] (gest. 1221) stellte sich den Prozess so vor, dass der Mystiker während seines mystischen Aufstiegs die verschiedenen Erscheinungsorte (''maḥāḍir'') Gottes passiert und dann unwillkürlich die betreffenden Namen Gottes (''al-ʿAlī'', ''rabbī'', ''al-Qādir'', ''al-Aḥad'') ausspricht, so dass er ihn damit preist. Auf diese Weise verleibt er sich dann selbst die zugehörigen Eigenschaften Gottes ein.<ref>Vgl. [[Fritz Meier]]: ''Die Fawāʾiḥ al-ǧamāl wa-fawātiḥ al-ǧalāl des Naǧm ad-Dīn al-Kubrā, eine Darstellung mystischer Erfahrungen im Islam aus der Zeit um 1200 n. Chr.'' Steiner, Wiesbaden 1957, S. 78, arab. Text Nr. 61.</ref>
+
+Im [[Volksislam|islamischen Volksglauben]] werden diese Namen Gottes in [[Amulett]]en in Form von Gebetssprüchen bis in die Gegenwart mehrfach verwendet.<ref>Alexander Fodor: ''Amulets from the Islamic World''. Catalogue of the Exhibition held in Budapest, in 1988, Eötvös Loránd University Chair for Arabic Studies, Budapest 1990, S. 101, Abb. 188 und ''passim''.</ref>
+
+== Literatur ==
+
+* {{Literatur
+   |Autor=Angelika Brodersen
+   |Titel=Das Kapitel über die „schönen Namen Gottes“ im Talḫīṣ al-adilla li-qawāʿid at-tauḥīd des Abū Isḥāq as-Ṣaffār al-Buḫārī (gest. 534/1139)
+   |Reihe=Zeitschrift der Deutschen Morgenländischen Gesellschaft
+   |BandReihe=164.2
+   |Verlag=Harrassowitz
+   |Ort=Wiesbaden
+   |Datum=2014}}
+* {{Literatur
+   |Autor=Louis Gardet
+   |Titel=Artikel "al-Asmāʾ al-Ḥusnā"
+   |Sammelwerk=[[The Encyclopaedia of Islam. New Edition]]
+   |Band=I
+   |Datum=
+   |Seiten=714–717}}
+* {{Literatur
+   |Autor=Al-Ghazzali
+   |Titel=al-Maqṣad al-asnā fī šarḥ asmāʾ Allāh al-ḥusnā
+   |Verlag=al-Jaffan & Al-Jabbi
+   |Ort=Lymassol, CY
+   |Datum=2003}}
+* {{Literatur
+   |Autor=Al-Ghazzali
+   |Titel=The ninety-nine beautiful names of God
+   |TitelErg=Translated with Notes by David Burrell and Nazih Daher
+   |Verlag=The Islamic Text Society
+   |Ort=Cambridge, UK
+   |Datum=2007}}
+* {{Literatur
+   |Autor=Badiʿuzaman Furuzanfar
+   |Titel=Ahadith wa Qisas-i Mathnavi
+   |Verlag=Amir Kabir
+   |Ort=Teheran
+   |Datum=2001
+   |ISBN=964-00-0278-X}}
+* {{Literatur
+   |Autor=Tharwat Kades
+   |Titel=Der Glaube an Gott in Bibel und Koran
+   |TitelErg=Hrsg. von Edmund Weber, Institut für Wissenschaftliche Irenik, Johann Wolfgang Goethe-Universität Frankfurt am Main
+   |Reihe=Journal of Religious Culture
+   |BandReihe=79
+   |Ort=Frankfurt
+   |Datum=2006}}
+* {{Literatur
+   |Autor=Bernhard Meier
+   |Titel=Koran-Lexikon
+   |Verlag=Kröner
+   |Ort=Stuttgart
+   |Datum=2001
+   |ISBN=3-520-34801-2
+   |Seiten=125}}
+* {{Literatur
+   |Autor=Reynold A. Nicholson
+   |Titel=The Mathnawí of Jalalu'ddin Rumi
+   |TitelErg=(mit engl. Übers.)
+   |Verlag=Kröner
+   |Ort=London
+   |Datum=1924}}
+* {{Literatur
+   |Autor=Annemarie Schimmel
+   |Titel=Mystische Dimensionen des Islam
+   |TitelErg=Die Geschichte des Sufismus
+   |Verlag=Diederichs
+   |Ort=Köln
+   |Datum=1985
+   |ISBN=3-424-00866-4
+   |Seiten=251-253}}
+* {{Literatur
+   |Autor=Seyyed Jaʿfar Sajjadi
+   |Titel=Farhang Estelahat va Taʿbirat-i Irfani
+   |Verlag=Tahuri
+   |Ort=Teheran
+   |Datum=1985
+   |ISBN=964-90079-2-X
+   |Seiten=251–253}}
+
+== Weblinks ==
+{{Commonscat|Names of God in Islam}}
+
+== Einzelnachweise ==
+<references />
+
+{{SORTIERUNG:Gottes schone Namen}}
+[[Kategorie:Glaube und Dogma (Islam)|#::99 Namen Allahs]]
+[[Kategorie:Gottesname|!]]
+[[Kategorie:Vokabular des Korans|!]]
+[[Kategorie:Beiname einer Gottheit|!]]
+[[Kategorie:Liste (Gottheiten)|Allah]]

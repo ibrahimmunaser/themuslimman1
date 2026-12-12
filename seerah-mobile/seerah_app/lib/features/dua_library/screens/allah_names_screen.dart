@@ -10,6 +10,7 @@ import '../../../core/theme/app_colors.dart';
 import '../../../l10n/app_strings.dart';
 import '../../../l10n/course_numbers.dart';
 import '../../../l10n/quran_strings.dart';
+import '../../../l10n/salah_phrases.dart';
 import '../../salah/screens/surah_reader_screen.dart';
 import '../data/allah_name_font.dart';
 import '../data/allah_name_readings.dart';
@@ -304,6 +305,7 @@ class _AllahNamesScreenState extends ConsumerState<AllahNamesScreen> {
                 key: const ValueKey('names-search'),
                 decoration: InputDecoration(
                   hintText: t(lang, 'namesSearch'),
+                  hintStyle: TextStyle(color: AppColors.textReadable),
                   prefixIcon: Icon(Icons.search_rounded, color: AppColors.gold),
                   filled: true,
                   fillColor: AppColors.card,
@@ -320,6 +322,18 @@ class _AllahNamesScreenState extends ConsumerState<AllahNamesScreen> {
               ),
             ),
           ),
+          if (names.isEmpty)
+            SliverToBoxAdapter(
+              child: Padding(
+                padding: const EdgeInsets.fromLTRB(24, 32, 24, 28),
+                child: Text(
+                  translateSalah(lang, 'No names match your search.'),
+                  key: const ValueKey('names-search-empty'),
+                  textAlign: TextAlign.center,
+                  style: TextStyle(color: AppColors.textReadable),
+                ),
+              ),
+            ),
           SliverPadding(
             padding: const EdgeInsets.fromLTRB(16, 0, 16, 28),
             sliver: SliverGrid.builder(
@@ -738,7 +752,7 @@ class _NamePage extends StatelessWidget {
           Text(
             t(lang, 'duaTranslationPending'),
             textAlign: TextAlign.center,
-            style: TextStyle(fontSize: 12, color: AppColors.textMuted),
+            style: TextStyle(fontSize: 12, color: AppColors.textReadable),
           ),
         ],
         const SizedBox(height: 18),
@@ -929,7 +943,7 @@ class NamesInDua extends ConsumerWidget {
           style: TextStyle(
             fontSize: 13,
             fontWeight: FontWeight.w700,
-            color: AppColors.textMuted,
+            color: AppColors.textReadable,
           ),
         ),
         const SizedBox(height: 8),

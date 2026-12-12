@@ -1,9 +1,8 @@
 import 'dart:async';
-import 'dart:io';
+import 'dart:math' as math;
 
 import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart' hide Text;
-import 'package:flutter/material.dart' as material;
 import 'package:seerah_app/core/widgets/localized_text.dart';
 import 'package:provider/provider.dart';
 
@@ -17,8 +16,6 @@ import '../models/salah_prayer.dart';
 import '../models/scheduled_reminder.dart';
 import '../state/app_controller.dart';
 import '../utils/app_strings.dart';
-import '../utils/quran_fonts.dart';
-import '../utils/quran_l10n.dart';
 import '../utils/athan_sound_picker.dart';
 import '../../../core/theme/app_colors.dart';
 import '../utils/app_theme.dart';
@@ -323,10 +320,10 @@ class _SettingsScreenState extends State<SettingsScreen> with RouteAware {
                       child: Column(
                         crossAxisAlignment: CrossAxisAlignment.start,
                         children: [
-                          const Text(
+                          Text(
                             'Prayer times may vary by local masjid. '
                             'Use manual adjustments if needed.',
-                            style: TextStyle(fontSize: 13, color: Colors.grey),
+                            style: TextStyle(fontSize: 13, color: AppColors.textReadable),
                           ),
                           if (settings.calculationMethod ==
                               CalculationMethodOption.ummAlQura) ...[
@@ -353,13 +350,13 @@ class _SettingsScreenState extends State<SettingsScreen> with RouteAware {
               Card(
                 child: Column(
                   children: [
-                    const Padding(
+                    Padding(
                       padding: EdgeInsets.fromLTRB(16, 12, 16, 4),
                       child: Text(
                         'Masjids often adjust adhan times by a few minutes. '
                         'Compare with your masjid\'s timetable and offset each '
                         'prayer here (in minutes).',
-                        style: TextStyle(fontSize: 13, color: Colors.grey),
+                        style: TextStyle(fontSize: 13, color: AppColors.textReadable),
                       ),
                     ),
                     ...SalahPrayer.values.map((prayer) {
@@ -429,7 +426,10 @@ class _SettingsScreenState extends State<SettingsScreen> with RouteAware {
                       trailing: const Icon(Icons.chevron_right),
                       onTap: controller.requestNotificationPermission,
                     ),
-                    if (!kIsWeb && Platform.isAndroid)
+                    // defaultTargetPlatform, not dart:io, so the tests can
+                    // render the Android-only rows on a Windows host.
+                    if (!kIsWeb &&
+                        defaultTargetPlatform == TargetPlatform.android)
                       KeyedSubtree(
                         key: _fullScreenKey,
                         child: const _ReliableCallScreenTile(),
@@ -513,7 +513,7 @@ class _SettingsScreenState extends State<SettingsScreen> with RouteAware {
                 const _AppGuardSection(),
                 const SizedBox(height: 16),
               ],
-              if (!kIsWeb && Platform.isIOS) ...[
+              if (!kIsWeb && defaultTargetPlatform == TargetPlatform.iOS) ...[
                 const _IosAppGuardSection(),
                 const SizedBox(height: 16),
               ],
@@ -524,17 +524,23 @@ class _SettingsScreenState extends State<SettingsScreen> with RouteAware {
                   child: Column(
                     crossAxisAlignment: CrossAxisAlignment.stretch,
                     children: [
-                      const Text(
+                      Text(
                         'Hijri Date Adjustment',
                         style: TextStyle(
                           fontSize: 16,
                           fontWeight: FontWeight.w500,
+                          color: AppColors.textPrimary,
                         ),
                       ),
                       const SizedBox(height: 4),
-                      const Text(
+                      Text(
                         'Adjust the displayed Hijri date to match your local '
                         'moon-sighting authority.',
+                        // Same colour a list tile gives its subtitle, so this
+                        // card does not read dimmer than the ones around it.
+                        style: Theme.of(context).textTheme.bodyMedium?.copyWith(
+                          color: Theme.of(context).colorScheme.onSurfaceVariant,
+                        ),
                       ),
                       Align(
                         alignment: AlignmentDirectional.centerEnd,
@@ -625,15 +631,26 @@ class _SettingsScreenState extends State<SettingsScreen> with RouteAware {
                             Row(
                               mainAxisAlignment: MainAxisAlignment.spaceBetween,
                               children: [
-                                const Text(
-                                  'Next reminder',
-                                  style: TextStyle(fontWeight: FontWeight.w600),
+                                const Flexible(
+                                  child: Text(
+                                    'Next reminder',
+                                    style: TextStyle(
+                                      fontWeight: FontWeight.w600,
+                                    ),
+                                  ),
                                 ),
+                                // A gap, so a long label and value in another
+                                // language never run together
+                                // ("Pengingat berikutnyaTidak ada...").
+                                const SizedBox(width: 12),
                                 nextReminder == null
-                                    ? const Text(
-                                        'None scheduled',
-                                        style: TextStyle(
-                                          fontWeight: FontWeight.w600,
+                                    ? const Flexible(
+                                        child: Text(
+                                          'None scheduled',
+                                          textAlign: TextAlign.end,
+                                          style: TextStyle(
+                                            fontWeight: FontWeight.w600,
+                                          ),
                                         ),
                                       )
                                     : Flexible(
@@ -748,33 +765,23 @@ class _SettingsScreenState extends State<SettingsScreen> with RouteAware {
                             runSpacing: 8,
                             children: [
                               for (final prayer in SalahPrayer.values)
-                                FilledButton.tonal(
-                                  onPressed: () => _previewReminder(prayer),
-                                  style: FilledButton.styleFrom(
-                                    backgroundColor: AppTheme.forPrayer(
-                                      prayer,
-                                    ).accent.withValues(alpha: 0.28),
-                                    foregroundColor: AppTheme.forPrayer(
-                                      prayer,
-                                    ).deep,
-                                  ),
-                                  child: Text(prayer.displayName),
+                                _previewChip(
+                                  context,
+                                  AppTheme.forPrayer(prayer),
+                                  prayer.displayName,
+                                  () => _previewReminder(prayer),
                                 ),
-                              FilledButton.tonal(
-                                onPressed: () => _previewVoluntary('duha'),
-                                style: FilledButton.styleFrom(
-                                  backgroundColor: PrayerPalette.duha.accent.withValues(alpha: 0.28),
-                                  foregroundColor: PrayerPalette.duha.deep,
-                                ),
-                                child: const Text('Duha'),
+                              _previewChip(
+                                context,
+                                PrayerPalette.duha,
+                                'Duha',
+                                () => _previewVoluntary('duha'),
                               ),
-                              FilledButton.tonal(
-                                onPressed: () => _previewVoluntary('qiyam'),
-                                style: FilledButton.styleFrom(
-                                  backgroundColor: PrayerPalette.qiyam.accent.withValues(alpha: 0.28),
-                                  foregroundColor: PrayerPalette.qiyam.deep,
-                                ),
-                                child: const Text('Qiyam'),
+                              _previewChip(
+                                context,
+                                PrayerPalette.qiyam,
+                                'Qiyam',
+                                () => _previewVoluntary('qiyam'),
                               ),
                             ],
                           ),
@@ -787,11 +794,12 @@ class _SettingsScreenState extends State<SettingsScreen> with RouteAware {
                       child: Column(
                         crossAxisAlignment: CrossAxisAlignment.start,
                         children: [
-                          const Text(
+                          Text(
                             'Try each alert',
                             style: TextStyle(
                               fontSize: 16,
                               fontWeight: FontWeight.w600,
+                              color: AppColors.textPrimary,
                             ),
                           ),
                           const SizedBox(height: 4),
@@ -812,6 +820,16 @@ class _SettingsScreenState extends State<SettingsScreen> with RouteAware {
                               for (final mode in PrayerAlertMode.cycle)
                                 FilledButton.tonal(
                                   onPressed: () => _tryAlert(mode),
+                                  style: FilledButton.styleFrom(
+                                    foregroundColor: _readableOn(
+                                      Theme.of(
+                                        context,
+                                      ).colorScheme.secondaryContainer,
+                                      Theme.of(
+                                        context,
+                                      ).colorScheme.onSecondaryContainer,
+                                    ),
+                                  ),
                                   child: Text(mode.label),
                                 ),
                             ],
@@ -877,7 +895,11 @@ class _SettingsScreenState extends State<SettingsScreen> with RouteAware {
     if (mode.usesFullScreen) {
       await _athanPreview.stop();
       if (!mounted) return;
-      await Navigator.of(context).push<IncomingSalahResult>(
+      // Root navigator, like the real call: it covers the whole screen. On
+      // this tab's own navigator the call sat above the Settings page with
+      // the bottom tab bar and a blank strip still showing under it.
+      await Navigator.of(context, rootNavigator: true)
+          .push<IncomingSalahResult>(
         MaterialPageRoute(
           builder: (_) => IncomingSalahScreen(
             prayer: prayer,
@@ -904,7 +926,8 @@ class _SettingsScreenState extends State<SettingsScreen> with RouteAware {
   }
 
   Future<void> _previewReminder(SalahPrayer prayer) async {
-    await Navigator.of(context).push<IncomingSalahResult>(
+    final controller = context.read<AppController>();
+    await Navigator.of(context, rootNavigator: true).push<IncomingSalahResult>(
       MaterialPageRoute(
         builder: (_) => IncomingSalahScreen(
           prayer: prayer,
@@ -912,6 +935,8 @@ class _SettingsScreenState extends State<SettingsScreen> with RouteAware {
           // The preview is for hearing the call. It plays the adhan even
           // when that prayer's saved reminder is a beep or silent.
           forcedMode: PrayerAlertMode.fullScreenAthan,
+          // The root navigator sits above the provider, so hand it over.
+          controller: controller,
         ),
         fullscreenDialog: true,
       ),
@@ -919,13 +944,15 @@ class _SettingsScreenState extends State<SettingsScreen> with RouteAware {
   }
 
   Future<void> _previewVoluntary(String key) async {
-    await Navigator.of(context).push<IncomingSalahResult>(
+    final controller = context.read<AppController>();
+    await Navigator.of(context, rootNavigator: true).push<IncomingSalahResult>(
       MaterialPageRoute(
         builder: (_) => IncomingSalahScreen(
           prayer: key == 'duha' ? SalahPrayer.fajr : SalahPrayer.isha,
           voluntaryKey: key,
           preview: true,
           forcedMode: PrayerAlertMode.fullScreenAthan,
+          controller: controller,
         ),
         fullscreenDialog: true,
       ),
@@ -1072,7 +1099,7 @@ class _AppGuardSectionState extends State<_AppGuardSection>
         Card(
           child: Column(
             children: [
-              const Padding(
+              Padding(
                 padding: EdgeInsets.fromLTRB(16, 12, 16, 4),
                 child: Text(
                   'For the 15 minutes after each prayer enters, apps you '
@@ -1080,7 +1107,7 @@ class _AppGuardSectionState extends State<_AppGuardSection>
                   'ends. Use quick picks (all except calls & messages, or '
                   'social & entertainment) so you do not have to tick every '
                   'app.',
-                  style: TextStyle(fontSize: 13, color: Colors.grey),
+                  style: TextStyle(fontSize: 13, color: AppColors.textReadable),
                 ),
               ),
               SwitchListTile(
@@ -1124,12 +1151,12 @@ class _AppGuardSectionState extends State<_AppGuardSection>
               ),
               if (_hasPermissions != true) ...[
                 const Divider(height: 1),
-                const Padding(
+                Padding(
                   padding: EdgeInsets.fromLTRB(16, 12, 16, 0),
                   child: Text(
                     'Two permissions needed — grant each one below, then '
                     'come back:',
-                    style: TextStyle(fontSize: 13, color: Colors.grey),
+                    style: TextStyle(fontSize: 13, color: AppColors.textReadable),
                   ),
                 ),
                 _PermissionTile(
@@ -1209,6 +1236,7 @@ class _ReliableCallScreenTile extends StatefulWidget {
 class _ReliableCallScreenTileState extends State<_ReliableCallScreenTile>
     with WidgetsBindingObserver {
   bool? _granted;
+  bool? _fullScreenIntent;
 
   @override
   void initState() {
@@ -1229,11 +1257,15 @@ class _ReliableCallScreenTileState extends State<_ReliableCallScreenTile>
   }
 
   Future<void> _refresh() async {
-    final granted = await context
-        .read<AppController>()
-        .hasReliableCallScreenPermission();
-    if (!mounted || _granted == granted) return;
-    setState(() => _granted = granted);
+    final controller = context.read<AppController>();
+    final granted = await controller.hasReliableCallScreenPermission();
+    final fullScreen = await controller.hasFullScreenIntentPermission();
+    if (!mounted) return;
+    if (_granted == granted && _fullScreenIntent == fullScreen) return;
+    setState(() {
+      _granted = granted;
+      _fullScreenIntent = fullScreen;
+    });
   }
 
   @override
@@ -1252,18 +1284,39 @@ class _ReliableCallScreenTileState extends State<_ReliableCallScreenTile>
           title: const Text('Display over other apps'),
           subtitle: Text(
             granted
-                ? 'On — "Allah is calling" takes over automatically when a '
-                      'prayer enters. Tap to review in system settings.'
-                : 'Off — the call screen only covers the screen when your '
-                      'phone is locked; otherwise it\'s just a notification '
-                      'you have to tap. Turn this on for a reliable takeover '
-                      'every time.',
+                ? 'On — the app can come forward while you are in another '
+                      'app. Tap to review in system settings.'
+                : 'Off — while the phone is unlocked and you are in another '
+                      'app, a reminder stays a notification you have to tap.',
           ),
           trailing: const Icon(Icons.chevron_right),
           onTap: () async {
             final controller = context.read<AppController>();
             await controller.requestCallScreenOverlayPermission();
             await controller.refreshReliableCallScreenPermission();
+            await _refresh();
+          },
+        ),
+        const Divider(height: 1),
+        ListTile(
+          leading: Icon(
+            _fullScreenIntent == true
+                ? Icons.fullscreen
+                : Icons.fullscreen_exit,
+            color: _fullScreenIntent == true ? Colors.green : Colors.orange,
+          ),
+          title: const Text('Full screen notifications'),
+          subtitle: Text(
+            _fullScreenIntent == true
+                ? 'On — a reminder can open the call screen by itself, '
+                      'including on the lock screen.'
+                : 'Off — reminders stay as a banner at the top of the '
+                      'screen, even when the other permissions are on.',
+          ),
+          trailing: const Icon(Icons.chevron_right),
+          onTap: () async {
+            final controller = context.read<AppController>();
+            await controller.requestFullScreenIntentPermission();
             await _refresh();
           },
         ),
@@ -1358,13 +1411,13 @@ class _IosAppGuardSectionState extends State<_IosAppGuardSection> {
         Card(
           child: Column(
             children: [
-              const Padding(
+              Padding(
                 padding: EdgeInsets.fromLTRB(16, 12, 16, 4),
                 child: Text(
                   'For the 15 minutes after each prayer enters, the apps '
                   'you choose will show "Allah Is Calling" with Answer and '
                   'Decline every time you open them.',
-                  style: TextStyle(fontSize: 13, color: Colors.grey),
+                  style: TextStyle(fontSize: 13, color: AppColors.textReadable),
                 ),
               ),
               SwitchListTile(
@@ -1430,6 +1483,60 @@ class _IosAppGuardSectionState extends State<_IosAppGuardSection> {
   }
 }
 
+double _contrastRatio(Color a, Color b) {
+  final la = a.computeLuminance();
+  final lb = b.computeLuminance();
+  return (math.max(la, lb) + 0.05) / (math.min(la, lb) + 0.05);
+}
+
+/// [preferred] when it reads on [background] (4.5 : 1), otherwise white or
+/// black, whichever reads better.
+Color _readableOn(Color background, Color preferred) {
+  if (_contrastRatio(preferred, background) >= 4.5) return preferred;
+  return _contrastRatio(Colors.white, background) >=
+          _contrastRatio(Colors.black, background)
+      ? Colors.white
+      : Colors.black;
+}
+
+/// A "Preview reminder screen" button in the prayer's own colour. The fill is
+/// the accent at 28% over the card, so on a dark theme it is dark; the old
+/// fixed dark label then measured about 1.2 : 1 and could not be read. The
+/// label keeps the prayer's deep colour whenever that reads (4.5 : 1) and
+/// otherwise switches to a tint of the accent, then white or black.
+Widget _previewChip(
+  BuildContext context,
+  PrayerPalette palette,
+  String label,
+  VoidCallback onPressed,
+) {
+  final theme = Theme.of(context);
+  final card = CardTheme.of(context).color ?? theme.colorScheme.surface;
+  final fill = palette.accent.withValues(alpha: 0.28);
+  final shown = Color.alphaBlend(fill, card);
+  final candidates = [
+    palette.deep,
+    Color.lerp(palette.accent, Colors.white, 0.8)!,
+    Colors.white,
+    Colors.black,
+  ];
+  final foreground = candidates.firstWhere(
+    (c) => _contrastRatio(c, shown) >= 4.5,
+    orElse: () => _contrastRatio(Colors.white, shown) >=
+            _contrastRatio(Colors.black, shown)
+        ? Colors.white
+        : Colors.black,
+  );
+  return FilledButton.tonal(
+    onPressed: onPressed,
+    style: FilledButton.styleFrom(
+      backgroundColor: fill,
+      foregroundColor: foreground,
+    ),
+    child: Text(label),
+  );
+}
+
 class _SectionHeader extends StatelessWidget {
   final String text;
 
@@ -1438,7 +1545,7 @@ class _SectionHeader extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Padding(
-      padding: const EdgeInsets.only(left: 4, bottom: 8),
+      padding: const EdgeInsetsDirectional.only(start: 4, bottom: 8),
       child: Text(
         text,
         style: TextStyle(

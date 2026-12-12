@@ -23,7 +23,10 @@ final _store = const FlutterSecureStorage(
   // PERMANENTLY swallow that error on every cold start forever instead of
   // self-healing by wiping the unreadable entry so a fresh login can write
   // a clean one.
-  aOptions: AndroidOptions(encryptedSharedPreferences: true, resetOnError: true),
+  aOptions: AndroidOptions(
+    encryptedSharedPreferences: true,
+    resetOnError: true,
+  ),
   iOptions: IOSOptions(
     accessibility: KeychainAccessibility.first_unlock_this_device,
   ),
@@ -106,7 +109,9 @@ Future<void> _load() async {
     // this catch) most likely means an unreadable/corrupted Keystore entry
     // — logged so this is distinguishable from an ordinary "never logged
     // in" cold start if this ever needs to be measured from device logs.
-    debugPrint('[cookie_helper] secure storage read failed, starting fresh: $e');
+    debugPrint(
+      '[cookie_helper] secure storage read failed, starting fresh: $e',
+    );
     _mem = {};
   }
 }
@@ -175,7 +180,10 @@ class _SecureCookieInterceptor extends Interceptor {
   // Deletion cookies (from logout) look like:
   //   __Secure-next-auth.session-token=; Path=/; Max-Age=0; HttpOnly; ...
 
-  Future<void> _ingestSetCookie(Headers headers, RequestOptions requestOptions) async {
+  Future<void> _ingestSetCookie(
+    Headers headers,
+    RequestOptions requestOptions,
+  ) async {
     final values = headers['set-cookie'];
     if (values == null || values.isEmpty) return;
 

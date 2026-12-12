@@ -14,6 +14,7 @@ import '../utils/id_text.dart';
 
 class ReadTab extends ConsumerStatefulWidget {
   final int partNumber;
+
   /// 0 = Briefing, 1 = Key Facts
   final int initialSection;
   const ReadTab({super.key, required this.partNumber, this.initialSection = 0});
@@ -28,6 +29,7 @@ class _ReadTabState extends ConsumerState<ReadTab> {
   static const _assetIds = ['briefing', 'statement-of-facts'];
 
   final ScrollController _scrollController = ScrollController();
+
   /// Sections already credited this mount (mirrors web TextViewer 10% gate).
   final Set<int> _trackedSections = {};
   bool _briefingTracked = false;
@@ -74,11 +76,33 @@ class _ReadTabState extends ConsumerState<ReadTab> {
     if (assetId == 'briefing' && _briefingTracked) return;
     _trackedSections.add(section);
     if (assetId == 'briefing') _briefingTracked = true;
-    ref.read(progressProvider.notifier).trackAssetOpened(widget.partNumber, assetId);
+    ref
+        .read(progressProvider.notifier)
+        .trackAssetOpened(widget.partNumber, assetId);
   }
 
-  // Built once — the sheet only depends on static AppColors values.
-  static final MarkdownStyleSheet _markdownStyleSheet = MarkdownStyleSheet(
+  // Rebuilt only when the theme changes: AppColors are swapped in place when
+  // the user picks another theme, so a sheet built once for the whole session
+  // would keep the previous theme's text colors (white text on a light page).
+  static MarkdownStyleSheet? _sheet;
+  static int _sheetKey = 0;
+  static MarkdownStyleSheet get _markdownStyleSheet {
+    final key = Object.hash(
+      AppColors.textPrimary,
+      AppColors.textSecondary,
+      AppColors.gold,
+      AppColors.card,
+      AppColors.background,
+      AppColors.border,
+    );
+    if (_sheet == null || key != _sheetKey) {
+      _sheetKey = key;
+      _sheet = _buildMarkdownStyleSheet();
+    }
+    return _sheet!;
+  }
+
+  static MarkdownStyleSheet _buildMarkdownStyleSheet() => MarkdownStyleSheet(
     // Body text
     p: TextStyle(
       color: AppColors.textPrimary,
@@ -94,7 +118,7 @@ class _ReadTabState extends ConsumerState<ReadTab> {
       height: 1.3,
     ),
     h2: TextStyle(
-      color: AppColors.gold,
+      color: AppColors.goldText,
       fontSize: 18,
       fontWeight: FontWeight.w700,
       height: 1.4,
@@ -116,10 +140,7 @@ class _ReadTabState extends ConsumerState<ReadTab> {
       color: AppColors.textPrimary,
       fontWeight: FontWeight.w700,
     ),
-    em: TextStyle(
-      color: AppColors.textSecondary,
-      fontStyle: FontStyle.italic,
-    ),
+    em: TextStyle(color: AppColors.textSecondary, fontStyle: FontStyle.italic),
     // Code
     code: TextStyle(
       color: AppColors.goldLight,
@@ -142,23 +163,18 @@ class _ReadTabState extends ConsumerState<ReadTab> {
     blockquoteDecoration: BoxDecoration(
       color: AppColors.gold.withValues(alpha: 0.05),
       borderRadius: BorderRadius.circular(8),
-      border: Border(
-        left: BorderSide(color: AppColors.gold, width: 3),
+      border: BorderDirectional(
+        start: BorderSide(color: AppColors.gold, width: 3),
       ),
     ),
     blockquotePadding: const EdgeInsets.fromLTRB(16, 10, 16, 10),
     // Lists
-    listBullet: TextStyle(
-      color: AppColors.gold,
-      fontSize: 15,
-    ),
-    listBulletPadding: const EdgeInsets.only(right: 8),
+    listBullet: TextStyle(color: AppColors.goldText, fontSize: 15),
+    listBulletPadding: const EdgeInsets.symmetric(horizontal: 4),
     listIndent: 12,
     // Horizontal rule
     horizontalRuleDecoration: BoxDecoration(
-      border: Border(
-        bottom: BorderSide(color: AppColors.border, width: 1),
-      ),
+      border: Border(bottom: BorderSide(color: AppColors.border, width: 1)),
     ),
     // Spacing — tight enough that a long lesson still reads as one page.
     pPadding: const EdgeInsets.only(bottom: 4),
@@ -205,7 +221,10 @@ class _ReadTabState extends ConsumerState<ReadTab> {
                       },
                       borderRadius: BorderRadius.circular(20),
                       child: Container(
-                        padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 10),
+                        padding: const EdgeInsets.symmetric(
+                          horizontal: 14,
+                          vertical: 10,
+                        ),
                         decoration: BoxDecoration(
                           borderRadius: BorderRadius.circular(20),
                           border: Border.all(
@@ -215,9 +234,13 @@ class _ReadTabState extends ConsumerState<ReadTab> {
                         child: Text(
                           e.value,
                           style: TextStyle(
-                            color: selected ? Colors.black : AppColors.textSecondary,
+                            color: selected
+                                ? AppColors.onGold
+                                : AppColors.textSecondary,
                             fontSize: 13,
-                            fontWeight: selected ? FontWeight.w600 : FontWeight.w400,
+                            fontWeight: selected
+                                ? FontWeight.w600
+                                : FontWeight.w400,
                           ),
                         ),
                       ),
@@ -234,7 +257,8 @@ class _ReadTabState extends ConsumerState<ReadTab> {
           child: contentAsync.when(
             loading: () => _LoadingSkeleton(),
             error: (e, _) => _ErrorView(
-              onRetry: () => ref.invalidate(partContentProvider(widget.partNumber)),
+              onRetry: () =>
+                  ref.invalidate(partContentProvider(widget.partNumber)),
               lang: lang,
             ),
             data: (content) {
@@ -243,7 +267,10 @@ class _ReadTabState extends ConsumerState<ReadTab> {
                   : content.statementOfFactsText;
 
               if (text == null || text.isEmpty) {
-                return _EmptySection(section: sections[_activeSection], lang: lang);
+                return _EmptySection(
+                  section: sections[_activeSection],
+                  lang: lang,
+                );
               }
 
               final shown = prepareIndonesianText(lang, text);
@@ -285,10 +312,7 @@ String _prepareLesson(String lang, String text) {
   var next = text;
   if (lang == 'id') {
     next = next
-        .replaceAll(
-          'khitan Nabi SAW',
-          'Nabi menyendiri untuk beribadah',
-        )
+        .replaceAll('khitan Nabi SAW', 'Nabi menyendiri untuk beribadah')
         .replaceAll('muncullah bidadari', 'datanglah Malaikat Jibril')
         .replaceAll('melihat bidadari', 'melihat Malaikat Jibril')
         .replaceAll('## AKU AKU AKU.', '## III.')
@@ -331,11 +355,13 @@ String _labelsAsHeadings(String source) {
   final nested = RegExp(r'^\s{2,}[-*]\s+');
   while (i < lines.length) {
     final match = labelLine.firstMatch(lines[i]);
-    final hasNested = match != null &&
-        i + 1 < lines.length &&
-        nested.hasMatch(lines[i + 1]);
+    final hasNested =
+        match != null && i + 1 < lines.length && nested.hasMatch(lines[i + 1]);
     if (match != null && hasNested) {
-      final title = match.group(1)!.replaceFirst(RegExp(r'\s*:-?\s*$'), '').trim();
+      final title = match
+          .group(1)!
+          .replaceFirst(RegExp(r'\s*:-?\s*$'), '')
+          .trim();
       out.add('');
       out.add('### $title');
       out.add('');
@@ -397,7 +423,10 @@ class _LessonNotes extends StatefulWidget {
 
 class _LessonNotesState extends State<_LessonNotes> {
   late List<_LessonSection> _sections = _splitSections(widget.text);
-  late List<GlobalKey> _keys = List.generate(_sections.length, (_) => GlobalKey());
+  late List<GlobalKey> _keys = List.generate(
+    _sections.length,
+    (_) => GlobalKey(),
+  );
 
   @override
   void didUpdateWidget(covariant _LessonNotes oldWidget) {
@@ -444,12 +473,16 @@ class _LessonNotesState extends State<_LessonNotes> {
                 child: Row(
                   mainAxisSize: MainAxisSize.min,
                   children: [
-                    Icon(Icons.format_list_bulleted, size: 18, color: AppColors.gold),
+                    Icon(
+                      Icons.format_list_bulleted,
+                      size: 18,
+                      color: AppColors.gold,
+                    ),
                     const SizedBox(width: 6),
                     Text(
                       t(widget.lang, 'jumpToSection'),
                       style: TextStyle(
-                        color: AppColors.gold,
+                        color: AppColors.goldText,
                         fontSize: 13,
                         fontWeight: FontWeight.w600,
                       ),
@@ -496,17 +529,22 @@ class _LoadingSkeleton extends StatelessWidget {
         padding: const EdgeInsets.all(20),
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
-          children: List.generate(8, (i) => Padding(
-            padding: const EdgeInsets.only(bottom: 12),
-            child: Container(
-              height: 16,
-              width: i.isEven ? double.infinity : MediaQuery.of(context).size.width * 0.75,
-              decoration: BoxDecoration(
-                color: Colors.white,
-                borderRadius: BorderRadius.circular(4),
+          children: List.generate(
+            8,
+            (i) => Padding(
+              padding: const EdgeInsets.only(bottom: 12),
+              child: Container(
+                height: 16,
+                width: i.isEven
+                    ? double.infinity
+                    : MediaQuery.of(context).size.width * 0.75,
+                decoration: BoxDecoration(
+                  color: Colors.white,
+                  borderRadius: BorderRadius.circular(4),
+                ),
               ),
             ),
-          )),
+          ),
         ),
       ),
     );
@@ -524,10 +562,12 @@ class _ErrorView extends StatelessWidget {
       child: Column(
         mainAxisAlignment: MainAxisAlignment.center,
         children: [
-          Icon(Icons.error_outline, size: 48, color: AppColors.textMuted),
+          Icon(Icons.error_outline, size: 48, color: AppColors.textReadable),
           const SizedBox(height: 12),
-          Text(t(lang, 'failedToLoadContent'),
-            style: TextStyle(color: AppColors.textSecondary)),
+          Text(
+            t(lang, 'failedToLoadContent'),
+            style: TextStyle(color: AppColors.textSecondary),
+          ),
           const SizedBox(height: 16),
           OutlinedButton(onPressed: onRetry, child: Text(t(lang, 'retry'))),
         ],
@@ -624,17 +664,19 @@ class _KeyFactsList extends StatelessWidget {
                 Container(
                   width: 26,
                   height: 26,
-                  margin: const EdgeInsets.only(top: 1, right: 12),
+                  margin: const EdgeInsetsDirectional.only(top: 1, end: 12),
                   decoration: BoxDecoration(
                     color: AppColors.gold.withValues(alpha: 0.12),
                     shape: BoxShape.circle,
-                    border: Border.all(color: AppColors.gold.withValues(alpha: 0.3)),
+                    border: Border.all(
+                      color: AppColors.gold.withValues(alpha: 0.3),
+                    ),
                   ),
                   child: Center(
                     child: Text(
                       '${i + 1}',
                       style: TextStyle(
-                        color: AppColors.gold,
+                        color: AppColors.goldText,
                         fontSize: 11,
                         fontWeight: FontWeight.w700,
                       ),
@@ -663,10 +705,12 @@ class _EmptySection extends StatelessWidget {
       child: Column(
         mainAxisAlignment: MainAxisAlignment.center,
         children: [
-          Icon(Icons.article_outlined, size: 48, color: AppColors.textMuted),
+          Icon(Icons.article_outlined, size: 48, color: AppColors.textReadable),
           const SizedBox(height: 12),
-          Text(tv(lang, 'sectionNotAvailable', {'section': section}),
-            style: TextStyle(color: AppColors.textSecondary)),
+          Text(
+            tv(lang, 'sectionNotAvailable', {'section': section}),
+            style: TextStyle(color: AppColors.textSecondary),
+          ),
         ],
       ),
     );

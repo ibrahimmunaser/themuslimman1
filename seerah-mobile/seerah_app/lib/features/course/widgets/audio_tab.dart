@@ -1,3 +1,5 @@
+import 'dart:async';
+
 import 'package:flutter/material.dart' hide Text;
 import 'package:seerah_app/core/widgets/localized_text.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
@@ -12,7 +14,12 @@ class AudioTab extends ConsumerStatefulWidget {
   final String audioUrl;
   final int partNumber;
   final String? partTitle;
-  const AudioTab({super.key, required this.audioUrl, required this.partNumber, this.partTitle});
+  const AudioTab({
+    super.key,
+    required this.audioUrl,
+    required this.partNumber,
+    this.partTitle,
+  });
 
   @override
   ConsumerState<AudioTab> createState() => _AudioTabState();
@@ -20,7 +27,8 @@ class AudioTab extends ConsumerStatefulWidget {
 
 const _kSpeeds = [0.75, 1.0, 1.25, 1.5, 2.0];
 
-class _AudioTabState extends ConsumerState<AudioTab> with WidgetsBindingObserver {
+class _AudioTabState extends ConsumerState<AudioTab>
+    with WidgetsBindingObserver {
   VideoPlayerController? _ctrl;
   bool _loading = true;
   String? _error;
@@ -54,7 +62,8 @@ class _AudioTabState extends ConsumerState<AudioTab> with WidgetsBindingObserver
   // silently draining battery/data with no controls, matching video_tab.dart.
   @override
   void didChangeAppLifecycleState(AppLifecycleState state) {
-    if (state == AppLifecycleState.inactive || state == AppLifecycleState.paused) {
+    if (state == AppLifecycleState.inactive ||
+        state == AppLifecycleState.paused) {
       _ctrl?.pause();
     }
   }
@@ -69,7 +78,10 @@ class _AudioTabState extends ConsumerState<AudioTab> with WidgetsBindingObserver
     if (oldWidget.audioUrl != widget.audioUrl) {
       _currentUrl = widget.audioUrl;
       _disposeController();
-      setState(() { _loading = true; _error = null; });
+      setState(() {
+        _loading = true;
+        _error = null;
+      });
       _init();
     }
   }
@@ -101,21 +113,31 @@ class _AudioTabState extends ConsumerState<AudioTab> with WidgetsBindingObserver
         return;
       }
       _ctrl = ctrl;
+      // Keep the chosen speed across Retry / URL change: the new controller
+      // starts at 1x while the speed chips still show the earlier choice.
+      if (_speed != 1.0) unawaited(ctrl.setPlaybackSpeed(_speed));
       _ctrl!.addListener(_onControllerTick);
-      ref.read(progressProvider.notifier).trackAssetOpened(widget.partNumber, 'audio');
+      ref
+          .read(progressProvider.notifier)
+          .trackAssetOpened(widget.partNumber, 'audio');
       setState(() => _loading = false);
     } catch (_) {
       if (!mounted || gen != _initGen) {
         // Stale attempt failed after being superseded — clean up only what
         // WE created locally; the shared fields belong to a newer call now.
-        try { await ctrl?.dispose(); } catch (_) {}
+        try {
+          await ctrl?.dispose();
+        } catch (_) {}
         return;
       }
       // initialize() can throw after partially constructing the platform
       // player — without disposing here, that controller is orphaned since
       // nothing else references it once this function returns.
       _disposeController();
-      setState(() { _loading = false; _error = t(ref.read(courseLangProvider), 'couldNotLoadAudio'); });
+      setState(() {
+        _loading = false;
+        _error = t(ref.read(courseLangProvider), 'couldNotLoadAudio');
+      });
     }
   }
 
@@ -156,10 +178,15 @@ class _AudioTabState extends ConsumerState<AudioTab> with WidgetsBindingObserver
   // problem (a 403 on a signed R2 URL past its short TTL).
   Future<void> _retryWithFreshUrl() async {
     _disposeController();
-    setState(() { _loading = true; _error = null; });
+    setState(() {
+      _loading = true;
+      _error = null;
+    });
     try {
       ref.invalidate(partAssetsProvider(widget.partNumber));
-      final assets = await ref.read(partAssetsProvider(widget.partNumber).future);
+      final assets = await ref.read(
+        partAssetsProvider(widget.partNumber).future,
+      );
       final freshUrl = assets.audioUrl;
       if (!mounted) return;
       if (freshUrl == null || freshUrl.isEmpty) {
@@ -213,11 +240,13 @@ class _AudioTabState extends ConsumerState<AudioTab> with WidgetsBindingObserver
           child: Column(
             mainAxisAlignment: MainAxisAlignment.center,
             children: [
-              Icon(Icons.headphones, size: 64, color: AppColors.textMuted),
+              Icon(Icons.headphones, size: 64, color: AppColors.textReadable),
               const SizedBox(height: 16),
-              Text(_error ?? t(lang, 'audioUnavailable'),
+              Text(
+                _error ?? t(lang, 'audioUnavailable'),
                 style: TextStyle(color: AppColors.textSecondary),
-                textAlign: TextAlign.center),
+                textAlign: TextAlign.center,
+              ),
               const SizedBox(height: 24),
               OutlinedButton.icon(
                 onPressed: _retryWithFreshUrl,
@@ -234,7 +263,9 @@ class _AudioTabState extends ConsumerState<AudioTab> with WidgetsBindingObserver
     final pos = ctrl.value.position;
     final dur = ctrl.value.duration;
     final isPlaying = ctrl.value.isPlaying;
-    final progress = dur.inMilliseconds > 0 ? pos.inMilliseconds / dur.inMilliseconds : 0.0;
+    final progress = dur.inMilliseconds > 0
+        ? pos.inMilliseconds / dur.inMilliseconds
+        : 0.0;
 
     return Center(
       child: SingleChildScrollView(
@@ -257,9 +288,15 @@ class _AudioTabState extends ConsumerState<AudioTab> with WidgetsBindingObserver
                     AppColors.gold.withValues(alpha: 0.06),
                   ],
                 ),
-                border: Border.all(color: AppColors.gold.withValues(alpha: 0.3)),
+                border: Border.all(
+                  color: AppColors.gold.withValues(alpha: 0.3),
+                ),
               ),
-              child: Icon(Icons.headphones_rounded, color: AppColors.gold, size: 72),
+              child: Icon(
+                Icons.headphones_rounded,
+                color: AppColors.gold,
+                size: 72,
+              ),
             ),
 
             const SizedBox(height: 32),
@@ -267,14 +304,20 @@ class _AudioTabState extends ConsumerState<AudioTab> with WidgetsBindingObserver
             // Title
             Text(
               widget.partTitle ?? t(lang, 'audioLessonTitle'),
-              style: TextStyle(color: AppColors.textPrimary, fontSize: 20, fontWeight: FontWeight.w700),
+              style: TextStyle(
+                color: AppColors.textPrimary,
+                fontSize: 20,
+                fontWeight: FontWeight.w700,
+              ),
               textAlign: TextAlign.center,
               maxLines: 2,
               overflow: TextOverflow.ellipsis,
             ),
             const SizedBox(height: 4),
-            Text(t(lang, 'audioLessonListenGo'),
-              style: TextStyle(color: AppColors.textSecondary, fontSize: 13)),
+            Text(
+              t(lang, 'audioLessonListenGo'),
+              style: TextStyle(color: AppColors.textSecondary, fontSize: 13),
+            ),
 
             const SizedBox(height: 32),
 
@@ -292,7 +335,9 @@ class _AudioTabState extends ConsumerState<AudioTab> with WidgetsBindingObserver
                   child: Slider(
                     value: progress.clamp(0.0, 1.0),
                     onChanged: (v) {
-                      final seek = Duration(milliseconds: (v * dur.inMilliseconds).round());
+                      final seek = Duration(
+                        milliseconds: (v * dur.inMilliseconds).round(),
+                      );
                       ctrl.seekTo(seek);
                     },
                   ),
@@ -302,8 +347,20 @@ class _AudioTabState extends ConsumerState<AudioTab> with WidgetsBindingObserver
                   child: Row(
                     mainAxisAlignment: MainAxisAlignment.spaceBetween,
                     children: [
-                      Text(_fmt(pos), style: TextStyle(color: AppColors.textMuted, fontSize: 12)),
-                      Text(_fmt(dur), style: TextStyle(color: AppColors.textMuted, fontSize: 12)),
+                      Text(
+                        _fmt(pos),
+                        style: TextStyle(
+                          color: AppColors.textReadable,
+                          fontSize: 12,
+                        ),
+                      ),
+                      Text(
+                        _fmt(dur),
+                        style: TextStyle(
+                          color: AppColors.textReadable,
+                          fontSize: 12,
+                        ),
+                      ),
                     ],
                   ),
                 ),
@@ -318,8 +375,13 @@ class _AudioTabState extends ConsumerState<AudioTab> with WidgetsBindingObserver
               children: [
                 // Rewind 15s
                 IconButton(
-                  onPressed: () => ctrl.seekTo(pos - const Duration(seconds: 15)),
-                  icon: Icon(Icons.replay_rounded, size: 32, color: AppColors.textSecondary),
+                  onPressed: () =>
+                      ctrl.seekTo(pos - const Duration(seconds: 15)),
+                  icon: Icon(
+                    Icons.replay_rounded,
+                    size: 32,
+                    color: AppColors.textSecondary,
+                  ),
                   tooltip: t(lang, 'rewind15'),
                 ),
                 const SizedBox(width: 16),
@@ -348,8 +410,10 @@ class _AudioTabState extends ConsumerState<AudioTab> with WidgetsBindingObserver
                           width: 64,
                           height: 64,
                           child: Icon(
-                            isPlaying ? Icons.pause_rounded : Icons.play_arrow_rounded,
-                            color: Colors.black,
+                            isPlaying
+                                ? Icons.pause_rounded
+                                : Icons.play_arrow_rounded,
+                            color: AppColors.onGold,
                             size: 36,
                           ),
                         ),
@@ -360,8 +424,13 @@ class _AudioTabState extends ConsumerState<AudioTab> with WidgetsBindingObserver
                 const SizedBox(width: 16),
                 // Forward 15s
                 IconButton(
-                  onPressed: () => ctrl.seekTo(pos + const Duration(seconds: 15)),
-                  icon: Icon(Icons.fast_forward_rounded, size: 32, color: AppColors.textSecondary),
+                  onPressed: () =>
+                      ctrl.seekTo(pos + const Duration(seconds: 15)),
+                  icon: Icon(
+                    Icons.fast_forward_rounded,
+                    size: 32,
+                    color: AppColors.textSecondary,
+                  ),
                   tooltip: t(lang, 'forward15'),
                 ),
               ],
@@ -391,13 +460,20 @@ class _AudioTabState extends ConsumerState<AudioTab> with WidgetsBindingObserver
                       onTap: () => _setSpeed(speed),
                       borderRadius: BorderRadius.circular(20),
                       child: Padding(
-                        padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 7),
+                        padding: const EdgeInsets.symmetric(
+                          horizontal: 12,
+                          vertical: 7,
+                        ),
                         child: Text(
                           '${speed == speed.truncateToDouble() ? speed.toInt() : speed}×',
                           style: TextStyle(
-                            color: selected ? Colors.black : AppColors.textSecondary,
+                            color: selected
+                                ? AppColors.onGold
+                                : AppColors.textSecondary,
                             fontSize: 13,
-                            fontWeight: selected ? FontWeight.w700 : FontWeight.w500,
+                            fontWeight: selected
+                                ? FontWeight.w700
+                                : FontWeight.w500,
                           ),
                         ),
                       ),

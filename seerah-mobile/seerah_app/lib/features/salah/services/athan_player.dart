@@ -36,10 +36,9 @@ class AthanPlayer {
       final player = _player ??= AudioPlayer();
       // AthanSound.assetPath is "assets/audio/…" (matches pubspec); the
       // audioplayers AssetSource root is implicitly "assets/", so strip it.
-      final assetPath =
-          sound == null
-              ? _defaultAssetPath
-              : sound.assetPath.replaceFirst('assets/', '');
+      final assetPath = sound == null
+          ? _defaultAssetPath
+          : sound.assetPath.replaceFirst('assets/', '');
       await player.setReleaseMode(ReleaseMode.stop);
       await player.play(AssetSource(assetPath));
     } catch (e) {

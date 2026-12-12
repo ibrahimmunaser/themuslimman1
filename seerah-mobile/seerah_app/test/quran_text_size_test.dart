@@ -54,7 +54,8 @@ void main() {
 
   test('a translation follows its own reading direction', () {
     for (final option in kCourseLangOptions) {
-      final rtl = option.code == 'ar' || option.code == 'ur' || option.code == 'fa';
+      final rtl =
+          option.code == 'ar' || option.code == 'ur' || option.code == 'fa';
       expect(
         quranTranslationDirection(option.code),
         rtl ? TextDirection.rtl : TextDirection.ltr,
@@ -102,12 +103,17 @@ void main() {
     await tester.pump();
 
     expect(
-      tester.widget<Text>(find.byKey(const ValueKey('quran-text-preview-arabic'))).style!.fontSize,
+      tester
+          .widget<Text>(find.byKey(const ValueKey('quran-text-preview-arabic')))
+          .style!
+          .fontSize,
       24,
     );
     expect(
       tester
-          .widget<Text>(find.byKey(const ValueKey('quran-text-preview-translation')))
+          .widget<Text>(
+            find.byKey(const ValueKey('quran-text-preview-translation')),
+          )
           .style!
           .fontSize,
       15,
@@ -116,12 +122,17 @@ void main() {
     await tester.tap(find.byKey(const ValueKey('quran-arabic-larger')));
     await tester.pump();
     expect(
-      tester.widget<Text>(find.byKey(const ValueKey('quran-text-preview-arabic'))).style!.fontSize,
+      tester
+          .widget<Text>(find.byKey(const ValueKey('quran-text-preview-arabic')))
+          .style!
+          .fontSize,
       closeTo(24 * 1.1, 0.01),
     );
     expect(
       tester
-          .widget<Text>(find.byKey(const ValueKey('quran-text-preview-translation')))
+          .widget<Text>(
+            find.byKey(const ValueKey('quran-text-preview-translation')),
+          )
           .style!
           .fontSize,
       15,
@@ -136,7 +147,9 @@ void main() {
     expect(tester.takeException(), isNull);
   });
 
-  testWidgets('the sheet fits a narrow screen in every direction', (tester) async {
+  testWidgets('the sheet fits a narrow screen in every direction', (
+    tester,
+  ) async {
     tester.view.physicalSize = const Size(320, 568);
     tester.view.devicePixelRatio = 1;
     addTearDown(tester.view.reset);
@@ -160,9 +173,17 @@ void main() {
     }
   });
 
-  testWidgets('a verse still fits when both sizes are at their ends', (tester) async {
-    const metrics = QuranReadingMetrics(arabicScale: 1.6, translationScale: 0.8);
-    const flipped = QuranReadingMetrics(arabicScale: 0.8, translationScale: 1.6);
+  testWidgets('a verse still fits when both sizes are at their ends', (
+    tester,
+  ) async {
+    const metrics = QuranReadingMetrics(
+      arabicScale: 1.6,
+      translationScale: 0.8,
+    );
+    const flipped = QuranReadingMetrics(
+      arabicScale: 0.8,
+      translationScale: 1.6,
+    );
     final themes = [
       kAppThemeOptions.firstWhere((theme) => theme.id == 'blackGold'),
       kAppThemeOptions.firstWhere((theme) => theme.id == 'ivoryForest'),
@@ -198,8 +219,12 @@ void main() {
 
 Widget _sheet({
   required String lang,
-  required void Function(QuranFontOption font, double arabic, double translation)
-      onChanged,
+  required void Function(
+    QuranFontOption font,
+    double arabic,
+    double translation,
+  )
+  onChanged,
   double arabicScale = 1,
   double translationScale = 1,
   double textScale = 1.3,
@@ -259,16 +284,18 @@ Widget _reader({
     ],
     child: MaterialApp(
       locale: Locale(lang),
-      supportedLocales: [for (final option in kCourseLangOptions) Locale(option.code)],
+      supportedLocales: [
+        for (final option in kCourseLangOptions) Locale(option.code),
+      ],
       localizationsDelegates: const [
         GlobalMaterialLocalizations.delegate,
         GlobalWidgetsLocalizations.delegate,
         GlobalCupertinoLocalizations.delegate,
       ],
       builder: (context, child) => MediaQuery(
-        data: MediaQuery.of(context).copyWith(
-          textScaler: TextScaler.linear(textScale),
-        ),
+        data: MediaQuery.of(
+          context,
+        ).copyWith(textScaler: TextScaler.linear(textScale)),
         child: child!,
       ),
       home: SurahReaderScreen(

@@ -78,13 +78,22 @@ class PrayerSettingsRepository {
   List<DuaPerson> loadDuaPeople() {
     final raw = _prefs.getString(_duaPeopleKey);
     if (raw == null) return [];
+    final List<dynamic> list;
     try {
-      return (jsonDecode(raw) as List<dynamic>)
-          .map((e) => DuaPerson.fromJson(e as Map<String, dynamic>))
-          .toList();
+      list = jsonDecode(raw) as List<dynamic>;
     } catch (_) {
       return [];
     }
+    // One unreadable person is skipped; the others stay.
+    final people = <DuaPerson>[];
+    for (final item in list) {
+      try {
+        people.add(DuaPerson.fromJson(item as Map<String, dynamic>));
+      } catch (_) {
+        continue;
+      }
+    }
+    return people;
   }
 
   /// People saved before each one had their own du'a choice take the
@@ -92,16 +101,26 @@ class PrayerSettingsRepository {
   Future<void> givePeopleTheirOwnDuaMode(DuaDisplayMode shared) async {
     final raw = _prefs.getString(_duaPeopleKey);
     if (raw == null) return;
-    final list = jsonDecode(raw) as List<dynamic>;
+    final List<dynamic> list;
+    try {
+      list = jsonDecode(raw) as List<dynamic>;
+    } catch (_) {
+      return;
+    }
     var changed = false;
     final people = <DuaPerson>[];
     for (final item in list) {
-      final map = Map<String, dynamic>.from(item as Map);
-      if (map['displayMode'] == null) {
-        map['displayMode'] = shared.name;
+      try {
+        final map = Map<String, dynamic>.from(item as Map);
+        if (map['displayMode'] == null) {
+          map['displayMode'] = shared.name;
+          changed = true;
+        }
+        people.add(DuaPerson.fromJson(map));
+      } catch (_) {
+        // Same rule as loadDuaPeople: an unreadable person is dropped.
         changed = true;
       }
-      people.add(DuaPerson.fromJson(map));
     }
     if (changed) await saveDuaPeople(people);
   }
@@ -185,8 +204,9 @@ class PrayerSettingsRepository {
   ) async {
     final map = _loadCompletionsRaw();
     final key = _dateKey(localDate);
-    final existing =
-        (map[key] as List<dynamic>? ?? const []).cast<String>().toSet();
+    final existing = (map[key] as List<dynamic>? ?? const [])
+        .cast<String>()
+        .toSet();
     existing.add(prayer.name);
     map[key] = existing.toList();
 
@@ -204,8 +224,9 @@ class PrayerSettingsRepository {
   ) async {
     final map = _loadCompletionsRaw();
     final key = _dateKey(localDate);
-    final existing =
-        (map[key] as List<dynamic>? ?? const []).cast<String>().toSet();
+    final existing = (map[key] as List<dynamic>? ?? const [])
+        .cast<String>()
+        .toSet();
     if (!existing.remove(prayer.name)) return;
     map[key] = existing.toList();
     await _prefs.setString(_completionsKey, jsonEncode(map));

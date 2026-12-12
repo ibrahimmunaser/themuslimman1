@@ -51,6 +51,7 @@ class _DuaSearchScreenState extends ConsumerState<DuaSearchScreen> {
           onChanged: (v) => setState(() => _query = v),
           decoration: InputDecoration(
             hintText: translateSalah(lang, 'Search du\u2019as\u2026'),
+            hintStyle: TextStyle(color: AppColors.textReadable),
             border: InputBorder.none,
           ),
         ),
@@ -59,7 +60,7 @@ class _DuaSearchScreenState extends ConsumerState<DuaSearchScreen> {
           ? Center(
               child: Text(
                 'Start typing to search',
-                style: TextStyle(color: AppColors.textMuted),
+                style: TextStyle(color: AppColors.textReadable),
               ),
             )
           : results.isEmpty
@@ -68,7 +69,7 @@ class _DuaSearchScreenState extends ConsumerState<DuaSearchScreen> {
                 'No matches yet \u2014 we\u2019re still building out the full '
                 'collection.',
                 textAlign: TextAlign.center,
-                style: TextStyle(color: AppColors.textMuted),
+                style: TextStyle(color: AppColors.textReadable),
               ),
             )
           : ListView.separated(
@@ -90,7 +91,10 @@ class _DuaSearchScreenState extends ConsumerState<DuaSearchScreen> {
                     ),
                     subtitle: Text(
                       localizeDuaSource(lang, e.source),
-                      style: TextStyle(fontSize: 12.5, color: AppColors.textMuted),
+                      style: TextStyle(
+                        fontSize: 12.5,
+                        color: AppColors.textReadable,
+                      ),
                     ),
                     onTap: () => Navigator.of(context).push(
                       MaterialPageRoute(

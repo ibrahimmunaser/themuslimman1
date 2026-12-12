@@ -44,7 +44,7 @@ class DuaSectionCategoriesScreen extends ConsumerWidget {
               ),
               subtitle: Text(
                 tv(lang, 'nTopics', {'n': category.subcategories.length}),
-                style: TextStyle(fontSize: 12.5, color: AppColors.textMuted),
+                style: TextStyle(fontSize: 12.5, color: AppColors.textReadable),
               ),
               trailing: Icon(
                 Icons.chevron_right_rounded,
@@ -102,7 +102,7 @@ class DuaSectionsScreen extends ConsumerWidget {
               ),
               subtitle: Text(
                 tv(lang, 'nCategories', {'n': section.categories.length}),
-                style: TextStyle(fontSize: 12.5, color: AppColors.textMuted),
+                style: TextStyle(fontSize: 12.5, color: AppColors.textReadable),
               ),
               trailing: Icon(
                 Icons.chevron_right_rounded,

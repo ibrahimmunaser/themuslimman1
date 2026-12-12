@@ -29,8 +29,9 @@ void main() {
   });
 
   for (final lang in ['id', 'zh', 'ur', 'fr']) {
-    testWidgets('$lang shows Arabic, English and the English-fallback line',
-        (tester) async {
+    testWidgets('$lang shows Arabic, English and the English-fallback line', (
+      tester,
+    ) async {
       await pumpReading(tester, lang);
       final entry = duaEntryById('myself_short_opening')!;
       expect(find.text(entry.arabic), findsOneWidget);
@@ -40,8 +41,10 @@ void main() {
         findsOneWidget,
         reason: 'the fallback must be labelled in the reader\'s language',
       );
-      expect(find.byKey(const ValueKey('dua-reading-english-fallback')),
-          findsOneWidget);
+      expect(
+        find.byKey(const ValueKey('dua-reading-english-fallback')),
+        findsOneWidget,
+      );
       expect(find.text(t(lang, 'duaMyselfNeedsReview')), findsNothing);
     });
   }

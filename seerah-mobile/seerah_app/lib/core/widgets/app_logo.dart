@@ -14,11 +14,7 @@ class AppLogo extends ConsumerWidget {
   final double size;
   final double borderRadius;
 
-  const AppLogo({
-    super.key,
-    this.size = 48,
-    this.borderRadius = 12,
-  });
+  const AppLogo({super.key, this.size = 48, this.borderRadius = 12});
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {

@@ -65,7 +65,8 @@ class ImanHeartDay {
 
   int get salahPoints => prayerCount * ImanHeartRules.perPrayer;
   int get quranPoints => _limited(verseCount * ImanHeartRules.perVerse);
-  int get tasbeehPoints => _limited(roundCount * ImanHeartRules.perTasbeehRound);
+  int get tasbeehPoints =>
+      _limited(roundCount * ImanHeartRules.perTasbeehRound);
   int get seerahPoints => _limited(lessonCount * ImanHeartRules.perLesson);
   int get duaPoints => _limited(duaCount * ImanHeartRules.perDuaPerson);
 

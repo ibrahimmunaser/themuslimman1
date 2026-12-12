@@ -27,6 +27,7 @@ class _FakeScheduler implements NotificationScheduler {
     bool audible = true,
     bool vibrate = false,
     bool playsAthan = false,
+    DateTime? visibleUntil,
   }) async {
     primaries.add((prayer: prayer, at: scheduledAt, callStyle: callStyle));
     return const PrimaryReminderOutcome.notification();
@@ -40,6 +41,7 @@ class _FakeScheduler implements NotificationScheduler {
     required bool callStyle,
     bool audible = true,
     bool vibrate = false,
+    DateTime? visibleUntil,
   }) async {
     followUps.add((prayer: prayer, at: scheduledAt, callStyle: callStyle));
   }
@@ -58,6 +60,7 @@ class _FakeScheduler implements NotificationScheduler {
     bool callStyle = false,
     bool audible = true,
     bool vibrate = false,
+    DateTime? visibleUntil,
   }) async {}
 
   @override
@@ -146,21 +149,27 @@ void main() {
     expect(fake.primaries, isNotEmpty);
     for (final primary in fake.primaries) {
       final match = calculated.any(
-        (time) => time.millisecondsSinceEpoch == primary.at.millisecondsSinceEpoch,
+        (time) =>
+            time.millisecondsSinceEpoch == primary.at.millisecondsSinceEpoch,
       );
       expect(match, isTrue, reason: '${primary.prayer} at ${primary.at}');
       expect(primary.callStyle, isTrue);
     }
 
     for (final followUp in fake.followUps) {
-      final prayerAt = followUp.at.subtract(PrayerSchedulerService.followUpDelay);
+      final prayerAt = followUp.at.subtract(
+        PrayerSchedulerService.followUpDelay,
+      );
       final hasPrayer = calculated.any(
-        (time) => time.millisecondsSinceEpoch == prayerAt.millisecondsSinceEpoch,
+        (time) =>
+            time.millisecondsSinceEpoch == prayerAt.millisecondsSinceEpoch,
       );
       expect(hasPrayer, isTrue, reason: '${followUp.prayer} follow-up');
       expect(followUp.callStyle, isTrue);
       expect(
-        scheduled.any((r) => r.kind == ReminderKind.followUp && r.prayer == followUp.prayer),
+        scheduled.any(
+          (r) => r.kind == ReminderKind.followUp && r.prayer == followUp.prayer,
+        ),
         isTrue,
       );
     }
@@ -176,10 +185,7 @@ void main() {
       const Duration(seconds: 4),
     );
     expect(
-      AppController.prayerWatchDelay(
-        prayerAt: prayerAt,
-        now: prayerAt,
-      ),
+      AppController.prayerWatchDelay(prayerAt: prayerAt, now: prayerAt),
       const Duration(seconds: 2),
     );
     expect(
@@ -195,7 +201,9 @@ void main() {
     final now = DateTime.utc(2026, 1, 15, 12);
     final (service, fake, repo) = await _build(_nyc, now);
     await service.rescheduleAll(_nyc);
-    final before = fake.followUps.where((f) => f.prayer == SalahPrayer.dhuhr).length;
+    final before = fake.followUps
+        .where((f) => f.prayer == SalahPrayer.dhuhr)
+        .length;
     expect(before, greaterThan(0));
 
     final location = tz.getLocation('America/New_York');
@@ -230,37 +238,47 @@ void main() {
     }
   });
 
-  test('declining or completing a prayer also blocks its follow-up call', () async {
-    final now = DateTime.utc(2026, 1, 15, 12);
-    final (service, fake, repo) = await _build(_nyc, now);
-    final location = tz.getLocation('America/New_York');
-    final day = PrayerTimeService().calculateForDate(
-      _nyc,
-      tz.TZDateTime.from(now, location),
-    );
+  test(
+    'declining or completing a prayer also blocks its follow-up call',
+    () async {
+      final now = DateTime.utc(2026, 1, 15, 12);
+      final (service, fake, repo) = await _build(_nyc, now);
+      final location = tz.getLocation('America/New_York');
+      final day = PrayerTimeService().calculateForDate(
+        _nyc,
+        tz.TZDateTime.from(now, location),
+      );
 
-    await repo.savePrayerResponse(
-      day.timeFor(SalahPrayer.asr),
-      SalahPrayer.asr,
-      PrayerResponseState.declined,
-      DateTime.now(),
-    );
-    await repo.savePrayerCompletion(day.timeFor(SalahPrayer.maghrib), SalahPrayer.maghrib);
-    await service.rescheduleAll(_nyc);
+      await repo.savePrayerResponse(
+        day.timeFor(SalahPrayer.asr),
+        SalahPrayer.asr,
+        PrayerResponseState.declined,
+        DateTime.now(),
+      );
+      await repo.savePrayerCompletion(
+        day.timeFor(SalahPrayer.maghrib),
+        SalahPrayer.maghrib,
+      );
+      await service.rescheduleAll(_nyc);
 
-    expect(
-      fake.followUps.where((f) => f.prayer == SalahPrayer.asr && f.at.day == 15),
-      isEmpty,
-    );
-    expect(
-      fake.followUps.where(
-        (f) => f.prayer == SalahPrayer.maghrib && f.at.day == 15,
-      ),
-      isEmpty,
-    );
-    expect(
-      fake.followUps.where((f) => f.prayer == SalahPrayer.isha && f.at.day == 15),
-      isNotEmpty,
-    );
-  });
+      expect(
+        fake.followUps.where(
+          (f) => f.prayer == SalahPrayer.asr && f.at.day == 15,
+        ),
+        isEmpty,
+      );
+      expect(
+        fake.followUps.where(
+          (f) => f.prayer == SalahPrayer.maghrib && f.at.day == 15,
+        ),
+        isEmpty,
+      );
+      expect(
+        fake.followUps.where(
+          (f) => f.prayer == SalahPrayer.isha && f.at.day == 15,
+        ),
+        isNotEmpty,
+      );
+    },
+  );
 }

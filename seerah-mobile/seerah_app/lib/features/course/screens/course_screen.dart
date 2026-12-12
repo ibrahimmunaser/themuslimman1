@@ -258,7 +258,7 @@ class _EraSectionState extends State<_EraSection> {
                           'n': widget.parts.length,
                         }),
                         style: TextStyle(
-                          color: color,
+                          color: AppColors.textOn(color),
                           fontSize: 12,
                           fontWeight: FontWeight.w500,
                         ),
@@ -271,7 +271,7 @@ class _EraSectionState extends State<_EraSection> {
                   duration: const Duration(milliseconds: 200),
                   child: Icon(
                     Icons.keyboard_arrow_down,
-                    color: AppColors.textMuted,
+                    color: AppColors.textReadable,
                     size: 22,
                   ),
                 ),

@@ -7,7 +7,6 @@ import '../../../core/providers/part_provider.dart';
 import '../../../core/providers/progress_provider.dart';
 import '../../../core/theme/app_colors.dart';
 import '../../../l10n/app_strings.dart';
-import '../utils/id_text.dart';
 
 class QuizTab extends ConsumerStatefulWidget {
   final int partNumber;
@@ -69,7 +68,11 @@ class _QuizTabState extends ConsumerState<QuizTab> {
     if (_busy) return;
     _busy = true;
     if (_currentQ < questions.length - 1) {
-      setState(() { _currentQ++; _selected = null; _submitted = false; });
+      setState(() {
+        _currentQ++;
+        _selected = null;
+        _submitted = false;
+      });
       WidgetsBinding.instance.addPostFrameCallback((_) {
         if (mounted) _busy = false;
       });
@@ -80,13 +83,18 @@ class _QuizTabState extends ConsumerState<QuizTab> {
       final pct = questions.isEmpty
           ? 0
           : (_score / questions.length * 100).round();
-      ref.read(progressProvider.notifier).recordQuizScore(
+      ref
+          .read(progressProvider.notifier)
+          .recordQuizScore(
             widget.partNumber,
             pct,
             answers: Map.of(_answerTexts),
             lang: ref.read(courseLangProvider),
           );
-      setState(() { _done = true; _busy = false; });
+      setState(() {
+        _done = true;
+        _busy = false;
+      });
     }
   }
 
@@ -118,9 +126,12 @@ class _QuizTabState extends ConsumerState<QuizTab> {
         child: Column(
           mainAxisAlignment: MainAxisAlignment.center,
           children: [
-            Icon(Icons.quiz_outlined, size: 48, color: AppColors.textMuted),
+            Icon(Icons.quiz_outlined, size: 48, color: AppColors.textReadable),
             const SizedBox(height: 12),
-            Text(t(lang, 'quizUnavailable'), style: TextStyle(color: AppColors.textSecondary)),
+            Text(
+              t(lang, 'quizUnavailable'),
+              style: TextStyle(color: AppColors.textSecondary),
+            ),
             const SizedBox(height: 16),
             OutlinedButton(
               onPressed: () => ref.invalidate(quizProvider(widget.partNumber)),
@@ -135,9 +146,12 @@ class _QuizTabState extends ConsumerState<QuizTab> {
             child: Column(
               mainAxisAlignment: MainAxisAlignment.center,
               children: [
-                Icon(Icons.quiz_outlined, size: 48, color: AppColors.textMuted),
+                Icon(Icons.quiz_outlined, size: 48, color: AppColors.textReadable),
                 const SizedBox(height: 12),
-                Text(t(lang, 'noQuizForPartYet'), style: TextStyle(color: AppColors.textSecondary)),
+                Text(
+                  t(lang, 'noQuizForPartYet'),
+                  style: TextStyle(color: AppColors.textSecondary),
+                ),
               ],
             ),
           );
@@ -145,11 +159,11 @@ class _QuizTabState extends ConsumerState<QuizTab> {
 
         if (_done) {
           return _ResultsScreen(
-          score: _score,
-          total: questions.length,
-          onRestart: _restart,
-          lang: lang,
-        );
+            score: _score,
+            total: questions.length,
+            onRestart: _restart,
+            lang: lang,
+          );
         }
 
         final q = questions[_currentQ];
@@ -161,13 +175,23 @@ class _QuizTabState extends ConsumerState<QuizTab> {
               child: Row(
                 children: [
                   Text(
-                    tv(lang, 'questionXofY', {'x': _currentQ + 1, 'y': questions.length}),
-                    style: TextStyle(color: AppColors.textSecondary, fontSize: 13),
+                    tv(lang, 'questionXofY', {
+                      'x': _currentQ + 1,
+                      'y': questions.length,
+                    }),
+                    style: TextStyle(
+                      color: AppColors.textSecondary,
+                      fontSize: 13,
+                    ),
                   ),
                   const Spacer(),
                   Text(
                     tv(lang, 'scoreLabel', {'n': _score}),
-                    style: TextStyle(color: AppColors.gold, fontSize: 13, fontWeight: FontWeight.w600),
+                    style: TextStyle(
+                      color: AppColors.goldText,
+                      fontSize: 13,
+                      fontWeight: FontWeight.w600,
+                    ),
                   ),
                 ],
               ),
@@ -220,11 +244,11 @@ class _QuizTabState extends ConsumerState<QuizTab> {
                         if (isCorrect) {
                           borderColor = AppColors.success;
                           bgColor = AppColors.success.withValues(alpha: 0.1);
-                          textColor = AppColors.success;
+                          textColor = AppColors.textOn(AppColors.success);
                         } else if (isSelected) {
                           borderColor = AppColors.error;
                           bgColor = AppColors.error.withValues(alpha: 0.1);
-                          textColor = AppColors.error;
+                          textColor = AppColors.textOn(AppColors.error);
                         }
                       } else if (isSelected) {
                         borderColor = AppColors.gold;
@@ -232,55 +256,88 @@ class _QuizTabState extends ConsumerState<QuizTab> {
                       }
 
                       return Padding(
-                        padding: const EdgeInsets.only(bottom: 10),
-                        child: AnimatedContainer(
-                          duration: const Duration(milliseconds: 200),
-                          decoration: BoxDecoration(
-                            color: bgColor,
-                            borderRadius: BorderRadius.circular(12),
-                            border: Border.all(color: borderColor, width: isSelected || (_submitted && isCorrect) ? 1.5 : 1),
-                          ),
-                          child: Material(
-                            color: Colors.transparent,
-                            child: InkWell(
-                              onTap: () => _select(i),
-                              borderRadius: BorderRadius.circular(12),
-                              child: Padding(
-                                padding: const EdgeInsets.all(16),
-                                child: Row(
-                              children: [
-                                Container(
-                                  width: 28, height: 28,
-                                  decoration: BoxDecoration(
-                                    shape: BoxShape.circle,
-                                    color: (_submitted && isCorrect) ? AppColors.success.withValues(alpha: 0.2)
-                                        : (_submitted && isSelected) ? AppColors.error.withValues(alpha: 0.2)
-                                        : isSelected ? AppColors.goldFaded
-                                        : AppColors.surface,
-                                    border: Border.all(color: borderColor),
+                            padding: const EdgeInsets.only(bottom: 10),
+                            child: AnimatedContainer(
+                              duration: const Duration(milliseconds: 200),
+                              decoration: BoxDecoration(
+                                color: bgColor,
+                                borderRadius: BorderRadius.circular(12),
+                                border: Border.all(
+                                  color: borderColor,
+                                  width: isSelected || (_submitted && isCorrect)
+                                      ? 1.5
+                                      : 1,
+                                ),
+                              ),
+                              child: Material(
+                                color: Colors.transparent,
+                                child: InkWell(
+                                  onTap: () => _select(i),
+                                  borderRadius: BorderRadius.circular(12),
+                                  child: Padding(
+                                    padding: const EdgeInsets.all(16),
+                                    child: Row(
+                                      children: [
+                                        Container(
+                                          width: 28,
+                                          height: 28,
+                                          decoration: BoxDecoration(
+                                            shape: BoxShape.circle,
+                                            color: (_submitted && isCorrect)
+                                                ? AppColors.success.withValues(
+                                                    alpha: 0.2,
+                                                  )
+                                                : (_submitted && isSelected)
+                                                ? AppColors.error.withValues(
+                                                    alpha: 0.2,
+                                                  )
+                                                : isSelected
+                                                ? AppColors.goldFaded
+                                                : AppColors.surface,
+                                            border: Border.all(
+                                              color: borderColor,
+                                            ),
+                                          ),
+                                          child: _submitted
+                                              ? Icon(
+                                                  isCorrect
+                                                      ? Icons.check
+                                                      : (isSelected
+                                                            ? Icons.close
+                                                            : null),
+                                                  size: 14,
+                                                  color: isCorrect
+                                                      ? AppColors.success
+                                                      : AppColors.error,
+                                                )
+                                              : null,
+                                        ),
+                                        const SizedBox(width: 12),
+                                        Expanded(
+                                          child: Text(
+                                            opt,
+                                            style: TextStyle(
+                                              color: textColor,
+                                              fontSize: 15,
+                                              height: 1.4,
+                                              fontWeight:
+                                                  isSelected ||
+                                                      (_submitted && isCorrect)
+                                                  ? FontWeight.w500
+                                                  : FontWeight.normal,
+                                            ),
+                                          ),
+                                        ),
+                                      ],
+                                    ),
                                   ),
-                                  child: _submitted
-                                      ? Icon(
-                                          isCorrect ? Icons.check : (isSelected ? Icons.close : null),
-                                          size: 14,
-                                          color: isCorrect ? AppColors.success : AppColors.error,
-                                        )
-                                      : null,
-                                ),
-                                const SizedBox(width: 12),
-                                Expanded(
-                                  child: Text(opt, style: TextStyle(
-                                    color: textColor, fontSize: 15, height: 1.4,
-                                    fontWeight: isSelected || (_submitted && isCorrect) ? FontWeight.w500 : FontWeight.normal,
-                                  )),
-                                ),
-                              ],
                                 ),
                               ),
                             ),
-                          ),
-                        ),
-                      ).animate(delay: (i * 50).ms).fadeIn(duration: 250.ms).slideX(begin: 0.05, end: 0);
+                          )
+                          .animate(delay: (i * 50).ms)
+                          .fadeIn(duration: 250.ms)
+                          .slideX(begin: 0.05, end: 0);
                     }),
 
                     // Explanation
@@ -291,16 +348,28 @@ class _QuizTabState extends ConsumerState<QuizTab> {
                         decoration: BoxDecoration(
                           color: AppColors.goldFaded,
                           borderRadius: BorderRadius.circular(10),
-                          border: Border.all(color: AppColors.gold.withValues(alpha: 0.3)),
+                          border: Border.all(
+                            color: AppColors.gold.withValues(alpha: 0.3),
+                          ),
                         ),
                         child: Row(
                           crossAxisAlignment: CrossAxisAlignment.start,
                           children: [
-                            Icon(Icons.lightbulb_outline, color: AppColors.gold, size: 18),
+                            Icon(
+                              Icons.lightbulb_outline,
+                              color: AppColors.gold,
+                              size: 18,
+                            ),
                             const SizedBox(width: 10),
                             Expanded(
-                              child: Text(q.explanation!,
-                                style: TextStyle(color: AppColors.textPrimary, fontSize: 13, height: 1.5)),
+                              child: Text(
+                                q.explanation!,
+                                style: TextStyle(
+                                  color: AppColors.textPrimary,
+                                  fontSize: 13,
+                                  height: 1.5,
+                                ),
+                              ),
                             ),
                           ],
                         ),
@@ -328,10 +397,16 @@ class _QuizTabState extends ConsumerState<QuizTab> {
                 child: _submitted
                     ? ElevatedButton(
                         onPressed: () => _next(questions),
-                        child: Text(_currentQ < questions.length - 1 ? t(lang, 'nextQuestion') : t(lang, 'seeResults')),
+                        child: Text(
+                          _currentQ < questions.length - 1
+                              ? t(lang, 'nextQuestion')
+                              : t(lang, 'seeResults'),
+                        ),
                       )
                     : ElevatedButton(
-                        onPressed: _selected != null ? () => _submit(questions) : null,
+                        onPressed: _selected != null
+                            ? () => _submit(questions)
+                            : null,
                         child: Text(t(lang, 'submitAnswer')),
                       ),
               ),
@@ -349,7 +424,12 @@ class _ResultsScreen extends StatelessWidget {
   final VoidCallback onRestart;
   final String lang;
 
-  const _ResultsScreen({required this.score, required this.total, required this.onRestart, required this.lang});
+  const _ResultsScreen({
+    required this.score,
+    required this.total,
+    required this.onRestart,
+    required this.lang,
+  });
 
   @override
   Widget build(BuildContext context) {
@@ -359,58 +439,76 @@ class _ResultsScreen extends StatelessWidget {
     return SingleChildScrollView(
       padding: const EdgeInsets.all(32),
       child: Column(
-          mainAxisAlignment: MainAxisAlignment.center,
-          children: [
-            Container(
-              width: 100, height: 100,
-              decoration: BoxDecoration(
-                shape: BoxShape.circle,
-                color: (passed ? AppColors.success : AppColors.error).withValues(alpha: 0.1),
-                border: Border.all(
-                  color: passed ? AppColors.success : AppColors.error, width: 2,
+        mainAxisAlignment: MainAxisAlignment.center,
+        children: [
+          Container(
+            width: 100,
+            height: 100,
+            decoration: BoxDecoration(
+              shape: BoxShape.circle,
+              color: (passed ? AppColors.success : AppColors.error).withValues(
+                alpha: 0.1,
+              ),
+              border: Border.all(
+                color: passed ? AppColors.success : AppColors.error,
+                width: 2,
+              ),
+            ),
+            child: Center(
+              child: FittedBox(
+                fit: BoxFit.scaleDown,
+                child: Text(
+                  '$pct%',
+                  style: TextStyle(
+                    color: AppColors.textOn(
+                      passed ? AppColors.success : AppColors.error,
+                    ),
+                    fontSize: 28,
+                    fontWeight: FontWeight.w800,
+                  ),
                 ),
               ),
-              child: Center(
-                child: FittedBox(
-                  fit: BoxFit.scaleDown,
-                  child: Text('$pct%', style: TextStyle(
-                    color: passed ? AppColors.success : AppColors.error,
-                    fontSize: 28, fontWeight: FontWeight.w800,
-                  )),
-                ),
-              ),
-            ).animate().scale(duration: 400.ms, curve: Curves.elasticOut),
+            ),
+          ).animate().scale(duration: 400.ms, curve: Curves.elasticOut),
 
-            const SizedBox(height: 24),
-            Text(
-              passed ? t(lang, 'wellDone') : t(lang, 'keepGoing'),
-              style: TextStyle(color: AppColors.textPrimary, fontSize: 24, fontWeight: FontWeight.w700),
+          const SizedBox(height: 24),
+          Text(
+            passed ? t(lang, 'wellDone') : t(lang, 'keepGoing'),
+            style: TextStyle(
+              color: AppColors.textPrimary,
+              fontSize: 24,
+              fontWeight: FontWeight.w700,
             ),
-            const SizedBox(height: 8),
-            Text(
-              tv(lang, 'scoreOutOfCorrect', {'score': score, 'total': total}),
-              style: TextStyle(color: AppColors.textSecondary, fontSize: 16),
+          ),
+          const SizedBox(height: 8),
+          Text(
+            tv(lang, 'scoreOutOfCorrect', {'score': score, 'total': total}),
+            style: TextStyle(color: AppColors.textSecondary, fontSize: 16),
+          ),
+          const SizedBox(height: 8),
+          Text(
+            passed
+                ? tv(lang, 'passedWithPct', {'pct': pct})
+                : t(lang, 'need80ToPass'),
+            style: TextStyle(
+              color: passed
+                  ? AppColors.textOn(AppColors.success)
+                  : AppColors.textReadable,
+              fontSize: 13,
             ),
-            const SizedBox(height: 8),
-            Text(
-              passed ? tv(lang, 'passedWithPct', {'pct': pct}) : t(lang, 'need80ToPass'),
-              style: TextStyle(
-                color: passed ? AppColors.success : AppColors.textMuted,
-                fontSize: 13,
-              ),
-            ),
+          ),
 
-            const SizedBox(height: 40),
-            SizedBox(
-              width: double.infinity,
-              child: ElevatedButton.icon(
-                onPressed: onRestart,
-                icon: const Icon(Icons.refresh, size: 18),
-                label: Text(t(lang, 'tryAgain')),
-              ),
+          const SizedBox(height: 40),
+          SizedBox(
+            width: double.infinity,
+            child: ElevatedButton.icon(
+              onPressed: onRestart,
+              icon: const Icon(Icons.refresh, size: 18),
+              label: Text(t(lang, 'tryAgain')),
             ),
-          ],
-        ),
+          ),
+        ],
+      ),
     );
   }
 }

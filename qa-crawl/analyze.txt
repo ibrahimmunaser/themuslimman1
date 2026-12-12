@@ -1,0 +1,40 @@
+﻿Analyzing seerah_app...                                         
+
+warning - The declaration '_SectionLabel' isn't referenced. Try removing the declaration of '_SectionLabel' - lib\features\course\screens\part_screen.dart:687:7 - unused_element
+warning - The declaration '_AssetHero' isn't referenced. Try removing the declaration of '_AssetHero' - lib\features\course\screens\part_screen.dart:721:7 - unused_element
+warning - The declaration '_AssetCard' isn't referenced. Try removing the declaration of '_AssetCard' - lib\features\course\screens\part_screen.dart:851:7 - unused_element
+warning - The declaration '_ContinueCTA' isn't referenced. Try removing the declaration of '_ContinueCTA' - lib\features\course\screens\part_screen.dart:1088:7 - unused_element
+warning - The declaration '_UpNextCard' isn't referenced. Try removing the declaration of '_UpNextCard' - lib\features\course\screens\part_screen.dart:1162:7 - unused_element
+warning - Unused import: '../../tour/app_tour.dart'. Try removing the import directive - lib\features\course\screens\seerah_hub_screen.dart:14:8 - unused_import
+warning - Unused import: '../utils/id_text.dart'. Try removing the import directive - lib\features\course\widgets\flashcards_tab.dart:10:8 - unused_import
+warning - Unused import: '../utils/id_text.dart'. Try removing the import directive - lib\features\course\widgets\quiz_tab.dart:10:8 - unused_import
+warning - The declaration '_FeaturePage' isn't referenced. Try removing the declaration of '_FeaturePage' - lib\features\onboarding\screens\intro_screen.dart:571:7 - unused_element
+warning - The declaration '_ThemePage' isn't referenced. Try removing the declaration of '_ThemePage' - lib\features\onboarding\screens\intro_screen.dart:785:7 - unused_element
+warning - Unused import: '../../iman_heart/iman_heart_celebration.dart'. Try removing the import directive - lib\features\profile\screens\account_screen.dart:11:8 - unused_import
+warning - Unused import: '../../iman_heart/iman_heart_celebration.dart'. Try removing the import directive - lib\features\profile\screens\profile_screen.dart:20:8 - unused_import
+   info - Use the '??' operator rather than '?:' when testing for 'null'. Try rewriting the code to use '??' - lib\features\salah\screens\dua_card_screen.dart:314:18 - prefer_if_null_operators
+   info - The private field _metrics could be 'final'. Try making the field 'final' - lib\features\salah\screens\full_quran_screen.dart:73:23 - prefer_final_fields
+warning - The declaration '_buildContinueCard' isn't referenced. Try removing the declaration of '_buildContinueCard' - lib\features\salah\screens\quran_hub_screen.dart:636:10 - unused_element
+warning - Unused import: 'package:flutter/material.dart'. Try removing the import directive - lib\features\salah\screens\settings_screen.dart:6:8 - unused_import
+warning - Unused import: '../utils/quran_fonts.dart'. Try removing the import directive - lib\features\salah\screens\settings_screen.dart:20:8 - unused_import
+warning - Unused import: '../utils/quran_l10n.dart'. Try removing the import directive - lib\features\salah\screens\settings_screen.dart:21:8 - unused_import
+   info - Use an initializing formal to assign a parameter to a field. Try using an initialing formal ('this._minScale') to initialize the field - lib\features\salah\widgets\fit_content.dart:33:50 - prefer_initializing_formals
+warning - Unused import: 'package:go_router/go_router.dart'. Try removing the import directive - lib\features\tour\app_tour.dart:6:8 - unused_import
+warning - Unused import: '../../core/providers/part_provider.dart'. Try removing the import directive - lib\features\tour\app_tour.dart:11:8 - unused_import
+warning - Unused import: '../../l10n/salah_phrases.dart'. Try removing the import directive - lib\features\tour\app_tour.dart:13:8 - unused_import
+warning - The declaration '_remeasure' isn't referenced. Try removing the declaration of '_remeasure' - lib\features\tour\app_tour.dart:294:8 - unused_element
+warning - The declaration '_kickDemo' isn't referenced. Try removing the declaration of '_kickDemo' - lib\features\tour\app_tour.dart:333:8 - unused_element
+warning - The declaration '_placedCard' isn't referenced. Try removing the declaration of '_placedCard' - lib\features\tour\app_tour.dart:366:10 - unused_element
+warning - The declaration '_card' isn't referenced. Try removing the declaration of '_card' - lib\features\tour\app_tour.dart:394:10 - unused_element
+warning - The declaration '_holeFor' isn't referenced. Try removing the declaration of '_holeFor' - lib\features\tour\app_tour.dart:486:9 - unused_element
+warning - The declaration '_DimPainter' isn't referenced. Try removing the declaration of '_DimPainter' - lib\features\tour\app_tour.dart:543:7 - unused_element
+warning - Unused import: 'package:seerah_app/features/salah/widgets/fit_content.dart'. Try removing the import directive - test\dua_card_self_layout_test.dart:6:8 - unused_import
+   info - Statements in an if should be enclosed in a block. Try wrapping the statement in a block - test\dua_translit_test.dart:76:30 - curly_braces_in_flow_control_structures
+
+flutter : 30 issues found. (ran in 19.6s)
+At line:1 char:69
++ ... ebsites\Seerah\seerah-mobile\seerah_app; flutter analyze 2>&1 | Out-F ...
++                                              ~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (30 issues found. (ran in 19.6s):String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 

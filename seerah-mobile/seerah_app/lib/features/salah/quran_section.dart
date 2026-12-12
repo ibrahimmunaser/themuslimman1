@@ -20,9 +20,8 @@ class QuranSection extends StatelessWidget {
       data: host_theme.AppTheme.dark,
       child: Navigator(
         key: quranNavigatorKey,
-        onGenerateRoute: (settings) => MaterialPageRoute(
-          builder: (_) => const QuranHubScreen(),
-        ),
+        onGenerateRoute: (settings) =>
+            MaterialPageRoute(builder: (_) => const QuranHubScreen()),
       ),
     );
   }

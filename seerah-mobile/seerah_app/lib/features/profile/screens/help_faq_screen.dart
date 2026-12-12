@@ -69,8 +69,10 @@ class HelpFaqScreen extends ConsumerWidget {
           tooltip: t(lang, 'back'),
           onPressed: () => Navigator.of(context).pop(),
         ),
-        title: Text(t(lang, 'helpAndFaq'),
-            style: const TextStyle(fontSize: 15, fontWeight: FontWeight.w600)),
+        title: Text(
+          t(lang, 'helpAndFaq'),
+          style: const TextStyle(fontSize: 15, fontWeight: FontWeight.w600),
+        ),
         centerTitle: false,
         elevation: 0,
         bottom: PreferredSize(
@@ -84,16 +86,22 @@ class HelpFaqScreen extends ConsumerWidget {
           children: [
             Text(
               t(lang, 'helpFaqSubtitle'),
-              style: TextStyle(color: AppColors.textSecondary, fontSize: 14, height: 1.4),
+              style: TextStyle(
+                color: AppColors.textSecondary,
+                fontSize: 14,
+                height: 1.4,
+              ),
             ),
             const SizedBox(height: 24),
             for (final cat in categories) ...[
               _CategoryHeader(cat: cat),
               const SizedBox(height: 10),
-              ...cat.items.map((item) => Padding(
-                    padding: const EdgeInsets.only(bottom: 10),
-                    child: _FaqTile(item: item),
-                  )),
+              ...cat.items.map(
+                (item) => Padding(
+                  padding: const EdgeInsets.only(bottom: 10),
+                  child: _FaqTile(item: item),
+                ),
+              ),
               const SizedBox(height: 14),
             ],
           ],
@@ -108,7 +116,12 @@ class _FaqCategory {
   final IconData icon;
   final Color color;
   final List<_FaqItem> items;
-  const _FaqCategory({required this.title, required this.icon, required this.color, required this.items});
+  const _FaqCategory({
+    required this.title,
+    required this.icon,
+    required this.color,
+    required this.items,
+  });
 }
 
 class _FaqItem {
@@ -195,7 +208,11 @@ class _FaqTileState extends State<_FaqTile> {
                 const SizedBox(height: 10),
                 Text(
                   widget.item.answer,
-                  style: TextStyle(color: AppColors.textSecondary, fontSize: 13, height: 1.5),
+                  style: TextStyle(
+                    color: AppColors.textSecondary,
+                    fontSize: 13,
+                    height: 1.5,
+                  ),
                 ),
               ],
             ],

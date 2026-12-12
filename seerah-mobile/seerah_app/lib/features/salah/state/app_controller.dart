@@ -123,6 +123,11 @@ class AppController extends ChangeNotifier with WidgetsBindingObserver {
   /// channel.
   bool _reliableCallScreenPermission = true;
 
+  /// Cached Android 14+ full-screen-intent permission. Separate from
+  /// [_reliableCallScreenPermission]: overlay can be on while this is still
+  /// off, and then every reminder stays a banner.
+  bool _fullScreenIntentPermitted = true;
+
   /// Memoized next prayer so the per-second countdown never triggers a full
   /// astronomical recalculation. Invalidated when the cached prayer's time
   /// passes or when settings/location/timezone change.
@@ -162,6 +167,10 @@ class AppController extends ChangeNotifier with WidgetsBindingObserver {
   /// Android: "Display over other apps" is granted, so the call screen can
   /// pop up by itself. True where it does not apply.
   bool get callScreenOverlayPermitted => _reliableCallScreenPermission;
+
+  /// Android 14+: the system will launch a full-screen reminder. True where
+  /// that permission does not exist.
+  bool get fullScreenIntentPermitted => _fullScreenIntentPermitted;
 
   /// Whether AlarmKit is present on this device (iOS 26+ SDK / runtime).
   bool get alarmKitAvailable => _alarmKitAvailable;
@@ -301,8 +310,13 @@ class AppController extends ChangeNotifier with WidgetsBindingObserver {
     }
 
     if (!kIsWeb && Platform.isAndroid) {
+      notificationService.listenForPendingIncomingCall(() {
+        unawaited(_checkPendingIncomingCall());
+      });
       _reliableCallScreenPermission = await notificationService
           .hasIncomingCallOverlayPermission();
+      _fullScreenIntentPermitted = await notificationService
+          .canUseFullScreenIntent();
     }
 
     // Detect timezone (handles first run and timezone changes while closed).
@@ -410,6 +424,7 @@ class AppController extends ChangeNotifier with WidgetsBindingObserver {
     // app was backgrounded (e.g. the user just came back from Settings),
     // so the Home banner below clears itself without needing a restart.
     unawaited(refreshReliableCallScreenPermission());
+    unawaited(refreshFullScreenIntentPermission());
     unawaited(_refreshNotificationPermission());
 
     // Timezone may have changed while the app was backgrounded (travel/DST
@@ -443,10 +458,7 @@ class AppController extends ChangeNotifier with WidgetsBindingObserver {
             result.latitude!,
             result.longitude!,
           )) {
-        final nearest = await _nearestCity(
-          result.latitude!,
-          result.longitude!,
-        );
+        final nearest = await _nearestCity(result.latitude!, result.longitude!);
         _settings = _conventionForPlace(
           _settings.copyWith(
             latitude: result.latitude,
@@ -537,10 +549,7 @@ class AppController extends ChangeNotifier with WidgetsBindingObserver {
     if (next == null) return;
     // Slightly after the minute so the OS notification (exact alarm) and
     // persisted bookkeeping agree the prayer has entered.
-    final delay = prayerWatchDelay(
-      prayerAt: next.value,
-      now: nowInUserZone(),
-    );
+    final delay = prayerWatchDelay(prayerAt: next.value, now: nowInUserZone());
     if (delay.isNegative) return;
     _prayerWatchTimer = Timer(delay, () {
       final prayer = next.key;
@@ -933,7 +942,8 @@ class AppController extends ChangeNotifier with WidgetsBindingObserver {
   Future<void> applyDuaDefaultsFromPermissions() async {
     await refreshSetupPermissions();
     final notifications = _notificationsPermitted;
-    final overlay = !kIsWeb && Platform.isAndroid && _reliableCallScreenPermission;
+    final overlay =
+        !kIsWeb && Platform.isAndroid && _reliableCallScreenPermission;
     await updateSettings(
       _settings.copyWith(
         duaReminderEnabled: notifications,
@@ -949,6 +959,7 @@ class AppController extends ChangeNotifier with WidgetsBindingObserver {
         .areNotificationsEnabled();
     _exactAlarmsAvailable = await notificationService.canScheduleExactAlarms();
     await refreshReliableCallScreenPermission();
+    await refreshFullScreenIntentPermission();
     notifyListeners();
   }
 
@@ -1345,6 +1356,24 @@ class AppController extends ChangeNotifier with WidgetsBindingObserver {
     notifyListeners();
   }
 
+  Future<bool> hasFullScreenIntentPermission() =>
+      notificationService.canUseFullScreenIntent();
+
+  Future<void> refreshFullScreenIntentPermission() async {
+    if (kIsWeb || !Platform.isAndroid) return;
+    final granted = await hasFullScreenIntentPermission();
+    if (granted == _fullScreenIntentPermitted) return;
+    _fullScreenIntentPermitted = granted;
+    notifyListeners();
+  }
+
+  /// Opens the Android 14+ "Full screen notifications" page and re-reads
+  /// the result when the user comes back.
+  Future<void> requestFullScreenIntentPermission() async {
+    await notificationService.requestFullScreenIntent();
+    await refreshFullScreenIntentPermission();
+  }
+
   /// Whether the persistent "Prayer alarms need one more permission" banner
   /// should appear on Home. Android only. Without "Display over other
   /// apps", Android only auto-presents the call screen's full-screen
@@ -1358,6 +1387,17 @@ class AppController extends ChangeNotifier with WidgetsBindingObserver {
       Platform.isAndroid &&
       _settings.hasFullScreenAlert &&
       !_reliableCallScreenPermission;
+
+  /// Android 14+ keeps full-screen reminders as banners until this separate
+  /// permission is allowed. Overlay being on does not cover it.
+  bool get shouldShowFullScreenIntentBanner =>
+      !kIsWeb &&
+      Platform.isAndroid &&
+      (_settings.hasFullScreenAlert ||
+          _settings.duaFullScreenEnabled ||
+          _settings.myselfFullScreenEnabled ||
+          _settings.individualDuaFullScreenEnabled) &&
+      !_fullScreenIntentPermitted;
 
   /// Whether the one-time "Display over other apps" onboarding dialog
   /// should be shown on this launch — for a new install, and once for

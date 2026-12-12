@@ -1,5 +1,6 @@
 import 'package:flutter/widgets.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:intl/intl.dart' show DateFormat;
 
 import '../../../core/providers/part_provider.dart';
 import '../../../l10n/quran_strings.dart';
@@ -15,6 +16,33 @@ String sl(BuildContext context, String en) =>
 /// when the user returns to them after changing language).
 String quranLang(BuildContext context) =>
     ProviderScope.containerOf(context, listen: false).read(courseLangProvider);
+
+/// The seven weekday labels for the week row, Monday first.
+///
+/// Arabic and Indonesian keep their hand-picked labels (Arabic day initials,
+/// Indonesian three-letter names, since one letter would repeat for Senin
+/// and Selasa). Every other language uses the narrow weekday name from its
+/// own calendar data, so French shows L M M J V S D and Chinese 一 二 三.
+List<String> quranWeekdayLetters(String lang) {
+  if (lang == 'ar') return const ['ن', 'ث', 'ر', 'خ', 'ج', 'س', 'ح'];
+  // The date library's narrow Urdu weekdays are the English M T W T F S S.
+  if (lang == 'ur') return const ['پ', 'م', 'ب', 'ج', 'ج', 'ہ', 'ا'];
+  if (lang == 'id') {
+    return const ['Sen', 'Sel', 'Rab', 'Kam', 'Jum', 'Sab', 'Min'];
+  }
+  final monday = DateTime(2024, 1, 1); // a Monday
+  String name(int i) {
+    final day = monday.add(Duration(days: i));
+    try {
+      return DateFormat('EEEEE', lang).format(day);
+    } catch (_) {
+      // Date data not loaded for this language: the English initial.
+      return DateFormat('EEEEE').format(day);
+    }
+  }
+
+  return [for (var i = 0; i < 7; i++) name(i)];
+}
 
 /// Localized Quran-page string for the selected language.
 String qc(BuildContext context, String key, [Map<String, Object>? args]) =>
@@ -41,7 +69,9 @@ String surahTitle(SurahMeta meta, String lang) {
 /// Localized surah name by number (for saved positions / quick chips).
 String surahNameFor(int number, String lang, String fallback) {
   final all = SurahMeta.all;
-  if (number >= 1 && number <= all.length) return surahTitle(all[number - 1], lang);
+  if (number >= 1 && number <= all.length) {
+    return surahTitle(all[number - 1], lang);
+  }
   final l = surahNames[lang];
   if (l != null && number >= 1 && number <= l.length) return l[number - 1];
   return fallback;
@@ -54,12 +84,20 @@ String surahMeaning(SurahMeta meta, String lang) =>
 /// Meccan / Medinan label.
 String revelationLabel(String lang, String type) {
   const m = {
-    'ar': ['مكية', 'مدنية'], 'fr': ['Mecquoise', 'Médinoise'],
-    'es': ['Mecana', 'Medinense'], 'de': ['Mekkanisch', 'Medinensisch'],
-    'tr': ['Mekki', 'Medeni'], 'ur': ['مکی', 'مدنی'], 'id': ['Makkiyah', 'Madaniyah'],
-    'ms': ['Makkiyah', 'Madaniyah'], 'hi': ['मक्की', 'मदनी'], 'bn': ['মাক্কী', 'মাদানী'],
-    'fa': ['مکی', 'مدنی'], 'ru': ['Мекканская', 'Мединская'],
-    'zh': ['麦加章', '麦地那章'], 'sw': ['Ya Makka', 'Ya Madina'],
+    'ar': ['مكية', 'مدنية'],
+    'fr': ['Mecquoise', 'Médinoise'],
+    'es': ['Mecana', 'Medinense'],
+    'de': ['Mekkanisch', 'Medinensisch'],
+    'tr': ['Mekki', 'Medeni'],
+    'ur': ['مکی', 'مدنی'],
+    'id': ['Makkiyah', 'Madaniyah'],
+    'ms': ['Makkiyah', 'Madaniyah'],
+    'hi': ['मक्की', 'मदनी'],
+    'bn': ['মাক্কী', 'মাদানী'],
+    'fa': ['مکی', 'مدنی'],
+    'ru': ['Мекканская', 'Мединская'],
+    'zh': ['麦加章', '麦地那章'],
+    'sw': ['Ya Makka', 'Ya Madina'],
   };
   final l = m[lang];
   if (l == null) return type;

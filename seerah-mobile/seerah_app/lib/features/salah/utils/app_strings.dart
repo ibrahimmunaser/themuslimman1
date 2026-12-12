@@ -15,20 +15,19 @@ class AppStrings {
 
   static const String appTitle = 'Allah Is Calling';
 
-  // Salah tab's home screen app bar title. Distinct from [appTitle] -- the
-  // "Allah Is Calling" name stays everywhere else (incoming-call screen,
-  // notifications, etc.), it's just not what this tab's header shows.
+  // Salah tab's home screen app bar title. Distinct from [appTitle].
   static const String homeTitle = 'Salah';
 
-  // Incoming call screen permanent title.
-  static const String incomingCallTitle = 'Allah Is Calling';
+  // Prayer-alert title on iOS (notification and AlarmKit). Same wording as
+  // [notificationTitle].
+  static const String incomingCallTitle = 'Allah Is Calling You To Salah';
 
   // Incoming call screen headline, shown under the prayer name — paired
   // with exactly one supporting line (see [incomingSupportingLine]) below.
   static const String incomingHeadline = 'Allah is calling\nyou to prayer.';
 
   // Notification copy.
-  static const String notificationTitle = 'Allah Is Calling';
+  static const String notificationTitle = 'Allah Is Calling You To Salah';
 
   static String prayerEnteredBody(String prayerName) =>
       '$prayerName has entered';
@@ -46,6 +45,10 @@ class AppStrings {
       'The sun has set. Return to your Lord.';
   static const String supportingLineIsha =
       'End your day standing before Allah.';
+  // Qiyam (night prayer) has its own line: it borrows Isha's scene, but
+  // "End your day" is wrong in the last third of the night.
+  static const String supportingLineQiyam =
+      'Rise while the world sleeps. Your Lord is near.';
 
   /// Single hopeful supporting line for the incoming call screen.
   static String incomingSupportingLine(SalahPrayer prayer) {

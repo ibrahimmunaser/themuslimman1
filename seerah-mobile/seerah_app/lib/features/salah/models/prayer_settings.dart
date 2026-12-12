@@ -564,14 +564,15 @@ class PrayerSettings {
       locationSource: locationSource ?? this.locationSource,
       timezone: timezone ?? this.timezone,
       calculationMethod: calculationMethod ?? this.calculationMethod,
-      calculationMethodChosenManually: calculationMethodChosenManually ??
+      calculationMethodChosenManually:
+          calculationMethodChosenManually ??
           this.calculationMethodChosenManually,
       asrMethod: asrMethod ?? this.asrMethod,
       asrMethodChosenManually:
           asrMethodChosenManually ?? this.asrMethodChosenManually,
       highLatitudeRule: highLatitudeRule ?? this.highLatitudeRule,
-      highLatitudeRuleChosenManually: highLatitudeRuleChosenManually ??
-          this.highLatitudeRuleChosenManually,
+      highLatitudeRuleChosenManually:
+          highLatitudeRuleChosenManually ?? this.highLatitudeRuleChosenManually,
       customFajrAngle: customFajrAngle ?? this.customFajrAngle,
       customIshaAngle: customIshaAngle ?? this.customIshaAngle,
       manualAdjustments: manualAdjustments ?? this.manualAdjustments,
@@ -671,6 +672,13 @@ class PrayerSettings {
       'duaDisplayMode': duaDisplayMode.name,
       'duaVibrationEnabled': duaVibrationEnabled,
       'duaAmeenEnabled': duaAmeenEnabled,
+      // The per-prayer alert chosen from each row's symbol. Without these
+      // two keys a choice lasted only until the app was closed, and the
+      // background isolate and App Guard read an empty map.
+      'prayerAlerts': prayerAlerts.map(
+        (key, mode) => MapEntry(key, mode.name),
+      ),
+      'alertsMigrated': alertsMigrated,
       'snoozeMinutes': snoozeMinutes,
       'hijriAdjustmentDays': hijriAdjustmentDays,
       'periodMode': periodMode,

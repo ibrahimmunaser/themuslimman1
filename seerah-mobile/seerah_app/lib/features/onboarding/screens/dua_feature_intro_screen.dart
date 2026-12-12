@@ -93,7 +93,13 @@ class DuaFeatureIntroScreen extends ConsumerWidget {
                             child: Text(
                               'NEW',
                               style: TextStyle(
-                                color: AppColors.gold,
+                                color: AppColors.readableOn(
+                                  Color.alphaBlend(
+                                    AppColors.goldFaded,
+                                    AppColors.background,
+                                  ),
+                                  AppColors.gold,
+                                ),
                                 fontSize: 11,
                                 fontWeight: FontWeight.w800,
                                 letterSpacing: 0.8,
@@ -175,7 +181,7 @@ class DuaFeatureIntroScreen extends ConsumerWidget {
                           onPressed: () => _tryItNow(ref, context),
                           style: ElevatedButton.styleFrom(
                             backgroundColor: AppColors.gold,
-                            foregroundColor: Colors.black,
+                            foregroundColor: AppColors.onGold,
                             padding: const EdgeInsets.symmetric(vertical: 15),
                             shape: RoundedRectangleBorder(
                               borderRadius: BorderRadius.circular(14),
@@ -196,7 +202,7 @@ class DuaFeatureIntroScreen extends ConsumerWidget {
                       TextButton(
                         onPressed: () => _dismiss(ref, context),
                         style: TextButton.styleFrom(
-                          foregroundColor: AppColors.textMuted,
+                          foregroundColor: AppColors.textReadable,
                         ),
                         child: const Text('Maybe Later'),
                       ),

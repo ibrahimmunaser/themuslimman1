@@ -126,8 +126,9 @@ class QuranApiService {
     }
     final decoded = await _getJson('$_base/surah');
     final data = decoded['data'] as List<dynamic>;
-    final metas =
-        data.map((e) => SurahMeta.fromJson(e as Map<String, dynamic>)).toList();
+    final metas = data
+        .map((e) => SurahMeta.fromJson(e as Map<String, dynamic>))
+        .toList();
     await _writeCache(
       cacheName,
       jsonEncode(metas.map((m) => m.toJson()).toList()),
@@ -163,17 +164,25 @@ class QuranApiService {
   /// Arabic script or a non-Latin script with no transliteration source).
   static String? _translitEdition(String lang) {
     switch (lang) {
-      case 'ru': return 'ru.transliteration';
-      case 'tr': return 'tr.transliteration';
-      case 'ar': case 'ur': case 'fa': case 'zh': return null;
-      default: return 'en.transliteration';
+      case 'ru':
+        return 'ru.transliteration';
+      case 'tr':
+        return 'tr.transliteration';
+      case 'ar':
+      case 'ur':
+      case 'fa':
+      case 'zh':
+        return null;
+      default:
+        return 'en.transliteration';
     }
   }
 
   /// Full surah content: Arabic, English translation and transliteration.
   Future<SurahContent> fetchSurah(int number, {String lang = 'en'}) async {
-    final cacheName =
-        lang == 'en' ? 'surah_$number.json' : 'surah_${number}_${lang}_v3.json';
+    final cacheName = lang == 'en'
+        ? 'surah_$number.json'
+        : 'surah_${number}_${lang}_v3.json';
     Map<String, dynamic>? decoded;
     final cached = await _readCache(cacheName);
     if (cached != null) {
@@ -189,8 +198,9 @@ class QuranApiService {
     final editions = decoded['data'] as List<dynamic>;
     final arabicEdition = editions[0] as Map<String, dynamic>;
     final translationEdition = editions[1] as Map<String, dynamic>;
-    final transliterationEdition =
-        editions.length > 2 ? editions[2] as Map<String, dynamic> : null;
+    final transliterationEdition = editions.length > 2
+        ? editions[2] as Map<String, dynamic>
+        : null;
 
     final meta = SurahMeta.fromJson(arabicEdition);
     final arabicAyahs = arabicEdition['ayahs'] as List<dynamic>;
@@ -201,14 +211,12 @@ class QuranApiService {
     final verses = <QuranVerse>[];
     for (var i = 0; i < arabicAyahs.length; i++) {
       final a = arabicAyahs[i] as Map<String, dynamic>;
-      final t =
-          i < translationAyahs.length
-              ? translationAyahs[i] as Map<String, dynamic>
-              : null;
-      final tr =
-          transliterationAyahs != null && i < transliterationAyahs.length
-              ? transliterationAyahs[i] as Map<String, dynamic>
-              : null;
+      final t = i < translationAyahs.length
+          ? translationAyahs[i] as Map<String, dynamic>
+          : null;
+      final tr = transliterationAyahs != null && i < transliterationAyahs.length
+          ? transliterationAyahs[i] as Map<String, dynamic>
+          : null;
       verses.add(
         QuranVerse(
           globalNumber: a['number'] as int,

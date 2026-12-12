@@ -48,8 +48,9 @@ class VideoTab extends ConsumerWidget {
         }
         // Arabic masters are 5K H.264 L6 — many devices drop the in-file audio.
         // Play the matching MP3 in sync instead (skip Part 1 — re-encoded to 1440p).
-        final companionAudio =
-            lang == 'ar' && partNumber != 1 ? assets.audioUrl : null;
+        final companionAudio = lang == 'ar' && partNumber != 1
+            ? assets.audioUrl
+            : null;
         return _VideoPlayer(
           url: url,
           thumbnailUrl: assets.thumbnailUrl,
@@ -82,7 +83,8 @@ class _VideoPlayer extends ConsumerStatefulWidget {
   ConsumerState<_VideoPlayer> createState() => _VideoPlayerState();
 }
 
-class _VideoPlayerState extends ConsumerState<_VideoPlayer> with WidgetsBindingObserver {
+class _VideoPlayerState extends ConsumerState<_VideoPlayer>
+    with WidgetsBindingObserver {
   VideoPlayerController? _vpCtrl;
   VideoPlayerController? _audioCtrl;
   ChewieController? _chewieCtrl;
@@ -131,7 +133,8 @@ class _VideoPlayerState extends ConsumerState<_VideoPlayer> with WidgetsBindingO
   // eventually reclaiming the process.
   @override
   void didChangeAppLifecycleState(AppLifecycleState state) {
-    if (state == AppLifecycleState.inactive || state == AppLifecycleState.paused) {
+    if (state == AppLifecycleState.inactive ||
+        state == AppLifecycleState.paused) {
       _vpCtrl?.pause();
       _audioCtrl?.pause();
     }
@@ -151,7 +154,10 @@ class _VideoPlayerState extends ConsumerState<_VideoPlayer> with WidgetsBindingO
       _hasStarted = false;
       _playWhenReady = false;
       _disposeControllers();
-      setState(() { _initializing = true; _error = null; });
+      setState(() {
+        _initializing = true;
+        _error = null;
+      });
       _init();
     }
   }
@@ -181,7 +187,8 @@ class _VideoPlayerState extends ConsumerState<_VideoPlayer> with WidgetsBindingO
       video.setVolume(0);
     }
 
-    final driftMs = (audio.value.position - video.value.position).inMilliseconds.abs();
+    final driftMs = (audio.value.position - video.value.position).inMilliseconds
+        .abs();
     if (driftMs > 350) {
       audio.seekTo(video.value.position);
     }
@@ -250,7 +257,9 @@ class _VideoPlayerState extends ConsumerState<_VideoPlayer> with WidgetsBindingO
     final bucket = percent ~/ 5;
     if (bucket != _lastTrackedPercentBucket) {
       _lastTrackedPercentBucket = bucket;
-      ref.read(progressProvider.notifier).trackVideoProgress(widget.partNumber, percent);
+      ref
+          .read(progressProvider.notifier)
+          .trackVideoProgress(widget.partNumber, percent);
     }
   }
 
@@ -288,7 +297,9 @@ class _VideoPlayerState extends ConsumerState<_VideoPlayer> with WidgetsBindingO
           await audioCtrl.setVolume(1);
         } catch (_) {
           // Companion audio is best-effort — fall back to in-file soundtrack.
-          try { await audioCtrl?.dispose(); } catch (_) {}
+          try {
+            await audioCtrl?.dispose();
+          } catch (_) {}
           audioCtrl = null;
         }
       }
@@ -296,7 +307,9 @@ class _VideoPlayerState extends ConsumerState<_VideoPlayer> with WidgetsBindingO
       _vpCtrl = vpCtrl;
       _audioCtrl = audioCtrl;
       _vpCtrl!.addListener(_onTick);
-      ref.read(progressProvider.notifier).trackAssetOpened(widget.partNumber, 'video');
+      ref
+          .read(progressProvider.notifier)
+          .trackAssetOpened(widget.partNumber, 'video');
       _chewieCtrl = ChewieController(
         videoPlayerController: _vpCtrl!,
         autoPlay: false,
@@ -326,9 +339,7 @@ class _VideoPlayerState extends ConsumerState<_VideoPlayer> with WidgetsBindingO
         // Match the orientation set locked at app startup (main.dart) —
         // restoring only portraitUp would silently drop portraitDown
         // support for the rest of the session after the first video.
-        deviceOrientationsAfterFullScreen: const [
-          DeviceOrientation.portraitUp,
-        ],
+        deviceOrientationsAfterFullScreen: const [DeviceOrientation.portraitUp],
         // Rarely reached in practice — _onTick above already intercepts
         // value.hasError and swaps the whole widget out to the friendly
         // _ErrorState/Retry UI before chewie's own controls would render
@@ -355,8 +366,12 @@ class _VideoPlayerState extends ConsumerState<_VideoPlayer> with WidgetsBindingO
       if (!mounted || gen != _initGen) {
         // Stale attempt failed after being superseded — clean up only what
         // WE created locally; the shared fields belong to a newer call now.
-        try { await vpCtrl?.dispose(); } catch (_) {}
-        try { await audioCtrl?.dispose(); } catch (_) {}
+        try {
+          await vpCtrl?.dispose();
+        } catch (_) {}
+        try {
+          await audioCtrl?.dispose();
+        } catch (_) {}
         return;
       }
       // initialize() can throw after partially constructing the platform
@@ -381,10 +396,15 @@ class _VideoPlayerState extends ConsumerState<_VideoPlayer> with WidgetsBindingO
     _disposeControllers();
     _hasStarted = false;
     _playWhenReady = false;
-    setState(() { _initializing = true; _error = null; });
+    setState(() {
+      _initializing = true;
+      _error = null;
+    });
     try {
       ref.invalidate(partAssetsProvider(widget.partNumber));
-      final assets = await ref.read(partAssetsProvider(widget.partNumber).future);
+      final assets = await ref.read(
+        partAssetsProvider(widget.partNumber).future,
+      );
       final freshUrl = assets.videoUrl;
       if (!mounted) return;
       if (freshUrl == null || freshUrl.isEmpty) {
@@ -422,7 +442,10 @@ class _VideoPlayerState extends ConsumerState<_VideoPlayer> with WidgetsBindingO
     // "stuck hidden" mode to affect as broadly. Both calls are harmless
     // no-ops in the normal case (chewie already did them) and a safety net
     // in the abnormal one.
-    SystemChrome.setEnabledSystemUIMode(SystemUiMode.manual, overlays: SystemUiOverlay.values);
+    SystemChrome.setEnabledSystemUIMode(
+      SystemUiMode.manual,
+      overlays: SystemUiOverlay.values,
+    );
     SystemChrome.setPreferredOrientations(const [
       DeviceOrientation.portraitUp,
       DeviceOrientation.portraitDown,
@@ -740,9 +763,14 @@ class _SeerahVideoControlsState extends State<_SeerahVideoControls> {
                           ),
                         ),
                         IconButton(
-                          tooltip: chewie.isFullScreen
-                              ? 'Exit fullscreen'
-                              : 'Fullscreen',
+                          tooltip: t(
+                            ProviderScope.containerOf(
+                              context,
+                            ).read(courseLangProvider),
+                            chewie.isFullScreen
+                                ? 'exitFullscreen'
+                                : 'fullscreen',
+                          ),
                           onPressed: chewie.toggleFullScreen,
                           icon: Icon(
                             chewie.isFullScreen
@@ -770,7 +798,11 @@ class _ErrorState extends StatelessWidget {
   final String message;
   final VoidCallback onRetry;
   final String retryLabel;
-  const _ErrorState({required this.message, required this.onRetry, required this.retryLabel});
+  const _ErrorState({
+    required this.message,
+    required this.onRetry,
+    required this.retryLabel,
+  });
 
   @override
   Widget build(BuildContext context) {
@@ -781,9 +813,14 @@ class _ErrorState extends StatelessWidget {
           mainAxisSize: MainAxisSize.min,
           mainAxisAlignment: MainAxisAlignment.center,
           children: [
-            Icon(Icons.play_circle_outline, size: 64, color: AppColors.textMuted),
+            Icon(
+              Icons.play_circle_outline,
+              size: 64,
+              color: AppColors.textReadable,
+            ),
             const SizedBox(height: 16),
-            Text(message,
+            Text(
+              message,
               style: TextStyle(color: AppColors.textSecondary),
               textAlign: TextAlign.center,
             ),

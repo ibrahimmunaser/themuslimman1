@@ -1,5 +1,6 @@
 package com.themuslimman.seerah
 
+import android.app.NotificationManager
 import android.content.Context
 import android.content.Intent
 import android.net.Uri
@@ -19,19 +20,36 @@ import io.flutter.plugin.common.MethodChannel.Result
 class IncomingCallPlugin : FlutterPlugin, MethodCallHandler {
     companion object {
         const val CHANNEL = "com.themuslimman.seerah/incoming_call"
+
+        private var channel: MethodChannel? = null
+
+        /// Tells a running Flutter engine that a call was just recorded.
+        /// No-op when the engine is not up (a cold start reads the pending
+        /// call itself). The alarm receiver runs while the app is already
+        /// open, and bringing the same activity forward does not resume
+        /// Flutter, so this is what actually opens the call screen then.
+        fun dispatchPending() {
+            val active = channel ?: return
+            try {
+                active.invokeMethod("onPendingCall", null)
+            } catch (e: Exception) {
+                android.util.Log.w("IncomingCallAlarm", "Dart notify failed", e)
+            }
+        }
     }
 
-    private lateinit var channel: MethodChannel
     private lateinit var appContext: Context
 
     override fun onAttachedToEngine(binding: FlutterPlugin.FlutterPluginBinding) {
         appContext = binding.applicationContext
-        channel = MethodChannel(binding.binaryMessenger, CHANNEL)
-        channel.setMethodCallHandler(this)
+        val attached = MethodChannel(binding.binaryMessenger, CHANNEL)
+        channel = attached
+        attached.setMethodCallHandler(this)
     }
 
     override fun onDetachedFromEngine(binding: FlutterPlugin.FlutterPluginBinding) {
-        channel.setMethodCallHandler(null)
+        channel?.setMethodCallHandler(null)
+        channel = null
     }
 
     override fun onMethodCall(@NonNull call: MethodCall, @NonNull result: Result) {
@@ -78,6 +96,15 @@ class IncomingCallPlugin : FlutterPlugin, MethodCallHandler {
                     )
                 }
                 "hasOverlayPermission" -> result.success(Settings.canDrawOverlays(appContext))
+                "canUseFullScreenIntent" -> {
+                    val allowed = if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.UPSIDE_DOWN_CAKE) {
+                        val manager = appContext.getSystemService(NotificationManager::class.java)
+                        manager?.canUseFullScreenIntent() == true
+                    } else {
+                        true
+                    }
+                    result.success(allowed)
+                }
                 "requestOverlayPermission" -> {
                     val intent = Intent(
                         Settings.ACTION_MANAGE_OVERLAY_PERMISSION,

@@ -1,0 +1,175 @@
+diff --git a/seerah-mobile/seerah_app/lib/features/dua_library/data/content/after_salah_content.dart b/seerah-mobile/seerah_app/lib/features/dua_library/data/content/after_salah_content.dart
+index e9c59d34..fcab877e 100644
+--- a/seerah-mobile/seerah_app/lib/features/dua_library/data/content/after_salah_content.dart
++++ b/seerah-mobile/seerah_app/lib/features/dua_library/data/content/after_salah_content.dart
+@@ -262,16 +262,23 @@ final istighfarAfterSalam = DuaEntry(
+       translation:
+           'I seek Allah\u2019s forgiveness (three times). O Allah, You are '
+           'Peace and from You comes peace. Blessed are You, O Possessor of '
+           'majesty and honor.',
+       transliteration:
+           'Astaghfirullah (3x). Allahumma anta as-salamu, wa minka '
+           'as-salamu, tabarakta ya dha-l-jalali wa-l-ikram.',
+     ),
++    // Hisnul Muslim no. 66 (Mahrus Ali, IslamHouse).
++    'id': const DuaLanguageText(
++      translation:
++          'Aku minta ampun kepada Allah (dibaca tiga kali). Ya Allah, '
++          'Engkau pemberi keselamatan, dan dari-Mu keselamatan, Maha '
++          'Suci Engkau, wahai Tuhan Yang Maha Agung dan Maha Mulia.',
++    ),
+   },
+ );
+ 
+ final tahlilAfterSalah = DuaEntry(
+   id: 'after_salah_tahlil',
+   idTransliteration:
+       'Lā ilāha illallāhu waḥdahu lā syarīka lah, lahul-mulku wa lahul-ḥamdu wa huwa \'alā kulli syay\'in qadīr. Allāhumma lā māni\'a limā a\'ṭayta, wa lā mu\'ṭiya limā mana\'ta, wa lā yanfa\'u dzal-jaddi minkal-jadd.',
+   title: 'Declaring Allah\u2019s oneness after salah',
+@@ -323,17 +330,17 @@ final ayatulKursiAfterSalah = DuaEntry(
+     'ar': const DuaLanguageText(
+       translation:
+           'اللَّهُ لَا إِلَٰهَ إِلَّا هُوَ الْحَيُّ الْقَيُّومُ ۚ لَا تَأْخُذُهُ '
+           'سِنَةٌ وَلَا نَوْمٌ ۚ لَّهُ مَا فِي السَّمَاوَاتِ وَمَا فِي الْأَرْضِ',
+     ),
+     'en': const DuaLanguageText(
+       translation:
+           'Allah — there is no deity except Him, the Ever-Living, the '
+-          'Sustainer of existence. Neither drowsiness overtakes Him nor '
++  verifiedLanguages: {'ar', 'en', 'id'},
+           'sleep. To Him belongs whatever is in the heavens and whatever '
+           'is on the earth. Who is it that can intercede with Him except '
+           'by His permission? He knows what is before them and what will '
+           'be after them, and they encompass not a thing of His knowledge '
+           'except for what He wills. His Kursi extends over the heavens '
+           'and the earth, and their preservation tires Him not. And He is '
+           'the Most High, the Most Great. Recited in full after each '
+           'obligatory prayer.',
+@@ -351,28 +358,53 @@ final ayatulKursiAfterSalah = DuaEntry(
+ 
+ final threeQulsAfterSalah = DuaEntry(
+   id: 'after_salah_three_quls',
+   idTransliteration:
+       'Qul Huwallāhu Aḥad. Allāhuṣ-Ṣamad. Lam yalid wa lam yūlad. Wa lam yakun lahu kufuwan aḥad.\n\nQul a\'ūdzu bi-Rabbil-falaq. Min syarri mā khalaq. Wa min syarri ghāsiqin idzā waqab. Wa min syarrin-naffātsāti fil-\'uqad. Wa min syarri ḥāsidin idzā ḥasad.\n\nQul a\'ūdzu bi-Rabbin-nās. Malikin-nās. Ilāhin-nās. Min syarril-waswāsil-khannās. Alladzī yuwaswisu fī ṣudūrin-nās. Minal-jinnati wan-nās.',
+   title: 'Al-Ikhlas, al-Falaq, and an-Nas after salah',
+   arabic:
+       'قُلْ هُوَ اللَّهُ أَحَدٌ ۝ اللَّهُ الصَّمَدُ ۝ لَمْ يَلِدْ وَلَمْ '
++    // Hisnul Muslim no. 71 (Mahrus Ali, IslamHouse), plus its note that
++    // this is read after every obligatory prayer.
++    'id': const DuaLanguageText(
++      translation:
++          'Allah, tidak ada Tuhan (yang berhak disembah), melainkan Dia '
++          'yang hidup kekal, lagi terus menerus mengurus (makhluk-Nya). '
++          'Tidak mengantuk dan tidak tidur. Kepunyaan-Nya apa yang di '
++          'langit dan di bumi. Tiada yang dapat memberi syafaat di sisi '
++          'Allah tanpa seizin-Nya. Allah mengetahui apa-apa yang ada di '
++          'hadapan mereka dan di belakang mereka. Dan mereka tidak '
++          'mengetahui apa-apa dari ilmu Allah, melainkan apa yang '
++          'dikehendaki-Nya. Kursi Allah meliputi langit dan bumi. Dan '
++          'Allah tidak merasa berat memelihara keduanya. Dan Allah Maha '
++          'Tinggi lagi Maha Besar. Dibaca setiap selesai salat fardu.',
++    ),
+       'يُولَدْ ۝ وَلَمْ يَكُن لَّهُ كُفُوًا أَحَدٌ\n\n'
+       'قُلْ أَعُوذُ بِرَبِّ الْفَلَقِ ۝ مِن شَرِّ مَا خَلَقَ ۝ وَمِن شَرِّ '
+       'غَاسِقٍ إِذَا وَقَبَ ۝ وَمِن شَرِّ النَّفَّاثَاتِ فِي الْعُقَدِ ۝ '
+       'وَمِن شَرِّ حَاسِدٍ إِذَا حَسَدَ\n\n'
+       'قُلْ أَعُوذُ بِرَبِّ النَّاسِ ۝ مَلِكِ النَّاسِ ۝ إِلَٰهِ النَّاسِ ۝ '
+       'مِن شَرِّ الْوَسْوَاسِ الْخَنَّاسِ ۝ الَّذِي يُوَسْوِسُ فِي صُدُورِ '
+       'النَّاسِ ۝ مِنَ الْجِنَّةِ وَالنَّاسِ',
+   source: 'Sunan Abi Dawud 1523 / Hisn al-Muslim',
+   sourceType: DuaSourceType.quran,
+   repetitions: 1,
+   subcategoryIds: ['other_adhkar_after_salah'],
+   verifiedLanguages: {'ar', 'en'},
++  texts: {
++    'ar': const DuaLanguageText(translation: 'سورة الإخلاص، الفلق، الناس'),
++    'en': const DuaLanguageText(
++      translation:
++          'Recite Surat al-Ikhlas, al-Falaq, and an-Nas once each after '
++          'every obligatory prayer (three times each after Fajr and '
++          'Maghrib, per some narrations).',
++      transliteration:
++          'Qul Huwa Allahu Ahad. Allahu-s-Samad. Lam yalid wa lam yulad. '
++  verifiedLanguages: {'ar', 'en', 'id'},
+   texts: {
+     'ar': const DuaLanguageText(translation: 'سورة الإخلاص، الفلق، الناس'),
+     'en': const DuaLanguageText(
+       translation:
+           'Recite Surat al-Ikhlas, al-Falaq, and an-Nas once each after '
+           'every obligatory prayer (three times each after Fajr and '
+           'Maghrib, per some narrations).',
+       transliteration:
+@@ -380,45 +412,55 @@ final threeQulsAfterSalah = DuaEntry(
+           'Wa lam yakun lahu kufuwan ahad.\n\n'
+           'Qul a\u2019udhu bi-Rabbi-l-falaq. Min sharri ma khalaq. Wa min '
+           'sharri ghasiqin idha waqab. Wa min sharri-n-naffathati '
+           'fi-l-\u2019uqad. Wa min sharri hasidin idha hasad.\n\n'
+           'Qul a\u2019udhu bi-Rabbi-n-nas. Maliki-n-nas. Ilahi-n-nas. Min '
+           'sharri-l-waswasi-l-khannas. Alladhi yuwaswisu fi suduri-n-nas. '
+           'Mina-l-jinnati wa-n-nas.',
+     ),
+-  },
+-);
+-
+-final subhanallahBeforeSleepingNote = DuaEntry(
+-  id: 'after_salah_other_forms_note',
+-  idTransliteration: 'Subḥānallāh. Alḥamdulillāh. Allāhu Akbar.',
+-  title: 'Other authentic counts (33/33/34 and 25/25/25/25)',
+-  arabic:
+-      'مُعَقِّبَاتٌ لَا يَخِيبُ قَائِلُهُنَّ... ثَلَاثٌ وَثَلَاثُونَ تَسْبِيحَةً '
++    // Hisnul Muslim no. 70 (Mahrus Ali): these three surahs are read
++    // after every obligatory prayer. The three-times note matches the
++    // English already on this entry.
++    'id': const DuaLanguageText(
++      translation:
++          'Bacalah surah Al-Ikhlas, Al-Falaq, dan An-Nas masing-masing '
++          'sekali setiap selesai salat fardu (tiga kali masing-masing '
++          'setelah Subuh dan Magrib, menurut sebagian riwayat).',
+       'وَثَلَاثٌ وَثَلَاثُونَ تَحْمِيدَةً وَأَرْبَعٌ وَثَلَاثُونَ تَكْبِيرَةً',
+   source: 'Sahih Muslim 596 (narrated by Ka\u2019b ibn \u2019Ujrah)',
+   sourceType: DuaSourceType.authenticHadith,
+   subcategoryIds: ['tasbih_tahmid_takbir'],
+   verifiedLanguages: {'ar', 'en'},
++  texts: {
++    'ar': const DuaLanguageText(translation: 'مُعَقِّبَاتٌ لَا يَخِيبُ قَائِلُهُنَّ...'),
++    'en': const DuaLanguageText(
++      translation:
++          'There are certain things, the sayer of which after every '
++          'prescribed prayer will never be disappointed: tasbih '
++          '(Subhanallah) thirty-three times, tahmid (Alhamdulillah) '
++          'thirty-three times, and takbir (Allahu Akbar) thirty-four '
++          'times \u2014 an authentic alternative count to the 33/33/33+tahlil '
++  verifiedLanguages: {'ar', 'en', 'id'},
+   texts: {
+     'ar': const DuaLanguageText(translation: 'مُعَقِّبَاتٌ لَا يَخِيبُ قَائِلُهُنَّ...'),
+     'en': const DuaLanguageText(
+       translation:
+           'There are certain things, the sayer of which after every '
+           'prescribed prayer will never be disappointed: tasbih '
+           '(Subhanallah) thirty-three times, tahmid (Alhamdulillah) '
+           'thirty-three times, and takbir (Allahu Akbar) thirty-four '
+           'times \u2014 an authentic alternative count to the 33/33/33+tahlil '
+           'form above; either is correct Sunnah.',
+       transliteration: 'Subhanallah. Alhamdulillah. Allahu Akbar.',
+     ),
+-  },
+-);
+-
+-final kAfterSalahEntries = <DuaEntry>[
+-  tasbihTahmidTakbir,
+-  istighfarAfterSalam,
+-  tahlilAfterSalah,
+-  ayatulKursiAfterSalah,
+-  threeQulsAfterSalah,
++    // HadeethEnc 6259. The last sentence is this entry's own note that
++    // either count is Sunnah.
++    'id': const DuaLanguageText(
++      translation:
++          'Ada beberapa zikir pengiring, tidak akan rugi orang yang '
++          'mengucapkannya atau melakukannya di akhir setiap salat wajib, '
++          'yaitu 33 kali tasbih (Subhanallah), 33 kali tahmid '
++          '(Alhamdulillah), dan 34 kali takbir (Allahu Akbar). Ini '
++          'hitungan lain yang sahih, selain 33 kali, 33 kali, 33 kali '
++          'lalu tahlil. Keduanya adalah sunnah.',
+   subhanallahBeforeSleepingNote,
+ ];

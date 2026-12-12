@@ -284,11 +284,7 @@ class _HomeContinueCard extends StatelessWidget {
       onTap: () => context.push('/part/$nextPartNum'),
       child: Row(
         children: [
-          Icon(
-            Icons.menu_book_rounded,
-            color: AppColors.gold,
-            size: 28,
-          ),
+          Icon(Icons.menu_book_rounded, color: AppColors.gold, size: 28),
           const SizedBox(width: 14),
           Expanded(
             child: Text(

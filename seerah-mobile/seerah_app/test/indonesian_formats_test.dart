@@ -23,7 +23,10 @@ void main() {
       translateSalah('id', '10832 km to the Kaaba, Makkah'),
       contains('10.832 km'),
     );
-    expect(translateSalah('id', '832 km to the Kaaba, Makkah'), contains('832 km'));
+    expect(
+      translateSalah('id', '832 km to the Kaaba, Makkah'),
+      contains('832 km'),
+    );
   });
 
   test('Indonesian short durations and counts use Indonesian units', () {
@@ -43,10 +46,7 @@ void main() {
     expect(out, contains("Muttafaq 'alaih"));
     expect(out, contains('diriwayatkan oleh'));
     expect(out, isNot(contains('Agreed')));
-    expect(
-      localizeDuaSource('id', 'Sahih Muslim 2733'),
-      'Shahih Muslim 2733',
-    );
+    expect(localizeDuaSource('id', 'Sahih Muslim 2733'), 'Shahih Muslim 2733');
   });
 
   test('the adhan preview line is translated', () {

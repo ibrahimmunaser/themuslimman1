@@ -2,7 +2,25 @@ import 'package:flutter/material.dart' hide Text;
 import 'package:flutter/services.dart';
 import 'package:seerah_app/core/widgets/localized_text.dart';
 
+import '../../../core/theme/app_colors.dart';
 import '../utils/quran_l10n.dart';
+
+/// The theme's error red, moved toward white or black until it reads on the
+/// dialog surface (the fixed red was 2.7 : 1 on the light themes).
+Color readableErrorColor() {
+  final bg = AppColors.surface;
+  final toward = bg.computeLuminance() < 0.5 ? Colors.white : Colors.black;
+  double ratio(Color a, Color b) {
+    final la = a.computeLuminance(), lb = b.computeLuminance();
+    return (la > lb ? la + 0.05 : lb + 0.05) / (la > lb ? lb + 0.05 : la + 0.05);
+  }
+
+  var color = AppColors.error;
+  for (var i = 0; i < 12 && ratio(color, bg) < 4.6; i++) {
+    color = Color.lerp(color, toward, 0.1)!;
+  }
+  return color;
+}
 
 /// Number entry for one surah. The valid range is shown, and a number
 /// outside it stays on this dialog with an error.
@@ -57,7 +75,9 @@ class _GoToAyahDialogState extends State<GoToAyahDialog> {
             inputFormatters: [FilteringTextInputFormatter.digitsOnly],
             decoration: InputDecoration(
               hintText: qc(context, 'goToAyahHint'),
+              hintStyle: TextStyle(color: AppColors.textReadable),
               errorText: _error,
+              errorStyle: TextStyle(color: readableErrorColor()),
             ),
             onSubmitted: (_) => _submit(),
           ),

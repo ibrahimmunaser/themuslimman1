@@ -373,7 +373,8 @@ class AuthNotifier extends StateNotifier<AuthState> {
             hasAccess = accessRes.data['hasAccess'] as bool? ?? hasAccess;
             isFamily =
                 accessRes.data['isFamily'] as bool? ??
-                ((accessRes.data['planType'] as String?) == 'family') || isFamily;
+                ((accessRes.data['planType'] as String?) == 'family') ||
+                    isFamily;
             purchasePlatform = accessRes.data['purchasePlatform'] as String?;
             planJson = accessRes.data['plan'] as Map<String, dynamic>?;
           } catch (_) {}
@@ -408,10 +409,7 @@ class AuthNotifier extends StateNotifier<AuthState> {
             // the session is usable for this process.
             if (!cookies.hasSessionCookie()) {
               final msg = t(_lang, 'signInFailedSaveSession');
-              state = state.copyWith(
-                isLoading: false,
-                error: msg,
-              );
+              state = state.copyWith(isLoading: false, error: msg);
               return msg;
             }
             // Wipe the platform WebView jar so a prior guest/other account's
@@ -535,8 +533,9 @@ class AuthNotifier extends StateNotifier<AuthState> {
           // Anonymous accounts never get this field back (see route doc
           // comment) — true here is intentional so they never trip a
           // "verify your email" prompt built on top of this flag.
-          emailVerified:
-              (data['isAnonymous'] as bool? ?? true) ? true : (data['emailVerified'] as bool? ?? false),
+          emailVerified: (data['isAnonymous'] as bool? ?? true)
+              ? true
+              : (data['emailVerified'] as bool? ?? false),
           purchasePlatform: data['purchasePlatform'] as String?,
         );
         // If a manual login()/upgradeAccount() completed while this
@@ -618,11 +617,13 @@ class AuthNotifier extends StateNotifier<AuthState> {
             hasAccess = accessRes.data['hasAccess'] as bool? ?? hasAccess;
             isFamily =
                 accessRes.data['isFamily'] as bool? ??
-                ((accessRes.data['planType'] as String?) == 'family') || isFamily;
+                ((accessRes.data['planType'] as String?) == 'family') ||
+                    isFamily;
             purchasePlatform = accessRes.data['purchasePlatform'] as String?;
             planJson = accessRes.data['plan'] as Map<String, dynamic>?;
           } catch (_) {}
-          final requiresVerification = data['requiresVerification'] as bool? ?? false;
+          final requiresVerification =
+              data['requiresVerification'] as bool? ?? false;
           final user = current
               .copyWith(
                 email: email.trim(),
@@ -640,14 +641,8 @@ class AuthNotifier extends StateNotifier<AuthState> {
           if (_isCurrentOp(gen)) {
             if (!cookies.hasSessionCookie()) {
               final msg = t(_lang, 'accountCreatedSessionFail');
-              state = state.copyWith(
-                isLoading: false,
-                error: msg,
-              );
-              return UpgradeAccountResult(
-                success: false,
-                error: msg,
-              );
+              state = state.copyWith(isLoading: false, error: msg);
+              return UpgradeAccountResult(success: false, error: msg);
             }
             await ApiClient.instance.clearWebViewCookies();
             await _saveUser(user);
@@ -655,7 +650,8 @@ class AuthNotifier extends StateNotifier<AuthState> {
             return UpgradeAccountResult(
               success: true,
               requiresVerification: requiresVerification,
-              verificationEmailFailed: data['verificationEmailFailed'] as bool? ?? false,
+              verificationEmailFailed:
+                  data['verificationEmailFailed'] as bool? ?? false,
             );
           }
           // Gen discarded (cookie may have been too) — do not report success.
@@ -664,7 +660,8 @@ class AuthNotifier extends StateNotifier<AuthState> {
             error: t(_lang, 'accountUpgradeInterrupted'),
           );
         }
-        final msg = data['error'] as String? ?? t(_lang, 'couldNotCreateAccount');
+        final msg =
+            data['error'] as String? ?? t(_lang, 'couldNotCreateAccount');
         if (_isCurrentOp(gen)) {
           state = state.copyWith(isLoading: false, error: msg);
         }
@@ -715,7 +712,8 @@ class AuthNotifier extends StateNotifier<AuthState> {
         _invalidatePartScopedProviders();
         return null;
       }
-      return data['error'] as String? ?? t(_lang, 'couldNotDeleteAccountGeneric');
+      return data['error'] as String? ??
+          t(_lang, 'couldNotDeleteAccountGeneric');
     } catch (e) {
       return _parseError(e);
     }
@@ -804,7 +802,10 @@ class AuthNotifier extends StateNotifier<AuthState> {
     await prefs.setBool(AppConstants.keyIsAnonymous, user.isAnonymous);
     await prefs.setBool(AppConstants.keyEmailVerified, user.emailVerified);
     if (user.purchasePlatform != null) {
-      await prefs.setString(AppConstants.keyPurchasePlatform, user.purchasePlatform!);
+      await prefs.setString(
+        AppConstants.keyPurchasePlatform,
+        user.purchasePlatform!,
+      );
     } else {
       await prefs.remove(AppConstants.keyPurchasePlatform);
     }
@@ -823,7 +824,8 @@ class AuthNotifier extends StateNotifier<AuthState> {
       );
       final data = response.data as Map<String, dynamic>;
       if (data['success'] == true) return null;
-      return data['error'] as String? ?? t(_lang, 'couldNotSendVerificationEmail');
+      return data['error'] as String? ??
+          t(_lang, 'couldNotSendVerificationEmail');
     } on DioException catch (e) {
       final data = e.response?.data;
       final serverMsg = data is Map ? data['error'] as String? : null;

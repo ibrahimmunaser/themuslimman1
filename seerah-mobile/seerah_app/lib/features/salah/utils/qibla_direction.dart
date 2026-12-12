@@ -8,9 +8,7 @@ import 'package:adhan_dart/adhan_dart.dart' as adhan;
 /// clockwise from true north. It is the same calculation the prayer times
 /// use, so a new city always faces Makkah and never a fixed compass point.
 double qiblaBearingDegrees(double latitude, double longitude) {
-  final bearing = adhan.Qibla.qibla(
-    adhan.Coordinates(latitude, longitude),
-  );
+  final bearing = adhan.Qibla.qibla(adhan.Coordinates(latitude, longitude));
   return (bearing + 360.0) % 360.0;
 }
 
@@ -21,7 +19,8 @@ double kaabaDistanceKm(double latitude, double longitude) {
   final kaabaLng = adhan.Qibla.makkah.longitude;
   final dPhi = _rad(kaabaLat - latitude);
   final dLambda = _rad(kaabaLng - longitude);
-  final a = math.pow(math.sin(dPhi / 2), 2) +
+  final a =
+      math.pow(math.sin(dPhi / 2), 2) +
       math.cos(_rad(latitude)) *
           math.cos(_rad(kaabaLat)) *
           math.pow(math.sin(dLambda / 2), 2);
@@ -79,7 +78,8 @@ double _rad(double deg) => deg * math.pi / 180.0;
 double _decimalYear(DateTime utc) {
   final start = DateTime.utc(utc.year, 1, 1);
   final end = DateTime.utc(utc.year + 1, 1, 1);
-  final fraction = utc.difference(start).inMicroseconds /
+  final fraction =
+      utc.difference(start).inMicroseconds /
       end.difference(start).inMicroseconds;
   // WMM2025 is the model for 2025 through 2030.
   return (utc.year + fraction).clamp(2025.0, 2030.0);
@@ -227,7 +227,7 @@ double _declination(double latitude, double longitude, double year) {
       p[n][m] = ((2.0 * n - 1.0) * ct * p[n - 1][m] - a2 * p2) / den;
       d[n][m] =
           ((2.0 * n - 1.0) * (ct * d[n - 1][m] - st * p[n - 1][m]) - a2 * d2) /
-              den;
+          den;
     }
   }
 

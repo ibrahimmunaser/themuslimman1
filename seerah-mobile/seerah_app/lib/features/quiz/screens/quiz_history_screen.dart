@@ -49,7 +49,10 @@ class QuizHistoryScreen extends ConsumerWidget {
           ),
         ),
         error: (e, _) => Center(
-          child: Text(t(lang, 'failedToLoadProgress'), style: TextStyle(color: AppColors.textSecondary)),
+          child: Text(
+            t(lang, 'failedToLoadProgress'),
+            style: TextStyle(color: AppColors.textSecondary),
+          ),
         ),
         data: (progress) {
           // Pre-index parts so each row does an O(1) lookup instead of firstWhere.
@@ -61,24 +64,40 @@ class QuizHistoryScreen extends ConsumerWidget {
           // title/subtitle/era while still showing the real (bogus) part
           // number badge. Drop it from the list entirely instead of lying
           // about what it is.
-          final sortedEntries = progress.quizScores.entries
-              .where((e) => partByNumber.containsKey(e.key))
-              .toList()
-            ..sort((a, b) => a.key.compareTo(b.key));
+          final sortedEntries =
+              progress.quizScores.entries
+                  .where((e) => partByNumber.containsKey(e.key))
+                  .toList()
+                ..sort((a, b) => a.key.compareTo(b.key));
 
           if (sortedEntries.isEmpty) {
             return Center(
               child: Column(
                 mainAxisAlignment: MainAxisAlignment.center,
                 children: [
-                  Icon(Icons.quiz_outlined, size: 56, color: AppColors.textMuted),
+                  Icon(
+                    Icons.quiz_outlined,
+                    size: 56,
+                    color: AppColors.textReadable,
+                  ),
                   const SizedBox(height: 16),
-                  Text(t(lang, 'noQuizzesTakenYet'),
-                    style: TextStyle(color: AppColors.textPrimary, fontSize: 17, fontWeight: FontWeight.w600)),
+                  Text(
+                    t(lang, 'noQuizzesTakenYet'),
+                    style: TextStyle(
+                      color: AppColors.textPrimary,
+                      fontSize: 17,
+                      fontWeight: FontWeight.w600,
+                    ),
+                  ),
                   const SizedBox(height: 8),
-                  Text(t(lang, 'completePartQuizToSee'),
-                    style: TextStyle(color: AppColors.textSecondary, fontSize: 13),
-                    textAlign: TextAlign.center),
+                  Text(
+                    t(lang, 'completePartQuizToSee'),
+                    style: TextStyle(
+                      color: AppColors.textSecondary,
+                      fontSize: 13,
+                    ),
+                    textAlign: TextAlign.center,
+                  ),
                 ],
               ),
             );
@@ -92,10 +111,17 @@ class QuizHistoryScreen extends ConsumerWidget {
           final passed = sortedEntries.where((e) => e.value >= 80).length;
           final avgScore = sortedEntries.isEmpty
               ? 0
-              : (sortedEntries.map((e) => e.value).reduce((a, b) => a + b) / total).round();
+              : (sortedEntries.map((e) => e.value).reduce((a, b) => a + b) /
+                        total)
+                    .round();
 
           return ListView.builder(
-            padding: EdgeInsets.fromLTRB(16, 16, 16, 32 + bottomSystemInset(context)),
+            padding: EdgeInsets.fromLTRB(
+              16,
+              16,
+              16,
+              32 + bottomSystemInset(context),
+            ),
             itemCount: sortedEntries.length + 1,
             itemBuilder: (context, index) {
               if (index == 0) {
@@ -106,9 +132,17 @@ class QuizHistoryScreen extends ConsumerWidget {
                     children: [
                       _StatCard(value: '$total', label: t(lang, 'attempted')),
                       const SizedBox(width: 10),
-                      _StatCard(value: '$passed', label: t(lang, 'passed'), color: AppColors.success),
+                      _StatCard(
+                        value: '$passed',
+                        label: t(lang, 'passed'),
+                        color: AppColors.success,
+                      ),
                       const SizedBox(width: 10),
-                      _StatCard(value: '$avgScore%', label: t(lang, 'avgScore'), color: AppColors.gold),
+                      _StatCard(
+                        value: '$avgScore%',
+                        label: t(lang, 'avgScore'),
+                        color: AppColors.gold,
+                      ),
                     ],
                   ),
                 );
@@ -120,7 +154,8 @@ class QuizHistoryScreen extends ConsumerWidget {
               final part = partByNumber[partNum]!;
               final rowPassed = score >= 80;
               final color = AppColors.forEra(part.era);
-              final locked = partNum != AppConstants.kFreePartNumber && !hasAccess;
+              final locked =
+                  partNum != AppConstants.kFreePartNumber && !hasAccess;
 
               return Padding(
                 padding: const EdgeInsets.only(bottom: 8),
@@ -145,14 +180,21 @@ class QuizHistoryScreen extends ConsumerWidget {
                       child: Row(
                         children: [
                           Container(
-                            width: 40, height: 40,
+                            width: 40,
+                            height: 40,
                             decoration: BoxDecoration(
                               color: color.withValues(alpha: 0.14),
                               borderRadius: BorderRadius.circular(10),
                             ),
                             child: Center(
-                              child: Text('$partNum',
-                                style: TextStyle(color: color, fontSize: 14, fontWeight: FontWeight.w800)),
+                              child: Text(
+                                '$partNum',
+                                style: TextStyle(
+                                  color: AppColors.textOn(color),
+                                  fontSize: 14,
+                                  fontWeight: FontWeight.w800,
+                                ),
+                              ),
                             ),
                           ),
                           const SizedBox(width: 12),
@@ -160,43 +202,61 @@ class QuizHistoryScreen extends ConsumerWidget {
                             child: Column(
                               crossAxisAlignment: CrossAxisAlignment.start,
                               children: [
-                                Text(part.localizedTitle(lang),
+                                Text(
+                                  part.localizedTitle(lang),
                                   style: TextStyle(
                                     color: AppColors.textPrimary,
-                                    fontSize: 14, fontWeight: FontWeight.w600),
-                                  maxLines: 1, overflow: TextOverflow.ellipsis,
+                                    fontSize: 14,
+                                    fontWeight: FontWeight.w600,
+                                  ),
+                                  maxLines: 1,
+                                  overflow: TextOverflow.ellipsis,
                                 ),
                                 const SizedBox(height: 2),
-                                Text(part.localizedSubtitle(lang),
-                                  style: TextStyle(color: AppColors.textMuted, fontSize: 12),
-                                  maxLines: 1, overflow: TextOverflow.ellipsis,
+                                Text(
+                                  part.localizedSubtitle(lang),
+                                  style: TextStyle(
+                                    color: AppColors.textReadable,
+                                    fontSize: 12,
+                                  ),
+                                  maxLines: 1,
+                                  overflow: TextOverflow.ellipsis,
                                 ),
                               ],
                             ),
                           ),
                           const SizedBox(width: 12),
                           if (locked)
-                            Icon(Icons.lock_outline_rounded,
-                                color: AppColors.textMuted, size: 18)
+                            Icon(
+                              Icons.lock_outline_rounded,
+                              color: AppColors.textReadable,
+                              size: 18,
+                            )
                           else
                             FittedBox(
                               fit: BoxFit.scaleDown,
                               child: Column(
                                 crossAxisAlignment: CrossAxisAlignment.end,
                                 children: [
-                                  Text('$score%',
+                                  Text(
+                                    '$score%',
                                     style: TextStyle(
-                                      color: rowPassed ? AppColors.success : AppColors.error,
+                                      color: rowPassed
+                                          ? AppColors.textOn(AppColors.success)
+                                          : AppColors.textOn(AppColors.error),
                                       fontSize: 18,
                                       fontWeight: FontWeight.w800,
                                     ),
                                   ),
                                   const SizedBox(height: 2),
-                                  Text(rowPassed ? t(lang, 'passed') : t(lang, 'tryAgain'),
+                                  Text(
+                                    rowPassed
+                                        ? t(lang, 'passed')
+                                        : t(lang, 'tryAgain'),
                                     style: TextStyle(
                                       color: rowPassed
-                                          ? AppColors.success.withValues(alpha: 0.7)
-                                          : AppColors.textMuted,
+                                          ? AppColors.textOn(AppColors.success)
+                                          : AppColors.textReadable,
                                       fontSize: 11,
                                     ),
                                   ),
@@ -222,11 +282,7 @@ class _StatCard extends StatelessWidget {
   final String label;
   final Color? color;
 
-  const _StatCard({
-    required this.value,
-    required this.label,
-    this.color,
-  });
+  const _StatCard({required this.value, required this.label, this.color});
 
   @override
   Widget build(BuildContext context) {
@@ -240,16 +296,20 @@ class _StatCard extends StatelessWidget {
         ),
         child: Column(
           children: [
-            Text(value,
+            Text(
+              value,
               style: TextStyle(
-                color: color ?? AppColors.textPrimary,
+                color: color == null
+                    ? AppColors.textPrimary
+                    : AppColors.textOn(color!),
                 fontSize: 22,
                 fontWeight: FontWeight.w800,
               ),
             ),
             const SizedBox(height: 4),
-            Text(label,
-              style: TextStyle(color: AppColors.textMuted, fontSize: 11),
+            Text(
+              label,
+              style: TextStyle(color: AppColors.textReadable, fontSize: 11),
             ),
           ],
         ),

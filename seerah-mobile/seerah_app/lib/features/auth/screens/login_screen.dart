@@ -168,166 +168,179 @@ class _LoginScreenState extends ConsumerState<LoginScreen> {
                 child: ConstrainedBox(
                   constraints: BoxConstraints(minHeight: minHeight),
                   child: Form(
-                key: _formKey,
-                child: Column(
-                  mainAxisAlignment: MainAxisAlignment.spaceBetween,
-                  crossAxisAlignment: CrossAxisAlignment.stretch,
-                  children: [
-                    Column(
+                    key: _formKey,
+                    child: Column(
+                      mainAxisAlignment: MainAxisAlignment.spaceBetween,
                       crossAxisAlignment: CrossAxisAlignment.stretch,
                       children: [
-                    // This screen has no AppBar (full-bleed gradient
-                    // background), so without an explicit back affordance a
-                    // user who opened this from Welcome/Landing had no way
-                    // back except the OS swipe-back gesture.
-                    Row(
-                      children: [
-                        IconButton(
-                          icon: const BackIcon(size: 20),
-                          tooltip: t(lang, 'back'),
-                          onPressed: () {
-                            final from = GoRouterState.of(
-                              context,
-                            ).uri.queryParameters['from'];
-                            if (from != null &&
-                                from.startsWith('/') &&
-                                !from.startsWith('//')) {
-                              context.go(from);
-                            } else if (context.canPop()) {
-                              context.pop();
-                            } else {
-                              context.go('/landing');
-                            }
-                          },
-                        ),
-                      ],
-                    ),
-                    const SizedBox(height: 8),
-                    Column(
-                      children: [
-                        const AppLogo(size: 48),
-                        const SizedBox(height: 16),
-                        Text(
-                          t(lang, 'signInToSeerah'),
-                          style: Theme.of(context).textTheme.displayMedium,
-                          textAlign: TextAlign.center,
-                        ),
-                        const SizedBox(height: 6),
-                        Text(
-                          t(lang, 'signInLinkPurchase'),
-                          style: Theme.of(context).textTheme.bodyMedium,
-                          textAlign: TextAlign.center,
-                        ),
-                      ],
-                    ).animate().fadeIn(duration: 400.ms).slideY(begin: -0.2, end: 0),
-                    const SizedBox(height: 16),
-                    AuthField(
-                    label: t(lang, 'email'),
-                    controller: _emailCtrl,
-                    keyboardType: TextInputType.emailAddress,
-                    validator: (v) => (v == null || !v.contains('@'))
-                        ? t(lang, 'enterValidEmail')
-                        : null,
-                  ),
-                  const SizedBox(height: 16),
-                  AuthField(
-                    label: t(lang, 'password'),
-                    controller: _passCtrl,
-                    obscure: true,
-                    textInputAction: TextInputAction.done,
-                    onFieldSubmitted: (_) => _submit(),
-                    validator: (v) => (v == null || v.length < 8)
-                        ? t(lang, 'passwordMinChars')
-                        : null,
-                  ),
+                        Column(
+                          crossAxisAlignment: CrossAxisAlignment.stretch,
+                          children: [
+                            // This screen has no AppBar (full-bleed gradient
+                            // background), so without an explicit back affordance a
+                            // user who opened this from Welcome/Landing had no way
+                            // back except the OS swipe-back gesture.
+                            Row(
+                              children: [
+                                IconButton(
+                                  icon: const BackIcon(size: 20),
+                                  tooltip: t(lang, 'back'),
+                                  onPressed: () {
+                                    final from = GoRouterState.of(
+                                      context,
+                                    ).uri.queryParameters['from'];
+                                    if (from != null &&
+                                        from.startsWith('/') &&
+                                        !from.startsWith('//')) {
+                                      context.go(from);
+                                    } else if (context.canPop()) {
+                                      context.pop();
+                                    } else {
+                                      context.go('/landing');
+                                    }
+                                  },
+                                ),
+                              ],
+                            ),
+                            const SizedBox(height: 8),
+                            Column(
+                                  children: [
+                                    const AppLogo(size: 48),
+                                    const SizedBox(height: 16),
+                                    Text(
+                                      t(lang, 'signInToSeerah'),
+                                      style: Theme.of(
+                                        context,
+                                      ).textTheme.displayMedium,
+                                      textAlign: TextAlign.center,
+                                    ),
+                                    const SizedBox(height: 6),
+                                    Text(
+                                      t(lang, 'signInLinkPurchase'),
+                                      style: Theme.of(
+                                        context,
+                                      ).textTheme.bodyMedium,
+                                      textAlign: TextAlign.center,
+                                    ),
+                                  ],
+                                )
+                                .animate()
+                                .fadeIn(duration: 400.ms)
+                                .slideY(begin: -0.2, end: 0),
+                            const SizedBox(height: 16),
+                            AuthField(
+                              label: t(lang, 'email'),
+                              controller: _emailCtrl,
+                              keyboardType: TextInputType.emailAddress,
+                              validator: (v) => (v == null || !v.contains('@'))
+                                  ? t(lang, 'enterValidEmail')
+                                  : null,
+                            ),
+                            const SizedBox(height: 16),
+                            AuthField(
+                              label: t(lang, 'password'),
+                              controller: _passCtrl,
+                              obscure: true,
+                              textInputAction: TextInputAction.done,
+                              onFieldSubmitted: (_) => _submit(),
+                              validator: (v) => (v == null || v.length < 8)
+                                  ? t(lang, 'passwordMinChars')
+                                  : null,
+                            ),
 
-                  const SizedBox(height: 8),
-                  Align(
-                    alignment: Alignment.centerRight,
-                    child: TextButton(
-                      onPressed: () => _openForgotPassword(context),
-                      child: Text(t(lang, 'forgotPassword')),
-                    ),
-                  ),
-
-                  if (_error != null) ...[
-                    const SizedBox(height: 8),
-                    Container(
-                      padding: const EdgeInsets.all(12),
-                      decoration: BoxDecoration(
-                        color: AppColors.error.withValues(alpha: 0.1),
-                        borderRadius: BorderRadius.circular(8),
-                        border: Border.all(
-                          color: AppColors.error.withValues(alpha: 0.3),
-                        ),
-                      ),
-                      child: Text(
-                        _error!,
-                        style: const TextStyle(
-                          color: AppColors.error,
-                          fontSize: 13,
-                        ),
-                      ),
-                    ),
-                  ],
-                  ],
-                    ),
-                    Column(
-                      crossAxisAlignment: CrossAxisAlignment.stretch,
-                      children: [
-                  ElevatedButton(
-                    onPressed: _loading ? null : _submit,
-                    style: ElevatedButton.styleFrom(
-                      backgroundColor: AppColors.gold,
-                      foregroundColor: AppColors.onGold,
-                      minimumSize: const Size.fromHeight(52),
-                    ),
-                    child: _loading
-                        ? const SizedBox(
-                            height: 20,
-                            width: 20,
-                            child: CircularProgressIndicator.adaptive(
-                              strokeWidth: 2,
-                              valueColor: AlwaysStoppedAnimation<Color>(
-                                Colors.black,
+                            const SizedBox(height: 8),
+                            Align(
+                              alignment: Alignment.centerRight,
+                              child: TextButton(
+                                onPressed: () => _openForgotPassword(context),
+                                child: Text(t(lang, 'forgotPassword')),
                               ),
                             ),
-                          )
-                        : Text(t(lang, 'signIn')),
-                  ),
 
-                  const SizedBox(height: 12),
-                  OutlinedButton(
-                    style: OutlinedButton.styleFrom(
-                      foregroundColor: AppColors.gold,
-                      side: BorderSide(color: AppColors.gold, width: 1.4),
-                      minimumSize: const Size.fromHeight(52),
-                    ),
-                    onPressed: () => context.go('/signup'),
-                    child: Text(t(lang, 'createAccount')),
-                  ),
+                            if (_error != null) ...[
+                              const SizedBox(height: 8),
+                              Container(
+                                padding: const EdgeInsets.all(12),
+                                decoration: BoxDecoration(
+                                  color: AppColors.error.withValues(alpha: 0.1),
+                                  borderRadius: BorderRadius.circular(8),
+                                  border: Border.all(
+                                    color: AppColors.error.withValues(
+                                      alpha: 0.3,
+                                    ),
+                                  ),
+                                ),
+                                child: Text(
+                                  _error!,
+                                  style: const TextStyle(
+                                    color: AppColors.error,
+                                    fontSize: 13,
+                                  ),
+                                ),
+                              ),
+                            ],
+                          ],
+                        ),
+                        Column(
+                          crossAxisAlignment: CrossAxisAlignment.stretch,
+                          children: [
+                            ElevatedButton(
+                              onPressed: _loading ? null : _submit,
+                              style: ElevatedButton.styleFrom(
+                                backgroundColor: AppColors.gold,
+                                foregroundColor: AppColors.onGold,
+                                minimumSize: const Size.fromHeight(52),
+                              ),
+                              child: _loading
+                                  ? const SizedBox(
+                                      height: 20,
+                                      width: 20,
+                                      child: CircularProgressIndicator.adaptive(
+                                        strokeWidth: 2,
+                                        valueColor:
+                                            AlwaysStoppedAnimation<Color>(
+                                              Colors.black,
+                                            ),
+                                      ),
+                                    )
+                                  : Text(t(lang, 'signIn')),
+                            ),
 
-                  const SizedBox(height: 4),
-                  // Apple Guideline 5.1.1(v): do not funnel new users into
-                  // registration before purchase. Sign-up is optional and later.
-                  // push, not go — consistent with every other "View Plans" /
-                  // paywall entry point in the app; .go() here wiped the entire
-                  // back stack, so bouncing between Login and Landing a few
-                  // times left no way back to wherever the user started.
-                  TextButton(
-                    onPressed: () => context.go('/pricing'),
-                    child: Text(
-                      t(lang, 'viewPlansNoAccount'),
-                      textAlign: TextAlign.center,
-                    ),
-                  ),
+                            const SizedBox(height: 12),
+                            OutlinedButton(
+                              style: OutlinedButton.styleFrom(
+                                foregroundColor: AppColors.gold,
+                                side: BorderSide(
+                                  color: AppColors.gold,
+                                  width: 1.4,
+                                ),
+                                minimumSize: const Size.fromHeight(52),
+                              ),
+                              onPressed: () => context.go('/signup'),
+                              child: Text(t(lang, 'createAccount')),
+                            ),
+
+                            const SizedBox(height: 4),
+                            // Apple Guideline 5.1.1(v): do not funnel new users into
+                            // registration before purchase. Sign-up is optional and later.
+                            // push, not go — consistent with every other "View Plans" /
+                            // paywall entry point in the app; .go() here wiped the entire
+                            // back stack, so bouncing between Login and Landing a few
+                            // times left no way back to wherever the user started.
+                            TextButton(
+                              onPressed: () => context.go('/pricing'),
+                              child: Text(
+                                t(lang, 'viewPlansNoAccount'),
+                                textAlign: TextAlign.center,
+                              ),
+                            ),
+                          ],
+                        ),
                       ],
                     ),
-                    ],
                   ),
                 ),
-              ),
-            );
+              );
             },
           ),
         ),

@@ -50,13 +50,13 @@ class _ComingSoon extends ConsumerWidget {
             Icon(
               Icons.hourglass_top_rounded,
               size: 36,
-              color: AppColors.textMuted,
+              color: AppColors.textReadable,
             ),
             const SizedBox(height: 12),
             Text(
               t(lang, 'duaComingSoon'),
               textAlign: TextAlign.center,
-              style: TextStyle(color: AppColors.textMuted, height: 1.5),
+              style: TextStyle(color: AppColors.textReadable, height: 1.5),
             ),
           ],
         ),

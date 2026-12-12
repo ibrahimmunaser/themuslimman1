@@ -3,6 +3,7 @@ import 'dart:io';
 
 import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart' hide Text;
+import 'package:seerah_app/core/app_log.dart';
 import 'package:seerah_app/core/widgets/localized_text.dart';
 import 'package:flutter/services.dart';
 import 'package:provider/provider.dart';
@@ -203,7 +204,9 @@ class _IncomingSalahScreenState extends State<IncomingSalahScreen>
     for (var i = 1; i <= steps; i++) {
       if (!mounted || _alertingStopped) return;
       if (pulse) unawaited(_shortPulse());
-      await Future.delayed(Duration(milliseconds: _unlockAfter.inMilliseconds ~/ steps));
+      await Future.delayed(
+        Duration(milliseconds: _unlockAfter.inMilliseconds ~/ steps),
+      );
       if (!mounted || _alertingStopped) return;
       final last = i == steps;
       setState(() {
@@ -300,7 +303,17 @@ class _IncomingSalahScreenState extends State<IncomingSalahScreen>
     // resumes the app, and that resume must already know this prayer
     // was answered so it cannot open the call a second time.
     if (widget.voluntaryKey == null && !widget.preview) {
-      await _controller?.markPrayerAnswered(widget.prayer);
+      // A failed save must never trap the person on a call they already
+      // answered: the screen closes either way.
+      try {
+        await _controller?.markPrayerAnswered(widget.prayer);
+      } catch (e) {
+        debugPrint('Could not record the answered prayer: $e');
+        AppLog.warn('Answer could not be recorded', {
+          'prayer': widget.prayer.name,
+          'error_type': e.runtimeType.toString(),
+        });
+      }
     }
     if (!mounted) return;
     Navigator.of(context).pop(IncomingSalahResult.prayNow);
@@ -316,12 +329,28 @@ class _IncomingSalahScreenState extends State<IncomingSalahScreen>
     final controller = _controller;
     final messenger = ScaffoldMessenger.of(context);
     final minutes = controller?.settings.snoozeMinutes;
+    var snoozed = true;
     if (widget.voluntaryKey == null && !widget.preview) {
-      await controller?.snooze(widget.prayer);
+      // If the snooze cannot be set the screen still closes (the person
+      // chose to decline), and the "snoozed" confirmation is not shown
+      // because it would not be true.
+      try {
+        await controller?.snooze(widget.prayer);
+      } catch (e) {
+        snoozed = false;
+        debugPrint('Could not set the snooze: $e');
+        AppLog.warn('Snooze could not be set', {
+          'prayer': widget.prayer.name,
+          'error_type': e.runtimeType.toString(),
+        });
+      }
     }
     if (!mounted) return;
     Navigator.of(context).pop(IncomingSalahResult.declined);
-    if (widget.voluntaryKey == null && !widget.preview && minutes != null) {
+    if (snoozed &&
+        widget.voluntaryKey == null &&
+        !widget.preview &&
+        minutes != null) {
       messenger.showSnackBar(
         SnackBar(content: Text(AppStrings.snoozeConfirmation(minutes))),
       );
@@ -347,14 +376,19 @@ class _IncomingSalahScreenState extends State<IncomingSalahScreen>
               : widget.voluntaryKey == 'qiyam'
               ? 'Qiyam'
               : widget.prayer.displayName,
-          supportingLine: AppStrings.incomingSupportingLine(widget.prayer),
+          // Duha borrows Fajr's palette, so it must not borrow Fajr's line
+          // ("Prayer is better than sleep.") in the middle of the morning.
+          supportingLine: widget.voluntaryKey == 'duha'
+              ? AppStrings.supportingLineFallback
+              : widget.voluntaryKey == 'qiyam'
+              ? AppStrings.supportingLineQiyam
+              : AppStrings.incomingSupportingLine(widget.prayer),
           palette: theme,
           ringing: !_alertingStopped,
           declineEnabled: _dismissReady,
           showDismissPause: _pauseActive,
           dawn:
-              widget.voluntaryKey == null &&
-              widget.prayer == SalahPrayer.fajr,
+              widget.voluntaryKey == null && widget.prayer == SalahPrayer.fajr,
           night: widget.prayer == SalahPrayer.isha,
           // The two voluntary prayers have scenes of their own.
           duha: widget.voluntaryKey == 'duha',

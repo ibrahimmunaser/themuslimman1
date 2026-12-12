@@ -20,7 +20,13 @@ class ReferenceDetailScreen extends ConsumerWidget {
     final lang = ref.watch(courseLangProvider);
     final section = kReferenceSections.firstWhere(
       (s) => s.id == sectionId,
-      orElse: () => const ReferenceSection(id: '', title: 'Not Found', titleAr: 'غير موجود', description: '', descriptionAr: ''),
+      orElse: () => const ReferenceSection(
+        id: '',
+        title: 'Not Found',
+        titleAr: 'غير موجود',
+        description: '',
+        descriptionAr: '',
+      ),
     );
 
     return Scaffold(
@@ -44,17 +50,29 @@ class ReferenceDetailScreen extends ConsumerWidget {
 
   Widget _buildContent(BuildContext context, String lang) {
     switch (sectionId) {
-      case 'family-household':  return _FamilyHouseholdContent(lang: lang);
-      case 'timeline':          return _TimelineContent(lang: lang);
-      case 'key-people':        return _KeyPeopleContent(lang: lang);
-      case 'battles':           return _BattlesContent(lang: lang);
-      case 'miracles':          return _MiraclesContent(lang: lang);
-      case 'important-terms':   return _TermsContent(lang: lang);
-      case 'places-maps':       return _PlacesContent(lang: lang);
-      case 'tribes-lineage':    return _TribesContent(lang: lang);
+      case 'family-household':
+        return _FamilyHouseholdContent(lang: lang);
+      case 'timeline':
+        return _TimelineContent(lang: lang);
+      case 'key-people':
+        return _KeyPeopleContent(lang: lang);
+      case 'battles':
+        return _BattlesContent(lang: lang);
+      case 'miracles':
+        return _MiraclesContent(lang: lang);
+      case 'important-terms':
+        return _TermsContent(lang: lang);
+      case 'places-maps':
+        return _PlacesContent(lang: lang);
+      case 'tribes-lineage':
+        return _TribesContent(lang: lang);
       default:
         return Center(
-          child: Text(t(lang, 'sectionNotYetAvailable'), style: TextStyle(color: AppColors.textSecondary)));
+          child: Text(
+            t(lang, 'sectionNotYetAvailable'),
+            style: TextStyle(color: AppColors.textSecondary),
+          ),
+        );
     }
   }
 }
@@ -79,12 +97,24 @@ class _SectionHeader extends StatelessWidget {
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          Text(title,
-            style: TextStyle(color: AppColors.textPrimary, fontSize: 18, fontWeight: FontWeight.w700)),
+          Text(
+            title,
+            style: TextStyle(
+              color: AppColors.textPrimary,
+              fontSize: 18,
+              fontWeight: FontWeight.w700,
+            ),
+          ),
           if (subtitle != null) ...[
             const SizedBox(height: 4),
-            Text(subtitle!,
-              style: TextStyle(color: AppColors.textSecondary, fontSize: 13, height: 1.4)),
+            Text(
+              subtitle!,
+              style: TextStyle(
+                color: AppColors.textSecondary,
+                fontSize: 13,
+                height: 1.4,
+              ),
+            ),
           ],
         ],
       ),
@@ -100,8 +130,14 @@ class _SubTitle extends StatelessWidget {
   Widget build(BuildContext context) {
     return Padding(
       padding: const EdgeInsets.fromLTRB(16, 16, 16, 8),
-      child: Text(text, style: TextStyle(
-        color: AppColors.textPrimary, fontSize: 15, fontWeight: FontWeight.w700)),
+      child: Text(
+        text,
+        style: TextStyle(
+          color: AppColors.textPrimary,
+          fontSize: 15,
+          fontWeight: FontWeight.w700,
+        ),
+      ),
     );
   }
 }
@@ -129,7 +165,9 @@ class _FamilyHouseholdContent extends StatelessWidget {
             title: w.localizedName(lang),
             subtitle: w.hasChildren ? t(lang, 'hadChildrenWithProphet') : null,
             body: w.localizedNotes(lang),
-            accentColor: w.hasChildren ? AppColors.success : AppColors.textMuted,
+            accentColor: w.hasChildren
+                ? AppColors.textOn(AppColors.success)
+                : AppColors.textReadable,
           ).animate(delay: (e.key * 40).ms).fadeIn(duration: 300.ms);
         }),
 
@@ -138,15 +176,14 @@ class _FamilyHouseholdContent extends StatelessWidget {
           final c = e.value;
           return _InfoCard(
             title: c.localizedName(lang),
-            subtitle: tv(lang, 'motherLabel', {'name': c.localizedMother(lang)}),
+            subtitle: tv(lang, 'motherLabel', {
+              'name': c.localizedMother(lang),
+            }),
             body: c.localizedNotes(lang),
           ).animate(delay: (e.key * 40).ms).fadeIn(duration: 300.ms);
         }),
 
-        _NoteCard(
-          t(lang, 'historicalNote'),
-          t(lang, 'rayhanaNote'),
-        ),
+        _NoteCard(t(lang, 'historicalNote'), t(lang, 'rayhanaNote')),
       ],
     );
   }
@@ -174,8 +211,11 @@ class _TimelineContent extends StatelessWidget {
             children: kTimeline.asMap().entries.map((entry) {
               final i = entry.key;
               final event = entry.value;
-              return _TimelineItem(event: event, isLast: i == kTimeline.length - 1, lang: lang)
-                  .animate(delay: (i * 40).ms).fadeIn(duration: 300.ms);
+              return _TimelineItem(
+                event: event,
+                isLast: i == kTimeline.length - 1,
+                lang: lang,
+              ).animate(delay: (i * 40).ms).fadeIn(duration: 300.ms);
             }).toList(),
           ),
         ),
@@ -188,7 +228,11 @@ class _TimelineItem extends StatelessWidget {
   final TimelineEvent event;
   final bool isLast;
   final String lang;
-  const _TimelineItem({required this.event, required this.isLast, required this.lang});
+  const _TimelineItem({
+    required this.event,
+    required this.isLast,
+    required this.lang,
+  });
 
   @override
   Widget build(BuildContext context) {
@@ -197,9 +241,10 @@ class _TimelineItem extends StatelessWidget {
     return Stack(
       children: [
         if (!isLast)
-          Positioned(
-            // Centered under the 12px dot inside the 32px gutter.
-            left: 15.25,
+          PositionedDirectional(
+            // Centered under the 12px dot inside the 32px gutter (flips with
+            // the reading direction so it stays under the dot in RTL).
+            start: 15.25,
             top: 16,
             bottom: 0,
             child: Container(
@@ -216,7 +261,8 @@ class _TimelineItem extends StatelessWidget {
               child: Column(
                 children: [
                   Container(
-                    width: 12, height: 12,
+                    width: 12,
+                    height: 12,
                     margin: const EdgeInsets.only(top: 4),
                     decoration: BoxDecoration(
                       color: AppColors.gold,
@@ -241,14 +287,33 @@ class _TimelineItem extends StatelessWidget {
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
-                    Text(event.date,
-                      style: TextStyle(color: AppColors.gold, fontSize: 11, fontWeight: FontWeight.w600, letterSpacing: 0.5)),
+                    Text(
+                      event.date,
+                      style: TextStyle(
+                        color: AppColors.goldText,
+                        fontSize: 11,
+                        fontWeight: FontWeight.w600,
+                        letterSpacing: 0.5,
+                      ),
+                    ),
                     const SizedBox(height: 3),
-                    Text(event.localizedTitle(lang),
-                      style: TextStyle(color: AppColors.textPrimary, fontSize: 14, fontWeight: FontWeight.w700)),
+                    Text(
+                      event.localizedTitle(lang),
+                      style: TextStyle(
+                        color: AppColors.textPrimary,
+                        fontSize: 14,
+                        fontWeight: FontWeight.w700,
+                      ),
+                    ),
                     const SizedBox(height: 4),
-                    Text(event.localizedDescription(lang),
-                      style: TextStyle(color: AppColors.textSecondary, fontSize: 12, height: 1.4)),
+                    Text(
+                      event.localizedDescription(lang),
+                      style: TextStyle(
+                        color: AppColors.textSecondary,
+                        fontSize: 12,
+                        height: 1.4,
+                      ),
+                    ),
                   ],
                 ),
               ),
@@ -283,20 +348,27 @@ class _KeyPeopleContentState extends State<_KeyPeopleContent> {
 
   List<PersonEntry> get _filtered {
     return kKeyPeople.where((p) {
-      final matchSearch = _search.isEmpty ||
+      final matchSearch =
+          _search.isEmpty ||
           p.name.toLowerCase().contains(_search) ||
           p.role.toLowerCase().contains(_search) ||
           p.description.toLowerCase().contains(_search) ||
           p.nameAr.contains(_search) ||
           p.roleAr.contains(_search) ||
-          p.descriptionAr.contains(_search);
+          p.descriptionAr.contains(_search) ||
+          p.localizedName(widget.lang).toLowerCase().contains(_search) ||
+          p.localizedRole(widget.lang).toLowerCase().contains(_search) ||
+          p.localizedDescription(widget.lang).toLowerCase().contains(_search);
       final matchFilter = _filter == null || p.category == _filter;
       return matchSearch && matchFilter;
     }).toList();
   }
 
   @override
-  void dispose() { _ctrl.dispose(); super.dispose(); }
+  void dispose() {
+    _ctrl.dispose();
+    super.dispose();
+  }
 
   @override
   Widget build(BuildContext context) {
@@ -312,12 +384,25 @@ class _KeyPeopleContentState extends State<_KeyPeopleContent> {
             onChanged: (v) => setState(() => _search = v.toLowerCase()),
             decoration: InputDecoration(
               hintText: t(lang, 'searchPeopleEllipsis'),
-              prefixIcon: Icon(Icons.search, size: 20, color: AppColors.textMuted),
+              hintStyle: TextStyle(color: AppColors.textReadable),
+              prefixIcon: Icon(
+                Icons.search,
+                size: 20,
+                color: AppColors.textReadable,
+              ),
               suffixIcon: _search.isNotEmpty
                   ? IconButton(
-                      icon: Icon(Icons.close, size: 18, color: AppColors.textMuted),
+                      icon: Icon(
+                        Icons.close,
+                        size: 18,
+                        color: AppColors.textReadable,
+                      ),
                       tooltip: t(lang, 'clearSearch'),
-                      onPressed: () { _ctrl.clear(); setState(() => _search = ''); })
+                      onPressed: () {
+                        _ctrl.clear();
+                        setState(() => _search = '');
+                      },
+                    )
                   : null,
               contentPadding: const EdgeInsets.symmetric(vertical: 10),
             ),
@@ -333,15 +418,22 @@ class _KeyPeopleContentState extends State<_KeyPeopleContent> {
               final label = cat == null
                   ? t(lang, 'all')
                   : (lang == 'ar'
-                      ? kKeyPeople.firstWhere((p) => p.category == cat).categoryAr
-                      : CoursePacks.phrase(lang, cat));
+                        ? kKeyPeople
+                              .firstWhere((p) => p.category == cat)
+                              .categoryAr
+                        : CoursePacks.phrase(lang, cat));
               return Padding(
                 padding: const EdgeInsets.only(right: 8),
                 child: FilterChip(
-                  label: Text(label, style: TextStyle(
-                    fontSize: 12,
-                    color: _filter == cat ? AppColors.background : AppColors.textSecondary,
-                  )),
+                  label: Text(
+                    label,
+                    style: TextStyle(
+                      fontSize: 12,
+                      color: _filter == cat
+                          ? AppColors.onGold
+                          : AppColors.textSecondary,
+                    ),
+                  ),
                   selected: _filter == cat,
                   onSelected: (_) => setState(() => _filter = cat),
                   backgroundColor: AppColors.card,
@@ -357,7 +449,12 @@ class _KeyPeopleContentState extends State<_KeyPeopleContent> {
         // Results
         Expanded(
           child: people.isEmpty
-              ? Center(child: Text(t(lang, 'noResultsFound'), style: TextStyle(color: AppColors.textSecondary)))
+              ? Center(
+                  child: Text(
+                    t(lang, 'noResultsFound'),
+                    style: TextStyle(color: AppColors.textSecondary),
+                  ),
+                )
               : ListView.builder(
                   padding: const EdgeInsets.fromLTRB(16, 0, 16, 32),
                   itemCount: people.length,
@@ -409,41 +506,83 @@ class _BattlesContent extends StatelessWidget {
                   Row(
                     children: [
                       Expanded(
-                        child: Text(b.localizedName(lang),
-                          style: TextStyle(color: AppColors.textPrimary, fontSize: 15, fontWeight: FontWeight.w700)),
+                        child: Text(
+                          b.localizedName(lang),
+                          style: TextStyle(
+                            color: AppColors.textPrimary,
+                            fontSize: 15,
+                            fontWeight: FontWeight.w700,
+                          ),
+                        ),
                       ),
                       Container(
-                        padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 3),
+                        padding: const EdgeInsets.symmetric(
+                          horizontal: 8,
+                          vertical: 3,
+                        ),
                         decoration: BoxDecoration(
                           color: AppColors.goldFaded,
                           borderRadius: BorderRadius.circular(6),
-                          border: Border.all(color: AppColors.gold.withValues(alpha: 0.3)),
+                          border: Border.all(
+                            color: AppColors.gold.withValues(alpha: 0.3),
+                          ),
                         ),
-                        child: Text(b.localizedType(lang),
-                          style: TextStyle(color: AppColors.gold, fontSize: 10, fontWeight: FontWeight.w600)),
+                        child: Text(
+                          b.localizedType(lang),
+                          style: TextStyle(
+                            color: AppColors.goldText,
+                            fontSize: 10,
+                            fontWeight: FontWeight.w600,
+                          ),
+                        ),
                       ),
                     ],
                   ),
                   const SizedBox(height: 4),
                   Row(
                     children: [
-                      Icon(Icons.calendar_today_outlined, size: 12, color: AppColors.textMuted),
+                      Icon(
+                        Icons.calendar_today_outlined,
+                        size: 12,
+                        color: AppColors.textReadable,
+                      ),
                       const SizedBox(width: 4),
-                      Text(b.date, style: TextStyle(color: AppColors.textMuted, fontSize: 11)),
+                      Text(
+                        b.date,
+                        style: TextStyle(
+                          color: AppColors.textReadable,
+                          fontSize: 11,
+                        ),
+                      ),
                       const SizedBox(width: 12),
-                      Icon(Icons.flag_outlined, size: 12, color: AppColors.textMuted),
+                      Icon(
+                        Icons.flag_outlined,
+                        size: 12,
+                        color: AppColors.textReadable,
+                      ),
                       const SizedBox(width: 4),
                       Expanded(
-                        child: Text(b.localizedOutcome(lang),
+                        child: Text(
+                          b.localizedOutcome(lang),
                           maxLines: 1,
                           overflow: TextOverflow.ellipsis,
-                          style: TextStyle(color: AppColors.textSecondary, fontSize: 11)),
+                          style: TextStyle(
+                            color: AppColors.textSecondary,
+                            fontSize: 11,
+                          ),
+                        ),
                       ),
                     ],
                   ),
                   const SizedBox(height: 8),
-                  Text(b.localizedSignificance(lang),
-                    style: TextStyle(color: AppColors.textSecondary, fontSize: 12, height: 1.4)),
+                  Text(
+                    b.localizedSignificance(lang),
+                    style: TextStyle(
+                      color: AppColors.textSecondary,
+                      fontSize: 12,
+                      height: 1.4,
+                    ),
+                  ),
                 ],
               ),
             ).animate(delay: (e.key * 50).ms).fadeIn(duration: 300.ms),
@@ -493,32 +632,57 @@ class _MiraclesContent extends StatelessWidget {
                   Row(
                     children: [
                       Expanded(
-                        child: Text(m.localizedTitle(lang),
-                          style: TextStyle(color: AppColors.textPrimary, fontSize: 14, fontWeight: FontWeight.w700)),
+                        child: Text(
+                          m.localizedTitle(lang),
+                          style: TextStyle(
+                            color: AppColors.textPrimary,
+                            fontSize: 14,
+                            fontWeight: FontWeight.w700,
+                          ),
+                        ),
                       ),
                       Flexible(
                         child: Container(
-                          padding: const EdgeInsets.symmetric(horizontal: 7, vertical: 3),
-                          decoration: BoxDecoration(
-                            color: isQuran ? AppColors.goldFaded : AppColors.success.withValues(alpha: 0.1),
-                            borderRadius: BorderRadius.circular(6),
-                            border: Border.all(color: isQuran ? AppColors.gold.withValues(alpha: 0.4) : AppColors.success.withValues(alpha: 0.4)),
+                          padding: const EdgeInsets.symmetric(
+                            horizontal: 7,
+                            vertical: 3,
                           ),
-                          child: Text(m.localizedSource(lang),
+                          decoration: BoxDecoration(
+                            color: isQuran
+                                ? AppColors.goldFaded
+                                : AppColors.success.withValues(alpha: 0.1),
+                            borderRadius: BorderRadius.circular(6),
+                            border: Border.all(
+                              color: isQuran
+                                  ? AppColors.gold.withValues(alpha: 0.4)
+                                  : AppColors.success.withValues(alpha: 0.4),
+                            ),
+                          ),
+                          child: Text(
+                            m.localizedSource(lang),
                             maxLines: 1,
                             overflow: TextOverflow.ellipsis,
                             style: TextStyle(
-                              color: isQuran ? AppColors.gold : AppColors.success,
+                              color: AppColors.textOn(
+                                isQuran ? AppColors.gold : AppColors.success,
+                              ),
                               fontSize: 9,
                               fontWeight: FontWeight.w700,
-                            )),
+                            ),
+                          ),
                         ),
                       ),
                     ],
                   ),
                   const SizedBox(height: 6),
-                  Text(m.localizedDescription(lang),
-                    style: TextStyle(color: AppColors.textSecondary, fontSize: 12, height: 1.4)),
+                  Text(
+                    m.localizedDescription(lang),
+                    style: TextStyle(
+                      color: AppColors.textSecondary,
+                      fontSize: 12,
+                      height: 1.4,
+                    ),
+                  ),
                 ],
               ),
             ).animate(delay: (e.key * 50).ms).fadeIn(duration: 300.ms),
@@ -551,18 +715,23 @@ class _TermsContentState extends State<_TermsContent> {
 
   List<TermEntry> get _filtered {
     return kTerms.where((term) {
-      final matchSearch = _search.isEmpty ||
+      final matchSearch =
+          _search.isEmpty ||
           term.arabic.contains(_search) ||
           term.transliteration.toLowerCase().contains(_search) ||
           term.definition.toLowerCase().contains(_search) ||
-          term.definitionAr.contains(_search);
+          term.definitionAr.contains(_search) ||
+          term.localizedDefinition(widget.lang).toLowerCase().contains(_search);
       final matchFilter = _filter == null || term.category == _filter;
       return matchSearch && matchFilter;
     }).toList();
   }
 
   @override
-  void dispose() { _ctrl.dispose(); super.dispose(); }
+  void dispose() {
+    _ctrl.dispose();
+    super.dispose();
+  }
 
   @override
   Widget build(BuildContext context) {
@@ -577,12 +746,21 @@ class _TermsContentState extends State<_TermsContent> {
             onChanged: (v) => setState(() => _search = v.toLowerCase()),
             decoration: InputDecoration(
               hintText: t(lang, 'searchTermsEllipsis'),
-              prefixIcon: Icon(Icons.search, size: 20, color: AppColors.textMuted),
+              hintStyle: TextStyle(color: AppColors.textReadable),
+              prefixIcon: Icon(
+                Icons.search,
+                size: 20,
+                color: AppColors.textReadable,
+              ),
               suffixIcon: _search.isNotEmpty
                   ? IconButton(
                       icon: const Icon(Icons.close, size: 18),
                       tooltip: t(lang, 'clearSearch'),
-                      onPressed: () { _ctrl.clear(); setState(() => _search = ''); })
+                      onPressed: () {
+                        _ctrl.clear();
+                        setState(() => _search = '');
+                      },
+                    )
                   : null,
               contentPadding: const EdgeInsets.symmetric(vertical: 10),
             ),
@@ -597,15 +775,22 @@ class _TermsContentState extends State<_TermsContent> {
               final label = cat == null
                   ? t(lang, 'all')
                   : (lang == 'ar'
-                      ? kTerms.firstWhere((term) => term.category == cat).categoryAr
-                      : CoursePacks.phrase(lang, cat));
+                        ? kTerms
+                              .firstWhere((term) => term.category == cat)
+                              .categoryAr
+                        : CoursePacks.phrase(lang, cat));
               return Padding(
                 padding: const EdgeInsets.only(right: 8),
                 child: FilterChip(
-                  label: Text(label, style: TextStyle(
-                    fontSize: 12,
-                    color: _filter == cat ? AppColors.background : AppColors.textSecondary,
-                  )),
+                  label: Text(
+                    label,
+                    style: TextStyle(
+                      fontSize: 12,
+                      color: _filter == cat
+                          ? AppColors.onGold
+                          : AppColors.textSecondary,
+                    ),
+                  ),
                   selected: _filter == cat,
                   onSelected: (_) => setState(() => _filter = cat),
                   backgroundColor: AppColors.card,
@@ -620,73 +805,104 @@ class _TermsContentState extends State<_TermsContent> {
         const SizedBox(height: 8),
         Expanded(
           child: terms.isEmpty
-              ? Center(child: Text(t(lang, 'noResultsFound'), style: TextStyle(color: AppColors.textSecondary)))
+              ? Center(
+                  child: Text(
+                    t(lang, 'noResultsFound'),
+                    style: TextStyle(color: AppColors.textSecondary),
+                  ),
+                )
               : ListView.builder(
-            padding: const EdgeInsets.fromLTRB(16, 0, 16, 32),
-            itemCount: terms.length,
-            itemBuilder: (ctx, i) {
-              final term = terms[i];
-              return Container(
-                margin: const EdgeInsets.only(bottom: 8),
-                padding: const EdgeInsets.all(14),
-                decoration: BoxDecoration(
-                  color: AppColors.card,
-                  borderRadius: BorderRadius.circular(12),
-                  border: Border.all(color: AppColors.gold),
-                ),
-                child: Row(
-                  crossAxisAlignment: CrossAxisAlignment.start,
-                  children: [
-                    SizedBox(
-                      width: 52,
-                      child: Column(
-                        crossAxisAlignment: CrossAxisAlignment.end,
-                        children: [
-                          FittedBox(
-                            fit: BoxFit.scaleDown,
-                            child: Text(term.arabic,
-                              textAlign: TextAlign.right,
-                              style: TextStyle(color: AppColors.gold, fontSize: 18, fontWeight: FontWeight.w600)),
-                          ),
-                        ],
+                  padding: const EdgeInsets.fromLTRB(16, 0, 16, 32),
+                  itemCount: terms.length,
+                  itemBuilder: (ctx, i) {
+                    final term = terms[i];
+                    return Container(
+                      margin: const EdgeInsets.only(bottom: 8),
+                      padding: const EdgeInsets.all(14),
+                      decoration: BoxDecoration(
+                        color: AppColors.card,
+                        borderRadius: BorderRadius.circular(12),
+                        border: Border.all(color: AppColors.gold),
                       ),
-                    ),
-                    const SizedBox(width: 12),
-                    Expanded(
-                      child: Column(
+                      child: Row(
                         crossAxisAlignment: CrossAxisAlignment.start,
                         children: [
-                          Row(
-                            children: [
-                              Expanded(
-                                child: Text(term.transliteration,
-                                  maxLines: 1,
-                                  overflow: TextOverflow.ellipsis,
-                                  style: TextStyle(color: AppColors.textPrimary, fontSize: 14, fontWeight: FontWeight.w700)),
-                              ),
-                              const SizedBox(width: 8),
-                              Container(
-                                padding: const EdgeInsets.symmetric(horizontal: 6, vertical: 2),
-                                decoration: BoxDecoration(
-                                  color: AppColors.border,
-                                  borderRadius: BorderRadius.circular(4),
+                          SizedBox(
+                            width: 52,
+                            child: Column(
+                              crossAxisAlignment: CrossAxisAlignment.end,
+                              children: [
+                                FittedBox(
+                                  fit: BoxFit.scaleDown,
+                                  child: Text(
+                                    term.arabic,
+                                    textAlign: TextAlign.right,
+                                    style: TextStyle(
+                                      color: AppColors.goldText,
+                                      fontSize: 18,
+                                      fontWeight: FontWeight.w600,
+                                    ),
+                                  ),
                                 ),
-                                child: Text(term.localizedCategory(lang),
-                                  style: TextStyle(color: AppColors.textMuted, fontSize: 10)),
-                              ),
-                            ],
+                              ],
+                            ),
                           ),
-                          const SizedBox(height: 4),
-                          Text(term.localizedDefinition(lang),
-                            style: TextStyle(color: AppColors.textSecondary, fontSize: 12, height: 1.4)),
+                          const SizedBox(width: 12),
+                          Expanded(
+                            child: Column(
+                              crossAxisAlignment: CrossAxisAlignment.start,
+                              children: [
+                                Row(
+                                  children: [
+                                    Expanded(
+                                      child: Text(
+                                        term.transliteration,
+                                        maxLines: 1,
+                                        overflow: TextOverflow.ellipsis,
+                                        style: TextStyle(
+                                          color: AppColors.textPrimary,
+                                          fontSize: 14,
+                                          fontWeight: FontWeight.w700,
+                                        ),
+                                      ),
+                                    ),
+                                    const SizedBox(width: 8),
+                                    Container(
+                                      padding: const EdgeInsets.symmetric(
+                                        horizontal: 6,
+                                        vertical: 2,
+                                      ),
+                                      decoration: BoxDecoration(
+                                        color: AppColors.border,
+                                        borderRadius: BorderRadius.circular(4),
+                                      ),
+                                      child: Text(
+                                        term.localizedCategory(lang),
+                                        style: TextStyle(
+                                          color: AppColors.textReadable,
+                                          fontSize: 10,
+                                        ),
+                                      ),
+                                    ),
+                                  ],
+                                ),
+                                const SizedBox(height: 4),
+                                Text(
+                                  term.localizedDefinition(lang),
+                                  style: TextStyle(
+                                    color: AppColors.textSecondary,
+                                    fontSize: 12,
+                                    height: 1.4,
+                                  ),
+                                ),
+                              ],
+                            ),
+                          ),
                         ],
                       ),
-                    ),
-                  ],
+                    );
+                  },
                 ),
-              );
-            },
-          ),
         ),
       ],
     );
@@ -712,15 +928,19 @@ class _PlacesContent extends StatelessWidget {
 
         ...cats.map((cat) {
           final places = kPlaces.where((p) => p.category == cat).toList();
-          final catLabel = lang == 'ar' ? places.first.categoryAr : CoursePacks.phrase(lang, cat);
+          final catLabel = lang == 'ar'
+              ? places.first.categoryAr
+              : CoursePacks.phrase(lang, cat);
           return Column(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
               _SubTitle(catLabel),
-              ...places.map((p) => _InfoCard(
-                title: p.localizedName(lang),
-                body: p.localizedSignificance(lang),
-              )),
+              ...places.map(
+                (p) => _InfoCard(
+                  title: p.localizedName(lang),
+                  body: p.localizedSignificance(lang),
+                ),
+              ),
             ],
           );
         }),
@@ -751,48 +971,102 @@ class _TribesContent extends StatelessWidget {
 
         _SubTitle(t(lang, 'qurayshClansMakkah')),
         ...[
-          ['Banu Hashim',     'The Prophet\'s clan. Custodians of Zamzam. Known for nobility and generosity.',
-           'بنو هاشم',        'عشيرة النبي ﷺ. حُماة بئر زمزم. عُرفوا بالنُّبل والكرم.'],
-          ['Banu Umayya',     'Powerful Qurayshi clan. Abu Sufyan was from this clan. Later became the Umayyad caliphs.',
-           'بنو أمية',        'عشيرة قرشية قوية. كان أبو سفيان منها. أصبحوا فيما بعد الخلفاء الأمويين.'],
-          ['Banu Makhzum',    'Warrior clan of Quraysh. Khalid ibn al-Walid was from Banu Makhzum.',
-           'بنو مخزوم',       'عشيرة محاربة من قريش. كان خالد بن الوليد منها.'],
-          ['Banu Asad',       'Another Qurayshi clan connected to several prominent companions.',
-           'بنو أسد',         'عشيرة قرشية أخرى ارتبطت بعدد من الصحابة البارزين.'],
-          ['Banu Zuhrah',     'Clan of Aminah, the Prophet\'s ﷺ mother. Abd al-Rahman ibn Awf ؓ was from here.',
-           'بنو زهرة',        'عشيرة آمنة، والدة النبي ﷺ. كان عبد الرحمن بن عوف ؓ منها.'],
-          ['Banu Taym',       'Clan of Abu Bakr al-Siddiq ؓ.',
-           'بنو تيم',         'عشيرة أبي بكر الصديق ؓ.'],
-          ['Banu Adi',        'Clan of Umar ibn al-Khattab ؓ.',
-           'بنو عدي',         'عشيرة عمر بن الخطاب ؓ.'],
-        ].asMap().entries.map((e) => _InfoCard(
-          title: isAr ? e.value[2] : CoursePacks.phrase(lang, e.value[0]),
-          body: isAr ? e.value[3] : CoursePacks.phrase(lang, e.value[1]),
-        ).animate(delay: (e.key * 40).ms).fadeIn()),
+          [
+            'Banu Hashim',
+            'The Prophet\'s clan. Custodians of Zamzam. Known for nobility and generosity.',
+            'بنو هاشم',
+            'عشيرة النبي ﷺ. حُماة بئر زمزم. عُرفوا بالنُّبل والكرم.',
+          ],
+          [
+            'Banu Umayya',
+            'Powerful Qurayshi clan. Abu Sufyan was from this clan. Later became the Umayyad caliphs.',
+            'بنو أمية',
+            'عشيرة قرشية قوية. كان أبو سفيان منها. أصبحوا فيما بعد الخلفاء الأمويين.',
+          ],
+          [
+            'Banu Makhzum',
+            'Warrior clan of Quraysh. Khalid ibn al-Walid was from Banu Makhzum.',
+            'بنو مخزوم',
+            'عشيرة محاربة من قريش. كان خالد بن الوليد منها.',
+          ],
+          [
+            'Banu Asad',
+            'Another Qurayshi clan connected to several prominent companions.',
+            'بنو أسد',
+            'عشيرة قرشية أخرى ارتبطت بعدد من الصحابة البارزين.',
+          ],
+          [
+            'Banu Zuhrah',
+            'Clan of Aminah, the Prophet\'s ﷺ mother. Abd al-Rahman ibn Awf ؓ was from here.',
+            'بنو زهرة',
+            'عشيرة آمنة، والدة النبي ﷺ. كان عبد الرحمن بن عوف ؓ منها.',
+          ],
+          [
+            'Banu Taym',
+            'Clan of Abu Bakr al-Siddiq ؓ.',
+            'بنو تيم',
+            'عشيرة أبي بكر الصديق ؓ.',
+          ],
+          [
+            'Banu Adi',
+            'Clan of Umar ibn al-Khattab ؓ.',
+            'بنو عدي',
+            'عشيرة عمر بن الخطاب ؓ.',
+          ],
+        ].asMap().entries.map(
+          (e) => _InfoCard(
+            title: isAr ? e.value[2] : CoursePacks.phrase(lang, e.value[0]),
+            body: isAr ? e.value[3] : CoursePacks.phrase(lang, e.value[1]),
+          ).animate(delay: (e.key * 40).ms).fadeIn(),
+        ),
 
         _SubTitle(t(lang, 'majorTribesMadinahAnsar')),
         ...[
-          ['Banu Aws',        'One of the two main tribes of Madinah. They were among the Ansar who welcomed the Prophet ﷺ.',
-           'بنو الأوس',       'إحدى القبيلتين الرئيسيتين في المدينة. كانوا من الأنصار الذين رحّبوا بالنبي ﷺ.'],
-          ['Banu Khazraj',    'The larger of the two main Madinan tribes. Many leading Ansar companions were from here.',
-           'بنو الخزرج',      'الأكبر من القبيلتين الرئيسيتين في المدينة. كان كثير من كبار الصحابة الأنصار منها.'],
-        ].map((d) => _InfoCard(
-          title: isAr ? d[2] : CoursePacks.phrase(lang, d[0]),
-          body: isAr ? d[3] : CoursePacks.phrase(lang, d[1]),
-        )),
+          [
+            'Banu Aws',
+            'One of the two main tribes of Madinah. They were among the Ansar who welcomed the Prophet ﷺ.',
+            'بنو الأوس',
+            'إحدى القبيلتين الرئيسيتين في المدينة. كانوا من الأنصار الذين رحّبوا بالنبي ﷺ.',
+          ],
+          [
+            'Banu Khazraj',
+            'The larger of the two main Madinan tribes. Many leading Ansar companions were from here.',
+            'بنو الخزرج',
+            'الأكبر من القبيلتين الرئيسيتين في المدينة. كان كثير من كبار الصحابة الأنصار منها.',
+          ],
+        ].map(
+          (d) => _InfoCard(
+            title: isAr ? d[2] : CoursePacks.phrase(lang, d[0]),
+            body: isAr ? d[3] : CoursePacks.phrase(lang, d[1]),
+          ),
+        ),
 
         _SubTitle(t(lang, 'jewishTribesMadinah')),
         ...[
-          ["Banu Qaynuqa'",   'Exiled from Madinah after breaking the treaty following Badr.',
-           'بنو قينقاع',      'أُجلوا عن المدينة بعد نقض العهد إثر غزوة بدر.'],
-          ['Banu Nadir',      'Exiled from Madinah in 4 AH for plotting against the Prophet ﷺ.',
-           'بنو النضير',      'أُجلوا عن المدينة في السنة الرابعة للهجرة لتدبيرهم مؤامرة ضد النبي ﷺ.'],
-          ['Banu Qurayza',    'Broke their covenant during the Battle of the Trench.',
-           'بنو قريظة',       'نقضوا عهدهم خلال غزوة الخندق.'],
-        ].map((d) => _InfoCard(
-          title: isAr ? d[2] : CoursePacks.phrase(lang, d[0]),
-          body: isAr ? d[3] : CoursePacks.phrase(lang, d[1]),
-        )),
+          [
+            "Banu Qaynuqa'",
+            'Exiled from Madinah after breaking the treaty following Badr.',
+            'بنو قينقاع',
+            'أُجلوا عن المدينة بعد نقض العهد إثر غزوة بدر.',
+          ],
+          [
+            'Banu Nadir',
+            'Exiled from Madinah in 4 AH for plotting against the Prophet ﷺ.',
+            'بنو النضير',
+            'أُجلوا عن المدينة في السنة الرابعة للهجرة لتدبيرهم مؤامرة ضد النبي ﷺ.',
+          ],
+          [
+            'Banu Qurayza',
+            'Broke their covenant during the Battle of the Trench.',
+            'بنو قريظة',
+            'نقضوا عهدهم خلال غزوة الخندق.',
+          ],
+        ].map(
+          (d) => _InfoCard(
+            title: isAr ? d[2] : CoursePacks.phrase(lang, d[0]),
+            body: isAr ? d[3] : CoursePacks.phrase(lang, d[1]),
+          ),
+        ),
       ],
     );
   }
@@ -804,19 +1078,18 @@ class _LineageCard extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final chain = lang == 'ar'
-        ? [
-            'محمد ﷺ',
-            'عبد الله (الأب)',
-            'عبد المطلب (الجد)',
-            'هاشم (الجد الأكبر)',
-            'عبد مناف',
-            'قصي',
-            'كلاب ← مرة ← كعب ← لؤي ← غالب ← فهر (قريش)',
-            '... ← كنانة ← خزيمة ← مدركة ← إلياس ← مضر ← نزار ← معد ← عدنان',
-            '... ← إبراهيم ؑ',
-          ]
-        : [
+    const arChain = [
+      'محمد ﷺ',
+      'عبد الله (الأب)',
+      'عبد المطلب (الجد)',
+      'هاشم (الجد الأكبر)',
+      'عبد مناف',
+      'قصي',
+      'كلاب ← مرة ← كعب ← لؤي ← غالب ← فهر (قريش)',
+      '... ← كنانة ← خزيمة ← مدركة ← إلياس ← مضر ← نزار ← معد ← عدنان',
+      '... ← إبراهيم ؑ',
+    ];
+    const enChain = [
       'Muhammad ﷺ',
       'Abdullah (father)',
       'Abd al-Muttalib (grandfather)',
@@ -826,7 +1099,20 @@ class _LineageCard extends StatelessWidget {
       'Kilab → Murrah → Ka\'b → Luayy → Ghalib → Fihr (Quraysh)',
       '... → Kinanah → Khuzaymah → Mudrika → Ilyas → Mudar → Nizar → Ma\'add → Adnan',
       '... → Ibrahim ؑ',
-    ].map((line) => CoursePacks.phrase(lang, line)).toList();
+    ];
+    // fa/ur readers know the Arabic names; show them rather than Latin
+    // transliterations when the language pack has no translation of a line.
+    final chain = lang == 'ar'
+        ? arChain
+        : [
+            for (var i = 0; i < enChain.length; i++)
+              () {
+                final tr = CoursePacks.phrase(lang, enChain[i]);
+                return (tr == enChain[i] && (lang == 'fa' || lang == 'ur'))
+                    ? arChain[i]
+                    : tr;
+              }(),
+          ];
 
     return Container(
       margin: const EdgeInsets.fromLTRB(16, 0, 16, 8),
@@ -845,9 +1131,10 @@ class _LineageCard extends StatelessWidget {
               Column(
                 children: [
                   Container(
-                    width: 8, height: 8,
+                    width: 8,
+                    height: 8,
                     decoration: BoxDecoration(
-                      color: isFirst ? AppColors.gold : AppColors.textMuted,
+                      color: isFirst ? AppColors.gold : AppColors.textReadable,
                       shape: BoxShape.circle,
                     ),
                   ),
@@ -859,13 +1146,15 @@ class _LineageCard extends StatelessWidget {
               Expanded(
                 child: Padding(
                   padding: const EdgeInsets.only(bottom: 4),
-                  child: Text(e.value,
+                  child: Text(
+                    e.value,
                     style: TextStyle(
                       color: isFirst ? AppColors.gold : AppColors.textSecondary,
                       fontSize: isFirst ? 14 : 12,
                       fontWeight: isFirst ? FontWeight.w700 : FontWeight.w400,
                       height: 1.3,
-                    )),
+                    ),
+                  ),
                 ),
               ),
             ],
@@ -909,34 +1198,59 @@ class _InfoCard extends StatelessWidget {
           Row(
             children: [
               Expanded(
-                child: Text(title,
+                child: Text(
+                  title,
                   style: TextStyle(
-                    color: AppColors.textPrimary, fontSize: 14, fontWeight: FontWeight.w700)),
+                    color: AppColors.textPrimary,
+                    fontSize: 14,
+                    fontWeight: FontWeight.w700,
+                  ),
+                ),
               ),
               if (tag != null)
                 Container(
-                  padding: const EdgeInsets.symmetric(horizontal: 7, vertical: 2),
+                  constraints: const BoxConstraints(maxWidth: 110),
+                  padding: const EdgeInsets.symmetric(
+                    horizontal: 7,
+                    vertical: 2,
+                  ),
                   decoration: BoxDecoration(
                     color: AppColors.border,
                     borderRadius: BorderRadius.circular(6),
                   ),
-                  child: Text(tag!, style: TextStyle(color: AppColors.textMuted, fontSize: 10)),
+                  child: Text(
+                    tag!,
+                    maxLines: 1,
+                    overflow: TextOverflow.ellipsis,
+                    style: TextStyle(
+                      color: AppColors.textReadable,
+                      fontSize: 10,
+                    ),
+                  ),
                 ),
             ],
           ),
           if (subtitle != null) ...[
             const SizedBox(height: 2),
-            Text(subtitle!,
+            Text(
+              subtitle!,
               style: TextStyle(
-                color: accentColor ?? AppColors.gold,
+                color: AppColors.textOn(accentColor ?? AppColors.gold),
                 fontSize: 11,
                 fontWeight: FontWeight.w500,
-              )),
+              ),
+            ),
           ],
           if (body != null) ...[
             const SizedBox(height: 6),
-            Text(body!,
-              style: TextStyle(color: AppColors.textSecondary, fontSize: 12, height: 1.4)),
+            Text(
+              body!,
+              style: TextStyle(
+                color: AppColors.textSecondary,
+                fontSize: 12,
+                height: 1.4,
+              ),
+            ),
           ],
         ],
       ),
@@ -968,11 +1282,23 @@ class _NoteCard extends StatelessWidget {
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
-                Text(title,
-                  style: TextStyle(color: AppColors.gold, fontSize: 12, fontWeight: FontWeight.w700)),
+                Text(
+                  title,
+                  style: TextStyle(
+                    color: AppColors.goldText,
+                    fontSize: 12,
+                    fontWeight: FontWeight.w700,
+                  ),
+                ),
                 const SizedBox(height: 4),
-                Text(body,
-                  style: TextStyle(color: AppColors.textSecondary, fontSize: 12, height: 1.4)),
+                Text(
+                  body,
+                  style: TextStyle(
+                    color: AppColors.textSecondary,
+                    fontSize: 12,
+                    height: 1.4,
+                  ),
+                ),
               ],
             ),
           ),

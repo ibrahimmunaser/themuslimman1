@@ -193,42 +193,57 @@ class _ResourcesScreenState extends ConsumerState<ResourcesScreen> {
               'n': resourceTypeCountForLang(lang),
               'parts': PARTS.length,
             }),
-            style: TextStyle(color: AppColors.textMuted, fontSize: 13),
+            style: TextStyle(color: AppColors.textReadable, fontSize: 13),
           ),
           const SizedBox(height: 14),
           Expanded(
-            child: ClipRRect(
-              borderRadius: BorderRadius.circular(14),
-              child: Column(
-                children: [
-                  for (var i = 0; i < types.length; i++) ...[
-                    Expanded(
-                      child: _ResourceTypeRow(
-                        type: types[i],
-                        lang: lang,
-                        hasAccess: hasAccess,
-                        badge: _badgeForType(types[i].id, progress, lang),
-                        onTap: () {
-                          final rt = types[i];
-                          final locked = rt.requiresAccess && !hasAccess;
-                          if (locked) {
-                            context.push('/pricing');
-                          } else {
-                            setState(() => _activeType = rt.id);
-                          }
-                        },
-                      ),
+            // Rows share the height evenly, but never get shorter than their
+            // text needs: on a small screen or with large text the list
+            // scrolls instead of clipping the row.
+            child: LayoutBuilder(
+              builder: (context, box) {
+                final scale = MediaQuery.textScalerOf(context).scale(1);
+                final rowHeight = (box.maxHeight / types.length).clamp(
+                  76.0 * scale,
+                  double.infinity,
+                );
+                return SingleChildScrollView(
+                  child: ClipRRect(
+                    borderRadius: BorderRadius.circular(14),
+                    child: Column(
+                      children: [
+                        for (var i = 0; i < types.length; i++) ...[
+                          SizedBox(
+                            height: rowHeight,
+                            child: _ResourceTypeRow(
+                              type: types[i],
+                              lang: lang,
+                              hasAccess: hasAccess,
+                              badge: _badgeForType(types[i].id, progress, lang),
+                              onTap: () {
+                                final rt = types[i];
+                                final locked = rt.requiresAccess && !hasAccess;
+                                if (locked) {
+                                  context.push('/pricing');
+                                } else {
+                                  setState(() => _activeType = rt.id);
+                                }
+                              },
+                            ),
+                          ),
+                          if (i < types.length - 1)
+                            Divider(
+                              height: 1,
+                              thickness: 1,
+                              color: AppColors.border,
+                              indent: 68,
+                            ),
+                        ],
+                      ],
                     ),
-                    if (i < types.length - 1)
-                      Divider(
-                        height: 1,
-                        thickness: 1,
-                        color: AppColors.border,
-                        indent: 68,
-                      ),
-                  ],
-                ],
-              ),
+                  ),
+                );
+              },
             ),
           ),
         ],
@@ -267,7 +282,7 @@ class _ResourcesScreenState extends ConsumerState<ResourcesScreen> {
                 'n': PARTS.length,
                 'type': rt.title(lang).toLowerCase(),
               }),
-              style: TextStyle(color: AppColors.textMuted, fontSize: 13),
+              style: TextStyle(color: AppColors.textReadable, fontSize: 13),
             ),
           );
         }
@@ -291,7 +306,8 @@ class _ResourcesScreenState extends ConsumerState<ResourcesScreen> {
         final partIndex = hasContinue ? i - 2 : i - 1;
         final part = PARTS[partIndex];
         final isLast = partIndex == PARTS.length - 1;
-        final locked = part.partNumber != AppConstants.kFreePartNumber && !hasAccess;
+        final locked =
+            part.partNumber != AppConstants.kFreePartNumber && !hasAccess;
         final color = AppColors.forEra(part.era);
         final isFirst = partIndex == 0;
 
@@ -343,14 +359,14 @@ class _ResourcesScreenState extends ConsumerState<ResourcesScreen> {
                             child: locked
                                 ? Icon(
                                     Icons.lock_rounded,
-                                    color: AppColors.textMuted,
+                                    color: AppColors.textReadable,
                                     size: 15,
                                   )
                                 : Center(
                                     child: Text(
                                       formatCourseNumber(lang, part.partNumber),
                                       style: TextStyle(
-                                        color: color,
+                                        color: AppColors.textOn(color),
                                         fontSize: 13,
                                         fontWeight: FontWeight.w800,
                                       ),
@@ -377,7 +393,7 @@ class _ResourcesScreenState extends ConsumerState<ResourcesScreen> {
                               Text(
                                 part.localizedSubtitle(lang),
                                 style: TextStyle(
-                                  color: AppColors.textMuted,
+                                  color: AppColors.textReadable,
                                   fontSize: 12,
                                 ),
                                 maxLines: 1,
@@ -408,7 +424,7 @@ class _ResourcesScreenState extends ConsumerState<ResourcesScreen> {
                         ],
                         Icon(
                           locked ? Icons.lock_outline_rounded : rt.icon,
-                          color: locked ? AppColors.textMuted : rt.color,
+                          color: locked ? AppColors.textReadable : rt.color,
                           size: 16,
                         ),
                       ],
@@ -491,7 +507,7 @@ class _ResourceTypeRow extends StatelessWidget {
                 ),
                 child: Icon(
                   type.icon,
-                  color: locked ? AppColors.textMuted : type.color,
+                  color: locked ? AppColors.textReadable : type.color,
                   size: 22,
                 ),
               ),
@@ -516,7 +532,7 @@ class _ResourceTypeRow extends StatelessWidget {
                     Text(
                       type.description(lang),
                       style: TextStyle(
-                        color: AppColors.textMuted,
+                        color: AppColors.textReadable,
                         fontSize: 12,
                         height: 1.3,
                       ),
@@ -529,6 +545,7 @@ class _ResourceTypeRow extends StatelessWidget {
               const SizedBox(width: 8),
               if (badge != null && !locked)
                 Container(
+                  constraints: const BoxConstraints(maxWidth: 84),
                   margin: const EdgeInsets.only(right: 8),
                   padding: const EdgeInsets.symmetric(
                     horizontal: 7,
@@ -540,8 +557,10 @@ class _ResourceTypeRow extends StatelessWidget {
                   ),
                   child: Text(
                     badge!,
+                    maxLines: 1,
+                    overflow: TextOverflow.ellipsis,
                     style: TextStyle(
-                      color: AppColors.gold,
+                      color: AppColors.goldText,
                       fontSize: 11,
                       fontWeight: FontWeight.w600,
                     ),
@@ -550,13 +569,10 @@ class _ResourceTypeRow extends StatelessWidget {
               locked
                   ? Icon(
                       Icons.lock_outline_rounded,
-                      color: AppColors.textMuted,
+                      color: AppColors.textReadable,
                       size: 18,
                     )
-                  : ForwardChevronIcon(
-                      color: AppColors.textMuted,
-                      size: 18,
-                    ),
+                  : ForwardChevronIcon(color: AppColors.textReadable, size: 18),
             ],
           ),
         ),
@@ -615,7 +631,7 @@ class _Stat extends StatelessWidget {
         maxLines: 1,
         overflow: TextOverflow.ellipsis,
         style: TextStyle(
-          color: AppColors.gold,
+          color: AppColors.goldText,
           fontSize: 18,
           fontWeight: FontWeight.w800,
         ),
@@ -625,7 +641,7 @@ class _Stat extends StatelessWidget {
         label,
         maxLines: 1,
         overflow: TextOverflow.ellipsis,
-        style: TextStyle(color: AppColors.textMuted, fontSize: 11),
+        style: TextStyle(color: AppColors.textReadable, fontSize: 11),
       ),
     ],
   );
@@ -689,7 +705,7 @@ class _ContinueWatchingCard extends StatelessWidget {
                     Text(
                       t(lang, 'continueWatching'),
                       style: TextStyle(
-                        color: AppColors.textMuted,
+                        color: AppColors.textReadable,
                         fontSize: 11,
                         letterSpacing: 0.4,
                       ),
@@ -708,7 +724,7 @@ class _ContinueWatchingCard extends StatelessWidget {
                     Text(
                       '${tv(lang, "partN", {"n": part.partNumber})}  •  ${part.localizedSubtitle(lang)}',
                       style: TextStyle(
-                        color: AppColors.textMuted,
+                        color: AppColors.textReadable,
                         fontSize: 12,
                       ),
                       maxLines: 1,

@@ -6,6 +6,7 @@
 library;
 
 import 'package:intl/intl.dart';
+import '../features/dua_library/data/dua_citation.dart';
 import 'salah_phrases_extra.dart';
 import 'salah_phrases_more.dart';
 
@@ -1469,12 +1470,55 @@ const Map<String, List<String>> _p = {
 /// BuildContext exists (e.g. scheduled notifications).
 String salahLang = 'en';
 
+/// "Fri, Nov 13" written in [lang]. The English line carries the weekday as
+/// well as the month and day, so the year is the one (this year, last year
+/// or next year) in which that date really falls on that weekday. Taking the
+/// phone's current year instead printed the wrong weekday whenever the
+/// prayer city was already in the new year, and turned "Feb 29" into
+/// "Mar 1" in a year without one.
+String localizedGregorianDate(
+  String lang,
+  String weekday,
+  String month,
+  int day,
+) {
+  const mons = [
+    'Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', //
+    'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec',
+  ];
+  const days = ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'];
+  final m = mons.indexOf(month) + 1;
+  final w = days.indexOf(weekday) + 1;
+  final now = DateTime.now();
+  var year = now.year;
+  for (final y in [now.year, now.year + 1, now.year - 1, now.year + 2, now.year - 2]) {
+    final d = DateTime(y, m, day);
+    if (d.month == m && d.day == day && d.weekday == w) {
+      year = y;
+      break;
+    }
+  }
+  return DateFormat.MMMEd(lang).format(DateTime(year, m, day));
+}
+
+final _bookCitation = RegExp(
+  r"^(Sahih al-Bukhari|Sahih Muslim|Jami' at-Tirmidhi|Sunan |Al-Adab al-Mufrad|Hisn al-Muslim|Qur'an)",
+);
+
 String translateSalah(String lang, String text) {
   if (lang == 'en') return text;
   final i = _langs.indexOf(lang);
   if (i < 0) return text;
   final hit = _p[text] ?? morePhrases[text] ?? extraPhrases[text];
-  if (hit != null) return _brandName(lang, hit[i]);
+  if (hit != null) {
+    // A hadith citation is stored once per language, but most of those
+    // rows repeat the English book name. The du'a pages write the book in
+    // the reader's language, so this does the same.
+    if (hit[i] == text && _bookCitation.hasMatch(text)) {
+      return localizeDuaSource(lang, text);
+    }
+    return _brandName(lang, hit[i]);
+  }
   if (RegExp(r'^(FAJR|DHUHR|ASR|MAGHRIB|ISHA)$').hasMatch(text)) {
     final t = text[0] + text.substring(1).toLowerCase();
     return translateSalah(lang, t).toUpperCase();
@@ -1545,25 +1589,14 @@ String translateSalah(String lang, String text) {
     final ah = _ah[lang] ?? 'AH';
     var greg = '${dl.group(4)}, ${dl.group(5)} ${dl.group(6)}';
     try {
-      const mons = [
-        'Jan',
-        'Feb',
-        'Mar',
-        'Apr',
-        'May',
-        'Jun',
-        'Jul',
-        'Aug',
-        'Sep',
-        'Oct',
-        'Nov',
-        'Dec',
-      ];
-      final mi = mons.indexOf(dl.group(5)!) + 1;
-      final now = DateTime.now();
       // The skeleton puts the day before the month where that is the norm
       // ("Min, 6 Des" in Indonesian).
-      greg = DateFormat.MMMEd(lang).format(DateTime(now.year, mi, int.parse(dl.group(6)!)));
+      greg = localizedGregorianDate(
+        lang,
+        dl.group(4)!,
+        dl.group(5)!,
+        int.parse(dl.group(6)!),
+      );
     } catch (_) {}
     return '${dl.group(1)} $month ${dl.group(3)} $ah  •  $greg';
   }

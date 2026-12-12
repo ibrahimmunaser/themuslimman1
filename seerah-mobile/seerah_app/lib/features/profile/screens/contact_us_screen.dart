@@ -32,8 +32,10 @@ class ContactUsScreen extends ConsumerWidget {
           tooltip: t(lang, 'back'),
           onPressed: () => Navigator.of(context).pop(),
         ),
-        title: Text(t(lang, 'contactUs'),
-            style: const TextStyle(fontSize: 15, fontWeight: FontWeight.w600)),
+        title: Text(
+          t(lang, 'contactUs'),
+          style: const TextStyle(fontSize: 15, fontWeight: FontWeight.w600),
+        ),
         centerTitle: false,
         elevation: 0,
         bottom: PreferredSize(
@@ -47,7 +49,11 @@ class ContactUsScreen extends ConsumerWidget {
           children: [
             Text(
               t(lang, 'contactUsSubtitle'),
-              style: TextStyle(color: AppColors.textSecondary, fontSize: 14, height: 1.4),
+              style: TextStyle(
+                color: AppColors.textSecondary,
+                fontSize: 14,
+                height: 1.4,
+              ),
             ),
             const SizedBox(height: 24),
 
@@ -81,12 +87,17 @@ class ContactUsScreen extends ConsumerWidget {
                 style: ElevatedButton.styleFrom(
                   backgroundColor: AppColors.gold,
                   foregroundColor: Colors.black,
-                  shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(12)),
+                  shape: RoundedRectangleBorder(
+                    borderRadius: BorderRadius.circular(12),
+                  ),
                 ),
                 icon: const Icon(Icons.mail_outline_rounded, size: 18),
                 label: Text(
                   t(lang, 'sendUsAnEmail'),
-                  style: const TextStyle(fontSize: 15, fontWeight: FontWeight.w700),
+                  style: const TextStyle(
+                    fontSize: 15,
+                    fontWeight: FontWeight.w700,
+                  ),
                 ),
               ),
             ),
@@ -109,7 +120,9 @@ class ContactUsScreen extends ConsumerWidget {
     if (!context.mounted) return;
     ScaffoldMessenger.of(context).showSnackBar(
       SnackBar(
-        content: Text(tv(lang, 'couldNotOpenEmailApp', {'email': _kSupportEmail})),
+        content: Text(
+          tv(lang, 'couldNotOpenEmailApp', {'email': _kSupportEmail}),
+        ),
         behavior: SnackBarBehavior.floating,
       ),
     );
@@ -140,11 +153,19 @@ class _InfoCard extends StatelessWidget {
     final subtitleText = forceLtrSubtitle
         ? m.Text(
             subtitle,
-            style: TextStyle(color: AppColors.textSecondary, fontSize: 13, height: 1.3),
+            style: TextStyle(
+              color: AppColors.textSecondary,
+              fontSize: 13,
+              height: 1.3,
+            ),
           )
         : Text(
             subtitle,
-            style: TextStyle(color: AppColors.textSecondary, fontSize: 13, height: 1.3),
+            style: TextStyle(
+              color: AppColors.textSecondary,
+              fontSize: 13,
+              height: 1.3,
+            ),
           );
     return Container(
       padding: const EdgeInsets.all(16),
@@ -179,7 +200,10 @@ class _InfoCard extends StatelessWidget {
                 ),
                 const SizedBox(height: 2),
                 forceLtrSubtitle
-                    ? Directionality(textDirection: TextDirection.ltr, child: subtitleText)
+                    ? Directionality(
+                        textDirection: TextDirection.ltr,
+                        child: subtitleText,
+                      )
                     : subtitleText,
               ],
             ),

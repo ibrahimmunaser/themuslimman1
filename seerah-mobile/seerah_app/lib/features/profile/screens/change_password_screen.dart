@@ -21,7 +21,8 @@ class ChangePasswordScreen extends ConsumerStatefulWidget {
   const ChangePasswordScreen({super.key});
 
   @override
-  ConsumerState<ChangePasswordScreen> createState() => _ChangePasswordScreenState();
+  ConsumerState<ChangePasswordScreen> createState() =>
+      _ChangePasswordScreenState();
 }
 
 class _ChangePasswordScreenState extends ConsumerState<ChangePasswordScreen> {
@@ -41,7 +42,8 @@ class _ChangePasswordScreenState extends ConsumerState<ChangePasswordScreen> {
   }
 
   bool get _isLong => _nextCtrl.text.length >= 8;
-  bool get _matches => _nextCtrl.text.isNotEmpty && _nextCtrl.text == _confirmCtrl.text;
+  bool get _matches =>
+      _nextCtrl.text.isNotEmpty && _nextCtrl.text == _confirmCtrl.text;
   bool get _canSubmit =>
       _currentCtrl.text.isNotEmpty && _isLong && _matches && !_saving;
 
@@ -51,7 +53,9 @@ class _ChangePasswordScreenState extends ConsumerState<ChangePasswordScreen> {
       _saving = true;
       _error = null;
     });
-    final err = await ref.read(authProvider.notifier).changePassword(
+    final err = await ref
+        .read(authProvider.notifier)
+        .changePassword(
           currentPassword: _currentCtrl.text,
           newPassword: _nextCtrl.text,
         );
@@ -91,8 +95,10 @@ class _ChangePasswordScreenState extends ConsumerState<ChangePasswordScreen> {
           tooltip: t(lang, 'back'),
           onPressed: () => Navigator.of(context).pop(),
         ),
-        title: Text(t(lang, 'changePassword'),
-            style: const TextStyle(fontSize: 15, fontWeight: FontWeight.w600)),
+        title: Text(
+          t(lang, 'changePassword'),
+          style: const TextStyle(fontSize: 15, fontWeight: FontWeight.w600),
+        ),
         centerTitle: false,
         elevation: 0,
         bottom: PreferredSize(
@@ -137,7 +143,9 @@ class _ChangePasswordScreenState extends ConsumerState<ChangePasswordScreen> {
               const SizedBox(height: 6),
               _HintRow(
                 ok: _matches,
-                label: _matches ? t(lang, 'passwordsMatch') : t(lang, 'passwordsDontMatch'),
+                label: _matches
+                    ? t(lang, 'passwordsMatch')
+                    : t(lang, 'passwordsDontMatch'),
                 okColor: const Color(0xFF4AA87E),
                 badColor: AppColors.error,
               ),
@@ -150,7 +158,9 @@ class _ChangePasswordScreenState extends ConsumerState<ChangePasswordScreen> {
                 decoration: BoxDecoration(
                   color: AppColors.error.withValues(alpha: 0.1),
                   borderRadius: BorderRadius.circular(8),
-                  border: Border.all(color: AppColors.error.withValues(alpha: 0.3)),
+                  border: Border.all(
+                    color: AppColors.error.withValues(alpha: 0.3),
+                  ),
                 ),
                 child: Text(
                   _error!,
@@ -168,8 +178,12 @@ class _ChangePasswordScreenState extends ConsumerState<ChangePasswordScreen> {
                 style: ElevatedButton.styleFrom(
                   backgroundColor: AppColors.gold,
                   foregroundColor: Colors.black,
-                  disabledBackgroundColor: AppColors.gold.withValues(alpha: 0.35),
-                  shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(12)),
+                  disabledBackgroundColor: AppColors.gold.withValues(
+                    alpha: 0.35,
+                  ),
+                  shape: RoundedRectangleBorder(
+                    borderRadius: BorderRadius.circular(12),
+                  ),
                 ),
                 child: _success
                     ? Row(
@@ -177,31 +191,46 @@ class _ChangePasswordScreenState extends ConsumerState<ChangePasswordScreen> {
                         children: [
                           const Icon(Icons.check_rounded, size: 18),
                           const SizedBox(width: 8),
-                          Text(t(lang, 'passwordUpdatedSuccess'),
-                              style: const TextStyle(fontSize: 14, fontWeight: FontWeight.w700)),
+                          Text(
+                            t(lang, 'passwordUpdatedSuccess'),
+                            style: const TextStyle(
+                              fontSize: 14,
+                              fontWeight: FontWeight.w700,
+                            ),
+                          ),
                         ],
                       )
                     : _saving
-                        ? Row(
-                            mainAxisAlignment: MainAxisAlignment.center,
-                            children: [
-                              const SizedBox(
-                                height: 18,
-                                width: 18,
-                                child: CircularProgressIndicator.adaptive(
-                                  strokeWidth: 2,
-                                  valueColor: AlwaysStoppedAnimation<Color>(Colors.black),
-                                ),
+                    ? Row(
+                        mainAxisAlignment: MainAxisAlignment.center,
+                        children: [
+                          const SizedBox(
+                            height: 18,
+                            width: 18,
+                            child: CircularProgressIndicator.adaptive(
+                              strokeWidth: 2,
+                              valueColor: AlwaysStoppedAnimation<Color>(
+                                Colors.black,
                               ),
-                              const SizedBox(width: 10),
-                              Text(t(lang, 'saving'),
-                                  style: const TextStyle(fontSize: 15, fontWeight: FontWeight.w700)),
-                            ],
-                          )
-                        : Text(
-                            t(lang, 'updatePasswordButton'),
-                            style: const TextStyle(fontSize: 15, fontWeight: FontWeight.w700),
+                            ),
                           ),
+                          const SizedBox(width: 10),
+                          Text(
+                            t(lang, 'saving'),
+                            style: const TextStyle(
+                              fontSize: 15,
+                              fontWeight: FontWeight.w700,
+                            ),
+                          ),
+                        ],
+                      )
+                    : Text(
+                        t(lang, 'updatePasswordButton'),
+                        style: const TextStyle(
+                          fontSize: 15,
+                          fontWeight: FontWeight.w700,
+                        ),
+                      ),
               ),
             ),
           ],
@@ -216,7 +245,12 @@ class _HintRow extends StatelessWidget {
   final String label;
   final Color? okColor;
   final Color? badColor;
-  const _HintRow({required this.ok, required this.label, this.okColor, this.badColor});
+  const _HintRow({
+    required this.ok,
+    required this.label,
+    this.okColor,
+    this.badColor,
+  });
 
   @override
   Widget build(BuildContext context) {
@@ -225,7 +259,11 @@ class _HintRow extends StatelessWidget {
         : (badColor ?? AppColors.textMuted);
     return Row(
       children: [
-        Icon(ok ? Icons.check_circle_outline : Icons.circle_outlined, size: 14, color: color),
+        Icon(
+          ok ? Icons.check_circle_outline : Icons.circle_outlined,
+          size: 14,
+          color: color,
+        ),
         const SizedBox(width: 6),
         Flexible(
           child: Text(label, style: TextStyle(fontSize: 12, color: color)),

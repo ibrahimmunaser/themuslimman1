@@ -2,14 +2,12 @@ import 'package:flutter/material.dart';
 
 /// Renamed (from `navigatorKey`) when this app was merged into Seerah, to
 /// avoid any ambiguity with the host app's own navigation globals.
-final GlobalKey<NavigatorState> salahNavigatorKey =
-    GlobalKey<NavigatorState>();
+final GlobalKey<NavigatorState> salahNavigatorKey = GlobalKey<NavigatorState>();
 
 /// Quran tab's own nested [Navigator] (surah/juz pages push onto this), so
 /// a [NavigatorPopHandler] can forward the phone's back button to it —
 /// see [QuranSection].
-final GlobalKey<NavigatorState> quranNavigatorKey =
-    GlobalKey<NavigatorState>();
+final GlobalKey<NavigatorState> quranNavigatorKey = GlobalKey<NavigatorState>();
 
 /// The app's root navigator (passed as `GoRouter`'s own `navigatorKey` in
 /// app_router.dart) — mounted for the entire process lifetime, regardless

@@ -1,0 +1,409 @@
+{{اللہ}}
+[[اللہ]] کے ذاتی نام 'اللہ' کے علاوہ [[اللہ]] کے ننانوے '''صفاتی نام''' مشہور ہیں۔ انھیں {{عربی متن آغاز|'''[[أسماء الله الحسنى]]'''}}{{ف}} کہا جاتا ہے۔ ان میں سے بیشتر [[قرآن]] میں موجود ہیں اگرچہ قرآن میں ننانوے کی تعداد مذکور نہیں مگر یہ ارشاد ہے کہ اللہ کو اچھے اچھے ناموں سے پکارا جائے۔ روایات میں بکثرت نیچے دیے گئے ننانوے صفاتی نام ملتے ہیں جن کے ساتھ ان کا [[اردو]] ترجمہ بھی درج کیا جا رہا ہے۔
+
+== اسماء اللہ الحسنیٰ ==
+{| class="wikitable sortable"
+! تلفظ!! کلاسیکی [[عربی حروف تہجی]]
+(قرآنی / کلاسیکی تحریری شکل)<ref>Please note the written Arabic spelling of the names written in Arabic in the table are in the ''vowelled'' Classical/Quranic form (proper = in the Quran and Ahādith) with the square bracketed "[.]" variant of the written Arabic forms given in common or modern texts—usually in media, some long vowels and punctuations are omitted for the easier typing and reading.</ref>
+! [[اردو]]
+!ترجمہ!! حوالہ جات
+|-
+| <br>{{آواز|01-ar-rahman.ogg|1|help=no}} || style="text-align:center;" |<nowiki> </nowiki>{{Huge|'''اَلرَّحْمَـٰنِ'''}}
+| [[الرحمٰن، اسماء الحسنیٰ|الرحمٰن]]
+|| The Most Merciful (in major affairs)/<ref name="Rahman Rahim difference">{{حوالہ کتاب|مصنف1=Muhammad Saed Abdul-Rahman |عنوان=Tafsir Ibn Kathir Juz' 1 (Part 1): Al-Fatihah 1 to Al-Baqarah 141 2nd Edition |سال=2013 |ناشر=MSA Publication Limited |آئی_ایس_بی_این=978-1861798268 |صفحہ=XXIV |یوآرایل=https://books.google.com/books?id=mcxQCwAAQBAJ |تاریخ رسائی=15 August 2024 |زبان=En |اقتباس=Exegesis of [[ابن جریر طبری]] and [[شمس الدين قرطبی]] with the reference material from a Hadith from [[سنن ترمذی]] transmitted by [[عبد الرحمن بن عوف]].}}</ref> The Beneficent/ All-Compassionate/ Most Gracious/ || قرآن: ہر [[سورہ]] (باب) کا آغاز سوائے [[التوبہ]] کے اور متعدد دیگر مقامات۔ [[سورہ الرحمٰن]] (سورہ 55) کی پہلی [[آیت]] (آیت) صرف اسی نام پر مشتمل ہے۔
+|-
+| {{آواز|02-ar-rahim.ogg|2|help=no}} || style="text-align:center;" | {{Huge|'''اَلرَّحِيْمُ'''}}
+| [[الرحیم]]
+|| The Most Merciful/ Ever-Merciful/ Merciful/ Most Clement (in specific or detailed affairs).<ref name="Rahman Rahim difference" /> || قرآن: ہر سورت کا آغاز سوائے [[التوبہ]] کے اور متعدد مقامات پر۔
+|-
+| {{آواز|03-al-malik.ogg|3|help=no}} || style="text-align:center;" |{{Huge|'''اَلْمَلِكُ'''}}
+|| [[الملک، اسماء الحسنیٰ|الملک]]
+|| The King/ Lord/ Sovereign/ Dominion/ Master/Possessor of the [[اسلام میں خدا کا عرش]].<ref>{{Harvard citation text|Al-Bayhaqi |1999 |pp=55,101}}</ref>
+[also means "the God/ Lord, the One and Only", "Possessor of Supreme Power or Authority"]
+|{{ق-ح|59|23}}
+|-
+| {{آواز|04-al-quddus.ogg|4|help=no}} || style="text-align:center;" | {{Huge|'''اَلْقُدُّوسُ'''}}
+||[[القدوس]]
+|| The [[:wikt:قديس|Holy]]/ All-Holy/ All-Pure/ Sacred/ All-Sacred ||{{ق-ح|62|1}}
+|-
+| {{آواز|05-as-salam.ogg|5|help=no}} || style="text-align:center;" | {{Huge|'''ٱلسَّلَامُ'''}}
+||[[السلام]]
+| The Giver of Peace/ [[Š-L-M|Peace]]/ All-Calm/ Ever-Tranquil ||{{ق-ح|59|23}}
+|-
+| {{آواز|06-al-mumin.ogg|6|help=no}} || style="text-align:center;" |{{Huge|'''ٱلْمُؤْمِنُ'''}}
+||[[المؤمن، اسماء الحسنیٰ|المؤمن]]
+| The Granter of Security/ the Giver/ Faith/ Supreme Believer (of Belief)/ Giver of Belief/ All-Assurer||{{ق-ح|59|23}}
+|-
+| {{آواز|07-al-muhaymin.ogg|7|help=no}} || style="text-align:center;" |{{Huge|'''ٱلْمُهَيْمِنُ'''}}||[[المہیمن]]|| The Controller/ Absolute Authority Over All/ Guardian Over All/ Absolute Master/ Eternal Dominating ||{{ق-ح|59|23}}
+|-
+| {{آواز|08-al-aziz.ogg|8|help=no}} || style="text-align:center;" |{{Huge|'''ٱلْعَزِيزُ'''}}
+|[[العزیز]]
+| The Exalted in Might and Power/ Exalted/ Powerful/ Almighty/ Mighty ||{{ق-ح|3|6}}, {{ق-ح|4|158}},{{ق-ح|9|40}}, {{ق-ح|48|7}}, {{ق-ح|59|23}}
+|-
+| {{آواز|09-al-jabbar.ogg|9|help=no}} || style="text-align:center;" |{{Huge|'''ٱلْجَبَّارُ'''}}
+|[[الجبار]]
+| The Omnipotent/ Supreme Power/ Possessor of Having All Power/ [[Jabbar (disambiguation)|Strong]]||{{ق-ح|59|23}}
+|-
+| {{آواز|10-al-mutakabbir.ogg|10|help=no}} || style="text-align:center;" |{{Huge|'''ٱلْمُتَكَبِّرُ'''}}
+| [[المتکبر]]|| The Possessor of Greatness/ Supreme/ Justly Proud ||{{ق-ح|59|23}}
+|-
+| {{آواز|11-al-khaliq.ogg|11|help=no}} || style="text-align:center;" |{{Huge|'''ٱلْخَالِقُ'''}}
+| [[الخالق]]
+| The Creator/ Creator of the Universe/ Maker/ True Originator/ Absolute Author ||{{ق-ح|6|102}}, {{ق-ح|13|16}}, {{ق-ح|36|81}}, {{ق-ح|40|62}}, {{ق-ح|59|24}}
+|-
+| {{آواز|12-al-bari.ogg|12|help=no}} || style="text-align:center;" |{{Huge|'''ٱلْبَارِئُ'''}}
+| [[الباری]]
+| The Initiator/ Evolver/ Eternal Spirit Worshipped By All, Have Absolute Power Over All Matters, Nature and Events ||{{ق-ح|59|24}}
+|-
+| {{آواز|13-al-musawwir.ogg|13|help=no}} || style="text-align:center;" |{{Huge|'''ٱلْمُصَوِّرُ'''}}
+| [[المصور]]
+| The Fashioner/ Shaper/ Designer/ Artist ||{{ق-ح|59|24}} 
+|-
+| {{آواز|14-al-ghaffar.ogg|14|help=no}} || style="text-align:center;" |{{Huge|'''ٱلْغَفَّارُ'''}}
+|[[الغفار]]
+| The Repeatedly Forgiving/ Absolute Forgiver/ Pardoner/ Condoner
+[He Who is Ready to Pardon and Forgive]
+|{{ق-ح|38|66}}, {{ق-ح|39|5}}, {{ق-ح|40|42}}, {{ق-ح|71|10}}
+|-
+| {{آواز|15-al-qahhar.ogg|15|help=no}} || style="text-align:center;" |{{Huge|'''ٱلْقَهَّارُ'''}}
+| [[القہار]]
+| The Subduer/ Overcomer/ Conqueror/ Absolute Vanquisher
+[Possessor of Who Subdues Evil and Oppression]
+|[http://quran.com/12/39 12:39], [http://quran.com/13/16 13:16], [http://quran.com/14/48 14:48], [http://quran.com/38/65 38:65], [http://quran.com/39/4 39:4], [http://quran.com/40/16 40:16]
+|-
+| {{آواز|16-al-wahhab.ogg| 16|help=no}} || style="text-align:center;" |{{Huge|'''ٱلْوَهَّابُ'''}}
+|[[الوہاب]]
+| The Absolute Bestower/ Giver/ Grantor/ Great Donor ||[http://quran.com/38/9 38:9], [http://quran.com/38/35 38:35]
+|-
+| {{آواز|17-ar-razzaq.ogg| 17|help=no}} || style="text-align:center;" |{{Huge|'''ٱلرَّزَّاقُ'''}}
+|[[الرزاق]]
+| The Provider/ Sustainer/ Bestower of Sustenance/ All-Provider ||[http://quran.com/51/58 51:58]
+|-
+| {{آواز|18-al-fattah.ogg| 18|help=no}} || style="text-align:center;" |{{Huge|'''ٱلْفَتَّاحُ'''}}
+|[[الفتاح]]
+| The Opener/ Opener of the Gates of Profits/ Reliever/ The Victory Giver ||[http://quran.com/34/26 34:26] 
+|-
+| {{آواز|19-al-alim.ogg| 19|help=no}}|| style="text-align:center;" |{{Huge|'''ٱلْعَلِيمُ'''}}
+|[[العلیم]]
+| The Knowing/ All-Knower/ Omniscient/ All-Knowledgeable/ Possessor of Knowing Much of Ever Thing/ All-Knowing ||[http://quran.com/2/158 2:158], [http://quran.com/3/92 3:92], [http://quran.com/4/35 4:35], [http://quran.com/24/41 24:41], [http://quran.com/33/40 33:40] 
+|-
+| {{آواز|20-al-qabid.ogg|20|help=no}} || style="text-align:center;" |{{Huge|'''ٱلْقَابِضُ'''}}
+| [[القابض]]
+| The Restrainer/ Withholder/ Straightener/ Absolute Seizer ||[http://quran.com/2/245 2:245] 
+|-
+| {{آواز|21-al-basit.ogg |21|help=no}} || style="text-align:center;" |{{Huge|'''ٱلْبَاسِطُ'''}}
+|[[الباسط]]
+| The Extender/ Expander/ Generous Provider ||[http://quran.com/2/245 2:245]
+|-
+| {{آواز|22-al-khafid.ogg|22|help=no}} || style="text-align:center;" |{{Huge|'''ٱلْخَافِضُ'''}}
+| [[الخافض]]
+| The Abaser/ Humiliator/ Downgrader [Possessor of Giving Comfort, Free from Pain Anxiety or Troubles] ||[http://quran.com/56/3 56:3]; al-Kafʿamī (1992:38) 
+|-
+| {{آواز|23-ar-rafi.ogg |23|help=no}} || style="text-align:center;" |{{Huge|'''ٱلرَّافِعُ'''}}
+|[[الرافع]]
+| The Exalter/ Upgrader [of Ranks] ||[http://quran.com/58/11 58:11], [http://quran.com/6/83 6:83]
+|-
+| {{آواز|24-al-muizz.ogg|24|help=no}} || style="text-align:center;" |{{Huge|'''ٱلْمُعِزُّ'''}}|| [[المعز]]
+| The Giver of Honor/ Bestower of Honor/ Empowerer ||[http://quran.com/3/26 3:26]
+|-
+| {{آواز|25-al-mudhill.ogg|25|help=no}} || style="text-align:center;" |{{Huge|'''ٱلْمُذِلُّ'''}}
+| [[المذل]]
+| The Giver of Dishonor/ the Giver of Disgrace ||[http://quran.com/3/26 3:26] 
+|-
+| {{آواز|26-as-sami.ogg |26|help=no}} || style="text-align:center;" |{{Huge|'''ٱلسَّمِيعُ'''}}
+|[[السمیع]]
+| The Hearing/ All-Hearing/ Hearer of Invocation ||[http://quran.com/2/127 2:127], [http://quran.com/2/256 2:256], [http://quran.com/8/17 8:17], [http://quran.com/49/1 49:1] 
+|-
+| {{آواز|27-al-basir.ogg|27|help=no}} || style="text-align:center;" |{{Huge|'''ٱلْبَصِيرُ'''}}
+| [[البصیر]]
+| The All-Seeing/ All-Seer/ Ever-Clairvoyant/ Clear-Sighted/ Clear-Seeing ||[http://quran.com/4/58 4:58], [http://quran.com/17/1 17:1], [http://quran.com/42/11 42:11], [http://quran.com/42/27 42:27]
+|-
+| {{آواز|28-al-hakam.ogg|28|help=no}} || style="text-align:center;" |{{Huge|'''ٱلْحَكَمُ'''}}
+|[[الحکم]]|| The Judge/ Arbitrator/ Arbiter/ All-Decree/ Possessor of Authority of Decisions and Judgment ||[http://quran.com/22/69 22:69] 
+|-
+| {{آواز|29-al-adl.ogg|29|help=no}} || style="text-align:center;" |{{Huge|'''ٱلْعَدْلُ'''}}
+|[[العدل]]|| The Just/ Authorized and Straightforward Judge of Dealing Justly || [https://quran.com/6:115 6:115 ]
+|-
+| {{آواز|30-al-latif.ogg|30|help=no}} || style="text-align:center;" |{{Huge|'''ٱللَّطِيفُ'''}}
+|[[اللطیف]]
+| The Gentle/ Benignant/ Subtly Kind/ All-Subtle ||[http://quran.com/22/63 22:63], [http://quran.com/31/16 31:16], [http://quran.com/33/34 33:34] 
+|-
+| {{آواز|31-al-khabir.ogg|31|help=no}} || style="text-align:center;" |{{Huge|'''ٱلْخَبِيرُ'''}}
+| [[الخبیر]]
+| The All-Aware/ Well-Acquainted/ Ever-Adept ||[http://quran.com/6/18 6:18], [http://quran.com/17/30 17:30], [http://quran.com/49/13 49:13], [http://quran.com/59/18 59:18]
+|-
+| {{آواز|32-al-halim.ogg|32|help=no}} || style="text-align:center;" |{{Huge|'''ٱلْحَلِيمُ'''}}
+|[[الحلیم]]
+| The Forbearing/ Indulgent/ Oft Forbearing/ All-Enduring ||[http://quran.com/2/235 2:235], [http://quran.com/17/44 17:44], [http://quran.com/22/59 22:59], [http://quran.com/35/41 35:41]
+|-
+| {{آواز|33-al-azim.ogg|33|help=no}} || style="text-align:center;" |{{Huge|'''ٱلْعَظِيمُ'''}}
+|[[العظیم]]
+| The Most Great/ Ever-Magnificent/ Most Supreme/ Exalted/ Absolute Dignified ||[http://quran.com/2/255 2:255], [http://quran.com/42/4 42:4], [http://quran.com/56/96 56:96] 
+|-
+| {{آواز|34-al-ghafur.ogg|34|help=no}} || style="text-align:center;" |'''{{Huge|ٱلْغَفُورُ}}'''
+|[[الغفور]]
+| The Ever-Forgiving/ Oft-Forgiving ||[http://quran.com/2/173 2:173], [http://quran.com/8/69 8:69], [http://quran.com/16/110 16:110], [http://quran.com/41/32 41:32]
+|-
+| {{آواز|35-ash-shakur.ogg|35|help=no}} || style="text-align:center;" |'''{{Huge|ٱلشَّكُورُ}}'''
+|[[الشکور]]
+| The Grateful/ Appreciative/ Multiplier of Rewards ||[http://quran.com/35/30 35:30], [http://quran.com/35/34 35:34], [http://quran.com/42/23 42:23], [http://quran.com/64/17 64:17] 
+|-
+| {{آواز|36-al-ali.ogg|36|help=no}} || style="text-align:center;" |'''{{Huge|ٱلْعَلِيُّ}}'''
+|[[العلی]]
+| The Sublime/ Ever-Exalted/ Supreme/ Most High/ Most Lofty ||[http://quran.com/2/255 2:255], [http://quran.com/4/34 4:34], [http://quran.com/31/30 31:30], [http://quran.com/42/4 42:4], [http://quran.com/42/51 42:51] [http://quran.com/34/23 34:23]
+|-
+| {{آواز|37_al-kabir.ogg|37|help=no}} || style="text-align:center;" |'''{{Huge|ٱلْكَبِيرُ}}'''
+|[[الکبیر]]
+| The Great/ Ever-Great/ Grand/ Most Great/ Greatly Abundant of Extent, Capacity and Importance ||[http://quran.com/13/9 13:9], [http://quran.com/22/62 22:62], [http://quran.com/31/30 31:30], [http://quran.com/34/23 34:23]
+|-
+| {{آواز|38-al-hafiz.ogg|38|help=no}}|| style="text-align:center;" |'''{{Huge|ٱلْحَفِيظُ}}'''
+|[[الحفیظ]]
+| The Preserver/ Ever-Preserving/ All-Watching/ Protector/ Guardian/ Oft-Conservator ||[http://quran.com/11/57 11:57], [http://quran.com/34/21 34:21], [http://quran.com/42/6 42:6]
+|-
+| {{آواز|39-al-muqit.ogg|39|help=no}} || style="text-align:center;" |'''{{Huge|ٱلْمُقِيتُ}}'''
+| [[المقیت]]
+| The Nourisher/ Feeder ||[http://quran.com/4/85 4:85]
+|-
+| {{آواز|40-al-hasib.ogg|40|help=no}} || style="text-align:center;" |'''{{Huge|ٱلْحَسِيبُ}}'''
+|[[الحسیب]]
+| The Bringer of Judgment/ Ever-Reckoner [the One Who Takes Account of All Matters] ||[http://quran.com/4/6 4:6], [http://quran.com/4/86 4:86], [http://quran.com/33/39 33:39]
+|-
+| {{آواز|41-al-jalil.ogg|41|help=no}}|| style="text-align:center;" |'''{{Huge|ٱلْجَلِيلُ}}'''
+|[[الجلیل]]
+| The Majestic/ Exalted/ Oft-Important/ Splendid ||[http://quran.com/55/27 55:27], [http://quran.com/7/143 7:143]
+|-
+| {{آواز|42 al-karim.ogg|42|help=no}}|| style="text-align:center;" |'''{{Huge|ٱلْكَرِيمُ}}'''
+|[[الکریم]]
+| The Noble/ Bountiful/ Generous/ Precious/ Honored/ Benefactor ||[http://quran.com/27/40 27:40], [http://quran.com/82/6 82:6]
+|-
+| {{آواز|43-ar-raqib.ogg|43|help=no}}|| style="text-align:center;" |'''{{Huge|ٱلرَّقِيبُ}}'''
+|[[الرقیب]]
+| The Watchful/ Observer/ Ever-Watchful/ Watcher ||[http://quran.com/4/1 4:1], [http://quran.com/5/117 5:117]
+|-
+| {{آواز|44-al-mujib.ogg|44|help=no}}|| style="text-align:center;" |'''{{Huge|ٱلْمُجِيبُ}}'''
+|[[المجیب]]
+| The Responsive/ Answerer/ Supreme Answerer/ Accepter of Invocation ||[http://quran.com/11/61 11:61]
+|-
+| {{آواز|45-al-wasi.ogg|45|help=no}}|| style="text-align:center;" |'''{{Huge|ٱلْوَاسِعُ}}'''
+|[[الواسع]]
+| The Vast/ All-Embracing/ Omnipresent/ Boundless/ All-Encompassing ||[http://quran.com/2/268 2:268], [http://quran.com/3/73 3:73], [http://quran.com/5/54 5:54]
+|-
+| {{آواز|46-al-hakim.ogg|46|help=no}}|| style="text-align:center;" |'''{{Huge|ٱلْحَكِيمُ}}'''
+|[[الحکیم]]
+| The Wise/ Ever-Wise/ Endowed with Sound Judgment ||[http://quran.com/31/27 31:27], [http://quran.com/46/2 46:2], [http://quran.com/57/1 57:1], [http://quran.com/66/2 66:2]
+|-
+| {{آواز|47-al-wadud.ogg |47|help=no}}|| style="text-align:center;" |'''{{Huge|ٱلْوَدُودُ}}'''
+|[[الودود]]
+| The Affectionate/ Ever-Affectionate/ Loving One/ Loving/ the Lover/ the One Who Tenders and Warm Hearts ||[http://quran.com/11/90 11:90], [http://quran.com/85/14 85:14]
+|-
+| {{آواز|48-al-majid.ogg|48|help=no}}|| style="text-align:center;" |'''{{Huge|ٱلْمَجِيدُ}}'''
+|[[المجید]]
+| The All-Glorious/ Majestic/ Ever-Illustrious
+[Oft-Brilliant in Dignity, Achievements or Actions]
+|[http://quran.com/11/73 11:73]
+|-
+| {{آواز|49 al-baith.ogg |49|help=no}}|| style="text-align:center;" |'''{{Huge|ٱلْبَاعِثُ}}'''
+| [[الباعث]]
+| The Resurrector/ Awakener/ Arouser/ Dispatcher ||[http://quran.com/22/7 22:7] 
+|-
+| {{آواز|50-ash-shahid.ogg|50|help=no}}|| style="text-align:center;" |'''{{Huge|ٱلشَّهِيدُ}}'''
+|[[الشہید]]
+| The Witness/ Testifier/ Ever-Witnessing ||[http://quran.com/4/166 4:166], [http://quran.com/22/17 22:17], [http://quran.com/41/53 41:53], [http://quran.com/48/28 48:28]
+|-
+| {{آواز|51-al-haqq.ogg|51|help=no}}|| style="text-align:center;" | {{Huge|'''ٱلْحَقُّ'''}}
+|[[الحق]]|| The Truth/ Reality/ the Only One Certainly Sound and Genuine in Truth ||[http://quran.com/6/62 6:62], [http://quran.com/22/6 22:6], [http://quran.com/23/116 23:116], [http://quran.com/24/25 24:25]
+|-
+| {{آواز|52-al-wakil.ogg|52|help=no}}|| style="text-align:center;" |{{Huge|'''ٱلْوَكِيلُ'''}}
+| [[الوکیل]]
+| The Trustee, The Dependable, The Advocate ||[http://quran.com/3/173 3:173], [http://quran.com/4/171 4:171], [http://quran.com/28/28 28:28], [http://quran.com/73/9 73:9]
+|-
+| {{آواز|53-al-qawi.ogg|53|help=no}}|| style="text-align:center;" |{{Huge|'''ٱلْقَوِيُّ'''}}|| [[القوی]]
+| The Strong ||[http://quran.com/22/40 22:40], [http://quran.com/22/74 22:74], [http://quran.com/42/19 42:19], [http://quran.com/57/25 57:25]
+|-
+| {{آواز|54-al-matin.ogg|54|help=no}}|| style="text-align:center;" |{{Huge|'''ٱلْمَتِينُ'''}}
+| [[المتین]]
+| The Firm, The Steadfast ||[http://quran.com/51/58 51:58]
+|-
+| {{آواز|55-al-wali.ogg|55|help=no}} || style="text-align:center;" |{{Huge|'''ٱلْوَلِيُّ'''}}|| [[الولی، اسماء الحسنیٰ|الولی]]
+| [[الولی، اسماء الحسنیٰ|الولی]] ||[http://quran.com/4/45 4:45], [http://quran.com/7/196 7:196], [http://quran.com/42/28 42:28], [http://quran.com/45/19 45:19]
+|-
+| {{آواز|56-al-hamid.ogg|56|help=no}}|| style="text-align:center;" |{{Huge|'''ٱلْحَمِيدُ'''}}
+| [[الحمید]]
+| The All Praiseworthy ||[http://quran.com/14/8 14:8], [http://quran.com/31/12 31:12], [http://quran.com/31/26 31:26], [http://quran.com/41/42 41:42]
+|-
+| {{آواز|57-al-muhsi.ogg|57|help=no}}|| style="text-align:center;" |{{Huge|'''ٱلْمُحْصِىُ'''}}
+| [[المحصی]]
+| The Accounter, The Numberer of All ||[http://quran.com/72/28 72:28], [http://quran.com/78/29 78:29]
+|-
+| {{آواز|58-al-mubdi.ogg|58|help=no}}|| style="text-align:center;" |{{Huge|'''ٱلْمُبْدِئُ'''}}
+| [[المبدی]]
+| The Originator, The Producer, The Initiator ||[http://quran.com/10/34 10:34], [http://quran.com/27/64 27:64], [http://quran.com/29/19 29:19], [http://quran.com/85/13 85:13]
+|-
+| {{آواز|59-al-muid.ogg|59|help=no}}|| style="text-align:center;" |{{Huge|'''ٱلْمُعِيدُ'''}}
+| [[المعید]]
+| The Restorer, The Reinstater Who Brings Back All ||[http://quran.com/10/34 10:34], [http://quran.com/27/64 27:64], [http://quran.com/29/19 29:19], [http://quran.com/85/13 85:13]
+|-
+| {{آواز|60-al-muhyi.ogg|60|help=no}}|| style="text-align:center;" |'''{{Huge|ٱلْمُحْيِي}}'''
+| [[المحیی]]
+| The Giver of Life ||[http://quran.com/7/158 7:158], [http://quran.com/15/23 15:23], [http://quran.com/30/50 30:50], [http://quran.com/57/2 57:2]
+|-
+| {{آواز|61-al-mumit.ogg|61|help=no}}|| style="text-align:center;" |'''{{Huge|ٱلْمُمِيتُ}}'''
+| [[الممیت]]
+| The Bringer of Death ||[http://quran.com/3/156 3:156], [http://quran.com/7/158 7:158], [http://quran.com/15/23 15:23], [http://quran.com/57/2 57:2] 
+|-
+| {{آواز|62-al-hayy.ogg|62|help=no}}|| style="text-align:center;" |'''{{Huge|ٱلْحَىُّ}}'''|| [[الحی]]|| The Living ||[http://quran.com/2/255 2:255], [http://quran.com/3/2 3:2], [http://quran.com/20/111 20:111], [http://quran.com/25/58 25:58], [http://quran.com/40/65 40:65] 
+|-
+| {{آواز|63-al-qayyum.ogg|63|help=no}}|| style="text-align:center;" |'''{{Huge|ٱلْقَيُّومُ}}'''
+| [[القیوم]]
+| The Subsisting, The Independent ||[http://quran.com/2/255 2:255], [http://quran.com/3/2 3:2], [http://quran.com/20/111 20:111]
+|-
+| {{آواز|64-al-wajid.ogg|64|help=no}}|| style="text-align:center;" |'''{{Huge|ٱلْوَاجِدُ}}'''
+| [[الواجد]]
+| The Perceiver, The Finder, The Unfailing ||[http://quran.com/38/44 38:44] 
+|-
+| {{آواز|65-al-majid.ogg|65|help=no}}|| style="text-align:center;" |'''{{Huge|ٱلْمَاجِدُ}}'''
+| [[الماجد]]
+| The Illustrious, The Magnificent, The Glorious ||[http://quran.com/85/15 85:15], [http://quran.com/11/73 11:73]; al-Kafʿamī (1992:48)
+|-
+| {{آواز|66-al-wahid.ogg|66|help=no}}|| style="text-align:center;" |'''{{Huge|ٱلْوَاحِدُ}}'''
+| [[الواحد]]
+| The Unique, The Single ||[http://quran.com/13/16 13:16], [http://quran.com/14/48 14:48], [http://quran.com/38/65 38:65], [http://quran.com/39/4 39:4]
+|-
+| {{آواز|67-al-ahad.ogg|67|help=no}}|| style="text-align:center;" |'''{{Huge|ٱلْأَحَدُ}}'''||[[الاحد]] 
+| The One, The Indivisible ||[http://quran.com/112/1 112:1]
+|-
+| {{آواز|68-as-samad.ogg|68|help=no}}|| style="text-align:center;" |'''{{Huge|ٱلصَّمَدُ}}'''||[[الصمد]]
+| The Eternal, The Absolute, The Self-Sufficient ||[http://quran.com/112/2 112:2]
+|-
+| {{آواز|69-al-qadir.ogg|69|help=no}}|| style="text-align:center;" |'''{{Huge|ٱلْقَادِرُ}}'''
+| [[القادر]]
+| The All-Powerful, He Who is able to do Everything ||[http://quran.com/6/65 6:65], [http://quran.com/46/33 46:33], [http://quran.com/75/40 75:40] 
+|-
+| {{آواز|70-al-muqtadir.ogg| 70|help=no}}|| style="text-align:center;" |'''{{Huge|ٱلْمُقْتَدِرُ}}'''|| [[المقتدر]]|| The Determiner, The Dominant ||[http://quran.com/18/45 18:45], [http://quran.com/54/42 54:42], [http://quran.com/54/55 6:65]
+|-
+| {{آواز|71-al-muqaddim.ogg| 71|help=no}}|| style="text-align:center;" |'''{{Huge|ٱلْمُقَدِّمُ}}'''|| [[المقدم]]|| The Expediter, He Who Brings Forward || [http://quran.com/16/61 16:61]
+|-
+| {{آواز|72-al-muakhkhir.ogg| 72|help=no}}|| style="text-align:center;" |'''{{Huge|ٱلْمُؤَخِّرُ}}'''||[[المؤخر]]
+| The Delayer, He Who Puts Far Away ||[http://quran.com/71/4 71:4]
+|-
+| {{آواز|73-al-awwal.ogg| 73|help=no}}|| style="text-align:center;" |'''{{Huge|ٱلْأَوَّلُ}}'''|| [[الاول]]|| The First, The Beginning-less ||[http://quran.com/57/3 57:3]
+|-
+| {{آواز|74-al-akhir.ogg| 74|help=no}} || style="text-align:center;" |'''{{Huge|اَلْآخِرُ}}'''
+| [[الآخر]]
+| The Last, The Endless ||[http://quran.com/57/3 57:3]
+|-
+| {{آواز|75-az-zahir.ogg| 75|help=no}}|| style="text-align:center;" |'''{{Huge|ٱلظَّاهِرُ}}'''
+| [[الظاہر]]
+| The Manifest, The Evident, The Outer ||[http://quran.com/57/3 57:3]
+|-
+| {{آواز|76-al-batin.ogg| 76|help=no}}|| style="text-align:center;" |'''{{Huge|ٱلْبَاطِنُ}}'''
+| [[الباطن]]
+| The Hidden, The Unmanifest, The Inner ||[http://quran.com/57/3 57:3]
+|-
+| {{آواز|77-al-wali.ogg | 77|help=no}}|| style="text-align:center;" |'''{{Huge|ٱلْوَالِي}}'''
+| [[الوالی]]
+| The Patron, The Protecting Friend, The Friendly Lord ||[http://quran.com/13/11 13:11]
+|-
+| {{آواز|78-al-mutaali.ogg| 78|help=no}}|| style="text-align:center;" |'''{{Huge|ٱلْمُتَعَالِي}}'''
+| [[المتعال]]
+| The Supremely Exalted, The Most High ||[http://quran.com/13/9 13:9]
+|-
+| {{آواز|79-al-barr.ogg| 79|help=no}}|| style="text-align:center;" |'''{{Huge|ٱلْبَرُّ}}'''|| [[البر، اسماء الحسنیٰ|البر]]|| The Good, The Beneficent ||[http://quran.com/52/28 52:28] 
+|-
+| {{آواز|80-at-tawwab.ogg|80|help=no}}|| style="text-align:center;" |'''{{Huge|ٱلتَّوَّابُ}}'''
+| [[التواب]]
+| The Ever-Returning, Ever-Relenting ||[http://quran.com/2/128 2:128], [http://quran.com/4/64 4:64], [http://quran.com/49/12 49:12], [http://quran.com/110/3 110:3] 
+|-
+| {{آواز|81-al-muntaqim.ogg|81|help=no}}|| style="text-align:center;" |'''{{Huge|ٱلْمُنْتَقِمُ}}'''|| [[المنتقم]]|| The Avenger ||[http://quran.com/32/22 32:22], [http://quran.com/43/41 43:41], [http://quran.com/44/16 44:16]
+|-
+| {{آواز|82-al-afuw.ogg|82|help=no}} || style="text-align:center;" |'''{{Huge|اَلْعَفُوُّ}}'''
+| [[العفو]]
+| The Pardoner, The Effacer, The Forgiver ||[http://quran.com/4/43 4:43], [http://quran.com/4/99 4:99], [http://quran.com/4/149 4:149], [http://quran.com/22/60 22:60], [http://quran.com/58/2 58:2] 
+|-
+| {{آواز|83-ar-rauf.ogg|83|help=no}}|| style="text-align:center;" |'''{{Huge|اَلرَّؤُوفُ}}'''
+| [[الرؤف]]
+| The Kind, The Pitying || [http://quran.com/9/117 9:117], [http://quran.com/57/9 57:9], [http://quran.com/59/10 59:10] 
+|-
+| {{آواز|84-malik-ul-mulk.ogg|84|help=no}}|| style="text-align:center;" |'''{{Huge|مَـٰلِكُ ٱلْمُلْكِ}}'''
+| [[مالک الملک]]
+| The Owner of all Sovereignty ||[http://quran.com/3/26 3:26]
+|-
+| {{آواز|85-dhul-jalaal-wal-ikraam.ogg|85|help=no}}|| style="text-align:center;" |'''{{Huge|ذُو ٱلْجَلَالِ وَٱلْإِكْرَامُ}}'''
+| [[ذو الجلال و الاکرام]]
+| The Owner, Lord of Majesty and Honour ||[http://quran.com/55/27 55:27], [http://quran.com/55/78 55:78]
+|-
+| {{آواز|86-al-muqsit.ogg|86|help=no}}|| style="text-align:center;" |'''{{Huge|اَلْمُقْسِطُ}}'''|| [[المقسط]
+| The Equitable, The Requiter || [http://quran.com/3/18 3:18],[http://quran.com/5/42 5:42],[http://quran.com/57/25 57:25],[http://quran.com/5/42 5:42]
+|-
+| {{آواز|87-al-jame.ogg|87|help=no}}|| style="text-align:center;" |'''{{Huge|اَلْجَامِعُ}}'''
+| [[الجامع]]
+| The Gatherer, The Unifier ||[http://quran.com/3/9 3:9]
+|-
+| {{آواز|88-al-ghani.ogg|88|help=no}}|| style="text-align:center;" |'''{{Huge|ٱلْغَنيُّ}}'''
+| [[الغنی]]
+| The Rich, The Independent || [http://quran.com/39/7 39:7], [http://quran.com/47/38 47:38], [http://quran.com/57/24 57:24] 
+|-
+| {{آواز|89-al-mughni.ogg|89|help=no}}|| style="text-align:center;" |'''{{Huge|اَلْمُغْنِيُّ}}'''
+| [[المغنی]]
+| The Enricher, The Emancipator ||[http://quran.com/9/28 9:28]
+|-
+| {{آواز|90-al-mani.ogg|90|help=no}}|| style="text-align:center;" |'''{{Huge|اَلْمَانِعُ}}'''
+| [[المانع]]
+| The Preventer, The Withholder, The Shielder, The Defender ||See al-Kafʿamī (1992:61)
+|-
+| {{آواز|91-ad-darr.ogg|91|help=no}} || style="text-align:center;" |'''{{Huge|اَلضَّارُ}}'''
+| [[الضار]]
+| The Distressor, The Harmer, The Afflictor ||[http://quran.com/6/17 6:17][http://quran.com/58/10 58:10]; al-Kafʿamī (1992:58)
+|-
+| {{آواز|92-an-nafi.ogg|92|help=no}}|| style="text-align:center;" |'''{{Huge|اَلنَّافِعُ}}'''
+| [[النافع]]
+| The Propitious, The Benefactor, The Source of Good ||[http://quran.com/30/37 30:37]
+|-
+| {{آواز|93-an-nur.ogg|93|help=no}}|| style="text-align:center;" |'''{{Huge|اَلنُّورُ}}'''
+| [[النور (اسماء الحسنیٰ)|النور]]
+| The Light ||[http://quran.com/24/35 24:35]
+|-
+| {{آواز|94-al-hadi.ogg|94|help=no}}|| style="text-align:center;" |'''{{Huge|اَلْهَادِي}}'''
+|<nowiki> </nowiki>[[الہادی]]
+| The Guide, The Way ||[http://quran.com/22/54 22:54]
+|-
+| {{آواز|95-al-badi.ogg|95|help=no}}|| style="text-align:center;" |'''{{Huge|اَلْبَدِيعُ}}'''
+| [[البدیع]]
+| The Originator, The Incomparable, The Unattainable, The Beautiful ||[http://quran.com/2/117 2:117], [http://quran.com/6/101 6:101]
+|-
+| {{آواز|96-al-baqi.ogg|96|help=no}}|| style="text-align:center;" |'''{{Huge|اَلْبَاقِي}}'''
+| [[الباقی]]
+| The Immutable, The Infinite, The Everlasting ||[http://quran.com/55/27 55:27]; al-Kafʿamī (1992:64)
+|-
+| {{آواز|97-al-warith.ogg|97|help=no}}|| style="text-align:center;" |'''{{Huge|اَلْوَارِثُ}}'''
+| [[الوارث]]
+| The Heir, The Inheritor of All ||[http://quran.com/15/23 15:23], [http://quran.com/57/10 57:10]
+|-
+| {{آواز|98-ar-rashid.ogg|98|help=no}}|| style="text-align:center;" |'''{{Huge|اَلرَّشِيدُ}}'''
+| [[الرشید]]
+| The Guide to the Right Path ||11:87 (Used Not referring to Allah)
+|-
+| {{آواز|99-as-sabur.ogg|99|help=no}}|| style="text-align:center;" |'''{{Huge|اَلصَّبُورُ}}'''
+| [[الصبور]]
+| The Timeless, The Patient ||[http://quran.com/2/153 2:153], [http://quran.com/3/200 3:200], [http://quran.com/103/3 103:3]
+|}
+مندرجہ بالا الترمذی کی فہرست کی بنیاد پر، وہ نام جن کا کوئی ثبوت نہیں، جیسا کہ [[شیخ عبد المحسن العباد]] نے بیان کیا ہے، [[محمد بن صالح عثیمین]], اور دیگر، مندرجہ ذیل ہیں:{{اقتباس بند|text={{Large|الخافضُ، المعزُّ، المذِل، العَدْلُ، الجَلِيلُ، البَاعِثُ، المُحْصِي، المُبْدِئُ، المُعِيدُ، المُمِيتُ، الوَاجِدُ، المَاجِدُ، الوَالِي، المُقْسِط، المُغْنِي، المَانِعُ، الضَّارُّ، النَّافِعُ، البَاقِي، الرَّشِيدُ، الصَّبُور.}}}}
+
+== مزید دیکھیے ==
+[[خدا کے نام]]
+
+== حوالہ جات ==
+{{حوالہ جات|}}
+{{اسماء الحسنیٰ}}
+{{اسماء وشخصیات قرآن}}
+{{خدا کے نام}}
+{{الٰہیات}}
+
+[[زمرہ:اسلام متعلق فہرستیں]]
+[[زمرہ:اسلام میں خدا کے نام]]
+[[زمرہ:اسلامی اصطلاحات]]
+[[زمرہ:اللہ]]
+[[زمرہ:کامنز زمرہ جس کا ربط ویکی ڈیٹا پر ہے]]
+[[زمرہ:ویکی ڈیٹا سے مختلف مختصر وضاحت]]
+[[زمرہ:پراسرار]]
+[[زمرہ:قرآن]]

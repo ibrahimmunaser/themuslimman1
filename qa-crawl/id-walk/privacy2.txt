@@ -1,0 +1,22 @@
+Kembali
+Kebijakan Privasi
+Koordinat Anda hanya dipakai untuk menghitung waktu salat secara lokal di perangkat. Tidak pernah diunggah ke server milik aplikasi ini, dan tidak ada akun aplikasi.
+Pencarian kota
+Pencarian kota memakai basis data offline yang disertakan di aplikasi. Jika Anda memilih «Cari online», teks pencarian dikirim ke layanan geocoding platform Anda (Google di Android, Apple di iOS) untuk menemukan koordinat. Hasil yang berhasil disimpan di perangkat Anda.
+Notifikasi
+Semua pengingat salat adalah notifikasi lokal yang dijadwalkan di perangkat Anda. Tidak ada layanan notifikasi push yang digunakan.
+Penyelesaian salat
+Jika Anda mencatat telah menyelesaikan salat, catatan itu hanya disimpan di perangkat Anda.
+Analitik dan iklan
+Aplikasi ini tidak memiliki analitik, pelacakan, maupun iklan.
+DEV WARNING: PRIVACY_POLICY_URL is not configured. Release builds fail until it is provided via --dart-define (see RELEASE_CHECKLIST.md).
+Salat
+Tab 1 dari 5
+Al-Qur'an
+Tab 2 dari 5
+Doa
+Tab 3 dari 5
+Seerah
+Tab 4 dari 5
+Akun
+Tab 5 dari 5

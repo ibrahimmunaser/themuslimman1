@@ -95,10 +95,14 @@ class UserModel {
           ? null
           : (purchasePlatform ?? this.purchasePlatform),
       planInterval: clearPlan ? null : (planInterval ?? this.planInterval),
-      planAmountCents: clearPlan ? null : (planAmountCents ?? this.planAmountCents),
+      planAmountCents: clearPlan
+          ? null
+          : (planAmountCents ?? this.planAmountCents),
       planCurrency: clearPlan ? null : (planCurrency ?? this.planCurrency),
       planRenewsAt: clearPlan ? null : (planRenewsAt ?? this.planRenewsAt),
-      planCancelAtPeriodEnd: clearPlan ? null : (planCancelAtPeriodEnd ?? this.planCancelAtPeriodEnd),
+      planCancelAtPeriodEnd: clearPlan
+          ? null
+          : (planCancelAtPeriodEnd ?? this.planCancelAtPeriodEnd),
     );
   }
 

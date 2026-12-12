@@ -38,7 +38,15 @@ class _QuranHubScreenState extends State<QuranHubScreen> {
     (112, 'Al-Ikhlas'),
   ];
 
-  static const _quickAccessAr = {2: 'البقرة', 18: 'الكهف', 36: 'يس', 55: 'الرحمن', 56: 'الواقعة', 67: 'الملك', 112: 'الإخلاص'};
+  static const _quickAccessAr = {
+    2: 'البقرة',
+    18: 'الكهف',
+    36: 'يس',
+    55: 'الرحمن',
+    56: 'الواقعة',
+    67: 'الملك',
+    112: 'الإخلاص',
+  };
 
   List<SurahMeta>? _surahs;
   List<JuzMeta>? _juzs;
@@ -47,7 +55,6 @@ class _QuranHubScreenState extends State<QuranHubScreen> {
   int _dailyGoal = 10;
   int _readToday = 0;
   List<bool> _weeklyActivity = List.filled(7, false);
-  QuranPosition? _lastRead;
   List<QuranPosition> _recent = [];
   QuranStats _statsToday = const QuranStats();
   QuranStats _statsWeek = const QuranStats();
@@ -96,7 +103,6 @@ class _QuranHubScreenState extends State<QuranHubScreen> {
     final week = await _progress.statsFor(QuranStatsPeriod.week);
     final all = await _progress.statsFor(QuranStatsPeriod.allTime);
     final weekly = await _progress.weeklyActivity();
-    final lastRead = await _progress.getLastRead();
     final recent = await _progress.getRecent();
     if (!mounted) return;
     setState(() {
@@ -106,7 +112,6 @@ class _QuranHubScreenState extends State<QuranHubScreen> {
       _statsAll = all;
       _readToday = today.versesRead;
       _weeklyActivity = weekly;
-      _lastRead = lastRead;
       _recent = recent;
     });
   }
@@ -131,8 +136,8 @@ class _QuranHubScreenState extends State<QuranHubScreen> {
   Future<void> _openReader(int surah, {int verse = 1}) async {
     await Navigator.of(context).push(
       MaterialPageRoute(
-        builder:
-            (_) => SurahReaderScreen(surahNumber: surah, initialVerse: verse),
+        builder: (_) =>
+            SurahReaderScreen(surahNumber: surah, initialVerse: verse),
       ),
     );
     await _refreshProgress();
@@ -142,31 +147,26 @@ class _QuranHubScreenState extends State<QuranHubScreen> {
     final controller = TextEditingController(text: '$_dailyGoal');
     final result = await showDialog<int>(
       context: context,
-      builder:
-          (context) => AlertDialog(
-            title: Text(qc(context, 'editGoal')),
-            content: TextField(
-              controller: controller,
-              keyboardType: TextInputType.number,
-              autofocus: true,
-              decoration: InputDecoration(
-                labelText: qc(context, 'editGoalHint'),
-              ),
-            ),
-            actions: [
-              TextButton(
-                onPressed: () => Navigator.of(context).pop(),
-                child: Text(qc(context, 'cancel')),
-              ),
-              FilledButton(
-                onPressed:
-                    () => Navigator.of(
-                      context,
-                    ).pop(int.tryParse(controller.text)),
-                child: Text(qc(context, 'save')),
-              ),
-            ],
+      builder: (context) => AlertDialog(
+        title: Text(qc(context, 'editGoal')),
+        content: TextField(
+          controller: controller,
+          keyboardType: TextInputType.number,
+          autofocus: true,
+          decoration: InputDecoration(labelText: qc(context, 'editGoalHint')),
+        ),
+        actions: [
+          TextButton(
+            onPressed: () => Navigator.of(context).pop(),
+            child: Text(qc(context, 'cancel')),
           ),
+          FilledButton(
+            onPressed: () =>
+                Navigator.of(context).pop(int.tryParse(controller.text)),
+            child: Text(qc(context, 'save')),
+          ),
+        ],
+      ),
     );
     if (result != null && result > 0) {
       await _progress.setDailyGoal(result);
@@ -181,46 +181,46 @@ class _QuranHubScreenState extends State<QuranHubScreen> {
     await showModalBottomSheet<void>(
       context: context,
       showDragHandle: true,
-      builder:
-          (context) => DefaultTabController(
-            length: 2,
-            child: Column(
-              children: [
-                TabBar(
-                  labelColor: AppColors.textPrimary,
-                  indicatorColor: AppColors.gold,
-                  tabs: [
-                    Tab(text: qc(context, 'bookmarks')),
-                    Tab(text: qc(context, 'favorites')),
-                  ],
-                ),
-                Expanded(
-                  child: TabBarView(
-                    children: [
-                      _SavedList(
-                        items: bookmarks,
-                        emptyText: qc(context, 'noBookmarks'),
-                        icon: Icons.bookmark,
-                        onTap: (p) {
-                          Navigator.of(context).pop();
-                          _openReader(p.surah, verse: p.verse);
-                        },
-                      ),
-                      _SavedList(
-                        items: favorites,
-                        emptyText: qc(context, 'noFavorites'),
-                        icon: Icons.favorite,
-                        onTap: (p) {
-                          Navigator.of(context).pop();
-                          _openReader(p.surah, verse: p.verse);
-                        },
-                      ),
-                    ],
-                  ),
-                ),
+      builder: (context) => DefaultTabController(
+        length: 2,
+        child: Column(
+          children: [
+            TabBar(
+              labelColor: AppColors.textPrimary,
+              unselectedLabelColor: AppColors.textReadable,
+              indicatorColor: AppColors.gold,
+              tabs: [
+                Tab(text: qc(context, 'bookmarks')),
+                Tab(text: qc(context, 'favorites')),
               ],
             ),
-          ),
+            Expanded(
+              child: TabBarView(
+                children: [
+                  _SavedList(
+                    items: bookmarks,
+                    emptyText: qc(context, 'noBookmarks'),
+                    icon: Icons.bookmark,
+                    onTap: (p) {
+                      Navigator.of(context).pop();
+                      _openReader(p.surah, verse: p.verse);
+                    },
+                  ),
+                  _SavedList(
+                    items: favorites,
+                    emptyText: qc(context, 'noFavorites'),
+                    icon: Icons.favorite,
+                    onTap: (p) {
+                      Navigator.of(context).pop();
+                      _openReader(p.surah, verse: p.verse);
+                    },
+                  ),
+                ],
+              ),
+            ),
+          ],
+        ),
+      ),
     );
   }
 
@@ -248,72 +248,76 @@ class _QuranHubScreenState extends State<QuranHubScreen> {
         top: false,
         bottom: false,
         child: CustomScrollView(
-        slivers: [
-          SliverPadding(
-            padding: const EdgeInsets.fromLTRB(16, 14, 16, 0),
-            sliver: SliverList(
-              delegate: SliverChildListDelegate([
-          KeyedSubtree(
-            key: AppTourTargets.quranGoal,
-            child: _buildGoalCard(),
-          ),
-          const SizedBox(height: 14),
-          _buildWeeklyTracker(),
-          const SizedBox(height: 14),
-          _buildStatsCard(),
-          const SizedBox(height: 14),
-          KeyedSubtree(
-            key: AppTourTargets.quranLibrary,
-            child: _buildFullQuranCard(),
-          ),
-          if (_recent.isNotEmpty) ...[
-            const SizedBox(height: 18),
-            _sectionTitle(qc(context, 'recentlyRead')),
-            const SizedBox(height: 8),
-            _buildRecentChips(),
-          ],
-          const SizedBox(height: 18),
-          _sectionTitle(qc(context, 'quickAccess')),
-          const SizedBox(height: 8),
-          _buildQuickAccessChips(),
-          const SizedBox(height: 18),
-          Row(
-            children: [
-              _sectionTitle(qc(context, 'allSurahs')),
-              Spacer(),
-              SegmentedButton<bool>(
-                showSelectedIcon: false,
-                style: SegmentedButton.styleFrom(
-                  visualDensity: VisualDensity.compact,
-                  selectedBackgroundColor: AppColors.gold,
-                  selectedForegroundColor: AppColors.textPrimary,
-                ),
-                segments: [
-                  ButtonSegment(
-                    value: false,
-                    label: Text(qc(context, 'bySurah')),
+          slivers: [
+            SliverPadding(
+              padding: const EdgeInsets.fromLTRB(16, 14, 16, 0),
+              sliver: SliverList(
+                delegate: SliverChildListDelegate([
+                  KeyedSubtree(
+                    key: AppTourTargets.quranGoal,
+                    child: _buildGoalCard(),
                   ),
-                  ButtonSegment(
-                    value: true,
-                    label: Text(qc(context, 'byJuz')),
+                  const SizedBox(height: 14),
+                  _buildWeeklyTracker(),
+                  const SizedBox(height: 14),
+                  _buildStatsCard(),
+                  const SizedBox(height: 14),
+                  KeyedSubtree(
+                    key: AppTourTargets.quranLibrary,
+                    child: _buildFullQuranCard(),
                   ),
-                ],
-                selected: {_browseByJuz},
-                onSelectionChanged:
-                    (selection) =>
-                        setState(() => _browseByJuz = selection.first),
+                  if (_recent.isNotEmpty) ...[
+                    const SizedBox(height: 18),
+                    _sectionTitle(qc(context, 'recentlyRead')),
+                    const SizedBox(height: 8),
+                    _buildRecentChips(),
+                  ],
+                  const SizedBox(height: 18),
+                  _sectionTitle(qc(context, 'quickAccess')),
+                  const SizedBox(height: 8),
+                  _buildQuickAccessChips(),
+                  const SizedBox(height: 18),
+                  Row(
+                    children: [
+                      // Takes what the switch leaves and wraps: at 320 px wide
+                      // with large text the title used to push the switch off
+                      // the edge.
+                      Expanded(
+                        child: _sectionTitle(qc(context, 'allSurahs')),
+                      ),
+                      const SizedBox(width: 8),
+                      SegmentedButton<bool>(
+                        showSelectedIcon: false,
+                        style: SegmentedButton.styleFrom(
+                          visualDensity: VisualDensity.compact,
+                          selectedBackgroundColor: AppColors.gold,
+                          selectedForegroundColor: AppColors.onGold,
+                        ),
+                        segments: [
+                          ButtonSegment(
+                            value: false,
+                            label: _periodLabel(qc(context, 'bySurah')),
+                          ),
+                          ButtonSegment(
+                            value: true,
+                            label: _periodLabel(qc(context, 'byJuz')),
+                          ),
+                        ],
+                        selected: {_browseByJuz},
+                        onSelectionChanged: (selection) =>
+                            setState(() => _browseByJuz = selection.first),
+                      ),
+                    ],
+                  ),
+                  const SizedBox(height: 8),
+                ]),
               ),
-            ],
-          ),
-          const SizedBox(height: 8),
-              ]),
             ),
-          ),
-          SliverPadding(
-            padding: const EdgeInsets.fromLTRB(16, 0, 16, 28),
-            sliver: _browseByJuz ? _juzSliver() : _surahSliver(),
-          ),
-        ],
+            SliverPadding(
+              padding: const EdgeInsets.fromLTRB(16, 0, 16, 28),
+              sliver: _browseByJuz ? _juzSliver() : _surahSliver(),
+            ),
+          ],
         ),
       ),
     );
@@ -329,17 +333,14 @@ class _QuranHubScreenState extends State<QuranHubScreen> {
   );
 
   Widget _buildGoalCard() {
-    final ratio =
-        _dailyGoal == 0 ? 0.0 : (_readToday / _dailyGoal).clamp(0.0, 1.0);
+    final ratio = _dailyGoal == 0
+        ? 0.0
+        : (_readToday / _dailyGoal).clamp(0.0, 1.0);
     final reached = _readToday >= _dailyGoal;
     return Container(
       padding: const EdgeInsets.all(18),
       decoration: BoxDecoration(
-        gradient: LinearGradient(
-          begin: Alignment.topLeft,
-          end: Alignment.bottomRight,
-          colors: [AppColors.surface, AppColors.gold],
-        ),
+        gradient: AppColors.bannerGradient,
         borderRadius: BorderRadius.circular(18),
       ),
       child: Column(
@@ -365,7 +366,12 @@ class _QuranHubScreenState extends State<QuranHubScreen> {
                   padding: EdgeInsets.all(4),
                   child: Icon(
                     Icons.edit_outlined,
-                    color: AppColors.gold,
+                    // Top-right of a surface-to-gold gradient: gold on gold
+                    // disappeared.
+                    color: AppColors.readableOn(
+                      AppColors.bannerEnd,
+                      AppColors.onGold,
+                    ),
                     size: 18,
                   ),
                 ),
@@ -386,7 +392,10 @@ class _QuranHubScreenState extends State<QuranHubScreen> {
           ),
           const SizedBox(height: 8),
           Text(
-            qc(context, 'versesProgress', {'read': _readToday, 'goal': _dailyGoal}),
+            qc(context, 'versesProgress', {
+              'read': _readToday,
+              'goal': _dailyGoal,
+            }),
             style: TextStyle(
               color: AppColors.textPrimary.withValues(alpha: 0.85),
               fontSize: 13,
@@ -398,9 +407,9 @@ class _QuranHubScreenState extends State<QuranHubScreen> {
               child: Text(
                 qc(context, 'goalReached'),
                 style: TextStyle(
-                  color: AppColors.gold,
+                  color: AppColors.textPrimary,
                   fontSize: 13,
-                  fontWeight: FontWeight.w600,
+                  fontWeight: FontWeight.w700,
                 ),
               ),
             ),
@@ -411,11 +420,7 @@ class _QuranHubScreenState extends State<QuranHubScreen> {
 
   Widget _buildWeeklyTracker() {
     final now = DateTime.now();
-    final dayLetters = switch (quranLang(context)) {
-      'ar' => ['ن', 'ث', 'ر', 'خ', 'ج', 'س', 'ح'],
-      'id' => ['Sen', 'Sel', 'Rab', 'Kam', 'Jum', 'Sab', 'Min'],
-      _ => ['M', 'T', 'W', 'T', 'F', 'S', 'S'],
-    };
+    final dayLetters = quranWeekdayLetters(quranLang(context));
     return Card(
       child: Padding(
         padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 14),
@@ -429,13 +434,16 @@ class _QuranHubScreenState extends State<QuranHubScreen> {
             final Widget child;
             if (read) {
               fill = AppColors.gold;
-              child = Icon(Icons.check, size: 18, color: AppColors.textPrimary);
+              child = Icon(Icons.check, size: 18, color: AppColors.onGold);
             } else if (isToday) {
               fill = AppColors.gold.withValues(alpha: 0.18);
               child = Text(
                 localizeNumerals(quranLang(context), '${date.day}'),
                 style: TextStyle(
-                  color: AppColors.gold,
+                  color: AppColors.readableOn(
+                    Color.alphaBlend(fill, AppColors.card),
+                    AppColors.gold,
+                  ),
                   fontWeight: FontWeight.w700,
                   fontSize: 13,
                 ),
@@ -445,7 +453,9 @@ class _QuranHubScreenState extends State<QuranHubScreen> {
               child = Text(
                 localizeNumerals(quranLang(context), '${date.day}'),
                 style: TextStyle(
-                  color: AppColors.textMuted,
+                  color: AppColors.readableOn(
+                    Color.alphaBlend(fill, AppColors.card),
+                  ),
                   fontSize: 13,
                 ),
               );
@@ -457,7 +467,7 @@ class _QuranHubScreenState extends State<QuranHubScreen> {
                   style: TextStyle(
                     fontSize: 11,
                     fontWeight: FontWeight.w600,
-                    color: isToday ? AppColors.gold : Colors.grey.shade500,
+                    color: isToday ? AppColors.gold : AppColors.textReadable,
                   ),
                 ),
                 SizedBox(height: 6),
@@ -468,10 +478,9 @@ class _QuranHubScreenState extends State<QuranHubScreen> {
                   decoration: BoxDecoration(
                     shape: BoxShape.circle,
                     color: fill,
-                    border:
-                        isToday && !read
-                            ? Border.all(color: AppColors.gold, width: 2)
-                            : null,
+                    border: isToday && !read
+                        ? Border.all(color: AppColors.gold, width: 2)
+                        : null,
                   ),
                   child: child,
                 ),
@@ -514,19 +523,25 @@ class _QuranHubScreenState extends State<QuranHubScreen> {
                   fontWeight: FontWeight.w600,
                 ),
                 selectedBackgroundColor: AppColors.gold,
-                selectedForegroundColor: AppColors.surface,
+                selectedForegroundColor: AppColors.onGold,
               ),
               segments: [
-                ButtonSegment(value: 0, label: _periodLabel(qc(context, 'today'))),
-                ButtonSegment(value: 1, label: _periodLabel(qc(context, 'week'))),
+                ButtonSegment(
+                  value: 0,
+                  label: _periodLabel(qc(context, 'today')),
+                ),
+                ButtonSegment(
+                  value: 1,
+                  label: _periodLabel(qc(context, 'week')),
+                ),
                 ButtonSegment(
                   value: 2,
                   label: _periodLabel(qc(context, 'allTime')),
                 ),
               ],
               selected: {_statsTab},
-              onSelectionChanged:
-                  (selection) => setState(() => _statsTab = selection.first),
+              onSelectionChanged: (selection) =>
+                  setState(() => _statsTab = selection.first),
             ),
             const SizedBox(height: 14),
             Row(
@@ -603,7 +618,7 @@ class _QuranHubScreenState extends State<QuranHubScreen> {
           ),
           Text(
             label,
-            style: TextStyle(fontSize: 11, color: Colors.grey.shade600),
+            style: TextStyle(fontSize: 11, color: AppColors.textReadable),
           ),
         ],
       ),
@@ -614,9 +629,9 @@ class _QuranHubScreenState extends State<QuranHubScreen> {
     return Card(
       child: ListTile(
         onTap: () async {
-          await Navigator.of(context).push(
-            MaterialPageRoute(builder: (_) => const FullQuranScreen()),
-          );
+          await Navigator.of(
+            context,
+          ).push(MaterialPageRoute(builder: (_) => const FullQuranScreen()));
           if (mounted) await _refreshProgress();
         },
         leading: CircleAvatar(
@@ -633,25 +648,6 @@ class _QuranHubScreenState extends State<QuranHubScreen> {
     );
   }
 
-  Widget _buildContinueCard() {
-    final last = _lastRead!;
-    return Card(
-      child: ListTile(
-        onTap: () => _openReader(last.surah, verse: last.verse),
-        leading: CircleAvatar(
-          backgroundColor: AppColors.gold,
-          child: Icon(Icons.play_arrow, color: AppColors.surface),
-        ),
-        title: Text(
-          qc(context, 'continueReading'),
-          style: TextStyle(fontWeight: FontWeight.w700, fontSize: 15),
-        ),
-        subtitle: Text('${surahNameFor(last.surah, quranLang(context), last.surahName)} \u2022 ${qc(context, 'verse')} ${last.verse}'),
-        trailing: Icon(Icons.chevron_right, color: AppColors.gold),
-      ),
-    );
-  }
-
   Widget _buildRecentChips() {
     return SizedBox(
       height: 40,
@@ -662,12 +658,10 @@ class _QuranHubScreenState extends State<QuranHubScreen> {
         itemBuilder: (context, index) {
           final r = _recent[index];
           return ActionChip(
-            avatar: Icon(
-              Icons.history,
-              size: 16,
-              color: AppColors.gold,
+            avatar: Icon(Icons.history, size: 16, color: AppColors.gold),
+            label: Text(
+              '${surahNameFor(r.surah, quranLang(context), r.surahName)} ${r.verse}',
             ),
-            label: Text('${surahNameFor(r.surah, quranLang(context), r.surahName)} ${r.verse}'),
             onPressed: () => _openReader(r.surah, verse: r.verse),
           );
         },
@@ -685,7 +679,12 @@ class _QuranHubScreenState extends State<QuranHubScreen> {
             backgroundColor: AppColors.gold.withValues(alpha: 0.08),
             side: BorderSide(color: AppColors.gold.withValues(alpha: 0.3)),
             label: Text(
-              quranLang(context) == 'ar' ? (_quickAccessAr[number] ?? name) : surahNameFor(number, quranLang(context), name),
+              // Arabic names for the Arabic-script languages too: before the
+              // surah list has loaded (first launch, offline) the shared
+              // lookup has nothing to translate from.
+              quranLangIsRtl(quranLang(context))
+                  ? (_quickAccessAr[number] ?? name)
+                  : surahNameFor(number, quranLang(context), name),
               style: TextStyle(
                 color: AppColors.textPrimary,
                 fontWeight: FontWeight.w600,
@@ -735,7 +734,13 @@ class _QuranHubScreenState extends State<QuranHubScreen> {
               child: Text(
                 '${surah.number}',
                 style: TextStyle(
-                  color: AppColors.gold,
+                  color: AppColors.readableOn(
+                    Color.alphaBlend(
+                      AppColors.gold.withValues(alpha: 0.1),
+                      AppColors.card,
+                    ),
+                    AppColors.gold,
+                  ),
                   fontWeight: FontWeight.w700,
                   fontSize: 13,
                 ),
@@ -743,10 +748,7 @@ class _QuranHubScreenState extends State<QuranHubScreen> {
             ),
             title: Text(
               surahTitle(surah, quranLang(context)),
-              style: const TextStyle(
-                fontWeight: FontWeight.w600,
-                fontSize: 15,
-              ),
+              style: const TextStyle(fontWeight: FontWeight.w600, fontSize: 15),
             ),
             subtitle: Text(
               [
@@ -759,7 +761,7 @@ class _QuranHubScreenState extends State<QuranHubScreen> {
               quranLang(context) == 'ar' ? '' : surah.arabicName,
               textDirection: TextDirection.rtl,
               style: TextStyle(
-                color: AppColors.textMuted,
+                color: AppColors.textReadable,
                 fontSize: 17,
                 fontWeight: FontWeight.w600,
               ),
@@ -797,7 +799,13 @@ class _QuranHubScreenState extends State<QuranHubScreen> {
               child: Text(
                 '${juz.number}',
                 style: TextStyle(
-                  color: AppColors.gold,
+                  color: AppColors.readableOn(
+                    Color.alphaBlend(
+                      AppColors.gold.withValues(alpha: 0.15),
+                      AppColors.card,
+                    ),
+                    AppColors.gold,
+                  ),
                   fontWeight: FontWeight.w700,
                   fontSize: 13,
                 ),
@@ -805,10 +813,7 @@ class _QuranHubScreenState extends State<QuranHubScreen> {
             ),
             title: Text(
               '${qc(context, 'juz')} ${juz.number}',
-              style: const TextStyle(
-                fontWeight: FontWeight.w600,
-                fontSize: 15,
-              ),
+              style: const TextStyle(fontWeight: FontWeight.w600, fontSize: 15),
             ),
             subtitle: Text(
               surahs == null
@@ -843,10 +848,7 @@ class _QuranHubScreenState extends State<QuranHubScreen> {
             style: TextStyle(fontSize: 14),
           ),
           const SizedBox(height: 12),
-          FilledButton(
-            onPressed: onRetry,
-            child: Text(qc(context, 'retry')),
-          ),
+          FilledButton(onPressed: onRetry, child: Text(qc(context, 'retry'))),
         ],
       ),
     );
@@ -870,7 +872,7 @@ class _SavedList extends StatelessWidget {
   Widget build(BuildContext context) {
     if (items.isEmpty) {
       return Center(
-        child: Text(emptyText, style: TextStyle(color: Colors.grey.shade600)),
+        child: Text(emptyText, style: TextStyle(color: AppColors.textReadable)),
       );
     }
     return ListView.builder(
@@ -879,7 +881,9 @@ class _SavedList extends StatelessWidget {
         final item = items[index];
         return ListTile(
           leading: Icon(icon, color: AppColors.gold, size: 20),
-          title: Text('${surahNameFor(item.surah, quranLang(context), item.surahName)} \u2022 ${qc(context, 'verse')} ${item.verse}'),
+          title: Text(
+            '${surahNameFor(item.surah, quranLang(context), item.surahName)} \u2022 ${qc(context, 'verse')} ${item.verse}',
+          ),
           onTap: () => onTap(item),
         );
       },

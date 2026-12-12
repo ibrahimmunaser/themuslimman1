@@ -26,13 +26,17 @@ enum MyselfReminderTarget {
 class MyselfReminderCard extends StatelessWidget {
   final MyselfReminderTarget target;
 
-  /// Shown as the first row, above Open full screen.
+  /// Shown as the first row, above [afterLeading].
   final Widget? leading;
+
+  /// Shown right after [leading], above Open full screen.
+  final Widget? afterLeading;
 
   const MyselfReminderCard({
     super.key,
     this.target = MyselfReminderTarget.guided,
     this.leading,
+    this.afterLeading,
   });
 
   bool _enabled(PrayerSettings settings) => switch (target) {
@@ -73,97 +77,84 @@ class MyselfReminderCard extends StatelessWidget {
     final controller = context.watch<AppController>();
     final settings = controller.settings;
     final notificationsOn = settings.notificationsEnabled;
-    return Column(
-      crossAxisAlignment: CrossAxisAlignment.stretch,
-      children: [
-        const Text(
-          'Reminders',
-          style: TextStyle(
-            fontSize: 13,
-            fontWeight: FontWeight.w700,
-            letterSpacing: 0.4,
+    return Card(
+      margin: EdgeInsets.zero,
+      child: Column(
+        children: [
+          if (leading != null) leading!,
+          if (afterLeading != null) ...[
+            if (leading != null) const Divider(height: 1),
+            afterLeading!,
+          ],
+          if (leading != null || afterLeading != null) const Divider(height: 1),
+          SwitchListTile(
+            title: const Text('Open full screen'),
+            subtitle: Text(
+              'Opens full screen on its own, like the prayer call screen.',
+              style: TextStyle(fontSize: 12, color: AppColors.textReadable),
+            ),
+            value: _fullScreen(settings),
+            onChanged: (v) async {
+              if (v && !kIsWeb && Platform.isAndroid) {
+                if (!controller.fullScreenIntentPermitted) {
+                  await controller.requestFullScreenIntentPermission();
+                } else if (!controller.callScreenOverlayPermitted) {
+                  await controller.acceptOverlayGuidance();
+                }
+              }
+              await controller.updateSettings(_with(settings, fullScreen: v));
+            },
           ),
-        ),
-        const SizedBox(height: 8),
-        Card(
-          margin: EdgeInsets.zero,
-          child: Column(
-            children: [
-              if (leading != null) ...[
-                leading!,
-                const Divider(height: 1),
-              ],
-              SwitchListTile(
-                title: const Text('Open full screen'),
-                subtitle: Text(
-                  'Opens full screen on its own, like the prayer call screen.',
-                  style: TextStyle(fontSize: 12, color: AppColors.textMuted),
-                ),
-                value: _fullScreen(settings),
-                onChanged: (v) async {
-                  if (v &&
-                      !kIsWeb &&
-                      Platform.isAndroid &&
-                      !controller.callScreenOverlayPermitted) {
-                    await controller.acceptOverlayGuidance();
+          const Divider(height: 1),
+          SwitchListTile(
+            title: const Text('Enable reminders'),
+            subtitle: Text(
+              !notificationsOn
+                  ? 'Turn on prayer reminders in Settings first.'
+                  : !settings.hasLocation
+                  ? 'Set your location first — the reminders follow the prayer times.'
+                  : target == MyselfReminderTarget.guided
+                  ? 'A gentle notification. Tap it to open your du\'a.'
+                  : 'A gentle notification. Tap it to open one du\'a.',
+              style: TextStyle(fontSize: 12, color: AppColors.textReadable),
+            ),
+            value:
+                notificationsOn &&
+                controller.notificationsPermitted &&
+                _enabled(settings),
+            onChanged: notificationsOn
+                ? (v) async {
+                    if (v && !controller.notificationsPermitted) {
+                      await controller.requestNotificationPermission();
+                      if (!controller.notificationsPermitted) return;
+                    }
+                    await controller.updateSettings(
+                      _with(settings, enabled: v),
+                    );
                   }
-                  await controller.updateSettings(
-                    _with(settings, fullScreen: v),
-                  );
-                },
-              ),
-              const Divider(height: 1),
-              SwitchListTile(
-                title: const Text('Enable reminders'),
-                subtitle: Text(
-                  !notificationsOn
-                      ? 'Turn on prayer reminders in Settings first.'
-                      : !settings.hasLocation
-                      ? 'Set your location first — the reminders follow the prayer times.'
-                      : target == MyselfReminderTarget.guided
-                      ? 'A gentle notification. Tap it to open your du\'a.'
-                      : 'A gentle notification. Tap it to open one du\'a.',
-                  style: TextStyle(fontSize: 12, color: AppColors.textMuted),
-                ),
-                value:
-                    notificationsOn &&
-                    controller.notificationsPermitted &&
-                    _enabled(settings),
-                onChanged: notificationsOn
-                    ? (v) async {
-                        if (v && !controller.notificationsPermitted) {
-                          await controller.requestNotificationPermission();
-                          if (!controller.notificationsPermitted) return;
-                        }
-                        await controller.updateSettings(
-                          _with(settings, enabled: v),
-                        );
-                      }
-                    : null,
-              ),
-              for (var i = 0; i < _times(settings).length; i++) ...[
-                const Divider(height: 1),
-                ListTile(
-                  dense: true,
-                  title: Text(_label(_times(settings)[i])),
-                  trailing: IconButton(
-                    icon: const Icon(Icons.delete_outline),
-                    tooltip: translateSalah(salahLang, 'Remove'),
-                    onPressed: () => _remove(controller, i),
-                  ),
-                  onTap: () => _edit(context, controller, i),
-                ),
-              ],
-              const Divider(height: 1),
-              ListTile(
-                leading: Icon(Icons.add_circle_outline, color: AppColors.gold),
-                title: const Text('Add reminder'),
-                onTap: () => _add(context, controller),
-              ),
-            ],
+                : null,
           ),
-        ),
-      ],
+          const Divider(height: 1),
+          ListTile(
+            leading: Icon(Icons.add_circle_outline, color: AppColors.gold),
+            title: const Text('Add reminder'),
+            onTap: () => _add(context, controller),
+          ),
+          for (var i = 0; i < _times(settings).length; i++) ...[
+            const Divider(height: 1),
+            ListTile(
+              dense: true,
+              title: Text(_label(_times(settings)[i])),
+              trailing: IconButton(
+                icon: const Icon(Icons.delete_outline),
+                tooltip: translateSalah(salahLang, 'Remove'),
+                onPressed: () => _remove(controller, i),
+              ),
+              onTap: () => _edit(context, controller, i),
+            ),
+          ],
+        ],
+      ),
     );
   }
 
@@ -183,9 +174,9 @@ class MyselfReminderCard extends StatelessWidget {
   }
 
   Future<TimeOfDay?> _pickClock(BuildContext context, TimeOfDay initial) {
-    final localeFormat = MaterialLocalizations.of(context).timeOfDayFormat(
-      alwaysUse24HourFormat: false,
-    );
+    final localeFormat = MaterialLocalizations.of(
+      context,
+    ).timeOfDayFormat(alwaysUse24HourFormat: false);
     final localeUses24 = hourFormat(of: localeFormat) != HourFormat.h;
     final use24 = localeUses24 || MediaQuery.alwaysUse24HourFormatOf(context);
     return showTimePicker(

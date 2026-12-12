@@ -27,6 +27,7 @@ class _FakeScheduler implements NotificationScheduler {
     bool audible = true,
     bool vibrate = false,
     bool playsAthan = false,
+    DateTime? visibleUntil,
   }) async {
     primaries.add(id);
     return const PrimaryReminderOutcome.notification();
@@ -40,6 +41,7 @@ class _FakeScheduler implements NotificationScheduler {
     required bool callStyle,
     bool audible = true,
     bool vibrate = false,
+    DateTime? visibleUntil,
   }) async {
     followUps.add(id);
   }
@@ -58,6 +60,7 @@ class _FakeScheduler implements NotificationScheduler {
     bool callStyle = false,
     bool audible = true,
     bool vibrate = false,
+    DateTime? visibleUntil,
   }) async {
     voluntary.add((id: id, prayer: prayer, at: scheduledAt));
   }
@@ -126,64 +129,73 @@ void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
   TimezoneService.ensureInitialized();
 
-  test('every prayer gets a notification, even when the symbol is silent', () async {
-    final (service, fake) = await _build(const SchedulingPolicy.android());
-    final scheduled = await service.rescheduleAll(_nyc);
-    expect(fake.voluntary, isNotEmpty);
-    expect(scheduled.where((r) => r.kind == ReminderKind.voluntary), isNotEmpty);
-    expect(fake.primaries, isNotEmpty);
-  });
+  test(
+    'every prayer gets a notification, even when the symbol is silent',
+    () async {
+      final (service, fake) = await _build(const SchedulingPolicy.android());
+      final scheduled = await service.rescheduleAll(_nyc);
+      expect(fake.voluntary, isNotEmpty);
+      expect(
+        scheduled.where((r) => r.kind == ReminderKind.voluntary),
+        isNotEmpty,
+      );
+      expect(fake.primaries, isNotEmpty);
+    },
+  );
 
-  test('both on (Android): one Duha and one Qiyam per day, all persisted',
-      () async {
-    final (service, fake) = await _build(const SchedulingPolicy.android());
-    final settings = _nyc.copyWith(
-      duhaReminderEnabled: true,
-      qiyamReminderEnabled: true,
-    );
-    final scheduled = await service.rescheduleAll(settings);
-    final voluntary =
-        scheduled.where((r) => r.kind == ReminderKind.voluntary).toList();
+  test(
+    'both on (Android): one Duha and one Qiyam per day, all persisted',
+    () async {
+      final (service, fake) = await _build(const SchedulingPolicy.android());
+      final settings = _nyc.copyWith(
+        duhaReminderEnabled: true,
+        qiyamReminderEnabled: true,
+      );
+      final scheduled = await service.rescheduleAll(settings);
+      final voluntary = scheduled
+          .where((r) => r.kind == ReminderKind.voluntary)
+          .toList();
 
-    final duha = fake.voluntary.where((v) => v.prayer == VoluntaryPrayer.duha);
-    final qiyam =
-        fake.voluntary.where((v) => v.prayer == VoluntaryPrayer.qiyam);
-    expect(duha.length, inInclusiveRange(6, 7));
-    expect(qiyam.length, inInclusiveRange(6, 8));
-    expect(voluntary.length, fake.voluntary.length);
+      final duha = fake.voluntary.where(
+        (v) => v.prayer == VoluntaryPrayer.duha,
+      );
+      final qiyam = fake.voluntary.where(
+        (v) => v.prayer == VoluntaryPrayer.qiyam,
+      );
+      expect(duha.length, inInclusiveRange(6, 7));
+      expect(qiyam.length, inInclusiveRange(6, 8));
+      expect(voluntary.length, fake.voluntary.length);
 
-    final now = DateTime.utc(2026, 1, 15, 12);
-    for (final v in fake.voluntary) {
-      expect(v.at.isAfter(now), isTrue);
-      // Reserved slots 15/16 never collide with prayer/snooze/follow-up ids.
-      expect(v.id % 20, 15 + v.prayer.index);
-    }
-    // No duplicate ids anywhere in the persisted schedule.
-    final ids = scheduled.map((r) => r.notificationId).toList();
-    expect(ids.toSet().length, ids.length);
-    // Duha opens in the morning, Qiyam in the small hours (local).
-    for (final v in duha) {
-      expect(v.at.hour, inInclusiveRange(6, 11));
-    }
-    for (final v in qiyam) {
-      final h = v.at.hour;
-      expect(h >= 0 && h <= 5 || h >= 22, isTrue);
-    }
-    // Persisted records round-trip and know which voluntary prayer they are.
-    for (final r in voluntary) {
-      final back = ScheduledReminder.fromJson(r.toJson());
-      expect(back.kind, ReminderKind.voluntary);
-      expect(back.voluntary, r.voluntary);
-    }
-  });
+      final now = DateTime.utc(2026, 1, 15, 12);
+      for (final v in fake.voluntary) {
+        expect(v.at.isAfter(now), isTrue);
+        // Reserved slots 15/16 never collide with prayer/snooze/follow-up ids.
+        expect(v.id % 20, 15 + v.prayer.index);
+      }
+      // No duplicate ids anywhere in the persisted schedule.
+      final ids = scheduled.map((r) => r.notificationId).toList();
+      expect(ids.toSet().length, ids.length);
+      // Duha opens in the morning, Qiyam in the small hours (local).
+      for (final v in duha) {
+        expect(v.at.hour, inInclusiveRange(6, 11));
+      }
+      for (final v in qiyam) {
+        final h = v.at.hour;
+        expect(h >= 0 && h <= 5 || h >= 22, isTrue);
+      }
+      // Persisted records round-trip and know which voluntary prayer they are.
+      for (final r in voluntary) {
+        final back = ScheduledReminder.fromJson(r.toJson());
+        expect(back.kind, ReminderKind.voluntary);
+        expect(back.voluntary, r.voluntary);
+      }
+    },
+  );
 
   test('Duha and Qiyam are both notified', () async {
     final (service, fake) = await _build(const SchedulingPolicy.android());
     await service.rescheduleAll(_nyc.copyWith(qiyamReminderEnabled: true));
-    expect(
-      fake.voluntary.any((v) => v.prayer == VoluntaryPrayer.duha),
-      isTrue,
-    );
+    expect(fake.voluntary.any((v) => v.prayer == VoluntaryPrayer.duha), isTrue);
     expect(
       fake.voluntary.any((v) => v.prayer == VoluntaryPrayer.qiyam),
       isTrue,
@@ -203,26 +215,28 @@ void main() {
     expect(scheduled, isEmpty);
   });
 
-  test('iOS cap: voluntary reserved, cap respected, baseline primaries kept',
-      () async {
-    const ios = SchedulingPolicy.ios();
-    final (baseService, baseFake) = await _build(ios);
-    await baseService.rescheduleAll(_nyc);
-    final (service, fake) = await _build(ios);
-    final scheduled = await service.rescheduleAll(
-      _nyc.copyWith(duhaReminderEnabled: true, qiyamReminderEnabled: true),
-    );
+  test(
+    'iOS cap: voluntary reserved, cap respected, baseline primaries kept',
+    () async {
+      const ios = SchedulingPolicy.ios();
+      final (baseService, baseFake) = await _build(ios);
+      await baseService.rescheduleAll(_nyc);
+      final (service, fake) = await _build(ios);
+      final scheduled = await service.rescheduleAll(
+        _nyc.copyWith(duhaReminderEnabled: true, qiyamReminderEnabled: true),
+      );
 
-    expect(scheduled.length, lessThanOrEqualTo(ios.maxPending!));
-    expect(fake.voluntary.length, inInclusiveRange(1, 8));
-    // The 7 guaranteed baseline days (35 primaries) are all still there.
-    expect(fake.primaries.length, greaterThanOrEqualTo(35));
-    // Coverage only gives up extension-day primaries, never the baseline.
-    expect(
-      fake.primaries.length,
-      lessThanOrEqualTo(baseFake.primaries.length),
-    );
-  });
+      expect(scheduled.length, lessThanOrEqualTo(ios.maxPending!));
+      expect(fake.voluntary.length, inInclusiveRange(1, 8));
+      // The 7 guaranteed baseline days (35 primaries) are all still there.
+      expect(fake.primaries.length, greaterThanOrEqualTo(35));
+      // Coverage only gives up extension-day primaries, never the baseline.
+      expect(
+        fake.primaries.length,
+        lessThanOrEqualTo(baseFake.primaries.length),
+      );
+    },
+  );
 
   test('settings and ids: JSON round-trip, defaults, no id collision', () {
     final s = _nyc.copyWith(duhaReminderEnabled: true);

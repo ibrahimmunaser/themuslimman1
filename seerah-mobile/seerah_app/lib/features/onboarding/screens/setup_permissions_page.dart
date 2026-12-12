@@ -236,7 +236,8 @@ class _SetupPermissionsPageState extends State<SetupPermissionsPage>
         _Row(
           icon: Icons.phone_in_talk_outlined,
           title: 'Full-screen prayer calls',
-          body: 'Lets "Allah is calling" open by itself when a prayer '
+          body:
+              'Lets "Allah is calling" open by itself when a prayer '
               'begins, without a tap. Turn on "Display over other apps".',
           done: callScreenDone,
           actions: [
@@ -251,7 +252,8 @@ class _SetupPermissionsPageState extends State<SetupPermissionsPage>
         _Row(
           icon: Icons.fullscreen,
           title: 'Show over the lock screen',
-          body: 'Android 14 and newer ask for full-screen notifications '
+          body:
+              'Android 14 and newer ask for full-screen notifications '
               'separately. Allow them for this app.',
           done: _askedFullScreen,
           actions: [

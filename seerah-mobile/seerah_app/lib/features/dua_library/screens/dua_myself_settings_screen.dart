@@ -22,7 +22,8 @@ class _DuaMyselfSettingsScreenState
     extends ConsumerState<DuaMyselfSettingsScreen> {
   bool _guidedArabic = false;
   bool _arabic = false;
-  bool _hideAmeen = false;
+  bool _guidedTranslit = true;
+  bool _translit = true;
   int _seconds = 30;
   bool _ready = false;
 
@@ -35,7 +36,8 @@ class _DuaMyselfSettingsScreenState
   Future<void> _load() async {
     final guidedArabic = await DuaMyselfStore.includeArabic();
     final arabic = await DuaMyselfStore.showIndividualArabic();
-    final hideAmeen = await DuaMyselfStore.hideAmeen();
+    final guidedTranslit = await DuaMyselfStore.showGuidedTransliteration();
+    final translit = await DuaMyselfStore.showIndividualTransliteration();
     final saved = await DuaMyselfStore.individualSeconds();
     if (!mounted) return;
     // Until a choice is made, show the app-wide du'a duration.
@@ -51,7 +53,8 @@ class _DuaMyselfSettingsScreenState
     setState(() {
       _guidedArabic = guidedArabic;
       _arabic = arabic;
-      _hideAmeen = hideAmeen;
+      _guidedTranslit = guidedTranslit;
+      _translit = translit;
       _seconds = seconds;
       _ready = true;
     });
@@ -79,14 +82,31 @@ class _DuaMyselfSettingsScreenState
                   target: MyselfReminderTarget.guided,
                   leading: lang == 'ar'
                       ? null
-                      : _ArabicSwitch(
-                          value: _guidedArabic,
-                          title: t(lang, 'duaMyselfIndividualArabic'),
-                          subtitle: t(lang, 'duaMyselfGuidedArabicHint'),
-                          onChanged: (value) {
-                            setState(() => _guidedArabic = value);
-                            DuaMyselfStore.setIncludeArabic(value);
-                          },
+                      : Column(
+                          mainAxisSize: MainAxisSize.min,
+                          children: [
+                            _ArabicSwitch(
+                              value: _guidedArabic,
+                              title: t(lang, 'duaMyselfIndividualArabic'),
+                              subtitle: t(lang, 'duaMyselfGuidedArabicHint'),
+                              onChanged: (value) {
+                                setState(() => _guidedArabic = value);
+                                DuaMyselfStore.setIncludeArabic(value);
+                              },
+                            ),
+                            _ArabicSwitch(
+                              key: const ValueKey('dua-guided-transliteration'),
+                              value: _guidedTranslit,
+                              title: t(lang, 'duaMyselfShowTransliteration'),
+                              subtitle: t(lang, 'duaMyselfGuidedArabicHint'),
+                              onChanged: (value) {
+                                setState(() => _guidedTranslit = value);
+                                DuaMyselfStore.setShowGuidedTransliteration(
+                                  value,
+                                );
+                              },
+                            ),
+                          ],
                         ),
                 ),
                 const SizedBox(height: 22),
@@ -103,25 +123,40 @@ class _DuaMyselfSettingsScreenState
                   target: MyselfReminderTarget.individual,
                   leading: lang == 'ar'
                       ? null
-                      : _ArabicSwitch(
-                          value: _arabic,
-                          title: t(lang, 'duaMyselfIndividualArabic'),
-                          subtitle: t(lang, 'duaMyselfIndividualArabicHint'),
-                          onChanged: (value) {
-                            setState(() => _arabic = value);
-                            DuaMyselfStore.setShowIndividualArabic(value);
-                          },
+                      : Column(
+                          mainAxisSize: MainAxisSize.min,
+                          children: [
+                            _ArabicSwitch(
+                              value: _arabic,
+                              title: t(lang, 'duaMyselfIndividualArabic'),
+                              subtitle: t(
+                                lang,
+                                'duaMyselfIndividualArabicHint',
+                              ),
+                              onChanged: (value) {
+                                setState(() => _arabic = value);
+                                DuaMyselfStore.setShowIndividualArabic(value);
+                              },
+                            ),
+                            _ArabicSwitch(
+                              key: const ValueKey(
+                                'dua-individual-transliteration',
+                              ),
+                              value: _translit,
+                              title: t(lang, 'duaMyselfShowTransliteration'),
+                              subtitle: t(
+                                lang,
+                                'duaMyselfIndividualArabicHint',
+                              ),
+                              onChanged: (value) {
+                                setState(() => _translit = value);
+                                DuaMyselfStore.setShowIndividualTransliteration(
+                                  value,
+                                );
+                              },
+                            ),
+                          ],
                         ),
-                ),
-                const SizedBox(height: 12),
-                _SettingSwitch(
-                  value: !_hideAmeen,
-                  title: t(lang, 'duaMyselfShowAmeen'),
-                  subtitle: t(lang, 'duaMyselfShowAmeenHint'),
-                  onChanged: (value) {
-                    setState(() => _hideAmeen = !value);
-                    DuaMyselfStore.setHideAmeen(!value);
-                  },
                 ),
                 const SizedBox(height: 12),
                 _SettingChoice(
@@ -146,6 +181,7 @@ class _DuaMyselfSettingsScreenState
 
 class _ArabicSwitch extends StatelessWidget {
   const _ArabicSwitch({
+    super.key,
     required this.value,
     required this.title,
     required this.subtitle,
@@ -175,48 +211,6 @@ class _ArabicSwitch extends StatelessWidget {
         style: TextStyle(color: AppColors.textSecondary, height: 1.35),
       ),
       onChanged: onChanged,
-    );
-  }
-}
-
-class _SettingSwitch extends StatelessWidget {
-  const _SettingSwitch({
-    required this.value,
-    required this.title,
-    required this.subtitle,
-    required this.onChanged,
-  });
-
-  final bool value;
-  final String title;
-  final String subtitle;
-  final ValueChanged<bool> onChanged;
-
-  @override
-  Widget build(BuildContext context) {
-    return Material(
-      color: AppColors.surface,
-      shape: RoundedRectangleBorder(
-        borderRadius: BorderRadius.circular(14),
-        side: BorderSide(color: AppColors.border),
-      ),
-      child: SwitchListTile(
-        value: value,
-        activeThumbColor: AppColors.gold,
-        activeTrackColor: AppColors.gold.withValues(alpha: 0.45),
-        title: Text(
-          title,
-          style: TextStyle(
-            color: AppColors.textPrimary,
-            fontWeight: FontWeight.w700,
-          ),
-        ),
-        subtitle: Text(
-          subtitle,
-          style: TextStyle(color: AppColors.textSecondary, height: 1.35),
-        ),
-        onChanged: onChanged,
-      ),
     );
   }
 }

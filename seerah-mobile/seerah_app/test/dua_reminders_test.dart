@@ -15,14 +15,16 @@ import 'package:timezone/timezone.dart' as tz;
 
 class _FakeScheduler implements NotificationScheduler {
   final dua =
-      <({
-        int id,
-        DateTime at,
-        String title,
-        String body,
-        String? personId,
-        bool fullScreen,
-      })>[];
+      <
+        ({
+          int id,
+          DateTime at,
+          String title,
+          String body,
+          String? personId,
+          bool fullScreen,
+        })
+      >[];
   final primaries = <int>[];
 
   @override
@@ -34,6 +36,7 @@ class _FakeScheduler implements NotificationScheduler {
     bool audible = true,
     bool vibrate = false,
     bool playsAthan = false,
+    DateTime? visibleUntil,
   }) async {
     primaries.add(id);
     return const PrimaryReminderOutcome.notification();
@@ -47,6 +50,7 @@ class _FakeScheduler implements NotificationScheduler {
     required bool callStyle,
     bool audible = true,
     bool vibrate = false,
+    DateTime? visibleUntil,
   }) async {}
 
   @override
@@ -63,6 +67,7 @@ class _FakeScheduler implements NotificationScheduler {
     bool callStyle = false,
     bool audible = true,
     bool vibrate = false,
+    DateTime? visibleUntil,
   }) async {}
 
   @override
@@ -172,18 +177,21 @@ void main() {
     expect(ids.toSet().length, ids.length);
   });
 
-  test('an individual du\'a reminder is separate from the guided one', () async {
-    final (service, _) = await _build(const SchedulingPolicy.android());
-    final scheduled = await service.rescheduleAll(
-      _nyc.copyWith(individualDuaReminderEnabled: true),
-    );
-    final mine = scheduled.where((r) => r.kind == ReminderKind.individual);
-    expect(mine, isNotEmpty);
-    expect(mine.every((r) => r.notificationId % 20 == 19), isTrue);
-    expect(scheduled.where((r) => r.kind == ReminderKind.myself), isEmpty);
-    final ids = scheduled.map((r) => r.notificationId).toList();
-    expect(ids.toSet().length, ids.length);
-  });
+  test(
+    'an individual du\'a reminder is separate from the guided one',
+    () async {
+      final (service, _) = await _build(const SchedulingPolicy.android());
+      final scheduled = await service.rescheduleAll(
+        _nyc.copyWith(individualDuaReminderEnabled: true),
+      );
+      final mine = scheduled.where((r) => r.kind == ReminderKind.individual);
+      expect(mine, isNotEmpty);
+      expect(mine.every((r) => r.notificationId % 20 == 19), isTrue);
+      expect(scheduled.where((r) => r.kind == ReminderKind.myself), isEmpty);
+      final ids = scheduled.map((r) => r.notificationId).toList();
+      expect(ids.toSet().length, ids.length);
+    },
+  );
 
   test('off by default: no du\'a reminders are scheduled', () async {
     final (service, fake) = await _build(const SchedulingPolicy.android());
@@ -193,78 +201,91 @@ void main() {
     expect(fake.primaries, isNotEmpty);
   });
 
-  test('period mode pauses salah reminders and keeps du\'a reminders', () async {
-    final (service, fake) = await _build(
-      const SchedulingPolicy.android(),
-      people: [_mom],
-    );
-    final scheduled = await service.rescheduleAll(
-      _nyc.copyWith(periodMode: true, duaReminderEnabled: true),
-    );
-    expect(fake.primaries, isEmpty);
-    expect(scheduled.where((r) => r.kind == ReminderKind.prayer), isEmpty);
-    expect(scheduled.where((r) => r.kind == ReminderKind.followUp), isEmpty);
-    expect(scheduled.where((r) => r.kind == ReminderKind.voluntary), isEmpty);
-    expect(fake.dua, isNotEmpty);
-  });
+  test(
+    'period mode pauses salah reminders and keeps du\'a reminders',
+    () async {
+      final (service, fake) = await _build(
+        const SchedulingPolicy.android(),
+        people: [_mom],
+      );
+      final scheduled = await service.rescheduleAll(
+        _nyc.copyWith(periodMode: true, duaReminderEnabled: true),
+      );
+      expect(fake.primaries, isEmpty);
+      expect(scheduled.where((r) => r.kind == ReminderKind.prayer), isEmpty);
+      expect(scheduled.where((r) => r.kind == ReminderKind.followUp), isEmpty);
+      expect(scheduled.where((r) => r.kind == ReminderKind.voluntary), isEmpty);
+      expect(fake.dua, isNotEmpty);
+    },
+  );
 
-  test('Android: one reminder per selected window per day, persisted', () async {
-    final (service, fake) = await _build(
-      const SchedulingPolicy.android(),
-      people: [_mom, _dad],
-    );
-    final settings = _nyc.copyWith(
-      duaReminderEnabled: true,
-      duaAnchor: DuaAnchor.dhuhr,
-      duaLeadMinutes: 40,
-      duaCustomMinuteOfDay: 21 * 60,
-    );
-    final scheduled = await service.rescheduleAll(settings);
-    final persisted =
-        scheduled.where((r) => r.kind == ReminderKind.dua).toList();
-
-    // Before Dhuhr, plus 9:00 PM, across ~7 days. Today's Dhuhr offset
-    // may already be past.
-    expect(fake.dua.length, inInclusiveRange(12, 14));
-    expect(persisted.length, fake.dua.length);
-
-    final now = DateTime.utc(2026, 1, 15, 12);
-    for (final d in fake.dua) {
-      expect(d.at.isAfter(now), isTrue);
-      // Slot 17 never collides with prayer/snooze/follow-up/voluntary ids.
-      expect(d.id % 20, 17);
-      expect(d.title, isNotEmpty);
-    }
-    // No duplicate ids anywhere in the persisted schedule.
-    final ids = scheduled.map((r) => r.notificationId).toList();
-    expect(ids.toSet().length, ids.length);
-  });
-
-  test('full-screen toggle is off by default and flows through when on', () async {
-    final (service, fakeOff) = await _build(
-      const SchedulingPolicy.android(),
-      people: [_mom],
-    );
-    await service.rescheduleAll(
-      _nyc.copyWith(duaReminderEnabled: true, duaWindows: [DuaWindow.morning]),
-    );
-    expect(fakeOff.dua, isNotEmpty);
-    expect(fakeOff.dua.every((d) => d.fullScreen == false), isTrue);
-
-    final (service2, fakeOn) = await _build(
-      const SchedulingPolicy.android(),
-      people: [_mom],
-    );
-    await service2.rescheduleAll(
-      _nyc.copyWith(
+  test(
+    'Android: one reminder per selected window per day, persisted',
+    () async {
+      final (service, fake) = await _build(
+        const SchedulingPolicy.android(),
+        people: [_mom, _dad],
+      );
+      final settings = _nyc.copyWith(
         duaReminderEnabled: true,
-        duaWindows: [DuaWindow.morning],
-        duaFullScreenEnabled: true,
-      ),
-    );
-    expect(fakeOn.dua, isNotEmpty);
-    expect(fakeOn.dua.every((d) => d.fullScreen == true), isTrue);
-  });
+        duaAnchor: DuaAnchor.dhuhr,
+        duaLeadMinutes: 40,
+        duaCustomMinuteOfDay: 21 * 60,
+      );
+      final scheduled = await service.rescheduleAll(settings);
+      final persisted = scheduled
+          .where((r) => r.kind == ReminderKind.dua)
+          .toList();
+
+      // Before Dhuhr, plus 9:00 PM, across ~7 days. Today's Dhuhr offset
+      // may already be past.
+      expect(fake.dua.length, inInclusiveRange(12, 14));
+      expect(persisted.length, fake.dua.length);
+
+      final now = DateTime.utc(2026, 1, 15, 12);
+      for (final d in fake.dua) {
+        expect(d.at.isAfter(now), isTrue);
+        // Slot 17 never collides with prayer/snooze/follow-up/voluntary ids.
+        expect(d.id % 20, 17);
+        expect(d.title, isNotEmpty);
+      }
+      // No duplicate ids anywhere in the persisted schedule.
+      final ids = scheduled.map((r) => r.notificationId).toList();
+      expect(ids.toSet().length, ids.length);
+    },
+  );
+
+  test(
+    'full-screen toggle is off by default and flows through when on',
+    () async {
+      final (service, fakeOff) = await _build(
+        const SchedulingPolicy.android(),
+        people: [_mom],
+      );
+      await service.rescheduleAll(
+        _nyc.copyWith(
+          duaReminderEnabled: true,
+          duaWindows: [DuaWindow.morning],
+        ),
+      );
+      expect(fakeOff.dua, isNotEmpty);
+      expect(fakeOff.dua.every((d) => d.fullScreen == false), isTrue);
+
+      final (service2, fakeOn) = await _build(
+        const SchedulingPolicy.android(),
+        people: [_mom],
+      );
+      await service2.rescheduleAll(
+        _nyc.copyWith(
+          duaReminderEnabled: true,
+          duaWindows: [DuaWindow.morning],
+          duaFullScreenEnabled: true,
+        ),
+      );
+      expect(fakeOn.dua, isNotEmpty);
+      expect(fakeOn.dua.every((d) => d.fullScreen == true), isTrue);
+    },
+  );
 
   test('people rotate and their names appear in the notification', () async {
     final (service, fake) = await _build(
@@ -287,9 +308,7 @@ void main() {
 
   test('no people yet: a general reminder still goes out', () async {
     final (service, fake) = await _build(const SchedulingPolicy.android());
-    await service.rescheduleAll(
-      _nyc.copyWith(duaReminderEnabled: true),
-    );
+    await service.rescheduleAll(_nyc.copyWith(duaReminderEnabled: true));
     expect(fake.dua, isNotEmpty);
     expect(fake.dua.every((d) => d.personId == null), isTrue);
   });
@@ -306,30 +325,32 @@ void main() {
     expect(scheduled, isEmpty);
   });
 
-  test('iOS cap: du\'a is limited, cap respected, baseline primaries kept',
-      () async {
-    const ios = SchedulingPolicy.ios();
-    final (baseService, baseFake) = await _build(ios);
-    await baseService.rescheduleAll(_nyc);
-    final (service, fake) = await _build(ios, people: [_mom, _dad]);
-    final scheduled = await service.rescheduleAll(
-      _nyc.copyWith(
-        duaReminderEnabled: true,
-        duaWindows: DuaWindow.values,
-        duaCardSeconds: 60,
-      ),
-    );
+  test(
+    'iOS cap: du\'a is limited, cap respected, baseline primaries kept',
+    () async {
+      const ios = SchedulingPolicy.ios();
+      final (baseService, baseFake) = await _build(ios);
+      await baseService.rescheduleAll(_nyc);
+      final (service, fake) = await _build(ios, people: [_mom, _dad]);
+      final scheduled = await service.rescheduleAll(
+        _nyc.copyWith(
+          duaReminderEnabled: true,
+          duaWindows: DuaWindow.values,
+          duaCardSeconds: 60,
+        ),
+      );
 
-    expect(fake.dua.length, lessThanOrEqualTo(ios.maxDuaReminders!));
-    expect(fake.dua, isNotEmpty);
-    expect(scheduled.length, lessThanOrEqualTo(ios.maxPending!));
-    // The 7 guaranteed baseline days (35 primaries) are all still there.
-    expect(fake.primaries.length, greaterThanOrEqualTo(35));
-    expect(
-      fake.primaries.length,
-      lessThanOrEqualTo(baseFake.primaries.length),
-    );
-  });
+      expect(fake.dua.length, lessThanOrEqualTo(ios.maxDuaReminders!));
+      expect(fake.dua, isNotEmpty);
+      expect(scheduled.length, lessThanOrEqualTo(ios.maxPending!));
+      // The 7 guaranteed baseline days (35 primaries) are all still there.
+      expect(fake.primaries.length, greaterThanOrEqualTo(35));
+      expect(
+        fake.primaries.length,
+        lessThanOrEqualTo(baseFake.primaries.length),
+      );
+    },
+  );
 
   test('settings: JSON round-trip, defaults, bad values are repaired', () {
     final s = _nyc.copyWith(
@@ -396,7 +417,9 @@ void main() {
 
   test('people persist, and the payload carries the person id', () async {
     SharedPreferences.setMockInitialValues({});
-    final repo = PrayerSettingsRepository(await SharedPreferences.getInstance());
+    final repo = PrayerSettingsRepository(
+      await SharedPreferences.getInstance(),
+    );
     expect(repo.loadDuaPeople(), isEmpty);
     await repo.saveDuaPeople([_mom, _dad]);
     final back = repo.loadDuaPeople();
@@ -481,7 +504,10 @@ void main() {
     }
     expect(seenLivingOther.length, 4); // all 4 days gave a distinct wording
     // Gender-matched male wording (one representative day).
-    expect(duaTextsFor(livingOther, dayIndex: 1).first.translation, contains('him'));
+    expect(
+      duaTextsFor(livingOther, dayIndex: 1).first.translation,
+      contains('him'),
+    );
 
     final deceasedMother = _mom.copyWith(deceased: true);
     final seenDeceased = <String>{};
@@ -508,13 +534,21 @@ void main() {
       // duration.
       final seconds30 = <String>{
         for (var day = 0; day < 4; day++)
-          duaTextsFor(livingMother, dayIndex: day, seconds: 30).first.translation,
+          duaTextsFor(
+            livingMother,
+            dayIndex: day,
+            seconds: 30,
+          ).first.translation,
       };
       expect(seconds30.length, 1);
 
       final seconds60 = <String>{
         for (var day = 0; day < 4; day++)
-          duaTextsFor(livingMother, dayIndex: day, seconds: 60).first.translation,
+          duaTextsFor(
+            livingMother,
+            dayIndex: day,
+            seconds: 60,
+          ).first.translation,
       };
       expect(seconds60.length, 1);
 
@@ -541,135 +575,132 @@ void main() {
     },
   );
 
-  test(
-    'every named living relation gets a fixed, gender-matched composed '
-    'du\'a sized to the card duration',
-    () {
-      // Covers every relation the composed template applies to — every
-      // named relationship except DuaRelation.other, which has no natural
-      // "my ___" noun and keeps the old day-rotated hadith list instead.
-      final cases = <DuaPerson>[
-        const DuaPerson(
-          id: 'dad',
-          name: 'Dad',
-          relation: DuaRelation.father,
-          isFemale: false,
-          deceased: false,
-        ),
-        const DuaPerson(
-          id: 'grandma',
-          name: 'Grandma',
-          relation: DuaRelation.grandmother,
-          isFemale: true,
-          deceased: false,
-        ),
-        const DuaPerson(
-          id: 'grandpa',
-          name: 'Grandpa',
-          relation: DuaRelation.grandfather,
-          isFemale: false,
-          deceased: false,
-        ),
-        const DuaPerson(
-          id: 'sis',
-          name: 'Sis',
-          relation: DuaRelation.sister,
-          isFemale: true,
-          deceased: false,
-        ),
-        const DuaPerson(
-          id: 'bro',
-          name: 'Bro',
-          relation: DuaRelation.brother,
-          isFemale: false,
-          deceased: false,
-        ),
-        const DuaPerson(
-          id: 'auntie',
-          name: 'Auntie',
-          relation: DuaRelation.aunt,
-          isFemale: true,
-          deceased: false,
-        ),
-        const DuaPerson(
-          id: 'unc',
-          name: 'Unc',
-          relation: DuaRelation.uncle,
-          isFemale: false,
-          deceased: false,
-        ),
-        const DuaPerson(
-          id: 'niece',
-          name: 'Niece',
-          relation: DuaRelation.niece,
-          isFemale: true,
-          deceased: false,
-        ),
-        const DuaPerson(
-          id: 'nephew',
-          name: 'Nephew',
-          relation: DuaRelation.nephew,
-          isFemale: false,
-          deceased: false,
-        ),
-        const DuaPerson(
-          id: 'cousinF',
-          name: 'Cousin',
-          relation: DuaRelation.cousin,
-          isFemale: true,
-          deceased: false,
-        ),
-        const DuaPerson(
-          id: 'cousinM',
-          name: 'Cousin',
-          relation: DuaRelation.cousin,
-          isFemale: false,
-          deceased: false,
-        ),
-      ];
+  test('every named living relation gets a fixed, gender-matched composed '
+      'du\'a sized to the card duration', () {
+    // Covers every relation the composed template applies to — every
+    // named relationship except DuaRelation.other, which has no natural
+    // "my ___" noun and keeps the old day-rotated hadith list instead.
+    final cases = <DuaPerson>[
+      const DuaPerson(
+        id: 'dad',
+        name: 'Dad',
+        relation: DuaRelation.father,
+        isFemale: false,
+        deceased: false,
+      ),
+      const DuaPerson(
+        id: 'grandma',
+        name: 'Grandma',
+        relation: DuaRelation.grandmother,
+        isFemale: true,
+        deceased: false,
+      ),
+      const DuaPerson(
+        id: 'grandpa',
+        name: 'Grandpa',
+        relation: DuaRelation.grandfather,
+        isFemale: false,
+        deceased: false,
+      ),
+      const DuaPerson(
+        id: 'sis',
+        name: 'Sis',
+        relation: DuaRelation.sister,
+        isFemale: true,
+        deceased: false,
+      ),
+      const DuaPerson(
+        id: 'bro',
+        name: 'Bro',
+        relation: DuaRelation.brother,
+        isFemale: false,
+        deceased: false,
+      ),
+      const DuaPerson(
+        id: 'auntie',
+        name: 'Auntie',
+        relation: DuaRelation.aunt,
+        isFemale: true,
+        deceased: false,
+      ),
+      const DuaPerson(
+        id: 'unc',
+        name: 'Unc',
+        relation: DuaRelation.uncle,
+        isFemale: false,
+        deceased: false,
+      ),
+      const DuaPerson(
+        id: 'niece',
+        name: 'Niece',
+        relation: DuaRelation.niece,
+        isFemale: true,
+        deceased: false,
+      ),
+      const DuaPerson(
+        id: 'nephew',
+        name: 'Nephew',
+        relation: DuaRelation.nephew,
+        isFemale: false,
+        deceased: false,
+      ),
+      const DuaPerson(
+        id: 'cousinF',
+        name: 'Cousin',
+        relation: DuaRelation.cousin,
+        isFemale: true,
+        deceased: false,
+      ),
+      const DuaPerson(
+        id: 'cousinM',
+        name: 'Cousin',
+        relation: DuaRelation.cousin,
+        isFemale: false,
+        deceased: false,
+      ),
+    ];
 
-      for (final person in cases) {
-        final text30 = duaTextsFor(person, seconds: 30).first;
-        final text60 = duaTextsFor(person, seconds: 60).first;
+    for (final person in cases) {
+      final text30 = duaTextsFor(person, seconds: 30).first;
+      final text60 = duaTextsFor(person, seconds: 60).first;
 
-        // Composed wording — no Arabic/transliteration/source.
-        expect(text30.arabic, isEmpty);
-        expect(text30.source, isEmpty);
+      // Composed wording — no Arabic/transliteration/source.
+      expect(text30.arabic, isEmpty);
+      expect(text30.source, isEmpty);
 
-        // The relation noun appears naturally in the English wording, and
-        // pronouns match the person's gender.
-        expect(
-          text30.translation,
-          contains('my ${person.relation.label.toLowerCase()}'),
-        );
-        expect(
-          text30.translation,
-          contains(person.isFemale == true ? 'her' : 'him'),
-        );
+      // The relation noun appears naturally in the English wording, and
+      // pronouns match the person's gender.
+      expect(
+        text30.translation,
+        contains('my ${person.relation.label.toLowerCase()}'),
+      );
+      expect(
+        text30.translation,
+        contains(person.isFemale == true ? 'her' : 'him'),
+      );
 
-        // 60-second wording is distinct and noticeably longer, same as the
-        // mother case above.
-        expect(text60.translation, isNot(equals(text30.translation)));
-        expect(
-          text60.translation.length,
-          greaterThan(text30.translation.length * 1.5),
-        );
+      // 60-second wording is distinct and noticeably longer, same as the
+      // mother case above.
+      expect(text60.translation, isNot(equals(text30.translation)));
+      expect(
+        text60.translation.length,
+        greaterThan(text30.translation.length * 1.5),
+      );
 
-        // Not day-rotated: every day gives the same wording for a given
-        // duration.
-        final seenByDay = <String>{
-          for (var day = 0; day < 4; day++)
-            duaTextsFor(person, dayIndex: day, seconds: 30).first.translation,
-        };
-        expect(seenByDay.length, 1);
-      }
+      // Not day-rotated: every day gives the same wording for a given
+      // duration.
+      final seenByDay = <String>{
+        for (var day = 0; day < 4; day++)
+          duaTextsFor(person, dayIndex: day, seconds: 30).first.translation,
+      };
+      expect(seenByDay.length, 1);
+    }
 
-      // Parents get the Qur'an 17:24 du'a appended; non-parent relations
-      // (e.g. a sibling) don't.
-      expect(duaTextsFor(cases[0], seconds: 30).length, 2); // father
-      expect(duaTextsFor(cases[3], seconds: 30).length, 1); // sister
-    },
-  );
+    // Parents get the Qur'an 17:24 du'a appended; non-parent relations
+    // (e.g. a sibling) don't.
+    expect(duaTextsFor(cases[0], seconds: 30).length, 2); // father
+    expect(duaTextsFor(cases[3], seconds: 30).length, 1); // sister
+  });
 
   test('ids and budget: no collision, du\'a evicted before voluntary', () {
     final at = DateTime.utc(2026, 1, 15, 12, 30);

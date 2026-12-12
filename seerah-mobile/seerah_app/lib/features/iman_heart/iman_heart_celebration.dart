@@ -73,7 +73,10 @@ class _ImanHeartCelebrationState extends ConsumerState<ImanHeartCelebration>
     if (_showing || _startTimer != null) return;
     if (!_service.celebrationPending) return;
     // A short wait lets the heart on screen finish filling first.
-    _startTimer = Timer(const Duration(milliseconds: 650), () => _begin(mark: true));
+    _startTimer = Timer(
+      const Duration(milliseconds: 650),
+      () => _begin(mark: true),
+    );
   }
 
   void _begin({required bool mark}) {
@@ -161,135 +164,261 @@ class _ImanHeartCelebrationState extends ConsumerState<ImanHeartCelebration>
           type: MaterialType.transparency,
           child: AnimatedBuilder(
             animation: Listenable.merge([_play, _close]),
-            builder: (context, _) {
-              final time = _play.value;
-              final shown =
-                  _interval(time, 0, 0.07) *
-                  (1 - _interval(time, 0.90, 1)) *
-                  (1 - _close.value);
-              // 0 to 1 while the heart travels to the middle.
-              final arrive = still ? 1.0 : _interval(time, 0.03, _landAt);
-              // 0 to 1 from the landing until the end.
-              final after = _interval(time, _landAt, 0.92);
-              final words = _interval(time, _landAt + 0.07, _landAt + 0.19);
+            builder: (context, _) => _scene(
+              context,
+              time: _play.value,
+              closing: _close.value,
+              still: still,
+              message: message,
+            ),
+          ),
+        ),
+      ),
+    );
+  }
 
-              return Opacity(
-                opacity: shown.clamp(0.0, 1.0),
-                child: LayoutBuilder(
-                  builder: (context, box) {
-                    final size = box.biggest;
-                    final heartSize = math.min(
-                      210.0,
-                      size.shortestSide * 0.52,
-                    );
-                    final middle = Offset(
-                      size.width / 2,
-                      size.height * 0.42,
-                    );
-                    final rise = Curves.easeOutCubic.transform(arrive);
-                    final grow = Curves.easeOutBack.transform(arrive);
-                    // Two full turns that slow to a stop facing forward.
-                    final turn = (1 - rise) * math.pi * 4;
-                    final beat = still
-                        ? 0.0
-                        : _beat((after * 7) % 1) * (after > 0 ? 1 : 0);
-                    // The squeeze and bounce at the moment it lands.
-                    final land = still
-                        ? 0.0
-                        : math.sin(_interval(after, 0, 0.09) * math.pi);
-                    final scale =
-                        (0.2 + grow * 0.8) + land * 0.22 + beat * 0.07;
-                    final heartAt = Offset(
-                      middle.dx,
-                      middle.dy + (1 - rise) * size.height * 0.42,
-                    );
+  /// One frame of the celebration, [time] of the way through (0 to 1).
+  /// [closing] runs 0 to 1 while it fades out early.
+  static Widget _scene(
+    BuildContext context, {
+    required double time,
+    required double closing,
+    required bool still,
+    required String message,
+    bool flat = false,
+    double riseFrom = 0.42,
+  }) {
+    final shown =
+        _interval(time, 0, 0.07) *
+        (1 - _interval(time, 0.90, 1)) *
+        (1 - closing);
+    // 0 to 1 while the heart travels to the middle.
+    final arrive = still ? 1.0 : _interval(time, 0.03, _landAt);
+    // 0 to 1 from the landing until the end.
+    final after = _interval(time, _landAt, 0.92);
+    final words = _interval(time, _landAt + 0.07, _landAt + 0.19);
 
-                    return Stack(
-                      children: [
-                        Positioned.fill(
-                          child: CustomPaint(
-                            painter: _CelebrationPainter(
-                              middle: middle,
-                              heartSize: heartSize,
-                              arrive: arrive,
-                              after: after,
-                              time: time,
-                              still: still,
-                              background: AppColors.background,
-                              accent: AppColors.gold,
-                              accentLight: AppColors.goldLight,
-                            ),
-                          ),
-                        ),
-                        Positioned(
-                          left: heartAt.dx - heartSize / 2,
-                          top: heartAt.dy - heartSize / 2,
-                          width: heartSize,
-                          height: heartSize,
-                          child: _SolidHeart(
-                            // After it lands it sways a little, so its
-                            // sides keep showing.
-                            turn: still
-                                ? 0
-                                : turn +
-                                      math.sin(after * math.pi * 6) *
-                                          0.30 *
-                                          (1 - after),
-                            scale: scale,
-                            depth: heartSize * 0.14,
-                          ),
-                        ),
-                        Positioned(
-                          left: 24,
-                          right: 24,
-                          top: middle.dy + heartSize * 0.78,
-                          bottom: 20 + MediaQuery.paddingOf(context).bottom,
-                          child: Opacity(
-                            opacity: words,
-                            child: Transform.translate(
-                              offset: Offset(0, (1 - words) * 18),
-                              // Long wording on a small screen shrinks to
-                              // fit instead of running off the bottom.
-                              child: Align(
-                                alignment: Alignment.topCenter,
-                                child: FittedBox(
-                                  fit: BoxFit.scaleDown,
-                                  alignment: Alignment.topCenter,
-                                  child: SizedBox(
-                                    width: size.width - 48,
-                                    child: Text(
-                                message,
-                                key: const ValueKey(
-                                  'iman-heart-celebration-text',
-                                ),
-                                textAlign: TextAlign.center,
-                                style: TextStyle(
-                                  fontSize: 24,
-                                  height: 1.35,
-                                  fontWeight: FontWeight.w700,
-                                  color: AppColors.textPrimary,
-                                  shadows: [
-                                    Shadow(
-                                      color: AppColors.goldLight.withValues(
-                                        alpha: 0.55,
-                                      ),
-                                      blurRadius: 18,
-                                    ),
-                                  ],
-                                ),
-                              ),
-                                  ),
-                                ),
-                              ),
-                            ),
-                          ),
-                        ),
-                      ],
-                    );
-                  },
+    return Opacity(
+      opacity: shown.clamp(0.0, 1.0),
+      child: LayoutBuilder(
+        builder: (context, box) {
+          final size = box.biggest;
+          final heartSize = math.min(210.0, size.shortestSide * 0.52);
+          final middle = Offset(size.width / 2, size.height * 0.42);
+          final rise = Curves.easeOutCubic.transform(arrive);
+          final grow = Curves.easeOutBack.transform(arrive);
+          // Two full turns that slow to a stop facing forward.
+          final turn = (1 - rise) * math.pi * 4;
+          final beat = still
+              ? 0.0
+              : _beat((after * 7) % 1) * (after > 0 ? 1 : 0);
+          // The squeeze and bounce at the moment it lands.
+          final land = still
+              ? 0.0
+              : math.sin(_interval(after, 0, 0.09) * math.pi);
+          final scale = (0.2 + grow * 0.8) + land * 0.22 + beat * 0.07;
+          final heartAt = Offset(
+            middle.dx,
+            middle.dy + (1 - rise) * size.height * riseFrom,
+          );
+
+          return Stack(
+            children: [
+              Positioned.fill(
+                child: CustomPaint(
+                  painter: _CelebrationPainter(
+                    middle: middle,
+                    heartSize: heartSize,
+                    arrive: arrive,
+                    after: after,
+                    time: time,
+                    still: still,
+                    background: AppColors.background,
+                    accent: AppColors.gold,
+                    accentLight: AppColors.goldLight,
+                  ),
                 ),
-              );
-            },
+              ),
+              Positioned(
+                left: heartAt.dx - heartSize / 2,
+                top: heartAt.dy - heartSize / 2,
+                width: heartSize,
+                height: heartSize,
+                child: flat
+                    // The same heart that was filling, now full. It
+                    // grows and beats, with no turning.
+                    ? Transform.scale(
+                        scale: scale,
+                        child: LivingHeart(
+                          size: heartSize,
+                          progress: const AlwaysStoppedAnimation(1),
+                          full: true,
+                          accent: AppColors.gold,
+                          accentLight: AppColors.goldLight,
+                          accentDark: AppColors.goldDark,
+                          empty: AppColors.surface,
+                        ),
+                      )
+                    : _SolidHeart(
+                        // After it lands it sways a little, so its
+                        // sides keep showing.
+                        turn: still
+                            ? 0
+                            : turn +
+                                  math.sin(after * math.pi * 6) *
+                                      0.30 *
+                                      (1 - after),
+                        scale: scale,
+                        depth: heartSize * 0.14,
+                      ),
+              ),
+              Positioned(
+                left: 24,
+                right: 24,
+                top: middle.dy + heartSize * 0.78,
+                bottom: 20 + MediaQuery.paddingOf(context).bottom,
+                child: Opacity(
+                  opacity: words,
+                  child: Transform.translate(
+                    offset: Offset(0, (1 - words) * 18),
+                    // Long wording on a small screen shrinks to
+                    // fit instead of running off the bottom.
+                    child: Align(
+                      alignment: Alignment.topCenter,
+                      child: FittedBox(
+                        fit: BoxFit.scaleDown,
+                        alignment: Alignment.topCenter,
+                        child: SizedBox(
+                          width: size.width - 48,
+                          child: Text(
+                            message,
+                            key: const ValueKey('iman-heart-celebration-text'),
+                            textAlign: TextAlign.center,
+                            style: TextStyle(
+                              fontSize: 24,
+                              height: 1.35,
+                              fontWeight: FontWeight.w700,
+                              color: AppColors.textPrimary,
+                              shadows: [
+                                Shadow(
+                                  color: AppColors.goldLight.withValues(
+                                    alpha: 0.55,
+                                  ),
+                                  blurRadius: 18,
+                                ),
+                              ],
+                            ),
+                          ),
+                        ),
+                      ),
+                    ),
+                  ),
+                ),
+              ),
+            ],
+          );
+        },
+      ),
+    );
+  }
+}
+
+/// The same full-heart moment, for a screen that fills a heart of its own
+/// (a guided du'a, a du'a in your own words). It plays once as soon as it
+/// is shown, then calls [onDone]. A tap ends it early.
+class HeartFullCelebration extends StatefulWidget {
+  const HeartFullCelebration({
+    super.key,
+    required this.onDone,
+    this.message = '',
+    this.riseFrom = 0.42,
+  });
+
+  /// How far below the middle the heart starts, as a part of the screen
+  /// height. Near 0 it grows where it stands.
+  final double riseFrom;
+
+  /// Shown under the heart once it lands. Empty shows nothing.
+  final String message;
+
+  final VoidCallback onDone;
+
+  @override
+  State<HeartFullCelebration> createState() => _HeartFullCelebrationState();
+}
+
+class _HeartFullCelebrationState extends State<HeartFullCelebration>
+    with TickerProviderStateMixin {
+  late final AnimationController _play = AnimationController(
+    vsync: this,
+    duration: const Duration(milliseconds: 3800),
+  );
+  late final AnimationController _close = AnimationController(
+    vsync: this,
+    duration: const Duration(milliseconds: 320),
+  );
+  bool _landed = false;
+  bool _ended = false;
+
+  @override
+  void initState() {
+    super.initState();
+    _play.addListener(() {
+      if (!_landed && _play.value >= _ImanHeartCelebrationState._landAt) {
+        _landed = true;
+        HapticFeedback.heavyImpact();
+      }
+    });
+    _play.addStatusListener((status) {
+      if (status == AnimationStatus.completed) _end();
+    });
+    HapticFeedback.mediumImpact();
+    _play.forward();
+  }
+
+  void _dismiss() {
+    if (_ended || _close.isAnimating) return;
+    _close.forward().whenComplete(_end);
+  }
+
+  void _end() {
+    if (_ended || !mounted) return;
+    _ended = true;
+    _play.stop();
+    widget.onDone();
+  }
+
+  @override
+  void dispose() {
+    _play.dispose();
+    _close.dispose();
+    super.dispose();
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final still = MediaQuery.maybeDisableAnimationsOf(context) ?? false;
+    return Semantics(
+      liveRegion: true,
+      label: widget.message.isEmpty ? null : widget.message,
+      button: true,
+      onTap: _dismiss,
+      child: GestureDetector(
+        behavior: HitTestBehavior.opaque,
+        onTap: _dismiss,
+        child: Material(
+          type: MaterialType.transparency,
+          child: AnimatedBuilder(
+            animation: Listenable.merge([_play, _close]),
+            builder: (context, _) => _ImanHeartCelebrationState._scene(
+              context,
+              time: _play.value,
+              closing: _close.value,
+              still: still,
+              message: widget.message,
+              flat: true,
+              riseFrom: widget.riseFrom,
+            ),
           ),
         ),
       ),
@@ -321,8 +450,16 @@ class _SolidHeart extends StatelessWidget {
     final sinTurn = math.sin(turn);
     // In this view a larger z is farther from the viewer.
     final frontShowing = cosTurn >= 0;
-    final darkest = Color.lerp(AppColors.goldDark, const Color(0xFF000000), 0.30)!;
-    final lightest = Color.lerp(AppColors.goldLight, const Color(0xFFFFFFFF), 0.12)!;
+    final darkest = Color.lerp(
+      AppColors.goldDark,
+      const Color(0xFF000000),
+      0.30,
+    )!;
+    final lightest = Color.lerp(
+      AppColors.goldLight,
+      const Color(0xFFFFFFFF),
+      0.12,
+    )!;
 
     final layers = <Widget>[
       // The glow around the heart. It does not turn.
@@ -342,8 +479,8 @@ class _SolidHeart extends StatelessWidget {
       final z = side * depth;
       final width = math.pow(math.cos(around), 0.72).toDouble();
       // Light comes from the front and a little from the right.
-      final light =
-          (0.20 - 0.78 * side * (cosTurn * 0.9 + sinTurn * 0.45)).clamp(0.0, 1.0);
+      final light = (0.20 - 0.78 * side * (cosTurn * 0.9 + sinTurn * 0.45))
+          .clamp(0.0, 1.0);
       final color = light < 0.5
           ? Color.lerp(darkest, AppColors.gold, light * 2)!
           : Color.lerp(AppColors.gold, lightest, (light - 0.5) * 2)!;
@@ -549,9 +686,9 @@ class _CelebrationPainter extends CustomPainter {
     );
 
     // Rays of light that turn slowly once the heart has landed.
-    final raysShown = still ? 0.6 : Curves.easeOut.transform(
-      (after * 5).clamp(0.0, 1.0),
-    );
+    final raysShown = still
+        ? 0.6
+        : Curves.easeOut.transform((after * 5).clamp(0.0, 1.0));
     if (raysShown > 0) {
       const count = 14;
       final spin = still ? 0.0 : time * math.pi * 1.1;
@@ -581,9 +718,7 @@ class _CelebrationPainter extends CustomPainter {
               accentLight.withValues(alpha: 0),
             ],
             stops: const [0, 0.45, 1],
-          ).createShader(
-            Rect.fromCircle(center: middle, radius: reach * 0.75),
-          ),
+          ).createShader(Rect.fromCircle(center: middle, radius: reach * 0.75)),
       );
     }
 
@@ -634,7 +769,8 @@ class _CelebrationPainter extends CustomPainter {
         final b = _scatter[i * 4 + 1];
         final c = _scatter[i * 4 + 2];
         final angle = (i + a * 0.8) / _burst * math.pi * 2;
-        final far = heartSize * 0.4 + size.shortestSide * (0.30 + b * 0.55) * out;
+        final far =
+            heartSize * 0.4 + size.shortestSide * (0.30 + b * 0.55) * out;
         final at =
             middle +
             Offset(math.cos(angle) * far, math.sin(angle) * far) +

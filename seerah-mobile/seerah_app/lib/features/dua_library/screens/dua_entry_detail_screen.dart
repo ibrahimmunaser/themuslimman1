@@ -348,7 +348,7 @@ class _DuaCard extends ConsumerWidget {
                     if (entry.repetitionSource != null) ...[
                       const SizedBox(height: 6),
                       Text(
-                        entry.repetitionSource!,
+                        localizeDuaSource(lang, entry.repetitionSource!),
                         textAlign: TextAlign.center,
                         style: TextStyle(fontSize: 13.5, color: note),
                       ),
@@ -387,7 +387,7 @@ class _DuaCard extends ConsumerWidget {
                         textAlign: TextAlign.center,
                         style: TextStyle(
                           fontSize: 12,
-                          color: AppColors.textMuted,
+                          color: AppColors.textReadable,
                         ),
                       ),
                     ],

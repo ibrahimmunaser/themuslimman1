@@ -601,6 +601,7 @@ class ProgressNotifier extends AsyncNotifier<ProgressState> {
     _kLastPartKey,
     _kQuizScoresKey,
     _kQuizAnswersKey,
+    _kQuizLangsKey,
     _kVideoWatchKey,
   ];
 

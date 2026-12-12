@@ -40,10 +40,7 @@ class ReferenceScreen extends ConsumerWidget {
               children: [
                 Text(
                   t(lang, 'deepenUnderstanding'),
-                  style: TextStyle(
-                    color: AppColors.textMuted,
-                    fontSize: 13,
-                  ),
+                  style: TextStyle(color: AppColors.textReadable, fontSize: 13),
                 ),
                 const SizedBox(height: 14),
                 Expanded(
@@ -126,7 +123,7 @@ class _ReferenceRow extends StatelessWidget {
                     Text(
                       section.localizedDescription(lang),
                       style: TextStyle(
-                        color: AppColors.textMuted,
+                        color: AppColors.textReadable,
                         fontSize: 12,
                         height: 1.3,
                       ),
@@ -137,10 +134,7 @@ class _ReferenceRow extends StatelessWidget {
                 ),
               ),
               const SizedBox(width: 8),
-              ForwardChevronIcon(
-                color: AppColors.textMuted,
-                size: 18,
-              ),
+              ForwardChevronIcon(color: AppColors.textReadable, size: 18),
             ],
           ),
         ),

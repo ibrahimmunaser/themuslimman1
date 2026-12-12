@@ -91,7 +91,9 @@ class PrivacyPolicyScreen extends StatelessWidget {
                   'DEV WARNING: PRIVACY_POLICY_URL is not configured. '
                   'Release builds fail until it is provided via '
                   '--dart-define (see RELEASE_CHECKLIST.md).',
-                  style: TextStyle(fontSize: 13),
+                  // The card is always light orange; the inherited text colour
+                  // is near-white on the dark themes.
+                  style: TextStyle(fontSize: 13, color: Color(0xFF3E2723)),
                 ),
               ),
             ),

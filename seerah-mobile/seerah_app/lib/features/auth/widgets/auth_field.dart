@@ -53,11 +53,15 @@ class _AuthFieldState extends ConsumerState<AuthField> {
         suffixIcon: widget.obscure
             ? IconButton(
                 icon: Icon(
-                  _hidden ? Icons.visibility_off_outlined : Icons.visibility_outlined,
+                  _hidden
+                      ? Icons.visibility_off_outlined
+                      : Icons.visibility_outlined,
                   color: AppColors.textMuted,
                   size: 20,
                 ),
-                tooltip: _hidden ? t(lang, 'showPassword') : t(lang, 'hidePassword'),
+                tooltip: _hidden
+                    ? t(lang, 'showPassword')
+                    : t(lang, 'hidePassword'),
                 onPressed: () => setState(() => _hidden = !_hidden),
               )
             : null,

@@ -85,9 +85,8 @@ AdmissionPlan planAdmission({
 
   void evictFrom(ReminderKind kind) {
     if (overflow <= 0) return;
-    final candidates =
-        remaining.where((r) => r.kind == kind).toList()
-          ..sort((a, b) => b.scheduledAtMillis.compareTo(a.scheduledAtMillis));
+    final candidates = remaining.where((r) => r.kind == kind).toList()
+      ..sort((a, b) => b.scheduledAtMillis.compareTo(a.scheduledAtMillis));
     for (final r in candidates) {
       if (overflow <= 0) break;
       toEvict.add(r.notificationId);
@@ -303,13 +302,12 @@ class NotificationBudgetCoordinator {
     }
 
     await schedule();
-    final updated =
-        isReplacement
-            ? [
-              for (var i = 0; i < persisted.length; i++)
-                i == existingIndex ? candidate : persisted[i],
-            ]
-            : [...persisted, candidate];
+    final updated = isReplacement
+        ? [
+            for (var i = 0; i < persisted.length; i++)
+              i == existingIndex ? candidate : persisted[i],
+          ]
+        : [...persisted, candidate];
     await repository.saveScheduledReminders(updated);
     return true;
   }

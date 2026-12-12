@@ -47,26 +47,31 @@ void main() {
       await Future<void>.delayed(const Duration(milliseconds: 300));
       final recent = await ErrorReporter.recent();
       expect(recent.length, lessThanOrEqualTo(ErrorReporter.maxEntries));
-      expect(recent.last['error'], contains('e${ErrorReporter.maxEntries + 4}'));
+      expect(
+        recent.last['error'],
+        contains('e${ErrorReporter.maxEntries + 4}'),
+      );
     });
   });
 
   group('CrashGuard', () {
-    test('two unfinished launches in a row reset a non-English language',
-        () async {
-      SharedPreferences.setMockInitialValues({
-        courseLangPrefsKey: 'ar',
-        'crash_guard_launch_pending': true,
-        'crash_guard_fail_streak': 1,
-      });
-      CrashGuard.justRecoveredLanguage = false;
+    test(
+      'two unfinished launches in a row reset a non-English language',
+      () async {
+        SharedPreferences.setMockInitialValues({
+          courseLangPrefsKey: 'ar',
+          'crash_guard_launch_pending': true,
+          'crash_guard_fail_streak': 1,
+        });
+        CrashGuard.justRecoveredLanguage = false;
 
-      await CrashGuard.checkAndMarkPending();
+        await CrashGuard.checkAndMarkPending();
 
-      final prefs = await SharedPreferences.getInstance();
-      expect(prefs.getString(courseLangPrefsKey), isNull);
-      expect(CrashGuard.justRecoveredLanguage, isTrue);
-    });
+        final prefs = await SharedPreferences.getInstance();
+        expect(prefs.getString(courseLangPrefsKey), isNull);
+        expect(CrashGuard.justRecoveredLanguage, isTrue);
+      },
+    );
 
     test('a single unfinished launch does not reset the language', () async {
       SharedPreferences.setMockInitialValues({

@@ -306,18 +306,22 @@ class _TourFilmState extends ConsumerState<TourFilm>
         '/quran',
         beat,
       );
-      await _show(const FullQuranScreen(glance: true), const [
-        TourCue(
-          Duration.zero,
-          'Full Quran',
-          'One continuous page, surah after surah.',
-        ),
-        TourCue(
-          Duration(milliseconds: 1100),
-          'Tap the verse number',
-          'That counts the verse and its hasanat.',
-        ),
-      ], hold: const Duration(milliseconds: 2800));
+      await _show(
+        const FullQuranScreen(glance: true),
+        const [
+          TourCue(
+            Duration.zero,
+            'Full Quran',
+            'One continuous page, surah after surah.',
+          ),
+          TourCue(
+            Duration(milliseconds: 1100),
+            'Tap the verse number',
+            'That counts the verse and its hasanat.',
+          ),
+        ],
+        hold: const Duration(milliseconds: 2800),
+      );
       await _show(const SurahReaderScreen(surahNumber: 1, glance: true), const [
         TourCue(
           Duration.zero,
@@ -576,11 +580,7 @@ class _TourFilmState extends ConsumerState<TourFilm>
 
   /// Opens a real screen with its caption. With no [hold], the screen
   /// closes itself.
-  Future<void> _show(
-    Widget child,
-    List<TourCue> cues, {
-    Duration? hold,
-  }) async {
+  Future<void> _show(Widget child, List<TourCue> cues, {Duration? hold}) async {
     if (!_alive) return;
     final nav = rootNavigatorKey.currentState;
     if (nav == null || !nav.mounted) return;
@@ -745,8 +745,7 @@ class _TourFilmState extends ConsumerState<TourFilm>
     final gliding =
         DateTime.now().difference(_spotSince) <
         const Duration(milliseconds: 420);
-    if (hole != null &&
-        (hole.bottom < 0 || hole.top > size.height - 40)) {
+    if (hole != null && (hole.bottom < 0 || hole.top > size.height - 40)) {
       hole = null;
     }
     final captionOnTop =
@@ -786,10 +785,7 @@ class _TourFilmState extends ConsumerState<TourFilm>
                           : Duration.zero,
                       curve: Curves.easeOutCubic,
                       builder: (context, rect, _) => CustomPaint(
-                        painter: _SpotPainter(
-                          hole: rect,
-                          ring: AppColors.gold,
-                        ),
+                        painter: _SpotPainter(hole: rect, ring: AppColors.gold),
                       ),
                     ),
             ),
@@ -871,11 +867,7 @@ class TourClockSlot extends StatelessWidget {
     final toolbar = 56.0;
     final size = TourClock.size;
     final top = MediaQuery.paddingOf(context).top + (toolbar - size) / 2;
-    return PositionedDirectional(
-      top: top,
-      start: 6,
-      child: const TourClock(),
-    );
+    return PositionedDirectional(top: top, start: 6, child: const TourClock());
   }
 }
 
@@ -1010,93 +1002,99 @@ class TourCaption extends StatelessWidget {
     // Material gives the text the app's font and theme. Without it the
     // overlay falls back to Flutter's raw text style.
     return Material(
-      color: AppColors.surface,
-      elevation: 10,
-      shadowColor: Colors.black,
-      shape: RoundedRectangleBorder(
-        borderRadius: BorderRadius.circular(18),
-        side: BorderSide(color: AppColors.gold, width: 1.5),
-      ),
-      child: Padding(
-        padding: const EdgeInsets.fromLTRB(18, 14, 18, 16),
-        child: Column(
-          mainAxisSize: MainAxisSize.min,
-          crossAxisAlignment: CrossAxisAlignment.stretch,
-          children: [
-            Row(
+          color: AppColors.surface,
+          elevation: 10,
+          shadowColor: Colors.black,
+          shape: RoundedRectangleBorder(
+            borderRadius: BorderRadius.circular(18),
+            side: BorderSide(color: AppColors.gold, width: 1.5),
+          ),
+          child: Padding(
+            padding: const EdgeInsets.fromLTRB(18, 14, 18, 16),
+            child: Column(
+              mainAxisSize: MainAxisSize.min,
+              crossAxisAlignment: CrossAxisAlignment.stretch,
               children: [
-                Text(
-                  note.section,
-                  style: TextStyle(
-                    color: AppColors.gold,
-                    fontSize: 12,
-                    fontWeight: FontWeight.w800,
-                    letterSpacing: 0.6,
-                    decoration: TextDecoration.none,
-                  ),
-                ),
-                const SizedBox(width: 12),
-                Expanded(
-                  child: ClipRRect(
-                    borderRadius: BorderRadius.circular(2),
-                    child: TweenAnimationBuilder<double>(
-                      tween: Tween(end: note.progress),
-                      duration: const Duration(milliseconds: 500),
-                      builder: (context, value, _) => LinearProgressIndicator(
-                        value: value,
-                        minHeight: 3,
-                        backgroundColor: AppColors.border,
-                        valueColor: AlwaysStoppedAnimation(AppColors.gold),
-                      ),
-                    ),
-                  ),
-                ),
-              ],
-            ),
-            const SizedBox(height: 10),
-            Column(
-                  key: ValueKey('${note.title}|${note.body}'),
-                  crossAxisAlignment: CrossAxisAlignment.stretch,
-                  mainAxisSize: MainAxisSize.min,
+                Row(
                   children: [
                     Text(
-                      note.title,
+                      note.section,
                       style: TextStyle(
-                        color: AppColors.textPrimary,
-                        fontSize: 19,
+                        color: AppColors.gold,
+                        fontSize: 12,
                         fontWeight: FontWeight.w800,
+                        letterSpacing: 0.6,
                         decoration: TextDecoration.none,
                       ),
                     ),
-                    const SizedBox(height: 6),
-                    Text(
-                      note.body,
-                      style: TextStyle(
-                        color: AppColors.textSecondary,
-                        fontSize: 14.5,
-                        height: 1.38,
-                        decoration: TextDecoration.none,
+                    const SizedBox(width: 12),
+                    Expanded(
+                      child: ClipRRect(
+                        borderRadius: BorderRadius.circular(2),
+                        child: TweenAnimationBuilder<double>(
+                          tween: Tween(end: note.progress),
+                          duration: const Duration(milliseconds: 500),
+                          builder: (context, value, _) =>
+                              LinearProgressIndicator(
+                                value: value,
+                                minHeight: 3,
+                                backgroundColor: AppColors.border,
+                                valueColor: AlwaysStoppedAnimation(
+                                  AppColors.gold,
+                                ),
+                              ),
+                        ),
                       ),
                     ),
                   ],
-                )
-                .animate(key: ValueKey('${note.title}|${note.body}'))
-                .fadeIn(duration: 220.ms)
-                .slideY(
-                  begin: 0.18,
-                  end: 0,
-                  duration: 260.ms,
-                  curve: Curves.easeOutCubic,
                 ),
-          ],
-        ),
-      ),
-    ).animate().fadeIn(duration: 200.ms).slideY(
-      begin: 0.25,
-      end: 0,
-      duration: 280.ms,
-      curve: Curves.easeOutCubic,
-    );
+                const SizedBox(height: 10),
+                Column(
+                      key: ValueKey('${note.title}|${note.body}'),
+                      crossAxisAlignment: CrossAxisAlignment.stretch,
+                      mainAxisSize: MainAxisSize.min,
+                      children: [
+                        Text(
+                          note.title,
+                          style: TextStyle(
+                            color: AppColors.textPrimary,
+                            fontSize: 19,
+                            fontWeight: FontWeight.w800,
+                            decoration: TextDecoration.none,
+                          ),
+                        ),
+                        const SizedBox(height: 6),
+                        Text(
+                          note.body,
+                          style: TextStyle(
+                            color: AppColors.textSecondary,
+                            fontSize: 14.5,
+                            height: 1.38,
+                            decoration: TextDecoration.none,
+                          ),
+                        ),
+                      ],
+                    )
+                    .animate(key: ValueKey('${note.title}|${note.body}'))
+                    .fadeIn(duration: 220.ms)
+                    .slideY(
+                      begin: 0.18,
+                      end: 0,
+                      duration: 260.ms,
+                      curve: Curves.easeOutCubic,
+                    ),
+              ],
+            ),
+          ),
+        )
+        .animate()
+        .fadeIn(duration: 200.ms)
+        .slideY(
+          begin: 0.25,
+          end: 0,
+          duration: 280.ms,
+          curve: Curves.easeOutCubic,
+        );
   }
 }
 

@@ -6,7 +6,6 @@ import '../../../core/data/parts_data.dart';
 import '../../../core/router/safe_pop.dart';
 import '../../../core/constants/app_constants.dart';
 import '../../../core/providers/auth_provider.dart';
-import '../../../core/providers/iap_provider.dart';
 import '../../../core/providers/part_provider.dart';
 import '../../../core/providers/progress_provider.dart';
 import '../../../core/theme/app_colors.dart';
@@ -48,9 +47,27 @@ class _PartScreenState extends ConsumerState<PartScreen> {
     super.initState();
     // Record visit for progress tracking as soon as the screen loads.
     WidgetsBinding.instance.addPostFrameCallback((_) {
-      ref.read(progressProvider.notifier).markPartViewed(widget.partNumber);
+      if (!mounted) return;
+      _markViewedIfAllowed();
       if (widget.initialTab != null) _autoOpen();
     });
+  }
+
+  bool _viewedMarked = false;
+
+  /// Records the visit, but only when the learner can actually see the part:
+  /// the free part, or a paid part once access is confirmed. A locked part
+  /// shows the paywall, and counting it as "studied" inflated the progress
+  /// screen and could push the monotonic "continue where you left off" card
+  /// to a part the user cannot open. While auth is still restoring the
+  /// decision is deferred (see the authProvider listener in build()).
+  void _markViewedIfAllowed() {
+    if (_viewedMarked) return;
+    final auth = ref.read(authProvider);
+    final isFree = widget.partNumber == AppConstants.kFreePartNumber;
+    if (!isFree && (auth.isLoading || !auth.hasAccess)) return;
+    _viewedMarked = true;
+    ref.read(progressProvider.notifier).markPartViewed(widget.partNumber);
   }
 
   /// True for a locked (paid, no access) part — must be checked before EVERY
@@ -233,6 +250,13 @@ class _PartScreenState extends ConsumerState<PartScreen> {
     // still restoring (paid parts look locked). Re-attempt once auth settles
     // or the user gains access mid-session.
     ref.listen(authProvider, (prev, next) {
+      // Access confirmed after the first frame (auth restore / purchase):
+      // record the visit now.
+      if (!_viewedMarked && !next.isLoading && next.hasAccess) {
+        WidgetsBinding.instance.addPostFrameCallback((_) {
+          if (mounted) _markViewedIfAllowed();
+        });
+      }
       if (widget.initialTab == null || _autoOpenDone) return;
       final leftLoading = (prev?.isLoading ?? true) && !next.isLoading;
       final gainedAccess = !(prev?.hasAccess ?? false) && next.hasAccess;
@@ -273,7 +297,8 @@ class _PartScreenState extends ConsumerState<PartScreen> {
       return assetsAsync.whenOrNull(data: hasUrl) ?? isFreePart;
     }
 
-    final isRtl = currentLang == 'ar';
+    // Arabic, Urdu and Persian all read right-to-left.
+    final isRtl = isRtlCourseLang(currentLang);
 
     return Directionality(
       textDirection: isRtl ? TextDirection.rtl : TextDirection.ltr,
@@ -472,10 +497,14 @@ class _PartScreenState extends ConsumerState<PartScreen> {
                         for (var row = 0; row < 3; row++)
                           expand
                               ? Expanded(child: _menuRow(tiles, row))
-                              : SizedBox(height: 108, child: _menuRow(tiles, row)),
+                              : SizedBox(
+                                  height: 108,
+                                  child: _menuRow(tiles, row),
+                                ),
                       ],
                     );
                   }
+
                   if (scroll) {
                     return SingleChildScrollView(
                       padding: const EdgeInsets.fromLTRB(16, 8, 16, 12),
@@ -618,16 +647,14 @@ class _MenuTile extends StatelessWidget {
           child: Container(
             decoration: BoxDecoration(
               borderRadius: BorderRadius.circular(16),
-              border: Border.all(
-                color: AppColors.gold.withValues(alpha: 0.32),
-              ),
+              border: Border.all(color: AppColors.gold.withValues(alpha: 0.32)),
             ),
             child: Column(
               mainAxisAlignment: MainAxisAlignment.center,
               children: [
                 Icon(
                   data.available ? data.icon : Icons.lock_outline_rounded,
-                  color: data.available ? data.color : AppColors.textMuted,
+                  color: data.available ? data.color : AppColors.textReadable,
                   size: 28,
                 ),
                 const SizedBox(height: 8),
@@ -674,286 +701,10 @@ class _Pill extends StatelessWidget {
         maxLines: 1,
         overflow: TextOverflow.ellipsis,
         style: TextStyle(
-          color: faint ? color.withValues(alpha: 0.75) : color,
+          color: AppColors.textOn(color),
           fontSize: 11,
           fontWeight: FontWeight.w500,
           letterSpacing: 0.2,
-        ),
-      ),
-    );
-  }
-}
-
-class _SectionLabel extends StatelessWidget {
-  final String text;
-  final Color color;
-
-  const _SectionLabel({required this.text, required this.color});
-
-  @override
-  Widget build(BuildContext context) {
-    return Row(
-      children: [
-        Container(
-          width: 3,
-          height: 14,
-          decoration: BoxDecoration(
-            color: color,
-            borderRadius: BorderRadius.circular(2),
-          ),
-        ),
-        const SizedBox(width: 8),
-        Text(
-          text,
-          style: TextStyle(
-            color: AppColors.textSecondary,
-            fontSize: 11,
-            fontWeight: FontWeight.w600,
-            letterSpacing: 0.8,
-          ),
-        ),
-      ],
-    );
-  }
-}
-
-/// Full-width hero card for primary assets (Video, Flashcards, Quiz).
-class _AssetHero extends StatelessWidget {
-  final IconData icon;
-  final Color iconColor;
-  final String title;
-  final String subtitle;
-  final String description;
-  final Color accentColor;
-  final bool available;
-  final VoidCallback onTap;
-
-  const _AssetHero({
-    required this.icon,
-    required this.iconColor,
-    required this.title,
-    required this.subtitle,
-    required this.description,
-    required this.accentColor,
-    required this.available,
-    required this.onTap,
-  });
-
-  @override
-  Widget build(BuildContext context) {
-    return AnimatedOpacity(
-      duration: const Duration(milliseconds: 200),
-      opacity: available ? 1.0 : 0.45,
-      child: Material(
-        color: AppColors.card,
-        borderRadius: BorderRadius.circular(16),
-        child: InkWell(
-          onTap: available ? onTap : null,
-          borderRadius: BorderRadius.circular(16),
-          child: Container(
-            decoration: BoxDecoration(
-              borderRadius: BorderRadius.circular(16),
-              border: Border.all(color: AppColors.gold, width: 1),
-            ),
-            child: Stack(
-              children: [
-                // Accent glow
-                Positioned(
-                  left: 0,
-                  top: 0,
-                  bottom: 0,
-                  child: Container(
-                    width: 4,
-                    decoration: BoxDecoration(
-                      color: accentColor,
-                      borderRadius: const BorderRadius.only(
-                        topLeft: Radius.circular(16),
-                        bottomLeft: Radius.circular(16),
-                      ),
-                    ),
-                  ),
-                ),
-                Padding(
-                  padding: const EdgeInsets.fromLTRB(20, 16, 16, 16),
-                  child: Row(
-                    children: [
-                      Container(
-                        width: 52,
-                        height: 52,
-                        decoration: BoxDecoration(
-                          color: iconColor.withValues(alpha: 0.12),
-                          borderRadius: BorderRadius.circular(14),
-                          border: Border.all(
-                            color: iconColor.withValues(alpha: 0.25),
-                          ),
-                        ),
-                        child: Icon(icon, color: iconColor, size: 26),
-                      ),
-                      const SizedBox(width: 14),
-                      Expanded(
-                        child: Column(
-                          crossAxisAlignment: CrossAxisAlignment.start,
-                          children: [
-                            Text(
-                              title,
-                              style: TextStyle(
-                                color: AppColors.textPrimary,
-                                fontSize: 16,
-                                fontWeight: FontWeight.w700,
-                              ),
-                            ),
-                            const SizedBox(height: 2),
-                            Text(
-                              subtitle,
-                              style: TextStyle(
-                                color: AppColors.textSecondary,
-                                fontSize: 12,
-                                fontWeight: FontWeight.w500,
-                              ),
-                            ),
-                            const SizedBox(height: 4),
-                            Text(
-                              description,
-                              maxLines: 2,
-                              overflow: TextOverflow.ellipsis,
-                              style: TextStyle(
-                                color: AppColors.textMuted,
-                                fontSize: 12,
-                              ),
-                            ),
-                          ],
-                        ),
-                      ),
-                      const SizedBox(width: 8),
-                      available
-                          ? ForwardChevronIcon(
-                              color: AppColors.textMuted,
-                              size: 22,
-                            )
-                          : Icon(
-                              Icons.lock_outline_rounded,
-                              color: AppColors.textMuted,
-                              size: 18,
-                            ),
-                    ],
-                  ),
-                ),
-              ],
-            ),
-          ),
-        ),
-      ),
-    );
-  }
-}
-
-/// Compact 2-col card for secondary assets (Audio, Read, Slides, Mindmap).
-class _AssetCard extends StatelessWidget {
-  final IconData icon;
-  final Color iconColor;
-  final String title;
-  final String subtitle;
-  final bool available;
-  final VoidCallback onTap;
-  final String notAvailableLabel;
-
-  const _AssetCard({
-    required this.notAvailableLabel,
-    required this.icon,
-    required this.iconColor,
-    required this.title,
-    required this.subtitle,
-    required this.available,
-    required this.onTap,
-  });
-
-  @override
-  Widget build(BuildContext context) {
-    return AnimatedOpacity(
-      duration: const Duration(milliseconds: 200),
-      opacity: available ? 1.0 : 0.45,
-      child: Material(
-        color: AppColors.card,
-        borderRadius: BorderRadius.circular(14),
-        child: InkWell(
-          onTap: available ? onTap : null,
-          borderRadius: BorderRadius.circular(14),
-          child: Container(
-            padding: const EdgeInsets.all(14),
-            decoration: BoxDecoration(
-              borderRadius: BorderRadius.circular(14),
-              border: Border.all(color: AppColors.gold, width: 1),
-            ),
-            child: Column(
-              crossAxisAlignment: CrossAxisAlignment.start,
-              children: [
-                Row(
-                  mainAxisAlignment: MainAxisAlignment.spaceBetween,
-                  children: [
-                    Container(
-                      width: 40,
-                      height: 40,
-                      decoration: BoxDecoration(
-                        color: iconColor.withValues(alpha: 0.12),
-                        borderRadius: BorderRadius.circular(10),
-                        border: Border.all(
-                          color: iconColor.withValues(alpha: 0.2),
-                        ),
-                      ),
-                      child: Icon(icon, color: iconColor, size: 20),
-                    ),
-                    available
-                        ? ForwardChevronIcon(
-                            color: AppColors.textMuted,
-                            size: 18,
-                          )
-                        : Icon(
-                            Icons.lock_outline_rounded,
-                            color: AppColors.textMuted,
-                            size: 14,
-                          ),
-                  ],
-                ),
-                const SizedBox(height: 12),
-                Text(
-                  title,
-                  style: TextStyle(
-                    color: AppColors.textPrimary,
-                    fontSize: 14,
-                    fontWeight: FontWeight.w700,
-                  ),
-                ),
-                const SizedBox(height: 2),
-                Text(
-                  subtitle,
-                  style: TextStyle(
-                    color: AppColors.textMuted,
-                    fontSize: 11,
-                  ),
-                ),
-                if (!available) ...[
-                  const SizedBox(height: 6),
-                  Container(
-                    padding: const EdgeInsets.symmetric(
-                      horizontal: 6,
-                      vertical: 3,
-                    ),
-                    decoration: BoxDecoration(
-                      color: AppColors.textMuted.withValues(alpha: 0.1),
-                      borderRadius: BorderRadius.circular(6),
-                    ),
-                    child: Text(
-                      notAvailableLabel,
-                      style: TextStyle(
-                        color: AppColors.textMuted,
-                        fontSize: 10,
-                      ),
-                    ),
-                  ),
-                ],
-              ],
-            ),
-          ),
         ),
       ),
     );
@@ -1049,7 +800,7 @@ class _PaywallScreen extends StatelessWidget {
                             context.push(isLoggedIn ? '/pricing' : '/landing'),
                         style: ElevatedButton.styleFrom(
                           backgroundColor: AppColors.gold,
-                          foregroundColor: Colors.black,
+                          foregroundColor: AppColors.onGold,
                           padding: const EdgeInsets.symmetric(vertical: 16),
                           shape: RoundedRectangleBorder(
                             borderRadius: BorderRadius.circular(12),
@@ -1083,175 +834,6 @@ class _PaywallScreen extends StatelessWidget {
   }
 }
 
-// ── Continue CTA (Part 1 → unlock) ───────────────────────────────────────────
-
-class _ContinueCTA extends ConsumerWidget {
-  final bool isLoggedIn;
-  final String lang;
-  const _ContinueCTA({required this.isLoggedIn, required this.lang});
-
-  @override
-  Widget build(BuildContext context, WidgetRef ref) {
-    final paywall = isLoggedIn ? '/pricing' : '/landing';
-    final storePrice = ref
-        .watch(iapProvider)
-        .productForPlan(AppConstants.iapMonthlyIndividual)
-        ?.price;
-    final body = storePrice == null
-        ? t(lang, 'unlockFullAccessBodyPlain')
-        : tWithStorePrice(lang, 'unlockFullAccessBody', storePrice);
-    return Container(
-      padding: const EdgeInsets.all(20),
-      decoration: BoxDecoration(
-        color: AppColors.goldFaded,
-        borderRadius: BorderRadius.circular(16),
-        border: Border.all(color: AppColors.gold.withValues(alpha: 0.30)),
-      ),
-      child: Column(
-        crossAxisAlignment: CrossAxisAlignment.stretch,
-        children: [
-          Text(
-            tv(lang, 'continueFullCourse', {'n': PARTS.length}),
-            style: TextStyle(
-              color: AppColors.textPrimary,
-              fontSize: 17,
-              fontWeight: FontWeight.w700,
-              height: 1.25,
-            ),
-            textAlign: TextAlign.center,
-          ),
-          const SizedBox(height: 10),
-          Text(
-            body,
-            style: TextStyle(
-              color: AppColors.textSecondary,
-              fontSize: 13,
-              height: 1.55,
-            ),
-            textAlign: TextAlign.center,
-          ),
-          const SizedBox(height: 18),
-          ElevatedButton(
-            // pushReplacement (not push) — this and Landing's "Watch Part 1"
-            // preview CTA form a two-screen loop; a plain push here would
-            // grow the back stack forever if a logged-out user bounces
-            // between the two.
-            onPressed: () => context.pushReplacement(paywall),
-            style: ElevatedButton.styleFrom(
-              backgroundColor: AppColors.gold,
-              foregroundColor: Colors.black,
-              padding: const EdgeInsets.symmetric(vertical: 14),
-              shape: RoundedRectangleBorder(
-                borderRadius: BorderRadius.circular(12),
-              ),
-              elevation: 0,
-            ),
-            child: Text(
-              t(lang, 'unlockFullAccess'),
-              style: const TextStyle(fontSize: 15, fontWeight: FontWeight.w700),
-            ),
-          ),
-        ],
-      ),
-    );
-  }
-}
-
-// ── Up Next card ──────────────────────────────────────────────────────────────
-
-class _UpNextCard extends StatelessWidget {
-  final int partNumber;
-  final String lang;
-  const _UpNextCard({required this.partNumber, required this.lang});
-
-  @override
-  Widget build(BuildContext context) {
-    final next = PARTS.firstWhere(
-      (p) => p.partNumber == partNumber + 1,
-      orElse: () => PARTS.last,
-    );
-    final color = AppColors.forEra(next.era);
-
-    return Material(
-      color: AppColors.card,
-      borderRadius: BorderRadius.circular(16),
-      child: InkWell(
-        onTap: () => context.pushReplacement('/part/${next.partNumber}'),
-        borderRadius: BorderRadius.circular(16),
-        child: Container(
-          padding: const EdgeInsets.all(16),
-          decoration: BoxDecoration(
-            borderRadius: BorderRadius.circular(16),
-            border: Border.all(color: AppColors.border),
-          ),
-          child: Row(
-            children: [
-              Container(
-                width: 44,
-                height: 44,
-                decoration: BoxDecoration(
-                  color: color.withValues(alpha: 0.14),
-                  borderRadius: BorderRadius.circular(12),
-                  border: Border.all(color: color.withValues(alpha: 0.3)),
-                ),
-                child: Center(
-                  child: Text(
-                    '${next.partNumber}',
-                    style: TextStyle(
-                      color: color,
-                      fontSize: 15,
-                      fontWeight: FontWeight.w800,
-                    ),
-                  ),
-                ),
-              ),
-              const SizedBox(width: 14),
-              Expanded(
-                child: Column(
-                  crossAxisAlignment: CrossAxisAlignment.start,
-                  children: [
-                    Text(
-                      t(lang, 'upNext'),
-                      style: TextStyle(
-                        color: AppColors.textMuted,
-                        fontSize: 11,
-                        letterSpacing: 0.5,
-                      ),
-                    ),
-                    const SizedBox(height: 2),
-                    Text(
-                      next.localizedTitle(lang),
-                      style: TextStyle(
-                        color: AppColors.textPrimary,
-                        fontSize: 14,
-                        fontWeight: FontWeight.w600,
-                      ),
-                      maxLines: 1,
-                      overflow: TextOverflow.ellipsis,
-                    ),
-                    const SizedBox(height: 2),
-                    Text(
-                      next.localizedSubtitle(lang),
-                      style: TextStyle(
-                        color: AppColors.textMuted,
-                        fontSize: 12,
-                      ),
-                      maxLines: 1,
-                      overflow: TextOverflow.ellipsis,
-                    ),
-                  ],
-                ),
-              ),
-              const SizedBox(width: 8),
-              ForwardChevronIcon(color: AppColors.gold, size: 16),
-            ],
-          ),
-        ),
-      ),
-    );
-  }
-}
-
 // ── Part navigation bar ───────────────────────────────────────────────────────
 
 class _PartNavBar extends StatelessWidget {
@@ -1268,7 +850,8 @@ class _PartNavBar extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final isFreeSample = partNumber == AppConstants.kFreePartNumber && !hasAccess;
+    final isFreeSample =
+        partNumber == AppConstants.kFreePartNumber && !hasAccess;
     final paywall = isLoggedIn ? '/pricing' : '/landing';
 
     return Container(
@@ -1302,12 +885,16 @@ class _PartNavBar extends StatelessWidget {
                   mainAxisAlignment: MainAxisAlignment.center,
                   mainAxisSize: MainAxisSize.min,
                   children: [
-                    Text(
-                      t(lang, 'getTheFullCourse'),
-                      style: TextStyle(
-                        fontWeight: FontWeight.w700,
-                        fontSize: 15,
-                        color: AppColors.onGold,
+                    Flexible(
+                      child: Text(
+                        t(lang, 'getTheFullCourse'),
+                        maxLines: 1,
+                        overflow: TextOverflow.ellipsis,
+                        style: TextStyle(
+                          fontWeight: FontWeight.w700,
+                          fontSize: 15,
+                          color: AppColors.onGold,
+                        ),
                       ),
                     ),
                     const SizedBox(width: 6),
@@ -1322,7 +909,11 @@ class _PartNavBar extends StatelessWidget {
                 onPressed: () =>
                     context.pushReplacement('/part/${partNumber - 1}'),
                 icon: const BackIcon(size: 14),
-                label: Text(tv(lang, 'partN', {'n': partNumber - 1})),
+                label: Text(
+                  tv(lang, 'partN', {'n': partNumber - 1}),
+                  maxLines: 1,
+                  overflow: TextOverflow.ellipsis,
+                ),
                 style: OutlinedButton.styleFrom(
                   foregroundColor: AppColors.textSecondary,
                   side: BorderSide(color: AppColors.border),
@@ -1363,12 +954,16 @@ class _PartNavBar extends StatelessWidget {
                   mainAxisAlignment: MainAxisAlignment.center,
                   mainAxisSize: MainAxisSize.min,
                   children: [
-                    Text(
-                      tv(lang, 'partN', {'n': partNumber + 1}),
-                      style: TextStyle(
-                        fontWeight: FontWeight.w700,
-                        fontSize: 15,
-                        color: AppColors.onGold,
+                    Flexible(
+                      child: Text(
+                        tv(lang, 'partN', {'n': partNumber + 1}),
+                        maxLines: 1,
+                        overflow: TextOverflow.ellipsis,
+                        style: TextStyle(
+                          fontWeight: FontWeight.w700,
+                          fontSize: 15,
+                          color: AppColors.onGold,
+                        ),
                       ),
                     ),
                     const SizedBox(width: 6),

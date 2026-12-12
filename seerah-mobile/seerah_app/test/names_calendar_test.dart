@@ -34,6 +34,14 @@ final _keys = [
   'hijriEidFitr',
   'hijriArafah',
   'hijriEidAdha',
+  'hijriThreeHolyMonths',
+  'hijriMiraj',
+  'hijriBaraah',
+  'hijriQadr',
+  'hijriEidEve',
+  'mosquesNearby',
+  'monthGlance',
+  'monthHolyNights',
   for (var month = 1; month <= 12; month++) 'hijriMonth$month',
 ];
 
@@ -128,10 +136,7 @@ void main() {
       2,
     ]);
     // Vowel marks do not hide the name.
-    expect(
-      namesInArabic('الرَّحْمَٰنِ').map((n) => n.number),
-      [1],
-    );
+    expect(namesInArabic('الرَّحْمَٰنِ').map((n) => n.number), [1]);
     // A longer word is not a shorter name.
     expect(arabicContainsName('الوالي', 'الولي'), isFalse);
     expect(arabicContainsName('المالك', 'الملك'), isFalse);
@@ -163,9 +168,13 @@ void main() {
   test('coming dates stay on or after today', () {
     final today = DateTime(2026, 12, 3);
     for (final occasion in kHijriOccasions) {
-      final when = nextHijriOccasion(today, occasion, 0);
+      final when = nextHijriOccasion(today, occasion, 0).when;
       expect(when.isBefore(today), isFalse, reason: occasion.nameKey);
-      final shown = hijriOn(when, 0);
+      // A night starts the evening before the day it is named for.
+      final named = occasion.evening
+          ? DateTime(when.year, when.month, when.day + 1)
+          : when;
+      final shown = hijriOn(named, 0);
       expect(shown.hMonth, occasion.month);
       expect(shown.hDay, occasion.day);
     }
@@ -179,7 +188,9 @@ void main() {
     expect(PrayerSettings.fromJson(const {}).periodMode, isFalse);
   });
 
-  testWidgets('the names list fits, searches, and opens a name', (tester) async {
+  testWidgets('the names list fits, searches, and opens a name', (
+    tester,
+  ) async {
     for (final lang in ['en', 'ar']) {
       for (final size in const [Size(320, 568), Size(412, 915)]) {
         tester.view.physicalSize = size;
@@ -197,7 +208,10 @@ void main() {
         await _settle(tester);
         expect(find.text(t(lang, 'namesOfAllah')), findsOneWidget);
 
-        await tester.enterText(find.byKey(const ValueKey('names-search')), 'rahman');
+        await tester.enterText(
+          find.byKey(const ValueKey('names-search')),
+          'rahman',
+        );
         await _settle(tester);
         expect(find.byKey(const ValueKey('allah-name-1')), findsOneWidget);
         expect(find.byKey(const ValueKey('allah-name-3')), findsNothing);

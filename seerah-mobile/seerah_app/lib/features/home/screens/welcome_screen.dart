@@ -162,7 +162,7 @@ class _WelcomeScreenState extends ConsumerState<WelcomeScreen> {
                         t(lang, 'welcomeTitleLine1'),
                         overflow: TextOverflow.ellipsis,
                         style: TextStyle(
-                          color: AppColors.textMuted,
+                          color: AppColors.textReadable,
                           fontSize: 13,
                           fontWeight: FontWeight.w600,
                           letterSpacing: 0.2,
@@ -178,7 +178,7 @@ class _WelcomeScreenState extends ConsumerState<WelcomeScreen> {
                       child: Text(
                         t(lang, 'welcomeReturning'),
                         style: TextStyle(
-                          color: AppColors.textMuted,
+                          color: AppColors.textReadable,
                           fontSize: 13,
                         ),
                       ),
@@ -217,7 +217,7 @@ class _WelcomeScreenState extends ConsumerState<WelcomeScreen> {
                                   child: Text(
                                     t(lang, 'welcomeCourseHeadline'),
                                     style: TextStyle(
-                                      color: AppColors.gold,
+                                      color: AppColors.goldText,
                                       fontSize: 12,
                                       fontWeight: FontWeight.w700,
                                       letterSpacing: 0.3,
@@ -311,7 +311,7 @@ class _WelcomeScreenState extends ConsumerState<WelcomeScreen> {
                           },
                           style: ElevatedButton.styleFrom(
                             backgroundColor: AppColors.gold,
-                            foregroundColor: Colors.black,
+                            foregroundColor: AppColors.onGold,
                             padding: const EdgeInsets.symmetric(vertical: 17),
                             shape: RoundedRectangleBorder(
                               borderRadius: BorderRadius.circular(14),
@@ -374,7 +374,7 @@ class _WelcomeScreenState extends ConsumerState<WelcomeScreen> {
                           t(lang, 'welcomeAlreadyAccess'),
                           style: TextStyle(
                             fontSize: 13,
-                            color: AppColors.textMuted,
+                            color: AppColors.textReadable,
                           ),
                         ),
                       ),
@@ -402,7 +402,7 @@ class _WelcomeScreenState extends ConsumerState<WelcomeScreen> {
                           : TextButton(
                               onPressed: _restore,
                               style: TextButton.styleFrom(
-                                foregroundColor: AppColors.textMuted,
+                                foregroundColor: AppColors.textReadable,
                               ),
                               child: Text(
                                 t(lang, 'welcomeRestore'),
@@ -474,7 +474,7 @@ class _FeatureRow extends StatelessWidget {
                 Text(
                   detail,
                   style: TextStyle(
-                    color: AppColors.textMuted,
+                    color: AppColors.textReadable,
                     fontSize: 11.5,
                   ),
                 ),

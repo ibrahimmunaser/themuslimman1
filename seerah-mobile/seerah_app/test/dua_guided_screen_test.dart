@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:seerah_app/features/dua_library/screens/dua_guided_screen.dart';
+import 'package:seerah_app/features/iman_heart/iman_heart_celebration.dart';
 import 'package:seerah_app/features/iman_heart/iman_heart_widgets.dart';
 import 'package:seerah_app/features/salah/models/dua.dart';
 
@@ -74,27 +75,6 @@ void main() {
     expect(_scrollable(tester).position.pixels, greaterThan(a));
   });
 
-  testWidgets('Pause holds the words and Resume sets them going again', (
-    tester,
-  ) async {
-    await _open(tester, 15);
-    for (var i = 0; i < 8; i++) {
-      await tester.pump(const Duration(milliseconds: 500));
-    }
-    await tester.tap(find.byIcon(Icons.pause_rounded));
-    await tester.pump();
-    final held = _scrollable(tester).position.pixels;
-    for (var i = 0; i < 6; i++) {
-      await tester.pump(const Duration(milliseconds: 500));
-    }
-    expect(_scrollable(tester).position.pixels, held);
-    await tester.tap(find.byIcon(Icons.play_arrow_rounded));
-    for (var i = 0; i < 8; i++) {
-      await tester.pump(const Duration(milliseconds: 500));
-    }
-    expect(_scrollable(tester).position.pixels, greaterThan(held));
-  });
-
   testWidgets('a finger on the screen stops the glide', (tester) async {
     await _open(tester, 15);
     for (var i = 0; i < 8; i++) {
@@ -111,79 +91,90 @@ void main() {
     await tester.pump();
   });
 
-  testWidgets('the heart fills as the du\'as go by and is full at the end', (
-    tester,
-  ) async {
+  testWidgets('the heart fills as the du\'as go by', (tester) async {
     await _open(tester, 15);
+    expect(find.byType(FilledButton), findsNothing);
+    expect(find.byType(OutlinedButton), findsNothing);
     var previous = _level(tester);
-    for (var i = 0; i < 14 && _level(tester) < 1; i++) {
-      await tester.tap(find.byType(FilledButton));
+    final position = _scrollable(tester).position;
+    for (var step = 1; step <= 4; step++) {
+      position.jumpTo(position.maxScrollExtent * step / 10);
       await _settle(tester);
-      await tester.pump(const Duration(seconds: 1));
       final now = _level(tester);
-      expect(now, greaterThanOrEqualTo(previous), reason: 'step $i');
+      expect(now, greaterThanOrEqualTo(previous), reason: 'step $step');
       previous = now;
     }
-    expect(_level(tester), 1.0);
+    expect(_level(tester), greaterThan(1 / 15));
+    expect(find.byType(DuaGuidedScreen), findsOneWidget);
     expect(tester.takeException(), isNull);
   });
 
-  testWidgets('the last du\'a stops the glide and Done closes', (tester) async {
+  testWidgets('the walk closes once the heart is full', (tester) async {
     await _open(tester, 4);
     final position = _scrollable(tester).position;
     position.jumpTo(position.maxScrollExtent);
-    await _settle(tester);
+    await tester.pump();
+    await tester.pump(const Duration(milliseconds: 900));
     expect(_level(tester), 1.0);
-    // Nothing more to pause once the last du'a is reached.
-    expect(find.byIcon(Icons.pause_rounded), findsNothing);
-    expect(find.byIcon(Icons.play_arrow_rounded), findsNothing);
-    await tester.tap(find.byType(FilledButton));
+    expect(find.byType(DuaGuidedScreen), findsOneWidget);
+    expect(find.byType(HeartFullCelebration), findsNothing);
+    // The full-heart moment plays first.
+    await tester.pump(const Duration(milliseconds: 400));
+    await tester.pump();
+    expect(find.byType(HeartFullCelebration), findsOneWidget);
+    await tester.pump(const Duration(seconds: 3));
+    expect(find.byType(DuaGuidedScreen), findsOneWidget);
+    await tester.pump(const Duration(seconds: 3));
     await tester.pumpAndSettle();
     expect(find.byType(DuaGuidedScreen), findsNothing);
   });
 
-  testWidgets('Previous goes back up and lowers the heart', (tester) async {
-    await _open(tester, 15);
-    await tester.tap(find.byType(FilledButton));
-    await _settle(tester);
-    await tester.tap(find.byType(FilledButton));
-    await _settle(tester);
-    await tester.pump(const Duration(seconds: 1));
-    final far = _scrollable(tester).position.pixels;
-    final high = _level(tester);
-    await tester.tap(find.byType(OutlinedButton));
-    await _settle(tester);
-    await tester.pump(const Duration(seconds: 1));
-    expect(_scrollable(tester).position.pixels, lessThan(far));
-    expect(_level(tester), lessThan(high));
+  testWidgets('own words: the heart fills, the moment plays, it closes', (
+    tester,
+  ) async {
+    await tester.pumpWidget(
+      ProviderScope(
+        child: MaterialApp(
+          home: Builder(
+            builder: (context) => TextButton(
+              onPressed: () => Navigator.of(context).push(
+                MaterialPageRoute(
+                  builder: (_) => const DuaOwnWordsScreen(seconds: 10),
+                ),
+              ),
+              child: const Text('open'),
+            ),
+          ),
+        ),
+      ),
+    );
+    await tester.tap(find.text('open'));
+    await tester.pump();
+    await tester.pump(const Duration(milliseconds: 500));
+    await tester.pump(const Duration(seconds: 5));
+    expect(_level(tester), closeTo(0.5, 0.1));
+    expect(find.byType(HeartFullCelebration), findsNothing);
+    await tester.pump(const Duration(seconds: 5));
+    await tester.pump(const Duration(milliseconds: 800));
+    await tester.pump();
+    expect(find.byType(HeartFullCelebration), findsOneWidget);
+    // A tap ends it early and the screen closes.
+    await tester.tap(find.byType(HeartFullCelebration));
+    await tester.pump(const Duration(milliseconds: 400));
+    await tester.pumpAndSettle();
+    expect(find.byType(DuaOwnWordsScreen), findsNothing);
   });
 
-  testWidgets('Own words keeps the place and returns to it', (tester) async {
+  testWidgets('scrolling back lowers the heart', (tester) async {
     await _open(tester, 15);
-    await tester.tap(find.byType(FilledButton));
+    final position = _scrollable(tester).position;
+    position.jumpTo(position.maxScrollExtent * 0.45);
     await _settle(tester);
-    final at = _scrollable(tester).position.pixels;
-    await tester.tap(find.byType(TextButton).first);
-    await tester.pump();
-    // The one heart moves to the middle and grows; the small one is gone.
-    expect(find.byType(LivingHeart), findsOneWidget);
-    expect(
-      tester.widget<LivingHeart>(find.byType(LivingHeart)).size,
-      greaterThan(150),
-    );
-    await tester.pump(const Duration(seconds: 1));
-    final shown = RegExp(
-      r'(\d+) / 15',
-    ).firstMatch(find.textContaining(' / 15').evaluate().first.toString());
-    expect(shown, isNotNull);
-    expect(_level(tester), closeTo(int.parse(shown!.group(1)!) / 15, 1e-9));
-    await tester.tap(find.byType(TextButton).first);
-    await tester.pump();
-    expect(find.byType(LivingHeart), findsOneWidget);
-    expect(
-      tester.widget<LivingHeart>(find.byType(LivingHeart)).size,
-      lessThan(100),
-    );
-    expect(_scrollable(tester).position.pixels, closeTo(at, 1));
+    final far = position.pixels;
+    final high = _level(tester);
+    position.jumpTo(position.maxScrollExtent * 0.05);
+    await _settle(tester);
+    expect(position.pixels, lessThan(far));
+    expect(_level(tester), lessThan(high));
   });
 }

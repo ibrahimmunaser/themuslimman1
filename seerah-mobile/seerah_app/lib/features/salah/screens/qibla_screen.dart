@@ -115,7 +115,9 @@ class _QiblaScreenState extends State<QiblaScreen> {
           : FlutterCompass.events?.map((e) => e.heading),
       builder: (context, snapshot) {
         final reported = snapshot.data;
-        final heading = reported == null ? null : _trueHeading(reported, lat, lng);
+        final heading = reported == null
+            ? null
+            : _trueHeading(reported, lat, lng);
 
         if (snapshot.connectionState == ConnectionState.waiting) {
           return const Center(child: CircularProgressIndicator());
@@ -305,11 +307,7 @@ class _InfoCard extends StatelessWidget {
     return Container(
       padding: const EdgeInsets.all(20),
       decoration: BoxDecoration(
-        gradient: LinearGradient(
-          begin: Alignment.topLeft,
-          end: Alignment.bottomRight,
-          colors: [AppColors.surface, AppColors.gold],
-        ),
+        gradient: AppColors.bannerGradient,
         borderRadius: BorderRadius.circular(20),
       ),
       child: Column(
@@ -494,5 +492,6 @@ class _DialPainter extends CustomPainter {
 
   @override
   bool shouldRepaint(covariant _DialPainter oldDelegate) =>
-      oldDelegate.rtl != rtl || oldDelegate.cardinals.join() != cardinals.join();
+      oldDelegate.rtl != rtl ||
+      oldDelegate.cardinals.join() != cardinals.join();
 }

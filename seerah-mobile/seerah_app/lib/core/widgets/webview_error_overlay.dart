@@ -16,11 +16,7 @@ class WebViewErrorOverlay extends ConsumerWidget {
   final VoidCallback onRetry;
   final String? message;
 
-  const WebViewErrorOverlay({
-    super.key,
-    required this.onRetry,
-    this.message,
-  });
+  const WebViewErrorOverlay({super.key, required this.onRetry, this.message});
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {
@@ -37,7 +33,11 @@ class WebViewErrorOverlay extends ConsumerWidget {
           Text(
             message ?? t(lang, 'couldntLoadPage'),
             textAlign: TextAlign.center,
-            style: TextStyle(color: AppColors.textSecondary, fontSize: 14, height: 1.4),
+            style: TextStyle(
+              color: AppColors.textSecondary,
+              fontSize: 14,
+              height: 1.4,
+            ),
           ),
           const SizedBox(height: 20),
           OutlinedButton.icon(

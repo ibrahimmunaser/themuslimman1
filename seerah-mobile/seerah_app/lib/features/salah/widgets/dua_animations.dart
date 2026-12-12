@@ -191,6 +191,10 @@ class DuaPalette {
   /// Transliteration: between [muted] and [text].
   Color get quiet => Color.lerp(muted, text, 0.25)!;
 
+  /// The colour the glass heart fills with: the same light gold used for
+  /// the body of the liquid, lighter than [accent].
+  Color get heartFill => Color.lerp(accent, bright, 0.55)!;
+
   /// How strongly soft glows are drawn. They are light on a dark page but
   /// a tint on a light one, where full strength would look smudged.
   double get glowStrength => isDark ? 1 : 0.55;
@@ -268,6 +272,7 @@ class DuaSceneBackground extends StatefulWidget {
     this.domeTop,
     this.domeStrength = 1,
     this.glow = 1,
+    this.calm = false,
   });
 
   final DuaPalette palette;
@@ -282,6 +287,10 @@ class DuaSceneBackground extends StatefulWidget {
 
   /// 0..1 strength of the soft glow behind the middle of the scene.
   final double glow;
+
+  /// A calmer scene: a few soft gold particles, no praying hands and no
+  /// floating hearts, so nothing competes with the words.
+  final bool calm;
 
   /// 0..1 strength of the hands and dust. Lowered when du'a text is shown
   /// over the scene so the text stays easy to read.
@@ -301,6 +310,7 @@ class _DuaSceneBackgroundState extends State<DuaSceneBackground>
   late final List<_Hand> _hands;
   late final List<_Heart> _hearts;
   late final List<_Sparkle> _sparkles;
+  late final List<_Sparkle> _calmSparkles = _sparkles.take(18).toList();
 
   @override
   void initState() {
@@ -356,9 +366,9 @@ class _DuaSceneBackgroundState extends State<DuaSceneBackground>
             child: CustomPaint(
               painter: _SkyPainter(
                 palette: widget.palette,
-                hands: _hands,
-                hearts: _hearts,
-                sparkles: _sparkles,
+                hands: widget.calm ? const [] : _hands,
+                hearts: widget.calm ? const [] : _hearts,
+                sparkles: widget.calm ? _calmSparkles : _sparkles,
                 seconds: _clock.seconds,
                 intensity: widget.intensity,
                 textZones: widget.textZones,

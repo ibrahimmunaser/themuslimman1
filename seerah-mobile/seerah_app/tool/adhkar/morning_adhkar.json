@@ -1,0 +1,760 @@
+{
+  "items": [
+    {
+      "id": "kursi",
+      "title": "Ayat al-Kursi",
+      "parts": [
+        {
+          "id": "kursi",
+          "count": 1,
+          "arabic": "ٱللَّهُ لَآ إِلَٰهَ إِلَّا هُوَ ٱلْحَىُّ ٱلْقَيُّومُ ۚ لَا تَأْخُذُهُۥ سِنَةٌۭ وَلَا نَوْمٌۭ ۚ لَّهُۥ مَا فِى ٱلسَّمَٰوَٰتِ وَمَا فِى ٱلْأَرْضِ ۗ مَن ذَا ٱلَّذِى يَشْفَعُ عِندَهُۥٓ إِلَّا بِإِذْنِهِۦ ۚ يَعْلَمُ مَا بَيْنَ أَيْدِيهِمْ وَمَا خَلْفَهُمْ ۖ وَلَا يُحِيطُونَ بِشَىْءٍۢ مِّنْ عِلْمِهِۦٓ إِلَّا بِمَا شَآءَ ۚ وَسِعَ كُرْسِيُّهُ ٱلسَّمَٰوَٰتِ وَٱلْأَرْضَ ۖ وَلَا يَـُٔودُهُۥ حِفْظُهُمَا ۚ وَهُوَ ٱلْعَلِىُّ ٱلْعَظِيمُ",
+          "quran": true,
+          "quranVerses": [
+            {
+              "number": 1,
+              "globalNumber": 262,
+              "arabic": "ٱللَّهُ لَآ إِلَٰهَ إِلَّا هُوَ ٱلْحَىُّ ٱلْقَيُّومُ ۚ لَا تَأْخُذُهُۥ سِنَةٌۭ وَلَا نَوْمٌۭ ۚ لَّهُۥ مَا فِى ٱلسَّمَٰوَٰتِ وَمَا فِى ٱلْأَرْضِ ۗ مَن ذَا ٱلَّذِى يَشْفَعُ عِندَهُۥٓ إِلَّا بِإِذْنِهِۦ ۚ يَعْلَمُ مَا بَيْنَ أَيْدِيهِمْ وَمَا خَلْفَهُمْ ۖ وَلَا يُحِيطُونَ بِشَىْءٍۢ مِّنْ عِلْمِهِۦٓ إِلَّا بِمَا شَآءَ ۚ وَسِعَ كُرْسِيُّهُ ٱلسَّمَٰوَٰتِ وَٱلْأَرْضَ ۖ وَلَا يَـُٔودُهُۥ حِفْظُهُمَا ۚ وَهُوَ ٱلْعَلِىُّ ٱلْعَظِيمُ"
+            }
+          ],
+          "translations": {
+            "en": "Allah - there is no deity except Him, the Ever-Living, the Sustainer of [all] existence. Neither drowsiness overtakes Him nor sleep. To Him belongs whatever is in the heavens and whatever is on the earth. Who is it that can intercede with Him except by His permission? He knows what is [presently] before them and what will be after them, and they encompass not a thing of His knowledge except for what He wills. His Kursi extends over the heavens and the earth, and their preservation tires Him not. And He is the Most High, the Most Great.",
+            "fr": "Allah! Point de divinité à part Lui, le Vivant, Celui qui subsiste par lui-même «Al-Qayyûm». Ni somnolence ni sommeil ne Le saisissent. A Lui appartient tout ce qui est dans les cieux et sur la terre. Qui peut intercéder auprès de Lui sans Sa permission? Il connaît leur passé et leur futur. Et, de Sa science, ils n'embrassent que ce qu'Il veut. Son Trône «Kursiy», déborde les cieux et la terre, dont la garde ne Lui coûte aucune peine. Et Il est le Très Haut, le Très Grand.",
+            "id": "Allah, tidak ada Tuhan (yang berhak disembah) melainkan Dia Yang Hidup kekal lagi terus menerus mengurus (makhluk-Nya); tidak mengantuk dan tidak tidur. Kepunyaan-Nya apa yang di langit dan di bumi. Tiada yang dapat memberi syafa'at di sisi Allah tanpa izin-Nya? Allah mengetahui apa-apa yang di hadapan mereka dan di belakang mereka, dan mereka tidak mengetahui apa-apa dari ilmu Allah melainkan apa yang dikehendaki-Nya. Kursi Allah meliputi langit dan bumi. Dan Allah tidak merasa berat memelihara keduanya, dan Allah Maha Tinggi lagi Maha Besar.",
+            "ms": "Allah, tiada Tuhan (yang berhak disembah) melainkan Dia, Yang Tetap hidup, Yang Kekal selama-lamanya mentadbirkan (sekalian makhlukNya). Yang tidak mengantuk usahkan tidur. Yang memiliki segala yang ada di langit dan yang ada di bumi. Tiada sesiapa yang dapat memberi syafaat (pertolongan) di sisiNya melainkan dengan izinNya. yang mengetahui apa yang ada di hadapan mereka dan apa yang ada di belakang mereka, sedang mereka tidak mengetahui sesuatu pun dari (kandungan) ilmu Allah melainkan apa yang Allah kehendaki (memberitahu kepadanya). Luasnya Kursi Allah (ilmuNya dan kekuasaanNya) meliputi langit dan bumi; dan tiadalah menjadi keberatan kepada Allah menjaga serta memelihara keduanya. Dan Dia lah Yang Maha Tinggi (darjat kemuliaanNya), lagi Maha Besar (kekuasaanNya)",
+            "zh": "真主，除他外绝无应受崇拜的；他是永生不灭的，是维护万物的；瞌睡不能侵犯他，睡眠不能克服他；天地万物都是他的；不经他的许可，谁能在他那里替人说情呢？他知道他们面前的事，和他们身後的事；除他所启示的外，他们绝不能窥测他的玄妙；他的知觉，包罗天地。天地的维持，不能使他疲倦。他确是至尊的，确是至大的。",
+            "ru": "Аллах - нет божества, кроме Него, Живого, Вседержителя. Им не овладевают ни дремота, ни сон. Ему принадлежит то, что на небесах, и то, что на земле. Кто станет заступаться перед Ним без Его дозволения? Он знает их будущее и прошлое. Они постигают из Его знания только то, что Он пожелает. Его Престол (Подножие Трона) объемлет небеса и землю, и не тяготит Его оберегание их. Он - Возвышенный, Великий.",
+            "sw": "Mwenyezi Mungu - hapana mungu ila Yeye Aliye hai, Msimamia mambo yote milele. Hashikwi na usingizi wala kulala. Ni vyake pekee vyote viliomo mbinguni na duniani. Ni nani huyo awezaye kuombea mbele yake bila ya idhini yake? Anayajua yaliyo mbele yao na yaliyo nyuma yao; wala wao hawajui chochote katika vilio katika ujuzi wake, ila kwa atakalo mwenyewe. Enzi yake imetanda mbinguni na duniani; na wala haemewi na kuvilinda hivyo. Na Yeye ndiye aliye juu, na ndiye Mkuu.",
+            "es": "¡Alá! No hay más dios que El. el Viviente, el Subsistente. Ni la somnolencia ni el sueño se apoderan de Él. Suyo es lo que está en los cielos y en la tierra. ¿Quién podrá interceder ante Él si no es con Su permiso? Conoce su pasado y su futuro, mientras que ellos no abarcan nada de Su ciencia, excepto lo que Él quiere. Su Trono se extiende sobre los cielos y sobre la tierra y su conservación no le resulta onerosa. Él es el Altísimo, el Grandioso.",
+            "de": "Allah - es gibt keinen Gott außer Ihm, dem Lebendigen und Beständigen. Ihn überkommt weder Schlummer noch Schlaf. Ihm gehört (alles), was in den Himmeln und was auf der Erde ist. Wer ist es denn, der bei Ihm Fürsprache einlegen könnte - außer mit Seiner Erlaubnis? Er weiß, was vor ihnen und was hinter ihnen liegt, sie aber umfassen nichts von Seinem Wissen - außer, was Er will. Sein Thronschemel umfaßt die Himmel und die Erde, und ihre Behütung beschwert Ihn nicht. Er ist der Erhabene und Allgewaltige.",
+            "tr": "Allah, O'ndan başka tanrı olmayan, kendisini uyuklama ve uyku tutmayan, diri, her an yaratıklarını gözetip durandır. Göklerde olan ve yerde olan ancak O'nundur. O'nun izni olmadan katında şefaat edecek kimdir? Onların işlediklerini ve işleyeceklerini bilir, dilediğinden başka ilminden hiçbir şeyi kavrayamazlar. Hükümranlığı gökleri ve yeri kaplamıştır, onların gözetilmesi O'na ağır gelmez. O yücedir, büyüktür.",
+            "hi": "ख़ुदा ही वो ज़ाते पाक है कि उसके सिवा कोई माबूद नहीं (वह) ज़िन्दा है (और) सारे जहान का संभालने वाला है उसको न ऊँघ आती है न नींद जो कुछ आसमानो में है और जो कुछ ज़मीन में है (गरज़ सब कुछ) उसी का है कौन ऐसा है जो बग़ैर उसकी इजाज़त के उसके पास किसी की सिफ़ारिश करे जो कुछ उनके सामने मौजूद है (वह) और जो कुछ उनके पीछे (हो चुका) है (खुदा सबको) जानता है और लोग उसके इल्म में से किसी चीज़ पर भी अहाता नहीं कर सकते मगर वह जिसे जितना चाहे (सिखा दे) उसकी कुर्सी सब आसमानॊं और ज़मीनों को घेरे हुये है और उन दोनों (आसमान व ज़मीन) की निगेहदाश्त उसपर कुछ भी मुश्किल नहीं और वह आलीशान बुजुर्ग़ मरतबा है",
+            "ur": "خدا (وہ معبود برحق ہے کہ) اس کے سوا کوئی عبادت کے لائق نہیں زندہ ہمیشہ رہنے والا اسے نہ اونگھ آتی ہے نہ نیند جو کچھ آسمانوں میں اور جو کچھ زمین میں ہیں سب اسی کا ہے کون ہے جو اس کی اجازت کے بغیر اس سے (کسی کی) سفارش کر سکے جو کچھ لوگوں کے روبرو ہو رہا ہے اور جو کچھ ان کے پیچھے ہوچکا ہے اسے سب معلوم ہے اور وہ اس کی معلومات میں سے کسی چیز پر دسترس حاصل نہیں کر سکتے ہاں جس قدر وہ چاہتا ہے (اسی قدر معلوم کرا دیتا ہے) اس کی بادشاہی (اور علم) آسمان اور زمین سب پر حاوی ہے اور اسے ان کی حفاظت کچھ بھی دشوار نہیں وہ بڑا عالی رتبہ اور جلیل القدر ہے",
+            "bn": "আল্লাহ ছাড়া অন্য কোন উপাস্য নেই, তিনি জীবিত, সবকিছুর ধারক। তাঁকে তন্দ্রাও স্পর্শ করতে পারে না এবং নিদ্রাও নয়। আসমান ও যমীনে যা কিছু রয়েছে, সবই তাঁর। কে আছ এমন, যে সুপারিশ করবে তাঁর কাছে তাঁর অনুমতি ছাড়া? দৃষ্টির সামনে কিংবা পিছনে যা কিছু রয়েছে সে সবই তিনি জানেন। তাঁর জ্ঞানসীমা থেকে তারা কোন কিছুকেই পরিবেষ্টিত করতে পারে না, কিন্তু যতটুকু তিনি ইচ্ছা করেন। তাঁর সিংহাসন সমস্ত আসমান ও যমীনকে পরিবেষ্টিত করে আছে। আর সেগুলোকে ধারণ করা তাঁর পক্ষে কঠিন নয়। তিনিই সর্বোচ্চ এবং সর্বাপেক্ষা মহান।",
+            "fa": "هیچ معبودی نیست جز خداوند یگانه زنده، که قائم به ذات خویش است، و موجودات دیگر، قائم به او هستند؛ هیچگاه خواب سبک و سنگینی او را فرانمی‌گیرد؛ (و لحظه‌ای از تدبیر جهان هستی، غافل نمی‌ماند؛) آنچه در آسمانها و آنچه در زمین است، از آن اوست؛ کیست که در نزد او، جز به فرمان او شفاعت کند؟! (بنابراین، شفاعت شفاعت‌کنندگان، برای آنها که شایسته شفاعتند، از مالکیت مطلقه او نمی‌کاهد.) آنچه را در پیش روی آنها [= بندگان‌] و پشت سرشان است می‌داند؛ (و گذشته و آینده، در پیشگاه علم او، یکسان است.) و کسی از علم او آگاه نمی‌گردد؛ جز به مقداری که او بخواهد. (اوست که به همه چیز آگاه است؛ و علم و دانش محدود دیگران، پرتوی از علم بی‌پایان و نامحدود اوست.) تخت (حکومت) او، آسمانها و زمین را دربرگرفته؛ و نگاهداری آن دو [= آسمان و زمین]، او را خسته نمیکند. بلندی مقام و عظمت، مخصوص اوست."
+          }
+        }
+      ],
+      "titleKey": "adhkarTitle_kursi"
+    },
+    {
+      "id": "quls",
+      "title": "Al-Ikhlas, al-Falaq, and an-Nas",
+      "parts": [
+        {
+          "id": "ikhlas",
+          "label": "Al-Ikhlas",
+          "count": 3,
+          "arabic": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ\nقُلْ هُوَ ٱللَّهُ أَحَدٌ ۝١ ٱللَّهُ ٱلصَّمَدُ ۝٢ لَمْ يَلِدْ وَلَمْ يُولَدْ ۝٣ وَلَمْ يَكُن لَّهُۥ كُفُوًا أَحَدٌۢ ۝٤",
+          "labelKey": "adhkarSurahIkhlas",
+          "quran": true,
+          "quranVerses": [
+            {
+              "number": 1,
+              "globalNumber": 6222,
+              "arabic": "قُلْ هُوَ ٱللَّهُ أَحَدٌ"
+            },
+            {
+              "number": 2,
+              "globalNumber": 6223,
+              "arabic": "ٱللَّهُ ٱلصَّمَدُ"
+            },
+            {
+              "number": 3,
+              "globalNumber": 6224,
+              "arabic": "لَمْ يَلِدْ وَلَمْ يُولَدْ"
+            },
+            {
+              "number": 4,
+              "globalNumber": 6225,
+              "arabic": "وَلَمْ يَكُن لَّهُۥ كُفُوًا أَحَدٌۢ"
+            }
+          ],
+          "quranBismillah": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ",
+          "translations": {
+            "en": "Say, \"He is Allah, [who is] One, Allah, the Eternal Refuge. He neither begets nor is born, Nor is there to Him any equivalent.\"",
+            "fr": "Dis: «Il est Allah, Unique. Allah, Le Seul à être imploré pour ce que nous désirons. Il n'a jamais engendré, n'a pas été engendré non plus. Et nul n'est égal à Lui».",
+            "id": "Katakanlah: \"Dialah Allah, Yang Maha Esa. Allah adalah Tuhan yang bergantung kepada-Nya segala sesuatu. Dia tiada beranak dan tidak pula diperanakkan, dan tidak ada seorangpun yang setara dengan Dia\".",
+            "ms": "Katakanlah (wahai Muhammad): \"(Tuhanku) ialah Allah Yang Maha Esa; \"Allah Yang menjadi tumpuan sekalian makhluk untuk memohon sebarang hajat; \"Ia tiada beranak, dan Ia pula tidak diperanakkan; \"Dan tidak ada sesiapapun yang serupa denganNya\".",
+            "zh": "你说：他是真主，是独一的主； 真主是万物所仰赖的； 他没有生产，也没有被生产； 没有任何物可以做他的匹敌。",
+            "ru": "Скажи: «Он - Аллах Единый, Аллах Самодостаточный. Он не родил и не был рожден, и нет никого равного Ему».",
+            "sw": "Sema: Yeye Mwenyezi Mungu ni wa pekee. Mwenyezi Mungu Mkusudiwa. Hakuzaa wala hakuzaliwa. Wala hana anaye fanana naye hata mmoja.",
+            "es": "Di: «¡Él es Alá, Uno, Dios, el Eterno. No ha engendrado, ni ha sido engendrado. No tiene par».",
+            "de": "Sag: Er ist Allah, ein Einer, Allah, der Überlegene. Er hat nicht gezeugt und ist nicht gezeugt worden, und niemand ist Ihm jemals gleich.",
+            "tr": "De ki: O Allah bir tektir. Allah her şeyden müstağni ve her şey O'na muhtaçtır. O doğurmamış ve doğmamıştır. Hiçbir şey O'na denk değildir.",
+            "hi": "(ऐ रसूल) तुम कह दो कि ख़ुदा एक है ख़ुदा बरहक़ बेनियाज़ है न उसने किसी को जना न उसको किसी ने जना, और उसका कोई हमसर नहीं",
+            "ur": "کہو کہ وہ (ذات پاک جس کا نام) الله (ہے) ایک ہے معبود برحق جو بےنیاز ہے نہ کسی کا باپ ہے اور نہ کسی کا بیٹا اور کوئی اس کا ہمسر نہیں",
+            "bn": "বলুন, তিনি আল্লাহ, এক, আল্লাহ অমুখাপেক্ষী, তিনি কাউকে জন্ম দেননি এবং কেউ তাকে জন্ম দেয়নি এবং তার সমতুল্য কেউ নেই।",
+            "fa": "بگو: خداوند، یکتا و یگانه است؛ خداوندی است که همه نیازمندان قصد او می‌کنند؛ (هرگز) نزاد، و زاده نشد، و برای او هیچگاه شبیه و مانندی نبوده است!"
+          }
+        },
+        {
+          "id": "falaq",
+          "label": "Al-Falaq",
+          "count": 3,
+          "arabic": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ\nقُلْ أَعُوذُ بِرَبِّ ٱلْفَلَقِ ۝١ مِن شَرِّ مَا خَلَقَ ۝٢ وَمِن شَرِّ غَاسِقٍ إِذَا وَقَبَ ۝٣ وَمِن شَرِّ ٱلنَّفَّٰثَٰتِ فِى ٱلْعُقَدِ ۝٤ وَمِن شَرِّ حَاسِدٍ إِذَا حَسَدَ ۝٥",
+          "labelKey": "adhkarSurahFalaq",
+          "quran": true,
+          "quranVerses": [
+            {
+              "number": 1,
+              "globalNumber": 6226,
+              "arabic": "قُلْ أَعُوذُ بِرَبِّ ٱلْفَلَقِ"
+            },
+            {
+              "number": 2,
+              "globalNumber": 6227,
+              "arabic": "مِن شَرِّ مَا خَلَقَ"
+            },
+            {
+              "number": 3,
+              "globalNumber": 6228,
+              "arabic": "وَمِن شَرِّ غَاسِقٍ إِذَا وَقَبَ"
+            },
+            {
+              "number": 4,
+              "globalNumber": 6229,
+              "arabic": "وَمِن شَرِّ ٱلنَّفَّٰثَٰتِ فِى ٱلْعُقَدِ"
+            },
+            {
+              "number": 5,
+              "globalNumber": 6230,
+              "arabic": "وَمِن شَرِّ حَاسِدٍ إِذَا حَسَدَ"
+            }
+          ],
+          "quranBismillah": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ",
+          "translations": {
+            "en": "Say, \"I seek refuge in the Lord of daybreak From the evil of that which He created And from the evil of darkness when it settles And from the evil of the blowers in knots And from the evil of an envier when he envies.\"",
+            "fr": "Dis: «Je cherche protection auprès du Seigneur de l'aube naissante, contre le mal des êtres qu'Il a créés, contre le mal de l'obscurité quand elle s'approfondit, contre le mal de celles qui soufflent [les sorcières] sur les nœuds, et contre le mal de l'envieux quand il envie».",
+            "id": "Katakanlah: \"Aku berlindung kepada Tuhan Yang Menguasai subuh, dari kejahatan makhluk-Nya, dan dari kejahatan malam apabila telah gelap gulita, dan dari kejahatan wanita-wanita tukang sihir yang menghembus pada buhul-buhul, dan dari kejahatan pendengki bila ia dengki\".",
+            "ms": "Katakanlah (wahai Muhammad); \"Aku berlindung kepada (Allah) Tuhan yang menciptakan sekalian makhluk, \"Dari bencana makhluk-makhluk yang Ia ciptakan; \"Dan dari bahaya gelap apabila ia masuk; \"Dan dari kejahatan makhluk-makhluk yang menghembus-hembus pada simpulan-simpulan (dan ikatan-ikatan); \"Dan dari kejahatan orang yang dengki apabila ia melakukan dengkinya\".",
+            "zh": "你说: 我求庇于曙光的主, 免遭他所创造者的毒害; 免遭黑夜笼罩时的毒害; 免遭吹破坚决的主意者的毒害; 免遭嫉妒时的毒害。",
+            "ru": "Скажи: «Прибегаю к защите Господа рассвета от зла того, что Он сотворил, от зла мрака, когда он наступает, от зла колдуний, поплевывающих на узлы, от зла завистника, когда он завидует».",
+            "sw": "Sema: Najikinga kwa Mola Mlezi wa mapambazuko, Na shari ya alivyo viumba, Na shari ya giza la usiku liingiapo, Na shari ya wanao pulizia mafundoni, Na shari ya hasidi anapo husudu.",
+            "es": "Di: «Me refugio en el Señor del alba del mal que hacen sus criaturas, del mal de la oscuridad cuando se extiende, del mal de las que soplan en los nudos, del mal envidioso cuando envidia».",
+            "de": "Sag: Ich nehme Zuflucht beim Herrn des Tagesanbruchs vor dem Übel dessen, was Er erschaffen hat, und vor dem Übel der Dunkelheit, wenn sie zunimmt, und vor dem Übel der Knotenanbläserinnen und vor dem Übel eines (jeden) Neidenden, wenn er neidet.",
+            "tr": "De ki: \"Yaratıkların şerrinden, bastırdığı zaman karanlığın şerrinden, düğümlere nefes eden büyücülerin şerrinden, hased ettiği zaman hasedcilerin şerrinden, tan yerini ağartan Rabbe sığınırım.\" De ki: \"Yaratıkların şerrinden, bastırdığı zaman karanlığın şerrinden, düğümlere nefes eden büyücülerin şerrinden, hased ettiği zaman hasedcilerin şerrinden, tan yerini ağartan Rabbe sığınırım.\" De ki: \"Yaratıkların şerrinden, bastırdığı zaman karanlığın şerrinden, düğümlere nefes eden büyücülerin şerrinden, hased ettiği zaman hasedcilerin şerrinden, tan yerini ağartan Rabbe sığınırım.\" De ki: \"Yaratıkların şerrinden, bastırdığı zaman karanlığın şerrinden, düğümlere nefes eden büyücülerin şerrinden, hased ettiği zaman hasedcilerin şerrinden, tan yerini ağartan Rabbe sığınırım.\" De ki: \"Yaratıkların şerrinden, bastırdığı zaman karanlığın şerrinden, düğümlere nefes eden büyücülerin şerrinden, hased ettiği zaman hasedcilerin şerrinden, tan yerini ağartan Rabbe sığınırım.\"",
+            "hi": "(ऐ रसूल) तुम कह दो कि मैं सुबह के मालिक की हर चीज़ की बुराई से जो उसने पैदा की पनाह माँगता हूँ और अंधेरीरात की बुराई से जब उसका अंधेरा छा जाए और गन्डों पर फूँकने वालियों की बुराई से (जब फूँके) और हसद करने वाले की बुराई से",
+            "ur": "کہو کہ میں صبح کے پروردگار کی پناہ مانگتا ہوں ہر چیز کی بدی سے جو اس نے پیدا کی اور شب تاریکی کی برائی سے جب اس کااندھیرا چھا جائے اور گنڈوں پر (پڑھ پڑھ کر) پھونکنے والیوں کی برائی سے اور حسد کرنے والے کی برائی سے جب حسد کرنے لگے",
+            "bn": "বলুন, আমি আশ্রয় গ্রহণ করছি প্রভাতের পালনকর্তার, তিনি যা সৃষ্টি করেছেন, তার অনিষ্ট থেকে, অন্ধকার রাত্রির অনিষ্ট থেকে, যখন তা সমাগত হয়, গ্রন্থিতে ফুঁৎকার দিয়ে জাদুকারিনীদের অনিষ্ট থেকে এবং হিংসুকের অনিষ্ট থেকে যখন সে হিংসা করে।",
+            "fa": "بگو: پناه می‌برم به پروردگار سپیده صبح، از شرّ تمام آنچه آفریده است؛ و از شرّ هر موجود شرور هنگامی که شبانه وارد می‌شود؛ و از شرّ آنها که با افسون در گره‌ها می‌دمند (و هر تصمیمی را سست می‌کنند)؛ و از شرّ هر حسودی هنگامی که حسد می‌ورزد!"
+          }
+        },
+        {
+          "id": "nas",
+          "label": "An-Nas",
+          "count": 3,
+          "arabic": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ\nقُلْ أَعُوذُ بِرَبِّ ٱلنَّاسِ ۝١ مَلِكِ ٱلنَّاسِ ۝٢ إِلَٰهِ ٱلنَّاسِ ۝٣ مِن شَرِّ ٱلْوَسْوَاسِ ٱلْخَنَّاسِ ۝٤ ٱلَّذِى يُوَسْوِسُ فِى صُدُورِ ٱلنَّاسِ ۝٥ مِنَ ٱلْجِنَّةِ وَٱلنَّاسِ ۝٦",
+          "labelKey": "adhkarSurahNas",
+          "quran": true,
+          "quranVerses": [
+            {
+              "number": 1,
+              "globalNumber": 6231,
+              "arabic": "قُلْ أَعُوذُ بِرَبِّ ٱلنَّاسِ"
+            },
+            {
+              "number": 2,
+              "globalNumber": 6232,
+              "arabic": "مَلِكِ ٱلنَّاسِ"
+            },
+            {
+              "number": 3,
+              "globalNumber": 6233,
+              "arabic": "إِلَٰهِ ٱلنَّاسِ"
+            },
+            {
+              "number": 4,
+              "globalNumber": 6234,
+              "arabic": "مِن شَرِّ ٱلْوَسْوَاسِ ٱلْخَنَّاسِ"
+            },
+            {
+              "number": 5,
+              "globalNumber": 6235,
+              "arabic": "ٱلَّذِى يُوَسْوِسُ فِى صُدُورِ ٱلنَّاسِ"
+            },
+            {
+              "number": 6,
+              "globalNumber": 6236,
+              "arabic": "مِنَ ٱلْجِنَّةِ وَٱلنَّاسِ"
+            }
+          ],
+          "quranBismillah": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ",
+          "translations": {
+            "en": "Say, \"I seek refuge in the Lord of mankind, The Sovereign of mankind. The God of mankind, From the evil of the retreating whisperer - Who whispers [evil] into the breasts of mankind - From among the jinn and mankind.\"",
+            "fr": "Dis: «Je cherche protection auprès du Seigneur des hommes. Le Souverain des hommes, Dieu des hommes, contre le mal du mauvais conseiller, furtif, qui souffle le mal dans les poitrines des hommes, qu'il (le conseiller) soit un djinn, ou un être humain».",
+            "id": "Katakanlah: \"Aku berlindung kepada Tuhan (yang memelihara dan menguasai) manusia. Raja manusia. Sembahan manusia. Dari kejahatan (bisikan) syaitan yang biasa bersembunyi, yang membisikkan (kejahatan) ke dalam dada manusia, dari (golongan) jin dan manusia.",
+            "ms": "Katakanlah (wahai Muhammad): \"Aku berlindung kepada (Allah) Pemulihara sekalian manusia. \"Yang Menguasai sekalian manusia, \"Tuhan yang berhak disembah oleh sekalian manusia, \"Dari kejahatan pembisik penghasut yang timbul tenggelam, - \"Yang melemparkan bisikan dan hasutannya ke dalam hati manusia, - \"(Iaitu pembisik dan penghasut) dari kalangan jin dan manusia\".",
+            "zh": "你说: 我求庇于世人的主宰, 世人的君王, 世人的神明, 免遭潜伏的教唆者的毒害, 他在世人的胸中教唆, 他是属于精灵和人类的。",
+            "ru": "Скажи: «Прибегаю к защите Господа людей, Царя людей, Бога людей, от зла искусителя отступающего (или сжимающегося) при поминании Аллаха, который наущает в груди людей и бывает из джиннов и людей».",
+            "sw": "Sema: Ninajikinga kwa Mola Mlezi wa wanaadamu, Mfalme wa wanaadamu, Mungu wa wanaadamu, Na shari ya wasiwasi wa Shetani, Khannas, Anaye tia wasiwasi katika vifua vya watu, Kutokana na majini na wanaadamu.",
+            "es": "Di: «Me refugio en el Señor de los hombres, el Rey de los hombres, el Dios de los hombres, del mal de la insinuación, del que se escabulle, que insinúa en el ánimo de los hombres, sea genio, sea hombre».",
+            "de": "Sag: Ich nehme Zuflucht beim Herrn der Menschen, dem König der Menschen, dem Gott der Menschen, vor dem Übel des Einflüsterers, des Davonschleichers, der in die Brüste der Menschen einflüstert, von den Ginn und den Menschen.",
+            "tr": "De ki: \"İnsanlardan ve cinlerden ve insanların gönüllerine vesvese veren o sinsi vesvesecinin şerrinden, insanların Tanrısı, insanların Hükümranı ve insanların Rabbi olan Allah'a sığınırım.\" De ki: \"İnsanlardan ve cinlerden ve insanların gönüllerine vesvese veren o sinsi vesvesecinin şerrinden, insanların Tanrısı, insanların Hükümranı ve insanların Rabbi olan Allah'a sığınırım.\" De ki: \"İnsanlardan ve cinlerden ve insanların gönüllerine vesvese veren o sinsi vesvesecinin şerrinden, insanların Tanrısı, insanların Hükümranı ve insanların Rabbi olan Allah'a sığınırım.\" De ki: \"İnsanlardan ve cinlerden ve insanların gönüllerine vesvese veren o sinsi vesvesecinin şerrinden, insanların Tanrısı, insanların Hükümranı ve insanların Rabbi olan Allah'a sığınırım.\" De ki: \"İnsanlardan ve cinlerden ve insanların gönüllerine vesvese veren o sinsi vesvesecinin şerrinden, insanların Tanrısı, insanların Hükümranı ve insanların Rabbi olan Allah'a sığınırım.\" De ki: \"İnsanlardan ve cinlerden ve insanların gönüllerine vesvese veren o sinsi vesvesecinin şerrinden, insanların Tanrısı, insanların Hükümranı ve insanların Rabbi olan Allah'a sığınırım.\"",
+            "hi": "(ऐ रसूल) तुम कह दो मैं लोगों के परवरदिगार लोगों के बादशाह लोगों के माबूद की (शैतानी) वसवसे की बुराई से पनाह माँगता हूँ जो (ख़ुदा के नाम से) पीछे हट जाता है जो लोगों के दिलों में वसवसे डाला करता है जिन्नात में से ख्वाह आदमियों में से",
+            "ur": "کہو کہ میں لوگوں کے پروردگار کی پناہ مانگتا ہوں (یعنی) لوگوں کے حقیقی بادشاہ کی لوگوں کے معبود برحق کی (شیطان) وسوسہ انداز کی برائی سے جو (خدا کا نام سن کر) پیچھے ہٹ جاتا ہے جو لوگوں کے دلوں میں وسوسے ڈالتا ہے وہ جنّات میں سے (ہو) یا انسانوں میں سے",
+            "bn": "বলুন, আমি আশ্রয় গ্রহণ করিতেছি মানুষের পালনকর্তার, মানুষের অধিপতির, মানুষের মা’বুদের তার অনিষ্ট থেকে, যে কুমন্ত্রণা দেয় ও আত্নগোপন করে, যে কুমন্ত্রণা দেয় মানুষের অন্তরে জ্বিনের মধ্য থেকে অথবা মানুষের মধ্য থেকে।",
+            "fa": "بگو: پناه می‌برم به پروردگار مردم، به مالک و حاکم مردم، به (خدا و) معبود مردم، از شرّ وسوسه‌گر پنهانکار، که در درون سینه انسانها وسوسه می‌کند، خواه از جنّ باشد یا از انسان!"
+          }
+        }
+      ],
+      "titleKey": "adhkarTitle_quls"
+    },
+    {
+      "id": "bika_asbahna",
+      "title": "By You we enter the morning",
+      "parts": [
+        {
+          "id": "bika_asbahna",
+          "count": 1,
+          "arabic": "اللَّهُمَّ بِكَ أَصْبَحْنَا، وَبِكَ أَمْسَيْنَا، وَبِكَ نَحْيَا، وَبِكَ نَمُوتُ، وَإِلَيْكَ النُّشُورُ.",
+          "translations": {
+            "en": "O Allah, by You we have reached the morning, and by You we reach the evening; by You we live and by You we die, and to You is the resurrection.",
+            "fr": "Ô Allah, c’est par Toi que nous atteignons le matin et par Toi que nous atteignons le soir ; par Toi nous vivons et par Toi nous mourons, et vers Toi est la résurrection.",
+            "id": "Ya Allah, dengan-Mu kami memasuki pagi, dan dengan-Mu kami memasuki petang; dengan-Mu kami hidup dan dengan-Mu kami mati, dan kepada-Mu kami dibangkitkan.",
+            "ms": "Ya Allah, dengan-Mu kami berpagi dan dengan-Mu kami berpetang; dengan-Mu kami hidup dan dengan-Mu kami mati, dan kepada-Mu kami dibangkitkan.",
+            "zh": "真主啊，因着你，我们迎来早晨；因着你，我们迎来傍晚；因着你，我们生存；因着你，我们死亡；复活也归于你。",
+            "ru": "О Аллах, с Тобой мы встречаем утро и с Тобой встречаем вечер, с Тобой мы живём и с Тобой умираем, и к Тебе — воскрешение.",
+            "sw": "Ee Allah, kwa Wewe tumefika asubuhi, na kwa Wewe tunafika jioni; kwa Wewe tunaishi na kwa Wewe tunakufa, na kwako Wewe ni ufufuo.",
+            "es": "Oh Allah, contigo hemos amanecido y contigo anochecemos; contigo vivimos y contigo morimos, y hacia Ti es la resurrección.",
+            "de": "O Allah, durch Dich erleben wir den Morgen und durch Dich erleben wir den Abend; durch Dich leben wir und durch Dich sterben wir, und zu Dir ist die Auferstehung.",
+            "tr": "Allah’ım, Seninle sabaha erdik, Seninle akşama ereriz; Seninle yaşar, Seninle ölürüz ve yeniden diriliş sanadır.",
+            "hi": "ऐ अल्लाह, तेरे ही सहारे हमने सुबह की और तेरे ही सहारे हम शाम करते हैं; तेरे ही सहारे हम जीते हैं और तेरे ही सहारे हम मरते हैं, और तेरी ही ओर दोबारा उठना है।",
+            "ur": "اے اللہ! تیرے ہی سہارے ہم نے صبح کی اور تیرے ہی سہارے ہم شام کرتے ہیں؛ تیرے ہی سہارے ہم جیتے ہیں اور تیرے ہی سہارے ہم مرتے ہیں، اور تیری ہی طرف دوبارہ اٹھنا ہے۔",
+            "bn": "হে আল্লাহ, আপনার সাহায্যেই আমরা সকাল করেছি এবং আপনার সাহায্যেই সন্ধ্যা করি; আপনার সাহায্যেই আমরা বাঁচি, আপনার সাহায্যেই মরি, আর আপনার কাছেই পুনরুত্থান।",
+            "fa": "خدایا، به یاری تو صبح کردیم و به یاری تو شام می‌کنیم؛ به یاری تو زنده‌ایم و به یاری تو می‌میریم و رستاخیز به سوی توست."
+          }
+        }
+      ],
+      "titleKey": "adhkarTitle_bika_asbahna"
+    },
+    {
+      "id": "asbahna_mulk",
+      "title": "We have entered the morning",
+      "parts": [
+        {
+          "id": "asbahna_mulk",
+          "count": 1,
+          "arabic": "أَصْبَحْنَا وَأَصْبَحَ الْمُلْكُ لِلَّهِ، وَالْحَمْدُ لِلَّهِ، لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ، وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ. رَبِّ أَسْأَلُكَ خَيْرَ مَا فِي هَذَا الْيَوْمِ وَخَيْرَ مَا بَعْدَهُ، وَأَعُوذُ بِكَ مِنْ شَرِّ مَا فِي هَذَا الْيَوْمِ وَشَرِّ مَا بَعْدَهُ. رَبِّ أَعُوذُ بِكَ مِنَ الْكَسَلِ وَسُوءِ الْكِبَرِ، رَبِّ أَعُوذُ بِكَ مِنْ عَذَابٍ فِي النَّارِ وَعَذَابٍ فِي الْقَبْرِ.",
+          "translations": {
+            "en": "We have reached the morning, and the dominion belongs to Allah. All praise is for Allah. There is no god but Allah alone, with no partner; His is the dominion and His is the praise, and He has power over all things. My Lord, I ask You for the good of this day and the good of what follows it, and I seek refuge in You from the evil of this day and the evil of what follows it. My Lord, I seek refuge in You from laziness and the misery of old age; my Lord, I seek refuge in You from punishment in the Fire and punishment in the grave.",
+            "fr": "Nous voici au matin, et la royauté appartient à Allah. Louange à Allah. Il n’y a de divinité qu’Allah, l’Unique, sans associé ; à Lui la royauté, à Lui la louange, et Il est capable de toute chose. Seigneur, je Te demande le bien de ce jour et le bien de ce qui le suit, et je cherche refuge auprès de Toi contre le mal de ce jour et le mal de ce qui le suit. Seigneur, je cherche refuge auprès de Toi contre la paresse et la misère de la vieillesse ; Seigneur, je cherche refuge auprès de Toi contre le châtiment du Feu et le châtiment de la tombe.",
+            "id": "Kami memasuki pagi dan kerajaan hanya milik Allah. Segala puji bagi Allah. Tiada tuhan selain Allah semata, tiada sekutu bagi-Nya; milik-Nya kerajaan dan milik-Nya segala puji, dan Dia Mahakuasa atas segala sesuatu. Wahai Tuhanku, aku memohon kepada-Mu kebaikan hari ini dan kebaikan sesudahnya, dan aku berlindung kepada-Mu dari keburukan hari ini dan keburukan sesudahnya. Wahai Tuhanku, aku berlindung kepada-Mu dari kemalasan dan buruknya usia tua; wahai Tuhanku, aku berlindung kepada-Mu dari azab di neraka dan azab di kubur.",
+            "ms": "Kami memasuki pagi dan kerajaan hanya milik Allah. Segala puji bagi Allah. Tiada tuhan selain Allah semata-mata, tiada sekutu bagi-Nya; milik-Nya kerajaan dan milik-Nya segala pujian, dan Dia Maha Berkuasa atas segala sesuatu. Wahai Tuhanku, aku memohon kepada-Mu kebaikan hari ini dan kebaikan sesudahnya, dan aku berlindung dengan-Mu daripada keburukan hari ini dan keburukan sesudahnya. Wahai Tuhanku, aku berlindung dengan-Mu daripada sifat malas dan buruknya usia tua; wahai Tuhanku, aku berlindung dengan-Mu daripada azab di dalam neraka dan azab di dalam kubur.",
+            "zh": "我们迎来了早晨，主权归于真主，一切赞颂归于真主。除真主外，再无应受崇拜的，他是独一的，没有伙伴；主权属于他，赞颂也属于他，他对万事全能。我的主啊，我向你祈求今日的美好和今日之后的美好，我求你庇护我免遭今日的邪恶和今日之后的邪恶。我的主啊，我求你庇护我免遭懒惰和年老的痛苦；我的主啊，我求你庇护我免遭火狱的刑罚和坟墓的刑罚。",
+            "ru": "Мы встретили утро, и власть принадлежит Аллаху. Хвала Аллаху. Нет божества, кроме одного лишь Аллаха, у которого нет сотоварища; Ему принадлежат власть и хвала, и Он способен на всё. Господи, я прошу у Тебя блага этого дня и блага того, что за ним, и прибегаю к Тебе от зла этого дня и зла того, что за ним. Господи, я прибегаю к Тебе от лени и бедствий старости; Господи, я прибегаю к Тебе от мучений в Огне и мучений в могиле.",
+            "sw": "Tumefika asubuhi na ufalme ni wa Allah. Sifa zote njema ni za Allah. Hakuna mungu apasaye kuabudiwa ila Allah peke yake, hana mshirika; ufalme ni wake na sifa njema ni zake, naye ni Muweza wa kila kitu. Mola wangu, ninakuomba kheri ya siku hii na kheri ya baada yake, na ninajilinda kwako kutokana na shari ya siku hii na shari ya baada yake. Mola wangu, ninajilinda kwako kutokana na uvivu na ubaya wa uzee; Mola wangu, ninajilinda kwako kutokana na adhabu ya Moto na adhabu ya kaburi.",
+            "es": "Hemos amanecido y la soberanía pertenece a Allah. Alabado sea Allah. No hay más dios que Allah, único y sin asociado; suyos son el dominio y la alabanza, y Él tiene poder sobre todas las cosas. Señor mío, Te pido el bien de este día y el bien de lo que le sigue, y busco refugio en Ti del mal de este día y del mal de lo que le sigue. Señor mío, busco refugio en Ti de la pereza y de la miseria de la vejez; Señor mío, busco refugio en Ti del castigo del Fuego y del castigo de la tumba.",
+            "de": "Wir haben den Morgen erreicht, und die Herrschaft gehört Allah. Alles Lob gebührt Allah. Es gibt keinen Gott außer Allah, dem Einen, ohne Teilhaber; Sein ist die Herrschaft und Sein ist das Lob, und Er hat Macht über alle Dinge. Mein Herr, ich bitte Dich um das Gute dieses Tages und das Gute dessen, was danach kommt, und ich suche Zuflucht bei Dir vor dem Bösen dieses Tages und dem Bösen dessen, was danach kommt. Mein Herr, ich suche Zuflucht bei Dir vor Faulheit und der Not des Alters; mein Herr, ich suche Zuflucht bei Dir vor der Strafe im Feuer und der Strafe im Grab.",
+            "tr": "Sabaha erdik ve mülk Allah’ındır. Hamd Allah’a mahsustur. Tek olan Allah’tan başka ilah yoktur, O’nun ortağı yoktur; mülk O’nundur, hamd O’nundur ve O her şeye kadirdir. Rabbim, senden bu günün hayrını ve ondan sonrasının hayrını dilerim; bu günün şerrinden ve ondan sonrasının şerrinden sana sığınırım. Rabbim, tembellikten ve yaşlılığın kötülüğünden sana sığınırım; Rabbim, ateşteki azaptan ve kabirdeki azaptan sana sığınırım.",
+            "hi": "हमने सुबह की और बादशाहत अल्लाह की है। सारी प्रशंसा अल्लाह के लिए है। अल्लाह के सिवा कोई पूज्य नहीं, वह अकेला है, उसका कोई साझीदार नहीं; बादशाहत उसी की है और प्रशंसा उसी की है और वह हर चीज़ पर सामर्थ्य रखता है। ऐ मेरे रब, मैं तुझसे इस दिन की भलाई और इसके बाद की भलाई माँगता हूँ, और इस दिन की बुराई और इसके बाद की बुराई से तेरी शरण चाहता हूँ। ऐ मेरे रब, मैं सुस्ती और बुढ़ापे की बुरी हालत से तेरी शरण चाहता हूँ; ऐ मेरे रब, मैं नरक की आग के अज़ाब और क़ब्र के अज़ाब से तेरी शरण चाहता हूँ।",
+            "ur": "ہم نے صبح کی اور بادشاہی اللہ کی ہے۔ تمام تعریف اللہ کے لیے ہے۔ اللہ کے سوا کوئی معبود نہیں، وہ اکیلا ہے، اس کا کوئی شریک نہیں؛ بادشاہی اسی کی ہے اور تعریف اسی کی ہے اور وہ ہر چیز پر قادر ہے۔ اے میرے رب! میں تجھ سے اس دن کی بھلائی اور اس کے بعد کی بھلائی مانگتا ہوں، اور اس دن کی برائی اور اس کے بعد کی برائی سے تیری پناہ چاہتا ہوں۔ اے میرے رب! میں سستی اور بڑھاپے کی بری حالت سے تیری پناہ چاہتا ہوں؛ اے میرے رب! میں جہنم کے عذاب اور قبر کے عذاب سے تیری پناہ چاہتا ہوں۔",
+            "bn": "আমরা সকালে উপনীত হয়েছি এবং রাজত্ব আল্লাহর। সমস্ত প্রশংসা আল্লাহর জন্য। আল্লাহ ছাড়া কোনো উপাস্য নেই, তিনি একক, তাঁর কোনো শরিক নেই; রাজত্ব তাঁরই, প্রশংসা তাঁরই এবং তিনি সবকিছুর ওপর ক্ষমতাবান। হে আমার রব, আমি আপনার কাছে এই দিনের কল্যাণ এবং এর পরের কল্যাণ প্রার্থনা করি, আর এই দিনের অকল্যাণ এবং এর পরের অকল্যাণ থেকে আপনার আশ্রয় চাই। হে আমার রব, আমি অলসতা ও বার্ধক্যের কষ্ট থেকে আপনার আশ্রয় চাই; হে আমার রব, আমি জাহান্নামের আজাব ও কবরের আজাব থেকে আপনার আশ্রয় চাই।",
+            "fa": "صبح کردیم و فرمانروایی از آنِ خداست. ستایش از آنِ خداست. معبودی جز خدای یگانه نیست، او را شریکی نیست؛ فرمانروایی و ستایش از آنِ اوست و او بر هر چیز تواناست. پروردگارا، از تو خیر این روز و خیر آنچه پس از آن است را می‌خواهم و از شرّ این روز و شرّ آنچه پس از آن است به تو پناه می‌برم. پروردگارا، از تنبلی و سختیِ پیری به تو پناه می‌برم؛ پروردگارا، از عذاب آتش و عذاب قبر به تو پناه می‌برم."
+          }
+        }
+      ],
+      "titleKey": "adhkarTitle_asbahna_mulk"
+    },
+    {
+      "id": "fitrah",
+      "title": "Upon the fitrah of Islam",
+      "parts": [
+        {
+          "id": "fitrah",
+          "count": 1,
+          "arabic": "أَصْبَحْنَا عَلَى فِطْرَةِ الْإِسْلَامِ، وَكَلِمَةِ الْإِخْلَاصِ، وَدِينِ نَبِيِّنَا مُحَمَّدٍ ﷺ، وَمِلَّةِ أَبِينَا إِبْرَاهِيمَ حَنِيفًا مُسْلِمًا، وَمَا أَنَا مِنَ الْمُشْرِكِينَ.",
+          "translations": {
+            "en": "We have reached the morning upon the natural way of Islam, the word of sincere devotion, the religion of our Prophet Muhammad, peace and blessings be upon him, and the creed of our father Abraham, upright and submitting to Allah, and he was not of those who associate others with Allah.",
+            "fr": "Nous voici au matin sur la nature originelle de l’Islam, sur la parole de la sincérité, sur la religion de notre Prophète Muhammad, paix et bénédictions sur lui, et sur la voie de notre père Ibrahim, droit et soumis à Allah, qui n’était pas du nombre des associateurs.",
+            "id": "Kami memasuki pagi di atas fitrah Islam, kalimat ikhlas, agama Nabi kami Muhammad, semoga shalawat dan salam tercurah kepadanya, dan agama bapak kami Ibrahim yang lurus lagi berserah diri kepada Allah, dan ia bukanlah termasuk orang-orang musyrik.",
+            "ms": "Kami berpagi di atas fitrah Islam, kalimah ikhlas, agama Nabi kami Muhammad, semoga selawat dan salam ke atasnya, dan agama bapa kami Ibrahim yang lurus lagi berserah diri kepada Allah, dan dia bukanlah daripada golongan orang musyrik.",
+            "zh": "我们迎来早晨，持守伊斯兰的天性，持守诚正之言，遵循我们的先知穆罕默德（愿真主赐他平安与祝福）的宗教，以及我们的先祖易卜拉欣的正道——他崇信正教，顺从真主，他不是以物配主者。",
+            "ru": "Мы встретили утро в природе ислама, в слове искренности, в религии нашего Пророка Мухаммада, да благословит его Аллах и приветствует, и в вере нашего отца Ибрахима, ханифа и мусульманина, и он не был из многобожников.",
+            "sw": "Tumefika asubuhi tukiwa katika maumbile ya Uislamu, neno la ikhlasi, dini ya Mtume wetu Muhammad, rehema na amani ziwe juu yake, na mila ya baba yetu Ibrahim, mnyoofu na mwenye kujisalimisha, naye hakuwa miongoni mwa washirikina.",
+            "es": "Hemos amanecido en la naturaleza original del Islam, en la palabra de la sinceridad, en la religión de nuestro Profeta Muhammad, la paz y las bendiciones sean con él, y en la creencia de nuestro padre Ibrahim, recto y sometido a Allah, que no fue de los politeístas.",
+            "de": "Wir haben den Morgen erreicht auf der natürlichen Veranlagung des Islam, dem Wort der Aufrichtigkeit, der Religion unseres Propheten Muhammad, Frieden und Segen seien auf ihm, und dem Glauben unseres Vaters Ibrahim, der aufrichtig und Allah ergeben war und nicht zu den Götzendienern gehörte.",
+            "tr": "İslam fıtratı, ihlas kelimesi, Peygamberimiz Muhammed’in (sallallahu aleyhi ve sellem) dini ve babamız İbrahim’in hanif ve müslüman olarak, müşriklerden olmayan milleti üzere sabaha erdik.",
+            "hi": "हमने इस्लाम की फ़ितरत, इख़लास के कलिमे, हमारे नबी मुहम्मद (उन पर अल्लाह की रहमत और सलामती हो) के दीन और हमारे पिता इब्राहीम के तरीक़े पर सुबह की, जो एक अल्लाह की ओर झुके हुए, आज्ञाकारी थे और मुशरिकों में से नहीं थे।",
+            "ur": "ہم نے اسلام کی فطرت، اخلاص کے کلمے، ہمارے نبی محمد (ان پر اللہ کی رحمت اور سلامتی ہو) کے دین اور ہمارے باپ ابراہیم کی ملت پر صبح کی، جو یکسو اور فرماں بردار تھے اور مشرکوں میں سے نہ تھے۔",
+            "bn": "আমরা ইসলামের ফিতরাত, ইখলাসের কালিমা, আমাদের নবী মুহাম্মাদ (তাঁর ওপর আল্লাহর রহমত ও শান্তি বর্ষিত হোক)-এর দ্বীন এবং আমাদের পিতা ইবরাহিমের মিল্লাতের ওপর সকালে উপনীত হয়েছি, যিনি একনিষ্ঠ মুসলিম ছিলেন এবং মুশরিকদের অন্তর্ভুক্ত ছিলেন না।",
+            "fa": "بر فطرت اسلام، کلمه اخلاص، دین پیامبرمان محمد (درود و سلام خدا بر او باد) و آیین پدرمان ابراهیم، که حق‌گرا و تسلیم خدا بود و از مشرکان نبود، صبح کردیم."
+          }
+        }
+      ],
+      "titleKey": "adhkarTitle_fitrah"
+    },
+    {
+      "id": "sayyid_istighfar",
+      "title": "Sayyid al-Istighfar",
+      "parts": [
+        {
+          "id": "sayyid_istighfar",
+          "count": 1,
+          "arabic": "اللَّهُمَّ أَنْتَ رَبِّي لَا إِلَهَ إِلَّا أَنْتَ، خَلَقْتَنِي وَأَنَا عَبْدُكَ، وَأَنَا عَلَى عَهْدِكَ وَوَعْدِكَ مَا اسْتَطَعْتُ. أَعُوذُ بِكَ مِنْ شَرِّ مَا صَنَعْتُ، أَبُوءُ لَكَ بِنِعْمَتِكَ عَلَيَّ، وَأَبُوءُ لَكَ بِذَنْبِي، فَاغْفِرْ لِي، فَإِنَّهُ لَا يَغْفِرُ الذُّنُوبَ إِلَّا أَنْتَ.",
+          "translations": {
+            "en": "O Allah, You are my Lord; there is no god but You. You created me and I am Your servant, and I keep Your covenant and Your promise as best I can. I seek refuge in You from the evil of what I have done. I acknowledge Your favor upon me, and I acknowledge my sin, so forgive me, for none forgives sins except You.",
+            "fr": "Ô Allah, Tu es mon Seigneur, il n’y a de divinité que Toi. Tu m’as créé et je suis Ton serviteur, et je m’en tiens à mon engagement envers Toi et à Ta promesse autant que je le peux. Je cherche refuge auprès de Toi contre le mal de ce que j’ai fait. Je reconnais Ton bienfait envers moi et je reconnais mon péché ; pardonne-moi donc, car nul ne pardonne les péchés en dehors de Toi.",
+            "id": "Ya Allah, Engkau adalah Tuhanku, tiada tuhan selain Engkau. Engkau menciptakanku dan aku hamba-Mu, dan aku berada di atas perjanjian dan janji-Mu semampuku. Aku berlindung kepada-Mu dari keburukan perbuatanku. Aku mengakui nikmat-Mu kepadaku dan aku mengakui dosaku, maka ampunilah aku, sebab tidak ada yang mengampuni dosa selain Engkau.",
+            "ms": "Ya Allah, Engkaulah Tuhanku, tiada tuhan selain Engkau. Engkau yang menciptakan aku dan aku hamba-Mu, dan aku berpegang pada perjanjian dan janji-Mu sekadar kemampuanku. Aku berlindung dengan-Mu daripada keburukan apa yang telah aku lakukan. Aku mengakui nikmat-Mu kepadaku dan aku mengakui dosaku, maka ampunilah aku, kerana sesungguhnya tiada yang mengampunkan dosa selain Engkau.",
+            "zh": "真主啊，你是我的主，除你之外再无应受崇拜的。你创造了我，我是你的仆人，我尽我所能恪守对你的盟约和诺言。我求你庇护我免遭我所作所为的恶果。我承认你对我的恩惠，也承认我的罪过，求你饶恕我，因为除你之外，无人能饶恕罪过。",
+            "ru": "О Аллах, Ты — мой Господь, нет божества, кроме Тебя. Ты сотворил меня, и я — Твой раб, и я верен Твоему завету и обещанию, насколько могу. Прибегаю к Тебе от зла того, что я совершил. Признаю Твою милость ко мне и признаю свой грех, прости же меня, ибо никто, кроме Тебя, не прощает грехов.",
+            "sw": "Ee Allah, Wewe ni Mola wangu, hapana mungu ila Wewe. Umeniumba nami ni mja wako, na niko juu ya agano lako na ahadi yako kadiri ya uwezo wangu. Najilinda kwako kutokana na shari ya nilichokifanya. Ninakiri neema yako juu yangu na ninakiri dhambi yangu, basi nisamehe, kwani hakuna anayesamehe dhambi ila Wewe.",
+            "es": "Oh Allah, Tú eres mi Señor, no hay más dios que Tú. Me creaste y soy Tu siervo, y cumplo Tu pacto y Tu promesa en la medida de mis fuerzas. Busco refugio en Ti del mal de lo que he hecho. Reconozco Tu favor sobre mí y reconozco mi pecado; perdóname, pues nadie perdona los pecados sino Tú.",
+            "de": "O Allah, Du bist mein Herr, es gibt keinen Gott außer Dir. Du hast mich erschaffen, und ich bin Dein Diener, und ich halte Dein Versprechen und Deine Verheißung, so gut ich kann. Ich suche Zuflucht bei Dir vor dem Bösen dessen, was ich getan habe. Ich erkenne Deine Gunst an mir an, und ich erkenne meine Sünde an; so vergib mir, denn niemand vergibt die Sünden außer Dir.",
+            "tr": "Allah’ım, Sen benim Rabbimsin, Senden başka ilah yoktur. Beni sen yarattın, ben senin kulunum ve gücüm yettiğince sana verdiğim söz ve ahit üzereyim. Yaptıklarımın şerrinden sana sığınırım. Bana verdiğin nimeti itiraf ederim, günahımı da itiraf ederim; beni bağışla, çünkü günahları senden başka bağışlayacak yoktur.",
+            "hi": "ऐ अल्लाह, तू मेरा रब है, तेरे सिवा कोई पूज्य नहीं। तूने मुझे पैदा किया और मैं तेरा बंदा हूँ, और मैं अपनी सामर्थ्य भर तेरे वचन और तेरे वादे पर क़ायम हूँ। मैंने जो किया उसकी बुराई से मैं तेरी शरण चाहता हूँ। मैं अपने ऊपर तेरी नेमत को स्वीकार करता हूँ और अपने गुनाह को भी स्वीकार करता हूँ, अतः मुझे क्षमा कर दे, क्योंकि तेरे सिवा कोई गुनाहों को क्षमा नहीं कर सकता।",
+            "ur": "اے اللہ! تو میرا رب ہے، تیرے سوا کوئی معبود نہیں۔ تو نے مجھے پیدا کیا اور میں تیرا بندہ ہوں، اور میں اپنی استطاعت کے مطابق تیرے عہد اور تیرے وعدے پر قائم ہوں۔ میں نے جو کچھ کیا اس کے شر سے تیری پناہ چاہتا ہوں۔ میں اپنے اوپر تیری نعمت کا اقرار کرتا ہوں اور اپنے گناہ کا اقرار کرتا ہوں، پس مجھے بخش دے، کیونکہ تیرے سوا کوئی گناہوں کو نہیں بخش سکتا۔",
+            "bn": "হে আল্লাহ, আপনি আমার রব, আপনি ছাড়া কোনো উপাস্য নেই। আপনি আমাকে সৃষ্টি করেছেন, আমি আপনার বান্দা, এবং আমি যথাসাধ্য আপনার অঙ্গীকার ও প্রতিশ্রুতির ওপর আছি। আমি যা করেছি তার অনিষ্ট থেকে আপনার আশ্রয় চাই। আমার ওপর আপনার নিয়ামত স্বীকার করছি এবং আমার গুনাহ স্বীকার করছি, অতএব আমাকে ক্ষমা করুন, কারণ আপনি ছাড়া গুনাহ ক্ষমা করার কেউ নেই।",
+            "fa": "خدایا، تو پروردگار منی، معبودی جز تو نیست. مرا آفریدی و من بنده توام، و تا آنجا که توان دارم بر پیمان و وعده تو هستم. از شرّ آنچه کرده‌ام به تو پناه می‌برم. نعمتت را بر خود اقرار می‌کنم و به گناهم اعتراف می‌کنم، پس مرا بیامرز، زیرا جز تو کسی گناهان را نمی‌آمرزد."
+          }
+        }
+      ],
+      "titleKey": "adhkarTitle_sayyid_istighfar"
+    },
+    {
+      "id": "pardon_wellbeing",
+      "title": "Asking for pardon and well-being",
+      "parts": [
+        {
+          "id": "pardon_wellbeing",
+          "count": 1,
+          "arabic": "اللَّهُمَّ إِنِّي أَسْأَلُكَ الْعَافِيَةَ فِي الدُّنْيَا وَالْآخِرَةِ. اللَّهُمَّ إِنِّي أَسْأَلُكَ الْعَفْوَ وَالْعَافِيَةَ فِي دِينِي وَدُنْيَايَ وَأَهْلِي وَمَالِي. اللَّهُمَّ اسْتُرْ عَوْرَاتِي وَآمِنْ رَوْعَاتِي. اللَّهُمَّ احْفَظْنِي مِنْ بَيْنِ يَدَيَّ، وَمِنْ خَلْفِي، وَعَنْ يَمِينِي، وَعَنْ شِمَالِي، وَمِنْ فَوْقِي، وَأَعُوذُ بِعَظَمَتِكَ أَنْ أُغْتَالَ مِنْ تَحْتِي.",
+          "translations": {
+            "en": "O Allah, I ask You for well-being in this world and the Hereafter. O Allah, I ask You for pardon and well-being in my religion, my worldly life, my family and my wealth. O Allah, conceal my faults and calm my fears. O Allah, protect me from in front of me and from behind me, from my right and from my left, and from above me, and I seek refuge in Your greatness from being struck down from beneath me.",
+            "fr": "Ô Allah, je Te demande la bonne santé et la préservation dans ce bas monde et dans l’au-delà. Ô Allah, je Te demande le pardon et la préservation dans ma religion, ma vie ici-bas, ma famille et mes biens. Ô Allah, couvre mes défauts et apaise mes craintes. Ô Allah, protège-moi par devant, par derrière, à ma droite, à ma gauche et au-dessus de moi, et je cherche refuge auprès de Ta grandeur contre le fait d’être englouti par en dessous.",
+            "id": "Ya Allah, aku memohon kepada-Mu keselamatan di dunia dan akhirat. Ya Allah, aku memohon kepada-Mu ampunan dan keselamatan dalam agamaku, duniaku, keluargaku, dan hartaku. Ya Allah, tutupilah aibku dan tenangkanlah ketakutanku. Ya Allah, jagalah aku dari depan, dari belakang, dari kanan, dari kiri, dan dari atasku, dan aku berlindung dengan kebesaran-Mu dari dihancurkan dari bawahku.",
+            "ms": "Ya Allah, aku memohon kepada-Mu keselamatan di dunia dan akhirat. Ya Allah, aku memohon kepada-Mu kemaafan dan keselamatan dalam agamaku, dunia aku, keluargaku dan hartaku. Ya Allah, tutuplah keaiban aku dan amankanlah ketakutan aku. Ya Allah, peliharalah aku dari hadapanku, dari belakangku, dari kananku, dari kiriku dan dari atasku, dan aku berlindung dengan kebesaran-Mu daripada dibinasakan dari bawahku.",
+            "zh": "真主啊，我向你祈求今世与后世的安康。真主啊，我向你祈求在我的宗教、今世、家人和财产方面的宽恕与安康。真主啊，求你遮盖我的缺点，平息我的恐惧。真主啊，求你从我的前面、后面、右边、左边和上面保护我，我借你的伟大求你庇护，使我不会从脚下被吞没。",
+            "ru": "О Аллах, я прошу у Тебя благополучия в этом мире и в последней жизни. О Аллах, я прошу у Тебя прощения и благополучия в моей религии, в моей мирской жизни, в моей семье и в моём имуществе. О Аллах, прикрой мои недостатки и успокой мои страхи. О Аллах, защити меня спереди и сзади, справа и слева и сверху, и я прибегаю к Твоему величию от того, чтобы быть поражённым снизу.",
+            "sw": "Ee Allah, ninakuomba afya njema duniani na akhera. Ee Allah, ninakuomba msamaha na afya njema katika dini yangu, dunia yangu, familia yangu na mali yangu. Ee Allah, nisitiri aibu zangu na unituliza hofu zangu. Ee Allah, nilinde kutoka mbele yangu na nyuma yangu, kulia kwangu na kushoto kwangu, na juu yangu, na najilinda kwa ukubwa wako nisije nikanyakuliwa kutoka chini yangu.",
+            "es": "Oh Allah, Te pido el bienestar en esta vida y en la otra. Oh Allah, Te pido el perdón y el bienestar en mi religión, en mi vida mundanal, en mi familia y en mis bienes. Oh Allah, cubre mis faltas y calma mis temores. Oh Allah, protégeme por delante y por detrás, por mi derecha y por mi izquierda, y por encima de mí, y busco refugio en Tu grandeza de ser sorprendido desde debajo de mí.",
+            "de": "O Allah, ich bitte Dich um Wohlergehen in dieser Welt und im Jenseits. O Allah, ich bitte Dich um Vergebung und Wohlergehen in meiner Religion, in meinem diesseitigen Leben, bei meiner Familie und in meinem Besitz. O Allah, bedecke meine Fehler und beruhige meine Ängste. O Allah, beschütze mich von vorn und von hinten, von rechts und von links und von oben, und ich suche Zuflucht bei Deiner Größe davor, von unten her überwältigt zu werden.",
+            "tr": "Allah’ım, senden dünyada ve ahirette afiyet dilerim. Allah’ım, senden dinimde, dünyamda, ailemde ve malımda af ve afiyet dilerim. Allah’ım, ayıplarımı ört ve korkularımı gider. Allah’ım, beni önümden, arkamdan, sağımdan, solumdan ve üstümden koru; altımdan yere geçirilmekten senin azametine sığınırım.",
+            "hi": "ऐ अल्लाह, मैं तुझसे दुनिया और आख़िरत में सलामती माँगता हूँ। ऐ अल्लाह, मैं तुझसे अपने दीन, अपनी दुनिया, अपने परिवार और अपने माल में माफ़ी और सलामती माँगता हूँ। ऐ अल्लाह, मेरी कमज़ोरियों को छिपा दे और मेरे डर को चैन में बदल दे। ऐ अल्लाह, मुझे मेरे आगे से, पीछे से, दाएँ से, बाएँ से और ऊपर से सुरक्षित रख, और मैं तेरी महानता की शरण चाहता हूँ कि मैं अपने नीचे से धँसा दिया जाऊँ।",
+            "ur": "اے اللہ! میں تجھ سے دنیا اور آخرت میں عافیت مانگتا ہوں۔ اے اللہ! میں تجھ سے اپنے دین، اپنی دنیا، اپنے گھر والوں اور اپنے مال میں معافی اور عافیت مانگتا ہوں۔ اے اللہ! میرے عیبوں کی پردہ پوشی فرما اور میری گھبراہٹوں کو امن میں بدل دے۔ اے اللہ! میری حفاظت فرما میرے آگے سے، میرے پیچھے سے، میرے دائیں سے، میرے بائیں سے اور میرے اوپر سے، اور میں تیری عظمت کی پناہ چاہتا ہوں کہ میں اپنے نیچے سے ہلاک کر دیا جاؤں۔",
+            "bn": "হে আল্লাহ, আমি আপনার কাছে দুনিয়া ও আখিরাতে নিরাপত্তা প্রার্থনা করি। হে আল্লাহ, আমি আপনার কাছে আমার দ্বীন, দুনিয়া, পরিবার ও সম্পদে ক্ষমা ও নিরাপত্তা প্রার্থনা করি। হে আল্লাহ, আমার দোষত্রুটি ঢেকে দিন এবং আমার ভয়কে নিরাপত্তায় বদলে দিন। হে আল্লাহ, আমাকে হেফাজত করুন আমার সামনে থেকে, পেছন থেকে, ডান থেকে, বাম থেকে এবং ওপর থেকে, আর আমি আপনার মহত্ত্বের আশ্রয় চাই যেন নিচ থেকে আমাকে আকস্মিকভাবে ধ্বংস করা না হয়।",
+            "fa": "خدایا، از تو در دنیا و آخرت عافیت می‌خواهم. خدایا، از تو در دین و دنیا و خانواده و مالم گذشت و عافیت می‌خواهم. خدایا، عیب‌هایم را بپوشان و ترس‌هایم را به آرامش بدل کن. خدایا، مرا از پیش رو و از پشت سر و از راست و از چپ و از بالا نگه‌دار، و به عظمت تو پناه می‌برم از اینکه از زیر پایم هلاک شوم."
+          }
+        }
+      ],
+      "titleKey": "adhkarTitle_pardon_wellbeing"
+    },
+    {
+      "id": "abu_bakr",
+      "title": "The du’a taught to Abu Bakr",
+      "parts": [
+        {
+          "id": "abu_bakr",
+          "count": 1,
+          "arabic": "اللَّهُمَّ فَاطِرَ السَّمَاوَاتِ وَالْأَرْضِ، عَالِمَ الْغَيْبِ وَالشَّهَادَةِ، لَا إِلَهَ إِلَّا أَنْتَ، رَبَّ كُلِّ شَيْءٍ وَمَلِيكَهُ، أَعُوذُ بِكَ مِنْ شَرِّ نَفْسِي، وَمِنْ شَرِّ الشَّيْطَانِ وَشِرْكِهِ، وَأَنْ أَقْتَرِفَ عَلَى نَفْسِي سُوءًا أَوْ أَجُرَّهُ إِلَى مُسْلِمٍ.",
+          "translations": {
+            "en": "O Allah, Originator of the heavens and the earth, Knower of the unseen and the seen, there is no god but You, Lord and Sovereign of all things, I seek refuge in You from the evil of my own self, and from the evil of Satan and his call to associate others with You, and from doing wrong against myself or bringing it upon another Muslim.",
+            "fr": "Ô Allah, Créateur des cieux et de la terre, Connaisseur de l’invisible et du visible, il n’y a de divinité que Toi, Seigneur et Souverain de toute chose, je cherche refuge auprès de Toi contre le mal de mon âme, contre le mal de Satan et de son appel à l’association, et contre le fait de commettre un mal contre moi-même ou de l’entraîner vers un musulman.",
+            "id": "Ya Allah, Pencipta langit dan bumi, Yang Mengetahui yang gaib dan yang nyata, tiada tuhan selain Engkau, Tuhan dan Penguasa segala sesuatu, aku berlindung kepada-Mu dari keburukan diriku, dari keburukan setan dan ajakannya kepada kesyirikan, dan dari berbuat keburukan terhadap diriku atau menyeretnya kepada seorang muslim.",
+            "ms": "Ya Allah, Pencipta langit dan bumi, Yang Maha Mengetahui yang ghaib dan yang nyata, tiada tuhan selain Engkau, Tuhan dan Pemilik segala sesuatu, aku berlindung dengan-Mu daripada keburukan diriku, daripada keburukan syaitan dan ajakannya kepada syirik, dan daripada melakukan kejahatan terhadap diriku atau menariknya kepada seorang muslim.",
+            "zh": "真主啊，天地的创造者，知幽明者，除你之外再无应受崇拜的，万物的主宰与掌管者，我求你庇护我免遭我自身的邪恶、恶魔及其引人以物配主的邪恶，免于我对自己作恶，或把恶带给某个穆斯林。",
+            "ru": "О Аллах, Творец небес и земли, Знающий сокровенное и явное, нет божества, кроме Тебя, Господь и Владыка всякой вещи, я прибегаю к Тебе от зла моей души, от зла шайтана и его многобожия, и от того, чтобы совершить зло против самого себя или навлечь его на мусульманина.",
+            "sw": "Ee Allah, Muumba wa mbingu na ardhi, Mjuzi wa yasiyoonekana na yanayoonekana, hapana mungu ila Wewe, Mola na Mmiliki wa kila kitu, najilinda kwako kutokana na shari ya nafsi yangu, na shari ya shetani na ushirikina wake, na kutokana na kujitendea ubaya nafsi yangu au kumwekea Mwislamu.",
+            "es": "Oh Allah, Creador de los cielos y de la tierra, Conocedor de lo oculto y de lo manifiesto, no hay más dios que Tú, Señor y Soberano de todas las cosas, busco refugio en Ti del mal de mi alma, del mal de Satanás y de su llamada a la idolatría, y de cometer un mal contra mí mismo o de arrastrarlo hacia un musulmán.",
+            "de": "O Allah, Schöpfer der Himmel und der Erde, Kenner des Verborgenen und des Offenbaren, es gibt keinen Gott außer Dir, Herr und Besitzer aller Dinge, ich suche Zuflucht bei Dir vor dem Bösen meiner Seele und vor dem Bösen des Satans und seinem Aufruf zum Beigesellen, und davor, mir selbst Böses anzutun oder es einem Muslim zuzufügen.",
+            "tr": "Ey göklerin ve yerin yaratıcısı, gaybı ve şehadeti bilen Allah’ım, Senden başka ilah yoktur; her şeyin Rabbi ve sahibisin. Nefsimin şerrinden, şeytanın şerrinden ve şirkinden, kendi aleyhime bir kötülük işlemekten veya onu bir müslümana bulaştırmaktan sana sığınırım.",
+            "hi": "ऐ अल्लाह, आसमानों और ज़मीन के पैदा करने वाले, छिपे और खुले के जानने वाले, तेरे सिवा कोई पूज्य नहीं, हर चीज़ के रब और मालिक, मैं अपने नफ़्स की बुराई से, शैतान की बुराई और उसके शिर्क से, और अपने ऊपर कोई बुराई करने या उसे किसी मुसलमान की ओर खींच ले जाने से तेरी शरण चाहता हूँ।",
+            "ur": "اے اللہ! آسمانوں اور زمین کے پیدا کرنے والے، غیب اور حاضر کے جاننے والے، تیرے سوا کوئی معبود نہیں، ہر چیز کے رب اور مالک، میں اپنے نفس کے شر سے، شیطان کے شر اور اس کے شرک سے، اور اپنے خلاف کوئی برائی کرنے یا اسے کسی مسلمان کی طرف کھینچ لے جانے سے تیری پناہ چاہتا ہوں۔",
+            "bn": "হে আল্লাহ, আসমান ও জমিনের স্রষ্টা, দৃশ্য ও অদৃশ্যের জ্ঞানী, আপনি ছাড়া কোনো উপাস্য নেই, সবকিছুর রব ও মালিক, আমি আমার নিজের অনিষ্ট থেকে, শয়তানের অনিষ্ট ও তার শিরক থেকে এবং নিজের ওপর কোনো মন্দ কাজ করা বা তা কোনো মুসলিমের ওপর টেনে আনা থেকে আপনার আশ্রয় চাই।",
+            "fa": "خدایا، آفریننده آسمان‌ها و زمین، دانای نهان و آشکار، معبودی جز تو نیست، پروردگار و فرمانروای هر چیز، از شرّ نفسم و از شرّ شیطان و شرک او، و از اینکه بر خود بدی کنم یا آن را به سوی مسلمانی بکشانم به تو پناه می‌برم."
+          }
+        }
+      ],
+      "titleKey": "adhkarTitle_abu_bakr"
+    },
+    {
+      "id": "ya_hayyu",
+      "title": "Seeking help through Allah’s mercy",
+      "parts": [
+        {
+          "id": "ya_hayyu",
+          "count": 1,
+          "arabic": "يَا حَيُّ يَا قَيُّومُ، بِرَحْمَتِكَ أَسْتَغِيثُ، أَصْلِحْ لِي شَأْنِي كُلَّهُ، وَلَا تَكِلْنِي إِلَى نَفْسِي طَرْفَةَ عَيْنٍ.",
+          "translations": {
+            "en": "O Ever-Living, O Sustainer of all, in Your mercy I seek relief. Set right all of my affairs, and do not leave me to myself, even for the blink of an eye.",
+            "fr": "Ô Vivant, ô Celui qui subsiste par Lui-même, c’est par Ta miséricorde que j’implore secours. Rectifie toutes mes affaires et ne me laisse pas à moi-même, ne serait-ce que le temps d’un clin d’œil.",
+            "id": "Wahai Yang Mahahidup, wahai Yang Maha Mengurus makhluk-Nya, dengan rahmat-Mu aku memohon pertolongan. Perbaikilah seluruh urusanku dan jangan serahkan aku kepada diriku sendiri sekejap mata pun.",
+            "ms": "Wahai Yang Maha Hidup, wahai Yang Maha Berdiri Dengan Sendiri, dengan rahmat-Mu aku memohon pertolongan. Perbaikilah segala urusanku dan jangan Engkau serahkan aku kepada diriku sendiri walau sekelip mata.",
+            "zh": "永生的主啊，万物的维系者啊，我凭你的慈悯求救。求你使我的一切事务端正，不要让我独自依靠自己，哪怕一眨眼的工夫。",
+            "ru": "О Живой, о Вечносущий, милостью Твоей прошу о помощи. Исправь все мои дела и не оставляй меня наедине с самим собой даже на мгновение ока.",
+            "sw": "Ee Uliye Hai, ee Msimamizi wa vyote, kwa rehema zako ninaomba msaada. Nirekebishie mambo yangu yote, wala usiniachie nafsi yangu hata kwa kupepesa jicho.",
+            "es": "Oh Viviente, oh Sustentador, por Tu misericordia pido auxilio. Arregla todos mis asuntos y no me dejes a merced de mí mismo ni por un parpadeo.",
+            "de": "O Lebendiger, o Beständiger, bei Deiner Barmherzigkeit flehe ich um Hilfe. Bringe meine ganze Angelegenheit in Ordnung und überlasse mich nicht mir selbst, nicht einmal für einen Wimpernschlag.",
+            "tr": "Ey Hayy, ey Kayyum, rahmetin sayesinde yardım dilerim. Bütün işimi düzelt ve beni bir göz açıp kapayıncaya kadar bile nefsime bırakma.",
+            "hi": "ऐ ज़िंदा रहने वाले, ऐ सबको थामने वाले, मैं तेरी रहमत के सहारे मदद माँगता हूँ। मेरे सारे काम सँवार दे और पलक झपकने भर के लिए भी मुझे मेरे हाल पर न छोड़।",
+            "ur": "اے زندہ، اے سب کو تھامنے والے! میں تیری رحمت کے وسیلے سے مدد مانگتا ہوں۔ میرے سارے کام سنوار دے اور پلک جھپکنے کے برابر بھی مجھے میرے نفس کے حوالے نہ کر۔",
+            "bn": "হে চিরঞ্জীব, হে সবকিছুর ধারক, আপনার রহমতের উসিলায় আমি সাহায্য চাই। আমার সব বিষয় সুন্দর করে দিন এবং চোখের পলকের জন্যও আমাকে আমার নিজের ওপর ছেড়ে দেবেন না।",
+            "fa": "ای زنده، ای پایدار، به رحمت تو فریاد می‌خواهم. همه کارهایم را اصلاح کن و حتی به اندازه یک چشم بر هم زدن مرا به خودم وامگذار."
+          }
+        }
+      ],
+      "titleKey": "adhkarTitle_ya_hayyu"
+    },
+    {
+      "id": "bismillah_protection",
+      "title": "Protection in Allah’s name",
+      "parts": [
+        {
+          "id": "bismillah_protection",
+          "count": 3,
+          "arabic": "بِسْمِ اللَّهِ الَّذِي لَا يَضُرُّ مَعَ اسْمِهِ شَيْءٌ فِي الْأَرْضِ وَلَا فِي السَّمَاءِ، وَهُوَ السَّمِيعُ الْعَلِيمُ.",
+          "translations": {
+            "en": "In the name of Allah, with whose name nothing on earth or in heaven can cause harm, and He is the All-Hearing, the All-Knowing.",
+            "fr": "Au nom d’Allah, avec le nom duquel rien sur la terre ni dans le ciel ne peut nuire, et Il est l’Audient, l’Omniscient.",
+            "id": "Dengan nama Allah yang bersama nama-Nya tidak ada sesuatu pun di bumi maupun di langit yang dapat membahayakan, dan Dia Maha Mendengar lagi Maha Mengetahui.",
+            "ms": "Dengan nama Allah yang bersama nama-Nya tiada sesuatu pun di bumi mahupun di langit yang boleh memudaratkan, dan Dia Maha Mendengar lagi Maha Mengetahui.",
+            "zh": "奉真主之名，有他的名字，在大地和天空中没有任何事物能造成伤害，他是全聪的，全知的。",
+            "ru": "Во имя Аллаха, с именем Которого ничто на земле и на небе не причинит вреда, и Он — Слышащий, Знающий.",
+            "sw": "Kwa jina la Allah ambaye pamoja na jina lake hakuna kitu duniani wala mbinguni kinachodhuru, naye ni Msikivu, Mjuzi.",
+            "es": "En el nombre de Allah, con cuyo nombre nada en la tierra ni en el cielo puede causar daño, y Él es el Oyente, el Conocedor.",
+            "de": "Im Namen Allahs, mit dessen Namen nichts auf der Erde und im Himmel Schaden zufügen kann, und Er ist der Allhörende, der Allwissende.",
+            "tr": "Adıyla birlikte yerde ve gökte hiçbir şeyin zarar veremeyeceği Allah’ın adıyla; O her şeyi işitendir, bilendir.",
+            "hi": "अल्लाह के नाम से, जिसके नाम के साथ ज़मीन और आसमान की कोई चीज़ नुक़सान नहीं पहुँचा सकती, और वह सब कुछ सुनने वाला, जानने वाला है।",
+            "ur": "اللہ کے نام سے، جس کے نام کے ساتھ زمین اور آسمان کی کوئی چیز نقصان نہیں پہنچا سکتی، اور وہ خوب سننے والا، جاننے والا ہے۔",
+            "bn": "আল্লাহর নামে, যাঁর নামের সঙ্গে আসমান ও জমিনের কোনো কিছুই ক্ষতি করতে পারে না, এবং তিনি সর্বশ্রোতা, সর্বজ্ঞ।",
+            "fa": "به نام خدایی که با نام او هیچ چیز در زمین و آسمان زیان نمی‌رساند و او شنوای داناست."
+          }
+        }
+      ],
+      "titleKey": "adhkarTitle_bismillah_protection"
+    },
+    {
+      "id": "radhitu",
+      "title": "Content with Allah as Lord",
+      "parts": [
+        {
+          "id": "radhitu",
+          "count": 3,
+          "arabic": "رَضِيتُ بِاللَّهِ رَبًّا، وَبِالْإِسْلَامِ دِينًا، وَبِمُحَمَّدٍ نَبِيًّا.",
+          "translations": {
+            "en": "I am pleased with Allah as my Lord, with Islam as my religion, and with Muhammad as my Prophet.",
+            "fr": "Je suis satisfait d’Allah comme Seigneur, de l’Islam comme religion et de Muhammad comme Prophète.",
+            "id": "Aku ridha Allah sebagai Tuhan, Islam sebagai agama, dan Muhammad sebagai nabi.",
+            "ms": "Aku reda Allah sebagai Tuhan, Islam sebagai agama, dan Muhammad sebagai nabi.",
+            "zh": "我欣然以真主为主，以伊斯兰为教，以穆罕默德为先知。",
+            "ru": "Я доволен Аллахом как Господом, исламом как религией и Мухаммадом как Пророком.",
+            "sw": "Nimeridhika na Allah kuwa Mola wangu, na Uislamu kuwa dini yangu, na Muhammad kuwa Mtume wangu.",
+            "es": "Estoy satisfecho con Allah como Señor, con el Islam como religión y con Muhammad como Profeta.",
+            "de": "Ich bin zufrieden mit Allah als Herrn, mit dem Islam als Religion und mit Muhammad als Propheten.",
+            "tr": "Rab olarak Allah’tan, din olarak İslam’dan, peygamber olarak Muhammed’den razı oldum.",
+            "hi": "मैं अल्लाह को रब, इस्लाम को दीन और मुहम्मद को नबी मानकर राज़ी हूँ।",
+            "ur": "میں اللہ کو رب، اسلام کو دین اور محمد کو نبی مان کر راضی ہوں۔",
+            "bn": "আমি আল্লাহকে রব, ইসলামকে দ্বীন এবং মুহাম্মাদকে নবী হিসেবে মেনে নিয়ে সন্তুষ্ট।",
+            "fa": "به خدا به عنوان پروردگار، به اسلام به عنوان دین و به محمد به عنوان پیامبر خشنودم."
+          }
+        }
+      ],
+      "titleKey": "adhkarTitle_radhitu"
+    },
+    {
+      "id": "afini",
+      "title": "Well-being in body, hearing, and sight",
+      "parts": [
+        {
+          "id": "afini",
+          "count": 3,
+          "arabic": "اللَّهُمَّ عَافِنِي فِي بَدَنِي، اللَّهُمَّ عَافِنِي فِي سَمْعِي، اللَّهُمَّ عَافِنِي فِي بَصَرِي، لَا إِلَهَ إِلَّا أَنْتَ.",
+          "translations": {
+            "en": "O Allah, grant me well-being in my body. O Allah, grant me well-being in my hearing. O Allah, grant me well-being in my sight. There is no god but You.",
+            "fr": "Ô Allah, accorde-moi la santé dans mon corps. Ô Allah, accorde-moi la santé dans mon ouïe. Ô Allah, accorde-moi la santé dans ma vue. Il n’y a de divinité que Toi.",
+            "id": "Ya Allah, sehatkanlah badanku. Ya Allah, sehatkanlah pendengaranku. Ya Allah, sehatkanlah penglihatanku. Tiada tuhan selain Engkau.",
+            "ms": "Ya Allah, sihatkanlah badanku. Ya Allah, sihatkanlah pendengaranku. Ya Allah, sihatkanlah penglihatanku. Tiada tuhan selain Engkau.",
+            "zh": "真主啊，求你赐我身体的安康。真主啊，求你赐我听觉的安康。真主啊，求你赐我视觉的安康。除你之外再无应受崇拜的。",
+            "ru": "О Аллах, даруй здоровье моему телу. О Аллах, даруй здоровье моему слуху. О Аллах, даруй здоровье моему зрению. Нет божества, кроме Тебя.",
+            "sw": "Ee Allah, nipe afya katika mwili wangu. Ee Allah, nipe afya katika usikivu wangu. Ee Allah, nipe afya katika uoni wangu. Hapana mungu ila Wewe.",
+            "es": "Oh Allah, concédeme bienestar en mi cuerpo. Oh Allah, concédeme bienestar en mi oído. Oh Allah, concédeme bienestar en mi vista. No hay más dios que Tú.",
+            "de": "O Allah, schenke meinem Körper Wohlergehen. O Allah, schenke meinem Gehör Wohlergehen. O Allah, schenke meinem Augenlicht Wohlergehen. Es gibt keinen Gott außer Dir.",
+            "tr": "Allah’ım, bedenime afiyet ver. Allah’ım, işitmeme afiyet ver. Allah’ım, görmeme afiyet ver. Senden başka ilah yoktur.",
+            "hi": "ऐ अल्लाह, मेरे शरीर को स्वस्थ रख। ऐ अल्लाह, मेरी सुनने की शक्ति को स्वस्थ रख। ऐ अल्लाह, मेरी देखने की शक्ति को स्वस्थ रख। तेरे सिवा कोई पूज्य नहीं।",
+            "ur": "اے اللہ! میرے بدن کو عافیت دے۔ اے اللہ! میرے کانوں کو عافیت دے۔ اے اللہ! میری آنکھوں کو عافیت دے۔ تیرے سوا کوئی معبود نہیں۔",
+            "bn": "হে আল্লাহ, আমার শরীরকে সুস্থতা দিন। হে আল্লাহ, আমার শ্রবণশক্তিকে সুস্থতা দিন। হে আল্লাহ, আমার দৃষ্টিশক্তিকে সুস্থতা দিন। আপনি ছাড়া কোনো উপাস্য নেই।",
+            "fa": "خدایا، به بدنم سلامتی ده. خدایا، به شنوایی‌ام سلامتی ده. خدایا، به بینایی‌ام سلامتی ده. معبودی جز تو نیست."
+          }
+        }
+      ],
+      "titleKey": "adhkarTitle_afini"
+    },
+    {
+      "id": "kufr_faqr",
+      "title": "Protection from disbelief, poverty, and punishment in the grave",
+      "parts": [
+        {
+          "id": "kufr_faqr",
+          "count": 3,
+          "arabic": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْكُفْرِ وَالْفَقْرِ، اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ عَذَابِ الْقَبْرِ، لَا إِلَهَ إِلَّا أَنْتَ.",
+          "translations": {
+            "en": "O Allah, I seek refuge in You from disbelief and poverty. O Allah, I seek refuge in You from the punishment of the grave. There is no god but You.",
+            "fr": "Ô Allah, je cherche refuge auprès de Toi contre la mécréance et la pauvreté. Ô Allah, je cherche refuge auprès de Toi contre le châtiment de la tombe. Il n’y a de divinité que Toi.",
+            "id": "Ya Allah, aku berlindung kepada-Mu dari kekufuran dan kefakiran. Ya Allah, aku berlindung kepada-Mu dari azab kubur. Tiada tuhan selain Engkau.",
+            "ms": "Ya Allah, aku berlindung dengan-Mu daripada kekufuran dan kefakiran. Ya Allah, aku berlindung dengan-Mu daripada azab kubur. Tiada tuhan selain Engkau.",
+            "zh": "真主啊，我求你庇护我免遭不信和贫穷。真主啊，我求你庇护我免遭坟墓的刑罚。除你之外再无应受崇拜的。",
+            "ru": "О Аллах, я прибегаю к Тебе от неверия и нищеты. О Аллах, я прибегаю к Тебе от мучений в могиле. Нет божества, кроме Тебя.",
+            "sw": "Ee Allah, najilinda kwako kutokana na ukafiri na umaskini. Ee Allah, najilinda kwako kutokana na adhabu ya kaburi. Hapana mungu ila Wewe.",
+            "es": "Oh Allah, busco refugio en Ti de la incredulidad y de la pobreza. Oh Allah, busco refugio en Ti del castigo de la tumba. No hay más dios que Tú.",
+            "de": "O Allah, ich suche Zuflucht bei Dir vor dem Unglauben und der Armut. O Allah, ich suche Zuflucht bei Dir vor der Strafe im Grab. Es gibt keinen Gott außer Dir.",
+            "tr": "Allah’ım, küfürden ve fakirlikten sana sığınırım. Allah’ım, kabir azabından sana sığınırım. Senden başka ilah yoktur.",
+            "hi": "ऐ अल्लाह, मैं कुफ़्र और ग़रीबी से तेरी शरण चाहता हूँ। ऐ अल्लाह, मैं क़ब्र के अज़ाब से तेरी शरण चाहता हूँ। तेरे सिवा कोई पूज्य नहीं।",
+            "ur": "اے اللہ! میں کفر اور فقر سے تیری پناہ چاہتا ہوں۔ اے اللہ! میں عذابِ قبر سے تیری پناہ چاہتا ہوں۔ تیرے سوا کوئی معبود نہیں۔",
+            "bn": "হে আল্লাহ, আমি কুফর ও দারিদ্র্য থেকে আপনার আশ্রয় চাই। হে আল্লাহ, আমি কবরের আজাব থেকে আপনার আশ্রয় চাই। আপনি ছাড়া কোনো উপাস্য নেই।",
+            "fa": "خدایا، از کفر و فقر به تو پناه می‌برم. خدایا، از عذاب قبر به تو پناه می‌برم. معبودی جز تو نیست."
+          }
+        }
+      ],
+      "titleKey": "adhkarTitle_kufr_faqr"
+    },
+    {
+      "id": "asbahtu_uthni",
+      "title": "Morning praise and testimony",
+      "parts": [
+        {
+          "id": "asbahtu_uthni",
+          "count": 3,
+          "arabic": "أَصْبَحْتُ أُثْنِي عَلَيْكَ حَمْدًا، وَأَشْهَدُ أَنْ لَا إِلَهَ إِلَّا اللَّهُ.",
+          "translations": {
+            "en": "I have reached the morning praising You with gratitude, and I bear witness that there is no god but Allah.",
+            "fr": "Je suis au matin à Te louer par ma gratitude, et je témoigne qu’il n’y a de divinité qu’Allah.",
+            "id": "Aku memasuki pagi dengan memuji-Mu, dan aku bersaksi bahwa tiada tuhan selain Allah.",
+            "ms": "Aku berpagi dengan memuji-Mu, dan aku bersaksi bahawa tiada tuhan selain Allah.",
+            "zh": "我迎来早晨，赞颂你，并作证除真主外再无应受崇拜的。",
+            "ru": "Я встретил утро, восхваляя Тебя, и свидетельствую, что нет божества, кроме Аллаха.",
+            "sw": "Nimefika asubuhi nikikusifu kwa shukrani, na ninashuhudia kwamba hapana mungu ila Allah.",
+            "es": "He amanecido alabándote, y atestiguo que no hay más dios que Allah.",
+            "de": "Ich habe den Morgen erreicht und lobpreise Dich, und ich bezeuge, dass es keinen Gott außer Allah gibt.",
+            "tr": "Sana hamd ederek sabaha erdim ve Allah’tan başka ilah olmadığına şahitlik ederim.",
+            "hi": "मैंने तेरी प्रशंसा करते हुए सुबह की, और मैं गवाही देता हूँ कि अल्लाह के सिवा कोई पूज्य नहीं।",
+            "ur": "میں نے تیری تعریف کرتے ہوئے صبح کی، اور میں گواہی دیتا ہوں کہ اللہ کے سوا کوئی معبود نہیں۔",
+            "bn": "আমি আপনার প্রশংসা করতে করতে সকালে উপনীত হয়েছি, আর আমি সাক্ষ্য দিচ্ছি যে আল্লাহ ছাড়া কোনো উপাস্য নেই।",
+            "fa": "در حالی که تو را می‌ستایم صبح کردم و گواهی می‌دهم که معبودی جز خدا نیست."
+          }
+        }
+      ],
+      "titleKey": "adhkarTitle_asbahtu_uthni"
+    },
+    {
+      "id": "juwayriyah",
+      "title": "Tasbih taught to Juwayriyah",
+      "parts": [
+        {
+          "id": "juwayriyah",
+          "count": 3,
+          "arabic": "سُبْحَانَ اللَّهِ وَبِحَمْدِهِ، عَدَدَ خَلْقِهِ، وَرِضَا نَفْسِهِ، وَزِنَةَ عَرْشِهِ، وَمِدَادَ كَلِمَاتِهِ.",
+          "translations": {
+            "en": "Glory be to Allah and praise be to Him, as many times as the number of His creation, as much as pleases Him, as much as the weight of His Throne, and as much as the ink of His words.",
+            "fr": "Gloire et louange à Allah, autant que le nombre de Sa création, autant que Son agrément, autant que le poids de Son Trône et autant que l’encre de Ses paroles.",
+            "id": "Mahasuci Allah dan segala puji bagi-Nya, sebanyak bilangan makhluk-Nya, sebanyak keridhaan diri-Nya, seberat timbangan Arsy-Nya, dan sebanyak tinta kalimat-kalimat-Nya.",
+            "ms": "Maha Suci Allah dan dengan memuji-Nya, sebanyak bilangan makhluk-Nya, sebanyak keredaan diri-Nya, seberat timbangan Arasy-Nya dan sebanyak tinta kalimah-kalimah-Nya.",
+            "zh": "赞颂真主超绝，赞颂归于他，其数量如同他的造物之数，如同他所喜悦的程度，如同他的宝座之重，如同书写他言辞的墨汁之多。",
+            "ru": "Пречист Аллах и хвала Ему — по числу созданий Его, столько, сколько угодно Ему, по весу Его Трона и по количеству чернил для слов Его.",
+            "sw": "Ametakasika Allah na sifa njema ni zake, kwa idadi ya viumbe vyake, kwa kiasi cha radhi ya nafsi yake, kwa uzito wa Kiti chake cha Enzi, na kwa wino wa maneno yake.",
+            "es": "Gloria a Allah y alabado sea, tantas veces como el número de Su creación, como Su complacencia, como el peso de Su Trono y como la tinta de Sus palabras.",
+            "de": "Gepriesen sei Allah und Ihm gebührt das Lob, so viele Male wie die Zahl Seiner Schöpfung, wie Sein Wohlgefallen, wie das Gewicht Seines Throns und wie die Tinte Seiner Worte.",
+            "tr": "Allah’ı hamdiyle tesbih ederim; yarattıklarının sayısınca, kendi rızası kadar, arşının ağırlığınca ve kelimelerinin mürekkebi kadar.",
+            "hi": "अल्लाह पवित्र है और उसी की प्रशंसा है, उसकी सृष्टि की संख्या के बराबर, उसकी प्रसन्नता के बराबर, उसके अर्श के वज़न के बराबर और उसके कलिमों की स्याही के बराबर।",
+            "ur": "اللہ پاک ہے اور اسی کی تعریف ہے، اس کی مخلوق کی تعداد کے برابر، اس کی رضا کے برابر، اس کے عرش کے وزن کے برابر اور اس کے کلمات کی سیاہی کے برابر۔",
+            "bn": "আল্লাহ পবিত্র এবং তাঁরই প্রশংসা, তাঁর সৃষ্টির সংখ্যা পরিমাণ, তাঁর সন্তুষ্টি পরিমাণ, তাঁর আরশের ওজন পরিমাণ এবং তাঁর বাণীসমূহের কালি পরিমাণ।",
+            "fa": "پاک است خدا و ستایش از آنِ اوست، به شمار آفریدگانش، به اندازه خشنودی‌اش، به سنگینی عرشش و به اندازه مرکب کلماتش."
+          }
+        }
+      ],
+      "titleKey": "adhkarTitle_juwayriyah"
+    },
+    {
+      "id": "tahlil",
+      "title": "Tahlil",
+      "parts": [
+        {
+          "id": "tahlil",
+          "count": 1,
+          "arabic": "لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ، وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ.",
+          "translations": {
+            "en": "There is no god but Allah alone, with no partner; His is the dominion and His is the praise, and He has power over all things.",
+            "fr": "Il n’y a de divinité qu’Allah, l’Unique, sans associé ; à Lui la royauté, à Lui la louange, et Il est capable de toute chose.",
+            "id": "Tiada tuhan selain Allah semata, tiada sekutu bagi-Nya; milik-Nya kerajaan dan milik-Nya segala puji, dan Dia Mahakuasa atas segala sesuatu.",
+            "ms": "Tiada tuhan selain Allah semata-mata, tiada sekutu bagi-Nya; milik-Nya kerajaan dan milik-Nya segala pujian, dan Dia Maha Berkuasa atas segala sesuatu.",
+            "zh": "除真主外，再无应受崇拜的，他是独一的，没有伙伴；主权属于他，赞颂也属于他，他对万事全能。",
+            "ru": "Нет божества, кроме одного лишь Аллаха, у которого нет сотоварища; Ему принадлежат власть и хвала, и Он способен на всё.",
+            "sw": "Hakuna mungu apasaye kuabudiwa ila Allah peke yake, hana mshirika; ufalme ni wake na sifa njema ni zake, naye ni Muweza wa kila kitu.",
+            "es": "No hay más dios que Allah, único y sin asociado; suyos son el dominio y la alabanza, y Él tiene poder sobre todas las cosas.",
+            "de": "Es gibt keinen Gott außer Allah, dem Einen, ohne Teilhaber; Sein ist die Herrschaft und Sein ist das Lob, und Er hat Macht über alle Dinge.",
+            "tr": "Tek olan Allah’tan başka ilah yoktur, O’nun ortağı yoktur; mülk O’nundur, hamd O’nundur ve O her şeye kadirdir.",
+            "hi": "अल्लाह के सिवा कोई पूज्य नहीं, वह अकेला है, उसका कोई साझीदार नहीं; बादशाहत उसी की है और प्रशंसा उसी की है और वह हर चीज़ पर सामर्थ्य रखता है।",
+            "ur": "اللہ کے سوا کوئی معبود نہیں، وہ اکیلا ہے، اس کا کوئی شریک نہیں؛ بادشاہی اسی کی ہے اور تعریف اسی کی ہے اور وہ ہر چیز پر قادر ہے۔",
+            "bn": "আল্লাহ ছাড়া কোনো উপাস্য নেই, তিনি একক, তাঁর কোনো শরিক নেই; রাজত্ব তাঁরই, প্রশংসা তাঁরই এবং তিনি সবকিছুর ওপর ক্ষমতাবান।",
+            "fa": "معبودی جز خدای یگانه نیست، او را شریکی نیست؛ فرمانروایی و ستایش از آنِ اوست و او بر هر چیز تواناست."
+          }
+        },
+        {
+          "id": "tahlil_ten",
+          "label": "Another wording narrated for 10 repetitions",
+          "count": 10,
+          "arabic": "لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ، يُحْيِي وَيُمِيتُ، وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ.",
+          "labelKey": "adhkarAnotherWordingTen",
+          "translations": {
+            "en": "There is no god but Allah alone, with no partner; His is the dominion and His is the praise; He gives life and causes death, and He has power over all things.",
+            "fr": "Il n’y a de divinité qu’Allah, l’Unique, sans associé ; à Lui la royauté, à Lui la louange ; Il donne la vie et la mort, et Il est capable de toute chose.",
+            "id": "Tiada tuhan selain Allah semata, tiada sekutu bagi-Nya; milik-Nya kerajaan dan milik-Nya segala puji; Dia menghidupkan dan mematikan, dan Dia Mahakuasa atas segala sesuatu.",
+            "ms": "Tiada tuhan selain Allah semata-mata, tiada sekutu bagi-Nya; milik-Nya kerajaan dan milik-Nya segala pujian; Dia menghidupkan dan mematikan, dan Dia Maha Berkuasa atas segala sesuatu.",
+            "zh": "除真主外，再无应受崇拜的，他是独一的，没有伙伴；主权属于他，赞颂也属于他；他使人生，使人死，他对万事全能。",
+            "ru": "Нет божества, кроме одного лишь Аллаха, у которого нет сотоварища; Ему принадлежат власть и хвала; Он животворит и умерщвляет, и Он способен на всё.",
+            "sw": "Hakuna mungu apasaye kuabudiwa ila Allah peke yake, hana mshirika; ufalme ni wake na sifa njema ni zake; huhuisha na huufisha, naye ni Muweza wa kila kitu.",
+            "es": "No hay más dios que Allah, único y sin asociado; suyos son el dominio y la alabanza; da la vida y da la muerte, y Él tiene poder sobre todas las cosas.",
+            "de": "Es gibt keinen Gott außer Allah, dem Einen, ohne Teilhaber; Sein ist die Herrschaft und Sein ist das Lob; Er macht lebendig und lässt sterben, und Er hat Macht über alle Dinge.",
+            "tr": "Tek olan Allah’tan başka ilah yoktur, O’nun ortağı yoktur; mülk O’nundur, hamd O’nundur; O diriltir ve öldürür, ve O her şeye kadirdir.",
+            "hi": "अल्लाह के सिवा कोई पूज्य नहीं, वह अकेला है, उसका कोई साझीदार नहीं; बादशाहत उसी की है और प्रशंसा उसी की है; वही जिलाता और मारता है और वह हर चीज़ पर सामर्थ्य रखता है।",
+            "ur": "اللہ کے سوا کوئی معبود نہیں، وہ اکیلا ہے، اس کا کوئی شریک نہیں؛ بادشاہی اسی کی ہے اور تعریف اسی کی ہے؛ وہی زندہ کرتا اور مارتا ہے اور وہ ہر چیز پر قادر ہے۔",
+            "bn": "আল্লাহ ছাড়া কোনো উপাস্য নেই, তিনি একক, তাঁর কোনো শরিক নেই; রাজত্ব তাঁরই, প্রশংসা তাঁরই; তিনি জীবন দেন ও মৃত্যু দেন এবং তিনি সবকিছুর ওপর ক্ষমতাবান।",
+            "fa": "معبودی جز خدای یگانه نیست، او را شریکی نیست؛ فرمانروایی و ستایش از آنِ اوست؛ زنده می‌کند و می‌میراند و او بر هر چیز تواناست."
+          }
+        }
+      ],
+      "titleKey": "adhkarTitle_tahlil"
+    },
+    {
+      "id": "tasbih_hamd",
+      "title": "Tasbih and praise",
+      "parts": [
+        {
+          "id": "tasbih_hamd",
+          "count": 100,
+          "arabic": "سُبْحَانَ اللَّهِ وَبِحَمْدِهِ.",
+          "translations": {
+            "en": "Glory be to Allah and praise be to Him.",
+            "fr": "Gloire et louange à Allah.",
+            "id": "Mahasuci Allah dan segala puji bagi-Nya.",
+            "ms": "Maha Suci Allah dan dengan memuji-Nya.",
+            "zh": "赞颂真主超绝，赞颂归于他。",
+            "ru": "Пречист Аллах и хвала Ему.",
+            "sw": "Ametakasika Allah na sifa njema ni zake.",
+            "es": "Gloria a Allah y alabado sea.",
+            "de": "Gepriesen sei Allah und Ihm gebührt das Lob.",
+            "tr": "Allah’ı hamdiyle tesbih ederim.",
+            "hi": "अल्लाह पवित्र है और उसी की प्रशंसा है।",
+            "ur": "اللہ پاک ہے اور اسی کی تعریف ہے۔",
+            "bn": "আল্লাহ পবিত্র এবং তাঁরই প্রশংসা।",
+            "fa": "پاک است خدا و ستایش از آنِ اوست."
+          }
+        },
+        {
+          "id": "tasbih_hamd_azim",
+          "label": "Another narrated wording",
+          "count": 100,
+          "arabic": "سُبْحَانَ اللَّهِ الْعَظِيمِ وَبِحَمْدِهِ.",
+          "labelKey": "adhkarAnotherWording",
+          "translations": {
+            "en": "Glory be to Allah, the Almighty, and praise be to Him.",
+            "fr": "Gloire à Allah, le Très Grand, et louange à Lui.",
+            "id": "Mahasuci Allah Yang Mahaagung dan segala puji bagi-Nya.",
+            "ms": "Maha Suci Allah Yang Maha Agung dan dengan memuji-Nya.",
+            "zh": "赞颂伟大的真主超绝，赞颂归于他。",
+            "ru": "Пречист Аллах Великий и хвала Ему.",
+            "sw": "Ametakasika Allah Mkuu na sifa njema ni zake.",
+            "es": "Gloria a Allah, el Grandioso, y alabado sea.",
+            "de": "Gepriesen sei Allah, der Gewaltige, und Ihm gebührt das Lob.",
+            "tr": "Yüce Allah’ı hamdiyle tesbih ederim.",
+            "hi": "महान अल्लाह पवित्र है और उसी की प्रशंसा है।",
+            "ur": "عظمت والا اللہ پاک ہے اور اسی کی تعریف ہے۔",
+            "bn": "মহান আল্লাহ পবিত্র এবং তাঁরই প্রশংসা।",
+            "fa": "پاک است خدای بزرگ و ستایش از آنِ اوست."
+          }
+        }
+      ],
+      "titleKey": "adhkarTitle_tasbih_hamd"
+    },
+    {
+      "id": "before_sunrise",
+      "title": "Four forms of dhikr before sunrise",
+      "parts": [
+        {
+          "id": "subhanallah",
+          "count": 100,
+          "arabic": "سُبْحَانَ اللَّهِ",
+          "translations": {
+            "en": "Glory be to Allah.",
+            "fr": "Gloire à Allah.",
+            "id": "Mahasuci Allah.",
+            "ms": "Maha Suci Allah.",
+            "zh": "赞颂真主超绝。",
+            "ru": "Пречист Аллах.",
+            "sw": "Ametakasika Mwenyezi Mungu.",
+            "es": "Gloria a Allah.",
+            "de": "Gepriesen sei Allah.",
+            "tr": "Allah’ı tesbih ederim.",
+            "hi": "अल्लाह पवित्र है।",
+            "ur": "اللہ پاک ہے۔",
+            "bn": "আল্লাহ পবিত্র।",
+            "fa": "پاک است خدا."
+          }
+        },
+        {
+          "id": "alhamdulillah",
+          "count": 100,
+          "arabic": "الْحَمْدُ لِلَّهِ",
+          "translations": {
+            "en": "All praise is for Allah.",
+            "fr": "Louange à Allah.",
+            "id": "Segala puji bagi Allah.",
+            "ms": "Segala puji bagi Allah.",
+            "zh": "一切赞颂归于真主。",
+            "ru": "Хвала Аллаху.",
+            "sw": "Sifa njema zote ni za Allah.",
+            "es": "Alabado sea Allah.",
+            "de": "Alles Lob gebührt Allah.",
+            "tr": "Hamd Allah’a mahsustur.",
+            "hi": "सारी प्रशंसा अल्लाह के लिए है।",
+            "ur": "تمام تعریف اللہ کے لیے ہے۔",
+            "bn": "সমস্ত প্রশংসা আল্লাহর জন্য।",
+            "fa": "ستایش از آنِ خداست."
+          }
+        },
+        {
+          "id": "allahu_akbar",
+          "count": 100,
+          "arabic": "اللَّهُ أَكْبَرُ",
+          "translations": {
+            "en": "Allah is the Greatest.",
+            "fr": "Allah est le Plus Grand.",
+            "id": "Allah Mahabesar.",
+            "ms": "Allah Maha Besar.",
+            "zh": "真主至大。",
+            "ru": "Аллах превелик.",
+            "sw": "Allah ni Mkubwa zaidi.",
+            "es": "Allah es el más grande.",
+            "de": "Allah ist der Größte.",
+            "tr": "Allah en büyüktür.",
+            "hi": "अल्लाह सबसे बड़ा है।",
+            "ur": "اللہ سب سے بڑا ہے۔",
+            "bn": "আল্লাহ সবচেয়ে মহান।",
+            "fa": "خدا بزرگ‌تر است."
+          }
+        },
+        {
+          "id": "la_ilaha_wahdahu",
+          "count": 100,
+          "arabic": "لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ، وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ",
+          "translations": {
+            "en": "There is no god but Allah alone, with no partner; His is the dominion and His is the praise, and He has power over all things.",
+            "fr": "Il n’y a de divinité qu’Allah, l’Unique, sans associé ; à Lui la royauté, à Lui la louange, et Il est capable de toute chose.",
+            "id": "Tiada tuhan selain Allah semata, tiada sekutu bagi-Nya; milik-Nya kerajaan dan milik-Nya segala puji, dan Dia Mahakuasa atas segala sesuatu.",
+            "ms": "Tiada tuhan selain Allah semata-mata, tiada sekutu bagi-Nya; milik-Nya kerajaan dan milik-Nya segala pujian, dan Dia Maha Berkuasa atas segala sesuatu.",
+            "zh": "除真主外，再无应受崇拜的，他是独一的，没有伙伴；主权属于他，赞颂也属于他，他对万事全能。",
+            "ru": "Нет божества, кроме одного лишь Аллаха, у которого нет сотоварища; Ему принадлежат власть и хвала, и Он способен на всё.",
+            "sw": "Hakuna mungu apasaye kuabudiwa ila Allah peke yake, hana mshirika; ufalme ni wake na sifa njema ni zake, naye ni Muweza wa kila kitu.",
+            "es": "No hay más dios que Allah, único y sin asociado; suyos son el dominio y la alabanza, y Él tiene poder sobre todas las cosas.",
+            "de": "Es gibt keinen Gott außer Allah, dem Einen, ohne Teilhaber; Sein ist die Herrschaft und Sein ist das Lob, und Er hat Macht über alle Dinge.",
+            "tr": "Tek olan Allah’tan başka ilah yoktur, O’nun ortağı yoktur; mülk O’nundur, hamd O’nundur ve O her şeye kadirdir.",
+            "hi": "अल्लाह के सिवा कोई पूज्य नहीं, वह अकेला है, उसका कोई साझीदार नहीं; बादशाहत उसी की है और प्रशंसा उसी की है और वह हर चीज़ पर सामर्थ्य रखता है।",
+            "ur": "اللہ کے سوا کوئی معبود نہیں، وہ اکیلا ہے، اس کا کوئی شریک نہیں؛ بادشاہی اسی کی ہے اور تعریف اسی کی ہے اور وہ ہر چیز پر قادر ہے۔",
+            "bn": "আল্লাহ ছাড়া কোনো উপাস্য নেই, তিনি একক, তাঁর কোনো শরিক নেই; রাজত্ব তাঁরই, প্রশংসা তাঁরই এবং তিনি সবকিছুর ওপর ক্ষমতাবান।",
+            "fa": "معبودی جز خدای یگانه نیست، او را شریکی نیست؛ فرمانروایی و ستایش از آنِ اوست و او بر هر چیز تواناست."
+          }
+        }
+      ],
+      "titleKey": "adhkarTitle_before_sunrise"
+    }
+  ]
+}

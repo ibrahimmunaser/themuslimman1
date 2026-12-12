@@ -1,3 +1,5 @@
+import 'dart:math' as math;
+
 import 'package:flutter/material.dart';
 import 'package:flutter/scheduler.dart' show Ticker;
 import 'package:flutter_riverpod/flutter_riverpod.dart';
@@ -6,8 +8,9 @@ import '../../../core/providers/part_provider.dart' show courseLangProvider;
 import '../../../l10n/app_strings.dart';
 import '../../../l10n/salah_phrases.dart';
 import '../../../l10n/translit_dua.dart';
-import '../../iman_heart/iman_heart_widgets.dart' show LivingHeart;
+import '../../iman_heart/iman_heart_celebration.dart' show HeartFullCelebration;
 import '../../salah/models/dua.dart';
+import '../../salah/widgets/dua_ameen_heart.dart';
 import '../../salah/widgets/dua_animations.dart';
 import '../../salah/widgets/dua_reading_notes.dart';
 
@@ -31,9 +34,9 @@ class DuaGuidedPage {
 }
 
 /// Every du'a in one vertical scroll. The words glide up on their own, at a
-/// reading pace; a finger on the screen stops them, and Pause holds them. The
-/// heart fills as each du'a is reached. Nothing here counts down the two
-/// minutes.
+/// reading pace, and a finger on the screen stops them. The heart fills as
+/// each du'a is reached, and the walk closes once that heart is full at the
+/// end. Nothing here counts down the two minutes.
 class DuaGuidedScreen extends ConsumerStatefulWidget {
   const DuaGuidedScreen({super.key, required this.pages});
 
@@ -68,10 +71,14 @@ class _DuaGuidedScreenState extends ConsumerState<DuaGuidedScreen>
   Duration _holdUntil = _startDelay;
 
   int _index = 0;
-  bool _ownWords = false;
   bool _running = true;
   bool _touching = false;
   bool _motionChecked = false;
+  bool _finishing = false;
+  bool _celebrating = false;
+
+  /// True while a finger is held on the heart: the glide runs faster.
+  bool _boost = false;
 
   bool get _atEnd => _index >= widget.pages.length - 1;
 
@@ -104,16 +111,24 @@ class _DuaGuidedScreenState extends ConsumerState<DuaGuidedScreen>
     final dt = elapsed - _last;
     _last = elapsed;
     _now = elapsed;
-    if (!_running || _ownWords || _touching || _now < _holdUntil) return;
+    if (!_running) return;
+    // Holding the heart moves on now, past the still moments.
+    if (!_boost && (_touching || _now < _holdUntil)) return;
     if (!_scroll.hasClients) return;
     final position = _scroll.position;
     if (position.maxScrollExtent <= 0) return;
     if (position.pixels >= position.maxScrollExtent - 0.5) {
-      // The last du'a is in view: stop, and let the person finish.
+      // The last du'a is in view. The heart fills as that du'a is reached,
+      // and the walk closes once the heart is full.
       if (_running && mounted) setState(() => _running = false);
+      _finishIfHeartFull();
       return;
     }
-    final step = _pixelsPerSecond * dt.inMicroseconds / 1e6;
+    final step =
+        _pixelsPerSecond *
+        (_boost ? kDuaHoldSpeed : 1) *
+        dt.inMicroseconds /
+        1e6;
     _scroll.jumpTo(
       (position.pixels + step).clamp(0.0, position.maxScrollExtent),
     );
@@ -139,84 +154,48 @@ class _DuaGuidedScreenState extends ConsumerState<DuaGuidedScreen>
       index = widget.pages.length - 1;
     }
     if (index != _index) setState(() => _index = index);
+    _finishIfHeartFull();
   }
 
-  Future<void> _goTo(int i) async {
-    final context = _keys[i].currentContext;
-    if (context == null) return;
-    _hold();
-    final reduced = MediaQuery.disableAnimationsOf(this.context);
-    await Scrollable.ensureVisible(
-      context,
-      alignment: 0.03,
-      duration: reduced ? Duration.zero : const Duration(milliseconds: 550),
-      curve: Curves.easeOutCubic,
-    );
-    _hold();
+  /// A tap on the heart is the Ameen. At the very end it closes the walk
+  /// now instead of waiting out the pause.
+  void _tapHeart() {
+    if (_celebrating || !_atEnd || !_scroll.hasClients) return;
+    final position = _scroll.position;
+    if (position.maxScrollExtent <= 0) return;
+    if (position.pixels < position.maxScrollExtent - 4) return;
+    _finishing = true;
+    _ticker.stop();
+    setState(() => _celebrating = true);
   }
 
-  /// How far below the top of the screen each du'a begins. Negative once it
-  /// has scrolled past the top.
-  List<double> _tops() {
-    final viewport = _viewportKey.currentContext?.findRenderObject();
-    if (viewport is! RenderBox || !viewport.attached) return const [];
-    final top = viewport.localToGlobal(Offset.zero).dy;
-    return [
-      for (final key in _keys)
-        switch (key.currentContext?.findRenderObject()) {
-          final RenderBox box when box.attached =>
-            box.localToGlobal(Offset.zero).dy - top,
-          _ => double.nan,
-        },
-    ];
-  }
-
-  /// A du'a this close to the top counts as being at the top.
-  static const _atTop = 60.0;
-
-  void _next() {
-    if (_atEnd) {
-      Navigator.of(context).pop();
-      return;
-    }
-    final tops = _tops();
-    for (var i = 0; i < tops.length; i++) {
-      if (tops[i] > _atTop) {
-        _goTo(i);
+  /// Closes the walk once the last du'a is reached, so the heart is full,
+  /// and the scroll has shown it. The pause lets the heart finish filling.
+  void _finishIfHeartFull() {
+    if (_finishing || !mounted || !_atEnd) return;
+    if (!_scroll.hasClients) return;
+    final position = _scroll.position;
+    if (position.maxScrollExtent <= 0) return;
+    if (position.pixels < position.maxScrollExtent - 4) return;
+    _finishing = true;
+    Future<void>.delayed(const Duration(milliseconds: 1200), () {
+      if (!mounted) return;
+      if (!_scroll.hasClients ||
+          !_atEnd ||
+          _scroll.position.pixels < _scroll.position.maxScrollExtent - 4) {
+        _finishing = false;
         return;
       }
-    }
-    _goTo(widget.pages.length - 1);
-  }
-
-  void _previous() {
-    final tops = _tops();
-    for (var i = tops.length - 1; i >= 0; i--) {
-      if (tops[i] < -_atTop) {
-        _goTo(i);
-        return;
-      }
-    }
-    if (_scroll.hasClients) {
-      _hold();
-      _scroll.animateTo(
-        0,
-        duration: const Duration(milliseconds: 550),
-        curve: Curves.easeOutCubic,
-      );
-    }
-  }
-
-  void _togglePause() {
-    setState(() => _running = !_running);
-    if (_running) _hold(const Duration(seconds: 1));
+      // The full-heart moment plays, then the walk closes.
+      _ticker.stop();
+      setState(() => _celebrating = true);
+    });
   }
 
   @override
   Widget build(BuildContext context) {
     final lang = ref.watch(courseLangProvider);
     final palette = DuaPalette.current();
-    final last = _atEnd;
     final readsArabic = lang == 'ar';
 
     return Scaffold(
@@ -226,188 +205,63 @@ class _DuaGuidedScreenState extends ConsumerState<DuaGuidedScreen>
           Positioned.fill(
             child: DuaSceneBackground(
               palette: palette,
-              intensity: 0.28,
-              // Hands and hearts only: no arch.
+              // Just the heart and a few soft particles, so nothing
+              // competes with the words.
+              calm: true,
+              intensity: 1,
               domeStrength: 0,
               textZones: _zones,
             ),
           ),
           SafeArea(
             child: Padding(
-              padding: const EdgeInsets.fromLTRB(24, 8, 24, 16),
+              padding: const EdgeInsets.fromLTRB(24, 8, 24, 0),
               child: Column(
                 children: [
-                  Row(
-                    children: [
-                      IconButton(
-                        onPressed: () => Navigator.of(context).pop(),
-                        icon: Icon(Icons.close_rounded, color: palette.accent),
-                      ),
-                      // The count sits where the heading used to be.
-                      Expanded(
-                        child: DuaTextZone(
-                          zones: _zones,
-                          child: Text(
-                            '${_index + 1} / ${widget.pages.length}',
-                            textAlign: TextAlign.center,
-                            style: TextStyle(
-                              color: palette.muted,
-                              fontSize: 13,
-                            ),
-                          ),
-                        ),
-                      ),
-                      const SizedBox(width: 48),
-                    ],
+                  DuaTextZone(
+                    zones: _zones,
+                    child: Text(
+                      '${_index + 1} / ${widget.pages.length}',
+                      textAlign: TextAlign.center,
+                      style: TextStyle(color: palette.muted, fontSize: 13),
+                    ),
                   ),
                   const SizedBox(height: 8),
                   Expanded(
                     child: DuaTextZone(
                       zones: _zones,
-                      child: Stack(
-                        fit: StackFit.expand,
-                        children: [
-                          // Kept alive while "own words" is open, so the
-                          // place in the walk is not lost.
-                          Offstage(
-                            offstage: _ownWords,
-                            child: _list(palette, lang, readsArabic),
-                          ),
-                          if (_ownWords)
-                            _OwnWords(
-                              palette: palette,
-                              lang: lang,
-                              progress: (_index + 1) / widget.pages.length,
-                            ),
-                        ],
+                      child: _list(palette, lang, readsArabic),
+                    ),
+                  ),
+                  // One step fuller with each du'a, full on the last.
+                  const SizedBox(height: 6),
+                  DuaTextZone(
+                    zones: _zones,
+                    child: Semantics(
+                      label: '${_index + 1} / ${widget.pages.length}',
+                      child: _ProgressHeart(
+                        palette: palette,
+                        progress: (_index + 1) / widget.pages.length,
+                        onTap: _tapHeart,
+                        onHold: (on) => _boost = on,
                       ),
                     ),
                   ),
-                  // One fifteenth fuller with each du'a, full on the last.
-                  // While "own words" is open this heart moves to the middle
-                  // of the screen instead.
-                  if (!_ownWords) ...[
-                    const SizedBox(height: 6),
-                    DuaTextZone(
-                      zones: _zones,
-                      child: Semantics(
-                        label: '${_index + 1} / ${widget.pages.length}',
-                        excludeSemantics: true,
-                        child: _ProgressHeart(
-                          palette: palette,
-                          progress: (_index + 1) / widget.pages.length,
-                        ),
-                      ),
-                    ),
-                  ],
-                  const SizedBox(height: 2),
-                  Row(
-                    children: [
-                      TextButton(
-                        onPressed: () {
-                          setState(() => _ownWords = !_ownWords);
-                          _hold();
-                        },
-                        child: Text(
-                          _ownWords
-                              ? t(lang, 'duaMyselfBackToDua')
-                              : t(lang, 'duaMyselfOwnWords'),
-                          style: TextStyle(
-                            color: palette.accent,
-                            fontWeight: FontWeight.w700,
-                          ),
-                        ),
-                      ),
-                      const Spacer(),
-                      if (!_ownWords && !last)
-                        TextButton.icon(
-                          onPressed: _togglePause,
-                          icon: Icon(
-                            _running
-                                ? Icons.pause_rounded
-                                : Icons.play_arrow_rounded,
-                            color: palette.accent,
-                          ),
-                          label: Text(
-                            _running
-                                ? t(lang, 'duaMyselfPause')
-                                : t(lang, 'duaMyselfResume'),
-                            style: TextStyle(
-                              color: palette.accent,
-                              fontWeight: FontWeight.w700,
-                            ),
-                          ),
-                        ),
-                    ],
-                  ),
-                  const SizedBox(height: 4),
-                  Row(
-                    children: [
-                      if (_index > 0) ...[
-                        Expanded(
-                          child: SizedBox(
-                            height: 52,
-                            child: OutlinedButton(
-                              style: OutlinedButton.styleFrom(
-                                foregroundColor: palette.accent,
-                                side: BorderSide(color: palette.accent),
-                                padding: const EdgeInsets.symmetric(
-                                  horizontal: 12,
-                                ),
-                                shape: RoundedRectangleBorder(
-                                  borderRadius: BorderRadius.circular(26),
-                                ),
-                              ),
-                              onPressed: _previous,
-                              child: FittedBox(
-                                fit: BoxFit.scaleDown,
-                                child: Text(
-                                  t(lang, 'duaMyselfPrevious'),
-                                  style: const TextStyle(
-                                    fontSize: 17,
-                                    fontWeight: FontWeight.w800,
-                                  ),
-                                ),
-                              ),
-                            ),
-                          ),
-                        ),
-                        const SizedBox(width: 10),
-                      ],
-                      Expanded(
-                        flex: 2,
-                        child: SizedBox(
-                          height: 52,
-                          child: FilledButton(
-                            style: FilledButton.styleFrom(
-                              backgroundColor: palette.accent,
-                              foregroundColor: palette.onButton,
-                              shape: RoundedRectangleBorder(
-                                borderRadius: BorderRadius.circular(26),
-                              ),
-                            ),
-                            onPressed: _next,
-                            child: FittedBox(
-                              fit: BoxFit.scaleDown,
-                              child: Text(
-                                last
-                                    ? t(lang, 'duaMyselfDone')
-                                    : t(lang, 'duaMyselfNext'),
-                                style: const TextStyle(
-                                  fontSize: 17,
-                                  fontWeight: FontWeight.w800,
-                                ),
-                              ),
-                            ),
-                          ),
-                        ),
-                      ),
-                    ],
-                  ),
+                  DuaHeartHint(palette: palette, lang: lang),
                 ],
               ),
             ),
           ),
+          if (_celebrating)
+            Positioned.fill(
+              child: HeartFullCelebration(
+                key: const ValueKey('dua-heart-full'),
+                message: t(lang, 'duaHeartFullMessage'),
+                onDone: () {
+                  if (mounted) Navigator.of(context).pop();
+                },
+              ),
+            ),
         ],
       ),
     );
@@ -449,7 +303,7 @@ class _DuaGuidedScreenState extends ConsumerState<DuaGuidedScreen>
           child: Column(
             children: [
               for (var i = 0; i < widget.pages.length; i++) ...[
-                if (i > 0) const SizedBox(height: 72),
+                if (i > 0) _DuaBreak(color: palette.accent),
                 KeyedSubtree(
                   key: _keys[i],
                   child: _Section(
@@ -463,6 +317,48 @@ class _DuaGuidedScreenState extends ConsumerState<DuaGuidedScreen>
               const SizedBox(height: 24),
             ],
           ),
+        ),
+      ),
+    );
+  }
+}
+
+/// A quiet line between two du'as: it fades out at both ends and meets at
+/// a small diamond, in the theme's accent.
+class _DuaBreak extends StatelessWidget {
+  const _DuaBreak({required this.color});
+
+  final Color color;
+
+  @override
+  Widget build(BuildContext context) {
+    return Padding(
+      padding: const EdgeInsets.symmetric(vertical: 32, horizontal: 36),
+      child: Row(
+        children: [
+          Expanded(child: _rule(leading: true)),
+          Padding(
+            padding: const EdgeInsets.symmetric(horizontal: 12),
+            child: Transform.rotate(
+              angle: math.pi / 4,
+              child: Container(width: 6, height: 6, color: color),
+            ),
+          ),
+          Expanded(child: _rule(leading: false)),
+        ],
+      ),
+    );
+  }
+
+  Widget _rule({required bool leading}) {
+    return Container(
+      height: 1,
+      decoration: BoxDecoration(
+        gradient: LinearGradient(
+          colors: [
+            color.withValues(alpha: leading ? 0 : 0.65),
+            color.withValues(alpha: leading ? 0.65 : 0),
+          ],
         ),
       ),
     );
@@ -585,32 +481,157 @@ class _Suggestion extends StatelessWidget {
   }
 }
 
-/// "In your own words": the same filling heart as the walk, larger and in the
-/// middle. The small one at the bottom is hidden while this is open.
-class _OwnWords extends StatelessWidget {
-  const _OwnWords({
-    required this.palette,
-    required this.lang,
-    required this.progress,
-  });
+/// A quiet heart, with no suggested words. Opened on its own from Du'a for
+/// Myself, so there is nothing to go back to except closing it.
+///
+/// The heart fills over [seconds] while the person speaks. When it is full
+/// the full-heart moment plays, then the screen closes.
+class DuaOwnWordsScreen extends ConsumerStatefulWidget {
+  const DuaOwnWordsScreen({super.key, this.seconds = 30});
 
-  final DuaPalette palette;
-  final String lang;
-  final double progress;
+  final int seconds;
+
+  @override
+  ConsumerState<DuaOwnWordsScreen> createState() => _DuaOwnWordsScreenState();
+}
+
+class _DuaOwnWordsScreenState extends ConsumerState<DuaOwnWordsScreen>
+    with SingleTickerProviderStateMixin {
+  late final AnimationController _fill = AnimationController(
+    vsync: this,
+    duration: Duration(seconds: math.max(1, widget.seconds)),
+  );
+  bool _celebrating = false;
+
+  /// A tap has sent the heart to full; holding changes nothing after that.
+  bool _tapped = false;
+
+  @override
+  void initState() {
+    super.initState();
+    _fill.addStatusListener((status) {
+      if (status != AnimationStatus.completed || !mounted) return;
+      // A short beat on the full heart before the moment plays.
+      Future<void>.delayed(const Duration(milliseconds: 700), () {
+        if (mounted) setState(() => _celebrating = true);
+      });
+    });
+    _fill.forward();
+  }
+
+  /// Runs the heart to full from where it is, at the normal pace or
+  /// [kDuaHoldSpeed] times faster while it is held.
+  void _run({double speed = 1}) {
+    if (_fill.isCompleted) return;
+    final ms = (1 - _fill.value) * widget.seconds * 1000 / speed;
+    _fill.animateTo(
+      1,
+      duration: Duration(milliseconds: math.max(1, ms.round())),
+      curve: Curves.linear,
+    );
+  }
+
+  void _holdHeart(bool on) {
+    if (_celebrating || _tapped) return;
+    _run(speed: on ? kDuaHoldSpeed : 1);
+  }
+
+  /// A tap is the Ameen: the heart runs to full from where it is.
+  void _tapHeart() {
+    if (_celebrating || _tapped || _fill.isCompleted) return;
+    _tapped = true;
+    _fill.animateTo(1, duration: kDuaTapFill, curve: Curves.easeOut);
+  }
+
+  @override
+  void dispose() {
+    _fill.dispose();
+    super.dispose();
+  }
 
   @override
   Widget build(BuildContext context) {
-    return Column(
-      mainAxisAlignment: MainAxisAlignment.center,
-      children: [
-        _ProgressHeart(palette: palette, progress: progress, size: 190),
-        const SizedBox(height: 16),
-        Text(
-          translateSalah(lang, 'Make du\'a in your own words.'),
-          textAlign: TextAlign.center,
-          style: TextStyle(fontSize: 18, height: 1.4, color: palette.text),
-        ),
-      ],
+    final lang = ref.watch(courseLangProvider);
+    final palette = DuaPalette.current();
+    return Scaffold(
+      backgroundColor: palette.background,
+      body: Stack(
+        children: [
+          Positioned.fill(
+            child: DuaSceneBackground(
+              palette: palette,
+              calm: true,
+              intensity: 1,
+              domeStrength: 0,
+            ),
+          ),
+          SafeArea(
+            child: Padding(
+              padding: const EdgeInsets.fromLTRB(24, 8, 24, 24),
+              child: Column(
+                children: [
+                  Align(
+                    alignment: AlignmentDirectional.centerStart,
+                    child: IconButton(
+                      onPressed: () => Navigator.of(context).pop(),
+                      icon: Icon(Icons.close_rounded, color: palette.accent),
+                    ),
+                  ),
+                  Expanded(
+                    child: Column(
+                      mainAxisAlignment: MainAxisAlignment.center,
+                      children: [
+                        DuaAmeenHeart(
+                          palette: palette,
+                          progress: _fill,
+                          size: 190,
+                          onTap: _tapHeart,
+                          onHold: _holdHeart,
+                        ),
+                        const SizedBox(height: 8),
+                        DuaHeartHint(
+                          palette: palette,
+                          lang: lang,
+                          textKey: 'duaHeartTapHoldHint',
+                        ),
+                        const SizedBox(height: 8),
+                        // It steps aside for the words of the full-heart moment.
+                        AnimatedOpacity(
+                          opacity: _celebrating ? 0 : 1,
+                          duration: const Duration(milliseconds: 250),
+                          child: Text(
+                            translateSalah(
+                              lang,
+                              'Make du\'a in your own words.',
+                            ),
+                            textAlign: TextAlign.center,
+                            style: TextStyle(
+                              fontSize: 18,
+                              height: 1.4,
+                              color: palette.text,
+                            ),
+                          ),
+                        ),
+                      ],
+                    ),
+                  ),
+                ],
+              ),
+            ),
+          ),
+          if (_celebrating)
+            Positioned.fill(
+              child: HeartFullCelebration(
+                riseFrom: 0.06,
+                key: const ValueKey('dua-heart-full'),
+                message: t(lang, 'duaHeartFullMessage'),
+                onDone: () {
+                  if (mounted) Navigator.of(context).pop();
+                },
+              ),
+            ),
+        ],
+      ),
     );
   }
 }
@@ -622,14 +643,16 @@ class _ProgressHeart extends StatefulWidget {
   const _ProgressHeart({
     required this.palette,
     required this.progress,
-    this.size = 76,
+    required this.onTap,
+    required this.onHold,
   });
 
   final DuaPalette palette;
-  final double size;
 
   /// 0 is empty, 1 is full.
   final double progress;
+  final VoidCallback onTap;
+  final ValueChanged<bool> onHold;
 
   @override
   State<_ProgressHeart> createState() => _ProgressHeartState();
@@ -665,14 +688,12 @@ class _ProgressHeartState extends State<_ProgressHeart>
 
   @override
   Widget build(BuildContext context) {
-    final palette = widget.palette;
-    return LivingHeart(
-      size: widget.size,
+    return DuaAmeenHeart(
+      palette: widget.palette,
       progress: _level,
-      accent: palette.accent,
-      accentLight: Color.lerp(palette.accent, palette.bright, 0.55)!,
-      accentDark: Color.lerp(palette.accent, palette.background, 0.35)!,
-      empty: Color.lerp(palette.background, palette.text, 0.10)!,
+      size: 95,
+      onTap: widget.onTap,
+      onHold: widget.onHold,
     );
   }
 }

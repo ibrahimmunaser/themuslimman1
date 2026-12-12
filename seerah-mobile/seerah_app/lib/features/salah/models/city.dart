@@ -54,8 +54,8 @@ class City {
 
   factory City.fromJson(Map<String, dynamic> json) => City(
     name: json['name'] as String,
-    alternateNames:
-        (json['alternateNames'] as List<dynamic>? ?? const []).cast<String>(),
+    alternateNames: (json['alternateNames'] as List<dynamic>? ?? const [])
+        .cast<String>(),
     country: json['country'] as String? ?? '',
     countryCode: json['countryCode'] as String? ?? '',
     region: json['region'] as String? ?? '',

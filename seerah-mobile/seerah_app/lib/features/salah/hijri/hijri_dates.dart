@@ -3,16 +3,18 @@ import 'package:hijri/hijri_calendar.dart';
 /// The Hijri date the app shows for [day], after the user's moon-sighting
 /// adjustment. The adjustment never changes salah times.
 HijriCalendar hijriOn(DateTime day, int adjustment) {
-  final date = DateTime(day.year, day.month, day.day);
-  return HijriCalendar.fromDate(date.add(Duration(days: adjustment)));
+  // Calendar arithmetic, not a 24-hour Duration: across a clock change a
+  // Duration lands at 23:00 or 01:00 and the date comes out a day off.
+  return HijriCalendar.fromDate(
+    DateTime(day.year, day.month, day.day + adjustment),
+  );
 }
 
 /// The Gregorian day whose displayed Hijri date is [year]/[month]/[day]
 /// once [adjustment] is applied.
 DateTime gregorianForHijri(int year, int month, int day, int adjustment) {
   final civil = HijriCalendar().hijriToGregorian(year, month, day);
-  final date = DateTime(civil.year, civil.month, civil.day);
-  return date.subtract(Duration(days: adjustment));
+  return DateTime(civil.year, civil.month, civil.day - adjustment);
 }
 
 /// A date people look for on an Islamic calendar. The day and month are
@@ -24,7 +26,17 @@ class HijriOccasion {
   /// Key in the app strings.
   final String nameKey;
 
-  const HijriOccasion(this.month, this.day, this.nameKey);
+  /// The Islamic day begins at sunset, so a "night of the 27th" begins on
+  /// the evening of the 26th. When true, the occasion starts on the evening
+  /// of the day before [day] and the calendar shows that evening.
+  final bool evening;
+
+  const HijriOccasion(
+    this.month,
+    this.day,
+    this.nameKey, {
+    this.evening = false,
+  });
 }
 
 /// Established dates only. The last ten nights are shown as a stretch,
@@ -32,34 +44,48 @@ class HijriOccasion {
 const kHijriOccasions = <HijriOccasion>[
   HijriOccasion(1, 1, 'hijriNewYear'),
   HijriOccasion(1, 10, 'hijriAshura'),
+  HijriOccasion(7, 1, 'hijriThreeHolyMonths'),
+  HijriOccasion(7, 27, 'hijriMiraj', evening: true),
+  HijriOccasion(8, 15, 'hijriBaraah', evening: true),
   HijriOccasion(9, 1, 'hijriRamadan'),
-  HijriOccasion(9, 21, 'hijriLastTen'),
+  HijriOccasion(9, 21, 'hijriLastTen', evening: true),
+  HijriOccasion(9, 27, 'hijriQadr', evening: true),
+  HijriOccasion(10, 1, 'hijriEidEve', evening: true),
   HijriOccasion(10, 1, 'hijriEidFitr'),
   HijriOccasion(12, 9, 'hijriArafah'),
   HijriOccasion(12, 10, 'hijriEidAdha'),
 ];
 
+/// One coming date of an occasion.
+class HijriOccurrence {
+  final HijriOccasion occasion;
+
+  /// The Gregorian day it starts on (the evening before, for a night).
+  final DateTime when;
+
+  /// The Hijri year of the named day.
+  final int hijriYear;
+
+  const HijriOccurrence(this.occasion, this.when, this.hijriYear);
+}
+
 /// The next time [occasion] falls, on or after [today].
-DateTime nextHijriOccasion(
+HijriOccurrence nextHijriOccasion(
   DateTime today,
   HijriOccasion occasion,
   int adjustment,
 ) {
   final start = DateTime(today.year, today.month, today.day);
   final shown = hijriOn(start, adjustment);
-  var when = gregorianForHijri(
-    shown.hYear,
-    occasion.month,
-    occasion.day,
-    adjustment,
-  );
-  if (when.isBefore(start)) {
-    when = gregorianForHijri(
-      shown.hYear + 1,
-      occasion.month,
-      occasion.day,
-      adjustment,
-    );
+  late DateTime when;
+  late int year;
+  for (year = shown.hYear; year <= shown.hYear + 2; year++) {
+    var day = gregorianForHijri(year, occasion.month, occasion.day, adjustment);
+    if (occasion.evening) {
+      day = DateTime(day.year, day.month, day.day - 1);
+    }
+    when = day;
+    if (!when.isBefore(start)) break;
   }
-  return when;
+  return HijriOccurrence(occasion, when, year);
 }

@@ -10,6 +10,7 @@ import '../../../l10n/app_strings.dart';
 
 class SlidesTab extends ConsumerStatefulWidget {
   final int partNumber;
+
   /// 0 = presented (infographic), 1 = detailed, 2 = facts
   final int initialDeck;
   const SlidesTab({super.key, required this.partNumber, this.initialDeck = 1});
@@ -28,7 +29,9 @@ class _SlidesTabState extends ConsumerState<SlidesTab> {
   void initState() {
     super.initState();
     _pageCtrl = PageController();
-    ref.read(progressProvider.notifier).trackAssetOpened(widget.partNumber, 'slides');
+    ref
+        .read(progressProvider.notifier)
+        .trackAssetOpened(widget.partNumber, 'slides');
   }
 
   @override
@@ -52,12 +55,20 @@ class _SlidesTabState extends ConsumerState<SlidesTab> {
         child: Column(
           mainAxisAlignment: MainAxisAlignment.center,
           children: [
-            Icon(Icons.slideshow_outlined, size: 48, color: AppColors.textMuted),
+            Icon(
+              Icons.slideshow_outlined,
+              size: 48,
+              color: AppColors.textReadable,
+            ),
             const SizedBox(height: 12),
-            Text(t(lang, 'slidesUnavailable'), style: TextStyle(color: AppColors.textSecondary)),
+            Text(
+              t(lang, 'slidesUnavailable'),
+              style: TextStyle(color: AppColors.textSecondary),
+            ),
             const SizedBox(height: 16),
             OutlinedButton.icon(
-              onPressed: () => ref.invalidate(slidesProvider(widget.partNumber)),
+              onPressed: () =>
+                  ref.invalidate(slidesProvider(widget.partNumber)),
               icon: const Icon(Icons.refresh, size: 18),
               label: Text(t(lang, 'retry')),
             ),
@@ -80,9 +91,16 @@ class _SlidesTabState extends ConsumerState<SlidesTab> {
             child: Column(
               mainAxisAlignment: MainAxisAlignment.center,
               children: [
-                Icon(Icons.slideshow_outlined, size: 48, color: AppColors.textMuted),
+                Icon(
+                  Icons.slideshow_outlined,
+                  size: 48,
+                  color: AppColors.textReadable,
+                ),
                 const SizedBox(height: 12),
-                Text(t(lang, 'noSlidesForDeck'), style: TextStyle(color: AppColors.textSecondary)),
+                Text(
+                  t(lang, 'noSlidesForDeck'),
+                  style: TextStyle(color: AppColors.textSecondary),
+                ),
               ],
             ),
           );
@@ -90,10 +108,17 @@ class _SlidesTabState extends ConsumerState<SlidesTab> {
 
         // French and Arabic only have the presented deck. Open that one
         // immediately instead of flashing the empty Detailed deck.
-        final deckIndex = filled.contains(_deckIndex) ? _deckIndex : filled.first;
+        final deckIndex = filled.contains(_deckIndex)
+            ? _deckIndex
+            : filled.first;
         if (deckIndex != _deckIndex) {
           WidgetsBinding.instance.addPostFrameCallback((_) {
-            if (mounted) setState(() { _deckIndex = deckIndex; _slideIndex = 0; });
+            if (mounted) {
+              setState(() {
+                _deckIndex = deckIndex;
+                _slideIndex = 0;
+              });
+            }
           });
         }
         final activeDeck = decks[deckIndex].$2;
@@ -107,7 +132,9 @@ class _SlidesTabState extends ConsumerState<SlidesTab> {
         if (_slideIndex > activeDeck.length - 1) {
           _slideIndex = activeDeck.length - 1;
           WidgetsBinding.instance.addPostFrameCallback((_) {
-            if (mounted && _pageCtrl.hasClients) _pageCtrl.jumpToPage(_slideIndex);
+            if (mounted && _pageCtrl.hasClients) {
+              _pageCtrl.jumpToPage(_slideIndex);
+            }
           });
         }
 
@@ -118,67 +145,79 @@ class _SlidesTabState extends ConsumerState<SlidesTab> {
           children: [
             // ── Segmented deck selector ──────────────────────────────────────
             // Hidden when the language only has one deck (French, Arabic).
-            if (filled.length > 1) Container(
-              margin: const EdgeInsets.fromLTRB(16, 12, 16, 0),
-              padding: const EdgeInsets.all(3),
-              decoration: BoxDecoration(
-                color: AppColors.surface,
-                borderRadius: BorderRadius.circular(12),
-                border: Border.all(color: AppColors.border),
-              ),
-              child: Row(
-                children: decks.asMap().entries.map((e) {
-                  final selected = e.key == deckIndex;
-                  final hasSlides = e.value.$2.isNotEmpty;
-                  return Expanded(
-                    child: AnimatedContainer(
-                      duration: const Duration(milliseconds: 180),
-                      curve: Curves.easeInOut,
-                      decoration: BoxDecoration(
-                        color: selected ? AppColors.gold : Colors.transparent,
-                        borderRadius: BorderRadius.circular(9),
-                        boxShadow: selected ? [
-                          BoxShadow(
-                            color: AppColors.gold.withValues(alpha: 0.25),
-                            blurRadius: 6,
-                            offset: const Offset(0, 2),
-                          ),
-                        ] : null,
-                      ),
-                      child: Material(
-                        color: Colors.transparent,
-                        child: InkWell(
-                          onTap: hasSlides ? () {
-                            setState(() { _deckIndex = e.key; _slideIndex = 0; });
-                            _pageCtrl.jumpToPage(0);
-                          } : null,
+            if (filled.length > 1)
+              Container(
+                margin: const EdgeInsets.fromLTRB(16, 12, 16, 0),
+                padding: const EdgeInsets.all(3),
+                decoration: BoxDecoration(
+                  color: AppColors.surface,
+                  borderRadius: BorderRadius.circular(12),
+                  border: Border.all(color: AppColors.border),
+                ),
+                child: Row(
+                  children: decks.asMap().entries.map((e) {
+                    final selected = e.key == deckIndex;
+                    final hasSlides = e.value.$2.isNotEmpty;
+                    return Expanded(
+                      child: AnimatedContainer(
+                        duration: const Duration(milliseconds: 180),
+                        curve: Curves.easeInOut,
+                        decoration: BoxDecoration(
+                          color: selected ? AppColors.gold : Colors.transparent,
                           borderRadius: BorderRadius.circular(9),
-                          child: Padding(
-                            padding: const EdgeInsets.symmetric(vertical: 10),
-                            child: Text(
-                              e.value.$1,
-                              textAlign: TextAlign.center,
-                              maxLines: 1,
-                              overflow: TextOverflow.ellipsis,
-                              style: TextStyle(
-                                color: !hasSlides
-                                    ? AppColors.textMuted
-                                    : selected
-                                    ? Colors.black
-                                    : AppColors.textSecondary,
-                                fontSize: 13,
-                                fontWeight: selected ? FontWeight.w700 : FontWeight.w500,
-                                letterSpacing: selected ? -0.2 : 0,
+                          boxShadow: selected
+                              ? [
+                                  BoxShadow(
+                                    color: AppColors.gold.withValues(
+                                      alpha: 0.25,
+                                    ),
+                                    blurRadius: 6,
+                                    offset: const Offset(0, 2),
+                                  ),
+                                ]
+                              : null,
+                        ),
+                        child: Material(
+                          color: Colors.transparent,
+                          child: InkWell(
+                            onTap: hasSlides
+                                ? () {
+                                    setState(() {
+                                      _deckIndex = e.key;
+                                      _slideIndex = 0;
+                                    });
+                                    _pageCtrl.jumpToPage(0);
+                                  }
+                                : null,
+                            borderRadius: BorderRadius.circular(9),
+                            child: Padding(
+                              padding: const EdgeInsets.symmetric(vertical: 10),
+                              child: Text(
+                                e.value.$1,
+                                textAlign: TextAlign.center,
+                                maxLines: 1,
+                                overflow: TextOverflow.ellipsis,
+                                style: TextStyle(
+                                  color: !hasSlides
+                                      ? AppColors.textReadable
+                                      : selected
+                                      ? AppColors.onGold
+                                      : AppColors.textSecondary,
+                                  fontSize: 13,
+                                  fontWeight: selected
+                                      ? FontWeight.w700
+                                      : FontWeight.w500,
+                                  letterSpacing: selected ? -0.2 : 0,
+                                ),
                               ),
                             ),
                           ),
                         ),
                       ),
-                    ),
-                  );
-                }).toList(),
+                    );
+                  }).toList(),
+                ),
               ),
-            ),
 
             // ── Progress bar ─────────────────────────────────────────────────
             Padding(
@@ -187,7 +226,10 @@ class _SlidesTabState extends ConsumerState<SlidesTab> {
                 children: [
                   Text(
                     '${_slideIndex + 1} / ${activeDeck.length}',
-                    style: TextStyle(color: AppColors.textSecondary, fontSize: 12),
+                    style: TextStyle(
+                      color: AppColors.textSecondary,
+                      fontSize: 12,
+                    ),
                   ),
                   const SizedBox(width: 12),
                   Expanded(
@@ -196,7 +238,9 @@ class _SlidesTabState extends ConsumerState<SlidesTab> {
                       child: LinearProgressIndicator(
                         value: (_slideIndex + 1) / activeDeck.length,
                         backgroundColor: AppColors.border,
-                        valueColor: AlwaysStoppedAnimation<Color>(AppColors.gold),
+                        valueColor: AlwaysStoppedAnimation<Color>(
+                          AppColors.gold,
+                        ),
                         minHeight: 3,
                       ),
                     ),
@@ -220,19 +264,27 @@ class _SlidesTabState extends ConsumerState<SlidesTab> {
                       child: CachedNetworkImage(
                         imageUrl: slide.medium,
                         fit: BoxFit.contain,
-                        memCacheWidth: (MediaQuery.sizeOf(ctx).width *
-                                MediaQuery.devicePixelRatioOf(ctx))
-                            .round(),
+                        memCacheWidth:
+                            (MediaQuery.sizeOf(ctx).width *
+                                    MediaQuery.devicePixelRatioOf(ctx))
+                                .round(),
                         placeholder: (ctx, url) => Container(
                           color: AppColors.card,
                           child: Center(
-                            child: CircularProgressIndicator(color: AppColors.gold, strokeWidth: 2),
+                            child: CircularProgressIndicator(
+                              color: AppColors.gold,
+                              strokeWidth: 2,
+                            ),
                           ),
                         ),
                         errorWidget: (ctx, url, err) => Container(
                           color: AppColors.card,
                           child: Center(
-                            child: Icon(Icons.broken_image_outlined, color: AppColors.textMuted, size: 32),
+                            child: Icon(
+                              Icons.broken_image_outlined,
+                              color: AppColors.textReadable,
+                              size: 32,
+                            ),
                           ),
                         ),
                       ),
@@ -253,14 +305,18 @@ class _SlidesTabState extends ConsumerState<SlidesTab> {
                     onTap: canPrev
                         ? () => _pageCtrl.previousPage(
                             duration: const Duration(milliseconds: 250),
-                            curve: Curves.easeOut)
+                            curve: Curves.easeOut,
+                          )
                         : null,
                   ),
                   Expanded(
                     child: Center(
                       child: Text(
                         t(lang, 'swipeToNavigate'),
-                        style: TextStyle(color: AppColors.textMuted, fontSize: 11),
+                        style: TextStyle(
+                          color: AppColors.textReadable,
+                          fontSize: 11,
+                        ),
                       ),
                     ),
                   ),
@@ -271,7 +327,8 @@ class _SlidesTabState extends ConsumerState<SlidesTab> {
                     onTap: canNext
                         ? () => _pageCtrl.nextPage(
                             duration: const Duration(milliseconds: 250),
-                            curve: Curves.easeOut)
+                            curve: Curves.easeOut,
+                          )
                         : null,
                   ),
                 ],
@@ -299,9 +356,11 @@ class _NavBtn extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final color = enabled ? AppColors.textPrimary : AppColors.textMuted;
+    final color = enabled ? AppColors.textPrimary : AppColors.textReadable;
     final bgColor = enabled ? AppColors.card : AppColors.surface;
-    final borderColor = enabled ? AppColors.border : AppColors.border.withValues(alpha: 0.4);
+    final borderColor = enabled
+        ? AppColors.border
+        : AppColors.border.withValues(alpha: 0.4);
     // trailingIcon distinguishes "Next" (forward chevron, icon after label)
     // from "Prev" (back chevron, icon before label) — reuse the shared
     // platform-adaptive icons so this stays in sync with the rest of the
@@ -317,25 +376,39 @@ class _NavBtn extends StatelessWidget {
         onTap: onTap,
         borderRadius: BorderRadius.circular(10),
         child: Container(
-        padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 10),
-        decoration: BoxDecoration(
-          borderRadius: BorderRadius.circular(10),
-          border: Border.all(color: borderColor),
-        ),
-        child: Row(
-          mainAxisSize: MainAxisSize.min,
-          children: trailingIcon
-              ? [
-                  Text(label, style: TextStyle(color: color, fontSize: 13, fontWeight: FontWeight.w500)),
-                  const SizedBox(width: 6),
-                  icon,
-                ]
-              : [
-                  icon,
-                  const SizedBox(width: 6),
-                  Text(label, style: TextStyle(color: color, fontSize: 13, fontWeight: FontWeight.w500)),
-                ],
-        ),
+          padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 10),
+          decoration: BoxDecoration(
+            borderRadius: BorderRadius.circular(10),
+            border: Border.all(color: borderColor),
+          ),
+          child: Row(
+            mainAxisSize: MainAxisSize.min,
+            children: trailingIcon
+                ? [
+                    Text(
+                      label,
+                      style: TextStyle(
+                        color: color,
+                        fontSize: 13,
+                        fontWeight: FontWeight.w500,
+                      ),
+                    ),
+                    const SizedBox(width: 6),
+                    icon,
+                  ]
+                : [
+                    icon,
+                    const SizedBox(width: 6),
+                    Text(
+                      label,
+                      style: TextStyle(
+                        color: color,
+                        fontSize: 13,
+                        fontWeight: FontWeight.w500,
+                      ),
+                    ),
+                  ],
+          ),
         ),
       ),
     );

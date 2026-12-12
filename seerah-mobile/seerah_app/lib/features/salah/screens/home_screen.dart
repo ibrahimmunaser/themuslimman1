@@ -28,6 +28,7 @@ import '../widgets/location_feedback.dart';
 import '../widgets/place_text.dart';
 import '../widgets/prayer_times_list.dart';
 import 'manual_location_screen.dart';
+import 'mosques_screen.dart';
 import 'qibla_screen.dart';
 import 'settings_screen.dart';
 
@@ -142,7 +143,7 @@ class _HomeScreenState extends State<HomeScreen> {
                   '$manufacturer devices may silence scheduled reminders to '
                   'save battery. Look for "Battery" or "Background activity" '
                   'in this app\'s system settings and remove restrictions.',
-                  style: TextStyle(fontSize: 13, color: Colors.grey.shade600),
+                  style: TextStyle(fontSize: 13, color: _readableMuted()),
                 ),
                 const SizedBox(height: 20),
                 Row(
@@ -304,7 +305,9 @@ Future<void> _cycleAlert(
   final open = await showDialog<bool>(
     context: context,
     builder: (dialogContext) => AlertDialog(
-      title: Text(needsScreen ? 'Turn on full screen' : 'Turn on notifications'),
+      title: Text(
+        needsScreen ? 'Turn on full screen' : 'Turn on notifications',
+      ),
       content: Text(
         needsScreen
             ? 'This prayer is set to a full-screen reminder. Turn on '
@@ -344,7 +347,8 @@ Future<void> _cycleAlert(
 bool _takeoverReady(AppController controller) {
   if (kIsWeb) return true;
   if (defaultTargetPlatform == TargetPlatform.android) {
-    return !controller.shouldShowCallScreenOverlayBanner;
+    return !controller.shouldShowCallScreenOverlayBanner &&
+        !controller.shouldShowFullScreenIntentBanner;
   }
   if (controller.alarmKitAvailable) return controller.alarmKitAuthorized;
   return true;
@@ -413,6 +417,10 @@ class _HomeBody extends StatelessWidget {
             _CallScreenOverlayBanner(controller: controller),
             SizedBox(height: gap),
           ],
+          if (controller.shouldShowFullScreenIntentBanner) ...[
+            _FullScreenIntentBanner(controller: controller),
+            SizedBox(height: gap),
+          ],
           KeyedSubtree(
             key: AppTourTargets.nextPrayer,
             child: _NextPrayerCard(
@@ -424,18 +432,11 @@ class _HomeBody extends StatelessWidget {
           SizedBox(height: gap),
           if (controller.today != null)
             compact
-                ? _TodayCard(
-                    controller: controller,
-                    room: room,
-                    compact: true,
-                  )
+                ? _TodayCard(controller: controller, room: room, compact: true)
                 : Expanded(
                     child: Align(
                       alignment: Alignment.topCenter,
-                      child: _TodayCard(
-                        controller: controller,
-                        room: room,
-                      ),
+                      child: _TodayCard(controller: controller, room: room),
                     ),
                   )
           else
@@ -461,12 +462,13 @@ class _TodayCard extends StatelessWidget {
   Widget build(BuildContext context) {
     return LayoutBuilder(
       builder: (context, constraints) {
-        final bounded =
-            !compact && constraints.maxHeight.isFinite;
+        final bounded = !compact && constraints.maxHeight.isFinite;
         final rowCount = controller.voluntaryTimes == null ? 5 : 7;
         // Chrome above the rows: card padding, the Today header, and the gap.
-        // The Qibla chip is a solid button, so the header is a little taller.
-        const chrome = 72.0;
+        // The header row is as tall as its IconButton (48), and the card and
+        // gap padding both ease with [room]. A fixed 72 was 6px short on a
+        // tall phone and painted the overflow stripe across the Qiyam row.
+        final chrome = _lerp(room, 8, 14) + 48 + _lerp(room, 4, 8) + 8;
         final listSpace = bounded
             ? (constraints.maxHeight - chrome).clamp(0.0, 10000.0)
             : rowCount * 52.0;
@@ -475,126 +477,137 @@ class _TodayCard extends StatelessWidget {
         // ends under the last prayer instead of leaving an empty box.
         final slot = bounded ? (perRow > 52 ? 52.0 : perRow) : null;
         return Card(
-      margin: EdgeInsets.zero,
-      shape: RoundedRectangleBorder(
-        borderRadius: BorderRadius.circular(12),
-        side: BorderSide(color: AppColors.gold, width: 1),
-      ),
-      child: Padding(
-        padding: EdgeInsets.fromLTRB(12, _lerp(room, 8, 14), 12, 8),
-        child: Column(
-          mainAxisSize: MainAxisSize.min,
-          crossAxisAlignment: CrossAxisAlignment.stretch,
-          children: [
-            Row(
+          margin: EdgeInsets.zero,
+          shape: RoundedRectangleBorder(
+            borderRadius: BorderRadius.circular(12),
+            side: BorderSide(color: AppColors.gold, width: 1),
+          ),
+          child: Padding(
+            padding: EdgeInsets.fromLTRB(12, _lerp(room, 8, 14), 12, 8),
+            child: Column(
+              mainAxisSize: MainAxisSize.min,
+              crossAxisAlignment: CrossAxisAlignment.stretch,
               children: [
-                Text(
-                  'Today',
-                  style: TextStyle(
-                    fontSize: 18,
-                    fontWeight: FontWeight.w700,
-                    color: AppColors.textPrimary,
-                  ),
-                ),
-                Expanded(
-                  child: ValueListenableBuilder<String?>(
-                    valueListenable: alertMeaningMessage,
-                    builder: (context, message, _) {
-                      if (message == null) return const SizedBox.shrink();
-                      return Padding(
-                        padding: const EdgeInsets.symmetric(horizontal: 8),
-                        child: DecoratedBox(
-                          decoration: BoxDecoration(
-                            color: const Color(0xFFFFF6D8),
-                            borderRadius: BorderRadius.circular(12),
+                Row(
+                  children: [
+                    Text(
+                      'Today',
+                      style: TextStyle(
+                        fontSize: 18,
+                        fontWeight: FontWeight.w700,
+                        color: AppColors.textPrimary,
+                      ),
+                    ),
+                    Expanded(
+                      child: ValueListenableBuilder<String?>(
+                        valueListenable: alertMeaningMessage,
+                        builder: (context, message, _) {
+                          if (message == null) return const SizedBox.shrink();
+                          return Padding(
+                            padding: const EdgeInsets.symmetric(horizontal: 8),
+                            child: DecoratedBox(
+                              decoration: BoxDecoration(
+                                color: const Color(0xFFFFF6D8),
+                                borderRadius: BorderRadius.circular(12),
+                              ),
+                              child: Padding(
+                                padding: const EdgeInsets.symmetric(
+                                  horizontal: 8,
+                                  vertical: 5,
+                                ),
+                                child: raw.Text(
+                                  message,
+                                  textAlign: TextAlign.center,
+                                  maxLines: 2,
+                                  overflow: TextOverflow.ellipsis,
+                                  style: const TextStyle(
+                                    color: Color(0xFF1A1206),
+                                    fontSize: 12.5,
+                                    fontWeight: FontWeight.w700,
+                                    height: 1.25,
+                                  ),
+                                ),
+                              ),
+                            ),
+                          );
+                        },
+                      ),
+                    ),
+                    IconButton(
+                      tooltip: t(salahLang, 'mosquesNearby'),
+                      onPressed: () => Navigator.of(context).push(
+                        MaterialPageRoute(
+                          builder: (_) => const MosquesScreen(),
+                        ),
+                      ),
+                      icon: Icon(Icons.mosque, color: AppColors.gold),
+                    ),
+                    KeyedSubtree(
+                      key: AppTourTargets.qibla,
+                      child: Material(
+                        color: AppColors.gold,
+                        elevation: 2,
+                        shadowColor: const Color(0x66000000),
+                        borderRadius: BorderRadius.circular(20),
+                        child: InkWell(
+                          onTap: () => Navigator.of(context).push(
+                            MaterialPageRoute(
+                              builder: (_) => const QiblaScreen(),
+                            ),
                           ),
+                          borderRadius: BorderRadius.circular(20),
+                          splashColor: AppColors.onGold.withValues(alpha: 0.24),
                           child: Padding(
                             padding: const EdgeInsets.symmetric(
-                              horizontal: 8,
-                              vertical: 5,
+                              horizontal: 12,
+                              vertical: 7,
                             ),
-                            child: raw.Text(
-                              message,
-                              textAlign: TextAlign.center,
-                              maxLines: 2,
-                              overflow: TextOverflow.ellipsis,
-                              style: const TextStyle(
-                                color: Color(0xFF1A1206),
-                                fontSize: 12.5,
-                                fontWeight: FontWeight.w700,
-                                height: 1.25,
-                              ),
+                            child: Row(
+                              mainAxisSize: MainAxisSize.min,
+                              children: [
+                                Icon(
+                                  Icons.explore,
+                                  size: 18,
+                                  color: AppColors.onGold,
+                                ),
+                                const SizedBox(width: 6),
+                                Text(
+                                  'Qibla',
+                                  style: TextStyle(
+                                    color: AppColors.onGold,
+                                    fontSize: 14,
+                                    fontWeight: FontWeight.w800,
+                                  ),
+                                ),
+                              ],
                             ),
                           ),
                         ),
-                      );
-                    },
-                  ),
+                      ),
+                    ),
+                  ],
                 ),
+                SizedBox(height: _lerp(room, 4, 8)),
                 KeyedSubtree(
-                  key: AppTourTargets.qibla,
-                  child: Material(
-                  color: AppColors.gold,
-                  elevation: 2,
-                  shadowColor: const Color(0x66000000),
-                  borderRadius: BorderRadius.circular(20),
-                  child: InkWell(
-                    onTap: () => Navigator.of(context).push(
-                      MaterialPageRoute(builder: (_) => const QiblaScreen()),
+                  key: AppTourTargets.prayers,
+                  child: PrayerTimesList(
+                    day: controller.today!,
+                    highlighted: _highlightOnSchedule(
+                      controller.nextPrayer,
+                      controller.today!.date,
                     ),
-                    borderRadius: BorderRadius.circular(20),
-                    splashColor: AppColors.onGold.withValues(alpha: 0.24),
-                    child: Padding(
-                      padding: const EdgeInsets.symmetric(
-                        horizontal: 12,
-                        vertical: 7,
-                      ),
-                      child: Row(
-                        mainAxisSize: MainAxisSize.min,
-                        children: [
-                          Icon(
-                            Icons.explore,
-                            size: 18,
-                            color: AppColors.onGold,
-                          ),
-                          const SizedBox(width: 6),
-                          Text(
-                            'Qibla',
-                            style: TextStyle(
-                              color: AppColors.onGold,
-                              fontSize: 14,
-                              fontWeight: FontWeight.w800,
-                            ),
-                          ),
-                        ],
-                      ),
-                    ),
+                    voluntaryTimes: controller.voluntaryTimes,
+                    now: controller.nowInUserZone(),
+                    settings: controller.settings,
+                    onCycleAlert: (key) =>
+                        _cycleAlert(context, controller, key),
+                    slotHeight: slot,
                   ),
-                ),
                 ),
               ],
             ),
-            SizedBox(height: _lerp(room, 4, 8)),
-            KeyedSubtree(
-              key: AppTourTargets.prayers,
-              child: PrayerTimesList(
-                day: controller.today!,
-                highlighted: _highlightOnSchedule(
-                  controller.nextPrayer,
-                  controller.today!.date,
-                ),
-                voluntaryTimes: controller.voluntaryTimes,
-                now: controller.nowInUserZone(),
-                settings: controller.settings,
-                onCycleAlert: (key) =>
-                    _cycleAlert(context, controller, key),
-                slotHeight: slot,
-              ),
-            ),
-          ],
-        ),
-      ),
-    );
+          ),
+        );
       },
     );
   }
@@ -618,22 +631,22 @@ class _HijriDateLine extends StatelessWidget {
     final month = t(salahLang, 'hijriMonth${hijri.hMonth}');
     return InkWell(
       key: const ValueKey('hijri-date-line'),
-      onTap: () => Navigator.of(context).push(
-        MaterialPageRoute(builder: (_) => const HijriCalendarScreen()),
-      ),
+      onTap: () => Navigator.of(
+        context,
+      ).push(MaterialPageRoute(builder: (_) => const HijriCalendarScreen())),
       child: FittedBox(
-      fit: BoxFit.scaleDown,
-      child: Text(
-        '${hijri.hDay} $month ${hijri.hYear} AH'
-        '  •  ${formatDate(now)}',
-        maxLines: 1,
-        style: TextStyle(
-          fontSize: 13,
-          fontWeight: FontWeight.w600,
-          color: AppColors.gold,
-          letterSpacing: 0.3,
+        fit: BoxFit.scaleDown,
+        child: Text(
+          '${hijri.hDay} $month ${hijri.hYear} AH'
+          '  •  ${formatDate(now)}',
+          maxLines: 1,
+          style: TextStyle(
+            fontSize: 13,
+            fontWeight: FontWeight.w600,
+            color: AppColors.gold,
+            letterSpacing: 0.3,
+          ),
         ),
-      ),
       ),
     );
   }
@@ -735,7 +748,7 @@ class _NextPrayerCard extends StatelessWidget {
                         const SizedBox(height: 2),
                         FittedBox(
                           fit: BoxFit.scaleDown,
-                          alignment: Alignment.centerLeft,
+                          alignment: AlignmentDirectional.centerStart,
                           child: PlaceText(
                             location,
                             style: TextStyle(
@@ -913,14 +926,24 @@ class _CountdownRingState extends State<_CountdownRing>
               color: AppColors.gold,
               track: AppColors.gold.withValues(alpha: 0.22),
             ),
-            child: Center(child: _RingTimeLabel(remaining)),
+            // Shrinks to fit the ring: two lines of large or tall (Chinese)
+            // text overflowed the 58px circle by 2px at 160% text size.
+            child: Center(
+              child: Padding(
+                padding: const EdgeInsets.all(4),
+                child: FittedBox(
+                  fit: BoxFit.scaleDown,
+                  child: _RingTimeLabel(remaining),
+                ),
+              ),
+            ),
           ),
         ),
         const SizedBox(height: 2),
         Text(
           'remaining',
           style: TextStyle(
-            color: AppColors.textMuted,
+            color: _readableMuted(),
             fontSize: 11,
             fontWeight: FontWeight.w600,
           ),
@@ -936,6 +959,12 @@ class _CountdownRingState extends State<_CountdownRing>
 /// Latin languages keep the short "h" / "m" / "s" so the circle stays
 /// narrow. Arabic and the other non-Latin languages use their own marks
 /// and digits, so the circle reads "١٧د" instead of "17m".
+/// Secondary text that stays readable in every theme. The grey the screen
+/// used (and the theme's muted text colour) measured 3.1 to 4.2 : 1 against
+/// the card in most themes, below the 4.5 : 1 that small text needs.
+Color _readableMuted() =>
+    Color.lerp(AppColors.textMuted, AppColors.textPrimary, 0.5)!;
+
 class _RingTimeLabel extends StatelessWidget {
   final Duration remaining;
 
@@ -1079,7 +1108,9 @@ class _AlarmKitBanner extends StatelessWidget {
                     alignment: AlignmentDirectional.centerStart,
                     child: FilledButton(
                       style: FilledButton.styleFrom(
-                        backgroundColor: Colors.orange.shade800,
+                        // White on orange.shade800 measured 3.1 : 1; this is 5.4 : 1.
+                        backgroundColor: const Color(0xFFB84500),
+                        foregroundColor: Colors.white,
                       ),
                       onPressed: () async {
                         final messenger = ScaffoldMessenger.of(context);
@@ -1165,13 +1196,80 @@ class _CallScreenOverlayBanner extends StatelessWidget {
                     alignment: AlignmentDirectional.centerStart,
                     child: FilledButton(
                       style: FilledButton.styleFrom(
-                        backgroundColor: Colors.orange.shade800,
+                        // White on orange.shade800 measured 3.1 : 1; this is 5.4 : 1.
+                        backgroundColor: const Color(0xFFB84500),
+                        foregroundColor: Colors.white,
                       ),
                       onPressed: () async {
                         await controller.requestCallScreenOverlayPermission();
                         await controller.refreshReliableCallScreenPermission();
                       },
                       child: const Text('Enable'),
+                    ),
+                  ),
+                ],
+              ),
+            ),
+          ],
+        ),
+      ),
+    );
+  }
+}
+
+/// Android 14+ "Full screen notifications" is a different switch from
+/// "Display over other apps". While it is off, a reminder can only appear
+/// as a banner at the top of the screen.
+class _FullScreenIntentBanner extends StatelessWidget {
+  final AppController controller;
+
+  const _FullScreenIntentBanner({required this.controller});
+
+  @override
+  Widget build(BuildContext context) {
+    return Card(
+      color: Colors.orange.shade50,
+      shape: RoundedRectangleBorder(
+        borderRadius: BorderRadius.circular(12),
+        side: BorderSide(color: Colors.orange.shade200),
+      ),
+      child: Padding(
+        padding: const EdgeInsets.all(16),
+        child: Row(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            Icon(Icons.fullscreen, color: Colors.orange.shade800),
+            const SizedBox(width: 12),
+            Expanded(
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  Text(
+                    'Full-screen reminders are off',
+                    style: TextStyle(
+                      fontWeight: FontWeight.w700,
+                      fontSize: 15,
+                      color: Colors.orange.shade900,
+                    ),
+                  ),
+                  const SizedBox(height: 4),
+                  Text(
+                    'Android is only allowing a banner at the top of the '
+                    'screen. Turn on full-screen notifications so the call '
+                    'screen can open by itself.',
+                    style: TextStyle(fontSize: 13, color: Colors.grey.shade700),
+                  ),
+                  const SizedBox(height: 10),
+                  Align(
+                    alignment: AlignmentDirectional.centerStart,
+                    child: FilledButton(
+                      style: FilledButton.styleFrom(
+                        // White on orange.shade800 measured 3.1 : 1; this is 5.4 : 1.
+                        backgroundColor: const Color(0xFFB84500),
+                        foregroundColor: Colors.white,
+                      ),
+                      onPressed: controller.requestFullScreenIntentPermission,
+                      child: const Text('Turn on'),
                     ),
                   ),
                 ],
@@ -1208,7 +1306,7 @@ class _LocationNeededCard extends StatelessWidget {
               'Prayer times are calculated from your coordinates, so the '
               'closer the location, the more accurate the times.',
               textAlign: TextAlign.center,
-              style: TextStyle(fontSize: 13, color: Colors.grey.shade600),
+              style: TextStyle(fontSize: 13, color: _readableMuted()),
             ),
             const SizedBox(height: 16),
             FilledButton.icon(

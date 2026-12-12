@@ -25,7 +25,8 @@ class SubscriptionLegalText extends ConsumerStatefulWidget {
   });
 
   @override
-  ConsumerState<SubscriptionLegalText> createState() => _SubscriptionLegalTextState();
+  ConsumerState<SubscriptionLegalText> createState() =>
+      _SubscriptionLegalTextState();
 }
 
 class _SubscriptionLegalTextState extends ConsumerState<SubscriptionLegalText> {
@@ -53,7 +54,7 @@ class _SubscriptionLegalTextState extends ConsumerState<SubscriptionLegalText> {
   Widget build(BuildContext context) {
     final lang = ref.watch(courseLangProvider);
     final style = TextStyle(
-      color: AppColors.textMuted,
+      color: AppColors.textReadable,
       fontSize: widget.compact ? 10.5 : 11,
       height: 1.5,
     );
@@ -63,7 +64,10 @@ class _SubscriptionLegalTextState extends ConsumerState<SubscriptionLegalText> {
       decorationColor: AppColors.textSecondary,
     );
 
-    final bodyText = t(lang, widget.compact ? 'subLegalCompact' : 'subLegalFull');
+    final bodyText = t(
+      lang,
+      widget.compact ? 'subLegalCompact' : 'subLegalFull',
+    );
 
     return Padding(
       padding: const EdgeInsets.symmetric(horizontal: 4),

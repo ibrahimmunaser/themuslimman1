@@ -11,8 +11,11 @@ class DuaReadingContext extends StatefulWidget {
     this.moreLabel,
     required this.noteColor,
     required this.linkColor,
+    this.fontSize = 14,
   });
 
+  /// Size of the note and of the longer report.
+  final double fontSize;
   final String? note;
   final String? more;
   final String? moreLabel;
@@ -38,12 +41,22 @@ class _DuaReadingContextState extends State<DuaReadingContext> {
           Text(
             widget.note!,
             textAlign: TextAlign.center,
-            style: TextStyle(fontSize: 14, height: 1.4, color: widget.noteColor),
+            style: TextStyle(
+              fontSize: widget.fontSize,
+              height: 1.4,
+              color: widget.noteColor,
+            ),
           ),
         if (widget.more != null &&
             widget.more!.isNotEmpty &&
             widget.moreLabel != null)
           TextButton(
+            style: TextButton.styleFrom(
+              minimumSize: Size.zero,
+              tapTargetSize: MaterialTapTargetSize.shrinkWrap,
+              padding: const EdgeInsets.symmetric(vertical: 2),
+              visualDensity: VisualDensity.compact,
+            ),
             onPressed: () => setState(() => _open = !_open),
             child: Text(
               widget.moreLabel!,
@@ -61,7 +74,7 @@ class _DuaReadingContextState extends State<DuaReadingContext> {
                 widget.more!,
                 textAlign: TextAlign.center,
                 style: TextStyle(
-                  fontSize: 14,
+                  fontSize: widget.fontSize,
                   height: 1.4,
                   color: widget.noteColor,
                 ),
@@ -84,6 +97,7 @@ class DuaSpokenStepsView extends StatelessWidget {
     required this.meaningColor,
     this.showReading = true,
     this.meaningStyle = FontStyle.italic,
+    this.dense = false,
   });
 
   final List<DuaSpokenStep> steps;
@@ -93,6 +107,9 @@ class DuaSpokenStepsView extends StatelessWidget {
   final Color meaningColor;
   final bool showReading;
   final FontStyle meaningStyle;
+
+  /// Shorter gaps, for a du'a that has to share the screen with the heart.
+  final bool dense;
 
   @override
   Widget build(BuildContext context) {
@@ -108,17 +125,21 @@ class DuaSpokenStepsView extends StatelessWidget {
               color: labelColor,
             ),
           ),
-          const SizedBox(height: 6),
+          SizedBox(height: dense ? 4 : 6),
           Directionality(
             textDirection: TextDirection.rtl,
             child: Text(
               step.arabic,
               textAlign: TextAlign.center,
-              style: TextStyle(fontSize: 28, height: 1.8, color: arabicColor),
+              style: TextStyle(
+                fontSize: 28,
+                height: dense ? 1.5 : 1.8,
+                color: arabicColor,
+              ),
             ),
           ),
           if (showReading && step.reading.isNotEmpty) ...[
-            const SizedBox(height: 4),
+            SizedBox(height: dense ? 2 : 4),
             Text(
               step.reading,
               textAlign: TextAlign.center,
@@ -126,7 +147,7 @@ class DuaSpokenStepsView extends StatelessWidget {
             ),
           ],
           if (step.meaning.isNotEmpty) ...[
-            const SizedBox(height: 6),
+            SizedBox(height: dense ? 4 : 6),
             Text(
               step.meaning,
               textAlign: TextAlign.center,
@@ -138,7 +159,7 @@ class DuaSpokenStepsView extends StatelessWidget {
               ),
             ),
           ],
-          const SizedBox(height: 16),
+          SizedBox(height: dense ? 10 : 16),
         ],
       ],
     );

@@ -23,7 +23,9 @@ class BeepPlayer {
     try {
       final player = _player ??= AudioPlayer();
       await player.stop();
-      await player.play(BytesSource(_wav ??= _buildWav(), mimeType: 'audio/wav'));
+      await player.play(
+        BytesSource(_wav ??= _buildWav(), mimeType: 'audio/wav'),
+      );
     } catch (e) {
       debugPrint('BeepPlayer: play failed: $e');
     }

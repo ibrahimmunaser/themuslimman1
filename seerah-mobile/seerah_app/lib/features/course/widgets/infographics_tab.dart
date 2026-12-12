@@ -38,7 +38,9 @@ class _InfographicsTabState extends ConsumerState<InfographicsTab> {
     _dwellTimer = Timer(const Duration(milliseconds: 1500), () {
       if (!mounted || _trackedOpen) return;
       _trackedOpen = true;
-      ref.read(progressProvider.notifier).trackAssetOpened(widget.partNumber, 'infographic');
+      ref
+          .read(progressProvider.notifier)
+          .trackAssetOpened(widget.partNumber, 'infographic');
     });
   }
 
@@ -52,7 +54,9 @@ class _InfographicsTabState extends ConsumerState<InfographicsTab> {
   @override
   Widget build(BuildContext context) {
     final lang = ref.watch(courseLangProvider);
-    final infographicsAsync = ref.watch(infographicsProvider(widget.partNumber));
+    final infographicsAsync = ref.watch(
+      infographicsProvider(widget.partNumber),
+    );
 
     return infographicsAsync.when(
       loading: () => Center(
@@ -70,9 +74,12 @@ class _InfographicsTabState extends ConsumerState<InfographicsTab> {
         }
 
         final styles = <({String id, String label, String? url})>[
-          if (set.standard?.isNotEmpty == true) (id: 'standard', label: t(lang, 'standard'), url: set.standard),
-          if (set.concise?.isNotEmpty == true) (id: 'concise', label: t(lang, 'concise'), url: set.concise),
-          if (set.bentoGrid?.isNotEmpty == true) (id: 'bentoGrid', label: t(lang, 'bentoGrid'), url: set.bentoGrid),
+          if (set.standard?.isNotEmpty == true)
+            (id: 'standard', label: t(lang, 'standard'), url: set.standard),
+          if (set.concise?.isNotEmpty == true)
+            (id: 'concise', label: t(lang, 'concise'), url: set.concise),
+          if (set.bentoGrid?.isNotEmpty == true)
+            (id: 'bentoGrid', label: t(lang, 'bentoGrid'), url: set.bentoGrid),
         ];
 
         // Default to first available style if current selection is missing.
@@ -126,9 +133,13 @@ class _InfographicsTabState extends ConsumerState<InfographicsTab> {
                                 s.label,
                                 textAlign: TextAlign.center,
                                 style: TextStyle(
-                                  color: selected ? Colors.black : AppColors.textSecondary,
+                                  color: selected
+                                      ? AppColors.onGold
+                                      : AppColors.textSecondary,
                                   fontSize: 12,
-                                  fontWeight: selected ? FontWeight.w700 : FontWeight.w500,
+                                  fontWeight: selected
+                                      ? FontWeight.w700
+                                      : FontWeight.w500,
                                 ),
                               ),
                             ),
@@ -144,10 +155,16 @@ class _InfographicsTabState extends ConsumerState<InfographicsTab> {
               child: Row(
                 mainAxisAlignment: MainAxisAlignment.center,
                 children: [
-                  Icon(Icons.pinch_rounded, color: AppColors.textMuted, size: 16),
+                  Icon(
+                    Icons.pinch_rounded,
+                    color: AppColors.textReadable,
+                    size: 16,
+                  ),
                   const SizedBox(width: 6),
-                  Text(t(lang, 'pinchToZoom'),
-                      style: TextStyle(color: AppColors.textMuted, fontSize: 12)),
+                  Text(
+                    t(lang, 'pinchToZoom'),
+                    style: TextStyle(color: AppColors.textReadable, fontSize: 12),
+                  ),
                 ],
               ),
             ),
@@ -162,10 +179,11 @@ class _InfographicsTabState extends ConsumerState<InfographicsTab> {
                     fit: BoxFit.contain,
                     // 2x screen width leaves headroom for pinch-zoom while
                     // avoiding a full-resolution decode.
-                    memCacheWidth: (MediaQuery.sizeOf(context).width *
-                            MediaQuery.devicePixelRatioOf(context) *
-                            2)
-                        .round(),
+                    memCacheWidth:
+                        (MediaQuery.sizeOf(context).width *
+                                MediaQuery.devicePixelRatioOf(context) *
+                                2)
+                            .round(),
                     imageBuilder: (ctx, provider) {
                       WidgetsBinding.instance.addPostFrameCallback((_) {
                         if (mounted) _scheduleTrackAfterLoad();
@@ -181,11 +199,16 @@ class _InfographicsTabState extends ConsumerState<InfographicsTab> {
                       child: Column(
                         mainAxisAlignment: MainAxisAlignment.center,
                         children: [
-                          Icon(Icons.image_not_supported_outlined,
-                              size: 48, color: AppColors.textMuted),
+                          Icon(
+                            Icons.image_not_supported_outlined,
+                            size: 48,
+                            color: AppColors.textReadable,
+                          ),
                           const SizedBox(height: 12),
-                          Text(t(lang, 'infographicsUnavailable'),
-                              style: TextStyle(color: AppColors.textSecondary)),
+                          Text(
+                            t(lang, 'infographicsUnavailable'),
+                            style: TextStyle(color: AppColors.textSecondary),
+                          ),
                           const SizedBox(height: 16),
                           OutlinedButton.icon(
                             onPressed: _retryImage,
@@ -217,11 +240,16 @@ class _Unavailable extends StatelessWidget {
       child: Column(
         mainAxisAlignment: MainAxisAlignment.center,
         children: [
-          Icon(Icons.auto_awesome_mosaic_outlined,
-              size: 48, color: AppColors.textMuted),
+          Icon(
+            Icons.auto_awesome_mosaic_outlined,
+            size: 48,
+            color: AppColors.textReadable,
+          ),
           const SizedBox(height: 12),
-          Text(t(lang, 'infographicsUnavailable'),
-              style: TextStyle(color: AppColors.textSecondary)),
+          Text(
+            t(lang, 'infographicsUnavailable'),
+            style: TextStyle(color: AppColors.textSecondary),
+          ),
           if (onRetry != null) ...[
             const SizedBox(height: 16),
             OutlinedButton.icon(

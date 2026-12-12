@@ -1,0 +1,221 @@
+{
+ "langs": {
+  "id": {
+   "new": {
+    "stars": 0,
+    "rawPipe": 0,
+    "rawHash": 0,
+    "thBold": 0,
+    "tables": 66,
+    "tableMismatchFields": 0
+   },
+   "old": {
+    "stars": 3,
+    "rawPipe": 0,
+    "rawHash": 0,
+    "thBold": 0,
+    "tables": 66,
+    "tableMismatchFields": 36
+   }
+  },
+  "ms": {
+   "new": {
+    "stars": 0,
+    "rawPipe": 0,
+    "rawHash": 0,
+    "thBold": 0,
+    "tables": 66,
+    "tableMismatchFields": 0
+   },
+   "old": {
+    "stars": 1,
+    "rawPipe": 0,
+    "rawHash": 0,
+    "thBold": 0,
+    "tables": 66,
+    "tableMismatchFields": 37
+   }
+  },
+  "zh": {
+   "new": {
+    "stars": 0,
+    "rawPipe": 0,
+    "rawHash": 0,
+    "thBold": 0,
+    "tables": 66,
+    "tableMismatchFields": 0
+   },
+   "old": {
+    "stars": 0,
+    "rawPipe": 0,
+    "rawHash": 0,
+    "thBold": 0,
+    "tables": 66,
+    "tableMismatchFields": 36
+   }
+  },
+  "ru": {
+   "new": {
+    "stars": 0,
+    "rawPipe": 0,
+    "rawHash": 0,
+    "thBold": 0,
+    "tables": 66,
+    "tableMismatchFields": 0
+   },
+   "old": {
+    "stars": 0,
+    "rawPipe": 0,
+    "rawHash": 0,
+    "thBold": 0,
+    "tables": 66,
+    "tableMismatchFields": 36
+   }
+  },
+  "sw": {
+   "new": {
+    "stars": 0,
+    "rawPipe": 0,
+    "rawHash": 0,
+    "thBold": 0,
+    "tables": 66,
+    "tableMismatchFields": 0
+   },
+   "old": {
+    "stars": 0,
+    "rawPipe": 0,
+    "rawHash": 0,
+    "thBold": 0,
+    "tables": 74,
+    "tableMismatchFields": 40
+   }
+  },
+  "es": {
+   "new": {
+    "stars": 0,
+    "rawPipe": 0,
+    "rawHash": 0,
+    "thBold": 0,
+    "tables": 66,
+    "tableMismatchFields": 0
+   },
+   "old": {
+    "stars": 0,
+    "rawPipe": 0,
+    "rawHash": 0,
+    "thBold": 0,
+    "tables": 66,
+    "tableMismatchFields": 36
+   }
+  },
+  "de": {
+   "new": {
+    "stars": 0,
+    "rawPipe": 0,
+    "rawHash": 0,
+    "thBold": 0,
+    "tables": 66,
+    "tableMismatchFields": 0
+   },
+   "old": {
+    "stars": 1,
+    "rawPipe": 0,
+    "rawHash": 0,
+    "thBold": 0,
+    "tables": 66,
+    "tableMismatchFields": 36
+   }
+  },
+  "tr": {
+   "new": {
+    "stars": 0,
+    "rawPipe": 0,
+    "rawHash": 0,
+    "thBold": 0,
+    "tables": 66,
+    "tableMismatchFields": 0
+   },
+   "old": {
+    "stars": 1,
+    "rawPipe": 0,
+    "rawHash": 0,
+    "thBold": 0,
+    "tables": 66,
+    "tableMismatchFields": 36
+   }
+  },
+  "hi": {
+   "new": {
+    "stars": 0,
+    "rawPipe": 0,
+    "rawHash": 0,
+    "thBold": 0,
+    "tables": 66,
+    "tableMismatchFields": 0
+   },
+   "old": {
+    "stars": 1,
+    "rawPipe": 0,
+    "rawHash": 0,
+    "thBold": 0,
+    "tables": 66,
+    "tableMismatchFields": 36
+   }
+  },
+  "ur": {
+   "new": {
+    "stars": 0,
+    "rawPipe": 0,
+    "rawHash": 0,
+    "thBold": 0,
+    "tables": 66,
+    "tableMismatchFields": 0
+   },
+   "old": {
+    "stars": 19,
+    "rawPipe": 0,
+    "rawHash": 0,
+    "thBold": 0,
+    "tables": 66,
+    "tableMismatchFields": 41
+   }
+  },
+  "bn": {
+   "new": {
+    "stars": 0,
+    "rawPipe": 0,
+    "rawHash": 0,
+    "thBold": 0,
+    "tables": 66,
+    "tableMismatchFields": 0
+   },
+   "old": {
+    "stars": 23,
+    "rawPipe": 0,
+    "rawHash": 0,
+    "thBold": 0,
+    "tables": 66,
+    "tableMismatchFields": 39
+   }
+  },
+  "fa": {
+   "new": {
+    "stars": 0,
+    "rawPipe": 0,
+    "rawHash": 0,
+    "thBold": 0,
+    "tables": 66,
+    "tableMismatchFields": 0
+   },
+   "old": {
+    "stars": 3,
+    "rawPipe": 0,
+    "rawHash": 0,
+    "thBold": 0,
+    "tables": 66,
+    "tableMismatchFields": 39
+   }
+  }
+ },
+ "detail": []
+}

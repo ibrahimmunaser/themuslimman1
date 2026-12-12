@@ -60,8 +60,8 @@ class _QuranItem {
 
 class _FullQuranScreenState extends State<FullQuranScreen> {
   /// Exact words the user types to unselect every selected verse.
-  static const _clearAllPhrase =
-      'clear all selected verses from whole quran';
+  static const _clearAllPhrase = 'clear all selected verses from whole quran';
+
   /// Verses per rendered paragraph block. Small enough that each list item
   /// lays out quickly, large enough to read as continuous text.
   static const int _chunkSize = 15;
@@ -70,7 +70,7 @@ class _FullQuranScreenState extends State<FullQuranScreen> {
 
   /// Saved Arabic size. Set at the start of [build] so the lazy list can
   /// read it without calling Provider there. Full Quran has no translation.
-  QuranReadingMetrics _metrics = const QuranReadingMetrics();
+  final QuranReadingMetrics _metrics = const QuranReadingMetrics();
 
   Future<void>? _initFuture;
   List<SurahMeta>? _metas;
@@ -250,89 +250,90 @@ class _FullQuranScreenState extends State<FullQuranScreen> {
       shape: const RoundedRectangleBorder(
         borderRadius: BorderRadius.vertical(top: Radius.circular(20)),
       ),
-      builder:
-          (sheetContext) => DraggableScrollableSheet(
-            expand: false,
-            initialChildSize: 0.75,
-            minChildSize: 0.4,
-            maxChildSize: 0.95,
-            builder:
-                (context, scrollController) => Column(
-                  children: [
-                    Padding(
-                      padding: EdgeInsets.fromLTRB(20, 16, 20, 8),
+      builder: (sheetContext) => DraggableScrollableSheet(
+        expand: false,
+        initialChildSize: 0.75,
+        minChildSize: 0.4,
+        maxChildSize: 0.95,
+        builder: (context, scrollController) => Column(
+          children: [
+            Padding(
+              padding: EdgeInsets.fromLTRB(20, 16, 20, 8),
+              child: Text(
+                qc(context, 'jumpToSurah'),
+                style: TextStyle(
+                  fontSize: 16,
+                  fontWeight: FontWeight.w700,
+                  color: AppColors.surface,
+                ),
+              ),
+            ),
+            Expanded(
+              child: ListView.builder(
+                controller: scrollController,
+                itemCount: metas.length,
+                itemBuilder: (context, index) {
+                  final meta = metas[index];
+                  final isCurrent = meta.number == _currentSurah;
+                  return ListTile(
+                    dense: true,
+                    selected: isCurrent,
+                    // Gold text on this light sheet is 2.4 : 1; the current
+                    // surah is marked by the gold tint and number instead.
+                    selectedColor: AppColors.surface,
+                    // This sheet is light, but ListTile takes its
+                    // default text colour from the dark app theme —
+                    // near-white, i.e. invisible here. Use the same
+                    // dark colour as the Arabic name on the right.
+                    textColor: AppColors.surface,
+                    selectedTileColor: AppColors.gold.withValues(alpha: 0.12),
+                    leading: CircleAvatar(
+                      radius: 16,
+                      backgroundColor: isCurrent
+                          ? AppColors.gold
+                          : AppColors.surface,
                       child: Text(
-                        qc(context, 'jumpToSurah'),
+                        '${meta.number}',
                         style: TextStyle(
-                          fontSize: 16,
-                          fontWeight: FontWeight.w700,
-                          color: AppColors.surface,
+                          color: isCurrent
+                              ? AppColors.onGold
+                              : AppColors.textPrimary,
+                          fontSize: 12,
+                          fontWeight: FontWeight.w600,
                         ),
                       ),
                     ),
-                    Expanded(
-                      child: ListView.builder(
-                        controller: scrollController,
-                        itemCount: metas.length,
-                        itemBuilder: (context, index) {
-                          final meta = metas[index];
-                          final isCurrent = meta.number == _currentSurah;
-                          return ListTile(
-                            dense: true,
-                            selected: isCurrent,
-                            // This sheet is light, but ListTile takes its
-                            // default text colour from the dark app theme —
-                            // near-white, i.e. invisible here. Use the same
-                            // dark colour as the Arabic name on the right.
-                            textColor: AppColors.surface,
-                            selectedTileColor: AppColors.gold.withValues(
-                              alpha: 0.12,
-                            ),
-                            leading: CircleAvatar(
-                              radius: 16,
-                              backgroundColor:
-                                  isCurrent
-                                      ? AppColors.gold
-                                      : AppColors.surface,
-                              child: Text(
-                                '${meta.number}',
-                                style: TextStyle(
-                                  color: AppColors.textPrimary,
-                                  fontSize: 12,
-                                  fontWeight: FontWeight.w600,
-                                ),
-                              ),
-                            ),
-                            title: Text(
-                              surahTitle(meta, quranLang(context)),
-                              style: const TextStyle(
-                                fontWeight: FontWeight.w600,
-                              ),
-                            ),
-                            subtitle: Text(
-                              [surahMeaning(meta, quranLang(context)), qc(context, 'versesCount', {'n': meta.verseCount})].where((s) => s.isNotEmpty).join(' \u2022 '),
-                              style: const TextStyle(fontSize: 12),
-                            ),
-                            trailing: Text(
-                              meta.arabicName,
-                              textDirection: TextDirection.rtl,
-                              style: TextStyle(
-                                fontSize: 18,
-                                color: AppColors.surface,
-                                fontWeight: FontWeight.w600,
-                              ),
-                            ),
-                            onTap: () {
-                              Navigator.of(sheetContext).pop();
-                              _jumpToSurah(meta.number);
-                            },
-                          );
-                        },
+                    title: Text(
+                      surahTitle(meta, quranLang(context)),
+                      style: const TextStyle(fontWeight: FontWeight.w600),
+                    ),
+                    subtitle: Text(
+                      [
+                        surahMeaning(meta, quranLang(context)),
+                        qc(context, 'versesCount', {'n': meta.verseCount}),
+                      ].where((s) => s.isNotEmpty).join(' \u2022 '),
+                      style: const TextStyle(fontSize: 12),
+                    ),
+                    trailing: Text(
+                      meta.arabicName,
+                      textDirection: TextDirection.rtl,
+                      style: TextStyle(
+                        fontSize: 18,
+                        color: AppColors.surface,
+                        fontWeight: FontWeight.w600,
                       ),
                     ),
-                  ],
-                ),
-          ),
+                    onTap: () {
+                      Navigator.of(sheetContext).pop();
+                      _jumpToSurah(meta.number);
+                    },
+                  );
+                },
+              ),
+            ),
+          ],
+        ),
+      ),
     );
   }
 
@@ -511,10 +512,8 @@ class _FullQuranScreenState extends State<FullQuranScreen> {
   Future<void> _confirmClearAll() async {
     final confirmed = await showDialog<bool>(
       context: context,
-      builder: (dialogContext) => _ClearAllDialog(
-        phrase: _shownPhrase,
-        matches: _phraseMatches,
-      ),
+      builder: (dialogContext) =>
+          _ClearAllDialog(phrase: _shownPhrase, matches: _phraseMatches),
     );
     if (confirmed == true && mounted) await _clearAll();
   }
@@ -560,9 +559,9 @@ class _FullQuranScreenState extends State<FullQuranScreen> {
       _versesToday += 1;
       if (_versesToday >= _dailyGoal && !_goalCelebrated) {
         _goalCelebrated = true;
-        ScaffoldMessenger.of(context).showSnackBar(
-          SnackBar(content: Text(qc(context, 'goalReached'))),
-        );
+        ScaffoldMessenger.of(
+          context,
+        ).showSnackBar(SnackBar(content: Text(qc(context, 'goalReached'))));
       }
     }
     if (verse.numberInSurah == content.meta.verseCount) {
@@ -585,7 +584,10 @@ class _FullQuranScreenState extends State<FullQuranScreen> {
     if (_loaded.containsKey(surah) || _loading.contains(surah)) return;
     _loading.add(surah);
     try {
-      final content = await QuranApiService.instance.fetchSurah(surah, lang: quranLang(context));
+      final content = await QuranApiService.instance.fetchSurah(
+        surah,
+        lang: quranLang(context),
+      );
       if (!mounted) return;
       setState(() {
         _loaded[surah] = content;
@@ -627,10 +629,9 @@ class _FullQuranScreenState extends State<FullQuranScreen> {
   @override
   Widget build(BuildContext context) {
     final metas = _metas;
-    final currentName =
-        metas != null && _currentSurah <= metas.length
-            ? surahTitle(metas[_currentSurah - 1], quranLang(context))
-            : '';
+    final currentName = metas != null && _currentSurah <= metas.length
+        ? surahTitle(metas[_currentSurah - 1], quranLang(context))
+        : '';
     // Resolved here (inside this widget's real build) and passed down to
     // _buildHeader/_buildChunk, since they run from ScrollablePositionedList's
     // lazy itemBuilder using this State's context — calling context.select
@@ -694,35 +695,34 @@ class _FullQuranScreenState extends State<FullQuranScreen> {
         top: false,
         bottom: false,
         child: FutureBuilder<void>(
-        future: _initFuture,
-        builder: (context, snapshot) {
-          if (snapshot.connectionState == ConnectionState.waiting) {
-            return const Center(child: CircularProgressIndicator());
-          }
-          final items = _items;
-          if (snapshot.hasError || items == null || metas == null) {
-            return _LoadErrorView(
-              onRetry:
-                  () => setState(() {
-                    _initFuture = _init();
-                  }),
+          future: _initFuture,
+          builder: (context, snapshot) {
+            if (snapshot.connectionState == ConnectionState.waiting) {
+              return const Center(child: CircularProgressIndicator());
+            }
+            final items = _items;
+            if (snapshot.hasError || items == null || metas == null) {
+              return _LoadErrorView(
+                onRetry: () => setState(() {
+                  _initFuture = _init();
+                }),
+              );
+            }
+            return ScrollablePositionedList.builder(
+              itemScrollController: _scrollController,
+              itemPositionsListener: _positionsListener,
+              initialScrollIndex: _initialIndex,
+              padding: const EdgeInsets.fromLTRB(16, 8, 16, 32),
+              itemCount: items.length,
+              itemBuilder: (context, index) {
+                final item = items[index];
+                return item.isHeader
+                    ? _buildHeader(metas[item.surah - 1], quranFont)
+                    : _buildChunk(item, quranFont);
+              },
             );
-          }
-          return ScrollablePositionedList.builder(
-            itemScrollController: _scrollController,
-            itemPositionsListener: _positionsListener,
-            initialScrollIndex: _initialIndex,
-            padding: const EdgeInsets.fromLTRB(16, 8, 16, 32),
-            itemCount: items.length,
-            itemBuilder: (context, index) {
-              final item = items[index];
-              return item.isHeader
-                  ? _buildHeader(metas[item.surah - 1], quranFont)
-                  : _buildChunk(item, quranFont);
-            },
-          );
-        },
-      ),
+          },
+        ),
       ),
     );
   }
@@ -737,11 +737,7 @@ class _FullQuranScreenState extends State<FullQuranScreen> {
             width: double.infinity,
             padding: const EdgeInsets.symmetric(vertical: 14, horizontal: 16),
             decoration: BoxDecoration(
-              gradient: LinearGradient(
-                begin: Alignment.topLeft,
-                end: Alignment.bottomRight,
-                colors: [AppColors.surface, AppColors.gold],
-              ),
+              gradient: AppColors.bannerGradient,
               borderRadius: BorderRadius.circular(16),
             ),
             child: Column(
@@ -871,15 +867,15 @@ class _FullQuranScreenState extends State<FullQuranScreen> {
     SurahContent content,
     QuranVerse verse,
   ) {
-    final highlighted = (_highlightSurah == item.surah &&
+    final highlighted =
+        (_highlightSurah == item.surah &&
             _highlightVerse == verse.numberInSurah) ||
         (widget.glance &&
             !_glanceCounted &&
             item.surah == 1 &&
             verse.numberInSurah == 1);
-    final counted = _countedToday.contains(
-          '${item.surah}:${verse.numberInSurah}',
-        ) ||
+    final counted =
+        _countedToday.contains('${item.surah}:${verse.numberInSurah}') ||
         (widget.glance &&
             _glanceCounted &&
             item.surah == 1 &&
@@ -891,9 +887,7 @@ class _FullQuranScreenState extends State<FullQuranScreen> {
         text: '$words\u2060',
         recognizer: _recognizerFor(content, verse),
         style: highlighted
-            ? TextStyle(
-                backgroundColor: AppColors.gold.withValues(alpha: 0.45),
-              )
+            ? TextStyle(backgroundColor: AppColors.gold.withValues(alpha: 0.45))
             : null,
       ),
       TextSpan(
@@ -993,7 +987,10 @@ class _ClearAllDialogState extends State<_ClearAllDialog> {
               if (_closing || !mounted) return;
               setState(() {});
             },
-            decoration: InputDecoration(hintText: widget.phrase),
+            decoration: InputDecoration(
+              hintText: widget.phrase,
+              hintStyle: TextStyle(color: AppColors.textReadable),
+            ),
           ),
         ],
       ),
@@ -1092,7 +1089,10 @@ class _VersePopupState extends State<_VersePopup> {
   Future<void> _openSurah(int surah, {required bool atEnd}) async {
     setState(() => _loading = true);
     try {
-      final content = await QuranApiService.instance.fetchSurah(surah, lang: quranLang(context));
+      final content = await QuranApiService.instance.fetchSurah(
+        surah,
+        lang: quranLang(context),
+      );
       if (!mounted) return;
       setState(() {
         _content = content;
@@ -1157,11 +1157,7 @@ class _VersePopupState extends State<_VersePopup> {
                 width: double.infinity,
                 padding: const EdgeInsets.fromLTRB(16, 12, 8, 12),
                 decoration: BoxDecoration(
-                  gradient: LinearGradient(
-                    begin: Alignment.topLeft,
-                    end: Alignment.bottomRight,
-                    colors: [AppColors.surface, AppColors.gold],
-                  ),
+                  gradient: AppColors.bannerGradient,
                   borderRadius: BorderRadius.vertical(top: Radius.circular(20)),
                 ),
                 child: Row(
@@ -1181,7 +1177,9 @@ class _VersePopupState extends State<_VersePopup> {
                           Text(
                             '${qc(context, 'verse')} ${verse.numberInSurah} / ${meta.verseCount}',
                             style: TextStyle(
-                              color: AppColors.textPrimary.withValues(alpha: 0.8),
+                              color: AppColors.textPrimary.withValues(
+                                alpha: 0.8,
+                              ),
                               fontSize: 12,
                             ),
                           ),
@@ -1189,7 +1187,14 @@ class _VersePopupState extends State<_VersePopup> {
                       ),
                     ),
                     IconButton(
-                      icon: Icon(Icons.close, color: AppColors.textPrimary),
+                      // It sits at the gold end of the gradient.
+                      icon: Icon(
+                        Icons.close,
+                        color: AppColors.readableOn(
+                          AppColors.bannerEnd,
+                          AppColors.onGold,
+                        ),
+                      ),
                       onPressed: () => Navigator.of(context).pop(),
                     ),
                   ],
@@ -1238,7 +1243,10 @@ class _VersePopupState extends State<_VersePopup> {
                             fontSize: 13,
                             fontStyle: FontStyle.italic,
                             height: 1.5,
-                            color: Colors.black.withValues(alpha: 0.5),
+                            // Opposite end from the dialog's own colour, so it
+                            // reads on the light themes too (fixed black did
+                            // not).
+                            color: AppColors.surface.withValues(alpha: 0.75),
                           ),
                         ),
                       ],
@@ -1265,8 +1273,9 @@ class _VersePopupState extends State<_VersePopup> {
                     if (!isQuranStart)
                       Expanded(
                         child: OutlinedButton.icon(
-                          onPressed:
-                              _celebrating || _loading ? null : _previous,
+                          onPressed: _celebrating || _loading
+                              ? null
+                              : _previous,
                           icon: const Icon(Icons.arrow_back),
                           label: Text(qc(context, 'previous')),
                           style: OutlinedButton.styleFrom(
@@ -1329,11 +1338,7 @@ class _LoadErrorView extends StatelessWidget {
         child: Column(
           mainAxisSize: MainAxisSize.min,
           children: [
-            Icon(
-              Icons.wifi_off_outlined,
-              size: 44,
-              color: AppColors.gold,
-            ),
+            Icon(Icons.wifi_off_outlined, size: 44, color: AppColors.gold),
             const SizedBox(height: 16),
             Text(
               qc(context, 'loadError'),
@@ -1341,10 +1346,7 @@ class _LoadErrorView extends StatelessWidget {
               style: TextStyle(fontSize: 15),
             ),
             const SizedBox(height: 20),
-            FilledButton(
-              onPressed: onRetry,
-              child: Text(qc(context, 'retry')),
-            ),
+            FilledButton(onPressed: onRetry, child: Text(qc(context, 'retry'))),
           ],
         ),
       ),

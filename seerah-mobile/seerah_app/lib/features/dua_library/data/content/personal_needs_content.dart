@@ -164,7 +164,7 @@ final kPersonalNeedsEntries = <DuaEntry>[
     translations: [
       'O Allah, help me to remember You, to thank You, and to worship You well.',
       'Ô Allah, aide-moi à T\'évoquer, à Te remercier et à T\'adorer de belle manière.',
-      'Ya Allah, tolonglah aku untuk mengingat-Mu, bersyukur kepada-Mu, dan beribadah kepada-Mu dengan baik.',
+      'Ya Allah, tolonglah aku untuk mengingat‑Mu, bersyukur kepada-Mu, dan beribadah kepada-Mu dengan baik.',
       'Ya Allah, bantulah aku untuk mengingati-Mu, bersyukur kepada-Mu, dan beribadat kepada-Mu dengan baik.',
       '真主啊，求你帮助我记念你、感谢你，并好好地崇拜你。',
       'О Аллах, помоги мне поминать Тебя, благодарить Тебя и прекрасно поклоняться Тебе.',

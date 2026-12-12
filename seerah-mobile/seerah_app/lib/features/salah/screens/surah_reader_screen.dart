@@ -148,7 +148,8 @@ class _SurahReaderScreenState extends State<SurahReaderScreen> {
   void initState() {
     super.initState();
     _surahNumber = widget.surahNumber;
-    _swipeMode = widget.glanceVerseByVerse ||
+    _swipeMode =
+        widget.glanceVerseByVerse ||
         (!widget.glance && widget.initialVerse > 1);
     _currentPage = (widget.initialVerse - 1).clamp(0, 9999);
     final ready = widget.initialContent;
@@ -189,6 +190,10 @@ class _SurahReaderScreenState extends State<SurahReaderScreen> {
         final index = _currentPage.clamp(0, content.verses.length - 1);
         unawaited(_onVerseSeen(content, content.verses[index]));
       }
+    }, onError: (Object _) {
+      // A failed load is shown by the FutureBuilder's error view with a Retry
+      // button. Without a handler here the same error also surfaced as an
+      // unhandled async error (and a crash report) on every offline open.
     });
   }
 
@@ -247,7 +252,9 @@ class _SurahReaderScreenState extends State<SurahReaderScreen> {
     _goalCelebrated = _readToday >= _dailyGoal;
     final bookmarks = await _progress.getBookmarks();
     final favorites = await _progress.getFavorites();
-    final selected = await _progress.selectedVerses(QuranSelectionSurface.scroll);
+    final selected = await _progress.selectedVerses(
+      QuranSelectionSurface.scroll,
+    );
     final selectedHere = <int>[
       for (final key in selected)
         if (key.startsWith('$_surahNumber:'))
@@ -345,11 +352,17 @@ class _SurahReaderScreenState extends State<SurahReaderScreen> {
       (v) => v.numberInSurah == verse.numberInSurah,
     );
     if (startIndex < 0) return;
-    for (var i = startIndex; i < startIndex + 3 && i < content.verses.length; i++) {
+    for (
+      var i = startIndex;
+      i < startIndex + 3 && i < content.verses.length;
+      i++
+    ) {
       final v = content.verses[i];
       final key = '$_surahNumber:${v.numberInSurah}:$lang';
       if (!_tafsirPrefetched.add(key)) continue;
-      unawaited(TafsirService.instance.getTafsir(_surahNumber, v.numberInSurah, lang));
+      unawaited(
+        TafsirService.instance.getTafsir(_surahNumber, v.numberInSurah, lang),
+      );
     }
   }
 
@@ -373,8 +386,7 @@ class _SurahReaderScreenState extends State<SurahReaderScreen> {
     // the reader was closed; setState on an unmounted State throws
     // "Null check operator used on a null value" (Sentry SEERAH-MOBILE-4).
     if (!mounted || widget.glance) return;
-    if (rememberScrollMark &&
-        !_readThisSession.contains(verse.numberInSurah)) {
+    if (rememberScrollMark && !_readThisSession.contains(verse.numberInSurah)) {
       setState(() => _readThisSession.add(verse.numberInSurah));
       unawaited(
         _progress.selectVerse(
@@ -404,9 +416,9 @@ class _SurahReaderScreenState extends State<SurahReaderScreen> {
       _readToday += 1;
       if (_readToday >= _dailyGoal && !_goalCelebrated && mounted) {
         _goalCelebrated = true;
-        ScaffoldMessenger.of(context).showSnackBar(
-          SnackBar(content: Text(qc(context, 'goalReached'))),
-        );
+        ScaffoldMessenger.of(
+          context,
+        ).showSnackBar(SnackBar(content: Text(qc(context, 'goalReached'))));
       }
     }
     if (verse.numberInSurah == content.meta.verseCount) {
@@ -431,7 +443,10 @@ class _SurahReaderScreenState extends State<SurahReaderScreen> {
     await _playVerseAudio(verse, continuous: true);
   }
 
-  Future<void> _playVerseAudio(QuranVerse verse, {required bool continuous}) async {
+  Future<void> _playVerseAudio(
+    QuranVerse verse, {
+    required bool continuous,
+  }) async {
     if (!mounted) return;
     setState(() {
       _playingVerse = verse.numberInSurah;
@@ -457,7 +472,9 @@ class _SurahReaderScreenState extends State<SurahReaderScreen> {
       if (mounted) setState(() => _continuousPlayback = false);
       return;
     }
-    final idx = content.verses.indexWhere((v) => v.numberInSurah == finishedVerseNumber);
+    final idx = content.verses.indexWhere(
+      (v) => v.numberInSurah == finishedVerseNumber,
+    );
     if (idx < 0 || idx + 1 >= content.verses.length) {
       if (mounted) setState(() => _continuousPlayback = false);
       return;
@@ -536,6 +553,22 @@ class _SurahReaderScreenState extends State<SurahReaderScreen> {
     });
   }
 
+  /// Five app bar buttons (once a verse is counted) left the title about 100 dp
+  /// on a 411 dp phone and cut it. With five buttons on a narrow screen they
+  /// use compact spacing so the surah name keeps its room.
+  List<Widget> _fitActions(BuildContext context, List<Widget> buttons) {
+    final narrow = MediaQuery.sizeOf(context).width < 480;
+    if (!narrow || buttons.length < 5) return buttons;
+    return [
+      IconButtonTheme(
+        data: IconButtonThemeData(
+          style: IconButton.styleFrom(visualDensity: VisualDensity.compact),
+        ),
+        child: Row(mainAxisSize: MainAxisSize.min, children: buttons),
+      ),
+    ];
+  }
+
   @override
   Widget build(BuildContext context) {
     // Resolved here (this State's real build) and threaded down through
@@ -549,95 +582,107 @@ class _SurahReaderScreenState extends State<SurahReaderScreen> {
     return PopScope(
       canPop: !widget.glance,
       child: FutureBuilder<SurahContent>(
-      future: _future,
-      builder: (context, snapshot) {
-        final content = snapshot.data;
-        return Scaffold(
-          appBar: AppBar(
-            title: Text(content != null ? surahTitle(content.meta, quranLang(context)) : '${qc(context, 'bySurah')} $_surahNumber'),
-            actions: [
-              if (content != null)
+        future: _future,
+        builder: (context, snapshot) {
+          final content = snapshot.data;
+          return Scaffold(
+            appBar: AppBar(
+              title: Text(
+                content != null
+                    ? surahTitle(content.meta, quranLang(context))
+                    : '${qc(context, 'bySurah')} $_surahNumber',
+              ),
+              actions: _fitActions(context, [
+                if (content != null)
+                  IconButton(
+                    icon: Icon(
+                      _continuousPlayback
+                          ? Icons.stop_circle_outlined
+                          : Icons.headphones_outlined,
+                    ),
+                    tooltip: qc(context, 'playSurah'),
+                    onPressed: () => _toggleSurahPlayback(content),
+                  ),
+                IconButton(
+                  icon: const Icon(Icons.text_fields),
+                  tooltip: qc(context, 'textSizeTitle'),
+                  onPressed: widget.glance
+                      ? null
+                      : () => showQuranFontPicker(context),
+                ),
                 IconButton(
                   icon: Icon(
-                    _continuousPlayback
-                        ? Icons.stop_circle_outlined
-                        : Icons.headphones_outlined,
+                    _sideBySide
+                        ? Icons.view_agenda_outlined
+                        : Icons.view_column_outlined,
                   ),
-                  tooltip: qc(context, 'playSurah'),
-                  onPressed: () => _toggleSurahPlayback(content),
+                  tooltip: _sideBySide
+                      ? qc(context, 'stackedLayout')
+                      : qc(context, 'sideBySideLayout'),
+                  onPressed: widget.glance ? null : _toggleLayout,
                 ),
-              IconButton(
-                icon: const Icon(Icons.text_fields),
-                tooltip: qc(context, 'textSizeTitle'),
-                onPressed: widget.glance ? null : () => showQuranFontPicker(context),
-              ),
-              IconButton(
-                icon: Icon(
-                  _sideBySide
-                      ? Icons.view_agenda_outlined
-                      : Icons.view_column_outlined,
-                ),
-                tooltip: _sideBySide
-                    ? qc(context, 'stackedLayout')
-                    : qc(context, 'sideBySideLayout'),
-                onPressed: widget.glance ? null : _toggleLayout,
-              ),
-              if (!_swipeMode && _readThisSession.isNotEmpty)
+                if (!_swipeMode && _readThisSession.isNotEmpty)
+                  IconButton(
+                    icon: const Icon(Icons.deselect),
+                    tooltip: qc(context, 'clearChapter'),
+                    onPressed: _confirmClearScroll,
+                  ),
                 IconButton(
-                  icon: const Icon(Icons.deselect),
-                  tooltip: qc(context, 'clearChapter'),
-                  onPressed: _confirmClearScroll,
+                  icon: Icon(
+                    _swipeMode ? Icons.view_agenda_outlined : Icons.swipe,
+                  ),
+                  tooltip: _swipeMode
+                      ? qc(context, 'scrollMode')
+                      : qc(context, 'verseMode'),
+                  onPressed: () => setState(() => _swipeMode = !_swipeMode),
                 ),
-              IconButton(
-                icon: Icon(
-                  _swipeMode ? Icons.view_agenda_outlined : Icons.swipe,
+              ]),
+            ),
+            body: Stack(
+              children: [
+                switch (snapshot.connectionState) {
+                  ConnectionState.waiting => const Center(
+                    child: CircularProgressIndicator(),
+                  ),
+                  _ when snapshot.hasError || content == null => _ErrorView(
+                    onRetry: () => setState(() {
+                      _setFuture(
+                        QuranApiService.instance.fetchSurah(
+                          _surahNumber,
+                          lang: quranLang(context),
+                        ),
+                      );
+                    }),
+                  ),
+                  _ =>
+                    _swipeMode
+                        ? _buildSwipeMode(content, quranFont)
+                        : _buildScrollMode(content, quranFont),
+                },
+                Align(
+                  alignment: Alignment.topCenter,
+                  child: ConfettiWidget(
+                    confettiController: _confetti,
+                    blastDirectionality: BlastDirectionality.explosive,
+                    numberOfParticles: 70,
+                    maxBlastForce: 34,
+                    minBlastForce: 14,
+                    emissionFrequency: 0.06,
+                    gravity: 0.25,
+                    colors: [
+                      AppColors.gold,
+                      AppColors.goldLight,
+                      AppColors.gold,
+                      AppColors.surface,
+                      Colors.white,
+                    ],
+                  ),
                 ),
-                tooltip: _swipeMode ? qc(context, 'scrollMode') : qc(context, 'verseMode'),
-                onPressed: () => setState(() => _swipeMode = !_swipeMode),
-              ),
-            ],
-          ),
-          body: Stack(
-            children: [
-              switch (snapshot.connectionState) {
-                ConnectionState.waiting => const Center(
-                  child: CircularProgressIndicator(),
-                ),
-                _ when snapshot.hasError || content == null => _ErrorView(
-                  onRetry:
-                      () => setState(() {
-                        _setFuture(QuranApiService.instance.fetchSurah(_surahNumber, lang: quranLang(context)));
-                      }),
-                ),
-                _ =>
-                  _swipeMode
-                      ? _buildSwipeMode(content, quranFont)
-                      : _buildScrollMode(content, quranFont),
-              },
-              Align(
-                alignment: Alignment.topCenter,
-                child: ConfettiWidget(
-                  confettiController: _confetti,
-                  blastDirectionality: BlastDirectionality.explosive,
-                  numberOfParticles: 70,
-                  maxBlastForce: 34,
-                  minBlastForce: 14,
-                  emissionFrequency: 0.06,
-                  gravity: 0.25,
-                  colors: [
-                    AppColors.gold,
-                    AppColors.goldLight,
-                    AppColors.gold,
-                    AppColors.surface,
-                    Colors.white,
-                  ],
-                ),
-              ),
-            ],
-          ),
-        );
-      },
-    ),
+              ],
+            ),
+          );
+        },
+      ),
     );
   }
 
@@ -690,12 +735,7 @@ class _SurahReaderScreenState extends State<SurahReaderScreen> {
     });
     return Padding(
       padding: const EdgeInsets.only(bottom: 12),
-      child: _buildVerseCard(
-        content,
-        verse,
-        quranFont,
-        tapToCount: true,
-      ),
+      child: _buildVerseCard(content, verse, quranFont, tapToCount: true),
     );
   }
 
@@ -752,107 +792,106 @@ class _SurahReaderScreenState extends State<SurahReaderScreen> {
           ),
         ),
         Padding(
-          padding: EdgeInsets.only(
-            bottom: widget.glanceVerseByVerse ? 188 : 0,
-          ),
+          padding: EdgeInsets.only(bottom: widget.glanceVerseByVerse ? 188 : 0),
           child: DecoratedBox(
-          decoration: BoxDecoration(
-            color: AppColors.card,
-            border: Border(top: BorderSide(color: AppColors.border)),
-          ),
-          child: SafeArea(
-            top: false,
-            child: Padding(
-              padding: const EdgeInsets.fromLTRB(16, 10, 16, 10),
-              child: Column(
-                mainAxisSize: MainAxisSize.min,
-                children: [
-                  Row(
-                    children: [
-                      if (!isQuranStart)
-                        Expanded(
-                          child: OutlinedButton.icon(
-                            onPressed:
-                                _celebrating
-                                    ? null
-                                    : () =>
-                                        page > 0
-                                            ? _goToPage(page - 1)
-                                            : _goToSurah(
-                                              _surahNumber - 1,
-                                              page: 1 << 20,
-                                            ),
-                            icon: const Icon(Icons.arrow_back),
-                            label: Text(qc(context, 'previous')),
-                            style: OutlinedButton.styleFrom(
-                              backgroundColor: Colors.transparent,
-                              foregroundColor: AppColors.textPrimary,
-                              side: BorderSide(
-                                color: AppColors.gold.withValues(alpha: 0.4),
-                              ),
-                              padding: const EdgeInsets.symmetric(vertical: 14),
-                            ),
-                          ),
-                        ),
-                      if (!isQuranStart && !isQuranEnd)
-                        const SizedBox(width: 12),
-                      if (!isQuranEnd)
-                        Expanded(
-                          child: DecoratedBox(
-                            decoration: BoxDecoration(
-                              borderRadius: BorderRadius.circular(28),
-                              boxShadow: widget.glanceVerseByVerse &&
-                                      !_glanceAdvanced
-                                  ? [
-                                      BoxShadow(
-                                        color: AppColors.gold.withValues(
-                                          alpha: 0.85,
-                                        ),
-                                        blurRadius: 16,
-                                        spreadRadius: 2,
-                                      ),
-                                    ]
-                                  : null,
-                            ),
-                            child: FilledButton.icon(
+            decoration: BoxDecoration(
+              color: AppColors.card,
+              border: Border(top: BorderSide(color: AppColors.border)),
+            ),
+            child: SafeArea(
+              top: false,
+              child: Padding(
+                padding: const EdgeInsets.fromLTRB(16, 10, 16, 10),
+                child: Column(
+                  mainAxisSize: MainAxisSize.min,
+                  children: [
+                    Row(
+                      children: [
+                        if (!isQuranStart)
+                          Expanded(
+                            child: OutlinedButton.icon(
                               onPressed: _celebrating
                                   ? null
-                                  : () {
-                                      if (widget.glance) return;
-                                      if (page < lastPage) {
-                                        _goToPage(page + 1);
-                                      } else {
-                                        _finishSurahAndAdvance();
-                                      }
-                                    },
-                              icon: const Icon(Icons.arrow_forward),
-                              label: Text(qc(context, 'next')),
-                              iconAlignment: IconAlignment.end,
-                              style: FilledButton.styleFrom(
-                                backgroundColor: AppColors.gold,
-                                foregroundColor: AppColors.onGold,
+                                  : () => page > 0
+                                        ? _goToPage(page - 1)
+                                        : _goToSurah(
+                                            _surahNumber - 1,
+                                            page: 1 << 20,
+                                          ),
+                              icon: const Icon(Icons.arrow_back),
+                              label: Text(qc(context, 'previous')),
+                              style: OutlinedButton.styleFrom(
+                                backgroundColor: Colors.transparent,
+                                foregroundColor: AppColors.textPrimary,
+                                side: BorderSide(
+                                  color: AppColors.gold.withValues(alpha: 0.4),
+                                ),
                                 padding: const EdgeInsets.symmetric(
                                   vertical: 14,
                                 ),
                               ),
                             ),
                           ),
-                        ),
-                    ],
-                  ),
-                  const SizedBox(height: 10),
-                  Text(
-                    '${page + 1} / ${content.meta.verseCount}',
-                    style: TextStyle(
-                      fontSize: 13,
-                      color: AppColors.textPrimary.withValues(alpha: 0.55),
+                        if (!isQuranStart && !isQuranEnd)
+                          const SizedBox(width: 12),
+                        if (!isQuranEnd)
+                          Expanded(
+                            child: DecoratedBox(
+                              decoration: BoxDecoration(
+                                borderRadius: BorderRadius.circular(28),
+                                boxShadow:
+                                    widget.glanceVerseByVerse &&
+                                        !_glanceAdvanced
+                                    ? [
+                                        BoxShadow(
+                                          color: AppColors.gold.withValues(
+                                            alpha: 0.85,
+                                          ),
+                                          blurRadius: 16,
+                                          spreadRadius: 2,
+                                        ),
+                                      ]
+                                    : null,
+                              ),
+                              child: FilledButton.icon(
+                                onPressed: _celebrating
+                                    ? null
+                                    : () {
+                                        if (widget.glance) return;
+                                        if (page < lastPage) {
+                                          _goToPage(page + 1);
+                                        } else {
+                                          _finishSurahAndAdvance();
+                                        }
+                                      },
+                                icon: const Icon(Icons.arrow_forward),
+                                label: Text(qc(context, 'next')),
+                                iconAlignment: IconAlignment.end,
+                                style: FilledButton.styleFrom(
+                                  backgroundColor: AppColors.gold,
+                                  foregroundColor: AppColors.onGold,
+                                  padding: const EdgeInsets.symmetric(
+                                    vertical: 14,
+                                  ),
+                                ),
+                              ),
+                            ),
+                          ),
+                      ],
                     ),
-                  ),
-                ],
+                    const SizedBox(height: 10),
+                    Text(
+                      '${page + 1} / ${content.meta.verseCount}',
+                      style: TextStyle(
+                        fontSize: 13,
+                        color: AppColors.textReadable,
+                      ),
+                    ),
+                  ],
+                ),
               ),
             ),
           ),
-        ),
         ),
       ],
     );
@@ -862,7 +901,8 @@ class _SurahReaderScreenState extends State<SurahReaderScreen> {
   Future<void> _askForAyah(SurahContent content) async {
     final picked = await showDialog<int>(
       context: context,
-      builder: (dialogContext) => GoToAyahDialog(count: content.meta.verseCount),
+      builder: (dialogContext) =>
+          GoToAyahDialog(count: content.meta.verseCount),
     );
     if (picked == null || !mounted) return;
     _jumpToAyah(content, picked);
@@ -898,7 +938,9 @@ class _SurahReaderScreenState extends State<SurahReaderScreen> {
   void _goToSurah(int surah, {required int page}) {
     setState(() {
       _surahNumber = surah;
-      _setFuture(QuranApiService.instance.fetchSurah(surah, lang: quranLang(context)));
+      _setFuture(
+        QuranApiService.instance.fetchSurah(surah, lang: quranLang(context)),
+      );
       _pageController?.dispose();
       _pageController = null;
       _currentPage = page;
@@ -986,7 +1028,7 @@ class _SurahReaderScreenState extends State<SurahReaderScreen> {
               fontSize: _sideBySide ? 12 : 13,
               fontStyle: FontStyle.italic,
               height: 1.45,
-              color: AppColors.textPrimary.withValues(alpha: 0.6),
+              color: AppColors.textReadable,
             ),
           );
     final meaning = Text(
@@ -1011,11 +1053,7 @@ class _SurahReaderScreenState extends State<SurahReaderScreen> {
     if (!_sideBySide) {
       return Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,
-        children: [
-          arabicColumn,
-          const SizedBox(height: 10),
-          meaning,
-        ],
+        children: [arabicColumn, const SizedBox(height: 10), meaning],
       );
     }
     final readingDirection = Directionality.of(context);
@@ -1050,7 +1088,8 @@ class _SurahReaderScreenState extends State<SurahReaderScreen> {
     // In scroll mode, hasanat are only counted once the reader taps the
     // verse number below; in swipe mode they're already counted by the
     // time this builds (see _onVerseSeen), so `counted` is always true.
-    final counted = !tapToCount || _readThisSession.contains(verse.numberInSurah);
+    final counted =
+        !tapToCount || _readThisSession.contains(verse.numberInSurah);
     final highlighted = _highlightVerse == verse.numberInSurah;
 
     final numberBadge = Container(
@@ -1072,17 +1111,18 @@ class _SurahReaderScreenState extends State<SurahReaderScreen> {
               ]
             : null,
       ),
-      child:
-          counted && tapToCount
-              ? Icon(Icons.check, size: 16, color: AppColors.onGold)
-              : Text(
-                '${verse.numberInSurah}',
-                style: TextStyle(
-                  color: AppColors.textPrimary,
-                  fontSize: 12,
-                  fontWeight: FontWeight.w700,
-                ),
+      child: counted && tapToCount
+          ? Icon(Icons.check, size: 16, color: AppColors.onGold)
+          : Text(
+              '${verse.numberInSurah}',
+              style: TextStyle(
+                // The badge fills with gold once the verse is counted; the
+                // number must follow (white on gold was 2.4 : 1).
+                color: counted ? AppColors.onGold : AppColors.textPrimary,
+                fontSize: 12,
+                fontWeight: FontWeight.w700,
               ),
+            ),
     );
 
     return Card(
@@ -1091,7 +1131,9 @@ class _SurahReaderScreenState extends State<SurahReaderScreen> {
             ? 'ayah-highlight-${verse.numberInSurah}'
             : 'ayah-${verse.numberInSurah}',
       ),
-      color: highlighted ? Color.lerp(AppColors.card, AppColors.gold, 0.35) : null,
+      color: highlighted
+          ? Color.lerp(AppColors.card, AppColors.gold, 0.35)
+          : null,
       shape: RoundedRectangleBorder(
         borderRadius: BorderRadius.circular(12),
         side: BorderSide(color: AppColors.gold, width: highlighted ? 3 : 1),
@@ -1106,23 +1148,23 @@ class _SurahReaderScreenState extends State<SurahReaderScreen> {
               children: [
                 tapToCount
                     ? Tooltip(
-                      message: qc(context, 'tapNumberToCount'),
-                      child: InkWell(
-                        borderRadius: BorderRadius.circular(16),
-                        onTap: () {
-                          if (counted) {
-                            _deselectScrollVerse(verse);
-                          } else {
-                            _recordVerseRead(
-                              content,
-                              verse,
-                              rememberScrollMark: true,
-                            );
-                          }
-                        },
-                        child: numberBadge,
-                      ),
-                    )
+                        message: qc(context, 'tapNumberToCount'),
+                        child: InkWell(
+                          borderRadius: BorderRadius.circular(16),
+                          onTap: () {
+                            if (counted) {
+                              _deselectScrollVerse(verse);
+                            } else {
+                              _recordVerseRead(
+                                content,
+                                verse,
+                                rememberScrollMark: true,
+                              );
+                            }
+                          },
+                          child: numberBadge,
+                        ),
+                      )
                     : numberBadge,
                 const SizedBox(width: 8),
                 Flexible(
@@ -1133,10 +1175,9 @@ class _SurahReaderScreenState extends State<SurahReaderScreen> {
                     textAlign: TextAlign.start,
                     style: TextStyle(
                       fontSize: 11,
-                      color:
-                          counted
-                              ? AppColors.gold
-                              : AppColors.textPrimary.withValues(alpha: 0.45),
+                      color: counted
+                          ? AppColors.gold
+                          : AppColors.textReadable,
                       fontWeight: FontWeight.w600,
                     ),
                   ),
@@ -1202,11 +1243,7 @@ class _SurahHeader extends StatelessWidget {
       margin: const EdgeInsets.only(bottom: 14),
       padding: const EdgeInsets.all(18),
       decoration: BoxDecoration(
-        gradient: LinearGradient(
-          begin: Alignment.topLeft,
-          end: Alignment.bottomRight,
-          colors: [AppColors.surface, AppColors.gold],
-        ),
+        gradient: AppColors.bannerGradient,
         borderRadius: BorderRadius.circular(18),
       ),
       child: Column(
@@ -1221,7 +1258,10 @@ class _SurahHeader extends StatelessWidget {
           ),
           const SizedBox(height: 4),
           Text(
-            [surahTitle(meta, quranLang(context)), surahMeaning(meta, quranLang(context))].where((s) => s.isNotEmpty).join(' \u2022 '),
+            [
+              surahTitle(meta, quranLang(context)),
+              surahMeaning(meta, quranLang(context)),
+            ].where((s) => s.isNotEmpty).join(' \u2022 '),
             textAlign: TextAlign.center,
             style: TextStyle(
               color: AppColors.textPrimary.withValues(alpha: 0.85),
@@ -1232,7 +1272,7 @@ class _SurahHeader extends StatelessWidget {
           Text(
             '${qc(context, 'versesCount', {'n': meta.verseCount})} \u2022 ${revelationLabel(quranLang(context), meta.revelationType)}',
             style: TextStyle(
-              color: AppColors.textPrimary.withValues(alpha: 0.6),
+              color: AppColors.textPrimary.withValues(alpha: 0.85),
               fontSize: 12,
             ),
           ),
@@ -1297,7 +1337,11 @@ class _TafsirSectionState extends State<_TafsirSection> {
     final key = '${widget.surah}:${widget.verse}:$lang';
     if (_loadedKey == key && _future != null) return;
     _loadedKey = key;
-    _future = TafsirService.instance.getTafsir(widget.surah, widget.verse, lang);
+    _future = TafsirService.instance.getTafsir(
+      widget.surah,
+      widget.verse,
+      lang,
+    );
   }
 
   @override
@@ -1312,18 +1356,14 @@ class _TafsirSectionState extends State<_TafsirSection> {
             padding: const EdgeInsets.symmetric(vertical: 8),
             child: Row(
               children: [
-                Icon(
-                  Icons.menu_book_outlined,
-                  size: 18,
-                  color: AppColors.gold,
-                ),
+                Icon(Icons.menu_book_outlined, size: 18, color: AppColors.gold),
                 const SizedBox(width: 8),
                 Text(
                   qc(context, 'tafsir'),
                   style: TextStyle(
                     fontSize: 13,
                     fontWeight: FontWeight.w600,
-                    color: AppColors.textMuted,
+                    color: AppColors.textReadable,
                   ),
                 ),
                 const Spacer(),
@@ -1362,15 +1402,18 @@ class _TafsirSectionState extends State<_TafsirSection> {
                     color: AppColors.textPrimary,
                     borderRadius: BorderRadius.circular(10),
                   ),
+                  // The panel is the theme's main-text colour, so its words
+                  // take the opposite end (surface): black on a dark theme's
+                  // white panel, light on a light theme's dark panel. Fixed
+                  // black vanished on the light themes.
                   child: Text(
                     text ?? qc(context, 'tafsirUnavailable'),
                     style: TextStyle(
                       fontSize: 13,
                       height: 1.5,
-                      color:
-                          text == null
-                              ? Colors.black.withValues(alpha: 0.5)
-                              : Colors.black.withValues(alpha: 0.75),
+                      color: text == null
+                          ? AppColors.surface.withValues(alpha: 0.8)
+                          : AppColors.surface,
                     ),
                   ),
                 ),
@@ -1395,11 +1438,7 @@ class _ErrorView extends StatelessWidget {
         child: Column(
           mainAxisSize: MainAxisSize.min,
           children: [
-            Icon(
-              Icons.wifi_off_outlined,
-              size: 44,
-              color: AppColors.gold,
-            ),
+            Icon(Icons.wifi_off_outlined, size: 44, color: AppColors.gold),
             const SizedBox(height: 16),
             Text(
               qc(context, 'loadError'),
@@ -1407,10 +1446,7 @@ class _ErrorView extends StatelessWidget {
               style: TextStyle(fontSize: 15),
             ),
             const SizedBox(height: 20),
-            FilledButton(
-              onPressed: onRetry,
-              child: Text(qc(context, 'retry')),
-            ),
+            FilledButton(onPressed: onRetry, child: Text(qc(context, 'retry'))),
           ],
         ),
       ),

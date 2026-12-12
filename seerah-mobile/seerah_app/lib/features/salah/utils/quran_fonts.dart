@@ -92,10 +92,7 @@ class QuranReadingMetrics {
   final double arabicScale;
   final double translationScale;
 
-  const QuranReadingMetrics({
-    this.arabicScale = 1,
-    this.translationScale = 1,
-  });
+  const QuranReadingMetrics({this.arabicScale = 1, this.translationScale = 1});
 
   double arabic(double base) => base * arabicScale;
 
@@ -115,11 +112,11 @@ class QuranReadingMetrics {
 /// [AppController] provider exists: both sizes stay at 1 until it loads.
 QuranReadingMetrics watchQuranReadingMetrics(BuildContext context) {
   return context.select<AppController?, QuranReadingMetrics>(
-        (c) => QuranReadingMetrics(
-          arabicScale: c?.settings.quranArabicScale ?? 1,
-          translationScale: c?.settings.quranTranslationScale ?? 1,
-        ),
-      );
+    (c) => QuranReadingMetrics(
+      arabicScale: c?.settings.quranArabicScale ?? 1,
+      translationScale: c?.settings.quranTranslationScale ?? 1,
+    ),
+  );
 }
 
 /// The user's chosen Quran font, subscribed for rebuilds — but safe to call
@@ -191,7 +188,7 @@ class QuranTextSettings extends StatefulWidget {
   final double arabicScale;
   final double translationScale;
   final void Function(QuranFontOption font, double arabic, double translation)
-      onChanged;
+  onChanged;
 
   const QuranTextSettings({
     super.key,
@@ -275,9 +272,8 @@ class _QuranTextSettingsState extends State<QuranTextSettings> {
               smallerKey: const ValueKey('quran-arabic-smaller'),
               largerKey: const ValueKey('quran-arabic-larger'),
               onNudge: (delta) => _nudge(arabic: true, delta: delta),
-              onSlide: (value) => setState(
-                () => _arabic = clampQuranTextScale(value),
-              ),
+              onSlide: (value) =>
+                  setState(() => _arabic = clampQuranTextScale(value)),
               onSlideEnd: _publish,
             ),
             _SizeRow(
@@ -288,9 +284,8 @@ class _QuranTextSettingsState extends State<QuranTextSettings> {
               smallerKey: const ValueKey('quran-translation-smaller'),
               largerKey: const ValueKey('quran-translation-larger'),
               onNudge: (delta) => _nudge(arabic: false, delta: delta),
-              onSlide: (value) => setState(
-                () => _translation = clampQuranTextScale(value),
-              ),
+              onSlide: (value) =>
+                  setState(() => _translation = clampQuranTextScale(value)),
               onSlideEnd: _publish,
             ),
             const Divider(height: 28),
@@ -418,7 +413,10 @@ class _SizeRow extends StatelessWidget {
             Expanded(
               child: Text(
                 label,
-                style: const TextStyle(fontSize: 16, fontWeight: FontWeight.w600),
+                style: const TextStyle(
+                  fontSize: 16,
+                  fontWeight: FontWeight.w600,
+                ),
               ),
             ),
             Text(percent),
@@ -433,9 +431,7 @@ class _SizeRow extends StatelessWidget {
             IconButton(
               key: largerKey,
               tooltip: label,
-              onPressed: scale >= quranTextScaleMax
-                  ? null
-                  : () => onNudge(0.1),
+              onPressed: scale >= quranTextScaleMax ? null : () => onNudge(0.1),
               icon: const Icon(Icons.text_increase_rounded),
             ),
           ],

@@ -61,13 +61,107 @@ class _ProphetFactsSectionState extends State<ProphetFactsSection> {
   String get _suffix =>
       (widget.lang == 'ar' || widget.lang == 'fr') ? '-${widget.lang}' : '';
 
-  static String _ref(String r) => r
-      .replaceAll('Sahih al-Bukhari and Sahih Muslim', 'Bukhari & Muslim')
-      .replaceAll('Sahih al-Bukhari; Sahih Muslim', 'Bukhari & Muslim')
-      .replaceAll('Sahih al-Bukhari', 'Bukhari')
-      .replaceAll('Sahih Muslim', 'Muslim')
-      .replaceAll('Sunan Abi Dawud', 'Abu Dawud')
-      .trim();
+  /// Hadith-collection names for the languages that do not use the Latin
+  /// script, so a source line is not the only English left on the card.
+  /// Order matters: longest names first.
+  static const _refNames = <String, List<(String, String)>>{
+    'ar': [
+      ('Bukhari & Muslim', 'البخاري ومسلم'),
+      ('Abu Dawud', 'أبو داود'),
+      ('Ibn Majah', 'ابن ماجه'),
+      ("Qur'an", 'القرآن'),
+      ('Bukhari', 'البخاري'),
+      ('Muslim', 'مسلم'),
+      ('Tirmidhi', 'الترمذي'),
+      ('Ahmad', 'أحمد'),
+      ('Tabarani', 'الطبراني'),
+    ],
+    'fa': [
+      ('Bukhari & Muslim', 'بخاری و مسلم'),
+      ('Abu Dawud', 'ابوداود'),
+      ('Ibn Majah', 'ابن ماجه'),
+      ("Qur'an", 'قرآن'),
+      ('Bukhari', 'بخاری'),
+      ('Muslim', 'مسلم'),
+      ('Tirmidhi', 'ترمذی'),
+      ('Ahmad', 'احمد'),
+      ('Tabarani', 'طبرانی'),
+    ],
+    'ur': [
+      ('Bukhari & Muslim', 'بخاری و مسلم'),
+      ('Abu Dawud', 'ابو داؤد'),
+      ('Ibn Majah', 'ابن ماجہ'),
+      ("Qur'an", 'قرآن'),
+      ('Bukhari', 'بخاری'),
+      ('Muslim', 'مسلم'),
+      ('Tirmidhi', 'ترمذی'),
+      ('Ahmad', 'احمد'),
+      ('Tabarani', 'طبرانی'),
+    ],
+    'ru': [
+      ('Bukhari & Muslim', 'Бухари и Муслим'),
+      ('Abu Dawud', 'Абу Дауд'),
+      ('Ibn Majah', 'Ибн Маджа'),
+      ("Qur'an", 'Коран'),
+      ('Bukhari', 'Бухари'),
+      ('Muslim', 'Муслим'),
+      ('Tirmidhi', 'Тирмизи'),
+      ('Ahmad', 'Ахмад'),
+      ('Tabarani', 'Табарани'),
+    ],
+    'zh': [
+      ('Bukhari & Muslim', '布哈里和穆斯林'),
+      ('Abu Dawud', '艾布·达乌德'),
+      ('Ibn Majah', '伊本·马哲'),
+      ("Qur'an", '古兰经'),
+      ('Bukhari', '布哈里'),
+      ('Muslim', '穆斯林'),
+      ('Tirmidhi', '提尔米济'),
+      ('Ahmad', '艾哈迈德'),
+      ('Tabarani', '塔巴拉尼'),
+    ],
+    'hi': [
+      ('Bukhari & Muslim', 'बुख़ारी और मुस्लिम'),
+      ('Abu Dawud', 'अबू दाऊद'),
+      ('Ibn Majah', 'इब्न माजा'),
+      ("Qur'an", 'क़ुरआन'),
+      ('Bukhari', 'बुख़ारी'),
+      ('Muslim', 'मुस्लिम'),
+      ('Tirmidhi', 'तिरमिज़ी'),
+      ('Ahmad', 'अहमद'),
+      ('Tabarani', 'तबरानी'),
+    ],
+    'bn': [
+      ('Bukhari & Muslim', 'বুখারী ও মুসলিম'),
+      ('Abu Dawud', 'আবু দাউদ'),
+      ('Ibn Majah', 'ইবনে মাজাহ'),
+      ("Qur'an", 'কুরআন'),
+      ('Bukhari', 'বুখারী'),
+      ('Muslim', 'মুসলিম'),
+      ('Tirmidhi', 'তিরমিযী'),
+      ('Ahmad', 'আহমদ'),
+      ('Tabarani', 'তাবারানী'),
+    ],
+  };
+
+  String _ref(String r) {
+    var out = r
+        .replaceAll('Sahih al-Bukhari and Sahih Muslim', 'Bukhari & Muslim')
+        .replaceAll('Sahih al-Bukhari; Sahih Muslim', 'Bukhari & Muslim')
+        .replaceAll('Sahih al-Bukhari', 'Bukhari')
+        .replaceAll('Sahih Muslim', 'Muslim')
+        .replaceAll('Sunan Abi Dawud', 'Abu Dawud')
+        .replaceAll('Sunan at-Tirmidhi', 'Tirmidhi')
+        .replaceAll('Jamiʿ al-Tirmidhi', 'Tirmidhi')
+        .replaceAll('Jami‘ at-Tirmidhi', 'Tirmidhi');
+    final names = _refNames[widget.lang];
+    if (names != null) {
+      for (final (en, local) in names) {
+        out = out.replaceAll(en, local);
+      }
+    }
+    return out.trim();
+  }
 
   Future<void> _load() async {
     final lang = widget.lang;
@@ -86,14 +180,26 @@ class _ProphetFactsSectionState extends State<ProphetFactsSection> {
       out[n] = list.map((m) {
         switch (n) {
           case 'facts':
-            return _Entry(x('${m['clean_fact'] ?? ''}'), '',
-                x('${m['category'] ?? ''}'), _ref('${m['reference'] ?? ''}'));
+            return _Entry(
+              x('${m['clean_fact'] ?? ''}'),
+              '',
+              x('${m['category'] ?? ''}'),
+              _ref('${m['reference'] ?? ''}'),
+            );
           case 'miracles':
-            return _Entry(x('${m['fact'] ?? ''}'), '',
-                x('${m['type'] ?? ''}'), _ref('${m['reference'] ?? ''}'));
+            return _Entry(
+              x('${m['fact'] ?? ''}'),
+              '',
+              x('${m['type'] ?? ''}'),
+              _ref('${m['reference'] ?? ''}'),
+            );
           default:
-            return _Entry(x('${m['fact'] ?? ''}'),
-                x('${m['fulfillment'] ?? ''}'), '', _ref('${m['reference'] ?? ''}'));
+            return _Entry(
+              x('${m['fact'] ?? ''}'),
+              x('${m['fulfillment'] ?? ''}'),
+              '',
+              _ref('${m['reference'] ?? ''}'),
+            );
         }
       }).toList();
     }
@@ -103,7 +209,8 @@ class _ProphetFactsSectionState extends State<ProphetFactsSection> {
       _data = out;
       _loadedLang = lang;
       _index = {
-        for (final e in out.entries) e.key: _rand.nextInt(max(1, e.value.length)),
+        for (final e in out.entries)
+          e.key: _rand.nextInt(max(1, e.value.length)),
       };
     });
   }
@@ -142,7 +249,15 @@ class _ProphetFactsSectionState extends State<ProphetFactsSection> {
         'PROPHECIES OF THE PROPHET ﷺ': 'Prophecies of the Prophet ﷺ',
       }[base];
       final translated = key == null ? null : _ph[key];
-      return (translated ?? base).toUpperCase();
+      final text = translated ?? base;
+      // Turkish has dotted/dotless I: plain toUpperCase() turns "i" into "I".
+      if (widget.lang == 'tr') {
+        return text
+            .replaceAll('i', '\u0130')
+            .replaceAll('\u0131', 'I')
+            .toUpperCase();
+      }
+      return text.toUpperCase();
     }
 
     Widget card({required String key, required String title}) {
@@ -225,13 +340,16 @@ class _FactCard extends StatelessWidget {
         children: [
           Row(
             children: [
-              Text('✦', style: TextStyle(color: accent, fontSize: 14)),
+              Text(
+                '✦',
+                style: TextStyle(color: AppColors.textOn(accent), fontSize: 14),
+              ),
               const SizedBox(width: 8),
               Expanded(
                 child: Text(
                   title,
                   style: TextStyle(
-                    color: accent,
+                    color: AppColors.textOn(accent),
                     fontSize: 11,
                     fontWeight: FontWeight.w700,
                     letterSpacing: 1.4,
@@ -260,24 +378,32 @@ class _FactCard extends StatelessWidget {
                     // resize itself every 15 seconds as entries rotate.
                     SizedBox(
                       height: 4 * 13 * 1.45,
-                      child: Text(entry.text,
-                          maxLines: 4,
-                          overflow: TextOverflow.ellipsis,
-                          style: TextStyle(
-                              color: textColor, fontSize: 13, height: 1.45)),
+                      child: Text(
+                        entry.text,
+                        maxLines: 4,
+                        overflow: TextOverflow.ellipsis,
+                        style: TextStyle(
+                          color: textColor,
+                          fontSize: 13,
+                          height: 1.45,
+                        ),
+                      ),
                     ),
                     if (entry.extra.isNotEmpty) ...[
                       const SizedBox(height: 4),
                       SizedBox(
                         height: 2 * 13 * 1.45,
-                        child: Text(entry.extra,
-                            maxLines: 2,
-                            overflow: TextOverflow.ellipsis,
-                            style: TextStyle(
-                                color: subColor,
-                                fontSize: 13,
-                                height: 1.45,
-                                fontStyle: FontStyle.italic)),
+                        child: Text(
+                          entry.extra,
+                          maxLines: 2,
+                          overflow: TextOverflow.ellipsis,
+                          style: TextStyle(
+                            color: subColor,
+                            fontSize: 13,
+                            height: 1.45,
+                            fontStyle: FontStyle.italic,
+                          ),
+                        ),
                       ),
                     ],
                     const SizedBox(height: 8),
@@ -288,22 +414,30 @@ class _FactCard extends StatelessWidget {
                         if (entry.tag.isNotEmpty)
                           Container(
                             padding: const EdgeInsets.symmetric(
-                                horizontal: 8, vertical: 3),
+                              horizontal: 8,
+                              vertical: 3,
+                            ),
                             decoration: BoxDecoration(
                               color: accent.withValues(alpha: 0.15),
                               borderRadius: BorderRadius.circular(5),
                               border: Border.all(
-                                  color: accent.withValues(alpha: 0.3)),
+                                color: accent.withValues(alpha: 0.3),
+                              ),
                             ),
-                            child: Text(entry.tag,
-                                style: TextStyle(
-                                    color: accent,
-                                    fontSize: 10,
-                                    fontWeight: FontWeight.w600)),
+                            child: Text(
+                              entry.tag,
+                              style: TextStyle(
+                                color: AppColors.textOn(accent),
+                                fontSize: 10,
+                                fontWeight: FontWeight.w600,
+                              ),
+                            ),
                           ),
                         if (entry.ref.isNotEmpty)
-                          Text('· ${entry.ref}',
-                              style: TextStyle(color: subColor, fontSize: 10)),
+                          Text(
+                            '· ${entry.ref}',
+                            style: TextStyle(color: subColor, fontSize: 10),
+                          ),
                       ],
                     ),
                   ],

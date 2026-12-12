@@ -116,6 +116,18 @@ class _LandingScreenState extends ConsumerState<LandingScreen> {
     return iap.productForPlan(plan.iapId)?.price;
   }
 
+  /// "Cheaper than a cup of coffee" under the monthly price — shown in
+  /// every supported language, not tied to any specific price point. The
+  /// monthly plan is flat-priced worldwide at roughly a dollar or two in
+  /// local terms, so the comparison holds regardless of store/currency;
+  /// it only needs the monthly plan's price to have actually loaded, so
+  /// it never appears floating above an empty price placeholder. See the
+  /// matching helper in pricing_screen.dart.
+  bool _showCoffeeNote(IAPState iap, _Plan plan) {
+    if (plan.id != PlanId.individualMonthly) return false;
+    return iap.productForPlan(plan.iapId) != null;
+  }
+
   Future<void> _buyPlan(IAPState iap, _Plan plan) async {
     // Captured before any await: `ref` throws once this State is disposed
     // (user leaves the screen mid-purchase — Sentry SEERAH-MOBILE-P/E), but the
@@ -171,7 +183,9 @@ class _LandingScreenState extends ConsumerState<LandingScreen> {
       final started = await container.read(iapProvider.notifier).buy(product);
       if (!started) {
         if (mounted) setState(() => _purchasingPlanId = null);
-        _snack(t(container.read(courseLangProvider), 'purchaseAlreadyProcessing'));
+        _snack(
+          t(container.read(courseLangProvider), 'purchaseAlreadyProcessing'),
+        );
       }
     } finally {
       _buyTapInFlight = false;
@@ -450,6 +464,7 @@ class _LandingScreenState extends ConsumerState<LandingScreen> {
                           plan: plan,
                           lang: lang,
                           price: _price(iap, plan),
+                          showCoffeeNote: _showCoffeeNote(iap, plan),
                           selected: _selectedPlanId == plan.id,
                           enabled: !busy && !hasAccess,
                           onTap: () =>
@@ -469,20 +484,21 @@ class _LandingScreenState extends ConsumerState<LandingScreen> {
                               : null,
                           style: ElevatedButton.styleFrom(
                             backgroundColor: AppColors.gold,
-                            disabledBackgroundColor:
-                                AppColors.gold.withValues(alpha: 0.4),
-                            foregroundColor: Colors.black,
+                            disabledBackgroundColor: AppColors.gold.withValues(
+                              alpha: 0.4,
+                            ),
+                            foregroundColor: AppColors.onGold,
                             shape: RoundedRectangleBorder(
                               borderRadius: BorderRadius.circular(14),
                             ),
                           ),
                           child: (_purchasingPlanId == _selectedPlanId && busy)
-                              ? const SizedBox(
+                              ? SizedBox(
                                   width: 22,
                                   height: 22,
                                   child: CircularProgressIndicator(
                                     strokeWidth: 2.4,
-                                    color: Colors.black,
+                                    color: AppColors.onGold,
                                   ),
                                 )
                               : Text(
@@ -559,12 +575,14 @@ class _LandingScreenState extends ConsumerState<LandingScreen> {
                                   size: 17,
                                 ),
                                 const SizedBox(width: 8),
-                                Text(
-                                  t(lang, 'whatsIncluded'),
-                                  style: TextStyle(
-                                    color: AppColors.textPrimary,
-                                    fontSize: 16,
-                                    fontWeight: FontWeight.w700,
+                                Flexible(
+                                  child: Text(
+                                    t(lang, 'whatsIncluded'),
+                                    style: TextStyle(
+                                      color: AppColors.textPrimary,
+                                      fontSize: 16,
+                                      fontWeight: FontWeight.w700,
+                                    ),
                                   ),
                                 ),
                               ],
@@ -649,103 +667,105 @@ class _LandingScreenState extends ConsumerState<LandingScreen> {
                         ),
                         child: Column(
                           children: [
-                      Text(
-                        t(lang, 'noAccountRequired'),
-                        textAlign: TextAlign.center,
-                        style: TextStyle(
-                          color: AppColors.textMuted,
-                          fontSize: 12.5,
-                          height: 1.4,
-                        ),
-                      ),
-                      const SizedBox(height: 10),
-                      // A single, compact row reads as one cohesive "secondary
-                      // actions" group instead of two full-width links floating
-                      // one under the other with no visual relationship. Wrap
-                      // (not Row) lets the sign-in link — notably longer in
-                      // some languages — drop to its own line instead of
-                      // overflowing on narrow screens.
-                      Wrap(
-                        alignment: WrapAlignment.center,
-                        crossAxisAlignment: WrapCrossAlignment.center,
-                        children: [
-                          SizedBox(
-                            width: double.infinity,
-                            child: OutlinedButton.icon(
-                              onPressed: busy
-                                  ? null
-                                  : () async {
-                                      final ready = await ref
-                                          .read(authProvider.notifier)
-                                          .ensureSession();
-                                      if (!ready ||
-                                          !ref.read(authProvider).isLoggedIn ||
-                                          !mounted) {
-                                        return;
-                                      }
-                                      ref
-                                          .read(iapProvider.notifier)
-                                          .restorePurchases();
-                                    },
-                              icon: Icon(
-                                Icons.restore_rounded,
-                                color: AppColors.gold,
-                              ),
-                              label: Text(t(lang, 'restorePurchases')),
-                              style: OutlinedButton.styleFrom(
-                                foregroundColor: AppColors.gold,
-                                side: BorderSide(color: AppColors.gold),
-                                minimumSize: const Size.fromHeight(48),
+                            Text(
+                              t(lang, 'noAccountRequired'),
+                              textAlign: TextAlign.center,
+                              style: TextStyle(
+                                color: AppColors.textReadable,
+                                fontSize: 12.5,
+                                height: 1.4,
                               ),
                             ),
-                          ),
-                          TextButton(
-                            // go, not push. This page sits on top of the
-                            // tab shell. Pushing /login (a page inside that
-                            // same shell) tries to add the shell a second
-                            // time and the navigator crashes on the
-                            // duplicate page key.
-                            onPressed: () => context.go('/login'),
-                            style: TextButton.styleFrom(
-                              foregroundColor: AppColors.textMuted,
-                            ),
-                            child: Text.rich(
-                              TextSpan(
-                                style: TextStyle(
-                                  fontSize: 12,
-                                  color: AppColors.textMuted,
-                                ),
-                                children: [
-                                  TextSpan(
-                                    text:
-                                        '${t(lang, 'alreadyLearningPrompt')} ',
-                                  ),
-                                  TextSpan(
-                                    text: t(lang, 'signIn'),
-                                    style: TextStyle(
+                            const SizedBox(height: 10),
+                            // A single, compact row reads as one cohesive "secondary
+                            // actions" group instead of two full-width links floating
+                            // one under the other with no visual relationship. Wrap
+                            // (not Row) lets the sign-in link — notably longer in
+                            // some languages — drop to its own line instead of
+                            // overflowing on narrow screens.
+                            Wrap(
+                              alignment: WrapAlignment.center,
+                              crossAxisAlignment: WrapCrossAlignment.center,
+                              children: [
+                                SizedBox(
+                                  width: double.infinity,
+                                  child: OutlinedButton.icon(
+                                    onPressed: busy
+                                        ? null
+                                        : () async {
+                                            final ready = await ref
+                                                .read(authProvider.notifier)
+                                                .ensureSession();
+                                            if (!ready ||
+                                                !ref
+                                                    .read(authProvider)
+                                                    .isLoggedIn ||
+                                                !mounted) {
+                                              return;
+                                            }
+                                            ref
+                                                .read(iapProvider.notifier)
+                                                .restorePurchases();
+                                          },
+                                    icon: Icon(
+                                      Icons.restore_rounded,
                                       color: AppColors.gold,
-                                      fontWeight: FontWeight.w700,
+                                    ),
+                                    label: Text(t(lang, 'restorePurchases')),
+                                    style: OutlinedButton.styleFrom(
+                                      foregroundColor: AppColors.gold,
+                                      side: BorderSide(color: AppColors.gold),
+                                      minimumSize: const Size.fromHeight(48),
                                     ),
                                   ),
-                                ],
-                              ),
-                              textAlign: TextAlign.center,
+                                ),
+                                TextButton(
+                                  // go, not push. This page sits on top of the
+                                  // tab shell. Pushing /login (a page inside that
+                                  // same shell) tries to add the shell a second
+                                  // time and the navigator crashes on the
+                                  // duplicate page key.
+                                  onPressed: () => context.go('/login'),
+                                  style: TextButton.styleFrom(
+                                    foregroundColor: AppColors.textReadable,
+                                  ),
+                                  child: Text.rich(
+                                    TextSpan(
+                                      style: TextStyle(
+                                        fontSize: 12,
+                                        color: AppColors.textReadable,
+                                      ),
+                                      children: [
+                                        TextSpan(
+                                          text:
+                                              '${t(lang, 'alreadyLearningPrompt')} ',
+                                        ),
+                                        TextSpan(
+                                          text: t(lang, 'signIn'),
+                                          style: TextStyle(
+                                            color: AppColors.goldText,
+                                            fontWeight: FontWeight.w700,
+                                          ),
+                                        ),
+                                      ],
+                                    ),
+                                    textAlign: TextAlign.center,
+                                  ),
+                                ),
+                              ],
                             ),
-                          ),
-                        ],
-                      ),
 
-                      const SizedBox(height: 12),
+                            const SizedBox(height: 12),
 
-                      SubscriptionLegalText(
-                        onOpenUrl: (url) {
-                          Navigator.of(context).push(
-                            MaterialPageRoute(
-                              builder: (_) => LegalWebScreen(url: url),
+                            SubscriptionLegalText(
+                              onOpenUrl: (url) {
+                                Navigator.of(context).push(
+                                  MaterialPageRoute(
+                                    builder: (_) => LegalWebScreen(url: url),
+                                  ),
+                                );
+                              },
                             ),
-                          );
-                        },
-                      ),
                           ],
                         ),
                       ),
@@ -779,6 +799,10 @@ class _PlanSelectRow extends StatelessWidget {
   /// comment (audit M-fallback-price). Renders a neutral placeholder
   /// instead of a stale hardcoded price in that window.
   final String? price;
+
+  /// Indonesia-only (rupiah-priced offer) aside under the monthly price — see
+  /// [_LandingScreenState._showCoffeeNote].
+  final bool showCoffeeNote;
   final bool selected;
   final bool enabled;
   final VoidCallback onTap;
@@ -788,6 +812,7 @@ class _PlanSelectRow extends StatelessWidget {
     required this.plan,
     required this.lang,
     required this.price,
+    this.showCoffeeNote = false,
     required this.selected,
     required this.enabled,
     required this.onTap,
@@ -825,136 +850,176 @@ class _PlanSelectRow extends StatelessWidget {
                 width: selected ? 1.5 : 1,
               ),
             ),
-            child: Row(
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
               children: [
-                // Radio-style selection indicator.
-                AnimatedContainer(
-                  duration: const Duration(milliseconds: 150),
-                  width: 20,
-                  height: 20,
-                  decoration: BoxDecoration(
-                    shape: BoxShape.circle,
-                    color: selected ? AppColors.gold : Colors.transparent,
-                    border: Border.all(
-                      color: selected ? AppColors.gold : AppColors.textMuted,
-                      width: 1.5,
+                Row(
+                  children: [
+                    // Radio-style selection indicator.
+                    AnimatedContainer(
+                      duration: const Duration(milliseconds: 150),
+                      width: 20,
+                      height: 20,
+                      decoration: BoxDecoration(
+                        shape: BoxShape.circle,
+                        color: selected ? AppColors.gold : Colors.transparent,
+                        border: Border.all(
+                          color: selected
+                              ? AppColors.gold
+                              : AppColors.textReadable,
+                          width: 1.5,
+                        ),
+                      ),
+                      child: selected
+                          ? Icon(
+                              Icons.check_rounded,
+                              size: 13,
+                              color: AppColors.onGold,
+                            )
+                          : null,
                     ),
-                  ),
-                  child: selected
-                      ? const Icon(
-                          Icons.check_rounded,
-                          size: 13,
-                          color: Colors.black,
-                        )
-                      : null,
-                ),
-                const SizedBox(width: 12),
+                    const SizedBox(width: 12),
 
-                // Name + badge + description.
-                Expanded(
-                  child: Column(
-                    crossAxisAlignment: CrossAxisAlignment.start,
-                    children: [
-                      Row(
+                    // Name + badge + description.
+                    Expanded(
+                      child: Column(
+                        crossAxisAlignment: CrossAxisAlignment.start,
                         children: [
-                          // Flexible (not a bare Text) — a long translation
-                          // of the plan name, combined with the badge next
-                          // to it, must shrink/wrap instead of overflowing
-                          // this inner Row horizontally (it sits inside the
-                          // Expanded above, which only bounds width, it
-                          // doesn't itself prevent a RenderFlex overflow).
-                          Flexible(
-                            child: Text(
-                              t(lang, plan.nameKey),
-                              style: TextStyle(
-                                color: AppColors.textPrimary,
-                                fontSize: 15,
-                                fontWeight: FontWeight.w700,
-                              ),
-                            ),
-                          ),
-                          if (plan.badgeKey != null) ...[
-                            const SizedBox(width: 8),
-                            Container(
-                              padding: const EdgeInsets.symmetric(
-                                horizontal: 7,
-                                vertical: 2,
-                              ),
-                              decoration: BoxDecoration(
-                                color: AppColors.gold,
-                                borderRadius: BorderRadius.circular(6),
-                              ),
-                              child: Text(
-                                t(lang, plan.badgeKey!),
-                                style: const TextStyle(
-                                  color: Colors.black,
-                                  fontSize: 10,
-                                  fontWeight: FontWeight.w700,
-                                  letterSpacing: 0.3,
+                          Row(
+                            children: [
+                              // Flexible (not a bare Text) — a long translation
+                              // of the plan name, combined with the badge next
+                              // to it, must shrink/wrap instead of overflowing
+                              // this inner Row horizontally (it sits inside the
+                              // Expanded above, which only bounds width, it
+                              // doesn't itself prevent a RenderFlex overflow).
+                              Flexible(
+                                child: Text(
+                                  t(lang, plan.nameKey),
+                                  style: TextStyle(
+                                    color: AppColors.textPrimary,
+                                    fontSize: 15,
+                                    fontWeight: FontWeight.w700,
+                                  ),
                                 ),
                               ),
+                              if (plan.badgeKey != null) ...[
+                                const SizedBox(width: 8),
+                                Flexible(
+                                  child: Container(
+                                    padding: const EdgeInsets.symmetric(
+                                      horizontal: 7,
+                                      vertical: 2,
+                                    ),
+                                    decoration: BoxDecoration(
+                                      color: AppColors.gold,
+                                      borderRadius: BorderRadius.circular(6),
+                                    ),
+                                    child: Text(
+                                      t(lang, plan.badgeKey!),
+                                      style: TextStyle(
+                                        color: AppColors.onGold,
+                                        fontSize: 10,
+                                        fontWeight: FontWeight.w700,
+                                        letterSpacing: 0.3,
+                                      ),
+                                    ),
+                                  ),
+                                ),
+                              ],
+                            ],
+                          ),
+                          const SizedBox(height: 2),
+                          Text(
+                            t(lang, plan.descriptionKey),
+                            // Caption can run to 2 lines in a longer translation
+                            // without erroring — it just makes the row a touch
+                            // taller, which is fine for two closely-spaced rows.
+                            maxLines: 2,
+                            style: TextStyle(
+                              // Brighter than the old muted gray — legible body
+                              // text instead of a muddy caption.
+                              color: AppColors.textSecondary,
+                              fontSize: 12.5,
                             ),
-                          ],
+                          ),
                         ],
                       ),
-                      const SizedBox(height: 2),
-                      Text(
-                        t(lang, plan.descriptionKey),
-                        // Caption can run to 2 lines in a longer translation
-                        // without erroring — it just makes the row a touch
-                        // taller, which is fine for two closely-spaced rows.
-                        maxLines: 2,
-                        style: TextStyle(
-                          // Brighter than the old muted gray — legible body
-                          // text instead of a muddy caption.
-                          color: AppColors.textSecondary,
-                          fontSize: 12.5,
-                        ),
-                      ),
-                    ],
-                  ),
-                ),
+                    ),
 
-                const SizedBox(width: 10),
+                    const SizedBox(width: 10),
 
-                // Price — capped at a shrinkable single line so a long
-                // currency/suffix combination (long country price string,
-                // or a verbose translated "once"/"/month" suffix) scales
-                // down instead of overflowing the row horizontally.
-                if (price == null)
-                  const PriceLoadingPlaceholder()
-                else
-                  ConstrainedBox(
-                    constraints: const BoxConstraints(maxWidth: 108),
-                    child: FittedBox(
-                      fit: BoxFit.scaleDown,
-                      alignment: Alignment.centerRight,
-                      child: Text.rich(
-                        TextSpan(
-                          children: [
-                            TextSpan(text: price),
+                    // Price — capped at a shrinkable single line so a long
+                    // currency/suffix combination (long country price string,
+                    // or a verbose translated "once"/"/month" suffix) scales
+                    // down instead of overflowing the row horizontally.
+                    if (price == null)
+                      const PriceLoadingPlaceholder()
+                    else
+                      ConstrainedBox(
+                        constraints: const BoxConstraints(maxWidth: 108),
+                        child: FittedBox(
+                          fit: BoxFit.scaleDown,
+                          alignment: Alignment.centerRight,
+                          child: Text.rich(
                             TextSpan(
-                              text: plan.periodKey == 'perMonth'
-                                  ? t(lang, 'perMonth')
-                                  : ' ${t(lang, plan.periodKey)}',
-                              style: TextStyle(
-                                fontSize: 12,
-                                fontWeight: FontWeight.w500,
-                                color: AppColors.textSecondary,
-                              ),
+                              children: [
+                                TextSpan(text: price),
+                                TextSpan(
+                                  text: plan.periodKey == 'perMonth'
+                                      ? t(lang, 'perMonth')
+                                      : ' ${t(lang, plan.periodKey)}',
+                                  style: TextStyle(
+                                    fontSize: 12,
+                                    fontWeight: FontWeight.w500,
+                                    color: AppColors.textSecondary,
+                                  ),
+                                ),
+                              ],
                             ),
-                          ],
-                        ),
-                        maxLines: 1,
-                        textDirection: TextDirection.ltr,
-                        style: TextStyle(
-                          color: AppColors.textPrimary,
-                          fontSize: 16,
-                          fontWeight: FontWeight.w800,
+                            maxLines: 1,
+                            textDirection: TextDirection.ltr,
+                            style: TextStyle(
+                              color: AppColors.textPrimary,
+                              fontSize: 16,
+                              fontWeight: FontWeight.w800,
+                            ),
+                          ),
                         ),
                       ),
+                  ],
+                ),
+                // Indonesia-only aside under the monthly price — full card
+                // width (not squeezed into the price column above), so a
+                // long line or larger text size just wraps onto another
+                // line instead of overflowing.
+                if (showCoffeeNote) ...[
+                  const SizedBox(height: 8),
+                  Padding(
+                    padding: const EdgeInsets.only(left: 32),
+                    child: Row(
+                      crossAxisAlignment: CrossAxisAlignment.start,
+                      children: [
+                        Icon(
+                          Icons.coffee_outlined,
+                          size: 14,
+                          color: AppColors.gold,
+                        ),
+                        const SizedBox(width: 6),
+                        Expanded(
+                          child: Text(
+                            t(lang, 'monthlyCoffeeComparison'),
+                            style: TextStyle(
+                              color: AppColors.textSecondary,
+                              fontSize: 12,
+                              height: 1.35,
+                            ),
+                          ),
+                        ),
+                      ],
                     ),
                   ),
+                ],
               ],
             ),
           ),
@@ -988,12 +1053,14 @@ class _TrustBadge extends StatelessWidget {
         children: [
           Icon(icon, size: 13, color: AppColors.gold),
           const SizedBox(width: 5),
-          Text(
-            label,
-            style: TextStyle(
-              color: AppColors.textSecondary,
-              fontSize: 11.5,
-              fontWeight: FontWeight.w600,
+          Flexible(
+            child: Text(
+              label,
+              style: TextStyle(
+                color: AppColors.textSecondary,
+                fontSize: 11.5,
+                fontWeight: FontWeight.w600,
+              ),
             ),
           ),
         ],
@@ -1072,7 +1139,7 @@ class _Part1PreviewSection extends StatelessWidget {
                 ),
               ),
               const SizedBox(width: 8),
-              ForwardChevronIcon(color: AppColors.textMuted, size: 14),
+              ForwardChevronIcon(color: AppColors.textReadable, size: 14),
             ],
           ),
         ),
@@ -1107,7 +1174,7 @@ class _ProductRetryBanner extends StatelessWidget {
             children: [
               Icon(
                 Icons.warning_amber_rounded,
-                color: AppColors.textMuted,
+                color: AppColors.textReadable,
                 size: 18,
               ),
               const SizedBox(width: 10),
@@ -1128,7 +1195,7 @@ class _ProductRetryBanner extends StatelessWidget {
                 ),
                 child: Text(
                   t(lang, 'retry'),
-                  style: TextStyle(color: AppColors.gold, fontSize: 13),
+                  style: TextStyle(color: AppColors.goldText, fontSize: 13),
                 ),
               ),
             ],
@@ -1144,7 +1211,7 @@ class _ProductRetryBanner extends StatelessWidget {
           Text(
             t(lang, 'checkConnectionRetry'),
             style: TextStyle(
-              color: AppColors.textMuted,
+              color: AppColors.textReadable,
               fontSize: 11.5,
               height: 1.4,
             ),

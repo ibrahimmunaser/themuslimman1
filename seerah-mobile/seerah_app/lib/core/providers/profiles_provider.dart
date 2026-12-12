@@ -118,7 +118,9 @@ class ProfilesNotifier extends AsyncNotifier<ProfilesState> {
   String? _dioErrorMessage(Object e) {
     try {
       final data = (e as dynamic).response?.data;
-      if (data is Map && data['error'] is String) return data['error'] as String;
+      if (data is Map && data['error'] is String) {
+        return data['error'] as String;
+      }
     } catch (_) {}
     return null;
   }
@@ -175,7 +177,9 @@ class ProfilesNotifier extends AsyncNotifier<ProfilesState> {
         final current = state.valueOrNull ?? const ProfilesState();
         final updated = ProfilesState(
           profiles: current.profiles
-              .map((p) => p.id == profileId ? p.copyWith(displayName: newName) : p)
+              .map(
+                (p) => p.id == profileId ? p.copyWith(displayName: newName) : p,
+              )
               .toList(),
           activeProfileId: current.activeProfileId,
           profileLimit: current.profileLimit,
@@ -194,5 +198,6 @@ class ProfilesNotifier extends AsyncNotifier<ProfilesState> {
   }
 }
 
-final profilesProvider =
-    AsyncNotifierProvider<ProfilesNotifier, ProfilesState>(ProfilesNotifier.new);
+final profilesProvider = AsyncNotifierProvider<ProfilesNotifier, ProfilesState>(
+  ProfilesNotifier.new,
+);

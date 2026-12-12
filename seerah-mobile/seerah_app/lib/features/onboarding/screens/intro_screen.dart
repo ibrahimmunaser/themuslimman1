@@ -12,9 +12,7 @@ import '../../../core/constants/app_constants.dart';
 import '../../../core/providers/dua_feature_intro_provider.dart';
 import '../../../core/providers/onboarding_provider.dart';
 import '../../../core/providers/part_provider.dart';
-import '../../../core/providers/app_theme_provider.dart';
 import '../../../core/theme/app_colors.dart';
-import '../../../core/theme/theme_options.dart';
 import '../../../core/utils/system_insets.dart';
 import '../../../core/widgets/app_logo.dart';
 import '../../../l10n/app_strings.dart';
@@ -141,7 +139,7 @@ class _IntroScreenState extends ConsumerState<IntroScreen> {
                           onPressed: _next,
                           style: ElevatedButton.styleFrom(
                             backgroundColor: AppColors.gold,
-                            foregroundColor: Colors.black,
+                            foregroundColor: AppColors.onGold,
                             padding: const EdgeInsets.symmetric(vertical: 15),
                             shape: RoundedRectangleBorder(
                               borderRadius: BorderRadius.circular(14),
@@ -183,7 +181,11 @@ class _TourAsk extends StatelessWidget {
       child: Column(
         children: [
           const Spacer(),
-          Icon(Icons.tips_and_updates_outlined, color: AppColors.gold, size: 56),
+          Icon(
+            Icons.tips_and_updates_outlined,
+            color: AppColors.gold,
+            size: 56,
+          ),
           const SizedBox(height: 20),
           Text(
             'Watch the tour?',
@@ -241,7 +243,6 @@ class _TourAsk extends StatelessWidget {
   }
 }
 
-
 // ── Major update announcement ─────────────────────────────────────────────
 
 /// Shown right before the tour question: a short, animated announcement that
@@ -281,57 +282,57 @@ class _MajorUpdatePage extends ConsumerWidget {
             const SizedBox(height: 18),
             if (!isNewInstall) ...[
               Container(
-                padding: const EdgeInsets.symmetric(
-                  horizontal: 14,
-                  vertical: 6,
-                ),
-                decoration: BoxDecoration(
-                  color: AppColors.goldFaded,
-                  borderRadius: BorderRadius.circular(20),
-                  border: Border.all(
-                    color: AppColors.gold.withValues(alpha: 0.45),
-                  ),
-                ),
-                child: Row(
-                  mainAxisSize: MainAxisSize.min,
-                  children: [
-                    Icon(
-                      Icons.auto_awesome_rounded,
-                      color: AppColors.gold,
-                      size: 14,
+                    padding: const EdgeInsets.symmetric(
+                      horizontal: 14,
+                      vertical: 6,
                     ),
-                    const SizedBox(width: 6),
-                    Flexible(
-                      child: Text(
-                        'MAJOR UPDATE',
-                        style: TextStyle(
-                          color: AppColors.gold,
-                          fontSize: 11.5,
-                          fontWeight: FontWeight.w800,
-                          letterSpacing: 1.2,
-                        ),
+                    decoration: BoxDecoration(
+                      color: AppColors.goldFaded,
+                      borderRadius: BorderRadius.circular(20),
+                      border: Border.all(
+                        color: AppColors.gold.withValues(alpha: 0.45),
                       ),
                     ),
-                  ],
-                ),
-              )
+                    child: Row(
+                      mainAxisSize: MainAxisSize.min,
+                      children: [
+                        Icon(
+                          Icons.auto_awesome_rounded,
+                          color: AppColors.gold,
+                          size: 14,
+                        ),
+                        const SizedBox(width: 6),
+                        Flexible(
+                          child: Text(
+                            'MAJOR UPDATE',
+                            style: TextStyle(
+                              color: AppColors.gold,
+                              fontSize: 11.5,
+                              fontWeight: FontWeight.w800,
+                              letterSpacing: 1.2,
+                            ),
+                          ),
+                        ),
+                      ],
+                    ),
+                  )
                   .animate()
                   .fadeIn(delay: 350.ms, duration: 350.ms)
                   .scaleXY(begin: 0.8, end: 1, curve: Curves.easeOutBack),
               const SizedBox(height: 14),
             ],
             Text(
-              isNewInstall
-                  ? 'Welcome to The Muslim Man'
-                  : 'The Muslim Man is all new',
-              textAlign: TextAlign.center,
-              style: TextStyle(
-                color: AppColors.textPrimary,
-                fontSize: 28,
-                fontWeight: FontWeight.w800,
-                height: 1.2,
-              ),
-            )
+                  isNewInstall
+                      ? 'Welcome to The Muslim Man'
+                      : 'The Muslim Man is all new',
+                  textAlign: TextAlign.center,
+                  style: TextStyle(
+                    color: AppColors.textPrimary,
+                    fontSize: 28,
+                    fontWeight: FontWeight.w800,
+                    height: 1.2,
+                  ),
+                )
                 .animate()
                 .fadeIn(delay: 500.ms, duration: 450.ms)
                 .slideY(begin: 0.25, end: 0, curve: Curves.easeOutCubic)
@@ -361,21 +362,22 @@ class _MajorUpdatePage extends ConsumerWidget {
                       for (var c = 0; c < 2; c++) ...[
                         if (c == 1) const SizedBox(width: 10),
                         Expanded(
-                          child: _UpdateRow(
-                            icon: rows[r * 2 + c].$1,
-                            title: rows[r * 2 + c].$2,
-                            body: rows[r * 2 + c].$3,
-                          )
-                              .animate()
-                              .fadeIn(
-                                delay: (950 + (r * 2 + c) * 140).ms,
-                                duration: 380.ms,
-                              )
-                              .slideY(
-                                begin: 0.2,
-                                end: 0,
-                                curve: Curves.easeOutCubic,
-                              ),
+                          child:
+                              _UpdateRow(
+                                    icon: rows[r * 2 + c].$1,
+                                    title: rows[r * 2 + c].$2,
+                                    body: rows[r * 2 + c].$3,
+                                  )
+                                  .animate()
+                                  .fadeIn(
+                                    delay: (950 + (r * 2 + c) * 140).ms,
+                                    duration: 380.ms,
+                                  )
+                                  .slideY(
+                                    begin: 0.2,
+                                    end: 0,
+                                    curve: Curves.easeOutCubic,
+                                  ),
                         ),
                       ],
                     ],
@@ -463,60 +465,65 @@ class _UpdateEmblem extends StatelessWidget {
   Widget build(BuildContext context) {
     final gold = AppColors.gold;
     return SizedBox(
-      width: _size,
-      height: _size,
-      child: Stack(
-        alignment: Alignment.center,
-        children: [
-          Container(
-            decoration: BoxDecoration(
-              shape: BoxShape.circle,
-              gradient: RadialGradient(
-                colors: [
-                  gold.withValues(alpha: 0.34),
-                  gold.withValues(alpha: 0.10),
-                  gold.withValues(alpha: 0),
-                ],
-                stops: const [0, 0.55, 1],
-              ),
-            ),
-          )
-              .animate(onPlay: (c) => c.repeat(reverse: true))
-              .scaleXY(
-                begin: 0.86,
-                end: 1.06,
-                duration: 2200.ms,
-                curve: Curves.easeInOut,
-              ),
-          CustomPaint(
-            size: const Size.square(_size * 0.86),
-            painter: _StarPainter(gold.withValues(alpha: 0.75), 1.6),
-          ).animate(onPlay: (c) => c.repeat()).rotate(duration: 28.seconds),
-          CustomPaint(
-            size: const Size.square(_size * 0.66),
-            painter: _StarPainter(gold.withValues(alpha: 0.35), 1.2),
-          )
-              .animate(onPlay: (c) => c.repeat())
-              .rotate(begin: 0, end: -1, duration: 40.seconds),
-          Container(
-            decoration: BoxDecoration(
-              borderRadius: BorderRadius.circular(22),
-              boxShadow: [
-                BoxShadow(
-                  color: gold.withValues(alpha: 0.45),
-                  blurRadius: 26,
-                  spreadRadius: 1,
+          width: _size,
+          height: _size,
+          child: Stack(
+            alignment: Alignment.center,
+            children: [
+              Container(
+                    decoration: BoxDecoration(
+                      shape: BoxShape.circle,
+                      gradient: RadialGradient(
+                        colors: [
+                          gold.withValues(alpha: 0.34),
+                          gold.withValues(alpha: 0.10),
+                          gold.withValues(alpha: 0),
+                        ],
+                        stops: const [0, 0.55, 1],
+                      ),
+                    ),
+                  )
+                  .animate(onPlay: (c) => c.repeat(reverse: true))
+                  .scaleXY(
+                    begin: 0.86,
+                    end: 1.06,
+                    duration: 2200.ms,
+                    curve: Curves.easeInOut,
+                  ),
+              CustomPaint(
+                size: const Size.square(_size * 0.86),
+                painter: _StarPainter(gold.withValues(alpha: 0.75), 1.6),
+              ).animate(onPlay: (c) => c.repeat()).rotate(duration: 28.seconds),
+              CustomPaint(
+                    size: const Size.square(_size * 0.66),
+                    painter: _StarPainter(gold.withValues(alpha: 0.35), 1.2),
+                  )
+                  .animate(onPlay: (c) => c.repeat())
+                  .rotate(begin: 0, end: -1, duration: 40.seconds),
+              Container(
+                decoration: BoxDecoration(
+                  borderRadius: BorderRadius.circular(22),
+                  boxShadow: [
+                    BoxShadow(
+                      color: gold.withValues(alpha: 0.45),
+                      blurRadius: 26,
+                      spreadRadius: 1,
+                    ),
+                  ],
                 ),
-              ],
-            ),
-            child: const AppLogo(size: 76, borderRadius: 22),
+                child: const AppLogo(size: 76, borderRadius: 22),
+              ),
+            ],
           ),
-        ],
-      ),
-    )
+        )
         .animate()
         .fadeIn(duration: 500.ms)
-        .scaleXY(begin: 0.6, end: 1, duration: 800.ms, curve: Curves.easeOutBack);
+        .scaleXY(
+          begin: 0.6,
+          end: 1,
+          duration: 800.ms,
+          curve: Curves.easeOutBack,
+        );
   }
 }
 
@@ -578,92 +585,6 @@ class _Dots extends StatelessWidget {
   }
 }
 
-// ── Feature page ──────────────────────────────────────────────────────────
-
-class _FeaturePage extends StatelessWidget {
-  final IconData icon;
-  final Color iconColor;
-  final bool isNew;
-  final String title;
-  final String description;
-
-  const _FeaturePage({
-    required this.icon,
-    required this.iconColor,
-    required this.isNew,
-    required this.title,
-    required this.description,
-  });
-
-  @override
-  Widget build(BuildContext context) {
-    return Center(
-      child: SingleChildScrollView(
-        padding: const EdgeInsets.symmetric(horizontal: 32),
-        child: Column(
-          mainAxisSize: MainAxisSize.min,
-          children: [
-            if (isNew) ...[
-              Container(
-                padding: const EdgeInsets.symmetric(
-                  horizontal: 12,
-                  vertical: 5,
-                ),
-                decoration: BoxDecoration(
-                  color: AppColors.goldFaded,
-                  borderRadius: BorderRadius.circular(20),
-                  border: Border.all(color: AppColors.gold.withValues(alpha: 0.4)),
-                ),
-                child: Text(
-                  'NEW',
-                  style: TextStyle(
-                    color: AppColors.gold,
-                    fontSize: 11,
-                    fontWeight: FontWeight.w800,
-                    letterSpacing: 0.8,
-                  ),
-                ),
-              ),
-              const SizedBox(height: 22),
-            ],
-            Container(
-              width: 84,
-              height: 84,
-              decoration: BoxDecoration(
-                color: iconColor.withValues(alpha: 0.14),
-                shape: BoxShape.circle,
-                border: Border.all(color: iconColor.withValues(alpha: 0.3)),
-              ),
-              child: Icon(icon, color: iconColor, size: 38),
-            ),
-            const SizedBox(height: 28),
-            Text(
-              title,
-              textAlign: TextAlign.center,
-              style: TextStyle(
-                color: AppColors.textPrimary,
-                fontSize: 23,
-                fontWeight: FontWeight.w800,
-                height: 1.25,
-              ),
-            ),
-            const SizedBox(height: 14),
-            Text(
-              description,
-              textAlign: TextAlign.center,
-              style: TextStyle(
-                color: AppColors.textSecondary,
-                fontSize: 14.5,
-                height: 1.55,
-              ),
-            ),
-          ],
-        ),
-      ).animate().fadeIn(duration: 350.ms).slideY(begin: 0.05, end: 0),
-    );
-  }
-}
-
 // ── Language pick page ───────────────────────────────────────────────────
 
 /// First page of the funnel. Selecting a language calls
@@ -691,11 +612,7 @@ class _LanguagePage extends ConsumerWidget {
             shape: BoxShape.circle,
             border: Border.all(color: AppColors.gold.withValues(alpha: 0.3)),
           ),
-          child: Icon(
-            Icons.language_rounded,
-            color: AppColors.gold,
-            size: 38,
-          ),
+          child: Icon(Icons.language_rounded, color: AppColors.gold, size: 38),
         ),
         const SizedBox(height: 22),
         Padding(
@@ -755,10 +672,7 @@ class _LanguagePage extends ConsumerWidget {
                   ),
                   child: Row(
                     children: [
-                      Text(
-                        option.flag,
-                        style: const TextStyle(fontSize: 20),
-                      ),
+                      Text(option.flag, style: const TextStyle(fontSize: 20)),
                       const SizedBox(width: 12),
                       Expanded(
                         child: Text(
@@ -785,140 +699,6 @@ class _LanguagePage extends ConsumerWidget {
                 ),
               );
             },
-          ),
-        ),
-      ],
-    );
-  }
-}
-
-// ── Theme pick page ──────────────────────────────────────────────────────
-
-class _ThemePage extends ConsumerWidget {
-  const _ThemePage();
-
-  @override
-  Widget build(BuildContext context, WidgetRef ref) {
-    final selected = ref.watch(appThemeProvider);
-    final lang = ref.watch(courseLangProvider);
-    return Column(
-      children: [
-        const SizedBox(height: 8),
-        Container(
-          width: 84,
-          height: 84,
-          decoration: BoxDecoration(
-            color: AppColors.gold.withValues(alpha: 0.14),
-            shape: BoxShape.circle,
-            border: Border.all(color: AppColors.gold.withValues(alpha: 0.3)),
-          ),
-          child: Icon(Icons.palette_outlined, color: AppColors.gold, size: 38),
-        ),
-        const SizedBox(height: 22),
-        Padding(
-          padding: const EdgeInsets.symmetric(horizontal: 32),
-          child: Column(
-            children: [
-              Text(
-                'Make It Yours',
-                textAlign: TextAlign.center,
-                style: TextStyle(
-                  color: AppColors.textPrimary,
-                  fontSize: 23,
-                  fontWeight: FontWeight.w800,
-                ),
-              ),
-              const SizedBox(height: 10),
-              Text(
-                'Pick a color theme to get started. You can always change '
-                'it later in Settings.',
-                textAlign: TextAlign.center,
-                style: TextStyle(
-                  color: AppColors.textSecondary,
-                  fontSize: 14,
-                  height: 1.5,
-                ),
-              ),
-            ],
-          ),
-        ),
-        const SizedBox(height: 20),
-        Expanded(
-          child: SingleChildScrollView(
-            padding: const EdgeInsets.fromLTRB(24, 0, 24, 8),
-            child: GridView.builder(
-              shrinkWrap: true,
-              physics: const NeverScrollableScrollPhysics(),
-              itemCount: kAppThemeOptions.length,
-              gridDelegate: const SliverGridDelegateWithFixedCrossAxisCount(
-                crossAxisCount: 2,
-                childAspectRatio: 2.4,
-                crossAxisSpacing: 10,
-                mainAxisSpacing: 10,
-              ),
-              itemBuilder: (context, i) {
-                final option = kAppThemeOptions[i];
-                final isSelected = option.id == selected;
-                return InkWell(
-                  borderRadius: BorderRadius.circular(14),
-                  onTap: () {
-                    HapticFeedback.selectionClick();
-                    ref.read(appThemeProvider.notifier).setTheme(option.id);
-                  },
-                  child: Container(
-                    padding: const EdgeInsets.symmetric(
-                      horizontal: 12,
-                      vertical: 10,
-                    ),
-                    decoration: BoxDecoration(
-                      color: option.background,
-                      borderRadius: BorderRadius.circular(14),
-                      border: Border.all(
-                        color: isSelected ? option.accent : option.cardNav,
-                        width: isSelected ? 2 : 1,
-                      ),
-                    ),
-                    child: Row(
-                      children: [
-                        Container(
-                          width: 22,
-                          height: 22,
-                          decoration: BoxDecoration(
-                            color: option.accent,
-                            shape: BoxShape.circle,
-                          ),
-                          child: isSelected
-                              ? Icon(
-                                  Icons.check_rounded,
-                                  size: 14,
-                                  color:
-                                      option.accent.computeLuminance() > 0.5
-                                      ? Colors.black
-                                      : Colors.white,
-                                )
-                              : null,
-                        ),
-                        const SizedBox(width: 8),
-                        Expanded(
-                          child: Text(
-                            t(lang, option.labelKey),
-                            maxLines: 1,
-                            overflow: TextOverflow.ellipsis,
-                            style: TextStyle(
-                              color: option.mainText,
-                              fontSize: 12,
-                              fontWeight: isSelected
-                                  ? FontWeight.w700
-                                  : FontWeight.w500,
-                            ),
-                          ),
-                        ),
-                      ],
-                    ),
-                  ),
-                );
-              },
-            ),
           ),
         ),
       ],

@@ -46,156 +46,160 @@ class AppShell extends ConsumerWidget {
     return Stack(
       children: [
         Scaffold(
-      body: child,
-      // No BackdropFilter blur here on purpose: this is a Scaffold
-      // bottomNavigationBar, so the body is laid out *above* it and never
-      // extends underneath. The only thing behind the bar is the flat
-      // scaffold background, so a sigma-24 blur changed nothing visually
-      // while still costing a full-width GPU backdrop-blur pass on every
-      // frame — most noticeable on mid/low-end Android while scrolling.
-      bottomNavigationBar: RepaintBoundary(
-        child: Container(
-          decoration: BoxDecoration(
-            color: AppColors.surface.withValues(alpha: 0.88),
-            border: Border(
-              top: BorderSide(color: AppColors.border, width: 0.5),
-            ),
-          ),
-          // iPhone has no software buttons, just a thin home indicator
-          // drawn over the bar — but it still needs its own lift so the
-          // icons/labels float clearly above it (matching native iOS tab
-          // bars, e.g. Books/App Store) instead of sitting flush against
-          // the physical bottom edge, right where the indicator's swipe
-          // gesture lives. Android's 3-button/gesture bar is handled by
-          // its own inset below. NavigationBar's own SafeArea stays
-          // removed so neither inset can be applied twice.
-          //
-          // NavigationBar's `build()` wraps its content in a bare
-          // `SafeArea(...)` that protects ALL FOUR sides by default, not
-          // just the bottom. Only ever stripping `removeBottom` here left
-          // the ambient status-bar `MediaQuery.padding.top` (~24-55dp
-          // depending on device) intact, so that SafeArea kept inserting
-          // it as blank space ABOVE the icon row every time — this was
-          // the actual, long-recurring "empty space above the tab bar"
-          // bug (confirmed live via Flutter's debugPaint on a Pixel 9
-          // emulator: the gap's height matched the status bar exactly).
-          // Stripping all four sides removes every such reservation.
-          child: Padding(
-            padding: EdgeInsets.only(
-              bottom: _androidNavInset(context) + _iosNavInset(context),
-            ),
-            child: MediaQuery.removePadding(
-              context: context,
-              removeTop: true,
-              removeBottom: true,
-              removeLeft: true,
-              removeRight: true,
-              child: NavigationBarTheme(
-                data: NavigationBarThemeData(
-                  height: navHeight,
-                  backgroundColor: Colors.transparent,
-                  indicatorColor: AppColors.gold.withValues(alpha: 0.14),
-                  indicatorShape: RoundedRectangleBorder(
-                    borderRadius: BorderRadius.circular(12),
-                  ),
-                  labelTextStyle: WidgetStateProperty.resolveWith((states) {
-                    final selected = states.contains(WidgetState.selected);
-                    return TextStyle(
-                      fontSize: compact ? 10 : 10.5,
-                      fontWeight: selected ? FontWeight.w700 : FontWeight.w500,
-                      color: selected ? AppColors.gold : AppColors.textMuted,
-                    );
-                  }),
-                  iconTheme: WidgetStateProperty.all(
-                    IconThemeData(
-                      size: compact ? 22 : 23,
-                      color: AppColors.gold,
-                    ),
-                  ),
+          body: child,
+          // No BackdropFilter blur here on purpose: this is a Scaffold
+          // bottomNavigationBar, so the body is laid out *above* it and never
+          // extends underneath. The only thing behind the bar is the flat
+          // scaffold background, so a sigma-24 blur changed nothing visually
+          // while still costing a full-width GPU backdrop-blur pass on every
+          // frame — most noticeable on mid/low-end Android while scrolling.
+          bottomNavigationBar: RepaintBoundary(
+            child: Container(
+              decoration: BoxDecoration(
+                color: AppColors.surface.withValues(alpha: 0.88),
+                border: Border(
+                  top: BorderSide(color: AppColors.border, width: 0.5),
                 ),
-                child: NavigationBar(
-                  key: AppTourTargets.navBar,
-                  selectedIndex: idx,
-                  onDestinationSelected: (i) {
-                    HapticFeedback.selectionClick();
-                    // All four tabs are free to open. Seerah still
-                    // paywalls individual parts (except the sample);
-                    // Home / Quran / Salah stay fully usable without
-                    // a plan.
-                    switch (i) {
-                      case 0:
-                        context.go('/salah');
-                        break;
-                      case 1:
-                        context.go('/quran');
-                        break;
-                      case 2:
-                        context.go('/dua');
-                        break;
-                      case 3:
-                        context.go('/course');
-                        break;
-                      case 4:
-                        context.go('/account');
-                        break;
-                    }
-                  },
-                  labelBehavior: compact
-                      ? NavigationDestinationLabelBehavior.alwaysHide
-                      : NavigationDestinationLabelBehavior.alwaysShow,
-                  destinations: [
-                    NavigationDestination(
-                      icon: const Icon(Icons.mosque_outlined),
-                      selectedIcon: Icon(
-                        Icons.mosque_rounded,
-                        color: AppColors.gold,
+              ),
+              // iPhone has no software buttons, just a thin home indicator
+              // drawn over the bar — but it still needs its own lift so the
+              // icons/labels float clearly above it (matching native iOS tab
+              // bars, e.g. Books/App Store) instead of sitting flush against
+              // the physical bottom edge, right where the indicator's swipe
+              // gesture lives. Android's 3-button/gesture bar is handled by
+              // its own inset below. NavigationBar's own SafeArea stays
+              // removed so neither inset can be applied twice.
+              //
+              // NavigationBar's `build()` wraps its content in a bare
+              // `SafeArea(...)` that protects ALL FOUR sides by default, not
+              // just the bottom. Only ever stripping `removeBottom` here left
+              // the ambient status-bar `MediaQuery.padding.top` (~24-55dp
+              // depending on device) intact, so that SafeArea kept inserting
+              // it as blank space ABOVE the icon row every time — this was
+              // the actual, long-recurring "empty space above the tab bar"
+              // bug (confirmed live via Flutter's debugPaint on a Pixel 9
+              // emulator: the gap's height matched the status bar exactly).
+              // Stripping all four sides removes every such reservation.
+              child: Padding(
+                padding: EdgeInsets.only(
+                  bottom: _androidNavInset(context) + _iosNavInset(context),
+                ),
+                child: MediaQuery.removePadding(
+                  context: context,
+                  removeTop: true,
+                  removeBottom: true,
+                  removeLeft: true,
+                  removeRight: true,
+                  child: NavigationBarTheme(
+                    data: NavigationBarThemeData(
+                      height: navHeight,
+                      backgroundColor: Colors.transparent,
+                      indicatorColor: AppColors.gold.withValues(alpha: 0.14),
+                      indicatorShape: RoundedRectangleBorder(
+                        borderRadius: BorderRadius.circular(12),
                       ),
-                      label: translateSalah(lang, t(lang, 'navSalah')),
-                      tooltip: translateSalah(lang, t(lang, 'navSalah')),
-                    ),
-                    NavigationDestination(
-                      icon: const Icon(Icons.auto_stories_outlined),
-                      selectedIcon: Icon(
-                        Icons.auto_stories_rounded,
-                        color: AppColors.gold,
+                      labelTextStyle: WidgetStateProperty.resolveWith((states) {
+                        final selected = states.contains(WidgetState.selected);
+                        return TextStyle(
+                          fontSize: compact ? 10 : 10.5,
+                          fontWeight: selected
+                              ? FontWeight.w700
+                              : FontWeight.w500,
+                          color: selected
+                              ? AppColors.goldText
+                              : AppColors.textReadable,
+                        );
+                      }),
+                      iconTheme: WidgetStateProperty.all(
+                        IconThemeData(
+                          size: compact ? 22 : 23,
+                          color: AppColors.gold,
+                        ),
                       ),
-                      label: translateSalah(lang, t(lang, 'navQuran')),
-                      tooltip: translateSalah(lang, t(lang, 'navQuran')),
                     ),
-                    NavigationDestination(
-                      icon: const Icon(Icons.volunteer_activism_outlined),
-                      selectedIcon: Icon(
-                        Icons.volunteer_activism_rounded,
-                        color: AppColors.gold,
-                      ),
-                      label: t(lang, 'duaTabTitle'),
-                      tooltip: t(lang, 'duaTabTitle'),
+                    child: NavigationBar(
+                      key: AppTourTargets.navBar,
+                      selectedIndex: idx,
+                      onDestinationSelected: (i) {
+                        HapticFeedback.selectionClick();
+                        // All four tabs are free to open. Seerah still
+                        // paywalls individual parts (except the sample);
+                        // Home / Quran / Salah stay fully usable without
+                        // a plan.
+                        switch (i) {
+                          case 0:
+                            context.go('/salah');
+                            break;
+                          case 1:
+                            context.go('/quran');
+                            break;
+                          case 2:
+                            context.go('/dua');
+                            break;
+                          case 3:
+                            context.go('/course');
+                            break;
+                          case 4:
+                            context.go('/account');
+                            break;
+                        }
+                      },
+                      labelBehavior: compact
+                          ? NavigationDestinationLabelBehavior.alwaysHide
+                          : NavigationDestinationLabelBehavior.alwaysShow,
+                      destinations: [
+                        NavigationDestination(
+                          icon: const Icon(Icons.mosque_outlined),
+                          selectedIcon: Icon(
+                            Icons.mosque_rounded,
+                            color: AppColors.gold,
+                          ),
+                          label: translateSalah(lang, t(lang, 'navSalah')),
+                          tooltip: translateSalah(lang, t(lang, 'navSalah')),
+                        ),
+                        NavigationDestination(
+                          icon: const Icon(Icons.auto_stories_outlined),
+                          selectedIcon: Icon(
+                            Icons.auto_stories_rounded,
+                            color: AppColors.gold,
+                          ),
+                          label: translateSalah(lang, t(lang, 'navQuran')),
+                          tooltip: translateSalah(lang, t(lang, 'navQuran')),
+                        ),
+                        NavigationDestination(
+                          icon: const Icon(Icons.volunteer_activism_outlined),
+                          selectedIcon: Icon(
+                            Icons.volunteer_activism_rounded,
+                            color: AppColors.gold,
+                          ),
+                          label: t(lang, 'duaTabTitle'),
+                          tooltip: t(lang, 'duaTabTitle'),
+                        ),
+                        NavigationDestination(
+                          icon: const Icon(Icons.menu_book_outlined),
+                          selectedIcon: Icon(
+                            Icons.menu_book_rounded,
+                            color: AppColors.gold,
+                          ),
+                          label: t(lang, 'navSeerah'),
+                          tooltip: t(lang, 'navSeerah'),
+                        ),
+                        NavigationDestination(
+                          icon: const Icon(Icons.person_outline_rounded),
+                          selectedIcon: Icon(
+                            Icons.person_rounded,
+                            color: AppColors.gold,
+                          ),
+                          label: t(lang, 'account'),
+                          tooltip: t(lang, 'account'),
+                        ),
+                      ],
                     ),
-                    NavigationDestination(
-                      icon: const Icon(Icons.menu_book_outlined),
-                      selectedIcon: Icon(
-                        Icons.menu_book_rounded,
-                        color: AppColors.gold,
-                      ),
-                      label: t(lang, 'navSeerah'),
-                      tooltip: t(lang, 'navSeerah'),
-                    ),
-                    NavigationDestination(
-                      icon: const Icon(Icons.person_outline_rounded),
-                      selectedIcon: Icon(
-                        Icons.person_rounded,
-                        color: AppColors.gold,
-                      ),
-                      label: t(lang, 'account'),
-                      tooltip: t(lang, 'account'),
-                    ),
-                  ],
+                  ),
                 ),
               ),
             ),
           ),
-        ),
-      ),
         ),
         const AppTourLayer(),
       ],
@@ -268,13 +272,13 @@ void showLockedNavDialog(BuildContext context, WidgetRef ref, String lang) {
           onPressed: () => Navigator.of(dialogContext).pop(),
           child: Text(
             t(lang, 'cancel'),
-            style: TextStyle(color: AppColors.textMuted),
+            style: TextStyle(color: AppColors.textReadable),
           ),
         ),
         ElevatedButton(
           style: ElevatedButton.styleFrom(
             backgroundColor: AppColors.gold,
-            foregroundColor: Colors.black,
+            foregroundColor: AppColors.onGold,
             shape: RoundedRectangleBorder(
               borderRadius: BorderRadius.circular(10),
             ),

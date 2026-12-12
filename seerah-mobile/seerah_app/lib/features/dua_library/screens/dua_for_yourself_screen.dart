@@ -6,6 +6,7 @@ import '../../../core/theme/app_colors.dart';
 import '../../../l10n/app_strings.dart';
 import '../data/dua_entries.dart';
 import '../data/dua_myself_topics.dart';
+import 'dua_morning_adhkar_screen.dart';
 import 'dua_myself_session_screen.dart';
 import 'dua_myself_settings_screen.dart';
 
@@ -56,6 +57,22 @@ class DuaForYourselfScreen extends ConsumerWidget {
             badge: t(lang, 'duaMyselfEverythingBadge'),
             featured: true,
             onTap: () => openDuaForYourselfEverything(context, lang),
+          ),
+          const SizedBox(height: 10),
+          _TopicCard(
+            key: const ValueKey('dua-myself-own-words'),
+            title: t(lang, 'duaMyselfOwnWords'),
+            subtitle: t(lang, 'duaMyselfOwnWordsBody'),
+            onTap: () => openDuaForYourselfOwnWords(context),
+          ),
+          const SizedBox(height: 10),
+          _TopicCard(
+            key: const ValueKey('dua-morning-adhkar'),
+            title: t(lang, 'morningAdhkar'),
+            subtitle: t(lang, 'morningAdhkarSubtitle'),
+            onTap: () => Navigator.of(context).push(
+              MaterialPageRoute(builder: (_) => const DuaMorningAdhkarScreen()),
+            ),
           ),
           const SizedBox(height: 18),
           Padding(

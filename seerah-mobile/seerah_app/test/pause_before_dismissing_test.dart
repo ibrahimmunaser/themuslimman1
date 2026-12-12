@@ -29,9 +29,7 @@ void main() {
     expect(migrated.alertFor('qiyam'), PrayerAlertMode.silent);
     // A row already chosen is kept.
     final kept = legacy
-        .copyWith(
-          prayerAlerts: const {'asr': PrayerAlertMode.silent},
-        )
+        .copyWith(prayerAlerts: const {'asr': PrayerAlertMode.silent})
         .migrateAlerts();
     expect(kept.alertFor('asr'), PrayerAlertMode.silent);
     expect(kept.migrateAlerts().alertFor('fajr'), PrayerAlertMode.beep);

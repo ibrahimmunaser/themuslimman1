@@ -28,7 +28,9 @@ class _MindmapTabState extends ConsumerState<MindmapTab> {
   void _trackOnce() {
     if (_tracked) return;
     _tracked = true;
-    ref.read(progressProvider.notifier).trackAssetOpened(widget.partNumber, 'mindmap');
+    ref
+        .read(progressProvider.notifier)
+        .trackAssetOpened(widget.partNumber, 'mindmap');
   }
 
   Future<void> _retry() async {
@@ -56,10 +58,12 @@ class _MindmapTabState extends ConsumerState<MindmapTab> {
             child: Row(
               mainAxisAlignment: MainAxisAlignment.center,
               children: [
-                Icon(Icons.pinch_rounded, color: AppColors.textMuted, size: 16),
+                Icon(Icons.pinch_rounded, color: AppColors.textReadable, size: 16),
                 const SizedBox(width: 6),
-                Text(t(lang, 'pinchToZoom'),
-                  style: TextStyle(color: AppColors.textMuted, fontSize: 12)),
+                Text(
+                  t(lang, 'pinchToZoom'),
+                  style: TextStyle(color: AppColors.textReadable, fontSize: 12),
+                ),
               ],
             ),
           ),
@@ -74,10 +78,11 @@ class _MindmapTabState extends ConsumerState<MindmapTab> {
                   fit: BoxFit.contain,
                   // 2x screen width leaves headroom for pinch-zoom while
                   // avoiding a full-resolution decode.
-                  memCacheWidth: (MediaQuery.sizeOf(context).width *
-                          MediaQuery.devicePixelRatioOf(context) *
-                          2)
-                      .round(),
+                  memCacheWidth:
+                      (MediaQuery.sizeOf(context).width *
+                              MediaQuery.devicePixelRatioOf(context) *
+                              2)
+                          .round(),
                   // Track only after the image actually loads (not on tab open
                   // with a placeholder) — matches engagement intent of web
                   // infographic dwell / briefing scroll gates.
@@ -96,11 +101,16 @@ class _MindmapTabState extends ConsumerState<MindmapTab> {
                     child: Column(
                       mainAxisAlignment: MainAxisAlignment.center,
                       children: [
-                        Icon(Icons.image_not_supported_outlined,
-                            size: 48, color: AppColors.textMuted),
+                        Icon(
+                          Icons.image_not_supported_outlined,
+                          size: 48,
+                          color: AppColors.textReadable,
+                        ),
                         const SizedBox(height: 12),
-                        Text(t(lang, 'mindmapUnavailable'),
-                          style: TextStyle(color: AppColors.textSecondary)),
+                        Text(
+                          t(lang, 'mindmapUnavailable'),
+                          style: TextStyle(color: AppColors.textSecondary),
+                        ),
                         const SizedBox(height: 16),
                         OutlinedButton.icon(
                           onPressed: _retry,

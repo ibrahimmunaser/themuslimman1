@@ -139,7 +139,7 @@ const kAppThemeOptions = <AppThemeOption>[
     labelKey: 'themeOliveLinen',
     background: Color(0xFFF5F3E8),
     cardNav: Color(0xFFE8E5D3),
-    accent: Color(0xFF626B35),
+    accent: Color(0xFF5A6330),
     mainText: Color(0xFF303422),
   ),
   AppThemeOption(
@@ -163,10 +163,12 @@ const kAppThemeOptions = <AppThemeOption>[
     labelKey: 'themePeachBloom',
     background: Color(0xFFFFF1E8),
     cardNav: Color(0xFFF6D9CC),
-    accent: Color(0xFFA54158),
+    accent: Color(0xFF9E3B52),
     mainText: Color(0xFF3A221C),
   ),
 ];
 
-AppThemeOption themeById(String id) =>
-    kAppThemeOptions.firstWhere((t) => t.id == id, orElse: () => kAppThemeOptions.first);
+AppThemeOption themeById(String id) => kAppThemeOptions.firstWhere(
+  (t) => t.id == id,
+  orElse: () => kAppThemeOptions.first,
+);

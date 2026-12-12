@@ -7,7 +7,6 @@ import '../../../core/providers/part_provider.dart';
 import '../../../core/providers/progress_provider.dart';
 import '../../../core/theme/app_colors.dart';
 import '../../../l10n/app_strings.dart';
-import '../utils/id_text.dart';
 import 'package:shimmer/shimmer.dart';
 
 class FlashcardsTab extends ConsumerStatefulWidget {
@@ -27,7 +26,9 @@ class _FlashcardsTabState extends ConsumerState<FlashcardsTab> {
   void _trackReviewOnce() {
     if (_trackedReview) return;
     _trackedReview = true;
-    ref.read(progressProvider.notifier).trackAssetOpened(widget.partNumber, 'flashcard');
+    ref
+        .read(progressProvider.notifier)
+        .trackAssetOpened(widget.partNumber, 'flashcard');
   }
 
   void _flip() {
@@ -39,20 +40,33 @@ class _FlashcardsTabState extends ConsumerState<FlashcardsTab> {
 
   void _next(List<FlashcardModel> cards) {
     if (_currentIndex < cards.length - 1) {
-      setState(() { _currentIndex++; _showingAnswer = false; });
+      setState(() {
+        _currentIndex++;
+        _showingAnswer = false;
+      });
     }
   }
 
   void _prev(List<FlashcardModel> cards) {
     if (_currentIndex > 0) {
-      setState(() { _currentIndex--; _showingAnswer = false; });
+      setState(() {
+        _currentIndex--;
+        _showingAnswer = false;
+      });
     }
   }
 
-  void _reset() => setState(() { _currentIndex = 0; _showingAnswer = false; });
+  void _reset() => setState(() {
+    _currentIndex = 0;
+    _showingAnswer = false;
+  });
 
   void _setLevel(FlashcardLevel level) {
-    setState(() { _level = level; _currentIndex = 0; _showingAnswer = false; });
+    setState(() {
+      _level = level;
+      _currentIndex = 0;
+      _showingAnswer = false;
+    });
   }
 
   @override
@@ -67,12 +81,16 @@ class _FlashcardsTabState extends ConsumerState<FlashcardsTab> {
         child: Column(
           mainAxisAlignment: MainAxisAlignment.center,
           children: [
-            Icon(Icons.style_outlined, size: 48, color: AppColors.textMuted),
+            Icon(Icons.style_outlined, size: 48, color: AppColors.textReadable),
             const SizedBox(height: 12),
-            Text(t(lang, 'flashcardsUnavailable'), style: TextStyle(color: AppColors.textSecondary)),
+            Text(
+              t(lang, 'flashcardsUnavailable'),
+              style: TextStyle(color: AppColors.textSecondary),
+            ),
             const SizedBox(height: 16),
             OutlinedButton(
-              onPressed: () => ref.invalidate(flashcardSetProvider(widget.partNumber)),
+              onPressed: () =>
+                  ref.invalidate(flashcardSetProvider(widget.partNumber)),
               child: Text(t(lang, 'retry')),
             ),
           ],
@@ -84,9 +102,16 @@ class _FlashcardsTabState extends ConsumerState<FlashcardsTab> {
             child: Column(
               mainAxisAlignment: MainAxisAlignment.center,
               children: [
-                Icon(Icons.style_outlined, size: 48, color: AppColors.textMuted),
+                Icon(
+                  Icons.style_outlined,
+                  size: 48,
+                  color: AppColors.textReadable,
+                ),
                 const SizedBox(height: 12),
-                Text(t(lang, 'noFlashcardsForPart'), style: TextStyle(color: AppColors.textSecondary)),
+                Text(
+                  t(lang, 'noFlashcardsForPart'),
+                  style: TextStyle(color: AppColors.textSecondary),
+                ),
               ],
             ),
           );
@@ -104,50 +129,93 @@ class _FlashcardsTabState extends ConsumerState<FlashcardsTab> {
               ),
               child: Row(
                 children: [
-                  Text(t(lang, 'levelLabel'), style: TextStyle(color: AppColors.textMuted, fontSize: 12)),
-                  const SizedBox(width: 10),
-                  ...[
-                    (FlashcardLevel.easy, t(lang, 'easy')),
-                    (FlashcardLevel.medium, t(lang, 'medium')),
-                    (FlashcardLevel.hard, t(lang, 'hard')),
-                  ].map((pair) {
-                    final selected = _level == pair.$1;
-                    return Padding(
-                      padding: const EdgeInsets.only(right: 6, bottom: 10),
-                      child: Material(
-                        color: selected ? AppColors.gold : AppColors.card,
-                        borderRadius: BorderRadius.circular(20),
-                        child: InkWell(
-                          onTap: () => _setLevel(pair.$1),
-                          borderRadius: BorderRadius.circular(20),
-                          child: Container(
-                            padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 5),
-                            decoration: BoxDecoration(
-                              borderRadius: BorderRadius.circular(20),
-                              border: Border.all(color: selected ? AppColors.gold : AppColors.border),
-                            ),
-                            child: Text(
-                              pair.$2,
-                              style: TextStyle(
-                                color: selected ? Colors.black : AppColors.textSecondary,
-                                fontSize: 12,
-                                fontWeight: selected ? FontWeight.w600 : FontWeight.w400,
-                              ),
+                  Flexible(
+                    flex: 4,
+                    child: Wrap(
+                      crossAxisAlignment: WrapCrossAlignment.center,
+                      children: [
+                        Padding(
+                          padding: const EdgeInsetsDirectional.only(
+                            end: 10,
+                            bottom: 10,
+                          ),
+                          child: Text(
+                            t(lang, 'levelLabel'),
+                            style: TextStyle(
+                              color: AppColors.textReadable,
+                              fontSize: 12,
                             ),
                           ),
                         ),
-                      ),
-                    );
-                  }),
-                  const Spacer(),
+                        ...[
+                          (FlashcardLevel.easy, t(lang, 'easy')),
+                          (FlashcardLevel.medium, t(lang, 'medium')),
+                          (FlashcardLevel.hard, t(lang, 'hard')),
+                        ].map((pair) {
+                          final selected = _level == pair.$1;
+                          return Padding(
+                            padding: const EdgeInsets.only(
+                              right: 6,
+                              bottom: 10,
+                            ),
+                            child: Material(
+                              color: selected ? AppColors.gold : AppColors.card,
+                              borderRadius: BorderRadius.circular(20),
+                              child: InkWell(
+                                onTap: () => _setLevel(pair.$1),
+                                borderRadius: BorderRadius.circular(20),
+                                child: Container(
+                                  padding: const EdgeInsets.symmetric(
+                                    horizontal: 12,
+                                    vertical: 5,
+                                  ),
+                                  decoration: BoxDecoration(
+                                    borderRadius: BorderRadius.circular(20),
+                                    border: Border.all(
+                                      color: selected
+                                          ? AppColors.gold
+                                          : AppColors.border,
+                                    ),
+                                  ),
+                                  child: Text(
+                                    pair.$2,
+                                    style: TextStyle(
+                                      color: selected
+                                          ? AppColors.onGold
+                                          : AppColors.textSecondary,
+                                      fontSize: 12,
+                                      fontWeight: selected
+                                          ? FontWeight.w600
+                                          : FontWeight.w400,
+                                    ),
+                                  ),
+                                ),
+                              ),
+                            ),
+                          );
+                        }),
+                      ],
+                    ),
+                  ),
+                  const SizedBox(width: 8),
                   Flexible(
-                    child: setAsync.whenOrNull(data: (s) {
-                      final count = s.forLevel(_level).length;
-                      return Text(tv(lang, 'countCards', {'n': count}),
-                        maxLines: 1,
-                        overflow: TextOverflow.ellipsis,
-                        style: TextStyle(color: AppColors.textMuted, fontSize: 11));
-                    }) ?? const SizedBox.shrink(),
+                    flex: 1,
+                    child:
+                        setAsync.whenOrNull(
+                          data: (s) {
+                            final count = s.forLevel(_level).length;
+                            return Text(
+                              tv(lang, 'countCards', {'n': count}),
+                              maxLines: 1,
+                              overflow: TextOverflow.ellipsis,
+                              style: TextStyle(
+                                color: AppColors.textReadable,
+                                fontSize: 11,
+                              ),
+                            );
+                          },
+                        ) ??
+                        const SizedBox.shrink(),
                   ),
                 ],
               ),
@@ -160,7 +228,10 @@ class _FlashcardsTabState extends ConsumerState<FlashcardsTab> {
                 children: [
                   Text(
                     '${_currentIndex + 1} / ${cards.length}',
-                    style: TextStyle(color: AppColors.textSecondary, fontSize: 13),
+                    style: TextStyle(
+                      color: AppColors.textSecondary,
+                      fontSize: 13,
+                    ),
                   ),
                   const SizedBox(width: 12),
                   Expanded(
@@ -169,7 +240,9 @@ class _FlashcardsTabState extends ConsumerState<FlashcardsTab> {
                       child: LinearProgressIndicator(
                         value: (_currentIndex + 1) / cards.length,
                         backgroundColor: AppColors.border,
-                        valueColor: AlwaysStoppedAnimation<Color>(AppColors.gold),
+                        valueColor: AlwaysStoppedAnimation<Color>(
+                          AppColors.gold,
+                        ),
                         minHeight: 4,
                       ),
                     ),
@@ -177,10 +250,17 @@ class _FlashcardsTabState extends ConsumerState<FlashcardsTab> {
                   const SizedBox(width: 12),
                   IconButton(
                     onPressed: _reset,
-                    icon: Icon(Icons.refresh, size: 18, color: AppColors.textMuted),
+                    icon: Icon(
+                      Icons.refresh,
+                      size: 18,
+                      color: AppColors.textReadable,
+                    ),
                     tooltip: t(lang, 'restart'),
                     padding: EdgeInsets.zero,
-                    constraints: const BoxConstraints(minWidth: 44, minHeight: 44),
+                    constraints: const BoxConstraints(
+                      minWidth: 44,
+                      minHeight: 44,
+                    ),
                   ),
                 ],
               ),
@@ -204,9 +284,15 @@ class _FlashcardsTabState extends ConsumerState<FlashcardsTab> {
                     // announcement when the tap actually flipped the card.
                     child: Semantics(
                       button: true,
-                      label: _showingAnswer ? t(lang, 'flashcardAnswer') : t(lang, 'flashcardQuestion'),
-                      value: _showingAnswer ? cards[_currentIndex].answer : cards[_currentIndex].question,
-                      hint: _showingAnswer ? t(lang, 'doubleTapShowQuestion') : t(lang, 'doubleTapRevealAnswer'),
+                      label: _showingAnswer
+                          ? t(lang, 'flashcardAnswer')
+                          : t(lang, 'flashcardQuestion'),
+                      value: _showingAnswer
+                          ? cards[_currentIndex].answer
+                          : cards[_currentIndex].question,
+                      hint: _showingAnswer
+                          ? t(lang, 'doubleTapShowQuestion')
+                          : t(lang, 'doubleTapRevealAnswer'),
                       liveRegion: true,
                       // The label/value above already fully describe this
                       // card, so the raw question/answer Text nodes inside
@@ -236,15 +322,22 @@ class _FlashcardsTabState extends ConsumerState<FlashcardsTab> {
             // Controls
             Padding(
               padding: const EdgeInsets.fromLTRB(20, 0, 20, 16),
-              child: Row(
-                mainAxisAlignment: MainAxisAlignment.spaceEvenly,
+              child: Wrap(
+                alignment: WrapAlignment.spaceEvenly,
+                crossAxisAlignment: WrapCrossAlignment.center,
+                spacing: 8,
+                runSpacing: 8,
                 children: [
                   _NavButton(
                     icon: Icons.arrow_back,
                     label: t(lang, 'prev'),
                     onPressed: _currentIndex > 0 ? () => _prev(cards) : null,
                   ),
-                  _FlipButton(onTap: _flip, showing: _showingAnswer, lang: lang),
+                  _FlipButton(
+                    onTap: _flip,
+                    showing: _showingAnswer,
+                    lang: lang,
+                  ),
                   _NavButton(
                     icon: Icons.arrow_forward,
                     label: isLast ? t(lang, 'done') : t(lang, 'next'),
@@ -267,23 +360,34 @@ class _FlipCard extends StatefulWidget {
   final bool showAnswer;
   final String lang;
 
-  const _FlipCard({super.key, required this.question, required this.answer, required this.showAnswer, required this.lang});
+  const _FlipCard({
+    super.key,
+    required this.question,
+    required this.answer,
+    required this.showAnswer,
+    required this.lang,
+  });
 
   @override
   State<_FlipCard> createState() => _FlipCardState();
 }
 
-class _FlipCardState extends State<_FlipCard> with SingleTickerProviderStateMixin {
+class _FlipCardState extends State<_FlipCard>
+    with SingleTickerProviderStateMixin {
   late final AnimationController _ctrl;
   late final Animation<double> _anim;
 
   @override
   void initState() {
     super.initState();
-    _ctrl = AnimationController(duration: const Duration(milliseconds: 350), vsync: this);
-    _anim = Tween<double>(begin: 0, end: 1).animate(
-      CurvedAnimation(parent: _ctrl, curve: Curves.easeInOut),
+    _ctrl = AnimationController(
+      duration: const Duration(milliseconds: 350),
+      vsync: this,
     );
+    _anim = Tween<double>(
+      begin: 0,
+      end: 1,
+    ).animate(CurvedAnimation(parent: _ctrl, curve: Curves.easeInOut));
   }
 
   @override
@@ -316,11 +420,19 @@ class _FlipCardState extends State<_FlipCard> with SingleTickerProviderStateMixi
               ..rotateY(angle),
             alignment: Alignment.center,
             child: showFront
-                ? _CardFace(text: widget.question, isQuestion: true, lang: widget.lang)
+                ? _CardFace(
+                    text: widget.question,
+                    isQuestion: true,
+                    lang: widget.lang,
+                  )
                 : Transform(
                     transform: Matrix4.identity()..rotateY(math.pi),
                     alignment: Alignment.center,
-                    child: _CardFace(text: widget.answer, isQuestion: false, lang: widget.lang),
+                    child: _CardFace(
+                      text: widget.answer,
+                      isQuestion: false,
+                      lang: widget.lang,
+                    ),
                   ),
           ),
         );
@@ -333,7 +445,11 @@ class _CardFace extends StatelessWidget {
   final String text;
   final bool isQuestion;
   final String lang;
-  const _CardFace({required this.text, required this.isQuestion, required this.lang});
+  const _CardFace({
+    required this.text,
+    required this.isQuestion,
+    required this.lang,
+  });
 
   @override
   Widget build(BuildContext context) {
@@ -344,7 +460,9 @@ class _CardFace extends StatelessWidget {
         color: isQuestion ? AppColors.card : AppColors.goldFaded,
         borderRadius: BorderRadius.circular(20),
         border: Border.all(
-          color: isQuestion ? AppColors.border : AppColors.gold.withValues(alpha: 0.5),
+          color: isQuestion
+              ? AppColors.border
+              : AppColors.gold.withValues(alpha: 0.5),
           width: isQuestion ? 1 : 1.5,
         ),
       ),
@@ -359,7 +477,15 @@ class _CardFace extends StatelessWidget {
                 Text(
                   isQuestion ? t(lang, 'question') : t(lang, 'answer'),
                   style: TextStyle(
-                    color: isQuestion ? AppColors.textMuted : AppColors.gold,
+                    color: isQuestion
+                        ? AppColors.textReadable
+                        : AppColors.readableOn(
+                            Color.alphaBlend(
+                              AppColors.goldFaded,
+                              AppColors.background,
+                            ),
+                            AppColors.gold,
+                          ),
                     fontSize: 11,
                     fontWeight: FontWeight.w700,
                     letterSpacing: 1.5,
@@ -379,7 +505,7 @@ class _CardFace extends StatelessWidget {
                 const SizedBox(height: 20),
                 Text(
                   isQuestion ? t(lang, 'tapToRevealAnswer') : '',
-                  style: TextStyle(color: AppColors.textMuted, fontSize: 12),
+                  style: TextStyle(color: AppColors.textReadable, fontSize: 12),
                 ),
               ],
             ),
@@ -422,12 +548,28 @@ class _NavButton extends StatelessWidget {
           child: Row(
             mainAxisSize: MainAxisSize.min,
             children: [
-              Icon(icon, size: 16, color: primary ? Colors.black : (onPressed != null ? AppColors.textPrimary : AppColors.textMuted)),
+              Icon(
+                icon,
+                size: 16,
+                color: primary
+                    ? AppColors.onGold
+                    : (onPressed != null
+                          ? AppColors.textPrimary
+                          : AppColors.textReadable),
+              ),
               const SizedBox(width: 6),
-              Text(label, style: TextStyle(
-                color: primary ? Colors.black : (onPressed != null ? AppColors.textPrimary : AppColors.textMuted),
-                fontSize: 14, fontWeight: FontWeight.w500,
-              )),
+              Text(
+                label,
+                style: TextStyle(
+                  color: primary
+                      ? AppColors.onGold
+                      : (onPressed != null
+                            ? AppColors.textPrimary
+                            : AppColors.textReadable),
+                  fontSize: 14,
+                  fontWeight: FontWeight.w500,
+                ),
+              ),
             ],
           ),
         ),
@@ -440,7 +582,11 @@ class _FlipButton extends StatelessWidget {
   final VoidCallback onTap;
   final bool showing;
   final String lang;
-  const _FlipButton({required this.onTap, required this.showing, required this.lang});
+  const _FlipButton({
+    required this.onTap,
+    required this.showing,
+    required this.lang,
+  });
 
   @override
   Widget build(BuildContext context) {

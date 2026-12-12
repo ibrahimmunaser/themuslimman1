@@ -1,0 +1,1459 @@
+{{Sidebar with collapsible lists
+| name = अल्लाह 
+| topimage = [[Image:Basmala.svg|180px|[[बिस्मिल्लाह|बिस्मिल्ला हिर्रह्मा निर्रहीम]]]]
+| class = plainlist
+| basestyle = background:lavender;
+| pretitle = Part of [[:Category:Allah|a series]] on
+| title = [[अल्लाह]]
+| imagestyle = padding:0.6em;
+| image = [[File:Istanbul, Hagia Sophia, Allah.jpg|185px|"अल्लाह" अरबी सुलेख में]]
+| caption = ''[[अल्लाह]] जल्ला जलालुहू ''<br /> [[इस्लामी अक्षरांकन|अरबी सुलेख।]] में
+| headingstyle = border-bottom:5px solid #efefef;font-size:130%;white-space:nowrap;
+| contentstyle = padding:2px 0px;
+| listtitlestyle = background:lavender;padding:0.1em 0.2em;text-align:center;
+| expanded = {{{expanded|{{{1|}}}}}}
+
+<!------------------------ Related ------------------------->
+| list1name =  related
+| list1title = 
+| list1style = border-bottom:1px solid #aaa;
+| list1 =
+* [[अल्लाह]]
+* [[इस्लाम में अल्लाह के नाम|नाम]]
+* [[अल्लाह#विशेषताएं|शब्द और विशेषताएं]]
+* [[इस्लाम में पंथ]]
+* [[तौहीद|एकता]]
+* [[अक़ीदाह]]
+* [[Ta'tili|Negation]]
+* [[Tanzih|Transcendence]]
+* [[Tashbih|Nearness]]
+<!---------------------------------------------------------->
+| belowclass = hlist
+| belowstyle = border-top:none;padding-bottom:0.7em;
+| below      = [[Image:Allah-green.svg|20px]] [[Portal:इस्लाम|इस्लाम पोर्टल]] {{·}} [[:Category:अल्लाह|श्रेणी]]
+
+}}
+'''इस्लाम में अल्लाह के नाम''' : ([[हदीस]]) के मुताबिक़, अल्लाह के कम से कम 99 नाम हैं, जिन्हें' अस्माउ अल्लाहि अल-हुसना ( अरबी : أسماء الله الحسنى ) " अल्लाह के ख़ूबसूरत नाम " के सूरत में जाना जाता है (भी الأسماء الحسنى' asmā'u l-ḥusnā " सुंदर नाम ")। <ref>{{cite book |year=2004 |title=Religious Studies for AQA; Thinking About God and Morality |url=https://archive.org/details/gcsereligiousstu0000pete |isbn=0-435-30713-4 |publisher=Heinemann Educational Publishers |location=Oxford |first=Marrianne |last=Fleming |author2=Worden, David}}</ref><ref>Abdullah Saeed, ''The Quran: An Introduction'', pg. 63. [[लंदन|London]]: [[Routledge]], 2008। {{ISBN|9781134102945}}</ref>
+
+9वीं शताब्दी के हदीस के संग्रह के अनुसार, "99 नाम" होने की परंपरा सही ( صحيح - विश्वसनीय) है, जबकि कम से कम तीन भिन्न-भिन्न रूपों में कुछ संग्राहकों द्वारा दिए गए 99 नामों की वास्तविक सूची की परंपरा है ग़रीब ( غريب - दुर्लभ, अविश्वसनीय) कहा जाता है। <ref>Al-Tirmidhi says in his Sunan, "This (version of the) hadith is [unusual, scarce]; it has been narrated from various routes on the authority of Abu Hurairah, but we do not know of the mention of the Names in the numerous narrations, except this one." [http://wahiduddin.net/words/99_pages/app_c_origins.htm Richard Shelquist (wahiduddin.net)] {{Webarchive|url=https://web.archive.org/web/20120510223135/http://wahiduddin.net/words/99_pages/app_c_origins.htm |date=10 मई 2012 }}{{unreliable source?|date=अगस्त 2016}}<!--should cite actual editions, not a random online document--></ref> इन सूचियों में अधिकतर नाम कुरान के पाठ से लिया गया हैं, मौखिक परंपरा या सुन्नत में अल्पसंख्यक के साथ किया गया है। नामों की सूचियां भिन्न-भिन्न  होती हैं क्योंकि 99 से अधिक विशेषताओं को चुनने के लिए  प्रस्ताव सम्बोध्नाएं और सन्दर्भ की आवश्यकता होती है, और उस प्रकार ही चुना जाता है।
+
+विभिन्न उल्लेखों में 99 नामों की भिन्न-भिन्न सूचियां देते हैं। <ref name="morg10" />
+
+==उत्पत्ति== 
+[[हदीस]] में , मुहम्मद साहब ने कई नामों से अल्लाह को बुलाया है। <ref>[[Ibn Majah]], Book of Duʿa;{{Citation needed|date=मार्च 2010}} [[Malik ibn Anas]], ''[[Muwatta Imam Malik]]''.</ref> संख्या 99 की उत्पत्ति विशेष रूप से कमजोर मानी गई हदीस के लिए जिम्मेदार होती है, हालांकि कम-से-कम उद्धृत हदीस हैं जिन्हें प्रामाणिक माना जाता है और एक ही बिंदु का समर्थन करता है। <ref name="morg10">Diane Morgan, ''Essential Islam: A Comprehensive Guide to Belief and Practice'', [https://books.google.ch/books?id=U94S6N2zECAC&lpg=PP1&pg=PA10 p. 10] {{webarchive|url=https://web.archive.org/web/20160915093606/https://books.google.ch/books?id=U94S6N2zECAC&lpg=PP1&pg=PA10|date=2016-09-15}}. [[Santa Barbara, California]] Santa Barbara: [[ABC-CLIO]], 2010. {{ISBN|9780313360251}}</ref> 
+
+[[सहीह मुस्लिम|सही मुस्लिम]] हदीस के मुताबिक़, 35: 6475 :
+
+{{quote|अबू हुरैरा (रज़ियल्लाहु अन्हु) से कि हुज़ूर अकरम सल्लल्लाहु अलैहि वसल्लम ने इरशाद फ़रमाया : "अल्लाह के 99 (ख़ुबसूरत) नाम हैं; जो कोई इसे याद कर लेगा, वह जन्नत में दाख़िल होगा।}}
+[[क़ुरआन करीम]] अल्लाह के ख़ूबसूरत को हवाला करता है। <ref>See the [[Surah|surahs]] "[[al-A'raf]]" ([http://quran.com/7/180 7:180] {{webarchive|url=https://web.archive.org/web/20130107120155/http://quran.com/7/180|date=2013-01-07}}), "[[al-Isra]]" ([http://quran.com/17/110 17:110] {{webarchive|url=https://web.archive.org/web/20120807184853/http://quran.com/17/110|date=2012-08-07}}), "[[Ta-Ha]]" ([http://quran.com/20/8 20:8] {{webarchive|url=https://web.archive.org/web/20130503040236/http://quran.com/20/8|date=2013-05-03}}) and "[[al-Hashr]]" ([http://quran.com/59/24 59:24] {{webarchive|url=https://web.archive.org/web/20130131030127/http://quran.com/59/24|date=2013-01-31}}).</ref>  गेरहार्ड बोइंग ने [[सूरा]] 17:110 को लोकस क्लासिकस के रूप में संदर्भित किया है, जिसमें कुरान की टिप्पणी में 99 नामों की स्पष्ट सूचियां संलग्न की गई थीं। आयात 22:22-24 में ऐसी सूचियों में शामिल दर्जन से अधिक दिव्य उपकलायों का समूह शामिल है। रहस्यवादी दार्शनिक इब्न अरबी ने अनुमान लगाया कि 99 नाम "ब्रह्मांड के आंतरिक रहस्यों के बाहरी संकेत" हैं। <ref name=morg10/>
+
+हालांकि सभी पारंपरिक रूप से सूचीबद्ध 99 नाम में से अधिकांश कुरान में कहीं नहीं पाए जाते हैं। दूसरों को हदीस से लिया जाता है। <ref name=morg10/><ref>Martin Parsons, ''Unveiling God'', pg. 206. William Carey Library, 2005. {{ISBN|9780878084548}}</ref><ref>Juan Eduardo Campo, ''Encyclopedia of Islam'', pg. 515. Infobase Publishing, 2009. {{ISBN|9781438126968}}</ref>
+
+सूची जरूरी भी नहीं है, क्योंकि कुरान और हदीस से 99 से अधिक दिव्य नामों को जोड़ा जा सकता है। <ref>Susanne Enderwitz, "The 99: Islamic Superheroes - A New Species." Taken from ''Transcultural Turbulences: Towards a Multi-Sited Reading of Image Flows'', pgs. 84-85. Springer, 2011. {{ISBN|9783642183935}}.
+[http://www.bbc.co.uk/schools/gcsebitesize/rs/god/islamrev2.shtml The 99 names of Allah] {{webarchive|url=https://web.archive.org/web/20150316231903/http://www.bbc.co.uk/schools/gcsebitesize/rs/god/islamrev2.shtml|date=2015-03-16}}; the ‘Most Beautiful Names’ at [[BBC Online]]. Retrieved 8 April 2014.</ref>
+
+==नामों की सूची== 
+मुसलमानों के बीच कोई सार्वभौमिक समझौता नहीं है कि वास्तव में अल्लाह के नाम के रूप में क्या मायने रखता है, और क्या नहीं। इसके अतिरिक्त, जबकि कुछ नाम केवल कुरान में हैं, और अन्य केवल हदीस में हैं, कुछ ऐसे नाम हैं जो दोनों में दिखाई देते हैं। विभिन्न स्रोत 99 नामों की अलग-अलग सूचियां देते हैं। <ref name=morg10/>
+
+निम्नलिखित सूची जामी [[अल-तिर्मिज़ी|तिर्मिज़ी]] (9वीं शताब्दी) में पाए गए एक पर आधारित है। अन्य हदीस, जैसे [[अल बुख़ारी]], [[सहीह मुस्लिम|सही मुस्लिम]] , [[इब्न माजा]], अल-हाकिम या इब्न 'असाकीर, में भिन्नताएं हैं। सभी अबू हुरैराह के संकलन नामों की सूची का मूल विशेषता हैं।  
+
+अल- तिर्मिज़ी ने अपनी सूची में टिप्पणी की: "यह (संस्करण का) हदीस ग़रीब [असामान्य, दुर्लभ] है; इसे अबू हुरैराह के अधिकार पर विभिन्न मार्गों से सुनाया गया है, लेकिन हम नामों के उल्लेख के बारे में नहीं जानते इस के अलावा, कई कथाएं हैं। " [[जाफ़र अल-सादिक़]], सुफ्फ़ान इब्न 'उयानाह, इब्न हज़म, अल-कुर्तुबी, इब्न हजर अल-असकलानी समेत कई प्रारंभिक मुस्लिम मुफ़स्सिरीन, 99 नामों की सूचियों के अपने संस्करण दिए हैं। <ref>Suhaib Hassan, ''Introduction to the Science of Hadith Classification'' ([http://www.ahya.org/modules.php?name=Sections&op=viewarticle&artid=7 ahya]{{dead link|date=February 2018 |bot=InternetArchiveBot |fix-attempted=yes }}), cited after [http://wahiduddin.net/words/99_pages/app_c_origins.htm Richard Shelquist (wahiduddin.net)] {{Webarchive|url=https://web.archive.org/web/20120510223135/http://wahiduddin.net/words/99_pages/app_c_origins.htm |date=10 मई 2012 }}{{unreliable source?|date=अगस्त 2016}}<!--should cite actual editions, not a random online document--></ref>
+
+उदाहरण के लिए<big>'''سُوْرَةُ ٱلْرَّحْمَـٰنُ'''</big> सूरतू-रहमान [[अर-रहमान|सूरह अर-रहमान]]।
+{{inline audio|section}}
+	इस खंड में ऑडियो फ़ाइलों के इनलाइन लिंक शामिल हैं। यदि आपको फ़ाइलों को चलाने में परेशानी है, तो विकिपीडिया मीडिया सहायता देखें।
+कृपया ध्यान दें कि तालिका में अरबी में लिखे गए नामों की लिखित अरबी वर्तनी स्वर में शास्त्रीय / कुरानिक रूप (उचित = कुरान और अहदीथ में) है, जिसमें लिखे गए अरबी रूपों के वर्ग "[.]" संस्करण के साथ शब्द हैं। या आधुनिक ग्रंथ - आमतौर पर मीडिया में, आसान टाइपिंग और पढ़ने के लिए कुछ लंबे स्वर और विराम चिह्न छोड़े जाते हैं।{{clear}}
+
+{| class="wikitable sortable"
+! <!--?: F#--> !! शास्त्रीय [[अरबी भाषा|अरबी]] 
+(कुरानिक / शास्त्रीय लिखित रूप)
+!आधुनिक मानक अरबी (MSA) 
+(स्वरों के बिना संस्करण / स्वर के बिना)
+!उचित लिप्यंतरण 
+[IPA]
+! रोमनीकरण
+[विभिन्न वर्तनी] 
+!अनुवाद {{sup|a}} !! संदर्भ !! व्याकरणिक प्रकार{{sup|b}}
+|-
+| {{Audio|01-ar-rahman.ogg|1|help=no}} || style="text-align:center;" | '''<big>\*</big>''' <big>'''ٱلْرَّحْمَـٰنُ'''</big>
+
+<big>'''ٱلْرَّحْمَـانُ'''</big>
+
+[<big>'''*'''</big> = ''शास्त्रीय लिखित रूप'']
+|<big>'''\* الرّحمـٰن'''</big>
+
+<big>'''\ الرّحمان'''</big>
+
+<big>'''\* الرحمـٰن'''</big>
+
+<big>'''الرحمان'''</big>
+
+[<big>'''*'''</big> = ''शास्त्रीय लिखित रूप'']
+
+|<big>’</big>अर-रहमान || 
+[Ar-Rahmaan] 
+|| सबसे दयालु ||  कुरान: एक को छोड़कर हर सूर्या (अध्याय) की शुरुआत, और कई अन्य स्थानों। सूरह अर-रहमान (सूरह 55) की पहली कविता ('अयत) में केवल इस नाम का समावेश होता है। ||style="text-align:center;" | D
+|-
+| {{Audio|02-ar-rahim.ogg|2|help=no}} || style="text-align:center;" | <big>'''ٱلْرَّحِيْمُ'''</big>
+|'''<big>\ الرّحيم</big>'''
+'''<big>الرحيم</big>'''
+|<big>’</big>अर-रहीम/ 
+<big>’</big>अर-रहीम
+|
+[Ar-Raheem] 
+|| सबसे दयालु || कुरान: एक को छोड़कर हर सूरह (अध्याय) की शुरुआत, और कई अन्य स्थानों (कुरान में कुल 114 सूरह हैं।) ||style="text-align:center;" | D
+|-
+| {{Audio|03-al-malik.ogg|3|help=no}} || style="text-align:center;" | <big>'''\* ٱلْمَـٰلِكُ'''</big>
+
+<big>'''ٱلْمَـالِكُ'''</big>
+
+[<big>'''*'''</big> = ''शास्त्रीय लिखित रूप'']
+|<big>'''\* المـٰلك'''</big>
+
+<big>'''المالك'''</big>
+
+[<big>'''*'''</big> = ''शास्त्रीय लिखित रूप'']
+|<big>’</big>अल-मालिक/ 
+<big>’</big>अल-मलिक
+|| Al-Malik 
+[Al-Maalik]
+|| बादशाह ||[https://web.archive.org/web/20180620203730/https://quran.com/59/23 59:23], [https://web.archive.org/web/20180509080249/https://quran.com/20/114 20:114], [https://web.archive.org/web/20180509075811/https://quran.com/23/116 23:116]||style="text-align:center;" | D
+|-
+| {{Audio|04-al-quddus.ogg|4|help=no}} || style="text-align:center;" | <big>'''ٱلْقُدُّوسُ'''</big>
+|<big>'''\ القدّوس'''</big>
+<big>'''القدوس'''</big> 
+|<big>’</big>अल-क़ुद्दूस/
+<big>’</big>अल-क़ुद्दूस 
+|| Al-Quddus 
+[Al-Quddoos]
+|| पवित्र   ||[https://web.archive.org/web/20180620203730/https://quran.com/59/23 59:23], [https://web.archive.org/web/20181001230406/https://quran.com/62/1 62:1] ||style="text-align:center;" | D
+|-
+| {{Audio|05-as-salam.ogg|5|help=no}} || style="text-align:center;"| <big>'''\* ٱلْسَّلَـٰمُ'''</big>
+
+<big>'''ٱلْسَّلَامُ'''</big>
+
+[<big>'''*'''</big> = ''शास्त्रीय लिखित रूप'']
+
+|'''<big>\* السّلـٰم</big>'''
+
+'''<big>\ السّلام</big>'''
+
+'''\<big>*</big>''' '''<big>السلـٰم</big>'''
+
+'''<big>السلام</big>'''
+
+[<big>'''*'''</big> = ''शास्त्रीय लिखित रूप'']
+
+|<big>’</big>अस-सलाम/ 
+<big>’</big>अस-सलाम
+|| As-Salam 
+[As-Salaam]
+| शान्ती ||[https://web.archive.org/web/20180620203730/https://quran.com/59/23 59:23]||style="text-align:center;" | D
+|-
+| {{Audio|06-al-mumin.ogg|6|help=no}} || style="text-align:center;" |<big>'''ٱلْمُؤْمِنُ'''</big>
+|<big>'''المؤمن'''</big> 
+|<big>’</big>अल-मू<big>’</big>मिन/ 
+<big>’</big>अल-मू<big>’</big>मिन
+|| Al-Mu<big>’</big>min|| सुरक्षा प्रदान करने वाला ||[https://web.archive.org/web/20180620203730/https://quran.com/59/23 59:23] ||style="text-align:center;" | D
+|-
+| {{Audio|07-al-muhaymin.ogg|7|help=no}} || style="text-align:center;"|<big>'''ٱلْمُهَيْمِنُ'''</big>
+|<big>'''المهيمن'''</big>
+|<big>’</big>अल-मुहैमिन || Al-Muhaymin|| नियंत्रक  ||[https://web.archive.org/web/20180620203730/https://quran.com/59/23 59:23]||style="text-align:center;" | D
+|-
+| {{Audio|08-al-aziz.ogg|8|help=no}} || style="text-align:center;"|<big>'''ٱلْعَزِيزُ'''</big>
+|<big>'''العزيز'''</big>
+|<big>’</big>अल-<big>‘</big>अज़ीज़ || Al-Aziz
+[Al-Azeez]
+| शक्तिशाली ||[https://web.archive.org/web/20181001212730/https://quran.com/3/6 3:6], [https://web.archive.org/web/20181002013705/https://quran.com/4/158 4:158], [https://web.archive.org/web/20181002022041/https://quran.com/9/40 9:40], [https://web.archive.org/web/20181002024233/https://quran.com/48/7 48:7], [https://web.archive.org/web/20180620203730/https://quran.com/59/23 59:23] ||style="text-align:center;" | D
+|-
+| {{Audio|09-al-jabbar.ogg|9|help=no}} || style="text-align:center;"|<big>'''ٱلْجَبَّارُ'''</big>
+|<big>'''\ الجبّار'''</big> 
+<big>'''الجبار'''</big>
+|<big>’</big>अल-जब्बार
+| Al-Jabbar
+[Al-Jabbaar]
+| बलवान ||[https://web.archive.org/web/20180620203730/https://quran.com/59/23 59:23] ||style="text-align:center;" | D
+|-
+| {{Audio|10-al-mutakabbir.ogg|10|help=no}} || style="text-align:center;"|<big>'''ٱلْمُتَكَبِّرُ'''</big>
+|'''<big>\ المتكبّر</big>'''
+'''<big>المتكبر</big>'''
+|<big>’</big>अल-मुतकब्बिर  
+| Al-Mutakabbir|| सब से आला ||[https://web.archive.org/web/20180620203730/https://quran.com/59/23 59:23]||style="text-align:center;" | D{{clarify|date=अगस्त 2016}}<br/>''mutafaʿʿil'' <!--(stem 5 active participle)-->
+|-
+| {{Audio|11-al-khaliq.ogg|11|help=no}} || style="text-align:center;"|<big>'''\* ٱلْخَـٰلِقُ'''</big>
+
+<big>'''ٱلْخَالِقُ'''</big>
+
+[<big>'''*'''</big> = ''शास्त्रीय लिखित रूप'']
+|<big>'''\* الخـٰلق'''</big>
+
+<big>'''الخالق'''</big>
+
+[<big>'''*'''</big> = ''शास्त्रीय लिखित रूप'']
+|<big>’</big>अल-ख़ालिक़/
+<big>’</big>अल-ख़ालिक़
+| Al-Khaliq [Al-Khaaliq]
+| सृष्टिकर्ता ||[https://web.archive.org/web/20180620231948/https://quran.com/6/102 6:102], [https://web.archive.org/web/20180620232002/https://quran.com/13/16 13:16],<ref>{{cite web|url=http://al-quran.info/#36:81|title=Al-Quran (القرآن) :: Online Quran Project :: Translation and Tafsir|url-status=dead|archiveurl=https://web.archive.org/web/20090129090725/http://al-quran.info/#36:81|archivedate=29 जनवरी 2009|df=|access-date=8 मई 2018}}</ref> [https://web.archive.org/web/20180620203744/https://quran.com/36/81 36:81], [https://web.archive.org/web/20180620231950/https://quran.com/39/62 39:62], [https://web.archive.org/web/20180620231919/https://quran.com/40/62 40:62], [https://web.archive.org/web/20130131030127/http://quran.com/59/24 59:24] ||style="text-align:center;" | D
+|-
+| {{Audio|12-al-bari.ogg|12|help=no}} || style="text-align:center;"|<big>'''ٱلْبَارِئُ'''</big>
+|<big>'''البارئ'''</big>
+|<big>’</big>अल-बारि<big>’</big>/ 
+<big>’</big>अल-बारी
+| Al-Bari<big>’</big>[Al-Baari<big>’/</big> Al-Baarie]
+| विकासित्कार, निर्माता || [https://web.archive.org/web/20130131030127/http://quran.com/59/24 59:24] ||style="text-align:center;" | D
+|-
+| {{Audio|13-al-musawwir.ogg|13|help=no}} || style="text-align:center;"|<big>'''ٱلْمُصَوِّرُ'''</big>
+|<big>'''\ المصوّر'''</big>
+<big>'''المصور'''</big>
+|<big>’</big>अल-मुसव्विर
+| Al-Musawwir
+[Al-Mussawwir/Al-Muswawwir]
+| The Fashioner, The Shaper, The Designer ||[https://web.archive.org/web/20130131030127/http://quran.com/59/24 59:24] ||style="text-align:center;" | D
+|-
+| {{Audio|14-al-ghaffar.ogg|14|help=no}} || style="text-align:center;"|<big>'''\*'''</big> <big>'''ٱلْغَفَّـٰرُ'''</big>
+
+<big>'''ٱلْغَفَّارُ'''</big>
+
+[<big>'''*'''</big> = ''शास्त्रीय लिखित रूप'']
+|<big>'''\*''' '''الغفّـٰر'''</big>
+
+'''<big>\ الغفّار</big>'''
+
+'''<big>\* الغفـٰر</big>'''
+
+'''<big>الغفار</big>'''
+
+[<big>'''*'''</big> = ''शास्त्रीय लिखित रूप'']
+|<big>’</big>अल-ग़फ़्फ़ार/
+<big>’</big>अल-गफ्फार
+| Al-Ghaffar
+[Al-Ghaffaar]
+| The Repeatedly Forgiving ||[https://web.archive.org/web/20181002023400/https://quran.com/20/82 20:82], [https://web.archive.org/web/20181004185550/https://quran.com/38/66 38:66], [https://web.archive.org/web/20181004185811/https://quran.com/39/5 39:5], [https://web.archive.org/web/20181002012849/https://quran.com/40/42 40:42], [https://web.archive.org/web/20181002000745/https://quran.com/71/10 71:10]||style="text-align:center;" | D
+|-
+| {{Audio|15-al-qahhar.ogg|15|help=no}} || style="text-align:center;"|<big>'''\* ٱلْقَهَّـٰرُ'''</big>
+
+<big>'''ٱلْقَهَّارُ'''</big>
+
+[<big>'''*'''</big> = ''शास्त्रीय लिखित रूप'']
+|'''<big>\* القهّـٰر</big>'''
+'''<big>\ القهّار</big>'''
+
+'''<big>\* القهـٰر</big>'''
+
+'''<big>القهار</big>'''
+
+[<big>'''*'''</big> = ''शास्त्रीय लिखित रूप'']
+|<big>’</big>अल-क़हहार/
+<big>’</big>अल-कहहार
+| Al-Qahhar
+[Al-Qahhaar]
+| The Subduer || [https://web.archive.org/web/20181002013919/https://quran.com/12/39 12:39],  [https://web.archive.org/web/20180620232002/https://quran.com/13/16 13:16],  [https://web.archive.org/web/20181001215839/https://quran.com/14/48 14:48],  [https://web.archive.org/web/20181004225912/https://quran.com/38/65 38:65],  [https://web.archive.org/web/20181004185636/https://quran.com/39/4 39:4],  [https://web.archive.org/web/20181001214944/https://quran.com/40/16 40:16]||style="text-align:center;" | D
+|-
+| {{Audio|16-al-wahhab.ogg|16|help=no}} || style="text-align:center;"|<big>'''ٱلْوَهَّابُ'''</big>
+|'''<big>\ الوهّاب</big>'''
+'''<big>الوهاب</big>'''
+|<big>’</big>अल-वह्हाब/
+
+| Al-Wahhab
+[Al-Wahhaab]
+| The Bestower ||[https://web.archive.org/web/20181002022048/https://quran.com/3/18 3:18], [https://web.archive.org/web/20180618002723/https://quran.com/38/9 38:9], [https://web.archive.org/web/20180617220104/https://quran.com/38/35 38:35]||style="text-align:center;" | D
+|-
+| {{Audio|17-ar-razzaq.ogg|17|help=no}} || style="text-align:center;"|<big>'''ٱلْرَّزَّاقُ'''</big>
+|'''<big>\ الرّزّاق</big>'''
+'''<big>الرزاق</big>'''
+|<big>’</big>अर-रज़्ज़ाक़/
+
+| Ar-Razzaq
+[Ar-Razzaaq]
+| प्रदाता, निर्वाहक ||[https://web.archive.org/web/20181002001829/https://quran.com/51/58 51:58]||style="text-align:center;" | D
+|-
+| {{Audio|18-al-fattah.ogg|18|help=no}} || style="text-align:center;"|<big>'''ٱلْفَتَّاحُ'''</big>
+|'''<big>\ الفتّاح</big>'''
+'''<big>الفتاح</big>'''
+|<big>’</big>अल-फ़त्ताह 
+| Al-Fattah
+[Al-Fattaah]
+| शुरू करने वाला, विजय देने वाला ||[https://web.archive.org/web/20181002000504/https://quran.com/34/26 34:26] ||style="text-align:center;" | D
+|-
+| {{Audio|19-al-.ogg|19|help=no}} || style="text-align:center;"|<big>'''ٱلْعَلِيمُ'''</big>
+|'''<big>العليم</big>'''
+|<big>’</big>अल-<big>‘</big>अलीम 
+| Al-Alim
+[Al-Aleem]
+| जानने वाला  ||[https://web.archive.org/web/20181002030310/https://quran.com/2/158 2:158], [https://web.archive.org/web/20181002012815/https://quran.com/3/92 3:92], [https://web.archive.org/web/20181002005749/https://quran.com/4/35 4:35], [https://web.archive.org/web/20181002013025/https://quran.com/24/41 24:41], [https://web.archive.org/web/20180801155229/https://quran.com/33/40 33:40] ||style="text-align:center;" | D
+|-
+| {{Audio|20-al-qabid.ogg|20|help=no}} || style="text-align:center;"|<big>'''ٱلْقَابِضُ'''</big>
+|'''<big>القابض</big>'''
+|<big>’</big>अल-क़ाबिज़ 
+<big>’</big>अल-क़ाबिद 
+| Al-Qabid/ Al-Qabidh
+[Al-Qaabid/
+
+Al-Qaabidh]
+| संयमक, सरदार ||[https://web.archive.org/web/20181002000819/https://quran.com/2/245 2:245] ||style="text-align:center;" | V
+|-
+| {{Audio|21-al-basit.ogg |21|help=no}} || style="text-align:center;"|<big>'''ٱلْبَاسِطُ'''</big>
+|'''<big>الباسط</big>'''
+|<big>’</big>अल-बासित 
+| Al-Basit/ Al-Basitt
+[Al-Baasit/ Al-Baasitt]
+| विस्तारक ||[https://web.archive.org/web/20181002000819/https://quran.com/2/245 2:245]||style="text-align:center;" | V
+|-
+| {{Audio|22-al-khafid.ogg|22|help=no}} || style="text-align:center;"|<big>'''ٱلْخَافِضُ'''</big>
+|'''<big>الخافض</big>'''
+|<big>’</big>अल-ख़ाफ़िद
+| Al-Khafid/ Al-Khafidh
+[Al-Khaafid/
+
+Al-Khaafidh]
+| The Abaser, The Humiliator, The Downgrader ||[https://web.archive.org/web/20181002021549/https://quran.com/56/3 56:3]; al-Kafʿamī (1992:38) ||style="text-align:center;" | O
+|-
+| {{Audio|23-ar-rafi.ogg |23|help=no}} || style="text-align:center;"|<big>'''ٱلْرَّافِعُ'''</big>
+|'''<big>\ الرّافع</big>'''
+'''<big>الرّافع</big>'''
+|<big>’</big>अर-राफ़ी<big>‘</big>
+| अर-रफ़ी
+[Ar-Raafi<big>‘</big>/ Ar-Raafee]
+| The Exalter, The Upgrader ||[https://web.archive.org/web/20181002013302/https://quran.com/58/11 58:11], [https://web.archive.org/web/20181002022134/https://quran.com/6/83 6:83]||style="text-align:center;" | V
+|-
+| {{Audio|24-al-muizz.ogg|24|help=no}} || style="text-align:center;"|<big>'''ٱلْمُعِزُّ'''</big>
+|'''<big>\ المعزّ</big>'''
+'''<big>المعز</big>'''
+|<big>’</big>अल-मु<big>‘</big>इज्ज़ || 
+[Al-Mu<big>‘</big>eizz]
+| सम्मान देने वाला ||[https://web.archive.org/web/20181002022204/https://quran.com/3/26 3:26]||style="text-align:center;" | V
+|-
+| {{Audio|25-al-mudhill.ogg|25|help=no}} || style="text-align:center;"|<big>'''ٱلْمُذِلُّ'''</big>
+|'''<big>\ المذلّ</big>'''
+'''<big>المذل</big>'''
+|<big>’</big>अल-मुदिल्ल<big>/</big><big>’</big>अल-मुज़िल 
+| Al-Muzill
+[Al-Mudzhill]
+| ज़िल्लत देने वाला ||[https://web.archive.org/web/20181002022204/https://quran.com/3/26 3:26] ||style="text-align:center;" | V
+|-
+| {{Audio|26-as-sami.ogg |26|help=no}} || style="text-align:center;"|<big>'''ٱلْسَّمِيعُ'''</big>
+|'''<big>\ السّميع</big>'''
+
+'''<big>السميع</big>'''
+|<big>’</big>अस-समी 
+| As-Sami<big>‘</big>/ As-Samie
+[As-Samee<big>‘</big>]
+| सुनने वाला ||[https://web.archive.org/web/20181002023340/https://quran.com/2/127 2:127], [https://web.archive.org/web/20180615062638/https://quran.com/2/256 2:256], [https://web.archive.org/web/20180317202409/https://quran.com/8/17 8:17], [https://web.archive.org/web/20181002012925/https://quran.com/49/1 49:1] ||style="text-align:center;" | D
+|-
+| {{Audio|27-al-basir.ogg|27|help=no}} || style="text-align:center;"|<big>'''ٱلْبَصِيرُ'''</big>
+|'''<big>البصير</big>'''
+|<big>’</big>अल-बसीर 
+| Al-Basir/
+[Al-Baseer/ Al-Basseer/ Al-Basweer]
+| सब कुछ देखने वाला ||[https://web.archive.org/web/20180521072351/https://quran.com/4/58 4:58], [https://web.archive.org/web/20180119072603/https://quran.com/17/1 17:1], [https://web.archive.org/web/20180907032527/https://quran.com/42/11 42:11], [https://web.archive.org/web/20181004225905/https://quran.com/42/27 42:27]||style="text-align:center;" | D
+|-
+| {{Audio|28-al-hakam.ogg|28|help=no}} || style="text-align:center;"|<big>'''ٱلْحَكَمُ'''</big>
+|'''<big>الحكم</big>'''
+|<big>’</big>अल-हकम 
+| Al-Hakam|| न्यायाधीश, मध्यस्थ ||[https://web.archive.org/web/20180620203736/https://quran.com/22/69 22:69] ||style="text-align:center;" | V
+|-
+| {{Audio|29-al-adl.ogg|29|help=no}} || style="text-align:center;"|<big>'''ٱلْعَدْلُ'''</big>
+|'''<big>العدل</big>'''
+|<big>’</big>अल-<big>‘</big>अद्ल 
+| Al-<big>‘</big>Adl/ Al-Edl|| न्यायाधीश || Not Quranic, see al-Kafʿamī (1992:40) ||
+|-
+| {{Audio|30-al-latif.ogg|30|help=no}} || style="text-align:center;"|<big>'''ٱلْلَّطِيفُ'''</big>
+|'''<big>\ اللّطيف</big>'''
+'''<big>اللطيف</big>'''
+|<big>’</big>अल-लतीफ़/ 
+|Al-Latwif
+[Al-Lateef]
+| सज्जन, संक्षेप में दयालु ||[https://web.archive.org/web/20171214144657/https://quran.com/6/103 6:103], [https://web.archive.org/web/20180617220126/https://quran.com/22/63 22:63], [https://web.archive.org/web/20180617220117/https://quran.com/31/16 31:16], [https://web.archive.org/web/20180617220119/https://quran.com/33/34 33:34] ||style="text-align:center;" | D
+|-
+| {{Audio|31-al-khabir.ogg|31|help=no}} || style="text-align:center;"|<big>'''ٱلْخَبِيرُ'''</big>
+|'''<big>الخبير</big>'''
+|<big>’</big>अल-ख़बीर /
+
+| Al-Khabir
+[Al-Khabeer]
+| सब की ख़बर रखने वाला ||[https://web.archive.org/web/20181001233100/https://quran.com/6/18 6:18], [https://web.archive.org/web/20181002014149/https://quran.com/17/30 17:30], [https://web.archive.org/web/20180614034132/https://quran.com/49/13 49:13], [https://web.archive.org/web/20181002014335/https://quran.com/59/18 59:18]||style="text-align:center;" | D
+|-
+| {{Audio|32-al-halim.ogg|32|help=no}} || style="text-align:center;"|<big>'''ٱلْحَلِيمُ'''</big>
+|'''<big>الحليم</big>'''
+|<big>’</big>अल-हलीम/
+
+| Al-Halim
+[Al-Haleem]
+| सहनशील, कृपालु ||[https://web.archive.org/web/20181001215514/https://quran.com/2/235 2:235], [https://web.archive.org/web/20181002013305/https://quran.com/17/44 17:44], [https://web.archive.org/web/20181001215415/https://quran.com/22/59 22:59], [https://web.archive.org/web/20181002013019/https://quran.com/35/41 35:41]||style="text-align:center;" | A
+|-
+| {{Audio|33-al-azim.ogg|33|help=no}} || style="text-align:center;"|<big>'''ٱلْعَظِيمُ'''</big>
+|'''<big>العظيم</big>'''
+|<big>’</big>अल-<big>‘</big>अज़ीम 
+| Al-<big>‘</big>Azim
+
+[Al-<big>‘</big>Azzeem, Al-Ezweem]
+| महान, भव्य ||[https://web.archive.org/web/20180620232505/https://quran.com/2/255 2:255], [https://web.archive.org/web/20180620231925/https://quran.com/42/4 42:4], [https://web.archive.org/web/20181001215330/https://quran.com/56/96 56:96]  ||style="text-align:center;" | D
+|-
+| {{Audio|34-al-ghafur.ogg|34|help=no}} || style="text-align:center;"|'''<big>ٱلْغَفُورُ</big>'''
+|'''<big>الغفور</big>'''
+|<big>’</big>अल-ग़फ़ूर 
+| Al-Ghafur
+[Al-Ghafour, Al-Ghafoor]
+| बहुत क्षमाशील ||[https://web.archive.org/web/20180324210803/https://quran.com/2/173 2:173], [https://web.archive.org/web/20180829110310/https://quran.com/8/69 8:69], [https://web.archive.org/web/20181002002050/https://quran.com/16/110 16:110], [https://web.archive.org/web/20181001214642/https://quran.com/41/32 41:32]||style="text-align:center;" | D
+|-
+| {{Audio|35-ash-shakur.ogg|35|help=no}} || style="text-align:center;"|'''<big>ٱلْشَّكُورُ</big>'''
+|'''<big>\ الشّكور</big>'''
+'''<big>الشكور</big>'''
+|<big>’</big>अश-शकूर 
+| Ash-Shakur
+[Ash-Shakour, Ash-Shakoor]
+| आभारी ||[https://web.archive.org/web/20181002014415/https://quran.com/35/30 35:30], [https://web.archive.org/web/20181002003253/https://quran.com/35/34 35:34], [https://web.archive.org/web/20181002002143/https://quran.com/42/23 42:23], [https://web.archive.org/web/20181002014438/https://quran.com/64/17 64:17] ||style="text-align:center;" | A
+|-
+| {{Audio|36-al-ali.ogg|36|help=no}} || style="text-align:center;"|'''<big>ٱلْعَلِىُّ *\ ٱلْعَلِيُّ</big>'''
+[<big>'''*'''</big> = ''classical written form'']
+|'''<big>\* العلىّ</big>'''
+
+'''<big>\ العليّ</big>'''
+
+'''<big>\* العلى</big>'''
+
+'''<big>العلي</big>'''
+
+[<big>*</big> = ''शास्त्रीय लिखित रूप'']
+|<big>’</big>अल-<big>‘</big>अली <big>*</big>/
+
+| Al-ʿAli|| शानदार  ||[https://web.archive.org/web/20180505212451/https://quran.com/4/34 4:34], [https://web.archive.org/web/20180620231923/https://quran.com/31/30 31:30], [https://web.archive.org/web/20180620231925/https://quran.com/42/4 42:4], [https://web.archive.org/web/20180620231921/https://quran.com/42/51 42:51] [https://web.archive.org/web/20180620203725/https://quran.com/34/23 34:23]||style="text-align:center;" | D
+|-
+| {{Audio|37_al-kabir.ogg|37|help=no}} || style="text-align:center;"|'''<big>ٱلْكَبِيرُ</big>'''
+|'''<big>الكبير</big>'''
+|<big>’</big>अल-कबीर/
+
+| Al-Kabir
+[Al-Kabeer]
+| महान ||[https://web.archive.org/web/20181002030716/https://quran.com/13/9 13:9], [https://web.archive.org/web/20181001215554/https://quran.com/22/62 22:62], [https://web.archive.org/web/20180620231923/https://quran.com/31/30 13:30], [https://web.archive.org/web/20180620203725/https://quran.com/34/23 34:23]||style="text-align:center;" | D
+|-
+| {{Audio|38-al-hafiz.ogg|38|help=no}}|| style="text-align:center;"|'''<big>ٱلْحَفِيظُ</big>'''
+|'''<big>الحفيظ</big>'''
+|<big>’</big>अल-हाफ़िज़
+| Al-Hafiz
+[Al-Hafeez]
+| हिफ़ाज़त करने वाला ||[https://web.archive.org/web/20181004185830/https://quran.com/11/57 11:57], [https://web.archive.org/web/20181002002610/https://quran.com/34/21 34:21], [https://web.archive.org/web/20181002022111/https://quran.com/42/6 42:6]||style="text-align:center;" | A
+|-
+| {{Audio|39-al-muqit.ogg|39|help=no}} || style="text-align:center;"|'''<big>ٱلْمُقِيتُ</big>'''
+|'''<big>المقيت</big>'''
+|<big>’</big>अल-मुक़ीत
+| Al-Muqit
+[Al-Muqeet]
+| पौष्टिक ||[https://web.archive.org/web/20181002021204/https://quran.com/4/85 4:85]||style="text-align:center;" | I
+|-
+| {{Audio|40-al-hasib.ogg|40|help=no}} || style="text-align:center;"|'''<big>ٱلْحَسِيبُ</big>'''
+|'''<big>الحسيب</big>'''
+|<big>’</big>अल-हसीब 
+| Al-Hasib
+[Al-Haseeb]
+| न्याय लेकर आनेवाला ||[https://web.archive.org/web/20181002022207/https://quran.com/4/6 4:6], [https://web.archive.org/web/20181001232624/https://quran.com/4/86 4:86], [https://web.archive.org/web/20181002013202/https://quran.com/33/39 33:39]||style="text-align:center;" | I
+|-
+| {{Audio|41-al-jalil.ogg|41|help=no}}|| style="text-align:center;"|'''<big>ٱلْجَلِيلُ</big>'''
+|'''<big>الجليل</big>'''
+|<big>’</big>अल-जलील
+| Al-Jalil
+[Al-Jaleel]
+| आलीशान, ऊंचा ||[https://web.archive.org/web/20181002023554/https://quran.com/55/27 55:27], [https://web.archive.org/web/20181002023152/https://quran.com/7/143 7:143]|| style="text-align:center;" | A, V
+|-
+| {{Audio|42-al-karim.ogg|42|help=no}}|| style="text-align:center;"|'''<big>ٱلْكَرِيمُ</big>'''
+|<big>'''الكريم'''</big>
+|<big>’</big>अल-करीम
+| Al-Karim
+[Al-Kareem]
+| उदार, उदार ||[https://web.archive.org/web/20181002013539/https://quran.com/27/40 27:40], [https://web.archive.org/web/20181001232818/https://quran.com/82/6 82:6]||style="text-align:center;" | D
+|-
+| {{Audio|43-ar-raqib.ogg|43|help=no}}|| style="text-align:center;"|'''<big>ٱلْرَّقِيبُ</big>'''
+|<big>'''\ الرّقيب'''</big>
+<big>'''الرقيب'''</big>
+|<big>’</big>अर-रक़ीब 
+| Ar-Raqib
+[Ar-Raqeeb]
+| सतर्क ||[https://web.archive.org/web/20180909102311/https://quran.com/4/1 4:1], [https://web.archive.org/web/20181001214425/https://quran.com/5/117 5:117]||style="text-align:center;" | D
+|-
+| {{Audio|44-al-mujib.ogg|44|help=no}}|| style="text-align:center;"|'''<big>ٱلْمُجِيبُ</big>'''
+|<big>'''المجيب'''</big>
+|<big>’</big>अल-मुजीब
+| Al-Mujib
+[Al-Mujiyb]
+| उत्तरदायी, जवाबदही वाला ||[https://web.archive.org/web/20181002014013/https://quran.com/11/61 11:61]||style="text-align:center;" | A
+|-
+| {{Audio|45-al-wasi.ogg|45|help=no}}|| style="text-align:center;"|'''<big>\* ٱلْوَٰسِعُ</big>'''
+'''<big>ٱلْوَاسِعُ</big>'''
+
+[<big>'''*'''</big> = ''शास्त्रीय लिखित रूप'']
+|<big>'''\* الوٰسع'''</big>
+
+<big>'''الواسع'''</big>
+
+[<big>'''*'''</big> = ''शास्त्रीय लिखित रूप'']
+|’अल-वासि 
+| Al-Wasi‘/ Al-Wasie
+[Al-Waasi]
+| व्यापक, सर्व-भूत, असीम ||[https://web.archive.org/web/20181002030202/https://quran.com/2/268 2:268], [https://web.archive.org/web/20181001213552/https://quran.com/3/73 3:73], [https://web.archive.org/web/20181002021935/https://quran.com/5/54 5:54]||style="text-align:center;" | A
+|-
+| {{Audio|46-al-hakim.ogg|46|help=no}}|| style="text-align:center;"|'''<big>ٱلْحَكِيمُ</big>'''
+|<big>'''الحكيم'''</big>
+|<big>’</big>अल-हकीम 
+| Al-Hakim
+[Al-Hakeem]
+| समझदार ||[https://web.archive.org/web/20181002012914/https://quran.com/31/27 31:27], [https://web.archive.org/web/20181001232959/https://quran.com/46/2 46:2], [https://web.archive.org/web/20181004185536/https://quran.com/57/1 57:1], [https://web.archive.org/web/20181002022256/https://quran.com/66/2 66:2]||style="text-align:center;" | D
+|-
+| {{Audio|47-al-wadud.ogg |47|help=no}}|| style="text-align:center;"|'''<big>ٱلْوَدُودُ</big>'''
+|<big>'''الودود'''</big>
+|<big>’</big>अल-वदूद 
+| Al-Wadud
+[Al-Wadoud/ Al-Wadood]
+| स्नेही ||[https://web.archive.org/web/20181004190035/https://quran.com/11/90 11:90], [https://web.archive.org/web/20181001214651/https://quran.com/85/14 85:14]||style="text-align:center;" | D
+|-
+| {{Audio|48-al-majid.ogg|48|help=no}}|| style="text-align:center;"|'''<big>ٱلْمَجِيدُ</big>'''
+|<big>'''المجيد'''</big>
+|<big>’</big>अल-मजीद 
+| Al-Majid
+[Al-Majeed]
+| यशस्वी, आलीशान ||[https://web.archive.org/web/20181002014507/https://quran.com/11/73 11:73]||style="text-align:center;" | A
+|-
+| {{Audio|49-al-baith.ogg |49|help=no}}|| style="text-align:center;"|'''<big>ٱلْبَاعِثُ</big>'''
+|<big>'''الباعث'''</big>
+|<big>’</big>अल-बा <big>‘</big>इथ/
+
+<big>’</big>अल-बा<big>‘</big>इस 
+| Al-Ba<big>‘</big>ith
+[Al-Baa<big>‘</big>ith]
+| पुनर्निर्माण करने वाला || [https://web.archive.org/web/20181001232021/https://quran.com/22/7 22:7] || style="text-align:center;" | V
+|-
+| {{Audio|50-ash-shahid.ogg|50|help=no}}|| style="text-align:center;"|'''<big>ٱلْشَّهِيدُ</big>'''
+|<big>'''\ الشّهيد'''</big>
+<big>'''الشهيد'''</big>
+|<big>’</big>अश-शाहिद 
+| Ash-Shahid
+[Ash-Shaheed]
+| गवाह ||[https://web.archive.org/web/20181002013558/https://quran.com/4/166 4:166], [https://web.archive.org/web/20181002000607/https://quran.com/22/17 22:17], [https://web.archive.org/web/20181004185707/https://quran.com/41/53 41:53], [https://web.archive.org/web/20181002003213/https://quran.com/48/28 48:28]||style="text-align:center;" | A
+|-
+| {{Audio|51-al-haqq.ogg|51|help=no}}|| style="text-align:center;"| <big>'''ٱلْحَقُّ'''</big>
+|'''<big>\ الحقّ</big>'''
+'''<big>الحق</big>'''
+|ʾअल-हक्क़ 
+| Al-Haqq|| सत्य, वास्तविकता ||[https://web.archive.org/web/20180620203740/https://quran.com/6/62 6:62], [https://web.archive.org/web/20180509151100/https://quran.com/22/6 22:6], [https://web.archive.org/web/20180509075811/https://quran.com/23/116 23:116], [https://web.archive.org/web/20180509080021/https://quran.com/24/25 24:25]||style="text-align:center;" | D
+|-
+| {{Audio|52-al-wakil.ogg|52|help=no}}|| style="text-align:center;"|<big>'''ٱلْوَكِيلُ'''</big>
+|'''<big>الوكيل</big>'''
+|<big>’</big>अल-वकील 
+| Al-Wakil
+[Al-Wakeel]
+| भरोसेमंद, वकील ||[https://web.archive.org/web/20181002030347/https://quran.com/3/173 3:173], [https://web.archive.org/web/20180708133758/https://quran.com/4/171 4:171], [https://web.archive.org/web/20181002001626/https://quran.com/28/28 28:28], [https://web.archive.org/web/20181215173026/https://quran.com/73/9 73:9]||style="text-align:center;" | A
+|-
+| {{Audio|53-al-qawi.ogg|53|help=no}}|| style="text-align:center;"|<big>'''ٱلْقَوِيُّ'''</big>
+|<big>'''\ القويّ'''</big>
+'''<big>القوي</big>'''
+|<big>’</big>अल-क़वी || Al-Qawi
+[Al-Qawee]
+| बलवान ||[https://web.archive.org/web/20180802072559/https://quran.com/22/40 22:40], [https://web.archive.org/web/20181002023732/https://quran.com/22/74 22:74], [https://web.archive.org/web/20181002022907/https://quran.com/42/19 42:19], [https://web.archive.org/web/20181215171943/https://quran.com/57/25 57:25]||style="text-align:center;" | D
+|-
+| {{Audio|54-al-matin.ogg|54|help=no}}|| style="text-align:center;"|<big>'''ٱلْمَتِينُ'''</big>
+|'''<big>المتين</big>'''
+|<big>’</big>अल-मतीन 
+| Al-Matin
+[Al-Mateen]
+| दृढ़ ||[https://web.archive.org/web/20181002001829/https://quran.com/51/58 51:58]||style="text-align:center;" | D
+|-
+| {{Audio|55-al-wali.ogg|55|help=no}} || style="text-align:center;"|<big>'''ٱلْوَلِيُّ'''</big>
+|'''<big>\ الوليّ</big>'''
+'''<big>الولي</big>'''
+|<big>’</big>अल-वली || Al-Wali
+[Al-Walee]
+| दोस्त, मददगार ||[https://web.archive.org/web/20181002005035/https://quran.com/4/45 4:45], [https://web.archive.org/web/20181002012543/https://quran.com/7/196 7:196], [https://web.archive.org/web/20181002014319/https://quran.com/42/28 42:28], [https://web.archive.org/web/20181002022800/https://quran.com/45/19 45:19]||style="text-align:center;" | D
+|-
+| {{Audio|56-al-hamid.ogg|56|help=no}}|| style="text-align:center;"|<big>'''ٱلْحَمِيدُ'''</big>
+|'''<big>الحميد</big>'''
+|<big>’</big>अल-हमीद 
+| Al-Hamid
+[Al-Hameed]
+| सराहनीय ||[https://web.archive.org/web/20181002024644/https://quran.com/14/8 14:8], [https://web.archive.org/web/20181215173028/https://quran.com/31/12 31:12], [https://web.archive.org/web/20181002013754/https://quran.com/31/26 31:26], [https://web.archive.org/web/20181002001522/https://quran.com/41/42 41:42]||style="text-align:center;" | D
+|-
+| {{Audio|57-al-muhsi.ogg|57|help=no}}|| style="text-align:center;"|<big>'''\* ٱلْمُحْصِىُ'''</big>
+
+<big>'''ٱلْمُحْصِيُ'''</big>
+
+[<big>'''*'''</big> = ''शास्त्रीय लिखित रूप'']
+|'''<big>\* المحصى</big>'''
+
+|<big>’</big>अल-मुहसि /
+<big>’</big>अल-मुह्सी 
+| Al-Muhsi
+[Al-Muhsee]
+| The Accounter, The Numberer of All ||[https://web.archive.org/web/20181002012347/https://quran.com/72/28 72:28], [https://web.archive.org/web/20181002002735/https://quran.com/78/29 78:29]||style="text-align:center;" | V
+|-
+| {{Audio|58-al-mubdi.ogg|58|help=no}}|| style="text-align:center;"|<big>'''ٱلْمُبْدِئُ'''</big>
+|'''<big>المبدئ</big>'''
+|’अल-मुब्दी ’
+| Al-Mubdiʾ
+[Al-Mubdie]
+| पैदा करने वाला, उत्पादक, प्रारंभ करने वाला ||[https://web.archive.org/web/20181002012639/https://quran.com/10/34 10:34], [https://web.archive.org/web/20181002001049/https://quran.com/27/64 27:64], [https://web.archive.org/web/20181002013104/https://quran.com/29/19 29:19], [https://web.archive.org/web/20181002013358/https://quran.com/85/13 85:13]||style="text-align:center;" | V
+|-
+| {{Audio|59-al-muid.ogg|59|help=no}}|| style="text-align:center;"|<big>'''ٱلْمُعِيدُ'''</big>
+|'''<big>المعيد</big>'''
+|<big>’</big>अल-मु<big>‘</big>ईद
+| Al-Mu<big>‘</big>id
+[Al-Mu<big>‘</big>eid/ Al-Mu<big>‘</big>eyd]
+| स्वस्थ करनेवाला, The Reinstater Who Brings Back All ||[https://web.archive.org/web/20181002012639/https://quran.com/10/34 10:34], [https://web.archive.org/web/20181002001049/https://quran.com/27/64 27:64], [https://web.archive.org/web/20181002013104/https://quran.com/29/19 29:19], [https://web.archive.org/web/20181002013358/https://quran.com/85/13 85:13]||style="text-align:center;" | V
+|-
+| {{Audio|60-al-muhyi.ogg|60|help=no}}|| style="text-align:center;"|'''<big>\* ٱلْمُحْىِ</big>'''
+'''<big>\ ٱلْمُحْيِى</big>'''
+
+[<big>'''*'''</big> = ''शास्त्रीय लिखित रूप'']
+|'''<big>\* المحى</big>'''
+'''<big>\ المحيى</big>'''
+
+|<big>’</big>अल-मुह·यी '''<big>*</big>'''/
+
+| Al-Muhyi
+[Al-Muhyee]
+| जीवन डाटा ||[https://web.archive.org/web/20181002013132/https://quran.com/7/158 7:158], [https://web.archive.org/web/20181002023250/https://quran.com/15/23 15:23], [https://web.archive.org/web/20181215174050/https://quran.com/30/50 30:50], [https://web.archive.org/web/20181002021111/https://quran.com/57/2 57:2]||style="text-align:center;" | V
+|-
+| {{Audio|61-al-mumit.ogg|61|help=no}}|| style="text-align:center;"|'''<big>ٱلْمُمِيتُ</big>'''
+|'''<big>المميت</big>'''
+|<big>’</big>अल-मुमीत
+| Al-Mumit
+[Al-Mumeet]
+| मौत देने वाला ||[https://web.archive.org/web/20181002012715/https://quran.com/3/156 3:156], [https://web.archive.org/web/20181002013132/https://quran.com/7/158 7:158], [https://web.archive.org/web/20181002023250/https://quran.com/15/23 15:23], [https://web.archive.org/web/20181002021111/https://quran.com/57/2 57:2] ||style="text-align:center;" | V
+|-
+| {{Audio|62-al-hayy.ogg|62|help=no}}|| style="text-align:center;"|'''<big>ٱلْحَىُّ</big>'''
+|'''<big>\ الحىّ</big>'''
+'''<big>الحى</big>'''
+|<big>’</big>अल-हय्य || Al-Hayy|| The Living ||[https://web.archive.org/web/20180620232505/https://quran.com/2/255 2:255], [https://web.archive.org/web/20180620232010/https://quran.com/3/2 3:2], [https://web.archive.org/web/20180621015603/https://quran.com/20/111 20:111], [https://web.archive.org/web/20180620232440/https://quran.com/25/58 25:58], [https://web.archive.org/web/20180620232503/https://quran.com/40/65 40:65] ||style="text-align:center;" | D
+|-
+| {{Audio|63-al-qayyum.ogg|63|help=no}}|| style="text-align:center;"|'''<big>ٱلْقَيُّومُ</big>'''
+|'''<big>\ القيّوم</big>'''
+'''<big>القيوم</big>'''
+|<big>’</big>अल-क़य्यूम 
+| Al-Qayyum
+[Al-Qayyoum/
+
+Al-Qayyoom]
+| संविद, स्वतन्त्र ||[https://web.archive.org/web/20180620232505/https://quran.com/2/255 2:255], [https://web.archive.org/web/20180620232010/https://quran.com/3/2 3:2], [https://web.archive.org/web/20180621015603/https://quran.com/20/111 20:111]||style="text-align:center;" | D
+|-
+| {{Audio|64-al-wajid.ogg|64|help=no}}|| style="text-align:center;"|'''<big>\* ٱلْوَٰجِدُ</big>'''
+
+'''<big>ٱلْوَاجِدُ</big>'''
+
+[<big>'''*'''</big> = ''शास्त्रीय लिखित रूप'']
+|'''<big>\ الوٰجد</big>'''
+'''<big>الواجد</big>'''
+|<big>’</big>अल-वाजिद 
+| Al-Wajid
+[Al-Waajid]
+| The Perceiver, खोजक, अमोघ ||[https://web.archive.org/web/20180425231511/https://quran.com/38/44 38:44] ||style="text-align:center;" | V
+|-
+| {{Audio|65-al-majid.ogg|65|help=no}}|| style="text-align:center;"|'''<big>ٱلْمَاجِدُ</big>'''
+|'''<big>الماجد</big>'''
+|<big>’</big>अल-माजिद 
+| Al-Majid
+[Al-Maajid]
+| शान वाला, शानदार ||[https://web.archive.org/web/20181002030334/https://quran.com/85/15 85:15], [https://web.archive.org/web/20181002014507/https://quran.com/11/73 11:73]; al-Kafʿamī (1992:48)||style="text-align:center;" | A
+|-
+| {{Audio|66-al-wahid.ogg|66|help=no}}|| style="text-align:center;"|'''<big>\* ٱلْوَٰحِدُ</big>'''
+
+'''<big>ٱلْوَاحِدُ</big>'''
+
+[<big>'''*'''</big> = ''शास्त्रीय लिखित रूप'']
+|'''<big>\ الوٰحد</big>'''
+'''<big>الواحد</big>'''
+|<big>’</big>अल-वाहिद 
+| Al-Wahid
+[Al-Waahid]
+| अद्वितीय, एक ||[https://web.archive.org/web/20180620232002/https://quran.com/13/16 13:16], [https://web.archive.org/web/20181001215839/https://quran.com/14/48 14:48], [https://web.archive.org/web/20181004225912/https://quran.com/38/65 38:65], [https://web.archive.org/web/20181004185636/https://quran.com/39/4 39:4]||style="text-align:center;" | D
+|-
+| {{Audio|67-al-ahad.ogg|67|help=no}}|| style="text-align:center;"|'''<big>ٱلْأَحَد</big>'''
+|'''<big>\</big>''' <big>'''الأحد'''</big>
+'''<big>الاحد</big>'''
+|<big>’</big>अल-<big>’</big>अहद || Al-Ahad|| The One, The Indivisible ||[https://web.archive.org/web/20180620203729/https://quran.com/112/1 112:1]||style="text-align:center;" | A
+|-
+| {{Audio|68-as-samad.ogg|68|help=no}}|| style="text-align:center;"|'''<big>ٱلْصَّمَدُ</big>'''
+|'''<big>\ الصّمد</big>'''
+'''<big>الصمد</big>'''
+|<big>’</big>अस-समद || As-Samad
+[As-Ssamad/ As-Swamad]
+| सनातन, पूर्ण, आत्मनिर्भर||[https://web.archive.org/web/20181002023442/https://quran.com/112/2 112:2]||style="text-align:center;" | D
+|-
+| {{Audio|69-al-qadir.ogg|69|help=no}}|| style="text-align:center;"|'''<big>\* ٱلْقَـٰدِرُ</big>'''
+
+'''<big>ٱلْقَادِرُ</big>'''
+
+[<big>'''*'''</big> = ''शास्त्रीय लिखित रूप'']
+|'''<big>\ القـٰدر</big>'''
+'''<big>القادر</big>'''
+|<big>’</big>अल-क़ादिर 
+| Al-Qadir
+[Al-Qaadir]
+| शक्तिशाली, वह जो सब कुछ करने की क्षमता रखता है ||[https://web.archive.org/web/20181002005341/https://quran.com/6/65 6:65], [https://web.archive.org/web/20181002030244/https://quran.com/46/33 46:33], [https://web.archive.org/web/20181215172407/https://quran.com/75/40 75:40] ||style="text-align:center;" | D
+|-
+| {{Audio|70-al-muqtadir.ogg|70|help=no}}|| style="text-align:center;"|'''<big>ٱلْمُقْتَدِرُ</big>'''
+|'''<big>المقتدر</big>'''
+|<big>’</big>अल-मुक्तादिर || Al-Muqtadir|| The Determiner, The Dominant ||[https://web.archive.org/web/20180620232005/https://quran.com/18/45 18:45], [https://web.archive.org/web/20180620203742/https://quran.com/54/42 54:42], [https://web.archive.org/web/20180620203738/https://quran.com/54/55 6:65]||style="text-align:center;" | A
+|-
+| {{Audio|71-al-muqaddim.ogg|71|help=no}}|| style="text-align:center;"|'''<big>ٱلْمُقَدِّمُ</big>'''
+|'''<big>\ المقدّم</big>'''
+'''<big>المقدم</big>'''
+|<big>’</big>अल-मुक़द्दिम || Al-Muqaddim|| The Expediter, He Who Brings Forward || [https://web.archive.org/web/20180620232007/https://quran.com/16/61 16:61]||style="text-align:center;" | V
+|-
+| {{Audio|72-al-muakhkhir.ogg|72|help=no}}|| style="text-align:center;"|'''<big>ٱلْمُؤَخِّرُ</big>'''
+|\ '''<big>المؤخّر</big>'''
+'''<big>المؤخر</big>'''
+|<big>’</big>अल-मु<big>’</big>अक्खिर || Al-Muʾakhkhir
+[Al-Moʾakhkhir]
+| The Delayer, He Who Puts Far Away ||[https://web.archive.org/web/20181002030816/https://quran.com/71/4 71:4]||style="text-align:center;" | V
+|-
+| {{Audio|73-al-awwal.ogg|73|help=no}}|| style="text-align:center;"|'''<big>ٱلأَوَّلُ</big>'''
+|'''<big>\ الأوّل</big>'''
+'''<big>الاول</big>'''
+|<big>’</big>अल-<big>’</big>अव्वल || Al-Awwal|| The First, The Beginning-less ||[https://web.archive.org/web/20180620231932/https://quran.com/57/3 57:3]||style="text-align:center;" | D
+|-
+| {{Audio|74-al-akhir.ogg|74|help=no}} || style="text-align:center;"|'''<big>ٱلْأَخِرُ *\ ٱلْآخِرُ</big>'''
+
+[<big>'''*'''</big> = ''शास्त्रीय लिखित रूप'']
+|'''<big>\الأخر*\ الآخر</big>'''
+'''<big>الاخر</big>'''
+
+[<big>'''*'''</big> = ''शास्त्रीय लिखित रूप'']
+|<big>’</big>अल-<big>’</big>आख़िर 
+
+| Al-Akhir */
+Al-Aakhir
+[<big>'''*'''</big> = ''शास्त्रीय लिखित रूप'']
+
+| अंतिम, अनंत ||[https://web.archive.org/web/20180620231932/https://quran.com/57/3 57:3]||style="text-align:center;" | D
+|-
+| {{Audio|75-az-zahir.ogg|75|help=no}}|| style="text-align:center;"|'''<big>ٱلْظَّـٰهِرُ *\ ٱلْظَّاهِرُ</big>'''
+
+[<big>'''*'''</big> = ''शास्त्रीय लिखित रूप'']
+|'''<big>\* الظـٰهر</big>'''
+
+'''<big>الظاهر</big>'''
+
+[<big>'''*'''</big> = ''शास्त्रीय लिखित रूप'']
+|<big>’</big>अज़-ज़ाहिर 
+| Az-Zahir/ Az-ZZahir/ Az-Zwahir
+[Az-Zaahir/
+Az-Zwaahir]
+| ज़ाहिर, सबूत, बाहय ||[https://web.archive.org/web/20180620231932/https://quran.com/57/3 57:3]||style="text-align:center;" | D
+|-
+| {{Audio|76-al-batin.ogg|76|help=no}}|| style="text-align:center;"|'''<big>ٱلْبَاطِنُ</big>'''
+|'''<big>الباطن</big>'''
+|<big>’</big>अल-बातिन 
+| Al-Batin/[Al-Baatin]
+| छुपा हुवा, बग़ैर शक्ल का, अन्तर्यामी ||[https://web.archive.org/web/20180620231932/https://quran.com/57/3 57:3]||style="text-align:center;" | D
+|-
+| {{Audio|77-al-wali.ogg |77|help=no}}|| style="text-align:center;"|'''<big>\* ٱلْوَالِى</big>'''
+
+'''<big>ٱلْوَالِي</big>'''
+
+[<big>'''*'''</big> = ''शास्त्रीय लिखित रूप'']
+
+|<big>\'''*'''</big> <big>'''الوالى'''</big>
+<big>'''الوالي'''</big>
+
+[<big>'''*'''</big> = ''शास्त्रीय लिखित रूप'']
+|<big>’</big>अल-वालि 
+| Al-Wali
+[Al-Waali]
+| The Patron, The Protecting Friend, The Friendly Lord ||[https://web.archive.org/web/20150417101416/http://quran.com/13/11 13:11]||style="text-align:center;" | I
+|-
+| {{Audio|78-al-mutaali.ogg|78|help=no}}|| style="text-align:center;"|'''<big>\* ٱلْمُتَعَالِى</big>'''
+
+'''<big>ٱلْمُتَعَالِي</big>'''
+
+[<big>'''*'''</big> = ''शास्त्रीय लिखित रूप'']
+|'''<big>\* المتعالى</big>'''
+
+'''<big>المتعالي</big>'''
+
+[<big>'''*'''</big> = ''शास्त्रीय लिखित रूप'']
+|<big>’</big>अल-मुत<big>‘</big>आलि 
+| Al-Mutaʿali
+[Al-Muta'aali]
+| The Supremely Exalted, The Most High ||[https://web.archive.org/web/20181002030716/https://quran.com/13/9 13:9]||style="text-align:center;" | D
+|-
+| {{Audio|79-al-barr.ogg|79|help=no}}|| style="text-align:center;"|'''<big>ٱلْبَرُّ</big>'''
+|'''<big>\ البرّ</big>'''
+'''<big>البر</big>'''
+
+|<big>’</big>अल-बर्र || Al-Barr|| The Good, The Beneficent ||[https://web.archive.org/web/20180620231926/https://quran.com/52/28 52:28] ||style="text-align:center;" | D
+|-
+| {{Audio|80-at-tawwab.ogg|80|help=no}}|| style="text-align:center;"|'''<big>ٱلْتَّوَّابُ</big>'''
+|'''<big>\</big>''' '''<big>التّوّاب</big>'''
+'''<big>التواب</big>'''
+|<big>’</big>अत-तव्वाब
+| At-Tawwab
+[At-Tawwaab]
+| The Ever-Returning, Ever-Relenting ||[https://web.archive.org/web/20181215171959/https://quran.com/2/128 2:128], [https://web.archive.org/web/20180324044640/https://quran.com/4/64 4:64], [https://web.archive.org/web/20180524151724/https://www.quran.com/49/12 49:12], [https://web.archive.org/web/20171016024617/https://quran.com/110/3 110:3] ||style="text-align:center;" | D
+|-
+| {{Audio|81-al-muntaqim.ogg|81|help=no}}|| style="text-align:center;"|'''<big>ٱلْمُنْتَقِمُ</big>'''
+|'''<big>المنتقم</big>'''
+|<big>’</big>अल-मुन्तकिम || Al-Muntaqim|| The Avenger ||[https://web.archive.org/web/20180620203746/https://quran.com/32/22 32:22], [https://web.archive.org/web/20180620231946/https://quran.com/43/41 43:41], [https://web.archive.org/web/20180620231907/https://quran.com/44/16 44:16]||style="text-align:center;" | P
+|-
+| {{Audio|82-al-afuw.ogg|82|help=no}} || style="text-align:center;"|'''<big>ٱلْعَفُوُّ</big>'''
+|'''<big>\ العفوّ</big>'''
+'''<big>العفو</big>'''
+|<big>’</big>अल-<big>'''‘'''</big>अफ़ुव्व 
+
+| Al-<big>'''‘'''</big>Afu
+[Al-<big>‘</big>Afou]
+| The Pardoner, The Effacer, The Forgiver ||[https://web.archive.org/web/20180613234845/https://quran.com/4/43 4:43], [https://web.archive.org/web/20180613234702/https://quran.com/4/99 4:99], [https://web.archive.org/web/20180613234651/https://quran.com/4/149 4:149], [https://web.archive.org/web/20180613234635/https://quran.com/22/60 22:60], [https://web.archive.org/web/20180613234834/https://quran.com/58/2 58:2]  ||style="text-align:center;" | V, I
+|-
+| {{Audio|83-ar-rauf.ogg|83|help=no}}|| style="text-align:center;"|'''<big>\* ٱلْرَّءُوفُ</big>'''
+
+'''<big>ٱلْرَّؤُفُ</big>'''
+
+[<big>'''*'''</big> = ''शास्त्रीय लिखित रूप'']
+|'''<big>\*</big>''' '''<big>الرّءوف</big>'''
+
+'''<big>\ الرّؤف</big>'''
+
+'''<big>\* الرءوف</big>'''
+
+'''<big>الرؤف</big>'''
+
+[<big>'''*'''</big> = ''शास्त्रीय लिखित रूप'']
+|<big>’</big>अर-र<big>’</big>ऊफ़ 
+| Ar-Ra'''’'''uf
+[Ar-Ra<big>’</big>ouf/ Ar-Raw<big>’</big>ouf]
+| The Kind, The Pitying ||  [https://web.archive.org/web/20181002023253/https://quran.com/9/117 9:117], [https://web.archive.org/web/20181001230625/https://quran.com/57/9 57:9], [https://web.archive.org/web/20181002023102/https://quran.com/59/10 59:10] ||style="text-align:center;" | I
+|-
+| {{Audio|84-malik-ul-mulk.ogg|84|help=no}}|| style="text-align:center;"|'''<big>\*</big>''' <big>'''مَـٰلِكُ ٱلْمُلْكُ'''</big>
+
+'''<big>مَالِكُ ٱلْمُلْكُ</big>'''
+
+[<big>'''*'''</big> = ''शास्त्रीय लिखित रूप'']
+
+|<big>'''\*''' '''مـٰلك الملك'''</big>
+
+'''<big>\ مالك الملك</big>'''
+
+'''<big>\* مـٰلك الملك</big>'''
+
+<big>'''مالك الملك'''</big>
+
+[<big>'''*'''</big> = ''शास्त्रीय लिखित रूप'']
+
+|मालिकु <big>ʼ</big>ल-मुल्क 
+| Malik ul-Mulk
+[Maalik ul-Mulk]
+| The Owner of all Sovereignty ||[https://web.archive.org/web/20181002022204/https://quran.com/3/26 3:26]||style="text-align:center;" | D
+|-
+| {{Audio|85-dhul-jalaal-wal-ikraam.ogg|85|help=no}}|| style="text-align:center;"|'''\'''* '''ذُو ٱلْجَلَـٰلِ وَٱلْإِكْرَامُ'''
+
+'''ذُو ٱلْجَلَالِ وَٱلْإِكْرَامُ'''
+
+['''*''' = ''classical written form'']
+|'''\* ذو الجلـٰل ولإكرام'''
+'''ذو الجلال ولإكرام'''
+
+['''*''' = ''शास्त्रीय लिखित रूप'']
+| ज़ुल-जलालि वल इकराम 
+
+| {{longitem|style=line-height:1.3em;|Zul-Jalali wal-Ikram/ Dzhul-Jalali wal-Ikram<br>[Zul-Jalaali wal-Ikraam/ Dzhul-Jalaali wal-Ikraam]}} || The Owner, Lord of Majesty and Honour ||[https://web.archive.org/web/20181002023554/https://quran.com/55/27 55:27], [https://web.archive.org/web/20181002013413/https://quran.com/55/78 55:78]||style="text-align:center;" | D
+|-
+| {{Audio|86-al-muqsit.ogg|86|help=no}}|| style="text-align:center;"|'''<big>ٱلْمُقْسِطُ</big>'''
+|'''<big>المقسط</big>'''
+|<big>’</big>अल-मुक़सित || Al-Muqsit
+[Al-Muqsitt]
+| The Equitable, The Requiter || [https://web.archive.org/web/20181002022048/https://quran.com/3/18 3:18]; al-Kafʿamī (1992:58f)||style="text-align:center;" | O
+|-
+| {{Audio|87-al-jame.ogg|87|help=no}}|| style="text-align:center;"|'''<big>ٱلْجَامِعُ</big>'''
+|'''<big>الجامع</big>'''
+|<big>’</big>अल-जामि 
+| Al-Jami<big>'''‘'''</big>/ Al-Jamie
+[Al-Jaami]
+| The Gatherer, The Unifier ||[https://web.archive.org/web/20181001212220/https://quran.com/3/9 3:9]||style="text-align:center;" | I
+|-
+| {{Audio|88-al-ghani.ogg|88|help=no}}|| style="text-align:center;"|'''<big>\* ٱلْغَنىُّ</big>'''
+
+'''<big>ٱلْغَنيُّ</big>'''
+
+['''*''' = ''शास्त्रीय लिखित रूप'']
+|'''<big>\* ّالغنى</big>'''
+'''<big>\ الغنيّ</big>'''
+
+'''<big>\* الغنى</big>'''
+
+'''<big>الغني</big>'''
+
+['''*''' = ''शास्त्रीय लिखित रूप'']
+|<big>’</big>अल-ग़निय /
+
+<big>’</big>अल-ग़नी 
+
+| Al-Ghani
+[Al-Ghaani]
+| अमीर, स्वतंत्र ||  [https://web.archive.org/web/20181001234538/https://quran.com/39/7 39:7], [https://web.archive.org/web/20181002002856/https://quran.com/47/38 47:38], [https://web.archive.org/web/20181002023208/https://quran.com/57/24 57:24] ||style="text-align:center;" | I, A, D
+|-
+| {{Audio|89-al-mughni.ogg|89|help=no}}|| style="text-align:center;"|'''<big>\* ٱلْمُغْنِىُّ</big>'''
+
+'''<big>ٱلْمُغْنِيُّ</big>'''
+
+['''*''' = ''शास्त्रीय लिखित रूप'']
+|<big>'''\* المغنىّ'''</big>
+
+<big>'''\ المغنيّ'''</big>
+
+<big>'''\* المغنى'''</big>
+
+<big>'''المغني'''</big>
+
+['''*''' = ''शास्त्रीय लिखित रूप'']
+|<big>’</big>अल-मुग़न्नी/
+
+| Al-Mughni|| फ़ायेदा देने वाला, साम्राट ||[https://web.archive.org/web/20180620232041/https://quran.com/9/28 9:28]||style="text-align:center;" | V
+|-
+| {{Audio|90-al-mani.ogg|90|help=no}}|| style="text-align:center;"|'''<big>ٱلْمَانِعُ</big>'''
+|<big>'''المانع'''</big>
+|<big>’</big>अल-मानि 
+| Al-Mani<big>'''‘'''</big>/ Al-Manie
+[Al-Maani]
+| The Withholder, The Shielder, The Defender ||See al-Kafʿamī (1992:61)||
+|-
+| {{Audio|91-ad-darr.ogg|91|help=no}} || style="text-align:center;"|'''<big>ٱلْضَّارُ</big>'''
+|'''<big>\ الضّار</big>'''
+'''<big>الضار</big>'''
+|<big>’</big>अद-दार्र/
+
+| Adh-Dharr
+[Adh-Dhaarr]
+| The Distressor, The Harmer, The Afflictor ||[https://web.archive.org/web/20181001232257/https://quran.com/6/17 6:17]; al-Kafʿamī (1992:58)||
+|-
+| {{Audio|92-an-nafi.ogg|92|help=no}}|| style="text-align:center;"|'''<big>ٱلْنَّافِعُ</big>'''
+|'''<big>\ النّافع</big>'''
+'''<big>النافع</big>'''
+|<big>’</big>अन-नफ़ी<big>'''‘'''</big>/
+
+<big>’</big>अन-नाफ़ि <big>'''‘'''</big>
+| An-Nafi<big>'''‘/'''</big> An-Nafie
+[An-Naafi<big>'''‘'''</big>/ Al-Naafie]
+| लाभकारी, अच्छा स्रोत ||[https://web.archive.org/web/20181002013122/https://quran.com/30/37 30:37]||
+|-
+| {{Audio|93-an-nur.ogg|93|help=no}}|| style="text-align:center;"|'''<big>ٱلْنُّورُ</big>'''
+|'''<big>\ النّور</big>'''
+'''<big>النور</big>'''
+|<big>’</big>अन-नूर 
+| An-Nur
+[An-Nour]
+| प्रकाश  ||[https://web.archive.org/web/20180710010318/https://quran.com/24/35 24:35]|| style="text-align:center;" | I
+|-
+| {{Audio|94-al-hadi.ogg|94|help=no}}|| style="text-align:center;"|'''<big>\* ٱلْهَادِى</big>'''
+
+'''<big>ٱلْهَادِي</big>'''
+
+['''*''' = ''शास्त्रीय लिखित रूप'']
+|'''<big>\* الهادى</big>'''
+
+'''<big>الهادي</big>'''
+
+['''*''' = ''शास्त्रीय लिखित रूप'']
+|<big>’</big>अल-हादी 
+| Al-Hadi
+[Al-Haadi]
+| मार्गदर्शक, मार्ग ||[https://web.archive.org/web/20181002012830/https://quran.com/22/54 22:54]||style="text-align:center;" | I
+|-
+| {{Audio|95-al-badi.ogg|95|help=no}}|| style="text-align:center;"|'''<big>ٱلْبَدِيعُ</big>'''
+|<big>'''البديع'''</big>
+|<big>’</big>अल-बदी 
+| Al-Badi<big>'''‘'''</big>[Al-Badiy<big>'''‘'''</big>/ Al-Badiye]
+| उत्प्रेरक, अतुलनीय, अनैतिक, सुन्दर ||[https://web.archive.org/web/20171216030825/https://quran.com/2/117 2:117], [https://web.archive.org/web/20181002000829/https://quran.com/6/101 6:101]||style="text-align:center;" | I
+|-
+| {{Audio|96-al-baqi.ogg|96|help=no}}|| style="text-align:center;"|'''<big>\* ٱلْبَاقِى</big>'''
+
+'''<big>ٱلْبَاقِي</big>'''
+
+['''*''' = ''शास्त्रीय लिखित रूप'']
+|'''<big>\* الباقى</big>'''
+
+'''<big>الباقي</big>'''
+
+['''*''' = ''शास्त्रीय लिखित रूप'']
+|<big>’</big>अल-बाक़ी/अल-बाकि 
+
+| Al-Baqi
+[Al-Baaqi]
+| अपरिवर्तनीय, अनंत, अनंत काल ||[https://web.archive.org/web/20181002023554/https://quran.com/55/27 55:27]; al-Kafʿamī (1992:64)||style="text-align:center;" | V
+|-
+| {{Audio|97-al-warith.ogg|97|help=no}}|| style="text-align:center;"|'''<big>\* ٱلْوَٰرِثُ</big>'''
+
+'''<big>ٱلْوَارِثُ</big>'''
+
+['''*''' = ''शास्त्रीय लिखित रूप'']
+|'''<big>\* الوٰرث</big>'''
+'''<big>الوارث</big>'''
+
+['''*''' = ''शास्त्रीय लिखित रूप'']
+|<big>’</big>अल-वारिथ/
+
+<big>’</big>अल-वारिस 
+| Al-Warith
+[Al-Waarith]
+| उत्तराधिकारी, सभी का प्रवेशकर्ता ||[https://web.archive.org/web/20181002023250/https://quran.com/15/23 15:23], [https://web.archive.org/web/20181215172556/https://quran.com/57/10 57:10]||style="text-align:center;" | P
+|-
+| {{Audio|98-ar-rashid.ogg|98|help=no}}|| style="text-align:center;"|'''<big>ٱلْرَّشِيدُ</big>'''
+|'''<big>\ الرّشيد</big>'''
+'''<big>الرشيد</big>'''
+|<big>’</big>अर-रशीद/
+
+<big>’</big>अर-राशिद
+| Ar-Rashid
+[Ar-Rasheed]
+| सही पथ का मार्गदर्शक ||[https://web.archive.org/web/20180615062638/https://quran.com/2/256 2:256], [https://web.archive.org/web/20181002023624/https://quran.com/72/10 72:10] ||
+|-
+| {{Audio|99-as-sabur.ogg|99|help=no}}|| style="text-align:center;"|'''<big>ٱلْصَّبُورُ</big>'''
+|'''<big>\ الصّبور</big>'''
+'''<big>الصبور</big>'''
+|<big>’</big>अस-सबूर/
+| As-Sabur
+[As-Sabour]
+| कालातीत, सब्र करने वाला ||[https://web.archive.org/web/20180906170809/https://quran.com/2/153 2:153], [https://web.archive.org/web/20181002014320/https://quran.com/3/200 3:200], [https://web.archive.org/web/20181002014226/https://quran.com/103/3 103:3]||style="text-align:center;" | I
+|-
+| colspan="8" |[<big>'''*'''</big> = ''classical calligraphic short written form'']
+|-
+| colspan="8" |{{sup|a}}{{by whom|date=अगस्त 2016}}. {{space|4}} {{sup|b}} D = Direct;{{clarify|date=अगस्त 2016}} V = from Verb; A = from Adjective or Adjectival Phrase; I = from Indefinite noun;
+
+P = from Plural noun; O = Other
+|}
+
+==इस्लामी रहस्यवाद==
+तसव्वुफ़ (अरबी : التصوف - [[सूफ़ीवाद]]) में एक परंपरा है, जिसके प्रभाव के लिए भगवान के 99 नाम एक रहस्यमय - " इस्मु अल- आज़म " या " इस्म ए आज़म " ( ٱلإسم ٱلأعظم - "सबसे बड़ा और ऊंचा नाम") को इंगित करते हैं। <ref>{{cite book |last = Schimmel |first = Annemarie | authorlink = Annemarie Schimmel |year = 1993 |title = The Mystery of Numbers |publisher = Oxford University Press |location = New York, USA |isbn = 0-19-508919-7 | page = 271|url = https://books.google.com/?id=lBIZ9PRZvPIC&pg=PA271}}</ref>  यह "अल्लाह का सबसे बड़ा नाम" कहा जाता है, "वह जिसे वह कहलाता है (प्रार्थना करता है), वह जवाब देगा।" <ref>{{cite book|title=Islam and the Bahá'í Faith|last=Momen|first=Moojan|publisher=George Ronald|year=2000|isbn=0-85398-446-8|location=Oxford, UK|page=241}} The endnote states: "[[Ibn Majah|Ibn Májah]], ''[[Sunan ibn Majah|Sunan]]'', 34. (Kitáb ad-Du'á), ch. 9, no. 3856, vol. 2, p. 1267. See also: Ad-Dárimí, ''[[Sunan al-Darimi|Sunan]]'', 23 (Fada'il al-Qur'án), ch. 15, no. 3296, vol. 2, pp. 324-5. 
+Similar statements in Shi'i tradition include: [[Muhammad Baqir Majlisi|Majlisí]], ''[[Bihar al-Anwar|Bihár al-Anwár]]'', vol. 26. p. 7."</ref>
+
+अब्दुल्ला इब्न मसूद द्वारा वर्णित एक हदीस के अनुसार, अल्लाह के कुछ नाम भी मानव जाति से छिपाए हैं। <ref>{{cite book |title=The Goodly Word: al-Kalim al-Ṭayyib |year=2003 |url=https://archive.org/details/goodlyword00taym |isbn=1-903682-15-0 |publisher=Islamic Texts Society |first=Ibn |last=Taymiyya |page=[https://archive.org/details/goodlyword00taym/page/n90 72]}}</ref> जवाशन कबीर में अरबी के 1000 से अधिक नाम सूचीबद्ध हैं (अरबी : جوشن ٱلكبير - शाब्दिक रूप से 'माहान सीना मुहाफ़िज़')।
+
+==थिओफोरिक दिए गए नाम ladka ka naam ==
+अल्लाह के अरबी नामों का उपयोग गैर-अरबी भाषी समाज समेत पूरी दुनिया में मुस्लिम संस्कृतियों में आमतौर पर उपयोग किए जाने वाले थिओफोरिक नामों के रूप में किया जाता है।
+
+जबकि अल्लाह के नाम स्वयं भगवान के लिए आरक्षित हैं और किसी व्यक्ति के दिए गए नाम के रूप में उनका उपयोग धार्मिक रूप से अनुचित माना जाता है, फिर भी अनौपचारिक नाम निश्चित लेख अल (ई) को हटाकर या अब्दु (عبد - "नौकर ' ") के नाम पर। उदाहरण के लिए, एक व्यक्ति को अल-करीम (ٱلكريم - "उदार") या अल-मलिक (ٱلملك - "राजा") नामित नहीं किया जा सकता है, लेकिन इसका नाम केवल करिम (كريم - "उदार") या मालिक (ملك) - "राजा"), साथ ही साथ अब्द उल-करीम (عبد ٱلكريم - "उदार का नौकर") या अब्द उल-मलिक (عبد ٱلملك - "राजा का नौकर")। <ref name="muslimnamesworld.com">[http://www.muslimnamesworld.com/news/information/namegiving/prohibited-muslim-names/] {{webarchive|url=https://web.archive.org/web/20140714234110/http://www.muslimnamesworld.com/news/information/namegiving/prohibited-muslim-names/|date=जुलाई 14, 2014}}</ref>
+
+यह भेद अल्लाह के नामों की पवित्रता के सम्मान से स्थापित किया गया है, जो गुणों (प्रेम, दयालुता, दया, करुणा, न्याय, शक्ति इत्यादि) को दर्शाता है, जिसे माना जाता है कि केवल ईश्वर द्वारा पूर्ण और पूर्ण ज्ञान में, जबकि मनुष्यों, सीमित प्राणियों के रूप में, मुसलमानों द्वारा केवल सीमित और सापेक्ष क्षमता में दैवीय गुणों के साथ संपन्न होने के रूप में देखा जाता है। निश्चित लेख का उपसर्ग यह इंगित करेगा कि भालू के पास विशेष गुण है, जो कि ईश्वर के लिए आरक्षित एक विशेषता है।
+
+कुरानिक कविता 3:26 को मलिक उल-मुल्क (ملك ٱلملك - "पावर ऑफ लॉर्ड" या "सभी संप्रभुता के स्वामी" के उदाहरण के साथ, व्यक्तियों के लिए दिव्य नामों का उपयोग करने की वैधता के खिलाफ सबूत के रूप में उद्धृत किया गया है):
+
+"कहो:" हे अल्लाह! ताक़त के मालिक, आप जिसे चाहे उसे शक्ती देते हैं, और आप जिसकी शक्ति छीनना चाहते उसकी शक्ती छीन लेते हैं। आप सम्मान के साथ सम्मान देना चाहते हैं उस पर कृपा करते हैं, और जिसे काम करना चाहते हैं उसे काम कर देते हैं। आपके हाथ में सब कुछ है। "वास्तव में, सभी चीजों पर आपके पास शक्ति है।" [कुरान 3:26]
+
+अब्दु से शुरू होने वाले नाम के दो हिस्सों को अलग से लिखा जा सकता है (जैसा कि पिछले उदाहरण में) या लिप्यंतरित रूप में एक के रूप में जोड़ा गया है; ऐसे मामले में, अब्दु के बाद लिखे गए स्वर को अक्सर आपके रूप में लिखा जाता है जब दो शब्द एक के रूप में लिखे जाते हैं: उदाहरण के लिए, अब्दुर-रहमान , अब्दुल-अज़ीज़ , अब्दुल-जब्बर , या यहां तक ​​कि अब्दुल्ला (عبد ٱلله - "भगवान का दास" )। (इसे अरबी केस स्वरों के साथ करना है, अंतिम यू स्वर सामान्य "उद्धरण" नामांकित / मुखर केस फॉर्म दिखा रहा है।)
+
+मुस्लिम अलौकिक नामों के उदाहरणों में शामिल हैं:
+
+* रहमान, जैसे अब्दुल रहमान अल- सुदाईस (عبد ٱلرحمان ٱلسديس) - मक्का के ग्रैंड मस्जिद के इमाम, केएसए
+* सलाम, जैसे सलाम फ़याद (फ़याज़) (سلام فياض) - फिलिस्तीनी राजनेता
+* जब्बार, जैसे करीम अब्दुल-जब्बार (كريم عبد ٱلجبار) - अमेरिकी बास्केटबाल खिलाड़ी
+* हकीम, जैसे शेरमेन "अब्दुल हाकिम" जैक्सन (عبد ٱلحكيم - ˁabdu'l-Ḥakiym ) - अमेरिकी इस्लामी अध्ययन विद्वान
+* रऊफ़, जैसे राउफ मुसाद (رؤوف مسعد) - मिस्र-सूडानी उपन्यासकार
+* मालिक, जैसे कि मालिक बिन 'अनास (ملك بن أنس) - शास्त्रीय सुन्नी मुस्लिम विद्वान जिनके बाद मालिकी स्कूल ऑफ फ़िकह नामित किया गया था
+* मुहम्मद अब्दुल मुक्तादिर ख़ान के रूप में अब्दुल मुक्तादिर (محمد عبد ٱلمقتدر خان) - भारतीय-अमेरिकी अकादमिक
+
+== इन्हें भी देखें ==
+* [[बिस्मिल्लाह|बिस्मिल्ला हिर्रहमा निर्रहीम]]
+* सहस्रनाम, भगवान के 1000 नामों की हिंदू सूचियां।
+* आर्थर सी क्लार्क की एक छोटी सी कहानी, भगवान के नौ बिलियन नाम ।
+==नाम के पढ़ने के फ़ायदे==
+* अर-रहमान
+(परोपकारी)
+जो इसको 100 बार रोज़ पढेगा उसकी स्मरणशक्ति तीव्र होगी!
+
+अल-अदल
+(न्यायीक)
+जो जुमा की रात क़ो खाने से पहले इस नाम क़ो लिखेगा, वो अल्लाह का हुक्म मानने वालों में होगा! .
+
+अल-अफुव
+(क्षमा करनेवाला)
+जो इस नाम क़ो हमेशा और लगातार पढ़ता रहेगा उसके गुनाहों में कमी होगी!
+
+अल-अहदों
+(केवल एक )
+इस नाम क़ो 1000 बार पढ़ने से कुछ राज़ खुल जाते हैं!
+
+अल आखिरो
+(सबसे आख़िर)
+जो इस नाम क़ो हमेशा पढेगा वो खुश हाल ज़िंदगी बिताएगा, और उसकी मौत भी अच्छी होगी!
+
+अल-अलिय्यु
+(सबसे बुलंद)
+इस नाम क़ो पढ़ने से क़िस्मत और यात्रा दोनों अच्छी होती है!
+
+अल-अलीमु 
+(सब जानने वाला)
+जो इस नाम क़ो पढेगा वो नूरानी होगा और नूर की तरह प्रकट भी होगा !
+
+अल-अव्वलु
+(सबसे पहला - आदि)
+इस नाम क़ो 40 लगातार दिन तक 1000 बार रोज़ पढ़ने से औलाद की प्राप्ति होगी!
+
+अल-अज़ीमु
+(सबसे महान)
+जो इस नाम क़ो बारबार पढेगा उसकी इज्ज़त बढ़ेगी!
+
+अल-अज़ीजु
+(सबसे प्रबल)
+जो इस नाम क़ो 40 बार, लगातार 40 दिन सुबह (फज्र) की नमाज़ के बाद पढ़ेगा, उसको कभी दुसरे की मदद लेने की ज़रुरत नहीं पड़ेगी!
+
+अल-बातिनु
+(सबसे छुपा हुआ)
+जो इस नाम क़ो दिन में तीन बार पढ़ेगा, वोह छुपी हुई सच्चाई क़ो देख सकेगा!
+ 
+अल-बदी
+(सबसे बेमिसाल)
+ जो इसको दिन में 70 बार पढ़ेगा वो उससे हर परेशानियां दूर रहेंगी !
+
+अल-बा'इसु
+(जी उठाने वाला)
+जो इस नाम क़ो पढ़ेगा, उसको अल्लाह का दर हमेशा बना रहेगा!
+
+अल-बाक़ी
+(सदैव रहने वाला)
+जो इस नाम क़ो सूर्योदय से पहले पढ़ेगा 100 बार पढ़ेगा वो सारे विनाशों से बचा रहेगा!
+
+अल-बर्रो
+(सब अच्छाइयों क़ो स्त्रोत)
+जो अपने बच्चे / औलाद के लिए यह नाम पढ़ेगा तो उसकी औलाद सारी बाद-किस्मती से दूर होगा!
+
+अल- बसीरु
+(सब देखने वाला)
+जो इस नाम क़ो जुमा की नमाज़ के बाद 100 बार पढ़ेगा उसको दूसरों की आँखों में सम्मान मिलेगा!
+
+अल-बासि तु
+(सबसे बढाने वाला)
+जो इसक़ो फज्र की नमाज़ के बाद 10 बार पढ़ेगा (अपने हाथ उठा कर), उसको धन की प्राप्ति होगी!.
+
+अल- फ़त्ताहु
+(सबसे पहले शुरू करने वाला)
+ जो इसक़ो पढ़ेगा उसे विजय प्राप्त होगी!.
+
+अल-  ग़फ्फ़ारु 
+(माफ़ करने वाला)
+जो इसको पढ़ेगा उसके गुनाह माफ़ किये जायेंगे!
+
+अल-ग़फ़ूरु
+(सबसे ज्यादा माफ़ी देने वाला)
+इसके पढ़ने से सर का दर्द, बुखार और निराशा दूर होती है!
+
+अल-ग़'नि य्यु 
+(सबसे अधिक आत्म-निर्भर)
+इसके पढ़ने से हमेशा संतुष्ट रहेगा और लालच नहीं होगी!
+
+अल-हादियो
+(मार्गदर्शक)
+इसके बराबर पढ़ने से आत्मिक ज्ञान की विर्धी होगी!.
+
+अल-हफीजो
+(सबसे बड़ा परिरक्षक)
+रोज़ाना इस नाम के 16 बार पढ़ने से आपदाओं से बचा रहेगा!
+
+अल-हकेमो
+(सबसे बड़ा न्यायाध्यक्ष)
+जो रोज़ाना इस नाम क़ो रात में पढ़ेगा उसपर बहुत सारे रहस्य (राज़) ज़ाहिर हो जायेंगे!
+
+अल-हकीमो
+(सबसे अधिक बुद्धिमान )
+जो इस नाम क़ो लगातार पढता रहेगा उसको काम में होने/आने वाली परेशानी से बचाव होगा!
+
+अल-हलीमो
+(सबसे अधिक धैर्य वाला)
+इस नाम क़ो एक काग़ज़ के टुकड़े में लिखकर वहाँ पर गाड़ दें जहाँ बीज बोये जाते हैं तो यह आपदाओं और विपत्ति से बचाएगा!
+
+अल-हमीदो
+(सबसे अधिक प्रशंसनीय) 
+जो इस नाम क़ो पढ़ेगा उएसे प्यार और तारीफ़ (प्यार और शोहरत) मिलेगा!
+
+अल-हक्क़ो
+(सबसे सच)
+जो इस नाम क़ो पढ़ेगा वो कुछ भी नहीं ग़ायब होगा!.
+
+अल-हसीबो
+(सबसे बेहतर अनुमान लगाने वाला)
+जो इस नाम क़ो 70 बार सात दिन और रात में पढ़े, लेकिन जुमरात से शुरू करे, और 71वीं बार में "हबी'अल'लाह उल हसीब" पढ़ेगा, वोह सारे हसद-जलन और डकैती से महफूज़ रहेगा!
+ 
+अल-हैय्य
+(सबसे ज्यादा जीवित रहने वाला)
+जो इसे पढ़ेगा उसे लम्बी उम्र की प्राप्ति होगी!.
+
+अल-जामेओ
+(सबसे अधिक जमा करने वाला)
+जो इसे पढ़ेगा उसे उसकी खोई हुई वस्तु मिल जायेगी!.
+
+अल-जब्बारो
+(अप्रतिरोध्य बल वाला)
+इस नाम क़ो पढ़ने से हिंसा, क्रूरता और कठीनाई से बचाव मिलता है!
+
+अल-जलीलो
+(सबसे प्रभावशाली)
+जो इस नाम क़ो एक काग़ज़ पर कस्तूरी और केसर से लिखे, फिर इसे ऐसे बर्तन में धोये जो चीनी-निट्टी का बना हो और उसे पिये तो लोग उसमे आदर और श्रधा का भाव रखेंगे.
+
+अल-कबीरो
+(सबसे ज़्यादा बड़ा)
+जो इस नाम क़ो 100 बार पढ़ेगा उसे सम्मान मिलेगा!
+
+अल-करीमो
+(सबसे ज़्यादा उदार):
+जो इस नाम क़ो पढ़ेगा उसे इस संसार में सम्मान मिलेगा!
+
+अल-ख़बीरो
+(सबसे ज़्यादा बाख़बर)
+जो इस नाम क़ो बराबर पढ़ेगा उसे बहुत जल्दी बुरी आदतों से छुटकारा मिलेगा!
+
+अल-ख़ाफ़ेज़ो
+(सिर्फ और सिर्फ वोह)
+इस नाम क़ो 3 दिन रोजा रखने के बाद अगर किसी सभा में 70,000 बार पढ़ा जाए तो दुश्मनों से छुटकारा मिलेगा!
+
+अल-ख़ालिक़ो
+(विधाता)
+इस नाम क़ो रात में पढ़ने से एक फ़रिश्ते का निर्माण होता है!
+
+अल-बा'रेओ
+(विकसित करने वाला)
+ईन दोनों नाम क़ो 21 बार पढ़ने से गर्भवती महिला क़ो बच्चा जन'ने में आसानी होती है!
+
+अल-मुसव्विरो
+(सबसे अच्छा आकार देने वाला)
+
+अल-लतीफो
+( सबसे सूक्ष्म)
+इस नाम क़ो 2 रक्'अत नमाज़ पढ़ने के बाद 100 बार पढ़ने से उसकी इच्छा की पूर्ती होती है!
+
+अल-माजेदो
+( सबसे आलीशान)
+जो इस नाम क़ो पढ़ेगा उसका दिल प्रबुद्ध (समाज की आधुनिकतावादी अपेक्छाओं के बेहतर जानकार) होगा!
+
+अल-मजीदो
+(सबसे शानदार)
+जो इस नाम क़ो पढ़ेगा उसे यश की प्राप्ति होगी!
+
+अल-म'लेको
+(सबसे सार्वभौम प्रभु)
+जो इस नाम क़ो बराबर पढ़ेगा उसे दूसरों से इज्ज़त और सम्मान मिलेगा!
+
+मालेकुल-मुल्क
+(संप्रभुता का अनंत स्वामी)
+ जो इस नाम क़ो बराबर पढ़ेगा उसे आदर और मान मिलेगा!
+
+अल-मानेओ
+(बचाने वाला)
+जो इस नाम क़ो पढ़ेगा उसका पारिवारिक जीवन सुखी होगा!
+
+अल-मोतीनो
+( सबसे अटल )
+जो इस नाम क़ो बराबर पढ़ेगा उसे सारे दुखों से छुटकारा मिलेगा!
+
+अल-मो'अ'ख़ेरो
+(सबसे ज़्यादा मोहलत देने वाला)
+ जो इस नाम क़ो 100 बार पढ़ेगा तो उसे अल्लाह का प्रेम बढ़ने में मदद मिलेगी!
+
+
+
+अल-मुग़'नियो
+(समृद्ध बनाने वाला)
+जो इस नाम क़ो 10 बार 10 लगातार जुमा क़ो पढ़ेगा वो आत्मनिर्भर होगा!
+
+अल-मो'हय्मिन
+(बचाने वाला)
+जो इस नाम क़ो वुज़ू करके पढ़ेगा तो उसकी अंतर-आत्मा चमकदार होगी!
+
+अल-मोहसियो
+(धैर्य वाला)
+जो इस नाम क़ो 1000 बार पढ़ेगा तो उसे क़यामत के दिन आसानी होगी!
+
+अल-मोहियी
+(जीवन देने वाला)
+ इस नाम क़ो पढ़ने से भारी बोझ में मदद मिलती है!
+ 
+अल-मुरीद
+(सुधारनेवाला)
+इस नाम क़ो 70 बार पढ़ने से खोया हुआ व्यक्ती सुरक्षित लौट आता है!
+
+अल-मो-ईज़'ज़ो
+(इज्ज़त देने वाला)
+इस नाम क़ो 140 बार इशा की नमाज़ के बाद पढ़ने से दूसरों की नज़र में गरिमा की प्राप्ति होती है!
+
+अल-मो'जीबो
+(उत्तरदायी)
+इस नाम क़ो पढ़ने से दुआ क़बूल होती है!
+
+अल-मो'मेनीन
+(आस्था का संरक्षक)
+इस नाम क़ो पढ़ने से किसी भी नुकसान से बचाव होता है!
+
+अल-मोमीतो
+(मौत के निर्माता)
+इस नाम क़ो पढ़ने से दुश्मनों से निजात मिलती है!
+
+अल-मून'त'क़ेमो
+(बदला लेनेवाला)
+इस नाम क़ो बराबर पढ़ने से दुश्मनों पर कामयाबी हासिल होती है!
+
+अल-मुक़द'देमो
+(जल्दी करनेवाला)
+इस नाम क़ो जंग के मैदान में पढ़ने से बहुत मदद मिलती है!
+
+अल-मोक़ीतो
+(देखभाल करनेवाला)
+ अगर इस नाम क़ो पढ़ कर एक ग्लास पानी में फूंक कर किसी बच्चे क़ो पिलाने से उसके बुरे चाल-चलन अच्छे हो जाते हैं!
+
+अल-मोक़ीस्तो
+(न्यायसंगत वाला)
+इस नाम क़ो पढ़ने से किसी भी शैतानी नुकसान से निजात मिलती है!
+
+अल-मुक़'त'देरो
+(सबसे शक्तिमान)
+इस नाम क़ो पढ़ने से सच्चाई जाने में आसानी होती है!
+
+अल-मुता-आली
+(सबसे उच्च)
+इस नाम क़ो बराबर पढ़ने से भगवान् की कृपा होती है!
+
+अल-मुताक्ब्बेरो
+(सबसे प्रभावशाली)
+इस नाम क़ो सम्भोग करने से पहले पढ़ने पर उसे आशीर्वाद के साथ एक धार्मिक बच्चे की प्राप्ति होती है!
+
+अल-मुज़िल्लो
+(सबसे बे-इज्ज़त करनेवाला)
+इस नाम क़ो 75 बार पढ़ने से हसद और जलन से बचा जा सकता है!
+
+अल-नाफ़े-ओ
+(सबसे मेहरबान)
+इस नाम क़ो 4 लगातार दिन पढ़ने से किसी भी नुक़सान से बचा जा सकता है!
+
+अल-नूरो
+(सबसे प्रकाशित)
+इस नाम क़ो पढ़ने से आंतरिक प्रकाश उत्पन्न होता है!
+
+अल-क़ाबेज़ो
+(सबसे जकड़ने वाला)
+जो इस नाम क़ो 50 खाने की चीज़ों (जैसे फल, रोटी इत्यादि) पर ४० दिन तक लिखेगा उसे पर्याप्त जीविका मिलेगी!
+
+अल-क़ादेरो
+(सबसे लायक़)
+इस नाम क़ो बराबर पढ़ने से उसके ख्वाहिश पूरी होती है!
+
+अल-क़ह'हारो
+(सबको वश में करने वाला)
+इस नाम क़ो पढ़ने से सांसारिक लोभ से मुक्ती और उसको आंतरिक शांति की प्राप्ति होती है!
+
+अल-क़वी'ओ
+(सबसे बलवान)
+अगर इस नाम क़ो इस कारण पढ़े की उसके दुश्मन उसे नुक़सान न पहुंचाएं, तो वो दुश्मनों से बचा रहेगा!
+
+अल-क़'युमो
+(स्वयं निर्वाह करनेवाला)
+इस नाम क़ो पढ़ने से किसी भी प्रकार की असावधानी से बचा जा सकता है!
+
+अल-क़ुद'दुसो
+(सबसे पवित्र)
+इस नाम क़ो रोज़ाना 100 बार पढ़ने से किसी भी प्रकार की चिंता मुक्त हुआ जा सकता है!
+
+अर-राफ़े'ओ
+(सबसे ज़्यादा सराहने वाला)
+इस नाम क़ो रोज़ाना 100 बार सुबह और शाम में पढ़ने से धनी और सम्मानित हुआ जा सकता है!
+
+अर-रहीमो
+(सबसे ज़्यादा मेहरबान)
+इस नाम क़ो 7 बार पढ़ने से अल्लाह की सुरक्षा मिलते है!
+
+अर-रक़ीबो
+(सबकुछ देखने वाला)
+इस नाम क़ो 7 बार पढ़ने से अल्लाह की सुरक्षा मिलते है!
+
+अर-रशीदो
+(सही राह का मार्गदर्शक)
+इस नाम क़ो मगरिब और इशा की नमाज़ के बीच 1000 बार पढ़ने से कोई भी परेशानी दूर होती है!
+
+अर-र'उफ़ो
+(सबसे ज़्यादा तरस करनेवाला)
+इस नाम क़ो पढ़ने से भगवान् का आशीर्वाद मिलता है!
+
+अर-रज़'ज़ा'क़ो
+(सबसे ज़्यादा देने वाला )
+इस नाम क़ो पढ़ने से भगवान् की तरफ से जीविका मिलती है!
+
+अस-सबूरो
+(सबसे ज़्यादा धैर्य वाला)
+इस नाम क़ो 3000 बार पढ़ने से किसी भी प्रकार की समस्या का समाधान हो जाता है!
+
+अस-सलामो
+(शांती का स्त्रोत)
+अगर किसी बीमार व्यक्ति क़ो यह नाम 160 बार पढ़ कर फूंका जाए तो वोह स्वास्थ्य/स्वस्थ हो जाता है!
+
+अस-स'मदो
+(सदा बाक़ी रहने वाला)
+इस नाम क़ो बराबर पढ़ने से ज़रुरत के समय मदद मिलती है!
+
+अस-समी'ओ
+(सबकुछ सुनने वाला)
+ज़ुहर की नमाज़ के बाद किसी से बोले या बात-चीत किये बगैर अगर यह नाम 100 बार पढ़ा जाए तो अल्लाह उसकी ख्वाहिश क़ो पूरी करता है!
+
+अश-शहीदों
+(सबकुछ का गवाह)
+जो इस नाम क़ो पढ़ेगा, उसे आज्ञाकारी औलाद की प्राप्ति होगी!
+
+अश-शकुरो
+(सराहने लायक़)
+इसको 41 बार पढ़ने से निराशा और उदासी दूर होती है!
+
+अत-ताव्वाबो
+(तौबा क़बूल करने वाला)
+जो इस नाम क़ो बराबर पढ़ेगा उसकी तौबा क़बूल होगी!
+
+अल-वाली
+(नियंत्रक)
+इस नाम क़ो पढ़ कर अपने घर में फूंकने से, घर किसी भी प्रकार के खतरे से मुक्त हो जाता है!
+
+अल-वलियो
+(मित्रों क़ो बचाने वाला)
+इसको पढ़ने वाला व्यक्ति एक सुरक्षित व्यक्ति होगा!
+
+अल-वुदूदो
+(प्यार करने वाला)
+इस नाम क़ो खाना खाने से पहले 1000 बार पढ़ने से दो व्यक्ती के बीच समझौता करने में आसानी होती है!
+
+अल-वहाबो
+(प्रदान करने वाला)
+इस नाम क़ो 2 रक्'अत नमाज़ के बाद 100 बार पढ़ने से सारी दुआ क़बूल होती है!
+
+अल-वाहेदो
+(अद्वितीय)
+जो इस नाम क़ो अकेली और शांत जगह पर पढ़ेगा तो वो किसी भी प्रकार के भय और मायाजाल से मुक्त होगा!
+
+अल-वाजेदो
+(खोजने वाला)
+जो इस नाम क़ो पढ़ेगा उसके दिल की समृद्धि में विकास होगा!
+
+अल-वकीलो
+(यक़ीन के लायक़)
+जो इस नाम क़ो पढ़ेगा उसको लम्बी उम्र नसीब होगी!
+
+अल-वारेसो
+(सुप्रीम उत्तराधिकारी)
+जो इस नाम क़ो पढ़ेगा उसको लम्बी उम्र नसीब होगी!
+
+अल-वासे'ओ
+(सभी को गले लगाने वाला)
+यह नाम ग़रीबी और निर्धनता क़ो हटाने में मदद करता है!
+ 
+अल-ज़ाहिर
+(प्रकट करनेवाला)
+जो इस नाम क़ो जुमा की नमाज़ के बाद 15 बार पढ़ेगा, उसका दिल नूर से भर जाएगा!
+ 
+अल-ज़ार्र
+(संकट देने वाला)
+जो इस नाम क़ो पढ़ेगा उसको ऊंचा दर्जा मिलेगा!
+ 
+अल-ज़ुल जलाल वल इकराम
+(महिमा और इनाम का मालिक) जो इस नाम क़ो बराबर पढ़ेगा तो उसको अच्छे धन की प्राप्ति होगी!
+
+== सन्दर्भ ==
+{{सन्दर्भ}}
+== बाहरी कड़ियाँ ==
+{{commons category|Names of God in Islam}}
+
+* [https://web.archive.org/web/20130820074740/http://www.academia.edu/3108263/George_Grigore_Al-Rahman_al-Rahim_Problems_of_Interpretation_and_Translation_Revue_Roumaine_de_Linguistique_XXXVIII_4._1993 Al-Rahman al-Rahim. Problems of Interpretation and Translation]
+* Richard Shelquist, [https://web.archive.org/web/20120503222342/http://wahiduddin.net/words/wazifa.htm The Beautiful Names of Allah (wahiduddin.net)]
+* [https://web.archive.org/web/20120418223306/http://www.qul.org.au/the-holy-quran/asma-ul-husna 99 Names of Allah (ul.org.au)]
+* [https://web.archive.org/web/20180503112552/http://www.arthafez.com/GALLERY/99NAMESOFALLAH/index.html Oil paintings of all the 99 names of Allah].
+
+
+[[श्रेणी:इस्लाम]]
+[[श्रेणी:अल्लाह]]
+[[श्रेणी:इस्लाम-संबंधी सूचियाँ]]

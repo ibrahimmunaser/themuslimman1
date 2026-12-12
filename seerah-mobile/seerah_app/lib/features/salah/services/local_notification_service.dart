@@ -11,6 +11,7 @@ import 'package:shared_preferences/shared_preferences.dart';
 import 'package:timezone/timezone.dart' as tz;
 
 import '../models/salah_prayer.dart';
+import '../models/scheduled_reminder.dart';
 import '../models/voluntary_prayer_times.dart';
 import '../utils/app_strings.dart';
 import 'app_guard_service.dart';
@@ -68,10 +69,9 @@ class SalahNotificationPayload {
       final map = jsonDecode(raw) as Map<String, dynamic>;
       return SalahNotificationPayload(
         type: map['type'] as String? ?? typePrayer,
-        prayer:
-            map['prayer'] == null
-                ? null
-                : SalahPrayer.fromName(map['prayer'] as String),
+        prayer: map['prayer'] == null
+            ? null
+            : SalahPrayer.fromName(map['prayer'] as String),
         duaPersonId: map['duaPersonId'] as String?,
         voluntary: map['voluntary'] as String?,
         topicId: map['topicId'] as String?,
@@ -142,6 +142,7 @@ abstract class NotificationScheduler {
     bool audible = true,
     bool vibrate = false,
     bool playsAthan = false,
+    DateTime? visibleUntil,
   });
 
   /// A gentle follow-up while the prayer window is still open (missed-prayer
@@ -153,6 +154,7 @@ abstract class NotificationScheduler {
     required bool callStyle,
     bool audible = true,
     bool vibrate = false,
+    DateTime? visibleUntil,
   });
 
   /// Safety notification fired only if the app never refreshed its schedule
@@ -173,6 +175,7 @@ abstract class NotificationScheduler {
     bool callStyle = false,
     bool audible = true,
     bool vibrate = false,
+    DateTime? visibleUntil,
   });
 
   /// Opt-in "du'a for loved ones" reminder; tapping it opens the timed du'a
@@ -286,6 +289,15 @@ class LocalNotificationService implements NotificationScheduler {
   ]) : _plugin = plugin ?? FlutterLocalNotificationsPlugin(),
        _appGuard = appGuard ?? AppGuardService(),
        _incomingCallAlarm = incomingCallAlarm ?? IncomingCallAlarmService();
+
+  /// See [IncomingCallAlarmService.listenForPendingCall].
+  void listenForPendingIncomingCall(void Function() onPending) =>
+      _incomingCallAlarm.listenForPendingCall(onPending);
+
+  /// Whether the Android 14+ full-screen-intent permission is actually
+  /// granted. Separate from notification permission and from overlay.
+  Future<bool> canUseFullScreenIntent() =>
+      _incomingCallAlarm.canUseFullScreenIntent();
 
   /// Whether "Display over other apps" is granted — without it, the primary
   /// reminder can only force-launch via the ordinary full-screen-intent
@@ -497,17 +509,15 @@ class LocalNotificationService implements NotificationScheduler {
     }
   }
 
-  AndroidFlutterLocalNotificationsPlugin? get _androidImpl =>
-      _plugin
-          .resolvePlatformSpecificImplementation<
-            AndroidFlutterLocalNotificationsPlugin
-          >();
+  AndroidFlutterLocalNotificationsPlugin? get _androidImpl => _plugin
+      .resolvePlatformSpecificImplementation<
+        AndroidFlutterLocalNotificationsPlugin
+      >();
 
-  IOSFlutterLocalNotificationsPlugin? get _iosImpl =>
-      _plugin
-          .resolvePlatformSpecificImplementation<
-            IOSFlutterLocalNotificationsPlugin
-          >();
+  IOSFlutterLocalNotificationsPlugin? get _iosImpl => _plugin
+      .resolvePlatformSpecificImplementation<
+        IOSFlutterLocalNotificationsPlugin
+      >();
 
   /// If the app was launched by tapping a notification (or an action on
   /// one), returns its payload and the action that launched it.
@@ -583,11 +593,106 @@ class LocalNotificationService implements NotificationScheduler {
 
   // -------------------------------------------------------------- scheduling
 
+  /// How long the shade keeps this reminder: until [until], which is when
+  /// the next prayer window begins. Null leaves it up until the user
+  /// clears it. Android only; the timer starts when the reminder appears.
+  int? _shadeTimeout(DateTime shownAt, DateTime? until) {
+    if (until == null) return null;
+    final ms = until.difference(shownAt).inMilliseconds;
+    if (ms < 1000) return null;
+    return ms;
+  }
+
+  /// Ids of reminders currently in the shade, so a reschedule can put the
+  /// current prayer back after it clears the old batch.
+  Future<Set<int>> shownNotificationIds() async {
+    try {
+      final shown = await _plugin.getActiveNotifications();
+      return {
+        for (final notification in shown)
+          if (notification.id != null) notification.id!,
+      };
+    } catch (e) {
+      debugPrint('Active notifications could not be read: $e');
+      return {};
+    }
+  }
+
+  /// Puts a reminder back in the shade without sounding or opening the call
+  /// again. Used when the one on screen is still the current prayer.
+  Future<void> reshowQuietReminder({
+    required int id,
+    required ReminderKind kind,
+    required SalahPrayer prayer,
+    VoluntaryPrayer? voluntary,
+    required DateTime visibleUntil,
+  }) async {
+    final timeout = _shadeTimeout(DateTime.now(), visibleUntil);
+    if (timeout == null) return;
+    final isDuha = voluntary == VoluntaryPrayer.duha;
+    final title = switch (kind) {
+      ReminderKind.followUp => translateSalah(
+        salahLang,
+        AppStrings.followUpTitle,
+      ),
+      ReminderKind.voluntary => translateSalah(
+        salahLang,
+        isDuha ? AppStrings.duhaReminderTitle : AppStrings.qiyamReminderTitle,
+      ),
+      ReminderKind.snooze => translateSalah(salahLang, AppStrings.snoozeTitle),
+      _ => translateSalah(salahLang, AppStrings.notificationTitle),
+    };
+    final body = switch (kind) {
+      ReminderKind.followUp => translateSalah(
+        salahLang,
+        AppStrings.followUpBody(prayer.displayName),
+      ),
+      ReminderKind.voluntary => translateSalah(
+        salahLang,
+        isDuha ? AppStrings.duhaReminderBody : AppStrings.qiyamReminderBody,
+      ),
+      ReminderKind.snooze => translateSalah(
+        salahLang,
+        AppStrings.snoozeBody(prayer.displayName),
+      ),
+      _ => translateSalah(
+        salahLang,
+        AppStrings.prayerEnteredBody(prayer.displayName),
+      ),
+    };
+    final payload = kind == ReminderKind.voluntary
+        ? SalahNotificationPayload(
+            type: SalahNotificationPayload.typeVoluntary,
+            voluntary: voluntary?.name,
+          ).encode()
+        : SalahNotificationPayload(
+            type: kind == ReminderKind.followUp || kind == ReminderKind.snooze
+                ? SalahNotificationPayload.typeSnooze
+                : SalahNotificationPayload.typePrayer,
+            prayer: prayer,
+          ).encode();
+    await _plugin.show(
+      id,
+      title,
+      body,
+      kind == ReminderKind.voluntary
+          ? _voluntaryDetails(timeoutAfter: timeout)
+          : _prayerDetails(
+              callStyle: false,
+              audible: false,
+              vibrate: false,
+              timeoutAfter: timeout,
+            ),
+      payload: payload,
+    );
+  }
+
   NotificationDetails _prayerDetails({
     required bool callStyle,
     bool audible = true,
     bool vibrate = false,
     bool withActions = true,
+    int? timeoutAfter,
   }) {
     // A channel keeps the sound and vibration it was created with, so beep,
     // vibrate, and silent each have their own. On the full screen the
@@ -603,10 +708,9 @@ class LocalNotificationService implements NotificationScheduler {
         channelDescription: prayerChannelDescription,
         importance: Importance.max,
         priority: Priority.max,
-        category:
-            callStyle
-                ? AndroidNotificationCategory.call
-                : AndroidNotificationCategory.reminder,
+        category: callStyle
+            ? AndroidNotificationCategory.call
+            : AndroidNotificationCategory.reminder,
         // Platform-compliant call-style presentation: shows over the lock
         // screen / as heads-up where the user has allowed it.
         fullScreenIntent: callStyle,
@@ -617,25 +721,25 @@ class LocalNotificationService implements NotificationScheduler {
             : null,
         enableVibration: vibrate,
         ticker: translateSalah(salahLang, 'Prayer time'),
+        timeoutAfter: timeoutAfter,
         audioAttributesUsage: callStyle
             ? AudioAttributesUsage.notificationRingtone
             : AudioAttributesUsage.notification,
-        actions:
-            withActions
-                ? [
-                  AndroidNotificationAction(
-                    actionPrayNow,
-                    translateSalah(salahLang, AppStrings.prayNow),
-                    showsUserInterface: true,
-                    cancelNotification: true,
-                  ),
-                  AndroidNotificationAction(
-                    actionDecline,
-                    translateSalah(salahLang, AppStrings.declineLabel),
-                    cancelNotification: true,
-                  ),
-                ]
-                : null,
+        actions: withActions
+            ? [
+                AndroidNotificationAction(
+                  actionPrayNow,
+                  translateSalah(salahLang, AppStrings.prayNow),
+                  showsUserInterface: true,
+                  cancelNotification: true,
+                ),
+                AndroidNotificationAction(
+                  actionDecline,
+                  translateSalah(salahLang, AppStrings.declineLabel),
+                  cancelNotification: true,
+                ),
+              ]
+            : null,
       ),
       iOS: DarwinNotificationDetails(
         presentAlert: true,
@@ -662,27 +766,30 @@ class LocalNotificationService implements NotificationScheduler {
     bool audible = true,
     bool vibrate = false,
     bool playsAthan = false,
+    DateTime? visibleUntil,
   }) async {
-    final title =
-        (!kIsWeb && Platform.isIOS)
-            ? translateSalah(salahLang, AppStrings.incomingCallTitle)
-            : translateSalah(salahLang, AppStrings.notificationTitle);
+    final title = (!kIsWeb && Platform.isIOS)
+        ? translateSalah(salahLang, AppStrings.incomingCallTitle)
+        : translateSalah(salahLang, AppStrings.notificationTitle);
     try {
       await _zonedSchedule(
         id: id,
         title: title,
-        body: translateSalah(salahLang, AppStrings.prayerEnteredBody(prayer.displayName)),
+        body: translateSalah(
+          salahLang,
+          AppStrings.prayerEnteredBody(prayer.displayName),
+        ),
         scheduledAt: scheduledAt,
         details: _prayerDetails(
           callStyle: callStyle,
           audible: audible,
           vibrate: vibrate,
+          timeoutAfter: _shadeTimeout(scheduledAt, visibleUntil),
         ),
-        payload:
-            SalahNotificationPayload(
-              type: SalahNotificationPayload.typePrayer,
-              prayer: prayer,
-            ).encode(),
+        payload: SalahNotificationPayload(
+          type: SalahNotificationPayload.typePrayer,
+          prayer: prayer,
+        ).encode(),
       );
       // App Guard (Android only; a no-op elsewhere — see AppGuardService):
       // arms the native 15-minute "cover guarded apps" window for the exact
@@ -749,22 +856,26 @@ class LocalNotificationService implements NotificationScheduler {
     required bool callStyle,
     bool audible = true,
     bool vibrate = false,
+    DateTime? visibleUntil,
   }) async {
     await _zonedSchedule(
       id: id,
       title: translateSalah(salahLang, AppStrings.followUpTitle),
-      body: translateSalah(salahLang, AppStrings.followUpBody(prayer.displayName)),
+      body: translateSalah(
+        salahLang,
+        AppStrings.followUpBody(prayer.displayName),
+      ),
       scheduledAt: scheduledAt,
       details: _prayerDetails(
         callStyle: callStyle,
         audible: audible,
         vibrate: vibrate,
+        timeoutAfter: _shadeTimeout(scheduledAt, visibleUntil),
       ),
-      payload:
-          SalahNotificationPayload(
-            type: SalahNotificationPayload.typeSnooze,
-            prayer: prayer,
-          ).encode(),
+      payload: SalahNotificationPayload(
+        type: SalahNotificationPayload.typeSnooze,
+        prayer: prayer,
+      ).encode(),
     );
   }
 
@@ -780,10 +891,9 @@ class LocalNotificationService implements NotificationScheduler {
       scheduledAt: scheduledAt,
       // Plain notification: no call presentation, no Answer/Decline actions.
       details: _prayerDetails(callStyle: false, withActions: false),
-      payload:
-          const SalahNotificationPayload(
-            type: SalahNotificationPayload.typeRefresh,
-          ).encode(),
+      payload: const SalahNotificationPayload(
+        type: SalahNotificationPayload.typeRefresh,
+      ).encode(),
     );
   }
 
@@ -795,8 +905,10 @@ class LocalNotificationService implements NotificationScheduler {
     bool callStyle = false,
     bool audible = true,
     bool vibrate = false,
+    DateTime? visibleUntil,
   }) async {
     final isDuha = prayer == VoluntaryPrayer.duha;
+    final timeout = _shadeTimeout(scheduledAt, visibleUntil);
     await _zonedSchedule(
       id: id,
       title: translateSalah(
@@ -813,8 +925,9 @@ class LocalNotificationService implements NotificationScheduler {
               callStyle: callStyle,
               audible: audible,
               vibrate: vibrate,
+              timeoutAfter: timeout,
             )
-          : _voluntaryDetails(),
+          : _voluntaryDetails(timeoutAfter: timeout),
       payload: SalahNotificationPayload(
         type: SalahNotificationPayload.typeVoluntary,
         voluntary: prayer.name,
@@ -837,11 +950,10 @@ class LocalNotificationService implements NotificationScheduler {
       body: body,
       scheduledAt: scheduledAt,
       details: _duaDetails(fullScreen: fullScreen),
-      payload:
-          SalahNotificationPayload(
-            type: SalahNotificationPayload.typeDua,
-            duaPersonId: personId,
-          ).encode(),
+      payload: SalahNotificationPayload(
+        type: SalahNotificationPayload.typeDua,
+        duaPersonId: personId,
+      ).encode(),
     );
     // Direct-launch alarm (Android only; see IncomingCallAlarmService):
     // force-foregrounds the app at this same moment when overlay permission
@@ -879,10 +991,7 @@ class LocalNotificationService implements NotificationScheduler {
       ).encode(),
     );
     if (fullScreen) {
-      await _incomingCallAlarm.scheduleMyself(
-        id: id,
-        triggerAt: scheduledAt,
-      );
+      await _incomingCallAlarm.scheduleMyself(id: id, triggerAt: scheduledAt);
     }
   }
 
@@ -936,10 +1045,9 @@ class LocalNotificationService implements NotificationScheduler {
         priority: Priority.high,
         playSound: true,
         enableVibration: true,
-        category:
-            fullScreen
-                ? AndroidNotificationCategory.call
-                : AndroidNotificationCategory.reminder,
+        category: fullScreen
+            ? AndroidNotificationCategory.call
+            : AndroidNotificationCategory.reminder,
         fullScreenIntent: fullScreen,
         visibility: NotificationVisibility.public,
       ),
@@ -947,10 +1055,9 @@ class LocalNotificationService implements NotificationScheduler {
         presentAlert: true,
         presentSound: true,
         presentBanner: true,
-        interruptionLevel:
-            fullScreen
-                ? InterruptionLevel.timeSensitive
-                : InterruptionLevel.active,
+        interruptionLevel: fullScreen
+            ? InterruptionLevel.timeSensitive
+            : InterruptionLevel.active,
       ),
     );
   }
@@ -958,7 +1065,7 @@ class LocalNotificationService implements NotificationScheduler {
   /// Heads-up banner for Duha and Qiyam. The row still decides sound,
   /// vibration, and the call screen. This channel only makes the
   /// notification appear at the top.
-  NotificationDetails _voluntaryDetails() {
+  NotificationDetails _voluntaryDetails({int? timeoutAfter}) {
     return NotificationDetails(
       android: AndroidNotificationDetails(
         voluntaryChannelId,
@@ -969,6 +1076,7 @@ class LocalNotificationService implements NotificationScheduler {
         category: AndroidNotificationCategory.reminder,
         visibility: NotificationVisibility.public,
         ticker: translateSalah(salahLang, 'Prayer time'),
+        timeoutAfter: timeoutAfter,
       ),
       iOS: DarwinNotificationDetails(
         presentAlert: true,
@@ -999,6 +1107,7 @@ class LocalNotificationService implements NotificationScheduler {
     String? userTimezone,
     bool windowStillOpen = true,
     DateTime? fireAt,
+    DateTime? visibleUntil,
   }) async {
     TimezoneService.ensureInitialized();
     tz.Location zone;
@@ -1007,28 +1116,27 @@ class LocalNotificationService implements NotificationScheduler {
     } catch (_) {
       zone = tz.local;
     }
-    final fireAtZoned =
-        fireAt != null
-            ? tz.TZDateTime.from(fireAt, zone)
-            : tz.TZDateTime.now(zone).add(Duration(minutes: minutes));
+    final fireAtZoned = fireAt != null
+        ? tz.TZDateTime.from(fireAt, zone)
+        : tz.TZDateTime.now(zone).add(Duration(minutes: minutes));
     final id = notificationIdFor(prayer, fireAtZoned, snooze: true);
     await _zonedSchedule(
       id: id,
-      title:
-          windowStillOpen
-              ? translateSalah(salahLang, AppStrings.snoozeTitle)
-              : translateSalah(salahLang, AppStrings.genericReminderTitle),
-      body:
-          windowStillOpen
-              ? translateSalah(salahLang, AppStrings.snoozeBody(prayer.displayName))
-              : translateSalah(salahLang, AppStrings.genericReminderBody),
+      title: windowStillOpen
+          ? translateSalah(salahLang, AppStrings.snoozeTitle)
+          : translateSalah(salahLang, AppStrings.genericReminderTitle),
+      body: windowStillOpen
+          ? translateSalah(salahLang, AppStrings.snoozeBody(prayer.displayName))
+          : translateSalah(salahLang, AppStrings.genericReminderBody),
       scheduledAt: fireAtZoned,
-      details: _prayerDetails(callStyle: callStyle),
-      payload:
-          SalahNotificationPayload(
-            type: SalahNotificationPayload.typeSnooze,
-            prayer: prayer,
-          ).encode(),
+      details: _prayerDetails(
+        callStyle: callStyle,
+        timeoutAfter: _shadeTimeout(fireAtZoned, visibleUntil),
+      ),
+      payload: SalahNotificationPayload(
+        type: SalahNotificationPayload.typeSnooze,
+        prayer: prayer,
+      ).encode(),
     );
     return id;
   }
@@ -1049,10 +1157,9 @@ class LocalNotificationService implements NotificationScheduler {
         body,
         scheduledAt,
         details,
-        androidScheduleMode:
-            exact
-                ? AndroidScheduleMode.exactAllowWhileIdle
-                : AndroidScheduleMode.inexactAllowWhileIdle,
+        androidScheduleMode: exact
+            ? AndroidScheduleMode.exactAllowWhileIdle
+            : AndroidScheduleMode.inexactAllowWhileIdle,
         payload: payload,
       );
     } on PlatformException catch (e) {
@@ -1142,11 +1249,10 @@ class LocalNotificationService implements NotificationScheduler {
       translateSalah(salahLang, AppStrings.notificationTitle),
       translateSalah(salahLang, AppStrings.testNotificationBody),
       _prayerDetails(callStyle: true),
-      payload:
-          const SalahNotificationPayload(
-            type: SalahNotificationPayload.typeTest,
-            prayer: SalahPrayer.dhuhr,
-          ).encode(),
+      payload: const SalahNotificationPayload(
+        type: SalahNotificationPayload.typeTest,
+        prayer: SalahPrayer.dhuhr,
+      ).encode(),
     );
   }
 
@@ -1265,13 +1371,12 @@ Future<void> notificationActionBackground(NotificationResponse response) async {
     // reconciliation/cancellation agrees with the foreground app about
     // which channel (AlarmKit vs local) carries each persisted primary.
     final alarmKit = (!kIsWeb && Platform.isIOS) ? IosAlarmKitService() : null;
-    final scheduler =
-        alarmKit != null
-            ? IosHybridNotificationScheduler(
-              notifications: service,
-              alarmKit: alarmKit,
-            )
-            : service;
+    final scheduler = alarmKit != null
+        ? IosHybridNotificationScheduler(
+            notifications: service,
+            alarmKit: alarmKit,
+          )
+        : service;
     await performDecline(
       prefs: prefs,
       notificationService: service,

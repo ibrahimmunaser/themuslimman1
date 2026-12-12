@@ -162,29 +162,33 @@ class ImanHeartPainter extends CustomPainter {
         canvas.drawPath(
           _liquid(box, surface - wave * 1.1, wave * 0.9, ripple + 0.5),
           Paint()
-            ..color = Color.lerp(accentLight, white, 0.45)!
-                .withValues(alpha: 0.80),
+            ..color = Color.lerp(
+              accentLight,
+              white,
+              0.45,
+            )!.withValues(alpha: 0.80),
         );
       }
       final liquid = _liquid(box, surface, wave, ripple);
       canvas.drawPath(
         liquid,
         Paint()
-          ..shader = LinearGradient(
-            begin: Alignment.topCenter,
-            end: Alignment.bottomCenter,
-            colors: glass
-                ? [
-                    Color.lerp(accentLight, white, 0.15)!,
-                    accentLight,
-                    accent,
-                  ]
-                : [accentLight, accent, accentDark],
-          ).createShader(
-            glass
-                ? Rect.fromLTRB(box.left, surface, box.right, bottom)
-                : box,
-          ),
+          ..shader =
+              LinearGradient(
+                begin: Alignment.topCenter,
+                end: Alignment.bottomCenter,
+                colors: glass
+                    ? [
+                        Color.lerp(accentLight, white, 0.15)!,
+                        accentLight,
+                        accent,
+                      ]
+                    : [accentLight, accent, accentDark],
+              ).createShader(
+                glass
+                    ? Rect.fromLTRB(box.left, surface, box.right, bottom)
+                    : box,
+              ),
       );
     }
     if (glass) {
@@ -259,8 +263,7 @@ class ImanHeart extends StatefulWidget {
   State<ImanHeart> createState() => _ImanHeartState();
 }
 
-class _ImanHeartState extends State<ImanHeart>
-    with TickerProviderStateMixin {
+class _ImanHeartState extends State<ImanHeart> with TickerProviderStateMixin {
   final _service = ImanHeartService.instance;
 
   /// One beat each time the heart gains.
@@ -309,14 +312,11 @@ class _ImanHeartState extends State<ImanHeart>
   /// Empties the heart on screen when the day changes while it is showing.
   void _scheduleMidnight() {
     _midnight?.cancel();
-    _midnight = Timer(
-      _service.untilMidnight + const Duration(seconds: 1),
-      () {
-        if (!mounted) return;
-        _service.refresh();
-        _scheduleMidnight();
-      },
-    );
+    _midnight = Timer(_service.untilMidnight + const Duration(seconds: 1), () {
+      if (!mounted) return;
+      _service.refresh();
+      _scheduleMidnight();
+    });
   }
 
   void _onHeart() {
@@ -573,7 +573,9 @@ class _MiniHeartsPainter extends CustomPainter {
   void _heart(Canvas canvas, Offset center, double width, double alpha) {
     if (alpha <= 0.01 || width <= 0.5) return;
     canvas.drawPath(
-      imanHeartPath(Rect.fromCenter(center: center, width: width, height: width)),
+      imanHeartPath(
+        Rect.fromCenter(center: center, width: width, height: width),
+      ),
       Paint()..color = color.withValues(alpha: alpha.clamp(0.0, 1.0)),
     );
   }
@@ -601,7 +603,10 @@ class _MiniHeartsPainter extends CustomPainter {
           side * s * (0.42 + b * 0.36) +
           math.sin((p + c) * math.pi * 2) * s * 0.06;
       final y = center.dy + s * (0.42 - p * (1.0 + d * 0.35));
-      final alpha = math.sin(p * math.pi) * (0.35 + level * 0.5);
+      // Full opacity at the peak of each heart's rise; it only fades at the
+      // very start/end of its path (sin(p*pi) still shapes that fade-in and
+      // fade-out), never dimmed by how full the big heart is.
+      final alpha = math.sin(p * math.pi);
       _heart(canvas, Offset(x, y), s * (0.09 + c * 0.09), alpha);
     }
 
@@ -613,14 +618,13 @@ class _MiniHeartsPainter extends CustomPainter {
         final a = _scatter[base];
         final b = _scatter[base + 1];
         // Fan out over the top half.
-        final angle =
-            math.pi * (1.08 + (i + a * 0.6) / _burstCount * 0.84);
+        final angle = math.pi * (1.08 + (i + a * 0.6) / _burstCount * 0.84);
         final reach = s * (0.55 + b * 0.55) * out;
         final at =
             center +
             Offset(math.cos(angle) * reach, math.sin(angle) * reach) -
             Offset(0, s * 0.25 * burst);
-        _heart(canvas, at, s * (0.12 + a * 0.10), (1 - burst) * 0.95);
+        _heart(canvas, at, s * (0.12 + a * 0.10), 1 - burst);
       }
     }
   }

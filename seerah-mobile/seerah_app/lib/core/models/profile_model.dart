@@ -16,13 +16,13 @@ class ProfileModel {
   });
 
   factory ProfileModel.fromJson(Map<String, dynamic> json) => ProfileModel(
-        id: json['id'] as String,
-        displayName: json['displayName'] as String,
-        avatar: json['avatar'] as String?,
-        isDefault: json['isDefault'] as bool? ?? false,
-        isActive: json['isActive'] as bool? ?? false,
-        partsStudied: json['partsStudied'] as int? ?? 0,
-      );
+    id: json['id'] as String,
+    displayName: json['displayName'] as String,
+    avatar: json['avatar'] as String?,
+    isDefault: json['isDefault'] as bool? ?? false,
+    isActive: json['isActive'] as bool? ?? false,
+    partsStudied: json['partsStudied'] as int? ?? 0,
+  );
 
   ProfileModel copyWith({
     String? id,
@@ -31,15 +31,14 @@ class ProfileModel {
     bool? isDefault,
     bool? isActive,
     int? partsStudied,
-  }) =>
-      ProfileModel(
-        id: id ?? this.id,
-        displayName: displayName ?? this.displayName,
-        avatar: avatar ?? this.avatar,
-        isDefault: isDefault ?? this.isDefault,
-        isActive: isActive ?? this.isActive,
-        partsStudied: partsStudied ?? this.partsStudied,
-      );
+  }) => ProfileModel(
+    id: id ?? this.id,
+    displayName: displayName ?? this.displayName,
+    avatar: avatar ?? this.avatar,
+    isDefault: isDefault ?? this.isDefault,
+    isActive: isActive ?? this.isActive,
+    partsStudied: partsStudied ?? this.partsStudied,
+  );
 }
 
 class ProfilesState {

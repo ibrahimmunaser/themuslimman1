@@ -3,7 +3,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:seerah_app/features/salah/models/dua.dart';
 import 'package:seerah_app/features/salah/screens/dua_card_screen.dart';
-import 'package:seerah_app/features/salah/widgets/fit_content.dart';
+import 'package:seerah_app/features/salah/widgets/dua_ameen_heart.dart';
 
 const _reading = 'Hasbunallahu wa ni\'mal-wakil.';
 const _meaning = 'Allah is sufficient for us.';
@@ -88,8 +88,8 @@ void main() {
           expect(find.byType(Scrollable), findsNothing, reason: why);
 
           // The reading, the meaning and the source are all on screen, above
-          // the Ameen button.
-          final ameen = tester.getRect(find.text('Ameen'));
+          // the Ameen heart.
+          final ameen = tester.getRect(find.byType(DuaAmeenHeart));
           for (final text in [_reading, _meaning, _source]) {
             final rect = tester.getRect(find.textContaining(text).first);
             expect(rect.top, greaterThanOrEqualTo(0), reason: '$why $text');
@@ -125,15 +125,67 @@ void main() {
     );
   });
 
-  testWidgets('the Arabic sits close to the context, not far below it', (
+  testWidgets('the reading leads, the hint sits right under the heart', (
     tester,
   ) async {
     addTearDown(tester.view.reset);
     await _pump(tester, _dua(1), size: const Size(390, 844));
+    final arabic = tester.getRect(find.textContaining('حَسْبُنَا').first);
+    final reading = tester.getRect(find.textContaining(_reading));
+    final meaning = tester.getRect(find.textContaining(_meaning));
     final note = tester.getRect(
       find.text('Believers said this when they were warned.'),
     );
-    final arabic = tester.getRect(find.textContaining('حَسْبُنَا').first);
-    expect(arabic.top - note.bottom, lessThan(60));
+    final source = tester.getRect(find.text(_source));
+    final heart = tester.getRect(find.byType(DuaAmeenHeart));
+    final hint = tester.getRect(find.byType(DuaHeartHint));
+
+    // Arabic, reading, meaning, note, source, heart, hint: in that order,
+    // with short, even gaps. The note and the source are one block.
+    final order = [arabic, reading, meaning, note, source, heart, hint];
+    for (var i = 1; i < order.length; i++) {
+      expect(order[i].top, greaterThanOrEqualTo(order[i - 1].top));
+    }
+    expect(reading.top - arabic.bottom, lessThan(22));
+    expect(meaning.top - reading.bottom, lessThan(26));
+    expect(note.top - meaning.bottom, lessThan(28));
+    expect(source.top - note.bottom, lessThan(22));
+    expect(hint.top - heart.bottom, lessThan(12));
+    expect(heart.top - source.bottom, lessThan(36));
+    // The room left over is split above the Arabic and below the hint,
+    // so a short du'a does not leave it all above the tabs.
+    final above = arabic.top;
+    final below = 844 - hint.bottom;
+    expect(above, greaterThan(24));
+    expect(below, greaterThan(24));
+    expect(below / above, inInclusiveRange(0.5, 1.8));
+    expect(find.text('Tap to continue · Hold to speed up'), findsOneWidget);
+  });
+
+  testWidgets('a du\'a with no narration does not keep that gap', (
+    tester,
+  ) async {
+    addTearDown(tester.view.reset);
+    tester.view.physicalSize = const Size(390, 844);
+    tester.view.devicePixelRatio = 1;
+    await tester.pumpWidget(const SizedBox());
+    await tester.pumpWidget(
+      ProviderScope(
+        child: MaterialApp(
+          home: DuaCardScreen(
+            people: const [],
+            seconds: 30,
+            vibrationEnabled: false,
+            countsForHeart: false,
+            forYourself: _dua(1),
+          ),
+        ),
+      ),
+    );
+    await tester.pump(const Duration(milliseconds: 100));
+    final meaning = tester.getRect(find.textContaining(_meaning));
+    final source = tester.getRect(find.text(_source));
+    expect(source.top - meaning.bottom, lessThan(24));
+    expect(tester.takeException(), isNull);
   });
 }

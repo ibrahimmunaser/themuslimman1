@@ -1,0 +1,30 @@
+Kembali
+Pengaturan
+Masjid sering menyesuaikan waktu azan beberapa menit. Bandingkan dengan jadwal masjid Anda dan atur selisih tiap salat di sini (dalam menit).
+Subuh
+0
+Zuhur
+0
+Asar
+0
+Magrib
+0
+Isya
+0
+Pengingat
+Notifikasi
+Aktif — pengingat dapat sampai kepada Anda. Simbol setiap salat memilih jenisnya.
+Tampilkan di atas aplikasi lain
+Aktif — «Allah memanggil» muncul sendiri saat waktu salat masuk. Ketuk untuk meninjau di setelan sistem.
+Suara azan
+Azan 1 — dipakai saat salat diatur ke azan
+Salat
+Tab 1 dari 5
+Al-Qur'an
+Tab 2 dari 5
+Doa
+Tab 3 dari 5
+Seerah
+Tab 4 dari 5
+Akun
+Tab 5 dari 5

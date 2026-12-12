@@ -27,22 +27,29 @@ void main() {
       addTearDown(tester.view.reset);
       final key = GlobalKey();
       await tester.pumpWidget(
-        ProviderScope(overrides: [courseLangProvider.overrideWith((ref) => CourseLangNotifier.fixed('en'))], child: MaterialApp(
-          home: RepaintBoundary(
-            key: key,
-            child: Scaffold(
-              body: PrayerCallScene(
-                prayerLabel: duha ? 'Duha' : 'Qiyam',
-                supportingLine: 'Come to prayer.',
-                palette: duha ? PrayerPalette.duha : PrayerPalette.qiyam,
-                duha: duha,
-                qiyam: !duha,
-                onAnswer: () {},
-                onDecline: () {},
+        ProviderScope(
+          overrides: [
+            courseLangProvider.overrideWith(
+              (ref) => CourseLangNotifier.fixed('en'),
+            ),
+          ],
+          child: MaterialApp(
+            home: RepaintBoundary(
+              key: key,
+              child: Scaffold(
+                body: PrayerCallScene(
+                  prayerLabel: duha ? 'Duha' : 'Qiyam',
+                  supportingLine: 'Come to prayer.',
+                  palette: duha ? PrayerPalette.duha : PrayerPalette.qiyam,
+                  duha: duha,
+                  qiyam: !duha,
+                  onAnswer: () {},
+                  onDecline: () {},
+                ),
               ),
             ),
           ),
-        )),
+        ),
       );
       // Let the sun finish coming up.
       await tester.pump(const Duration(seconds: 10));

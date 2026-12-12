@@ -67,3 +67,9 @@ yarn-error.log*
 *.tsbuildinfo
 next-env.d.ts
 .env*.local
+
+# large build artifacts / scratch APKs (never commit)
+qa-crawl/*.apk
+qa-crawl/**/*.apk
+*.apk
+!**/android/app/src/**/*.apk

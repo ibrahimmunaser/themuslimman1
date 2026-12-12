@@ -78,9 +78,7 @@ class _CertificateScreenState extends ConsumerState<CertificateScreen> {
       if (mounted) {
         final lang = ref.read(courseLangProvider);
         ScaffoldMessenger.of(context).showSnackBar(
-          SnackBar(
-            content: Text(t(lang, 'couldNotShareCertificate')),
-          ),
+          SnackBar(content: Text(t(lang, 'couldNotShareCertificate'))),
         );
       }
     } finally {
@@ -99,7 +97,10 @@ class _CertificateScreenState extends ConsumerState<CertificateScreen> {
     // plan. activeProfile.displayName is always populated and correctly
     // resolves to the account holder's own name for individual plans too
     // (see dashboard_screen.dart for the same reasoning).
-    final activeProfile = ref.watch(profilesProvider).valueOrNull?.activeProfile;
+    final activeProfile = ref
+        .watch(profilesProvider)
+        .valueOrNull
+        ?.activeProfile;
 
     return Scaffold(
       backgroundColor: AppColors.background,
@@ -201,7 +202,7 @@ class _CertificateScreenState extends ConsumerState<CertificateScreen> {
                               : Icons.lock_outline_rounded,
                           color: isEarned
                               ? AppColors.gold
-                              : AppColors.textMuted,
+                              : AppColors.textReadable,
                           size: 38,
                         ),
                       ),
@@ -235,7 +236,9 @@ class _CertificateScreenState extends ConsumerState<CertificateScreen> {
                         Divider(color: AppColors.border),
                         const SizedBox(height: 16),
                         Text(
-                          activeProfile?.displayName ?? auth.user?.name ?? t(lang, 'student'),
+                          activeProfile?.displayName ??
+                              auth.user?.name ??
+                              t(lang, 'student'),
                           style: TextStyle(
                             color: AppColors.textPrimary,
                             fontSize: 22,
@@ -245,7 +248,9 @@ class _CertificateScreenState extends ConsumerState<CertificateScreen> {
                         ),
                         const SizedBox(height: 6),
                         Text(
-                          tv(lang, 'hasSuccessfullyCompleted', {'n': PARTS.length}),
+                          tv(lang, 'hasSuccessfullyCompleted', {
+                            'n': PARTS.length,
+                          }),
                           style: TextStyle(
                             color: AppColors.textSecondary,
                             fontSize: 13,
@@ -275,7 +280,11 @@ class _CertificateScreenState extends ConsumerState<CertificateScreen> {
                             ),
                           )
                         : const AdaptiveShareIcon(size: 18),
-                    label: Text(_sharing ? t(lang, 'preparingEllipsis') : t(lang, 'shareCertificate')),
+                    label: Text(
+                      _sharing
+                          ? t(lang, 'preparingEllipsis')
+                          : t(lang, 'shareCertificate'),
+                    ),
                     style: OutlinedButton.styleFrom(
                       foregroundColor: AppColors.gold,
                       side: BorderSide(color: AppColors.gold),
@@ -316,7 +325,10 @@ class _CertificateScreenState extends ConsumerState<CertificateScreen> {
                 // requirement is coverage-based (pass 70+ of the quizzes),
                 // so the wording says exactly that to avoid contradicting
                 // the 80% pass bar shown when actually taking a quiz.
-                label: tv(lang, 'passQuizForNParts', {'req': _kRequiredQuizPct, 'n': PARTS.length}),
+                label: tv(lang, 'passQuizForNParts', {
+                  'req': _kRequiredQuizPct,
+                  'n': PARTS.length,
+                }),
                 current: quizzesPassed,
                 required: (_kRequiredParts * _kRequiredQuizPct / 100).ceil(),
                 met: meetsQuiz,
@@ -336,7 +348,7 @@ class _CertificateScreenState extends ConsumerState<CertificateScreen> {
                     children: [
                       Icon(
                         Icons.info_outline_rounded,
-                        color: AppColors.textMuted,
+                        color: AppColors.textReadable,
                         size: 20,
                       ),
                       const SizedBox(width: 12),
@@ -360,7 +372,7 @@ class _CertificateScreenState extends ConsumerState<CertificateScreen> {
                     onPressed: () => context.go('/course'),
                     style: ElevatedButton.styleFrom(
                       backgroundColor: AppColors.gold,
-                      foregroundColor: Colors.black,
+                      foregroundColor: AppColors.onGold,
                       padding: const EdgeInsets.symmetric(vertical: 14),
                       shape: RoundedRectangleBorder(
                         borderRadius: BorderRadius.circular(12),
@@ -423,7 +435,7 @@ class _RequirementRow extends StatelessWidget {
             children: [
               Icon(
                 icon,
-                color: met ? AppColors.success : AppColors.textMuted,
+                color: met ? AppColors.success : AppColors.textReadable,
                 size: 18,
               ),
               const SizedBox(width: 10),
@@ -450,7 +462,7 @@ class _RequirementRow extends StatelessWidget {
                     child: Text(
                       '$current / $required${suffix != null ? " $suffix" : ""}',
                       style: TextStyle(
-                        color: AppColors.textMuted,
+                        color: AppColors.textReadable,
                         fontSize: 13,
                       ),
                     ),

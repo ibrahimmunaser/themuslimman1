@@ -51,10 +51,9 @@ void main() {
       isTrue,
     );
     expect(await progress.selectedVerses(QuranSelectionSurface.full), {'2:1'});
-    expect(
-      await progress.selectedVerses(QuranSelectionSurface.scroll),
-      {'1:1'},
-    );
+    expect(await progress.selectedVerses(QuranSelectionSurface.scroll), {
+      '1:1',
+    });
     final afterDeselect = await progress.statsFor(QuranStatsPeriod.today);
     expect(afterDeselect.versesRead, 2);
     expect(afterDeselect.hasanat, hasanat * 2);
@@ -67,10 +66,9 @@ void main() {
       1,
     );
     expect(await progress.selectedVerses(QuranSelectionSurface.full), isEmpty);
-    expect(
-      await progress.selectedVerses(QuranSelectionSurface.scroll),
-      {'1:1'},
-    );
+    expect(await progress.selectedVerses(QuranSelectionSurface.scroll), {
+      '1:1',
+    });
 
     expect(
       await progress.clearSelection(

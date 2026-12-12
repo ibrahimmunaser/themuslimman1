@@ -264,8 +264,7 @@ class _TasbeehScreenState extends ConsumerState<TasbeehScreen>
                       key: const ValueKey('tasbeeh-reset'),
                       icon: Icons.refresh_rounded,
                       label: t(lang, 'tasbeehReset'),
-                      onPressed:
-                          state.count > 0 || state.completedRounds > 0
+                      onPressed: state.count > 0 || state.completedRounds > 0
                           ? () => _reset(lang)
                           : null,
                     ),
@@ -431,9 +430,7 @@ class _Counter extends StatelessWidget {
     final complete = state.isComplete;
     final rounds = state.completedRounds;
 
-    final hint = complete
-        ? t(lang, 'tasbeehCompleted')
-        : t(lang, 'tapToCount');
+    final hint = complete ? t(lang, 'tasbeehCompleted') : t(lang, 'tapToCount');
     final below = complete
         ? t(lang, 'tasbeehNextRound')
         : rounds > 0
@@ -751,7 +748,17 @@ class _DhikrSheet extends StatelessWidget {
                                 style: TextStyle(
                                   fontSize: 13.5,
                                   fontStyle: FontStyle.italic,
-                                  color: AppColors.gold,
+                                  color: AppColors.readableOn(
+                                    selected
+                                        ? Color.alphaBlend(
+                                            AppColors.gold.withValues(
+                                              alpha: 0.12,
+                                            ),
+                                            AppColors.surface,
+                                          )
+                                        : AppColors.background,
+                                    AppColors.gold,
+                                  ),
                                 ),
                               ),
                             ],
@@ -906,6 +913,50 @@ class _GoalSheet extends StatelessWidget {
   }
 }
 
+/// Keeps only digits, and writes the Arabic-Indic, Persian, Devanagari and
+/// Bengali ones as 0-9. The goal sheet shows its numbers in those digits, so a
+/// phone keyboard in the same language may type them; `digitsOnly` would
+/// silently drop every one.
+class AsciiDigitsFormatter extends TextInputFormatter {
+  @override
+  TextEditingValue formatEditUpdate(
+    TextEditingValue oldValue,
+    TextEditingValue newValue,
+  ) {
+    final out = StringBuffer();
+    var cursor = newValue.selection.baseOffset;
+    var kept = 0;
+    final text = newValue.text;
+    for (var i = 0; i < text.length; i++) {
+      final unit = text.codeUnitAt(i);
+      int? digit;
+      if (unit >= 0x30 && unit <= 0x39) {
+        digit = unit - 0x30;
+      } else if (unit >= 0x0660 && unit <= 0x0669) {
+        digit = unit - 0x0660;
+      } else if (unit >= 0x06F0 && unit <= 0x06F9) {
+        digit = unit - 0x06F0;
+      } else if (unit >= 0x0966 && unit <= 0x096F) {
+        digit = unit - 0x0966;
+      } else if (unit >= 0x09E6 && unit <= 0x09EF) {
+        digit = unit - 0x09E6;
+      }
+      if (digit == null) {
+        if (i < cursor) cursor--;
+        continue;
+      }
+      out.write(digit);
+      kept++;
+    }
+    final result = out.toString();
+    cursor = cursor.clamp(0, kept);
+    return TextEditingValue(
+      text: result,
+      selection: TextSelection.collapsed(offset: cursor),
+    );
+  }
+}
+
 class _NumberDialog extends StatefulWidget {
   final String lang;
   final int initial;
@@ -917,9 +968,13 @@ class _NumberDialog extends StatefulWidget {
 }
 
 class _NumberDialogState extends State<_NumberDialog> {
-  late final TextEditingController _text = TextEditingController(
-    text: widget.initial > 0 ? '${widget.initial}' : '',
-  );
+  late final TextEditingController _text =
+      TextEditingController(text: widget.initial > 0 ? '${widget.initial}' : '')
+        ..selection = TextSelection(
+          baseOffset: 0,
+          // Select the current goal so typing replaces it instead of appending.
+          extentOffset: widget.initial > 0 ? '${widget.initial}'.length : 0,
+        );
 
   int? get _value {
     final n = int.tryParse(_text.text.trim());
@@ -963,7 +1018,7 @@ class _NumberDialogState extends State<_NumberDialog> {
         textAlign: TextAlign.center,
         textDirection: TextDirection.ltr,
         maxLength: 4,
-        inputFormatters: [FilteringTextInputFormatter.digitsOnly],
+        inputFormatters: [AsciiDigitsFormatter()],
         onChanged: (_) => setState(() {}),
         onSubmitted: (_) => _submit(),
         cursorColor: AppColors.gold,

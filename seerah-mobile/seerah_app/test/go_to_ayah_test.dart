@@ -40,19 +40,11 @@ SurahContent _surah({
   );
 }
 
-SurahContent _baqarah() => _surah(
-  number: 2,
-  name: 'Al-Baqarah',
-  count: 286,
-  revelation: 'Medinan',
-);
+SurahContent _baqarah() =>
+    _surah(number: 2, name: 'Al-Baqarah', count: 286, revelation: 'Medinan');
 
-SurahContent _ikhlas() => _surah(
-  number: 112,
-  name: 'Al-Ikhlas',
-  count: 4,
-  revelation: 'Meccan',
-);
+SurahContent _ikhlas() =>
+    _surah(number: 112, name: 'Al-Ikhlas', count: 4, revelation: 'Meccan');
 
 Widget _app(String lang, SurahContent content) {
   return ProviderScope(
@@ -76,7 +68,11 @@ Widget _app(String lang, SurahContent content) {
   );
 }
 
-Future<void> _open(WidgetTester tester, String lang, SurahContent content) async {
+Future<void> _open(
+  WidgetTester tester,
+  String lang,
+  SurahContent content,
+) async {
   tester.view.physicalSize = const Size(400, 640);
   tester.view.devicePixelRatio = 1;
   addTearDown(tester.view.reset);
@@ -90,7 +86,10 @@ Future<void> _jump(WidgetTester tester, String digits) async {
   await tester.tap(find.byKey(const ValueKey('go-to-ayah')));
   await tester.pump();
   await tester.pump(const Duration(milliseconds: 50));
-  await tester.enterText(find.byKey(const ValueKey('go-to-ayah-field')), digits);
+  await tester.enterText(
+    find.byKey(const ValueKey('go-to-ayah-field')),
+    digits,
+  );
   await tester.tap(find.byKey(const ValueKey('go-to-ayah-go')));
   await tester.pump();
   await tester.pump(const Duration(milliseconds: 50));
@@ -103,7 +102,12 @@ void main() {
   });
 
   test('the new labels exist in every language', () {
-    const keys = ['goToAyah', 'goToAyahHint', 'goToAyahRange', 'goToAyahInvalid'];
+    const keys = [
+      'goToAyah',
+      'goToAyahHint',
+      'goToAyahRange',
+      'goToAyahInvalid',
+    ];
     for (final key in keys) {
       final seen = <String>{};
       for (final option in kCourseLangOptions) {
@@ -121,7 +125,10 @@ void main() {
     tester,
   ) async {
     await _open(tester, 'en', _baqarah());
-    expect(find.text(tq('en', 'goToAyahRange', {'from': 1, 'to': 286})), findsNothing);
+    expect(
+      find.text(tq('en', 'goToAyahRange', {'from': 1, 'to': 286})),
+      findsNothing,
+    );
 
     await _jump(tester, '1');
     expect(find.byKey(const ValueKey('ayah-highlight-1')), findsOneWidget);
@@ -143,13 +150,18 @@ void main() {
       find.text(tq('en', 'goToAyahInvalid', {'from': 1, 'to': 286})),
       findsOneWidget,
     );
-    expect(find.text(tq('en', 'goToAyahRange', {'from': 1, 'to': 286})), findsOneWidget);
+    expect(
+      find.text(tq('en', 'goToAyahRange', {'from': 1, 'to': 286})),
+      findsOneWidget,
+    );
     // The reader did not move to a verse that does not exist.
     expect(find.byKey(const ValueKey('ayah-highlight-286')), findsNothing);
     expect(tester.takeException(), isNull);
   });
 
-  testWidgets('after switching surahs the range is the new surah', (tester) async {
+  testWidgets('after switching surahs the range is the new surah', (
+    tester,
+  ) async {
     await _open(tester, 'en', _baqarah());
     await _jump(tester, '286');
     expect(find.byKey(const ValueKey('ayah-highlight-286')), findsOneWidget);
@@ -160,7 +172,10 @@ void main() {
       find.text(tq('en', 'goToAyahInvalid', {'from': 1, 'to': 4})),
       findsOneWidget,
     );
-    expect(find.text(tq('en', 'goToAyahRange', {'from': 1, 'to': 4})), findsOneWidget);
+    expect(
+      find.text(tq('en', 'goToAyahRange', {'from': 1, 'to': 4})),
+      findsOneWidget,
+    );
 
     await tester.enterText(find.byKey(const ValueKey('go-to-ayah-field')), '4');
     await tester.tap(find.byKey(const ValueKey('go-to-ayah-go')));
@@ -176,7 +191,9 @@ void main() {
     await tester.pump();
     await tester.pump(const Duration(milliseconds: 50));
     expect(
-      Directionality.of(tester.element(find.byKey(const ValueKey('go-to-ayah-field')))),
+      Directionality.of(
+        tester.element(find.byKey(const ValueKey('go-to-ayah-field'))),
+      ),
       TextDirection.rtl,
     );
     expect(find.text(tq('ar', 'goToAyah')), findsWidgets);

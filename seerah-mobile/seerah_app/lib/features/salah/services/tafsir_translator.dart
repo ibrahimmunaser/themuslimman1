@@ -96,7 +96,10 @@ class TafsirTranslator {
     if (target == null || !_prewarming.add(lang)) return;
     () async {
       try {
-        for (final code in [TranslateLanguage.english.bcpCode, target.bcpCode]) {
+        for (final code in [
+          TranslateLanguage.english.bcpCode,
+          target.bcpCode,
+        ]) {
           if (!await _manager.isModelDownloaded(code)) {
             await _manager.downloadModel(code, isWifiRequired: false);
           }

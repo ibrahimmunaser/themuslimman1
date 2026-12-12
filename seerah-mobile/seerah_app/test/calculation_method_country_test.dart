@@ -51,21 +51,24 @@ void main() {
   });
 
   test('the ISO code wins over a translated country name', () {
-    expect(
-      method('Indonésie', code: 'ID'),
-      CalculationMethodOption.kemenag,
-    );
+    expect(method('Indonésie', code: 'ID'), CalculationMethodOption.kemenag);
     expect(method('États-Unis', code: 'US'), CalculationMethodOption.isna);
   });
 
   test('a known country without its own method uses Muslim World League', () {
     expect(method('Germany'), CalculationMethodOption.muslimWorldLeague);
-    expect(method('Anywhere', code: 'DE'), CalculationMethodOption.muslimWorldLeague);
+    expect(
+      method('Anywhere', code: 'DE'),
+      CalculationMethodOption.muslimWorldLeague,
+    );
   });
 
   test('the ISO code picks the method over a translated country name', () {
     expect(method('France', code: 'AE'), CalculationMethodOption.dubai);
-    expect(method('Anywhere', code: 'GB'), CalculationMethodOption.moonsightingCommittee);
+    expect(
+      method('Anywhere', code: 'GB'),
+      CalculationMethodOption.moonsightingCommittee,
+    );
   });
 
   AsrMethod? asr(String? country, {String? code}) =>

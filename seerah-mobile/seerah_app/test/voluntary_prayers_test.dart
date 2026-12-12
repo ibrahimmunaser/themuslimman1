@@ -30,10 +30,7 @@ void main() {
       final duha = service.duhaFor(s, day)!;
 
       final dhuhr = day.timeFor(SalahPrayer.dhuhr);
-      expect(
-        dhuhr.difference(duha.end),
-        PrayerTimeService.duhaEndBeforeDhuhr,
-      );
+      expect(dhuhr.difference(duha.end), PrayerTimeService.duhaEndBeforeDhuhr);
       // Sunrise is between Fajr and Dhuhr, so Duha starts after Fajr.
       expect(duha.start.isAfter(day.timeFor(SalahPrayer.fajr)), isTrue);
       expect(duha.start.isBefore(duha.end), isTrue);
@@ -64,9 +61,9 @@ void main() {
       final date = DateTime(2026, 1, 15);
       final q = service.qiyamForNight(s, date)!;
 
-      final maghrib = service.calculateForDate(s, date).timeFor(
-        SalahPrayer.maghrib,
-      );
+      final maghrib = service
+          .calculateForDate(s, date)
+          .timeFor(SalahPrayer.maghrib);
       final fajrNext = service
           .calculateForDate(s, DateTime(2026, 1, 16))
           .timeFor(SalahPrayer.fajr);
@@ -153,10 +150,7 @@ void main() {
         if (v.hasDuha) expect(v.duhaStart!.isBefore(v.duhaEnd!), isTrue);
         if (v.hasQiyam) {
           expect(v.qiyamStart!.isBefore(v.qiyamEnd!), isTrue);
-          expect(
-            v.qiyamEnd!.difference(v.qiyamStart!).inHours,
-            lessThan(12),
-          );
+          expect(v.qiyamEnd!.difference(v.qiyamStart!).inHours, lessThan(12));
         }
       }
     });

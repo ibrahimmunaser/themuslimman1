@@ -1,4 +1,4 @@
-﻿import 'package:flutter/rendering.dart';
+import 'package:flutter/rendering.dart';
 import 'package:flutter/widgets.dart';
 
 /// Lays [child] out so it always fits the space it is given, without
@@ -30,7 +30,7 @@ class FitContent extends SingleChildRenderObjectWidget {
 
 class RenderFitContent extends RenderBox
     with RenderObjectWithChildMixin<RenderBox> {
-  RenderFitContent({required double minScale}) : _minScale = minScale;
+  RenderFitContent({required this._minScale});
 
   double _minScale;
   set minScale(double value) {

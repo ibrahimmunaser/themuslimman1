@@ -98,17 +98,14 @@ class GuardApp extends StatelessWidget {
   Widget build(BuildContext context) {
     return MaterialApp(
       debugShowCheckedModeBanner: false,
-      builder:
-          (context, child) => Consumer(
-            builder:
-                (context, ref, _) => Directionality(
-                  textDirection:
-                      isRtlCourseLang(ref.watch(courseLangProvider))
-                          ? TextDirection.rtl
-                          : TextDirection.ltr,
-                  child: child!,
-                ),
-          ),
+      builder: (context, child) => Consumer(
+        builder: (context, ref, _) => Directionality(
+          textDirection: isRtlCourseLang(ref.watch(courseLangProvider))
+              ? TextDirection.rtl
+              : TextDirection.ltr,
+          child: child!,
+        ),
+      ),
       theme: AppTheme.light(),
       home: const GuardShieldScreen(),
     );
@@ -128,6 +125,7 @@ class GuardShieldScreen extends StatefulWidget {
 
 class _GuardShieldScreenState extends State<GuardShieldScreen> {
   SalahPrayer? _prayer;
+
   /// Shown under "Allah Is Calling" — a real prayer name, or a neutral
   /// "Prayer" label when the native side passed a non-prayer string (e.g.
   /// the "Test" demo window).
@@ -178,9 +176,10 @@ class _GuardShieldScreenState extends State<GuardShieldScreen> {
       await prefs.reload();
       final saved = prefs.getString('seerah_course_lang');
       if (saved != null && kSupportedCourseLangs.contains(saved) && mounted) {
-        ProviderScope.containerOf(context, listen: false)
-            .read(courseLangProvider.notifier)
-            .setFixed(saved);
+        ProviderScope.containerOf(
+          context,
+          listen: false,
+        ).read(courseLangProvider.notifier).setFixed(saved);
       }
     } catch (_) {}
   }
@@ -223,10 +222,7 @@ class _GuardShieldScreenState extends State<GuardShieldScreen> {
               (value) => value == 'athan' || value == 'fullScreenAthan',
             )
           : json['athanEnabled'] as bool? ?? true;
-      return (
-        playsAthan,
-        AthanSound.fromName(json['athanSound'] as String?),
-      );
+      return (playsAthan, AthanSound.fromName(json['athanSound'] as String?));
     } catch (_) {
       return (true, AthanSound.wikimediaCc0);
     }
@@ -294,11 +290,10 @@ class _GuardShieldScreenState extends State<GuardShieldScreen> {
         backgroundColor: theme.gradientBottom,
         body: PrayerCallScene(
           prayerLabel: _prayerLabel,
-          supportingLine:
-              _loading
-                  ? 'Preparing your reminder…'
-                  : '$_blockedAppLabel will stay closed until you '
-                      'answer or decline.',
+          supportingLine: _loading
+              ? 'Preparing your reminder…'
+              : '$_blockedAppLabel will stay closed until you '
+                    'answer or decline.',
           palette: theme,
           dawn: _prayer == SalahPrayer.fajr,
           night: _prayer == SalahPrayer.isha,
@@ -312,4 +307,3 @@ class _GuardShieldScreenState extends State<GuardShieldScreen> {
     );
   }
 }
-

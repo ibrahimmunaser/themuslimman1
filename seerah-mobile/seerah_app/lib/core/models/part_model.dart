@@ -90,14 +90,16 @@ class FlashcardModel {
   factory FlashcardModel.fromJson(Map<String, dynamic> json) {
     return FlashcardModel(
       // Server returns side1/side2 (Flashcard type). Fall back to legacy keys.
-      question: json['side1'] as String?
-          ?? json['question'] as String?
-          ?? json['front'] as String?
-          ?? '',
-      answer: json['side2'] as String?
-          ?? json['answer'] as String?
-          ?? json['back'] as String?
-          ?? '',
+      question:
+          json['side1'] as String? ??
+          json['question'] as String? ??
+          json['front'] as String? ??
+          '',
+      answer:
+          json['side2'] as String? ??
+          json['answer'] as String? ??
+          json['back'] as String? ??
+          '',
     );
   }
 }

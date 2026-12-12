@@ -74,7 +74,11 @@ class _AlertGlyph extends StatelessWidget {
       case PrayerAlertMode.athan:
         return Icon(Icons.volume_up_rounded, color: color, size: size);
       case PrayerAlertMode.fullScreenSilent:
-        return _Marked(color: color, mark: Icons.volume_off_rounded, size: size);
+        return _Marked(
+          color: color,
+          mark: Icons.volume_off_rounded,
+          size: size,
+        );
       case PrayerAlertMode.fullScreenVibrate:
         return Icon(Icons.vibration_rounded, color: color, size: size);
       case PrayerAlertMode.fullScreenAthan:

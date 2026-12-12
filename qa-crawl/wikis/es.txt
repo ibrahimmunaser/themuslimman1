@@ -1,0 +1,661 @@
+[[File:Los 99 Names de Al-lah.jpg|thumb|Póster con los Nombres Sublimes de Allah en caligrafía árabe con su transcripción y traducción al español.]]'''''Al-Asmā' al-Husnà''''' ('''الأسماء الحسنى'''), en [[idioma árabe|árabe]], "los nombres más hermosos", transcrito '''''Al asmá ul jusna''''', también llamados los '''noventa y nueve [[nombres de Dios]]''' o '''''Asmá ul-lahil jusna''''' ('''أسماء الله الحسنى'''), los nombres sublimes de Allah; son las formas de referirse a Allah en el [[Islam]].<ref>[http://www.islamhouse.com/51273/es/es/books/La_explicaci%C3%B3n_de_los_bellos_y_perfectos_nombres_de_Al%C3%A1] </ref>
+
+En su mayor parte son epítetos que hacen referencia a atributos divinos. La existencia de los 99 nombres se debe a un ''[[hadiz]]'' (dicho atribuido al [[profeta]] [[Mahoma]]): "Allah tiene noventa y nueve nombres, cien menos uno. Quien los cuente entrará en el Paraíso. Él es el singular, y le gusta el non (número impar)" (hadiz de [[Abu Hurairah]]).<ref>{{Cita web|url=http://abdurrahman.org/tawheed/99-names/99-names/Introduction.html|título=99 Names of God ( Allah ) :: Introduction|fechaacceso=19 de febrero de 2019|fecha=8 de enero de 2009|sitioweb=web.archive.org|fechaarchivo=8 de enero de 2009|urlarchivo=https://web.archive.org/web/20090108070742/http://abdurrahman.org/tawheed/99-names/99-names/Introduction.html|deadurl=}}</ref>
+
+Aunque existe otro hadiz atribuido al Profeta en el que se detallan cuáles son los 99 nombres de Allah, los eruditos musulmanes afirman que la lista no es obra de [[Mahoma]] sino de los transmisores del hadiz. Los nombres han sido extraídos del [[Corán]] y de la [[Sunna]].
+
+== Los Nombres sublimes ==
+{| class="wikitable"
+! N.º
+! [[Transcripción (lingüística)|Transcripción]]
+! [[idioma árabe|Árabe]]
+! [[Idioma español|Español]]
+! [[Transliteración]]
+|-
+| align="right" | 0
+| [[Alá|Al-lah]]
+| align="right" style="font-size: 200%;" | الله
+| [[Dios en el islam|Dios]]
+| 
+|-
+| align="right" | 1
+| Ar Rahman
+| align="right" style="font-size: 200%;" | الرحمن
+| El Compasivo con toda la creación
+| Ar-Raḥmān
+|-
+| align="right" | 2
+| Ar Rahim
+| align="right" style="font-size: 200%;" | الرحيم
+| El Gran Misericordioso con los creyentes
+| Ar-Raḥīm
+
+|-
+| align="right" | 3
+| Al Máliku
+| align="right" style="font-size: 200%;" | الملك
+| El Rey
+| Al-Malik
+|-
+| align="right" | 4
+| Al Qudúsu
+| align="right" style="font-size: 200%;" | القدوس
+| El Santísimo
+| Al-Quddūs
+|-
+| align="right" | 5
+| As Salamu
+| align="right" style="font-size: 200%;" | السلام
+| La Paz
+| As-Salām
+|-
+| align="right" | 6
+| Al Muminu
+| align="right" style="font-size: 200%;" | المؤمن
+| El Dispensador de seguridad
+| Al-Muʾmin
+|-
+| align="right" | 7
+| Al Muhaiminu
+| align="right" style="font-size: 200%;" | المهيمن
+| El Custodio
+| Al-Muhaymin
+|-
+| align="right" | 8
+| Al Azizu
+| align="right" style="font-size: 200%;" | العزيز
+| El Todopoderoso
+| Al-ʿAzīz
+|-
+| align="right" | 9
+| Al Jabbaru
+| align="right" style="font-size: 200%;" | الجبار
+| El Dominador
+| Al-Jabbār
+|-
+| align="right" | 10
+| Al Mutakábiru
+| align="right" style="font-size: 200%;" | المتكبر
+| El Supremo
+| Al-Mutakabbir
+|-
+| align="right" | 11
+| Al Jáliqu
+| align="right" style="font-size: 200%;" | الخالق
+| El Creador
+| Al-Khāliq
+|-
+| align="right" | 12
+| Al Bariu
+| align="right" style="font-size: 200%;" | البارئ
+| El Iniciador
+| Al-Bāriʾ
+|-
+| align="right" | 13
+| Al Musáwiru
+| align="right" style="font-size: 200%;" | المصور
+| El Formador
+| Al-Muṣawwir
+|-
+| align="right" | 14
+| Al Ghafaru
+| align="right" style="font-size: 200%;" | الغفار
+| El que perdona
+| Al-Ghaffār
+|-
+| align="right" | 15
+| Al Qaharu
+| align="right" style="font-size: 200%;" | القهار
+| El Victorioso
+| Al-Qahhār
+|-
+| align="right" | 16
+| Al Wahabu
+| align="right" style="font-size: 200%;" | الوهاب
+| El Dadivoso
+| Al-Wahhāb
+|-
+| align="right" | 17
+| Ar Razaqu
+| align="right" style="font-size: 200%;" | الرزاق
+| El Proveedor
+| Ar-Razzāq
+|-
+| align="right" | 18
+| Al Fatahu
+| align="right" style="font-size: 200%;" | الفتاح
+| El que abre los corazones a la fe y el conocimiento
+| Al-Fattāḥ
+|-
+| align="right" | 19
+| Al Alimu
+| align="right" style="font-size: 200%;" | العليم
+| El Omnisciente
+| Al-ʿAlīm
+|-
+| align="right" | 20
+| Al Qábidu
+| align="right" style="font-size: 200%;" | القابض
+| El Restrictivo
+| Al-Qābiḍ
+|-
+| align="right" | 21
+| Al Básitu
+| align="right" style="font-size: 200%;" | الباسط
+| El Pródigo
+| Al-Bāsiṭ
+|-
+| align="right" | 22
+| Al Jáfidu
+| align="right" style="font-size: 200%;" | الخافض
+| El que da humildad
+| Al-Khāfiḍ
+|-
+| align="right" | 23
+| Ar Rafi
+| align="right" style="font-size: 200%;" | الرافع
+| El Enaltecedor
+| Ar-Rāfiʿ
+|-
+| align="right" | 24
+| Al Muiz
+| align="right" style="font-size: 200%;" | المعز
+| El que otorga honores
+| Al-Muʿizz
+|-
+| align="right" | 25
+| Al Mudil
+| align="right" style="font-size: 200%;" | المذل
+| El Humillador
+| Al-Muzill
+|-
+| align="right" | 26
+| As Samí
+| align="right" style="font-size: 200%;" | السميع
+| El Omnioyente
+| As-Samīʿ
+|-
+| align="right" | 27
+| Al Basir
+| align="right" style="font-size: 200%;" | البصير
+| El Omnividente
+| Al-Baṣīr
+|-
+| align="right" | 28
+| Al Jakam
+| align="right" style="font-size: 200%;" | الحكم
+| El juez
+| Al-Ḥakam
+|-
+| align="right" | 29
+| Al Ádel
+| align="right" style="font-size: 200%;" | العدل
+| El Justo
+| Al-[[ʿAdl]]
+|-
+| align="right" | 30
+| Al Latif
+| align="right" style="font-size: 200%;" | اللطيف
+| El Sutil
+| Al-Laṭīf
+|-
+| align="right" | 31
+| Al Jabir
+| align="right" style="font-size: 200%;" | الخبير
+| El Bien Informado
+| Al-Khabīr
+|-
+| align="right" | 32
+| Al Jalim
+| align="right" style="font-size: 200%;" | الحليم
+| El Indulgente
+| Al-Ḥalīm
+|-
+| align="right" | 33
+| Al Adim
+| align="right" style="font-size: 200%;" | العظيم
+| El Grandioso
+| Al-ʿAẓīm
+|-
+| align="right" | 34
+| Al Gafur
+| align="right" style="font-size: 200%;" | الغفور
+| El Absolvedor
+| Al-Ghafūr
+|-
+| align="right" | 35
+| Ach Chakur
+| align="right" style="font-size: 200%;" | الشكور
+| El Recompensador
+| Ash-Shakūr
+|-
+| align="right" | 36
+| Al Alíi
+| align="right" style="font-size: 200%;" | العلى
+| El Sublime
+| Al-ʿAlī
+|-
+| align="right" | 37
+| Al Kabir
+| align="right" style="font-size: 200%;" | الكبير
+| El Grande
+| Al-Kabīr
+|-
+| align="right" | 38
+| Al Jafid
+| align="right" style="font-size: 200%;" | الحفيظ
+| El Preservador
+| Al-Ḥafīẓ
+|-
+| align="right" | 39
+| Al Muquit
+| align="right" style="font-size: 200%;" | المقيت
+| El Preponderante
+| Al-Muqīt
+|-
+| align="right" | 40
+| Al Jasib
+| align="right" style="font-size: 200%;" | الحسيب
+| El que tiene en cuenta todas las cosas
+| Al-Ḥasīb
+|-
+| align="right" | 41
+| Al Yalil
+| align="right" style="font-size: 200%;" | الجليل
+| El Sublime
+| Al-Jalīl
+|-
+| align="right" | 42
+| Al Karim
+| align="right" style="font-size: 200%;" | الكريم
+| El Generoso
+| Al-Karīm
+|-
+| align="right" | 43
+| Ar Raquib
+| align="right" style="font-size: 200%;" | الرقيب
+| El Vigilante
+| Ar-Raqīb
+|-
+| align="right" | 44
+| Al Muyib
+| align="right" style="font-size: 200%;" | المجيب
+| El que responde las súplicas
+| Al-Mujīb
+|-
+| align="right" | 45
+| Al Wasi
+| align="right" style="font-size: 200%;" | الواسع
+| El Vasto
+| Al-Wāsiʿ
+|-
+| align="right" | 46
+| Al Jakim
+| align="right" style="font-size: 200%;" | الحكيم
+| El Sabio
+| Al-Ḥakīm
+|-
+| align="right" | 47
+| Al Wadud
+| align="right" style="font-size: 200%;" | الودود
+| El Afectuoso
+| Al-Wadūd
+|-
+| align="right" | 48
+| Al Mayid
+| align="right" style="font-size: 200%;" | المجيد
+| El Majestuoso
+| Al-Majīd
+|-
+| align="right" | 49
+| Al Baiz
+| align="right" style="font-size: 200%;" | الباعث
+| El Resurrector
+| Al-Bāʿith
+|-
+| align="right" | 50
+| Ach Chahid
+| align="right" style="font-size: 200%;" | الشهيد
+| El Testigo
+| Ash-Shahīd
+|-
+| align="right" | 51
+| Al Jak
+| align="right" style="font-size: 200%;" | الحق
+| La Verdad
+| Al-Ḥaqq
+|-
+| align="right" | 52
+| Al Wakil
+| align="right" style="font-size: 200%;" | الوكيل
+| El Amparador
+| Al-Wakīl
+|-
+| align="right" | 53
+| Al Cawí
+| align="right" style="font-size: 200%;" | القوى
+| El Fuerte
+| Al-Qawiy
+|-
+| align="right" | 54
+| Al Matín
+| align="right" style="font-size: 200%;" | المتين
+| El Firme
+| Al-Matīn
+|-
+| align="right" | 55
+| Al Walí
+| align="right" style="font-size: 200%;" | الولى
+| El Protector
+| Al-Walī
+|-
+| align="right" | 56
+| Al Jamid
+| align="right" style="font-size: 200%;" | الحميد
+| El Loable
+| Al-Ḥamīd
+|-
+| align="right" | 57
+| Al Mujsí
+| align="right" style="font-size: 200%;" | المحصى
+| El Calculador
+| Al-Muḥṣī
+|-
+| align="right" | 58
+| Al Mubdí
+| align="right" style="font-size: 200%;" | المبدئ
+| El Originador
+| Al-Mubdiʾ
+|-
+| align="right" | 59
+| Al Muid
+| align="right" style="font-size: 200%;" | المعيد
+| El Restaurador
+| Al-Muʿīd
+|-
+| align="right" | 60
+| Al Mují
+| align="right" style="font-size: 200%;" | المحيى
+| El que da la vida
+| Al-Muḥyī
+|-
+| align="right" | 61
+| Al Mumit
+| align="right" style="font-size: 200%;" | المميت
+| El que quita la vida
+| Al-Mumīt
+|-
+| align="right" | 62
+| Al Jay
+| align="right" style="font-size: 200%;" | الحي
+| El Siempre Vivo
+| Al-Ḥayy
+|-
+| align="right" | 63
+| Al Caiyum
+| align="right" style="font-size: 200%;" | القيوم
+| El Autónomo
+| Al-Qayyūm
+|-
+| align="right" | 64
+| Al Wáyid
+| align="right" style="font-size: 200%;" | الواجد
+| El Constante
+| Al-Wājid
+|-
+| align="right" | 65
+| Al Máyid
+| align="right" style="font-size: 200%;" | الماجد
+| El Ilustre
+| Al-Mājid
+|-
+| align="right" | 66
+| Al Wájid
+| align="right" style="font-size: 200%;" | الواحد
+| El Único
+| Al-Wāḥid
+|-
+| align="right" | 67
+| Al Ajad
+| align="right" style="font-size: 200%;" | الاحد
+| La Unicidad
+| Al-Ahad
+|-
+| align="right" | 68
+| As Samad
+| style="font-size: 200%;" align="right" | الصمد
+| El Absoluto
+| Aṣ-Ṣamad
+|-
+| align="right" | 69
+| Al Cádir
+| style="font-size: 200%;" align="right" | القادر
+| El Determinador
+| Al-Qādir
+|-
+| align="right" | 70
+| Al Múctadir
+| style="font-size: 200%;" align="right" | المقتدر
+| El que dispone todos los asuntos
+| Al-Muqtadir
+|-
+| align="right" | 71
+| Al Mucádim
+| style="font-size: 200%;" align="right" | المقدم
+| El Auspiciador
+| Al-Muqaddim
+|-
+| align="right" | 72
+| Al Muájir
+| style="font-size: 200%;" align="right" | المؤخر
+| El que pospone
+| Al-Muʾakhkhir
+|-
+| align="right" | 73
+| Al Áwal
+| style="font-size: 200%;" align="right" | الأول
+| El Primero
+| Al-ʾAwwal
+|-
+| align="right" | 74
+| Al Ájir
+| style="font-size: 200%;" align="right" | الأخر
+| El Último
+| Al-ʾAkhir
+|-
+| align="right" | 75
+| Ad Dáhir
+| style="font-size: 200%;" align="right" | الظاهر
+| El Manifiesto
+| Aẓ-Ẓāhir
+|-
+| align="right" | 76
+| Al Batin
+| style="font-size: 200%;" align="right" | الباطن
+| El Oculto
+| Al-Bāṭin
+|-
+| align="right" | 77
+| Al Waali
+| style="font-size: 200%;" align="right" | الوالي
+| El Amo
+| Al-Wālī
+|-
+| align="right" | 78
+| Al Mutaal
+| style="font-size: 200%;" align="right" | المتعال
+| El Sublime
+| Al-Mutaʿāl
+|-
+| align="right" | 79
+| Al Barr
+| style="font-size: 200%;" align="right" | البر
+| El Bondadoso
+| Al-Barr
+|-
+| align="right" | 80
+| At Tawab
+| style="font-size: 200%;" align="right" | التواب
+| El que se vuelve hacia quien lo busca
+| At-Tawwāb
+|-
+| align="right" | 81
+| Al Muntaquim
+| style="font-size: 200%;" align="right" | المنتقم
+| El Vengador
+| Al-Muntaqim
+|-
+| align="right" | 82
+| Al Afúu
+| style="font-size: 200%;" align="right" | العفو
+| El que perdona los pecados del que se arrepiente
+| Al-ʿAfū
+|-
+| align="right" | 83
+| Ar Rauf
+| style="font-size: 200%;" align="right" | الرؤوف
+| El Clemente
+| Ar-Raʾūf
+|-
+| align="right" | 84
+| Málikul Mulk
+| style="font-size: 200%;" align="right" | مالك الملك
+| El Soberano Supremo
+| Mālik-ul-Mulk
+|-
+| align="right" | 85
+| Dul Yalali wal Ikram
+| style="font-size: 200%;" align="right" | ذو الجلال والإكرام
+| El poseedor de la majestuosidad y la generosidad
+| Dhū-l-Jalāli wa-l-ʾikrām
+|-
+| align="right" | 86
+| Al Múcsit
+| style="font-size: 200%;" align="right" | المقسط
+| El Equitativo
+| Al-Muqsiṭ
+|-
+| align="right" | 87
+| Al Yami
+| style="font-size: 200%;" align="right" | الجامع
+| El Reunidor
+| Al-Jāmiʿ
+|-
+| align="right" | 88
+| Al Ganí
+| style="font-size: 200%;" align="right" | الغنى
+| El Opulento
+| Al-Ghanī
+|-
+| align="right" | 89
+| Al Mugní
+| style="font-size: 200%;" align="right" | المغنى
+| El Suficiente
+| Al-Mughnī
+|-
+| align="right" | 90
+| Al Mani
+| style="font-size: 200%;" align="right" | المانع
+| El que priva
+| Al-Māniʿ
+|-
+| align="right" | 91
+| Ad Dar
+| style="font-size: 200%;" align="right" | الضار
+| El Creador de lo que hace daño
+| Aḍ-Ḍārr
+|-
+| align="right" | 92
+| An Nafi
+| style="font-size: 200%;" align="right" | النافع
+| El Creador de lo bueno
+| An-Nāfiʿ
+|-
+| align="right" | 93
+| An Nur
+| style="font-size: 200%;" align="right" | النور
+| La Luz
+| An-Nūr
+|-
+| align="right" | 94
+| Al Hadi
+| style="font-size: 200%;" align="right" | الهادئ
+| El Creador de la guía
+| Al-Hādī
+|-
+| align="right" | 95
+| Al Badí
+| style="font-size: 200%;" align="right" | البديع
+| El Iniciador
+| Al-Badīʿ
+|-
+| align="right" | 96
+| Al Baqui
+| style="font-size: 200%;" align="right" | الباقي
+| El Eterno
+| Al-Bāqī
+|-
+| align="right" | 97
+| Al Wáriz
+| style="font-size: 200%;" align="right" | الوارث
+| El Heredero
+| Al-Wārith
+|-
+| align="right" | 98
+| Ar Rachid
+| style="font-size: 200%;" align="right" | الرشيد
+| El Maestro Infalible 
+| Ar-Rashīd
+|-
+|99
+|As Sabur
+| align="right" style="font-size: 200%;" | اَلصَّبُورُ
+|El Paciente
+|As-Sabr
+|-
+|}
+
+== Otros Nombres de Dios ==
+[[Dios en el islam|Allah]] es nombrado también de otras maneras. La más importante es ''[[Alá|Al-lah]]''. La palabra Al-lah aparece en las versiones en árabe de la Biblia y del Corán para nombrar al Creador del universo y Único Dios de las religiones abrahámicas. Algunos eruditos plantean que es el [[Teónimo|nombre propio de Dios]], sin derivación alguna, puesto que Él mismo se ha nombrado así en el Corán, no se puede nombrar con este nombre sino únicamente a Dios mismo, esta es la opinión de uno de los más sabios gramáticos de la lengua árabe como Sibuyé, también es la opinión de al-Shafi'i, Al-Ghazali, al-Jatâbi e Ibn Kazir.[11]
+Una muy habitual considera que Al-lāh procede de ʾilāh, palabra que designa a cualquier divinidad, precedida del artículo determinado al-. Sería por tanto una contracción por el uso de al-ʾilāh, es, "El Dios", "El Adorado" y ésta es la opinión de Ibn Qaim.[12]
+Algunos lingüistas, sin embargo, consideran que no es verosímil la pérdida de la hamza inicial de ʾilāh (consonante árabe aquí representada con un apóstrofo), ya que es la primera letra del nombre original de Dios y los términos sagrados, por tabú, tienden a mantenerse poco o nada alterados en su pronunciación. En otras palabras, no creen que una persona religiosa pueda apocopar el nombre de Dios. Estos lingüistas piensan que Al-lāh procede directamente de la raíz semítica ʾel que designa a la divinidad. Esta raíz, en arameo, dio lugar al término ʾāllāhā, que habría podido pasar al árabe con desaparición de la ā final (en arameo es una vocal desinencial, y éstas tienden a desaparecer en árabe) y acortamiento de la ā inicial por confusión con el artículo al-.<ref>[http://laverdadysololaverdad.wordpress.com/2012/12/28/por-que-muchos-cristianos-arabes-se-refieren-a-dios-como-al_lah]</ref>
+
+Según algunos eruditos islámicos y estudiosos del [[idioma árabe|árabe]], ''[[Alá|Al-lah]]'' deriva de la palabra Ilah, que significa Dios, por lo que Al-lah sería, literalmente, "El Dios". Sin embargo, otros eruditos han estudiado la semejanza en la pronunciación del nombre de Dios en arameo, hebreo antiguo, árabe clásico y otras lenguas, y han concluido que Al-lah es el nombre único de Dios en todas las lenguas antiguas, que luego se ha visto alterado, por ello no tiene derivados ni deriva de ninguna otra palabra.
+
+En principio, la palabra ''[[Alá|Al-lah]]'' es traducida como Dios, pero algunos musulmanes de lengua no árabe prefieren utilizar el término árabe sin traducir, debido a que es la palabra utilizada en el Corán para referirse a Dios de forma directa o en primera persona. Además, porque la palabra Al-lah en árabe es única, no admite derivaciones ni cambio de género ni de número, de modo que representa en sí misma el concepto de Unidad y Unicidad de Dios, que es un pilar fundamental de la fe islámica.
+
+Se le suele llamar también ''Rabb'' (رب), que traduce «Señor», y se refiere a que Dios es el Amo, Dueño, Soberano y Sustentador de todo cuanto existe.
+
+== Los Nombres de Dios y la onomástica ==
+
+Existe en árabe (y por extensión en todo el mundo islámico) una categoría de nombres propios de varón formados a partir de la palabra ''abd'' (عبد, «siervo») seguida de uno de los nombres divinos. Todos estos nombres vienen a significar lo mismo, esto es, «siervo de Dios», siendo [[Abd Allah]] (o Abdulá, عبد الله) quizás el más extendido y el que significa exactamente eso. Otros utilizan el epíteto correspondiente para referirse a Dios, y así tenemos, por ejemplo Abd al-Qadir, «siervo del poderoso»; Abd ar-Rahman, «siervo del clemente»; Abd as-Salam, «siervo del pacífico», etcétera. Existe también el nombre Abduh (عبده), que significa «siervo Suyo».
+
+Los nombres de este tipo no son exclusivos, sin embargo, del Islam. En la [[Arabia preislámica]] ya existían nombres que significaban «siervo de» diferentes divinidades, como [[Abd Shams ibn Abd al-Manaf|Abd Shams]] («siervo del sol»; así se llamaba un ancestro de los [[omeya]]s), Abd al-`Uzza («siervo de [[Uzza]]», una diosa árabe) o incluso Abd Allah, donde ''Allah'' ya se utilizaba para designar a la divinidad suprema (así se llamaba, por ejemplo, el [[Abd Allah ibn Abd al-Muttalib|padre de Mahoma]]). Estos nombres en ocasiones podían hacer referencia no a divinidades sino a personas, como en el caso de [[Abd al-Muttalib]] (abuelo de Mahoma), llamado así por su dependencia de su tío [[Muttalib ibn Abd al-Manaf|Muttalib]].
+
+Entre los cristianos árabes existen también nombres de esta clase, como Abd al-Masih («siervo del [[Mesías]]»).
+
+La diferencia entre las formas tipo Abd Allah (Abd ar-Rahman, Abd al-Latif, etc) y las tipo Abdullah (Abdurrahman, Abdullatif...) es que estas últimas añaden a la palabra ''abd'' la terminación de nominativo (-u) del [[árabe clásico]]. En árabe unas y otras se escriben igual, y aunque pueden leerse de las dos maneras, en la lengua oral suele utilizarse la forma menos clásica. Las formas clásicas, sin embargo, se utilizan preferentemente en sociedades musulmanas no árabes. En algunos casos estos nombres han sufrido transformaciones al pasar por lenguas distintas del árabe. Así, Abdullah da ''Abdoulaye'' en [[idioma wólof|wolof]]; Abdulhamid pasa a ser ''Abdülhamit'' en [[idioma turco|turco]], etc.
+
+== El Centésimo Nombre de Dios==
+Según la teología musulmana, los [[Teónimo|nombres de Dios]] son 4 mil. Mil son conocidos solo por Dios. Otros mil, por Dios y por los ángeles. Otros mil, por Dios, los ángeles y los profetas. Y los mil restantes, por Dios, los ángeles, los profetas y los fieles. De los mil últimos nombres, 300 son citados en la Torá, otros 300 en los Salmos, otros 300 en los Evangelios, y 100 en el Corán. De estos últimos, 99 son conocidos por los fieles comunes, y uno está escondido, secreto y es accesible solo a los místicos más iluminados.
+
+Según las enseñanzas del profeta Mahoma, “existen 99 nombres que pertenecen sólo a Dios, y aquel que los aprende, los comprende y los enumera, entra en el paraíso y alcanza la salvación eterna”. De hecho, entender “la esencia” de esos atributos es el primer paso para enriquecerse espiritualmente. He ahí por qué, en el plano estrictamente práctico, es costumbre musulmana recogerse en oración y hacer pasar entre los dedos las 99 cuentas de su rosario. De todas formas, los nombres de Dios no son Dios, sino un simple símbolo de la realidad divina, adaptada a los límites de la razón humana.
+
+== Referencias ==
+{{listaref}}
+
+== Enlaces externos ==
+
+* [http://www.islamhouse.com/51273/es/es/books/La_explicaci%C3%B3n_de_los_bellos_y_perfectos_nombres_de_Al%C3%A1 La explicación de los bellos y perfectos nombres de Alá]
+* [http://laverdadysololaverdad.wordpress.com/2012/12/28/por-que-muchos-cristianos-arabes-se-refieren-a-dios-como-allah ¿Por qué muchos cristianos árabes se refieren a Dios como “Allah”?]
+* [http://www.webislam.com/?sec=bei&d=lc&v=124 Los 100 nombres, sus valores y significados]
+* [http://abdurrahman.org/tawheed/asmawasifat/index.html Nombres y atributos de Allah] {{Wayback|url=http://abdurrahman.org/tawheed/asmawasifat/index.html |date=20100619063839 }} (en inglés)
+* [http://siguiendoelcaminorecto.blogspot.com/2014/10/del-arabe-al-espanol-transliterar.html Del árabe al español: ¿transliterar, transcribir o traducir?]
+* [http://www.academia.edu/3108263/George_Grigore_Al-Rahman_al-Rahim_Problems_of_Interpretation_and_Translation_Revue_Roumaine_de_Linguistique_XXXVIII_4._1993 Al-Rahman al-Rahim. Problems of Interpretation and Translation] {{Wayback|url=http://www.academia.edu/3108263/George_Grigore_Al-Rahman_al-Rahim_Problems_of_Interpretation_and_Translation_Revue_Roumaine_de_Linguistique_XXXVIII_4._1993 |date=20130820074740 }}
+* [http://www.islamhouse.com/735228/es/es/books/El_Cor%C3%A1n,_traducci%C3%B3n_comentada El Corán, traducción comentada]
+
+{{Control de autoridades}}
+[[Categoría:Corán]]
+[[Categoría:Nombres de Dios en el islam]]
+[[Categoría:Anexos:Islam]]
+[[Categoría:Lengua y misticismo]]

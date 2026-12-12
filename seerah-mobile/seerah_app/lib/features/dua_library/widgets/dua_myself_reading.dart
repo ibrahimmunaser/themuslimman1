@@ -144,7 +144,7 @@ class DuaMyselfReading extends StatelessWidget {
           Text(
             t(lang, 'duaTranslationPending'),
             textAlign: align,
-            style: TextStyle(fontSize: 12, color: AppColors.textMuted),
+            style: TextStyle(fontSize: 12, color: AppColors.textReadable),
           ),
         ],
       ],

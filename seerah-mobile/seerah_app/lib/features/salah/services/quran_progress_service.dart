@@ -1,6 +1,7 @@
 import 'dart:async';
 import 'dart:convert';
 
+import 'package:flutter/foundation.dart' show visibleForTesting;
 import 'package:shared_preferences/shared_preferences.dart';
 
 import '../../iman_heart/iman_heart_service.dart';
@@ -68,6 +69,10 @@ class QuranProgressService {
 
   static const _keyGoal = 'quran_daily_goal';
   static const _keyDaily = 'quran_daily_records';
+
+  /// Verses, hasanat, seconds and sessions from days older than the sixty
+  /// kept in [_keyDaily].
+  static const _keyArchive = 'quran_archived_totals';
   static const _keyReadToday = 'quran_read_today';
   static const _keySelectedFull = 'quran_selected_full';
   static const _keySelectedScroll = 'quran_selected_scroll';
@@ -85,6 +90,14 @@ class QuranProgressService {
   Future<SharedPreferences> get _p async =>
       _prefs ??= await SharedPreferences.getInstance();
 
+  /// Tests only: forget the cached preferences, so a test that seeds new
+  /// mock values starts from them.
+  @visibleForTesting
+  void debugReset() {
+    _prefs = null;
+    _queue = Future.value();
+  }
+
   /// Serializes mutating operations. Verse-read events fire rapidly while
   /// scrolling; without this, concurrent read-modify-write cycles on the
   /// daily-records blob overwrite each other and lose counts.
@@ -96,7 +109,10 @@ class QuranProgressService {
     return result;
   }
 
-  static final RegExp _arabicLetter = RegExp(r'[\u0621-\u064A]');
+  /// The Arabic letters, plus alef wasla (U+0671), which the Uthmani text
+  /// writes for the alif that opens "Allah", "ar-Rahman" and "ar-Rahim".
+  /// Leaving it out dropped three letters from every Bismillah.
+  static final RegExp _arabicLetter = RegExp(r'[\u0621-\u064A\u0671]');
 
   /// Hasanat for one verse: Arabic letter count x 10.
   static int hasanatForText(String arabicText) =>
@@ -123,15 +139,29 @@ class QuranProgressService {
   }
 
   Future<void> _saveDailyRecords(Map<String, dynamic> records) async {
-    // Prune to the most recent 60 days to keep the blob small. All-time
-    // totals are preserved separately via pages/surah sets and summing
-    // happens before pruning ever matters (totals accumulate in records
-    // only for period stats).
+    // Prune to the most recent 60 days to keep the blob small. A day that
+    // falls off is folded into one running total first, so "All" keeps
+    // counting it. (Pages and finished surahs have their own sets.)
     final keys = records.keys.toList()..sort();
+    final dropped = <Map<String, dynamic>>[];
     while (keys.length > 60) {
-      records.remove(keys.removeAt(0));
+      final old = records.remove(keys.removeAt(0));
+      if (old is Map<String, dynamic>) dropped.add(old);
     }
-    await (await _p).setString(_keyDaily, jsonEncode(records));
+    final prefs = await _p;
+    if (dropped.isNotEmpty) {
+      final raw = prefs.getString(_keyArchive);
+      final total = raw == null
+          ? <String, dynamic>{}
+          : jsonDecode(raw) as Map<String, dynamic>;
+      for (final day in dropped) {
+        for (final field in const ['v', 'h', 's', 'n']) {
+          total[field] = (total[field] as int? ?? 0) + (day[field] as int? ?? 0);
+        }
+      }
+      await prefs.setString(_keyArchive, jsonEncode(total));
+    }
+    await prefs.setString(_keyDaily, jsonEncode(records));
   }
 
   Future<Map<String, dynamic>> _recordFor(
@@ -222,8 +252,8 @@ class QuranProgressService {
 
   String _selectionKey(QuranSelectionSurface surface) =>
       surface == QuranSelectionSurface.full
-          ? _keySelectedFull
-          : _keySelectedScroll;
+      ? _keySelectedFull
+      : _keySelectedScroll;
 
   Future<void> _migrateSelectionsIfNeeded() async {
     final prefs = await _p;
@@ -361,6 +391,14 @@ class QuranProgressService {
     }
 
     if (period == QuranStatsPeriod.allTime) {
+      final archived = (await _p).getString(_keyArchive);
+      if (archived != null) {
+        final total = jsonDecode(archived) as Map<String, dynamic>;
+        v += total['v'] as int? ?? 0;
+        h += total['h'] as int? ?? 0;
+        s += total['s'] as int? ?? 0;
+        n += total['n'] as int? ?? 0;
+      }
       // Sets are authoritative for all-time pages/surah counts (they
       // survive daily record pruning).
       p = ((await _p).getStringList(_keyPages) ?? []).length;

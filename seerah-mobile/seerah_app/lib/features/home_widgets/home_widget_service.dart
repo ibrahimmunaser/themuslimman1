@@ -229,8 +229,8 @@ class HomeWidgetService {
       final person = people[_dayOfYear(DateTime.now()) % people.length];
       final relation = duaRelationLabel(lang, person);
       // A mother or father is called by that relation, in the chosen language.
-      final callsByRelation = person.relation.isParent ||
-          person.name.trim().isEmpty;
+      final callsByRelation =
+          person.relation.isParent || person.name.trim().isEmpty;
       out['hw_loved_title'] = hide
           ? hw(lang, 'someoneYouLove')
           : _clip(callsByRelation ? relation : person.displayName, 40);

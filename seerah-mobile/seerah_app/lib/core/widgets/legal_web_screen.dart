@@ -39,7 +39,12 @@ class _LegalWebScreenState extends ConsumerState<LegalWebScreen> {
   void _armLoadTimeout() {
     _loadTimeout?.cancel();
     _loadTimeout = Timer(_kWebViewLoadTimeout, () {
-      if (mounted && _loading) setState(() { _loading = false; _hasError = true; });
+      if (mounted && _loading) {
+        setState(() {
+          _loading = false;
+          _hasError = true;
+        });
+      }
     });
   }
 
@@ -55,28 +60,40 @@ class _LegalWebScreenState extends ConsumerState<LegalWebScreen> {
     _ctrl = WebViewController()
       ..setJavaScriptMode(JavaScriptMode.unrestricted)
       ..setBackgroundColor(AppColors.background)
-      ..setNavigationDelegate(NavigationDelegate(
-        onNavigationRequest: (request) {
-          if (shouldBlockInAppPurchaseNavigation(request.url)) {
-            return NavigationDecision.prevent;
-          }
-          return NavigationDecision.navigate;
-        },
-        onPageStarted: (_) {
-          if (mounted) setState(() { _loading = true; _hasError = false; });
-          _armLoadTimeout();
-        },
-        onPageFinished: (_) {
-          _loadTimeout?.cancel();
-          if (mounted) setState(() => _loading = false);
-        },
-        onWebResourceError: (error) {
-          if (error.isForMainFrame ?? true) {
+      ..setNavigationDelegate(
+        NavigationDelegate(
+          onNavigationRequest: (request) {
+            if (shouldBlockInAppPurchaseNavigation(request.url)) {
+              return NavigationDecision.prevent;
+            }
+            return NavigationDecision.navigate;
+          },
+          onPageStarted: (_) {
+            if (mounted) {
+              setState(() {
+                _loading = true;
+                _hasError = false;
+              });
+            }
+            _armLoadTimeout();
+          },
+          onPageFinished: (_) {
             _loadTimeout?.cancel();
-            if (mounted) setState(() { _loading = false; _hasError = true; });
-          }
-        },
-      ))
+            if (mounted) setState(() => _loading = false);
+          },
+          onWebResourceError: (error) {
+            if (error.isForMainFrame ?? true) {
+              _loadTimeout?.cancel();
+              if (mounted) {
+                setState(() {
+                  _loading = false;
+                  _hasError = true;
+                });
+              }
+            }
+          },
+        ),
+      )
       ..loadRequest(Uri.parse(widget.url));
     _armLoadTimeout();
   }
@@ -88,7 +105,10 @@ class _LegalWebScreenState extends ConsumerState<LegalWebScreen> {
   }
 
   void _retry() {
-    setState(() { _hasError = false; _loading = true; });
+    setState(() {
+      _hasError = false;
+      _loading = true;
+    });
     _ctrl.reload();
     _armLoadTimeout();
   }
@@ -129,8 +149,10 @@ class _LegalWebScreenState extends ConsumerState<LegalWebScreen> {
             tooltip: t(lang, 'back'),
             onPressed: () => _handleBack(context),
           ),
-          title: Text(_title(lang),
-              style: const TextStyle(fontSize: 15, fontWeight: FontWeight.w600)),
+          title: Text(
+            _title(lang),
+            style: const TextStyle(fontSize: 15, fontWeight: FontWeight.w600),
+          ),
           bottom: PreferredSize(
             preferredSize: const Size.fromHeight(1),
             child: Container(height: 1, color: AppColors.border),
@@ -142,7 +164,9 @@ class _LegalWebScreenState extends ConsumerState<LegalWebScreen> {
                 children: [
                   WebViewWidget(controller: _ctrl),
                   if (_loading)
-                    Center(child: CircularProgressIndicator(color: AppColors.gold)),
+                    Center(
+                      child: CircularProgressIndicator(color: AppColors.gold),
+                    ),
                 ],
               ),
       ),

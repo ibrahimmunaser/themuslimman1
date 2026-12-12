@@ -42,12 +42,27 @@ class _JuzSection {
 }
 
 class _JuzReaderScreenState extends State<JuzReaderScreen> {
-  late final Future<List<_JuzSection>> _future = _load();
+  late Future<List<_JuzSection>> _future;
+  String? _loadedLang;
   final Set<String> _counted = {};
   String? _bismillah;
 
-  Future<List<_JuzSection>> _load() async {
+  @override
+  void didChangeDependencies() {
+    super.didChangeDependencies();
+    // Translations come with the verses, so a language change while the
+    // juz is open loads it again in the new language.
     final lang = quranLang(context);
+    if (_loadedLang == lang) return;
+    _loadedLang = lang;
+    _future = _load(lang);
+  }
+
+  void _retry() {
+    setState(() => _future = _load(quranLang(context)));
+  }
+
+  Future<List<_JuzSection>> _load(String lang) async {
     final metas = await QuranApiService.instance.fetchSurahList();
     final counted = await QuranProgressService.instance.versesCountedToday();
     _counted
@@ -89,8 +104,7 @@ class _JuzReaderScreenState extends State<JuzReaderScreen> {
     final last = number == end.$1 ? end.$2 : content.meta.verseCount;
     return [
       for (final verse in content.verses)
-        if (verse.numberInSurah >= first && verse.numberInSurah <= last)
-          verse,
+        if (verse.numberInSurah >= first && verse.numberInSurah <= last) verse,
     ];
   }
 
@@ -133,9 +147,7 @@ class _JuzReaderScreenState extends State<JuzReaderScreen> {
     final font = watchQuranFont(context);
     final metrics = watchQuranReadingMetrics(context);
     return Scaffold(
-      appBar: AppBar(
-        title: Text('${qc(context, 'juz')} ${widget.number}'),
-      ),
+      appBar: AppBar(title: Text('${qc(context, 'juz')} ${widget.number}')),
       body: FutureBuilder<List<_JuzSection>>(
         future: _future,
         builder: (context, snapshot) {
@@ -143,12 +155,13 @@ class _JuzReaderScreenState extends State<JuzReaderScreen> {
             return const Center(child: CircularProgressIndicator());
           }
           if (snapshot.hasError || snapshot.data == null) {
-            return Center(child: Text(qc(context, 'loadError')));
+            return _LoadError(onRetry: _retry);
           }
           final rows = <Widget>[];
           for (final section in snapshot.data!) {
             rows.add(_SurahBanner(meta: section.content.meta));
-            final showBismillah = section.content.meta.number != 1 &&
+            final showBismillah =
+                section.content.meta.number != 1 &&
                 section.content.meta.number != 9 &&
                 section.verses.first.numberInSurah == 1 &&
                 _bismillah != null;
@@ -177,14 +190,14 @@ class _JuzReaderScreenState extends State<JuzReaderScreen> {
               rows.add(
                 Padding(
                   padding: const EdgeInsets.only(bottom: 12),
-                      child: _VerseCard(
-                        verse: verse,
-                        arabic: _arabic(section.content, verse),
-                        font: font,
-                        metrics: metrics,
-                        counted: _counted.contains(
-                          '${section.content.meta.number}:${verse.numberInSurah}',
-                        ),
+                  child: _VerseCard(
+                    verse: verse,
+                    arabic: _arabic(section.content, verse),
+                    font: font,
+                    metrics: metrics,
+                    counted: _counted.contains(
+                      '${section.content.meta.number}:${verse.numberInSurah}',
+                    ),
                     onCount: () => _count(section.content, verse),
                   ),
                 ),
@@ -197,6 +210,35 @@ class _JuzReaderScreenState extends State<JuzReaderScreen> {
             itemBuilder: (context, index) => rows[index],
           );
         },
+      ),
+    );
+  }
+}
+
+class _LoadError extends StatelessWidget {
+  final VoidCallback onRetry;
+
+  const _LoadError({required this.onRetry});
+
+  @override
+  Widget build(BuildContext context) {
+    return Center(
+      child: Padding(
+        padding: const EdgeInsets.all(32),
+        child: Column(
+          mainAxisSize: MainAxisSize.min,
+          children: [
+            Icon(Icons.wifi_off_outlined, size: 44, color: AppColors.gold),
+            const SizedBox(height: 16),
+            Text(
+              qc(context, 'loadError'),
+              textAlign: TextAlign.center,
+              style: TextStyle(fontSize: 15),
+            ),
+            const SizedBox(height: 20),
+            FilledButton(onPressed: onRetry, child: Text(qc(context, 'retry'))),
+          ],
+        ),
       ),
     );
   }
@@ -215,11 +257,7 @@ class _SurahBanner extends StatelessWidget {
         width: double.infinity,
         padding: const EdgeInsets.symmetric(vertical: 14, horizontal: 16),
         decoration: BoxDecoration(
-          gradient: LinearGradient(
-            begin: Alignment.topLeft,
-            end: Alignment.bottomRight,
-            colors: [AppColors.surface, AppColors.gold],
-          ),
+          gradient: AppColors.bannerGradient,
           borderRadius: BorderRadius.circular(16),
         ),
         child: Column(
@@ -315,7 +353,7 @@ class _VerseCard extends StatelessWidget {
                       fontSize: 11,
                       color: counted
                           ? AppColors.gold
-                          : AppColors.textPrimary.withValues(alpha: 0.45),
+                          : AppColors.textReadable,
                       fontWeight: FontWeight.w600,
                     ),
                   ),
@@ -345,7 +383,7 @@ class _VerseCard extends StatelessWidget {
                   fontSize: 13,
                   fontStyle: FontStyle.italic,
                   height: 1.5,
-                  color: AppColors.textPrimary.withValues(alpha: 0.6),
+                  color: AppColors.textReadable,
                 ),
               ),
             ],

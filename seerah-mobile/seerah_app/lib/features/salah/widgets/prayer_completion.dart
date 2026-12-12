@@ -20,20 +20,19 @@ Future<void> showPrayerCompletionPrompt(
   if (controller.settings.periodMode) return;
   final completed = await showDialog<bool>(
     context: context,
-    builder:
-        (dialogContext) => AlertDialog(
-          title: Text(AppStrings.didYouComplete(prayer.displayName)),
-          actions: [
-            TextButton(
-              onPressed: () => Navigator.of(dialogContext).pop(false),
-              child: const Text(AppStrings.completionNotYet),
-            ),
-            FilledButton(
-              onPressed: () => Navigator.of(dialogContext).pop(true),
-              child: const Text(AppStrings.completionYes),
-            ),
-          ],
+    builder: (dialogContext) => AlertDialog(
+      title: Text(AppStrings.didYouComplete(prayer.displayName)),
+      actions: [
+        TextButton(
+          onPressed: () => Navigator.of(dialogContext).pop(false),
+          child: const Text(AppStrings.completionNotYet),
         ),
+        FilledButton(
+          onPressed: () => Navigator.of(dialogContext).pop(true),
+          child: const Text(AppStrings.completionYes),
+        ),
+      ],
+    ),
   );
 
   if (completed == true) {

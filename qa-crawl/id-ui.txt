@@ -1,0 +1,505 @@
+navHome: Beranda
+navLessons: Pelajaran
+navResources: Sumber daya
+navReference: Referensi
+navProgress: Kemajuan
+back: Kembali
+cancel: Batal
+done: Selesai
+close: Tutup
+retry: Coba lagi
+viewPlans: Lihat Paket
+continueLearning: Lanjutkan belajar
+next: Berikutnya
+parts: bagian
+locked: Terkunci
+studied: Dipelajari
+completed: Selesai
+welcomeTitleLine1: Seerah Lengkap
+startLearning: Mulai Belajar
+dashboardFreeIntro: Wahyu Pertama gratis — mulai Seerah hari ini.
+resources: Sumber daya
+reference: Referensi
+continueLearningTitle: Lanjutkan Belajar
+continueLabel: Lanjutkan
+startHere: Mulai di sini
+freeStartHere: Gratis — Mulai Di Sini
+lessons: Pelajaran
+unlockAllParts: Buka Kunci Semua Bagian {n}
+unlockAllPartsBody: Dapatkan akses seumur hidup ke kursus Seerah lengkap — video, catatan bacaan, kartu kilas, dan kuis untuk setiap bagian.
+listen: Dengarkan
+read: Baca
+slides: Slide
+infographics: Infografis
+flashcards: Kartu kilas
+quiz: Kuis
+partN: Bagian {n}
+videoUnavailable: Video tidak tersedia
+briefing: Pengarahan
+medium: Sedang
+tapToRevealAnswer: Ketuk untuk mengungkapkan jawaban
+presented: Disajikan
+detailed: Terperinci
+play: Bermain
+pause: Berhenti sebentar
+standard: Standar
+concise: Ringkas
+bentoGrid: Kotak Bento
+videos: Video
+audio: Audio
+briefings: Pengarahan
+mindmaps: Peta Pikiran
+quizzes: Kuis
+continueWatching: Lanjutkan Menonton
+referenceLibrary: Perpustakaan Referensi
+familyHousehold: Keluarga & Rumah Tangga
+childrenOfProphet: Anak Nabi ﷺ
+timelineOfSeerah: Garis Waktu Seerah
+clearSearch: Hapus pencarian
+all: Semua
+noResultsFound: Tidak ada hasil yang ditemukan
+battlesExpeditions: Pertempuran dan Ekspedisi
+miraclesAndSigns: Keajaiban dan Tanda
+placesAndMaps: Tempat dan Peta
+tribesAndLineage: Suku dan Silsilah
+jewishTribesMadinah: Suku Yahudi di Madinah
+quizzesLabel: Kuis
+quizHistory: Riwayat kuis
+tipReadBriefingTitle: Baca pengarahannya
+quizHistoryTitle: Sejarah Kuis
+attempted: Mencoba
+passed: Lulus
+avgScore: Skor Rata-rata
+guest: Guest
+account: Akun
+changePassword: Ubah Kata Sandi
+signOut: Keluar
+name: Nama
+avatarMosque: Masjid
+theMuslimMan: The Muslim Man
+language: Bahasa
+save: Menyimpan
+edit: Sunting
+delete: Menghapus
+ok: OKE
+clear: Jernih
+tryAgain: Coba Lagi
+goBack: Kembali
+prev: Sebelumnya
+searchEllipsis: Mencari…
+partsLabel: Bagian
+nPartsSuffix: Bagian {n}
+signIn: Masuk
+verifyingPurchaseBody: Memverifikasi pembelian Anda — proses ini dapat memakan waktu hingga satu menit. Tolong jangan tutup aplikasinya.
+pendingPurchasesPlural: Anda memiliki pembelian {n} yang tertunda — ketuk Klaim untuk membuka kunci akses. Tidak diperlukan akun.
+pendingPurchaseSingular: Anda memiliki pembelian yang tertunda — ketuk Klaim untuk membuka kunci akses. Tidak diperlukan akun.
+claim: Mengeklaim
+offlineBannerBody: Tidak dapat menjangkau server — menampilkan kemajuan terakhir yang Anda simpan. Tarik ke bawah untuk mencoba lagi.
+welcomeReturning: Kembali?
+welcomeCourseHeadline: Kursus Seerah 100 Bagian
+welcomeTagline: Pelajari kehidupan / Nabi Muhammad ﷺ / dalam 100 bagian terstruktur
+welcomeFormats: Tonton, dengarkan, atau baca
+welcomeStartFree: Tonton Wahyu Pertama — Gratis
+welcomeStartFull: Mulai Kursus Penuh
+welcomeAlreadyAccess: Sudah punya akses? Masuk
+welcomeRestore: Pulihkan pembelian
+welcomeRestoreSuccess: Pembelian dipulihkan! Akses penuh tidak terkunci.
+welcomeRestoreNone: Tidak ditemukan pembelian sebelumnya.
+welcomeRestoreError: Tidak dapat memulihkan pembelian. Silakan coba lagi.
+welcomeSubtext: Pelajaran video, kuis, kartu kilas, dan pelacakan kemajuan — dibuat untuk membantu Anda belajar langkah demi langkah.
+featureWatchListenRead: Tonton, dengarkan, atau baca
+featureWatchListenReadDetail: Video · Audio · Membaca
+featurePracticeReview: Latihan dan ulas
+featurePracticeReviewDetail: Kartu Flash · Kuis · Slide
+featureTrackProgress: Lacak kemajuan Anda
+featureTrackProgressDetail: Lanjutkan dari bagian terakhir yang Anda tinggalkan
+choosePlan: Pilih paket Anda
+purchaseCancelled: Pembelian dibatalkan.
+noPurchasesToRestore: Tidak ada pembelian sebelumnya yang dapat dipulihkan.
+jazakAllahKhayran: JazakAllahu Khayran!
+purchaseSuccessBody: Pembelian Anda berhasil. Akses penuh telah dibuka. Semoga Allah memberkati pembelajaran Anda.
+whatsIncluded: Apa yang termasuk
+includedVideos: 100 pelajaran video terstruktur
+includedNotes: Membaca catatan & briefing
+includedQuizzes: Kuis & kartu kilas
+includedLifetime: Opsi akses seumur hidup tersedia
+includedProgress: Pelacakan kemajuan
+couldNotStartCheckout: Tidak dapat memulai pembayaran. Silakan coba lagi.
+purchaseAlreadyProcessing: Pembelian sedang diproses. Mohon tunggu hingga selesai.
+noAccountRequired: Tidak diperlukan akun untuk membeli. Ketuk rencana untuk membeli.
+restorePurchases: Pulihkan Pembelian
+alreadyLearningSignIn: Sudah belajar di perangkat lain? Masuk
+planMonthly: Bulanan
+planLifetime: Seumur hidup
+mostPopular: Paling Populer
+oneLearnerPayOnce: 1 pelajar • bayar sekali, miliki selamanya
+oneLearnerCancelAnytime: 1 pelajar • membatalkan kapan saja
+payOnce: bayar sekali
+perMonth: /bulan
+instantAccess: Akses instan
+cancelAnytime: Batalkan kapan saja
+watchPart1: Tonton Wahyu Pertama
+part1NoAccountNeeded: Wahyu Pertama · Tidak perlu akun
+part1AlwaysFree: Wahyu Pertama — Selalu Gratis
+chooseYourPlan: Pilih Paket Anda
+youHaveFullAccess: Anda memiliki akses penuh ke kursus
+couldNotRestore: Tidak dapat memulihkan. Silakan coba lagi.
+refundInstantCancel: {refund} · Akses instan · Pembayaran satu kali
+included100Videos: 100 pelajaran video terstruktur
+includedReadingNotes: Membaca catatan & briefing
+includedQuizzesFlashcards: Kuis & kartu kilas
+includedProgress8Eras: Pelacakan kemajuan di 8 era
+includedSlidesMindmaps: Slide, peta pikiran, dan infografis
+includedLifetimeOption: Opsi akses seumur hidup tersedia
+monthlyVsLifetime: Bulanan vs seumur hidup
+lowerUpfrontCost: Biaya awal yang lebih rendah
+cancelFromStoreAccount: Batalkan kapan saja dari akun toko Anda
+payOnceKeepForever: Bayar sekali, pertahankan akses selamanya
+oneTime: satu kali
+bestLongTermValue: Nilai jangka panjang terbaik jika Anda berencana untuk belajar selama bertahun-tahun
+wantToPreviewFirst: Ingin melihat pratinjau terlebih dahulu?
+watchPart1FreeNoPurchase: Tonton Wahyu Pertama — Gratis. Tidak perlu membeli
+pricingQuestions: Pertanyaan harga
+faqWhatIncludedQ: Apa yang termasuk?
+faqWhatIncludedA: Setiap paket mencakup kursus Seerah 100 bagian lengkap dengan pelajaran video, bacaan, kuis, kartu kilas, ringkasan, peta pikiran, dan pelacakan kemajuan.
+faqCancelAnytimeQ: Bisakah saya membatalkannya kapan saja?
+faqCancelAnytimeA: Langganan bulanan yang ada masih dapat dibatalkan kapan saja dari pengaturan App Store atau Google Play Anda. Pembelian baru hanya berlaku seumur hidup.
+faqRefundGuaranteeQ: Apakah ada jaminan pengembalian dana?
+faqPart1FreeQ: Apakah ada pratinjau gratis?
+faqPart1FreeA: Ya. Wahyu Pertama sepenuhnya gratis tanpa memerlukan akun. Tonton sebelum memilih paket.
+faqMonthlyVsLifetimeQ: Apa perbedaan antara bulanan dan seumur hidup?
+faqMonthlyVsLifetimeA: Pembelian baru hanya seumur hidup — bayar sekali, akses selamanya. Pelanggan bulanan yang sudah ada tetap sampai membatalkan atau beralih.
+checkConnectionRetrySupport: Periksa koneksi internet Anda, lalu ketuk Coba Lagi. Jika ini terus terjadi, hubungi support@themuslimman.com.
+videoPlaybackError: Kesalahan pemutaran video. Silakan periksa koneksi Anda dan coba lagi.
+checkConnectionRetry: Periksa koneksi internet Anda, lalu ketuk Coba Lagi. Jika ini terus terjadi, hubungi support@themuslimman.com.
+signInToSeerah: Masuk ke Seerah
+signInOnlyIfAccess: Masuk hanya jika Anda sudah memiliki akses di perangkat lain. Pembelian tidak memerlukan akun.
+email: E-mail
+password: Kata sandi
+enterValidEmail: Masukkan email yang valid
+passwordMinChars: Kata sandi minimal harus 8 karakter
+forgotPassword: Lupa kata sandi?
+purchaseOnThisDevice: Beli di perangkat ini
+guestHasAccessWarning: Sesi tamu ini sudah memiliki akses kursus. Masuk ke akun lain akan meninggalkan pembelian itu pada tamu. /  / Buatlah akun untuk menyimpan pembelian Anda, atau batalkan.
+createAccount: Buat Akun
+wantToPurchaseNoAccount: Ingin membeli? Tidak perlu akun — lihat paket
+createYourAccount: Buat Akun Anda
+saveYourProgress: Simpan Kemajuan Anda
+familyPlanConfirmedBody: Paket Keluarga Anda telah dikonfirmasi. Buat akun — siapa pun di rumah Anda dapat masuk menggunakan akun tersebut dan menambahkan profil pelajar mereka sendiri (hingga 5).
+purchaseConfirmedCreateAccount: Pembelian Anda telah dikonfirmasi. Buat akun agar Anda dapat masuk di Android, iOS, dan situs web.
+createAccountAnyDevice: Buat akun untuk mengakses kursus Anda dari perangkat apa pun.
+fullName: Nama Lengkap
+enterYourName: Masukkan nama Anda
+signInInstead: Masuk saja
+skipForNow: Lewati untuk saat ini
+alreadyHaveAccount: Sudah punya akun?
+signInLower: Masuk
+agreeTermsPrefix: Dengan melanjutkan, Anda menyetujui Ketentuan Penggunaan (EULA) dan Kebijakan Privasi kami.
+byContinuingYouAgreeToOur: Dengan melanjutkan, Anda menyetujui kami
+andConnector: Dan
+termsOfUse: Ketentuan Penggunaan (EULA)
+privacyPolicy: Kebijakan Privasi
+couldntSendVerification: Tidak dapat mengirim email verifikasi
+checkYourEmail: Periksa email Anda
+gotIt: Mengerti
+verifyEmailFailedBody: Akun Anda telah dibuat, namun kami tidak dapat mengirimkan email verifikasi ke {email} saat ini. Wahyu Pertama dapat langsung dijelajahi secara gratis, dan jika Anda membeli paket, kami akan memverifikasi email Anda secara otomatis — jika tidak, gunakan "Kirim Ulang Email" dari profil Anda setelah Anda masuk.
+verifyEmailSentBody: Kami telah mengirimkan tautan verifikasi ke {email}. Wahyu Pertama bebas untuk dijelajahi segera. Jika Anda membeli paket sebelum memverifikasi, kami akan memverifikasi email Anda secara otomatis — jika tidak, klik tautan sehingga Anda juga dapat masuk dari perangkat lain.
+showPassword: Tampilkan kata sandi
+hidePassword: Sembunyikan kata sandi
+forgotPasswordTitle: Lupa Kata Sandi
+profile: Profil
+assalamAlaykum: As-salamu alaykum,
+student: Murid
+dashboardIntro: Lanjutkan perjalanan Anda melalui kehidupan Nabi ﷺ.
+fullAccess: Akses Penuh
+eras: Era
+pickUpWhereLeftOff: Lanjutkan dari bagian terakhir yang Anda tinggalkan
+resumeUnlockContinue: Lanjutkan — Buka kunci untuk Melanjutkan
+upNext: Berikutnya
+quickAccess: Akses Cepat
+myProgress: Kemajuan Saya
+courseOverview: Ikhtisar Kursus
+allErasOfSeerah: Semua era {n} dari Seerah
+searchPartsEllipsis: Cari bagian…
+noPartsFound: Tidak ada bagian yang ditemukan
+tryDifferentSearch: Coba istilah pencarian lain atau jelajahi berdasarkan era.
+watchPartN: Tonton — Bagian {n}
+briefingPartN: Pengarahan — Bagian {n}
+keyFactsPartN: Fakta Penting — Bagian {n}
+readPartN: Baca - Bagian {n}
+flashcardsPartN: Kartu kilas — Bagian {n}
+quizPartN: Kuis — Bagian {n}
+slidesPartN: Slide — Bagian {n}
+infographicsPartN: Infografis - Bagian {n}
+audioPartN: Audio — Bagian {n}
+listenPartN: Dengarkan - Bagian {n}
+mindmapPartN: Peta Pikiran - Bagian {n}
+partNotAvailable: Bagian {n} tidak tersedia saat ini. Silakan coba lagi.
+assetNotAvailableGeneric: {title} tidak tersedia saat ini. Silakan coba lagi.
+notAvailable: Tidak tersedia
+studyMaterials: Bahan Pelajaran
+watch: Tonton
+fullVideoLecture: Video ceramah lengkap
+watchCompleteLesson: Tonton pelajaran lengkap dengan visual
+audioLesson: Pelajaran audio
+studyNotes: Catatan belajar
+visualPresentation: Presentasi visual
+visualSummary: Ringkasan visual
+mindmap: Peta Pikiran
+visualOverviewConcepts: Ikhtisar visual dari konsep-konsep utama
+practiceReview: Latihan & Tinjauan
+spacedRepetitionCards: Kartu dengan pengulangan spasi
+reviewFlipCards: Tinjau fakta-fakta penting dengan kartu flip
+testYourKnowledge: Uji pengetahuan Anda
+mcqInstantFeedback: Pertanyaan pilihan ganda dengan umpan balik instan
+continueFullCourse: Lanjutkan kursus penuh bagian {n}
+unlockFullAccessBody: Anda sudah memulai. Buka kursus lengkap seharga {only} {price}, sekali bayar, untuk melanjutkan Sirah langkah demi langkah.
+unlockFullAccess: Buka kunci akses penuh
+requiresFullAccessBody: Bagian ini memerlukan akses penuh. / Buka kunci semua bagian {n} dari kursus Seerah dengan akses seumur hidup.
+lifetimeAccessTitle: Akses seumur hidup
+noSubscriptionNoRenewal: Tidak ada langganan. Tidak ada pembaruan.
+faqIsSubscriptionQ: Apakah ini langganan?
+faqIsSubscriptionA: Tidak. Akses seumur hidup adalah pembayaran {only} {price} sekali. Akses tetap ada tanpa perpanjangan.
+unableToLoadVideoConnection: Tidak dapat memuat video. / Silakan periksa koneksi Anda dan coba lagi.
+unableToLoadVideoSub: Tidak dapat memuat video. / Pastikan Anda masuk dengan langganan aktif.
+videoNotAvailableYet: Video belum tersedia untuk bagian ini.
+couldNotInitVideo: Tidak dapat menginisialisasi pemutar video.
+studyGuide: Panduan Belajar
+keyFacts: Fakta Penting
+failedToLoadContent: Gagal memuat konten
+sectionNotAvailable: {section} tidak tersedia untuk bagian ini
+flashcardsUnavailable: Kartu kilas tidak tersedia
+noFlashcardsForPart: Tidak ada kartu kilas untuk bagian ini
+levelLabel: Tingkat:
+easy: Mudah
+hard: Keras
+countCards: Kartu {n}
+restart: Mulai ulang
+question: PERTANYAAN
+answer: MENJAWAB
+flipCard: Balik kartu
+showQuestion: Tampilkan pertanyaan
+flashcardAnswer: Jawaban kartu kilas
+flashcardQuestion: Pertanyaan kartu kilas
+doubleTapShowQuestion: Ketuk dua kali untuk menampilkan pertanyaan
+doubleTapRevealAnswer: Ketuk dua kali untuk mengungkapkan jawaban
+quizUnavailable: Kuis tidak tersedia
+noQuizForPartYet: Belum ada kuis untuk bagian ini
+questionXofY: Pertanyaan {x} dari {y}
+scoreLabel: Skor: {n}
+nextQuestion: Pertanyaan Berikutnya
+seeResults: Lihat Hasil
+submitAnswer: Kirim Jawaban
+wellDone: Bagus sekali!
+keepGoing: Terus berlanjut!
+scoreOutOfCorrect: {score} dari {total} benar
+passedWithPct: Anda lulus dengan {pct}%
+need80ToPass: Perlu 80% untuk lulus — coba lagi!
+slidesUnavailable: Slide tidak tersedia
+noSlidesForDeck: Tidak ada slide untuk dek ini
+slideN: Geser {n}
+swipeToNavigate: Gesek untuk menavigasi
+audioUnavailable: Audio tidak tersedia
+audioNotAvailableYet: Audio belum tersedia untuk bagian ini.
+audioPlaybackError: Kesalahan pemutaran audio. Silakan periksa koneksi Anda dan coba lagi.
+audioLessonTitle: Pelajaran Audio
+audioLessonListenGo: Pelajaran Audio • Dengarkan saat bepergian
+rewind15: Mundur 15 detik
+forward15: Maju 15 detik
+couldNotLoadAudio: Tidak dapat memuat audio.
+pinchToZoom: Cubit untuk memperbesar
+mindmapUnavailable: Peta Pikiran tidak tersedia
+infographicsUnavailable: Infografis tidak tersedia
+deepenUnderstanding: Perdalam pemahaman tentang Seerah
+resourceTypesStat: Jenis sumber daya {n} • Masing-masing bagian {parts}
+watchFullVideoLesson: Tonton setiap bagian sebagai video pelajaran lengkap
+listenEveryLessonGo: Dengarkan setiap pelajaran saat bepergian
+inDepthStudyNotes: Catatan studi mendalam untuk setiap bagian
+essentialFactsNumbered: Fakta penting dari setiap pelajaran, diberi nomor
+detailedSlideDecks: Dek slide terperinci untuk setiap pelajaran
+visualSummaryEachPart: Ringkasan visual untuk setiap bagian
+visualOverviewsConnecting: Ikhtisar visual yang menghubungkan konsep-konsep utama
+spacedRepFlipCards: Kartu flip dengan pengulangan spasi untuk setiap pelajaran
+testKnowledgeAfterLesson: Uji pengetahuan Anda setelah setiap pelajaran
+nPassed: {n} berlalu
+nViewedStudied: {n} dipelajari
+nPartsTapToOpen: Bagian {n} • Ketuk bagian mana saja untuk membuka {type}
+wivesChildrenHousehold: Istri, anak, dan rumah tangga Nabi ﷺ
+wivesOfProphet: Istri-istri Nabi ﷺ (Ibu-ibu Orang Mukmin)
+hadChildrenWithProphet: Punya keturunan dengan Nabi ﷺ
+notFound: Tidak Ditemukan
+sectionNotYetAvailable: Bagian belum tersedia.
+motherLabel: Ibu : {name}
+historicalNote: Catatan Sejarah
+rayhanaNote: Beberapa ulama menganggap Rayhana binti Zayd di antara istri Nabi ﷺ sementara yang lain menganggapnya berbeda. Statusnya dicatat di sini sebagai masalah perbedaan pendapat secara historis.
+datesApproximate: Tanggal sebelum Hijrah merupakan perkiraan dalam kalender Masehi.
+keyPeople: Orang-Orang Penting
+searchPeopleEllipsis: Cari orang…
+majorMilitaryEvents: Peristiwa militer besar dalam kehidupan Nabi ﷺ
+verifiedNarrations: Riwayat yang terverifikasi hanya bersumber dari Al-Qur'an, Sahih al-Bukhari, dan Sahih Muslim saja.
+sourceVerification: Verifikasi Sumber
+sourceVerificationBody: Hanya mukjizat yang bukti nyata dari Al-Qur'an atau Sahih al-Bukhari/Muslim yang tercantum di sini. Cerita populer tanpa rantai terverifikasi telah dikecualikan.
+terms: Ketentuan
+searchTermsEllipsis: Istilah pencarian…
+keyCitiesRoutes: Kota-kota utama, rute, dan lokasi di Seerah
+prophetLineageAndTribes: Silsilah ﷺ Nabi dan suku-suku besar Arab
+prophetLineageSummary: Silsilah ﷺ Nabi (Ringkasan)
+qurayshClansMakkah: Klan Quraisy di Makkah
+majorTribesMadinahAnsar: Suku Besar Madinah (Ansar)
+myProgressTitle: Kemajuan Saya
+courseMap: Peta Kursus
+quickLinks: Tautan Cepat
+learningTips: Tip Belajar
+partsStudied: Bagian yang Dipelajari
+partsStudiedOfTotal: {viewed} dari bagian {total} dipelajari
+percentComplete: {n}% selesai
+quizzesPassed: Kuis yang lulus
+unlockFullProgress: Buka Kemajuan Penuh
+unlockFullProgressBody: Dapatkan akses ke semua bagian {parts} di era {eras}. Video, bacaan, kartu kilas, dan kuis untuk setiap pelajaran.
+seeAllScores: Lihat semua skor
+certificate: Sertifikat
+viewRequirements: Lihat persyaratan
+tipWatchFirstTitle: Tonton dulu
+tipWatchFirstBody: Mulailah setiap bagian dengan menonton video. Ini memberi Anda konteks dan narasi penuh.
+tipListenGoTitle: Dengarkan saat bepergian
+tipListenGoBody: Gunakan versi audio saat bepergian atau melakukan tugas lain untuk memperkuat apa yang Anda pelajari.
+tipReadBriefingBody: Bacalah catatan singkat dan fakta-fakta penting untuk memperkuat poin-poin utama.
+tipStudySlidesTitle: Pelajari slidenya
+tipStudySlidesBody: Tinjau slide deck dan infografis untuk ringkasan visual setiap pelajaran.
+tipCheckMindmapTitle: Periksa peta pikiran
+tipCheckMindmapBody: Gunakan peta pikiran untuk melihat bagaimana konsep-konsep dalam suatu pelajaran terhubung satu sama lain.
+tipReviewFlashcardsTitle: Tinjau dengan kartu kilas
+tipReviewFlashcardsBody: Telusuri kartu kilas untuk mengunci fakta paling penting.
+tipTestYourselfTitle: Uji diri Anda sendiri
+tipTestYourselfBody: Ikuti kuis untuk melihat apa yang benar-benar Anda simpan. Targetkan 80%+.
+tipGoInOrderTitle: Lakukan secara berurutan
+tipGoInOrderBody: Seerah adalah cerita yang terhubung. Setiap era dibangun berdasarkan era sebelumnya.
+failedToLoadProgress: Gagal memuat kemajuan
+noQuizzesTakenYet: Belum ada kuis yang diambil
+completePartQuizToSee: Selesaikan kuis bagian untuk melihat skor Anda di sini.
+certificateTitle: Sertifikat
+certOfCompletion: Sertifikat Penyelesaian
+certLocked: Sertifikat Terkunci
+completeSeerahOfProphet: Complete Seerah Nabi ﷺ
+hasSuccessfullyCompleted: telah berhasil menyelesaikan semua bagian {n} / dari Seerah Nabi Muhammad ﷺ
+shareCertificate: Bagikan Sertifikat
+preparingEllipsis: Mempersiapkan…
+requirements: Persyaratan
+studyAllParts: Pelajari semua bagian {n}
+passQuizForNParts: Lulus kuis (80%+) untuk {req}+ bagian {n}
+keepStudyingBody: Teruslah belajar dan lulus kuis. Sertifikat Anda akan terbuka secara otomatis ketika Anda memenuhi semua persyaratan.
+couldNotShareCertificate: Tidak dapat membagikan sertifikat. Silakan coba lagi.
+completedCourseShareText: Saya menyelesaikan kursus Complete Seerah Nabi ﷺ! 🎓
+myCertificateSubject: Sertifikat Penyelesaian Seerah saya
+noAccountYet: Belum ada akun
+freePlan: Paket Gratis
+learnerProfile: Profil Pelajar
+myProfile: Profil Saya
+tapToSwitchLearner: Ketuk untuk beralih pelajar
+manageProfiles: Kelola Profil
+billingSubscription: Penagihan & Berlangganan
+support: Mendukung
+helpAndFaq: Bantuan & FAQ
+contactUs: Hubungi kami
+legal: Legal
+signOutQuestion: Keluar?
+signOutGuestWarning: Anda menggunakan akun tamu tanpa email atau kata sandi. Keluar akan kehilangan akses secara permanen pada perangkat ini kecuali Anda membuat akun terlebih dahulu. Melanjutkan?
+needToSignInAgain: Anda harus masuk lagi.
+deleteAccount: Hapus Akun
+deleteAccountQuestion: Hapus Akun?
+deleteAccountWarning: Ini secara permanen menghapus akun Anda, kemajuan, dan langganan aktif apa pun. Hal ini tidak dapat dibatalkan.
+appStoreCancelNote: Jika Anda berlangganan melalui App Store, tindakan ini TIDAK membatalkan penagihan Apple — harap batalkan juga di Pengaturan > [nama Anda] > Langganan di perangkat ini.
+confirmYourPassword: Konfirmasikan kata sandi Anda
+versionLabel: Versi {v}
+manageSubscription: Kelola Langganan
+appleSubscriptionBody: Langganan yang dibeli melalui App Store dikelola melalui ID Apple Anda. /  / Di perangkat Anda: Pengaturan → [Nama Anda] → Langganan.
+couldNotOpenPlayStore: Tidak dapat membuka Play Store. Buka aplikasi Play Store dan periksa Menu → Pembayaran & langganan → Langganan.
+createAccountOptional: Buat akun (opsional)
+createAccountOptionalBody: Akses kursus Anda dari perangkat lain. Pembelian Anda sudah berfungsi di perangkat ini tanpa ini.
+verifyYourEmail: Verifikasi email Anda
+verificationEmailSent: Email verifikasi terkirim — periksa kotak masuk Anda.
+verifyEmailNeededBody: Diperlukan untuk membuka kunci konten kursus, mengatur ulang kata sandi Anda, dan masuk di perangkat lain.
+resendEmail: Kirim ulang email
+whosLearning: Siapa yang Belajar?
+couldNotLoadProfiles: Tidak dapat memuat profil
+tapProfileToRenameRemove: Ketuk profil untuk mengganti nama atau menghapusnya.
+addProfile: Tambahkan Profil
+newLearnerProfile: Profil Pelajar Baru
+learnerName: Nama pembelajar
+add: Menambahkan
+editProfile: Sunting Profil
+deleteProfile: Hapus Profil
+deleteProfileQuestion: Hapus Profil?
+deleteProfileWarning: Tindakan ini akan menghapus "{name}" dan semua kemajuannya secara permanen.
+avatarLabelSuffix: Avatar {label}
+avatarBook: Buku
+avatarMoon: Bulan
+avatarStar: Bintang
+avatarFlower: Bunga
+avatarLion: Singa
+avatarLeaf: Daun
+avatarTarget: Target
+avatarTrophy: Piala
+avatarSparkle: Berkilau
+couldntLoadPage: Tidak dapat memuat halaman ini. Periksa koneksi Anda dan coba lagi.
+privacyPolicyTitle: Kebijakan Privasi
+termsOfUseTitle: Ketentuan Penggunaan (EULA)
+subLegalCompact: Paket bulanan adalah langganan yang diperpanjang secara otomatis yang diperpanjang kecuali dibatalkan 24 jam sebelum periode berakhir. Paket seumur hidup adalah pembelian satu kali. Kelola atau batalkan di pengaturan akun App Store atau Google Play Anda.
+subLegalFull: Bulanan adalah langganan 1 bulan yang diperpanjang secara otomatis yang diperpanjang kecuali dibatalkan setidaknya 24 jam sebelum akhir periode berjalan. Seumur hidup adalah pembelian satu kali dan tidak dapat diperbarui. Kelola atau batalkan langganan di pengaturan akun App Store atau Google Play Anda. Pembayaran akan dibebankan ke rekening toko Anda setelah konfirmasi pembelian.
+pageNotFound: Halaman tidak ditemukan
+goHome: Pulang
+sessionExpiredNotice: Sesi Anda telah berakhir. Silakan masuk lagi.
+signInFailedSaveSession: Proses masuk gagal menyimpan sesi. Silakan coba lagi.
+signInInterrupted: Proses masuk terhenti. Silakan coba lagi.
+loginFailedCredentials: Gagal masuk. Periksa kredensial Anda.
+accountCreatedSessionFail: Akun dibuat tetapi sesi gagal disimpan. Silakan masuk.
+accountUpgradeInterrupted: Peningkatan akun terhenti. Silakan coba lagi.
+couldNotCreateAccount: Tidak dapat membuat akun.
+couldNotDeleteAccountGeneric: Tidak dapat menghapus akun.
+couldNotSendVerificationEmail: Tidak dapat mengirim email verifikasi.
+somethingWentWrong: Ada yang tidak beres
+somethingWentWrongRetry: Ada yang tidak beres. Silakan coba lagi.
+iapStoreUnavailableDevice: Penagihan toko tidak tersedia di perangkat ini saat ini. Silakan coba lagi, atau hubungi support@themuslimman.com jika hal ini terus berlanjut.
+iapCouldNotLoadPlans: Kami tidak dapat memuat rencana dari toko. Silakan periksa koneksi Anda dan ketuk Coba Lagi, atau hubungi support@themuslimman.com jika ini terus berlanjut.
+iapPlanTempUnavailable: Paket ini untuk sementara tidak tersedia. Silakan ketuk Coba Lagi, atau hubungi support@themuslimman.com jika ini terus berlanjut.
+iapPlanCouldNotLoad: Paket ini tidak dapat dimuat dari toko. Ketuk Coba Lagi.
+iapLoadingPlans: Memuat paket dari toko…
+iapStoreUnavailable: Penagihan toko tidak tersedia
+iapPlansLoadedCount: {loaded} dari paket {total} dimuat dari toko
+iapNotAvailableDevice: Pembelian dalam aplikasi tidak tersedia di perangkat ini.
+iapFailedLoadProducts: Gagal memuat produk dari toko.
+iapCouldNotClaimPurchase: Tidak dapat mengklaim pembelian. Silakan coba lagi.
+iapCouldNotStartPurchase: Tidak dapat memulai pembelian. Silakan coba lagi.
+iapCouldNotRestore: Tidak dapat memulihkan pembelian. Silakan coba lagi.
+iapPurchaseFailedRetry: Pembelian gagal. Silakan coba lagi.
+iapVerifyFailedRestoreIos: Verifikasi pembelian gagal. Ketuk Pulihkan Pembelian untuk mencoba lagi, atau hubungi support@themuslimman.com.
+iapVerifyFailedRetry: Verifikasi pembelian gagal. Silakan coba lagi atau hubungi support@themuslimman.com
+iapCouldNotVerifyRestoreIos: Tidak dapat memverifikasi pembelian Anda. Ketuk Pulihkan Pembelian untuk mencoba lagi, atau hubungi support@themuslimman.com
+iapCouldNotVerifyContact: Tidak dapat memverifikasi pembelian Anda. Silakan hubungi support@themuslimman.com
+iapSessionExpiredRestore: Sesi Anda telah berakhir. Silakan tutup dan buka kembali aplikasi, lalu coba Pulihkan Pembelian.
+iapAlreadyLinkedAccount: Pembelian ini sudah ditautkan ke akun. Jika sebelumnya Anda membuat akun (email/kata sandi), silakan Masuk untuk memulihkannya — jika tidak, hubungi support@themuslimman.com jika Anda memerlukan bantuan.
+iapCouldNotVerifyStore: Kami tidak dapat memverifikasi pembelian ini dengan toko. Silakan coba Pulihkan Pembelian, atau hubungi support@themuslimman.com.
+iapVerificationFailedGeneric: Verifikasi gagal
+iapAccessNotConfirmed: Pembelian dicatat tetapi akses tidak dapat dikonfirmasi. Silakan hubungi support@themuslimman.com
+refundableAppStore: Dapat dikembalikan melalui App Store
+refundableGooglePlay: Dapat dikembalikan melalui Google Play
+refund7DayGuarantee: Jaminan pengembalian dana 7 hari
+refundAnswerIos: Ya. Pembelian dikembalikan melalui Apple — mintalah di reportaproblem.apple.com atau melalui Pengaturan > [nama Anda] > Langganan di perangkat Anda, biasanya dalam waktu 90 hari setelah pembelian. Kami juga dengan senang hati membantu jika Anda mengalami masalah — hubungi saja.
+refundAnswerAndroid: Ya. Pembelian dikembalikan melalui Google Play — mintalah pengembalian dana dari aplikasi Google Play pada Menu > Pembayaran & langganan dalam waktu 48 jam, atau hubungi dukungan Google Play setelah itu. Kami juga dengan senang hati membantu jika Anda mengalami masalah — hubungi saja.
+refundAnswerDefault: Ya. Jika kursus tidak sesuai harapan Anda, hubungi kami dalam waktu 7 hari untuk pengembalian dana penuh.
+stillSwitchingProfiles: Harap tunggu — masih berpindah profil.
+couldNotSwitchProfile: Tidak dapat mengganti profil. Silakan coba lagi.
+stillAddingProfile: Harap tunggu — masih menambahkan profil.
+couldNotCreateProfile: Tidak dapat membuat profil.
+couldNotCreateProfileRetry: Tidak dapat membuat profil. Silakan coba lagi.
+stillDeletingProfile: Harap tunggu — masih menghapus profil.
+couldNotDeleteProfile: Tidak dapat menghapus profil.
+couldNotDeleteProfileRetry: Tidak dapat menghapus profil. Silakan coba lagi.
+stillRenamingProfile: Harap tunggu — masih mengganti nama profil.
+couldNotRenameProfile: Tidak dapat mengganti nama profil.
+couldNotRenameProfileRetry: Tidak dapat mengganti nama profil. Silakan coba lagi.
+unlockFullAccessBodyPlain: Anda sudah memulai. Buka kursus lengkap dengan pembayaran sekali untuk melanjutkan Sirah langkah demi langkah.
+faqIsSubscriptionAPlain: Tidak. Akses seumur hidup adalah pembayaran sekali. Akses tetap ada tanpa perpanjangan.
+giftCourse: Hadiahkan kursus
+freeSample: Contoh gratis
+visuals: Gambar

@@ -1,4 +1,3 @@
-import 'package:intl/intl.dart';
 import 'salah_phrases.dart';
 import 'salah_phrases_extra.dart';
 
@@ -533,6 +532,23 @@ const Map<String, List<String>> morePhrases = {
     'Аллах зовёт',
     '真主在召唤',
     'Allah Anakuita',
+  ],
+  // Prayer-alert shade title. Uses each language's own word for Salah.
+  'Allah Is Calling You To Salah': [
+    'الله يناديك إلى الصلاة',
+    'Allah vous appelle au salat',
+    'Allah te llama al salat',
+    'Allah ruft dich zum Gebet',
+    'Allah Seni Namaza Çağırıyor',
+    'اللہ آپ کو نماز کے لیے بلا رہا ہے',
+    'Allah Memanggilmu untuk Salat',
+    'Allah Memanggilmu untuk Solat',
+    'अल्लाह आपको नमाज़ के लिए बुला रहा है',
+    'আল্লাহ আপনাকে নামাজে ডাকছেন',
+    'الله شما را به نماز می‌خواند',
+    'Аллах зовёт вас на намаз',
+    '真主在召唤您去礼拜',
+    'Allah Anakuita Kwenye Swala',
   ],
 
   // ---- Calculation / location enums ----
@@ -2161,29 +2177,13 @@ String translateSalahDynamic(String lang, String text) {
     r'^(\w+) • (\w{3}), (\w{3}) (\d+) • (\d{1,2}:\d{2} (?:AM|PM))$',
   ).firstMatch(text);
   if (m != null) {
-    const mons = [
-      'Jan',
-      'Feb',
-      'Mar',
-      'Apr',
-      'May',
-      'Jun',
-      'Jul',
-      'Aug',
-      'Sep',
-      'Oct',
-      'Nov',
-      'Dec',
-    ];
     var date = '${m.group(2)}, ${m.group(3)} ${m.group(4)}';
     try {
-      final now = DateTime.now();
-      date = DateFormat.MMMEd(lang).format(
-        DateTime(
-          now.year,
-          mons.indexOf(m.group(3)!) + 1,
-          int.parse(m.group(4)!),
-        ),
+      date = localizedGregorianDate(
+        lang,
+        m.group(2)!,
+        m.group(3)!,
+        int.parse(m.group(4)!),
       );
     } catch (_) {}
     return '${translateSalah(lang, m.group(1)!)} • $date • ${translateSalah(lang, m.group(5)!)}';
@@ -2222,9 +2222,7 @@ String translateSalahDynamic(String lang, String text) {
     // translates; a name someone actually typed passes through unchanged.
     return _duaForTpl[i].replaceAll('{p}', translateSalah(lang, m.group(1)!));
   }
-  m = RegExp(
-    r'^(.+) — used when a prayer is set to adhan$',
-  ).firstMatch(text);
+  m = RegExp(r'^(.+) — used when a prayer is set to adhan$').firstMatch(text);
   if (m != null) {
     final name = translateSalah(lang, m.group(1)!);
     const used = <String>[

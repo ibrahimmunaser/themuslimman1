@@ -32,7 +32,10 @@ class _VisualsTabState extends ConsumerState<VisualsTab> {
   @override
   Widget build(BuildContext context) {
     final lang = ref.watch(courseLangProvider);
-    final mindUrl = ref.watch(partAssetsProvider(widget.partNumber)).valueOrNull?.mindmapUrl;
+    final mindUrl = ref
+        .watch(partAssetsProvider(widget.partNumber))
+        .valueOrNull
+        ?.mindmapUrl;
     final showMind = lang == 'en' || (mindUrl != null && mindUrl.isNotEmpty);
     final pages = <(String, Widget)>[
       (t(lang, 'slides'), SlidesTab(partNumber: widget.partNumber)),
@@ -44,7 +47,7 @@ class _VisualsTabState extends ConsumerState<VisualsTab> {
               ? Center(
                   child: Text(
                     t(lang, 'notAvailable'),
-                    style: TextStyle(color: AppColors.textMuted),
+                    style: TextStyle(color: AppColors.textReadable),
                   ),
                 )
               : MindmapTab(partNumber: widget.partNumber, mindmapUrl: mindUrl),
@@ -61,11 +64,15 @@ class _VisualsTabState extends ConsumerState<VisualsTab> {
             style: ButtonStyle(
               visualDensity: VisualDensity.compact,
               foregroundColor: WidgetStateProperty.resolveWith((states) {
-                if (states.contains(WidgetState.selected)) return AppColors.onGold;
+                if (states.contains(WidgetState.selected)) {
+                  return AppColors.onGold;
+                }
                 return AppColors.textSecondary;
               }),
               backgroundColor: WidgetStateProperty.resolveWith((states) {
-                if (states.contains(WidgetState.selected)) return AppColors.gold;
+                if (states.contains(WidgetState.selected)) {
+                  return AppColors.gold;
+                }
                 return Colors.transparent;
               }),
             ),

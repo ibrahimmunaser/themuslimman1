@@ -1,0 +1,1 @@
+import { PART_CONTENT } from "file:///C:/Users/abe/Documents/Websites/Seerah/lib/part-content-data.ts";process.stdout.write(JSON.stringify(Object.fromEntries(Object.entries(PART_CONTENT).map(([k,v])=>[k,v.briefingText]))));

@@ -441,6 +441,7 @@ class _HeroArt extends StatelessWidget {
   final String supportingLine;
   final PrayerPalette palette;
   final Color fadeToColor;
+
   /// True on either painted scene (Fajr or Isha): the sky is drawn behind.
   final bool dawn;
   final bool night;
@@ -604,7 +605,12 @@ class _HeroArt extends StatelessWidget {
                   ),
                 ),
                 // Crisp, real text — never baked into an image.
-                Positioned.fill(child: _HeroText(prayerLabel: prayerLabel, supportingLine: supportingLine)),
+                Positioned.fill(
+                  child: _HeroText(
+                    prayerLabel: prayerLabel,
+                    supportingLine: supportingLine,
+                  ),
+                ),
               ],
             ),
           ),
@@ -633,21 +639,22 @@ class _HeroArt extends StatelessWidget {
             ),
           ),
           // Seamless fade into the action panel below.
-          if (!dawn) IgnorePointer(
-            child: Align(
-              alignment: Alignment.bottomCenter,
-              child: Container(
-                height: 150,
-                decoration: BoxDecoration(
-                  gradient: LinearGradient(
-                    begin: Alignment.topCenter,
-                    end: Alignment.bottomCenter,
-                    colors: [Colors.transparent, fadeToColor],
+          if (!dawn)
+            IgnorePointer(
+              child: Align(
+                alignment: Alignment.bottomCenter,
+                child: Container(
+                  height: 150,
+                  decoration: BoxDecoration(
+                    gradient: LinearGradient(
+                      begin: Alignment.topCenter,
+                      end: Alignment.bottomCenter,
+                      colors: [Colors.transparent, fadeToColor],
+                    ),
                   ),
                 ),
               ),
             ),
-          ),
         ],
       ),
     );
@@ -690,30 +697,27 @@ class _ArchPainter extends CustomPainter {
         ..color = rim.withValues(alpha: 0.28),
     );
 
-    final outerGlow =
-        Paint()
-          ..style = PaintingStyle.stroke
-          ..strokeWidth = 18
-          ..strokeCap = StrokeCap.round
-          ..color = glow.withValues(alpha: 0.32)
-          ..maskFilter = const MaskFilter.blur(BlurStyle.normal, 22);
+    final outerGlow = Paint()
+      ..style = PaintingStyle.stroke
+      ..strokeWidth = 18
+      ..strokeCap = StrokeCap.round
+      ..color = glow.withValues(alpha: 0.32)
+      ..maskFilter = const MaskFilter.blur(BlurStyle.normal, 22);
     canvas.drawPath(outline, outerGlow);
 
-    final innerGlow =
-        Paint()
-          ..style = PaintingStyle.stroke
-          ..strokeWidth = 7
-          ..strokeCap = StrokeCap.round
-          ..color = glow.withValues(alpha: 0.58)
-          ..maskFilter = const MaskFilter.blur(BlurStyle.normal, 8);
+    final innerGlow = Paint()
+      ..style = PaintingStyle.stroke
+      ..strokeWidth = 7
+      ..strokeCap = StrokeCap.round
+      ..color = glow.withValues(alpha: 0.58)
+      ..maskFilter = const MaskFilter.blur(BlurStyle.normal, 8);
     canvas.drawPath(outline, innerGlow);
 
-    final rimPaint =
-        Paint()
-          ..style = PaintingStyle.stroke
-          ..strokeWidth = 2.0
-          ..strokeCap = StrokeCap.round
-          ..color = rim.withValues(alpha: 0.95);
+    final rimPaint = Paint()
+      ..style = PaintingStyle.stroke
+      ..strokeWidth = 2.0
+      ..strokeCap = StrokeCap.round
+      ..color = rim.withValues(alpha: 0.95);
     canvas.drawPath(outline, rimPaint);
 
     // A small bright finial where the two sides meet at the point — a
@@ -734,13 +738,12 @@ class _ArchPainter extends CustomPainter {
   void _drawHaloRays(Canvas canvas, Size size) {
     final center = Offset(size.width / 2, size.height * 0.30);
     const rayCount = 20;
-    final paint =
-        Paint()
-          ..style = PaintingStyle.stroke
-          ..strokeWidth = 1.0
-          ..strokeCap = StrokeCap.round
-          ..color = Colors.white.withValues(alpha: 0.05 + 0.05 * rayPulse)
-          ..maskFilter = const MaskFilter.blur(BlurStyle.normal, 3.0);
+    final paint = Paint()
+      ..style = PaintingStyle.stroke
+      ..strokeWidth = 1.0
+      ..strokeCap = StrokeCap.round
+      ..color = Colors.white.withValues(alpha: 0.05 + 0.05 * rayPulse)
+      ..maskFilter = const MaskFilter.blur(BlurStyle.normal, 3.0);
     // Kept well inside the arch's silhouette so it reads as a soft glow
     // behind the point, never as lines poking past the outline.
     final innerR = size.width * 0.07;
@@ -824,6 +827,10 @@ class _ArchPainter extends CustomPainter {
 /// The arch's content: eyebrow label, prayer name, headline, and supporting
 /// line — real, crisp text widgets, positioned proportionally to the arch
 /// behind them.
+/// A soft dark halo so the small white lines stay readable over the bright
+/// Dhuhr and Duha skies.
+const _skyShadow = [Shadow(color: Color(0x99000000), blurRadius: 6)];
+
 class _HeroText extends StatelessWidget {
   final String prayerLabel;
   final String supportingLine;
@@ -847,15 +854,18 @@ class _HeroText extends StatelessWidget {
                 'PRAYER TIME',
                 textAlign: TextAlign.center,
                 style: TextStyle(
-                  color: Colors.white.withValues(alpha: 0.78),
+                  color: Colors.white,
                   fontSize: 13,
-                  fontWeight: FontWeight.w600,
+                  fontWeight: FontWeight.w700,
                   letterSpacing: 5,
+                  shadows: _skyShadow,
                 ),
               ),
               const SizedBox(height: 16),
               Text(
-                prayerLabel.toUpperCase(),
+                // Translate first: the upper-cased English ("QIYAM", "DUHA")
+                // matches no phrase and stayed English in every language.
+                translateSalah(salahLang, prayerLabel).toUpperCase(),
                 textAlign: TextAlign.center,
                 style: const TextStyle(
                   color: AppTheme.softGold,
@@ -883,10 +893,11 @@ class _HeroText extends StatelessWidget {
                 supportingLine,
                 textAlign: TextAlign.center,
                 style: TextStyle(
-                  color: Colors.white.withValues(alpha: 0.80),
+                  color: Colors.white.withValues(alpha: 0.95),
                   fontSize: 15.5,
                   fontWeight: FontWeight.w500,
                   height: 1.4,
+                  shadows: _skyShadow,
                 ),
               ),
             ],
@@ -984,12 +995,72 @@ class _Ridge {
 /// Far ridges first. Each nearer ridge is darker and sways a little more,
 /// so the hills gain depth as the scene drifts.
 const _ridges = <_Ridge>[
-  _Ridge(0.612, 0.016, 1.1, 2.6, 0.4, 1.9, 3, Color(0xFF9A78E0), Color(0xFF6A4FBE)),
-  _Ridge(0.640, 0.020, 0.9, 2.1, 2.6, 0.3, 6, Color(0xFF7355C8), Color(0xFF4A3699)),
-  _Ridge(0.676, 0.024, 1.3, 2.9, 5.0, 3.6, 10, Color(0xFF4E3A9E), Color(0xFF30256F)),
-  _Ridge(0.722, 0.026, 0.8, 1.9, 1.2, 4.4, 15, Color(0xFF34297C), Color(0xFF1F1A52)),
-  _Ridge(0.790, 0.024, 1.2, 2.5, 4.1, 2.2, 18, Color(0xFF241D5C), Color(0xFF15133C)),
-  _Ridge(0.872, 0.028, 1.0, 2.3, 3.7, 0.9, 22, Color(0xFF191646), Color(0xFF0A0C26)),
+  _Ridge(
+    0.612,
+    0.016,
+    1.1,
+    2.6,
+    0.4,
+    1.9,
+    3,
+    Color(0xFF9A78E0),
+    Color(0xFF6A4FBE),
+  ),
+  _Ridge(
+    0.640,
+    0.020,
+    0.9,
+    2.1,
+    2.6,
+    0.3,
+    6,
+    Color(0xFF7355C8),
+    Color(0xFF4A3699),
+  ),
+  _Ridge(
+    0.676,
+    0.024,
+    1.3,
+    2.9,
+    5.0,
+    3.6,
+    10,
+    Color(0xFF4E3A9E),
+    Color(0xFF30256F),
+  ),
+  _Ridge(
+    0.722,
+    0.026,
+    0.8,
+    1.9,
+    1.2,
+    4.4,
+    15,
+    Color(0xFF34297C),
+    Color(0xFF1F1A52),
+  ),
+  _Ridge(
+    0.790,
+    0.024,
+    1.2,
+    2.5,
+    4.1,
+    2.2,
+    18,
+    Color(0xFF241D5C),
+    Color(0xFF15133C),
+  ),
+  _Ridge(
+    0.872,
+    0.028,
+    1.0,
+    2.3,
+    3.7,
+    0.9,
+    22,
+    Color(0xFF191646),
+    Color(0xFF0A0C26),
+  ),
 ];
 
 /// The Fajr backdrop, painted fresh every frame: a night sky that warms as
@@ -1144,7 +1215,8 @@ class _DawnPainter extends CustomPainter {
       double ridgeY(double x) {
         final u = (x + dx) / w * 2 * math.pi;
         return h * r.base -
-            h * r.amp *
+            h *
+                r.amp *
                 (0.62 * math.sin(u * r.f1 + r.p1) +
                     0.38 * math.sin(u * r.f2 + r.p2));
       }
@@ -1191,9 +1263,9 @@ class _DawnPainter extends CustomPainter {
           Paint()
             ..style = PaintingStyle.stroke
             ..strokeWidth = 1.4
-            ..color = const Color(0xFFFFD6F0).withValues(
-              alpha: (0.34 - i * 0.07) * e,
-            )
+            ..color = const Color(
+              0xFFFFD6F0,
+            ).withValues(alpha: (0.34 - i * 0.07) * e)
             ..maskFilter = const MaskFilter.blur(BlurStyle.normal, 1.6),
         );
       }
@@ -1211,9 +1283,9 @@ class _DawnPainter extends CustomPainter {
             height: h * 0.034,
           ),
           Paint()
-            ..color = const Color(0xFFF3D2FF).withValues(
-              alpha: (0.10 + 0.10 * e) * fade,
-            )
+            ..color = const Color(
+              0xFFF3D2FF,
+            ).withValues(alpha: (0.10 + 0.10 * e) * fade)
             ..maskFilter = const MaskFilter.blur(BlurStyle.normal, 22),
         );
       }
@@ -1288,10 +1360,7 @@ class _AfternoonPainter extends CustomPainter {
     // The sun comes down the sky and stops well above the dunes. This is
     // afternoon: it never reaches the horizon.
     final sunR = w * 0.058;
-    final sun = Offset(
-      w / 2,
-      lerpDouble(h * 0.485, h * 0.558, e)!,
-    );
+    final sun = Offset(w / 2, lerpDouble(h * 0.485, h * 0.558, e)!);
     final glowPulse = 0.92 + 0.08 * b;
 
     // Wide golden bloom around the sun.
@@ -1343,9 +1412,9 @@ class _AfternoonPainter extends CustomPainter {
 
     // Soft rays fanning out from the sun, turning slowly.
     final rayPaint = Paint()
-      ..color = const Color(0xFFFFF2C4).withValues(
-        alpha: 0.045 * (0.7 + 0.3 * b),
-      )
+      ..color = const Color(
+        0xFFFFF2C4,
+      ).withValues(alpha: 0.045 * (0.7 + 0.3 * b))
       ..maskFilter = const MaskFilter.blur(BlurStyle.normal, 12);
     const rays = 14;
     final rayLen = h * 0.34;
@@ -1400,7 +1469,8 @@ class _AfternoonPainter extends CustomPainter {
       double ridgeY(double x) {
         final u = (x + dx) / w * 2 * math.pi;
         return h * r.base -
-            h * r.amp *
+            h *
+                r.amp *
                 (0.62 * math.sin(u * r.f1 + r.p1) +
                     0.38 * math.sin(u * r.f2 + r.p2));
       }
@@ -1446,9 +1516,9 @@ class _AfternoonPainter extends CustomPainter {
           Paint()
             ..style = PaintingStyle.stroke
             ..strokeWidth = 1.6
-            ..color = const Color(0xFFFFEDB0).withValues(
-              alpha: (0.62 - i * 0.10) * glowPulse,
-            )
+            ..color = const Color(
+              0xFFFFEDB0,
+            ).withValues(alpha: (0.62 - i * 0.10) * glowPulse)
             ..maskFilter = const MaskFilter.blur(BlurStyle.normal, 1.6),
         );
       }
@@ -1466,9 +1536,9 @@ class _AfternoonPainter extends CustomPainter {
               height: h * 0.011,
             ),
             Paint()
-              ..color = const Color(0xFFFFE6A8).withValues(
-                alpha: (0.30 - i * 0.04) * fade,
-              )
+              ..color = const Color(
+                0xFFFFE6A8,
+              ).withValues(alpha: (0.30 - i * 0.04) * fade)
               ..maskFilter = const MaskFilter.blur(BlurStyle.normal, 7),
           );
         }
@@ -1561,10 +1631,7 @@ class _NoonPainter extends CustomPainter {
     // The sun climbs to the highest point of the sky and rests there, on
     // the point of the arch.
     final sunR = w * 0.056;
-    final sun = Offset(
-      w / 2,
-      lerpDouble(h * 0.345, h * 0.066, e)!,
-    );
+    final sun = Offset(w / 2, lerpDouble(h * 0.345, h * 0.066, e)!);
     final glowPulse = 0.92 + 0.08 * b;
 
     // Wide white-gold bloom around the sun.
@@ -1675,7 +1742,8 @@ class _NoonPainter extends CustomPainter {
       double ridgeY(double x) {
         final u = (x + dx) / w * 2 * math.pi;
         return h * r.base -
-            h * r.amp *
+            h *
+                r.amp *
                 (0.62 * math.sin(u * r.f1 + r.p1) +
                     0.38 * math.sin(u * r.f2 + r.p2));
       }
@@ -1721,9 +1789,9 @@ class _NoonPainter extends CustomPainter {
           Paint()
             ..style = PaintingStyle.stroke
             ..strokeWidth = 1.5
-            ..color = const Color(0xFFFFFAE6).withValues(
-              alpha: (0.55 - i * 0.09) * glowPulse,
-            )
+            ..color = const Color(
+              0xFFFFFAE6,
+            ).withValues(alpha: (0.55 - i * 0.09) * glowPulse)
             ..maskFilter = const MaskFilter.blur(BlurStyle.normal, 1.6),
         );
       }
@@ -1741,9 +1809,9 @@ class _NoonPainter extends CustomPainter {
               height: h * 0.011,
             ),
             Paint()
-              ..color = const Color(0xFFFFF6DA).withValues(
-                alpha: (0.30 - i * 0.04) * fade,
-              )
+              ..color = const Color(
+                0xFFFFF6DA,
+              ).withValues(alpha: (0.30 - i * 0.04) * fade)
               ..maskFilter = const MaskFilter.blur(BlurStyle.normal, 7),
           );
         }
@@ -1920,9 +1988,9 @@ class _DuskPainter extends CustomPainter {
           height: h * c.height * 0.42,
         ),
         Paint()
-          ..color = const Color(0xFFFFC466).withValues(
-            alpha: (0.45 + 0.45 * near) * light,
-          )
+          ..color = const Color(
+            0xFFFFC466,
+          ).withValues(alpha: (0.45 + 0.45 * near) * light)
           ..maskFilter = const MaskFilter.blur(BlurStyle.normal, 3.5),
       );
     }
@@ -1959,7 +2027,8 @@ class _DuskPainter extends CustomPainter {
       double ridgeY(double x) {
         final u = (x + dx) / w * 2 * math.pi;
         return h * r.base -
-            h * r.amp *
+            h *
+                r.amp *
                 (0.62 * math.sin(u * r.f1 + r.p1) +
                     0.38 * math.sin(u * r.f2 + r.p2));
       }
@@ -2006,9 +2075,9 @@ class _DuskPainter extends CustomPainter {
           Paint()
             ..style = PaintingStyle.stroke
             ..strokeWidth = 1.5
-            ..color = const Color(0xFFFFB25C).withValues(
-              alpha: (0.50 - i * 0.09) * light,
-            )
+            ..color = const Color(
+              0xFFFFB25C,
+            ).withValues(alpha: (0.50 - i * 0.09) * light)
             ..maskFilter = const MaskFilter.blur(BlurStyle.normal, 1.8),
         );
       }
@@ -2230,7 +2299,8 @@ class _NightPainter extends CustomPainter {
       double ridgeY(double x) {
         final u = (x + dx) / w * 2 * math.pi;
         return h * r.base -
-            h * r.amp *
+            h *
+                r.amp *
                 (0.62 * math.sin(u * r.f1 + r.p1) +
                     0.38 * math.sin(u * r.f2 + r.p2));
       }
@@ -2275,9 +2345,9 @@ class _NightPainter extends CustomPainter {
           Paint()
             ..style = PaintingStyle.stroke
             ..strokeWidth = 1.3
-            ..color = const Color(0xFFB9C8FF).withValues(
-              alpha: (0.30 - i * 0.055) * (0.8 + 0.2 * b),
-            )
+            ..color = const Color(
+              0xFFB9C8FF,
+            ).withValues(alpha: (0.30 - i * 0.055) * (0.8 + 0.2 * b))
             ..maskFilter = const MaskFilter.blur(BlurStyle.normal, 1.6),
         );
       }
@@ -2331,7 +2401,8 @@ void _paintDunes(
     double ridgeY(double x) {
       final u = (x + dx) / w * 2 * math.pi;
       return h * r.base -
-          h * r.amp *
+          h *
+              r.amp *
               (0.62 * math.sin(u * r.f1 + r.p1) +
                   0.38 * math.sin(u * r.f2 + r.p2));
     }
@@ -2506,9 +2577,9 @@ class _DuhaPainter extends CustomPainter {
 
     // Soft rays fanning up from the sun.
     final rayPaint = Paint()
-      ..color = const Color(0xFFFFF6D8).withValues(
-        alpha: (0.03 + 0.04 * e) * (0.7 + 0.3 * b),
-      )
+      ..color = const Color(
+        0xFFFFF6D8,
+      ).withValues(alpha: (0.03 + 0.04 * e) * (0.7 + 0.3 * b))
       ..maskFilter = const MaskFilter.blur(BlurStyle.normal, 12);
     const rays = 11;
     final rayLen = h * (0.22 + 0.10 * e);
@@ -2545,11 +2616,7 @@ class _DuhaPainter extends CustomPainter {
       sunR,
       Paint()
         ..shader = const RadialGradient(
-          colors: [
-            Color(0xFFFFFFFF),
-            Color(0xFFFFFBE2),
-            Color(0xFFFFE89C),
-          ],
+          colors: [Color(0xFFFFFFFF), Color(0xFFFFFBE2), Color(0xFFFFE89C)],
           stops: [0.0, 0.62, 1.0],
         ).createShader(Rect.fromCircle(center: sun, radius: sunR)),
     );
@@ -2560,11 +2627,7 @@ class _DuhaPainter extends CustomPainter {
       size,
       sway: s,
       drift: drift.value,
-      farTop: Color.lerp(
-        const Color(0xFFE6C886),
-        const Color(0xFFF6DEA2),
-        e,
-      )!,
+      farTop: Color.lerp(const Color(0xFFE6C886), const Color(0xFFF6DEA2), e)!,
       nearTop: const Color(0xFFC08A3C),
       farFoot: const Color(0xFFD0A860),
       nearFoot: const Color(0xFF855C24),
@@ -2988,14 +3051,14 @@ class _CallAction extends StatelessWidget {
             button,
             const SizedBox(height: 14),
             Text(
-                label,
-                style: TextStyle(
-                  color: labelColor,
-                  fontSize: 14,
-                  fontWeight: FontWeight.w600,
-                  letterSpacing: 0.3,
-                ),
+              label,
+              style: TextStyle(
+                color: labelColor,
+                fontSize: 14,
+                fontWeight: FontWeight.w600,
+                letterSpacing: 0.3,
               ),
+            ),
           ],
         ),
       ),
@@ -3022,62 +3085,62 @@ class _DeclineButton extends StatelessWidget {
     return Opacity(
       opacity: enabled ? 1 : 0.4,
       child: SizedBox(
-      width: 108,
-      height: 108,
-      child: Stack(
-        alignment: Alignment.center,
-        children: [
-          // Soft outer halo for contrast against the gradient panel.
-          Container(
-            width: 108,
-            height: 108,
-            decoration: BoxDecoration(
-              shape: BoxShape.circle,
-              gradient: RadialGradient(
-                colors: [
-                  red.withValues(alpha: 0.28),
-                  red.withValues(alpha: 0.0),
+        width: 108,
+        height: 108,
+        child: Stack(
+          alignment: Alignment.center,
+          children: [
+            // Soft outer halo for contrast against the gradient panel.
+            Container(
+              width: 108,
+              height: 108,
+              decoration: BoxDecoration(
+                shape: BoxShape.circle,
+                gradient: RadialGradient(
+                  colors: [
+                    red.withValues(alpha: 0.28),
+                    red.withValues(alpha: 0.0),
+                  ],
+                ),
+              ),
+            ),
+            Container(
+              decoration: BoxDecoration(
+                shape: BoxShape.circle,
+                border: Border.all(
+                  color: Colors.white.withValues(alpha: 0.55),
+                  width: 1.4,
+                ),
+                boxShadow: [
+                  BoxShadow(
+                    color: red.withValues(alpha: 0.5),
+                    blurRadius: 20,
+                    spreadRadius: 1,
+                  ),
+                  BoxShadow(
+                    color: Colors.black.withValues(alpha: 0.25),
+                    blurRadius: 10,
+                    offset: const Offset(0, 4),
+                  ),
                 ],
               ),
-            ),
-          ),
-          Container(
-            decoration: BoxDecoration(
-              shape: BoxShape.circle,
-              border: Border.all(
-                color: Colors.white.withValues(alpha: 0.55),
-                width: 1.4,
-              ),
-              boxShadow: [
-                BoxShadow(
-                  color: red.withValues(alpha: 0.5),
-                  blurRadius: 20,
-                  spreadRadius: 1,
-                ),
-                BoxShadow(
-                  color: Colors.black.withValues(alpha: 0.25),
-                  blurRadius: 10,
-                  offset: const Offset(0, 4),
-                ),
-              ],
-            ),
-            child: Material(
-              color: red,
-              shape: const CircleBorder(),
-              clipBehavior: Clip.antiAlias,
-              child: InkWell(
-                onTap: onTap,
-                customBorder: const CircleBorder(),
-                child: const SizedBox(
-                  width: 82,
-                  height: 82,
-                  child: Icon(Icons.call_end, size: 34, color: Colors.white),
+              child: Material(
+                color: red,
+                shape: const CircleBorder(),
+                clipBehavior: Clip.antiAlias,
+                child: InkWell(
+                  onTap: onTap,
+                  customBorder: const CircleBorder(),
+                  child: const SizedBox(
+                    width: 82,
+                    height: 82,
+                    child: Icon(Icons.call_end, size: 34, color: Colors.white),
+                  ),
                 ),
               ),
             ),
-          ),
-        ],
-      ),
+          ],
+        ),
       ),
     );
   }
@@ -3155,15 +3218,14 @@ class _AnswerButtonWithRipple extends StatelessWidget {
           children: [
             AnimatedBuilder(
               animation: ripple,
-              builder:
-                  (context, _) => CustomPaint(
-                    painter: _RipplePainter(
-                      ripple.value,
-                      Colors.white,
-                      baseRadius: 48,
-                      maxRadius: 75,
-                    ),
-                  ),
+              builder: (context, _) => CustomPaint(
+                painter: _RipplePainter(
+                  ripple.value,
+                  Colors.white,
+                  baseRadius: 48,
+                  maxRadius: 75,
+                ),
+              ),
             ),
             _AnswerButton(
               pulse: pulse,
@@ -3315,8 +3377,11 @@ class _RipplePainter extends CustomPainter {
     final center = size.center(Offset.zero);
     for (var i = 0; i < 3; i++) {
       final p = (progress + i / 3) % 1.0;
-      final radius =
-          lerpDouble(baseRadius, maxRadius, Curves.easeOut.transform(p))!;
+      final radius = lerpDouble(
+        baseRadius,
+        maxRadius,
+        Curves.easeOut.transform(p),
+      )!;
       final opacity = (1 - p) * 0.32;
       canvas.drawCircle(
         center,
@@ -3335,5 +3400,4 @@ class _RipplePainter extends CustomPainter {
       oldDelegate.accent != accent ||
       oldDelegate.baseRadius != baseRadius ||
       oldDelegate.maxRadius != maxRadius;
-
 }

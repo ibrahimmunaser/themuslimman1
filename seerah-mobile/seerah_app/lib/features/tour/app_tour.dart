@@ -3,17 +3,12 @@ import 'dart:async';
 import 'package:flutter/material.dart' hide Text;
 import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:go_router/go_router.dart';
 import 'package:seerah_app/core/widgets/localized_text.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 import '../../core/constants/app_constants.dart';
-import '../../core/providers/part_provider.dart';
 import '../../core/theme/app_colors.dart';
-import '../../l10n/salah_phrases.dart';
-import '../salah/navigation.dart';
 import 'tour_film.dart';
-import 'tour_glances.dart';
 
 /// Targets the spotlight can point at. Tab slots are measured from the
 /// bottom bar; the Salah-screen targets are real widgets on that screen.
@@ -79,7 +74,8 @@ const kTourSteps = <TourStep>[
     target: TourTarget.qibla,
     route: '/salah',
     title: 'Qibla',
-    body: 'Opens the compass, pointed toward the Kaaba. Turn until the needle lines up.',
+    body:
+        'Opens the compass, pointed toward the Kaaba. Turn until the needle lines up.',
   ),
   TourStep(
     target: TourTarget.settings,
@@ -193,7 +189,8 @@ const kTourSteps = <TourStep>[
     target: TourTarget.accountTab,
     route: '/account',
     title: 'Account',
-    body: 'Language, theme, and your account live here. You can replay this tour anytime.',
+    body:
+        'Language, theme, and your account live here. You can replay this tour anytime.',
   ),
 ];
 
@@ -259,28 +256,10 @@ class AppTourLayer extends ConsumerStatefulWidget {
 }
 
 class _AppTourLayerState extends ConsumerState<AppTourLayer> {
-  var _measure = 0;
-
-  /// Step whose automatic glance has finished. Cleared when the step
-  /// changes, so coming back plays it again.
-  int? _shownDemoStep;
-
-  /// Glance currently on the root navigator, so a step change can close it
-  /// without popping whatever sits under it.
-  Route<void>? _demoRoute;
-  int? _runningDemo;
-
   @override
   void initState() {
     super.initState();
     WidgetsBinding.instance.addPostFrameCallback((_) => _maybeStart());
-  }
-
-  @override
-  void dispose() {
-    final route = _demoRoute;
-    if (route != null && route.isActive) route.navigator?.pop();
-    super.dispose();
   }
 
   Future<void> _maybeStart() async {
@@ -291,290 +270,12 @@ class _AppTourLayerState extends ConsumerState<AppTourLayer> {
     ref.read(appTourProvider.notifier).start();
   }
 
-  void _remeasure() {
-    WidgetsBinding.instance.addPostFrameCallback((_) {
-      if (!mounted) return;
-      setState(() => _measure++);
-      WidgetsBinding.instance.addPostFrameCallback((_) {
-        if (mounted) setState(() => _measure++);
-      });
-    });
-  }
-
   @override
   Widget build(BuildContext context) {
     final step = ref.watch(appTourProvider);
-    ref.listen(appTourProvider, (prev, next) {
-      if (next == null) _popDemo();
-    });
     if (step == null) return const SizedBox.shrink();
-    return TourFilm(
-      onDone: () => ref.read(appTourProvider.notifier).finish(),
-    );
+    return TourFilm(onDone: () => ref.read(appTourProvider.notifier).finish());
   }
-
-  void _popDemo() {
-    final route = _demoRoute;
-    if (route != null && route.isActive) route.navigator?.pop();
-    _demoRoute = null;
-    _runningDemo = null;
-  }
-
-  Widget _reelFor(TourDemo demo) {
-    return switch (demo) {
-      TourDemo.salahCalls => const TourPrayerReel(),
-      TourDemo.quranReading => const TourQuranReel(),
-      TourDemo.duaCard => const TourDuaReel(),
-      TourDemo.seerahFacts => const TourFactsReel(),
-      TourDemo.none => const SizedBox.shrink(),
-    };
-  }
-
-  void _kickDemo(int step) {
-    final demo = kTourSteps[step].demo;
-    if (demo == TourDemo.none) return;
-    if (_shownDemoStep == step || _runningDemo == step) return;
-    final nav = rootNavigatorKey.currentState;
-    if (nav == null || !nav.mounted) {
-      setState(() => _shownDemoStep = step);
-      return;
-    }
-    _runningDemo = step;
-    final route = GlanceRoute<void>(builder: (_) => _reelFor(demo));
-    _demoRoute = route;
-    Future<void>.delayed(const Duration(seconds: 12), () {
-      if (!mounted || ref.read(appTourProvider) != step) return;
-      if (_shownDemoStep == step) return;
-      _popDemo();
-      setState(() => _shownDemoStep = step);
-    });
-    unawaited(() async {
-      try {
-        await nav.push(route);
-      } catch (_) {}
-      if (!mounted) return;
-      if (identical(_demoRoute, route)) _demoRoute = null;
-      if (ref.read(appTourProvider) == step) {
-        setState(() {
-          _shownDemoStep = step;
-          _runningDemo = null;
-        });
-      }
-    }());
-  }
-
-  Widget _placedCard(Size size, Rect hole, Widget card) {
-    const margin = 16.0;
-    final spaceAbove = hole.top;
-    final spaceBelow = size.height - hole.bottom;
-    if (spaceBelow >= 180 && spaceBelow >= spaceAbove) {
-      return Positioned(
-        left: margin,
-        right: margin,
-        top: hole.bottom + 12,
-        child: card,
-      );
-    }
-    if (spaceAbove >= 160) {
-      return Positioned(
-        left: margin,
-        right: margin,
-        bottom: size.height - hole.top + 12,
-        child: card,
-      );
-    }
-    return Positioned(
-      left: margin,
-      right: margin,
-      top: margin + MediaQuery.paddingOf(context).top,
-      child: card,
-    );
-  }
-
-  Widget _card(TourStep spec, String counter, int step, bool last) {
-    // Reading `_measure` keeps the post-frame remeasure from being dropped.
-    final generation = _measure;
-    return Material(
-      color: AppColors.surface,
-      elevation: 8,
-      borderRadius: BorderRadius.circular(16),
-      key: ValueKey(generation),
-      child: Padding(
-        padding: const EdgeInsets.fromLTRB(18, 14, 18, 12),
-        child: Column(
-          mainAxisSize: MainAxisSize.min,
-          crossAxisAlignment: CrossAxisAlignment.stretch,
-          children: [
-            Text(
-              counter,
-              style: TextStyle(
-                color: AppColors.gold,
-                fontSize: 12,
-                fontWeight: FontWeight.w700,
-              ),
-            ),
-            const SizedBox(height: 6),
-            Text(
-              spec.title,
-              style: TextStyle(
-                color: AppColors.textPrimary,
-                fontSize: 18,
-                fontWeight: FontWeight.w700,
-              ),
-            ),
-            const SizedBox(height: 6),
-            ConstrainedBox(
-              constraints: const BoxConstraints(maxHeight: 132),
-              child: SingleChildScrollView(
-                child: Text(
-                  spec.body,
-                  style: TextStyle(
-                    color: AppColors.textSecondary,
-                    fontSize: 14,
-                    height: 1.35,
-                  ),
-                ),
-              ),
-            ),
-            const SizedBox(height: 12),
-            Row(
-              children: [
-                TextButton(
-                  onPressed: () {
-                    HapticFeedback.selectionClick();
-                    ref.read(appTourProvider.notifier).finish();
-                  },
-                  child: Text(
-                    'Skip',
-                    style: TextStyle(color: AppColors.textMuted),
-                  ),
-                ),
-                const Spacer(),
-                if (step > 0) ...[
-                  TextButton(
-                    onPressed: () {
-                      HapticFeedback.selectionClick();
-                      ref.read(appTourProvider.notifier).back();
-                    },
-                    child: Text(
-                      'Back',
-                      style: TextStyle(color: AppColors.textPrimary),
-                    ),
-                  ),
-                  const SizedBox(width: 4),
-                ],
-                FilledButton(
-                  style: FilledButton.styleFrom(
-                    backgroundColor: AppColors.gold,
-                    foregroundColor: AppColors.onGold,
-                    visualDensity: VisualDensity.compact,
-                  ),
-                  onPressed: () {
-                    HapticFeedback.selectionClick();
-                    ref.read(appTourProvider.notifier).next();
-                  },
-                  child: Text(last ? 'Done' : 'Next'),
-                ),
-              ],
-            ),
-          ],
-        ),
-      ),
-    );
-  }
-
-  Rect? _holeFor(TourTarget target, bool rtl) {
-    switch (target) {
-      case TourTarget.salahTab:
-        return _tabRect(0, rtl);
-      case TourTarget.quranTab:
-        return _tabRect(1, rtl);
-      case TourTarget.quranGoal:
-        return _rectOf(AppTourTargets.quranGoal);
-      case TourTarget.quranLibrary:
-        return _rectOf(AppTourTargets.quranLibrary);
-      case TourTarget.duaTab:
-        return _tabRect(2, rtl);
-      case TourTarget.duaSearch:
-        return _rectOf(AppTourTargets.duaSearch);
-      case TourTarget.duaLoved:
-        return _rectOf(AppTourTargets.duaLoved);
-      case TourTarget.duaLibrary:
-        return _rectOf(AppTourTargets.duaLibrary);
-      case TourTarget.seerahTab:
-        return _tabRect(3, rtl);
-      case TourTarget.seerahLessons:
-        return _rectOf(AppTourTargets.seerahLessons);
-      case TourTarget.seerahResources:
-        return _rectOf(AppTourTargets.seerahResources);
-      case TourTarget.seerahReferences:
-        return _rectOf(AppTourTargets.seerahReferences);
-      case TourTarget.seerahProgress:
-        return _rectOf(AppTourTargets.seerahProgress);
-      case TourTarget.accountTab:
-        return _tabRect(4, rtl);
-      case TourTarget.settings:
-        return _rectOf(AppTourTargets.settings);
-      case TourTarget.qibla:
-        return _rectOf(AppTourTargets.qibla);
-      case TourTarget.prayers:
-        return _rectOf(AppTourTargets.prayers);
-    }
-  }
-
-  Rect? _tabRect(int index, bool rtl) {
-    final bar = _rectOf(AppTourTargets.navBar);
-    if (bar == null) return null;
-    final slot = bar.width / 5;
-    final visual = rtl ? (4 - index) : index;
-    return Rect.fromLTWH(bar.left + visual * slot, bar.top, slot, bar.height);
-  }
-
-  Rect? _rectOf(GlobalKey key) {
-    final ctx = key.currentContext;
-    if (ctx == null) return null;
-    final box = ctx.findRenderObject();
-    if (box is! RenderBox || !box.attached || !box.hasSize) return null;
-    final topLeft = box.localToGlobal(Offset.zero);
-    return topLeft & box.size;
-  }
-}
-
-class _DimPainter extends CustomPainter {
-  _DimPainter({required this.hole, required this.ring});
-
-  final Rect? hole;
-  final Color ring;
-
-  @override
-  void paint(Canvas canvas, Size size) {
-    final overlay = Path()..addRect(Offset.zero & size);
-    RRect? holeRrect;
-    if (hole != null) {
-      final padded = hole!.inflate(8);
-      holeRrect = RRect.fromRectAndRadius(padded, const Radius.circular(16));
-      overlay
-        ..addRRect(holeRrect)
-        ..fillType = PathFillType.evenOdd;
-    }
-    canvas.drawPath(
-      overlay,
-      Paint()..color = const Color(0xC0000000),
-    );
-    if (holeRrect != null) {
-      canvas.drawRRect(
-        holeRrect,
-        Paint()
-          ..style = PaintingStyle.stroke
-          ..strokeWidth = 2
-          ..color = ring,
-      );
-    }
-  }
-
-  @override
-  bool shouldRepaint(covariant _DimPainter oldDelegate) =>
-      oldDelegate.hole != hole || oldDelegate.ring != ring;
 }
 
 /// Account-tab row that replays the tour.
@@ -588,7 +289,9 @@ class AppTourReplayTile extends ConsumerWidget {
       child: ListTile(
         leading: Icon(Icons.tips_and_updates_outlined, color: AppColors.gold),
         title: const Text('App tour'),
-        subtitle: const Text('Salah, Quran, Du\'a, and Seerah, with an example in each'),
+        subtitle: const Text(
+          'Salah, Quran, Du\'a, and Seerah, with an example in each',
+        ),
         trailing: Icon(Icons.chevron_right, color: AppColors.textMuted),
         onTap: () {
           HapticFeedback.selectionClick();

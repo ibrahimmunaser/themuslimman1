@@ -205,9 +205,7 @@ class _PrayerRow extends StatelessWidget {
             PrayerAlertButton(
               mode: alert!,
               onTap: onCycle!,
-              minExtent: slotted
-                  ? (slotHeight! - 4).clamp(28.0, 36.0)
-                  : 36,
+              minExtent: slotted ? (slotHeight! - 4).clamp(28.0, 36.0) : 36,
             ),
           ],
         ],
@@ -335,9 +333,7 @@ class _VoluntaryRow extends StatelessWidget {
             PrayerAlertButton(
               mode: alert!,
               onTap: onCycle!,
-              minExtent: slotted
-                  ? (slotHeight! - 4).clamp(28.0, 36.0)
-                  : 36,
+              minExtent: slotted ? (slotHeight! - 4).clamp(28.0, 36.0) : 36,
             ),
           ],
         ],

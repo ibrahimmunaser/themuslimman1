@@ -264,7 +264,9 @@ void main() {
       for (final theme in kAppThemeOptions) {
         SharedPreferences.setMockInitialValues({});
         AppColors.applyTheme(theme);
-        await tester.pumpWidget(KeyedSubtree(key: UniqueKey(), child: _app('en')));
+        await tester.pumpWidget(
+          KeyedSubtree(key: UniqueKey(), child: _app('en')),
+        );
         await _settle(tester);
         expect(find.text('0'), findsOneWidget, reason: theme.id);
         await tester.tap(find.byKey(const ValueKey('tasbeeh-tap-area')));

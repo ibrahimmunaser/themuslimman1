@@ -6,7 +6,19 @@ import 'package:seerah_app/features/dua_library/data/dua_reading.dart';
 import 'package:seerah_app/l10n/translit_dua.dart';
 
 const _others = [
-  'fr', 'id', 'ms', 'zh', 'ru', 'sw', 'es', 'de', 'tr', 'hi', 'ur', 'bn', 'fa',
+  'fr',
+  'id',
+  'ms',
+  'zh',
+  'ru',
+  'sw',
+  'es',
+  'de',
+  'tr',
+  'hi',
+  'ur',
+  'bn',
+  'fa',
 ];
 final _latin = RegExp(r'[A-Za-zāīūṣḥṭḍẓâîû]');
 
@@ -17,9 +29,11 @@ void main() {
       // ignore: avoid_print
       print('$lang | ${duaReadingLine(e, lang)}');
       // ignore: avoid_print
-      print('$lang | ${allahNameReading(lang, kAllahNames[34])} / '
-          '${allahNameReading(lang, kAllahNames[72])} / '
-          '${allahNameReading(lang, kAllahNames[84])}');
+      print(
+        '$lang | ${allahNameReading(lang, kAllahNames[34])} / '
+        '${allahNameReading(lang, kAllahNames[72])} / '
+        '${allahNameReading(lang, kAllahNames[84])}',
+      );
     }
   });
 
@@ -30,8 +44,11 @@ void main() {
         expect(line, isNotNull, reason: '${e.id} $lang');
         expect(line!.trim(), isNotEmpty, reason: '${e.id} $lang');
         if (['hi', 'bn', 'ru', 'zh'].contains(lang)) {
-          expect(_latin.hasMatch(line), isFalse,
-              reason: '${e.id} $lang still has Latin letters: $line');
+          expect(
+            _latin.hasMatch(line),
+            isFalse,
+            reason: '${e.id} $lang still has Latin letters: $line',
+          );
         }
       }
       for (final lang in ['ar', 'ur', 'fa']) {
@@ -73,8 +90,9 @@ void main() {
       final en = e.texts['en']?.translation;
       for (final lang in _others) {
         final shown = e.textFor(lang);
-        if (shown.isPending) missing.add('${e.id}:$lang pending');
-        else if (lang != 'id' && lang != 'ms' && shown.text.translation == en) {
+        if (shown.isPending) {
+          missing.add('${e.id}:$lang pending');
+        } else if (lang != 'id' && lang != 'ms' && shown.text.translation == en) {
           missing.add('${e.id}:$lang same-as-en');
         }
       }

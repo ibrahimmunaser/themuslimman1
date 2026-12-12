@@ -44,7 +44,7 @@ class SeerahWelcomeIntro extends ConsumerWidget {
             child: Text(
               t(lang, 'welcomeCourseHeadline'),
               style: TextStyle(
-                color: AppColors.gold,
+                color: AppColors.goldText,
                 fontSize: 12,
                 fontWeight: FontWeight.w700,
                 letterSpacing: 0.3,
@@ -103,7 +103,7 @@ class SeerahWelcomeIntro extends ConsumerWidget {
           },
           style: ElevatedButton.styleFrom(
             backgroundColor: AppColors.gold,
-            foregroundColor: Colors.black,
+            foregroundColor: AppColors.onGold,
             padding: const EdgeInsets.symmetric(vertical: 17),
             shape: RoundedRectangleBorder(
               borderRadius: BorderRadius.circular(14),
@@ -156,7 +156,7 @@ class SeerahWelcomeIntro extends ConsumerWidget {
             ),
             child: Text(
               t(lang, 'welcomeAlreadyAccess'),
-              style: TextStyle(fontSize: 13, color: AppColors.textMuted),
+              style: TextStyle(fontSize: 13, color: AppColors.textReadable),
             ),
           ),
         ),
@@ -215,10 +215,7 @@ class _FeatureRow extends StatelessWidget {
                 const SizedBox(height: 1),
                 Text(
                   detail,
-                  style: TextStyle(
-                    color: AppColors.textMuted,
-                    fontSize: 11.5,
-                  ),
+                  style: TextStyle(color: AppColors.textReadable, fontSize: 11.5),
                 ),
               ],
             ),

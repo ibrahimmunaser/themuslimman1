@@ -100,6 +100,7 @@ const _tr = <String, List<String>>{
     'العربية',
     'الترجمة',
     'هكذا ستظهر الترجمة أثناء القراءة.',
+    'امسح كل الآيات المحددة من القرآن كله',
   ],
   'fr': [
     'Coran', 'Objectif quotidien', "Définir l'objectif", 'Versets par jour',
@@ -137,6 +138,7 @@ const _tr = <String, List<String>>{
     'Arabe',
     'Traduction',
     'Voici comment la traduction s’affiche pendant la lecture.',
+    'effacer tous les versets sélectionnés de tout le coran',
   ],
   'es': [
     'Corán', 'Meta diaria', 'Fijar meta diaria', 'Versículos por día',
@@ -173,6 +175,7 @@ const _tr = <String, List<String>>{
     'Árabe',
     'Traducción',
     'Así se verá la traducción mientras lees.',
+    'borrar todos los versículos seleccionados de todo el corán',
   ],
   'de': [
     'Koran', 'Tagesziel', 'Tagesziel festlegen', 'Verse pro Tag',
@@ -210,6 +213,7 @@ const _tr = <String, List<String>>{
     'Arabisch',
     'Übersetzung',
     'So sieht die Übersetzung beim Lesen aus.',
+    'alle ausgewählten verse im ganzen koran löschen',
   ],
   'tr': [
     'Kur’an', 'Günlük hedef', 'Günlük hedef belirle', 'Günlük ayet',
@@ -244,6 +248,7 @@ const _tr = <String, List<String>>{
     'Arapça',
     'Meal',
     'Meal okurken böyle görünecek.',
+    'kuranın tamamındaki seçili tüm ayetleri temizle',
   ],
   'ur': [
     'قرآن', 'روزانہ ہدف', 'روزانہ ہدف مقرر کریں', 'روزانہ آیات',
@@ -278,6 +283,7 @@ const _tr = <String, List<String>>{
     'عربی',
     'ترجمہ',
     'پڑھتے وقت ترجمہ اس طرح نظر آئے گا۔',
+    'پورے قرآن کی تمام منتخب آیات صاف کریں',
   ],
   'id': [
     'Al-Qur’an', 'Target harian', 'Atur target harian', 'Ayat per hari',
@@ -315,6 +321,7 @@ const _tr = <String, List<String>>{
     'Terjemahan',
     'Beginilah tampilan terjemahan saat Anda membaca.',
     'bersihkan semua ayat terpilih dari seluruh quran',
+    'hapus semua ayat terpilih dari seluruh quran',
   ],
   'ms': [
     'Al-Quran', 'Sasaran harian', 'Tetapkan sasaran harian', 'Ayat sehari',
@@ -350,6 +357,7 @@ const _tr = <String, List<String>>{
     'Arab',
     'Terjemahan',
     'Beginilah terjemahan kelihatan semasa anda membaca.',
+    'padam semua ayat terpilih dari seluruh quran',
   ],
   'hi': [
     'क़ुरआन', 'दैनिक लक्ष्य', 'दैनिक लक्ष्य सेट करें', 'प्रतिदिन आयतें',
@@ -385,6 +393,7 @@ const _tr = <String, List<String>>{
     'अरबी',
     'अनुवाद',
     'पढ़ते समय अनुवाद ऐसा दिखेगा।',
+    'पूरे कुरआन की सभी चुनी हुई आयतें हटाएँ',
   ],
   'bn': [
     'কুরআন', 'দৈনিক লক্ষ্য', 'দৈনিক লক্ষ্য ঠিক করুন', 'প্রতিদিন আয়াত',
@@ -420,6 +429,7 @@ const _tr = <String, List<String>>{
     'আরবি',
     'অনুবাদ',
     'পড়ার সময় অনুবাদ এভাবে দেখাবে।',
+    'পুরো কুরআনের সব নির্বাচিত আয়াত মুছে ফেলুন',
   ],
   'fa': [
     'قرآن', 'هدف روزانه', 'تنظیم هدف روزانه', 'آیه در روز',
@@ -453,6 +463,7 @@ const _tr = <String, List<String>>{
     'عربی',
     'ترجمه',
     'ترجمه هنگام خواندن این‌گونه دیده می‌شود.',
+    'همه آیات انتخاب شده در کل قرآن را پاک کن',
   ],
   'ru': [
     'Коран', 'Дневная цель', 'Задать дневную цель', 'Аятов в день',
@@ -489,6 +500,7 @@ const _tr = <String, List<String>>{
     'Арабский',
     'Перевод',
     'Так перевод будет выглядеть при чтении.',
+    'удалить все выбранные аяты из всего корана',
   ],
   'zh': [
     '古兰经', '每日目标', '设置每日目标', '每日节数', '继续阅读', '快速访问',
@@ -516,6 +528,7 @@ const _tr = <String, List<String>>{
     '阿拉伯语',
     '译文',
     '阅读时译文会显示成这样。',
+    '清除整本古兰经中所有已选经文',
   ],
   'sw': [
     'Qur’ani', 'Lengo la kila siku', 'Weka lengo la kila siku', 'Aya kwa siku',
@@ -551,6 +564,7 @@ const _tr = <String, List<String>>{
     'Kiarabu',
     'Tafsiri',
     'Hivi ndivyo tafsiri itaonekana unaposoma.',
+    'futa aya zote zilizochaguliwa katika qurani nzima',
   ],
 };
 

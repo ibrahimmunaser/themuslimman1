@@ -65,7 +65,7 @@ class DuaLibraryHomeScreen extends ConsumerWidget {
                 t(lang, 'favorites'),
                 style: TextStyle(
                   fontWeight: FontWeight.w700,
-                  color: AppColors.textMuted,
+                  color: AppColors.textReadable,
                   fontSize: 13,
                 ),
               ),

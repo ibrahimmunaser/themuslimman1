@@ -101,9 +101,7 @@ abstract class AlarmKitClient {
 ///
 /// On Android / web / older iOS this reports unavailable and never schedules.
 class IosAlarmKitService implements AlarmKitClient {
-  static const _channel = MethodChannel(
-    'com.themuslimman.seerah/alarmkit',
-  );
+  static const _channel = MethodChannel('com.themuslimman.seerah/alarmkit');
 
   /// Fired when the native Answer intent opens the app (or the app was
   /// already running and received the pending payload).

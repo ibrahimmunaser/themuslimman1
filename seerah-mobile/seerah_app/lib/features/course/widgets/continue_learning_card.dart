@@ -77,7 +77,7 @@ class ContinueLearningCard extends StatelessWidget {
                   child: Text(
                     '$nextPartNum',
                     style: TextStyle(
-                      color: nextEraColor,
+                      color: AppColors.textOn(nextEraColor),
                       fontSize: 20,
                       fontWeight: FontWeight.w800,
                     ),
@@ -92,7 +92,7 @@ class ContinueLearningCard extends StatelessWidget {
                     Text(
                       '$label — ${_eraName(nextPart.era, lang)}',
                       style: TextStyle(
-                        color: AppColors.gold,
+                        color: AppColors.goldText,
                         fontSize: 11,
                         fontWeight: FontWeight.w700,
                       ),

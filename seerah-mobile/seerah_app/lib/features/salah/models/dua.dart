@@ -353,75 +353,63 @@ class DuaSpokenStep {
 /// add variety so the card doesn't say the same thing every day.
 List<DuaText> _livingDuas(bool she) => [
   DuaText(
-    arabic:
-        she
-            ? 'اللَّهُمَّ ارْزُقْهَا الْهُدَى وَالتُّقَى وَالْعَفَافَ وَالْغِنَى'
-            : 'اللَّهُمَّ ارْزُقْهُ الْهُدَى وَالتُّقَى وَالْعَفَافَ وَالْغِنَى',
-    transliteration:
-        she
-            ? 'Allāhumma-rzuqhā al-hudā wa-t-tuqā wa-l-ʿafāfa wa-l-ghinā.'
-            : 'Allāhumma-rzuqhu al-hudā wa-t-tuqā wa-l-ʿafāfa wa-l-ghinā.',
-    translation:
-        she
-            ? 'O Allah, grant her guidance, piety, chastity, and contentment.'
-            : 'O Allah, grant him guidance, piety, chastity, and '
-                'contentment.',
+    arabic: she
+        ? 'اللَّهُمَّ ارْزُقْهَا الْهُدَى وَالتُّقَى وَالْعَفَافَ وَالْغِنَى'
+        : 'اللَّهُمَّ ارْزُقْهُ الْهُدَى وَالتُّقَى وَالْعَفَافَ وَالْغِنَى',
+    transliteration: she
+        ? 'Allāhumma-rzuqhā al-hudā wa-t-tuqā wa-l-ʿafāfa wa-l-ghinā.'
+        : 'Allāhumma-rzuqhu al-hudā wa-t-tuqā wa-l-ʿafāfa wa-l-ghinā.',
+    translation: she
+        ? 'O Allah, grant her guidance, piety, chastity, and contentment.'
+        : 'O Allah, grant him guidance, piety, chastity, and '
+              'contentment.',
     source: 'Sahih Muslim',
   ),
   DuaText(
-    arabic:
-        she
-            ? 'اللَّهُمَّ آتِهَا فِي الدُّنْيَا حَسَنَةً وَفِي الْآخِرَةِ حَسَنَةً وَقِهَا عَذَابَ النَّارِ'
-            : 'اللَّهُمَّ آتِهِ فِي الدُّنْيَا حَسَنَةً وَفِي الْآخِرَةِ حَسَنَةً وَقِهِ عَذَابَ النَّارِ',
-    transliteration:
-        she
-            ? 'Allāhumma ātihā fī-d-dunyā ḥasanatan wa fī-l-ākhirati '
-                'ḥasanatan wa qihā ʿadhāba-n-nār.'
-            : 'Allāhumma ātihi fī-d-dunyā ḥasanatan wa fī-l-ākhirati '
-                'ḥasanatan wa qihi ʿadhāba-n-nār.',
-    translation:
-        she
-            ? 'O Allah, grant her good in this world and good in the '
-                'Hereafter, and protect her from the punishment of the Fire.'
-            : 'O Allah, grant him good in this world and good in the '
-                'Hereafter, and protect him from the punishment of the '
-                'Fire.',
+    arabic: she
+        ? 'اللَّهُمَّ آتِهَا فِي الدُّنْيَا حَسَنَةً وَفِي الْآخِرَةِ حَسَنَةً وَقِهَا عَذَابَ النَّارِ'
+        : 'اللَّهُمَّ آتِهِ فِي الدُّنْيَا حَسَنَةً وَفِي الْآخِرَةِ حَسَنَةً وَقِهِ عَذَابَ النَّارِ',
+    transliteration: she
+        ? 'Allāhumma ātihā fī-d-dunyā ḥasanatan wa fī-l-ākhirati '
+              'ḥasanatan wa qihā ʿadhāba-n-nār.'
+        : 'Allāhumma ātihi fī-d-dunyā ḥasanatan wa fī-l-ākhirati '
+              'ḥasanatan wa qihi ʿadhāba-n-nār.',
+    translation: she
+        ? 'O Allah, grant her good in this world and good in the '
+              'Hereafter, and protect her from the punishment of the Fire.'
+        : 'O Allah, grant him good in this world and good in the '
+              'Hereafter, and protect him from the punishment of the '
+              'Fire.',
     source: 'Qur\'an 2:201',
   ),
   DuaText(
-    arabic:
-        she
-            ? 'اللَّهُمَّ إِنِّي أَسْأَلُكَ لَهَا الْعَافِيَةَ فِي الدُّنْيَا وَالْآخِرَةِ'
-            : 'اللَّهُمَّ إِنِّي أَسْأَلُكَ لَهُ الْعَافِيَةَ فِي الدُّنْيَا وَالْآخِرَةِ',
-    transliteration:
-        she
-            ? 'Allāhumma innī asʾaluka lahā al-ʿāfiyata fī-d-dunyā '
-                'wa-l-ākhirah.'
-            : 'Allāhumma innī asʾaluka lahu al-ʿāfiyata fī-d-dunyā '
-                'wa-l-ākhirah.',
-    translation:
-        she
-            ? 'O Allah, I ask You for her well-being in this world and the '
-                'Hereafter.'
-            : 'O Allah, I ask You for his well-being in this world and the '
-                'Hereafter.',
+    arabic: she
+        ? 'اللَّهُمَّ إِنِّي أَسْأَلُكَ لَهَا الْعَافِيَةَ فِي الدُّنْيَا وَالْآخِرَةِ'
+        : 'اللَّهُمَّ إِنِّي أَسْأَلُكَ لَهُ الْعَافِيَةَ فِي الدُّنْيَا وَالْآخِرَةِ',
+    transliteration: she
+        ? 'Allāhumma innī asʾaluka lahā al-ʿāfiyata fī-d-dunyā '
+              'wa-l-ākhirah.'
+        : 'Allāhumma innī asʾaluka lahu al-ʿāfiyata fī-d-dunyā '
+              'wa-l-ākhirah.',
+    translation: she
+        ? 'O Allah, I ask You for her well-being in this world and the '
+              'Hereafter.'
+        : 'O Allah, I ask You for his well-being in this world and the '
+              'Hereafter.',
     source: 'Sunan Ibn Majah',
   ),
   DuaText(
-    arabic:
-        she
-            ? 'اللَّهُمَّ اجْعَلْهَا قُرَّةَ عَيْنٍ وَاجْعَلْهَا مِنَ الْمُتَّقِينَ'
-            : 'اللَّهُمَّ اجْعَلْهُ قُرَّةَ عَيْنٍ وَاجْعَلْهُ مِنَ الْمُتَّقِينَ',
-    transliteration:
-        she
-            ? 'Allāhumma-jʿalhā qurrata ʿaynin wa-jʿalhā mina-l-muttaqīn.'
-            : 'Allāhumma-jʿalhu qurrata ʿaynin wa-jʿalhu mina-l-muttaqīn.',
-    translation:
-        she
-            ? 'O Allah, make her a comfort to the eyes, and make her among '
-                'the righteous.'
-            : 'O Allah, make him a comfort to the eyes, and make him among '
-                'the righteous.',
+    arabic: she
+        ? 'اللَّهُمَّ اجْعَلْهَا قُرَّةَ عَيْنٍ وَاجْعَلْهَا مِنَ الْمُتَّقِينَ'
+        : 'اللَّهُمَّ اجْعَلْهُ قُرَّةَ عَيْنٍ وَاجْعَلْهُ مِنَ الْمُتَّقِينَ',
+    transliteration: she
+        ? 'Allāhumma-jʿalhā qurrata ʿaynin wa-jʿalhā mina-l-muttaqīn.'
+        : 'Allāhumma-jʿalhu qurrata ʿaynin wa-jʿalhu mina-l-muttaqīn.',
+    translation: she
+        ? 'O Allah, make her a comfort to the eyes, and make her among '
+              'the righteous.'
+        : 'O Allah, make him a comfort to the eyes, and make him among '
+              'the righteous.',
     source: 'Qur\'an 25:74',
   ),
 ];
@@ -494,7 +482,8 @@ DuaText _personalizedForgiveness(DuaRelation relation, bool she) {
       return const DuaText(
         arabic: 'اللَّهُمَّ اغْفِرْ لِجَدِّي وَارْحَمْهُ',
         transliteration: 'Allāhumma ighfir li-jaddī wa-rḥamhu.',
-        translation: 'O Allah, forgive my grandfather and have mercy on '
+        translation:
+            'O Allah, forgive my grandfather and have mercy on '
             'him.',
         source: 'Sahih Muslim 963a',
       );
@@ -502,7 +491,8 @@ DuaText _personalizedForgiveness(DuaRelation relation, bool she) {
       return const DuaText(
         arabic: 'اللَّهُمَّ اغْفِرْ لِجَدَّتِي وَارْحَمْهَا',
         transliteration: 'Allāhumma ighfir li-jaddatī wa-rḥamhā.',
-        translation: 'O Allah, forgive my grandmother and have mercy on '
+        translation:
+            'O Allah, forgive my grandmother and have mercy on '
             'her.',
         source: 'Sahih Muslim 963a',
       );
@@ -555,31 +545,31 @@ DuaText _personalizedForgiveness(DuaRelation relation, bool she) {
     case DuaRelation.friend:
       return she
           ? const DuaText(
-            arabic: 'اللَّهُمَّ اغْفِرْ لِصَدِيقَتِي وَارْحَمْهَا',
-            transliteration: 'Allāhumma ighfir li-ṣadīqatī wa-rḥamhā.',
-            translation: 'O Allah, forgive my friend and have mercy on her.',
-            source: 'Sahih Muslim 963a',
-          )
+              arabic: 'اللَّهُمَّ اغْفِرْ لِصَدِيقَتِي وَارْحَمْهَا',
+              transliteration: 'Allāhumma ighfir li-ṣadīqatī wa-rḥamhā.',
+              translation: 'O Allah, forgive my friend and have mercy on her.',
+              source: 'Sahih Muslim 963a',
+            )
           : const DuaText(
-            arabic: 'اللَّهُمَّ اغْفِرْ لِصَدِيقِي وَارْحَمْهُ',
-            transliteration: 'Allāhumma ighfir li-ṣadīqī wa-rḥamhu.',
-            translation: 'O Allah, forgive my friend and have mercy on him.',
-            source: 'Sahih Muslim 963a',
-          );
+              arabic: 'اللَّهُمَّ اغْفِرْ لِصَدِيقِي وَارْحَمْهُ',
+              transliteration: 'Allāhumma ighfir li-ṣadīqī wa-rḥamhu.',
+              translation: 'O Allah, forgive my friend and have mercy on him.',
+              source: 'Sahih Muslim 963a',
+            );
     case DuaRelation.other:
       return she
           ? const DuaText(
-            arabic: 'اللَّهُمَّ اغْفِرْ لَهَا وَارْحَمْهَا',
-            transliteration: 'Allāhumma ighfir lahā wa-rḥamhā.',
-            translation: 'O Allah, forgive her and have mercy on her.',
-            source: 'Sahih Muslim 963a',
-          )
+              arabic: 'اللَّهُمَّ اغْفِرْ لَهَا وَارْحَمْهَا',
+              transliteration: 'Allāhumma ighfir lahā wa-rḥamhā.',
+              translation: 'O Allah, forgive her and have mercy on her.',
+              source: 'Sahih Muslim 963a',
+            )
           : const DuaText(
-            arabic: 'اللَّهُمَّ اغْفِرْ لَهُ وَارْحَمْهُ',
-            transliteration: 'Allāhumma ighfir lahu wa-rḥamhu.',
-            translation: 'O Allah, forgive him and have mercy on him.',
-            source: 'Sahih Muslim 963a',
-          );
+              arabic: 'اللَّهُمَّ اغْفِرْ لَهُ وَارْحَمْهُ',
+              transliteration: 'Allāhumma ighfir lahu wa-rḥamhu.',
+              translation: 'O Allah, forgive him and have mercy on him.',
+              source: 'Sahih Muslim 963a',
+            );
   }
 }
 
@@ -593,52 +583,43 @@ DuaText _personalizedForgiveness(DuaRelation relation, bool she) {
 List<DuaText> _deceasedDuas(DuaRelation relation, bool she) => [
   _personalizedForgiveness(relation, she),
   DuaText(
-    arabic:
-        she
-            ? 'اللَّهُمَّ أَدْخِلْهَا الْجَنَّةَ وَأَعِذْهَا مِنْ عَذَابِ الْقَبْرِ وَعَذَابِ النَّارِ'
-            : 'اللَّهُمَّ أَدْخِلْهُ الْجَنَّةَ وَأَعِذْهُ مِنْ عَذَابِ الْقَبْرِ وَعَذَابِ النَّارِ',
-    transliteration:
-        she
-            ? 'Allāhumma adkhilhā al-jannata wa-aʿidhhā min ʿadhābi-l-qabri '
-                'wa-ʿadhābi-n-nār.'
-            : 'Allāhumma adkhilhu al-jannata wa-aʿidhhu min ʿadhābi-l-qabri '
-                'wa-ʿadhābi-n-nār.',
-    translation:
-        she
-            ? 'O Allah, admit her into Paradise, and protect her from the '
-                'punishment of the grave and the punishment of the Fire.'
-            : 'O Allah, admit him into Paradise, and protect him from the '
-                'punishment of the grave and the punishment of the Fire.',
+    arabic: she
+        ? 'اللَّهُمَّ أَدْخِلْهَا الْجَنَّةَ وَأَعِذْهَا مِنْ عَذَابِ الْقَبْرِ وَعَذَابِ النَّارِ'
+        : 'اللَّهُمَّ أَدْخِلْهُ الْجَنَّةَ وَأَعِذْهُ مِنْ عَذَابِ الْقَبْرِ وَعَذَابِ النَّارِ',
+    transliteration: she
+        ? 'Allāhumma adkhilhā al-jannata wa-aʿidhhā min ʿadhābi-l-qabri '
+              'wa-ʿadhābi-n-nār.'
+        : 'Allāhumma adkhilhu al-jannata wa-aʿidhhu min ʿadhābi-l-qabri '
+              'wa-ʿadhābi-n-nār.',
+    translation: she
+        ? 'O Allah, admit her into Paradise, and protect her from the '
+              'punishment of the grave and the punishment of the Fire.'
+        : 'O Allah, admit him into Paradise, and protect him from the '
+              'punishment of the grave and the punishment of the Fire.',
     source: 'Sahih Muslim 963a',
   ),
   DuaText(
-    arabic:
-        she
-            ? 'اللَّهُمَّ افْسَحْ لَهَا فِي قَبْرِهَا وَنَوِّرْ لَهَا فِيهِ'
-            : 'اللَّهُمَّ افْسَحْ لَهُ فِي قَبْرِهِ وَنَوِّرْ لَهُ فِيهِ',
-    transliteration:
-        she
-            ? 'Allāhumma-fsaḥ lahā fī qabrihā wa-nawwir lahā fīhi.'
-            : 'Allāhumma-fsaḥ lahu fī qabrihi wa-nawwir lahu fīhi.',
-    translation:
-        she
-            ? 'O Allah, make her grave spacious and illuminate it for her.'
-            : 'O Allah, make his grave spacious and illuminate it for him.',
+    arabic: she
+        ? 'اللَّهُمَّ افْسَحْ لَهَا فِي قَبْرِهَا وَنَوِّرْ لَهَا فِيهِ'
+        : 'اللَّهُمَّ افْسَحْ لَهُ فِي قَبْرِهِ وَنَوِّرْ لَهُ فِيهِ',
+    transliteration: she
+        ? 'Allāhumma-fsaḥ lahā fī qabrihā wa-nawwir lahā fīhi.'
+        : 'Allāhumma-fsaḥ lahu fī qabrihi wa-nawwir lahu fīhi.',
+    translation: she
+        ? 'O Allah, make her grave spacious and illuminate it for her.'
+        : 'O Allah, make his grave spacious and illuminate it for him.',
     source: 'Sahih Muslim 920a',
   ),
   DuaText(
-    arabic:
-        she
-            ? 'اللَّهُمَّ ارْفَعْ دَرَجَتَهَا فِي الْمَهْدِيِّينَ'
-            : 'اللَّهُمَّ ارْفَعْ دَرَجَتَهُ فِي الْمَهْدِيِّينَ',
-    transliteration:
-        she
-            ? 'Allāhumma-rfaʿ darajatahā fī-l-mahdiyyīn.'
-            : 'Allāhumma-rfaʿ darajatahu fī-l-mahdiyyīn.',
-    translation:
-        she
-            ? 'O Allah, raise her rank among the rightly guided.'
-            : 'O Allah, raise his rank among the rightly guided.',
+    arabic: she
+        ? 'اللَّهُمَّ ارْفَعْ دَرَجَتَهَا فِي الْمَهْدِيِّينَ'
+        : 'اللَّهُمَّ ارْفَعْ دَرَجَتَهُ فِي الْمَهْدِيِّينَ',
+    transliteration: she
+        ? 'Allāhumma-rfaʿ darajatahā fī-l-mahdiyyīn.'
+        : 'Allāhumma-rfaʿ darajatahu fī-l-mahdiyyīn.',
+    translation: she
+        ? 'O Allah, raise her rank among the rightly guided.'
+        : 'O Allah, raise his rank among the rightly guided.',
     source: 'Sahih Muslim 920a',
   ),
 ];
@@ -730,7 +711,8 @@ List<DuaText> duaTextsFor(
   if (person == null) {
     return const [
       DuaText(
-        arabic: 'رَبَّنَا اغْفِرْ لِي وَلِوَالِدَيَّ وَلِلْمُؤْمِنِينَ يَوْمَ يَقُومُ الْحِسَابُ',
+        arabic:
+            'رَبَّنَا اغْفِرْ لِي وَلِوَالِدَيَّ وَلِلْمُؤْمِنِينَ يَوْمَ يَقُومُ الْحِسَابُ',
         transliteration:
             'Rabbanā-ghfir lī wa-li-wālidayya wa-li-l-muʾminīna yawma '
             'yaqūmu-l-ḥisāb.',

@@ -17,7 +17,9 @@ bool shouldBlockInAppPurchaseNavigation(String url) {
     return true;
   }
   // Generic stripe.com hosts that aren't the billing portal — block buy/UI.
-  if (host == 'stripe.com' || host == 'www.stripe.com' || host.startsWith('js.stripe.com')) {
+  if (host == 'stripe.com' ||
+      host == 'www.stripe.com' ||
+      host.startsWith('js.stripe.com')) {
     return true;
   }
 

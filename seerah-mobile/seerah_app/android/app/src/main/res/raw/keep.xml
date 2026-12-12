@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Notification sounds are looked up by name at run time
+  (RawResourceAndroidNotificationSound('seerah_beep')), so nothing in the code
+  references them and release resource shrinking removes them. Without this
+  file every beep reminder fails with "invalid_sound" in release builds.
+-->
+<resources xmlns:tools="http://schemas.android.com/tools"
+    tools:keep="@raw/seerah_beep" />

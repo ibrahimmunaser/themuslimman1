@@ -116,12 +116,11 @@ class ScheduledReminder {
         orElse: () => ReminderKind.prayer,
       ),
       alarmKitId: json['alarmKitId'] as String?,
-      voluntary:
-          voluntaryName == null
-              ? null
-              : VoluntaryPrayer.values
-                  .where((v) => v.name == voluntaryName)
-                  .firstOrNull,
+      voluntary: voluntaryName == null
+          ? null
+          : VoluntaryPrayer.values
+                .where((v) => v.name == voluntaryName)
+                .firstOrNull,
     );
   }
 }

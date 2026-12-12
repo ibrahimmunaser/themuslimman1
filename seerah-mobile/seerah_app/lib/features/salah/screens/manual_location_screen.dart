@@ -185,10 +185,13 @@ class _ManualLocationScreenState extends State<ManualLocationScreen> {
         appBar: AppBar(
           title: const Text('Set Location'),
           bottom: TabBar(
-            indicatorColor: Colors.amber,
-            labelColor: Colors.white,
-            unselectedLabelColor: Colors.white70,
-            tabs: [Tab(text: sl(context, 'Search City')), Tab(text: sl(context, 'Coordinates'))],
+            indicatorColor: AppColors.gold,
+            labelColor: AppColors.textPrimary,
+            unselectedLabelColor: AppColors.textReadable,
+            tabs: [
+              Tab(text: sl(context, 'Search City')),
+              Tab(text: sl(context, 'Coordinates')),
+            ],
           ),
         ),
         body: TabBarView(children: [_buildCityTab(), _buildCoordinatesTab()]),
@@ -208,18 +211,21 @@ class _ManualLocationScreenState extends State<ManualLocationScreen> {
             decoration: InputDecoration(
               prefixIcon: const Icon(Icons.search),
               hintText: sl(context, 'Search your city'),
-              helperText: sl(context, 'Try "Springfield, Illinois" or "Detroit USA". Works offline.'),
+              hintStyle: TextStyle(color: AppColors.textReadable),
+              helperText: sl(
+                context,
+                'Try "Springfield, Illinois" or "Detroit USA". Works offline.',
+              ),
               border: const OutlineInputBorder(),
-              suffixIcon:
-                  _query.isNotEmpty
-                      ? IconButton(
-                        icon: const Icon(Icons.clear),
-                        onPressed: () {
-                          _searchController.clear();
-                          _onQueryChanged('');
-                        },
-                      )
-                      : null,
+              suffixIcon: _query.isNotEmpty
+                  ? IconButton(
+                      icon: const Icon(Icons.clear),
+                      onPressed: () {
+                        _searchController.clear();
+                        _onQueryChanged('');
+                      },
+                    )
+                  : null,
             ),
             onChanged: _onQueryChanged,
           ),
@@ -239,11 +245,11 @@ class _ManualLocationScreenState extends State<ManualLocationScreen> {
             children: [
               const Icon(Icons.error_outline, color: Colors.grey, size: 32),
               const SizedBox(height: 12),
-              const Text(
+              Text(
                 "Couldn't load the city database. You can try again, or "
                 'enter coordinates manually on the other tab.',
                 textAlign: TextAlign.center,
-                style: TextStyle(color: Colors.grey),
+                style: TextStyle(color: AppColors.textReadable),
               ),
               const SizedBox(height: 12),
               OutlinedButton(
@@ -271,13 +277,13 @@ class _ManualLocationScreenState extends State<ManualLocationScreen> {
 
     if (_query.trim().isEmpty) {
       if (_nearby.isEmpty) {
-        return const Center(
+        return Center(
           child: Padding(
             padding: EdgeInsets.all(24),
             child: Text(
               'Search any city or town worldwide.\nOver 170,000 places available offline.',
               textAlign: TextAlign.center,
-              style: TextStyle(color: Colors.grey),
+              style: TextStyle(color: AppColors.textReadable),
             ),
           ),
         );
@@ -322,14 +328,13 @@ class _ManualLocationScreenState extends State<ManualLocationScreen> {
               if (!_searchedOnline)
                 FilledButton.icon(
                   onPressed: _onlineSearching ? null : _searchOnline,
-                  icon:
-                      _onlineSearching
-                          ? const SizedBox(
-                            width: 16,
-                            height: 16,
-                            child: CircularProgressIndicator(strokeWidth: 2),
-                          )
-                          : const Icon(Icons.cloud_outlined),
+                  icon: _onlineSearching
+                      ? const SizedBox(
+                          width: 16,
+                          height: 16,
+                          child: CircularProgressIndicator(strokeWidth: 2),
+                        )
+                      : const Icon(Icons.cloud_outlined),
                   label: const Text('Search online'),
                 ),
             ],
@@ -358,13 +363,12 @@ class _ManualLocationScreenState extends State<ManualLocationScreen> {
           if (city.timezone.isNotEmpty) city.timezone,
         ].join(' · '),
       ),
-      trailing:
-          city.population > 0
-              ? Text(
-                _formatPopulation(city.population),
-                style: const TextStyle(fontSize: 12, color: Colors.grey),
-              )
-              : null,
+      trailing: city.population > 0
+          ? Text(
+              _formatPopulation(city.population),
+              style: TextStyle(fontSize: 12, color: AppColors.textReadable),
+            )
+          : null,
       onTap: () => _selectCity(city),
     );
   }
@@ -392,6 +396,7 @@ class _ManualLocationScreenState extends State<ManualLocationScreen> {
           decoration: InputDecoration(
             labelText: sl(context, 'Latitude'),
             hintText: sl(context, 'e.g. 40.7128'),
+            hintStyle: TextStyle(color: AppColors.textReadable),
             border: OutlineInputBorder(),
           ),
         ),
@@ -405,6 +410,7 @@ class _ManualLocationScreenState extends State<ManualLocationScreen> {
           decoration: InputDecoration(
             labelText: sl(context, 'Longitude'),
             hintText: sl(context, 'e.g. -74.0060'),
+            hintStyle: TextStyle(color: AppColors.textReadable),
             border: OutlineInputBorder(),
           ),
         ),
@@ -414,7 +420,11 @@ class _ManualLocationScreenState extends State<ManualLocationScreen> {
           decoration: InputDecoration(
             labelText: sl(context, 'Timezone (optional)'),
             hintText: sl(context, 'e.g. America/New_York'),
-            helperText: sl(context, 'Leave blank to detect the timezone from the coordinates.'),
+            hintStyle: TextStyle(color: AppColors.textReadable),
+            helperText: sl(
+              context,
+              'Leave blank to detect the timezone from the coordinates.',
+            ),
             border: OutlineInputBorder(),
           ),
         ),

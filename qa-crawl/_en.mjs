@@ -1,0 +1,1 @@
+import { PART_CONTENT } from 'file:///C:/Users/abe/Documents/Websites/Seerah/lib/part-content-data.ts';process.stdout.write(PART_CONTENT[47]['briefingText']);

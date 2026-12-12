@@ -324,7 +324,11 @@ class TasbeehRingPainter extends CustomPainter {
       // A bright bead riding the tip of the arc.
       final angle = -math.pi / 2 + sweep;
       final tip = center + Offset(math.cos(angle), math.sin(angle)) * radius;
-      canvas.drawCircle(tip, stroke * 0.78, Paint()..color = colors.accentLight);
+      canvas.drawCircle(
+        tip,
+        stroke * 0.78,
+        Paint()..color = colors.accentLight,
+      );
       canvas.drawCircle(
         tip,
         stroke * 0.78,

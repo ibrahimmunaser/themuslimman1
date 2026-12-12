@@ -31,11 +31,7 @@ class AppLog {
   static void error(String message, [Map<String, Object?> attrs = const {}]) =>
       _send(_Level.error, message, attrs);
 
-  static void _send(
-    _Level level,
-    String message,
-    Map<String, Object?> attrs,
-  ) {
+  static void _send(_Level level, String message, Map<String, Object?> attrs) {
     try {
       if (kDebugMode) {
         debugPrint('[AppLog][${level.name}] $message $attrs');

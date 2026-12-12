@@ -53,10 +53,7 @@ void main() {
   group('dropTransientNetworkNoise', () {
     test('drops events whose throwable is a network error', () {
       expect(
-        dropTransientNetworkNoise(
-          _event(const SocketException('x')),
-          Hint(),
-        ),
+        dropTransientNetworkNoise(_event(const SocketException('x')), Hint()),
         isNull,
       );
     });

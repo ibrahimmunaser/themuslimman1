@@ -30,7 +30,11 @@ class ErrorReporter {
   /// Receives the original error/stack (for real symbolication) plus the
   /// same formatted [entry] already buffered locally. Must not throw; any
   /// exception it raises is swallowed.
-  static void Function(Object error, StackTrace? stack, Map<String, Object?> entry)?
+  static void Function(
+    Object error,
+    StackTrace? stack,
+    Map<String, Object?> entry,
+  )?
   onReport;
 
   static bool _installed = false;

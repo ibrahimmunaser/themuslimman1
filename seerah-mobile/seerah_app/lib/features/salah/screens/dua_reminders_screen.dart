@@ -26,8 +26,8 @@ void _openDuaCard(BuildContext context, AppController controller) {
       builder: (_) => DuaCardScreen(
         people: controller.duaPeople,
         seconds: settings.duaCardSeconds,
-          vibrationEnabled: settings.duaVibrationEnabled,
-          ameenEnabled: settings.duaAmeenEnabled,
+        vibrationEnabled: settings.duaVibrationEnabled,
+        ameenEnabled: settings.duaAmeenEnabled,
       ),
     ),
   );
@@ -53,78 +53,80 @@ class DuaRemindersScreen extends StatelessWidget {
             child: ListView(
               padding: const EdgeInsets.fromLTRB(16, 8, 16, 16),
               children: [
-          const _HadithCard(),
-          const SizedBox(height: 16),
-          const _SectionHeader('Your loved ones'),
-          Card(
-            child: Column(
-              children: [
-                for (var i = 0; i < people.length; i++) ...[
-                  if (i > 0) const Divider(height: 1),
-                  ListTile(
-                    leading: Icon(
-                      Icons.person_outline,
-                      color: AppColors.gold,
-                    ),
-                    title: Text(_personTitle(people[i])),
-                    subtitle: Text(_personSubtitle(people[i])),
-                    onTap: () => _editPerson(context, controller, people, i),
-                    trailing: IconButton(
-                      tooltip: translateSalah(salahLang, 'Remove'),
-                      icon: const Icon(Icons.delete_outline),
-                      onPressed: () => controller.setDuaPeople([
-                        for (var j = 0; j < people.length; j++)
-                          if (j != i) people[j],
-                      ]),
-                    ),
+                const _HadithCard(),
+                const SizedBox(height: 16),
+                const _SectionHeader('Your loved ones'),
+                Card(
+                  child: Column(
+                    children: [
+                      for (var i = 0; i < people.length; i++) ...[
+                        if (i > 0) const Divider(height: 1),
+                        ListTile(
+                          leading: Icon(
+                            Icons.person_outline,
+                            color: AppColors.gold,
+                          ),
+                          title: Text(_personTitle(people[i])),
+                          subtitle: Text(_personSubtitle(people[i])),
+                          onTap: () =>
+                              _editPerson(context, controller, people, i),
+                          trailing: IconButton(
+                            tooltip: translateSalah(salahLang, 'Remove'),
+                            icon: const Icon(Icons.delete_outline),
+                            onPressed: () => controller.setDuaPeople([
+                              for (var j = 0; j < people.length; j++)
+                                if (j != i) people[j],
+                            ]),
+                          ),
+                        ),
+                      ],
+                      if (people.isNotEmpty) const Divider(height: 1),
+                      ListTile(
+                        leading: Icon(
+                          Icons.add_circle_outline,
+                          color: AppColors.gold,
+                        ),
+                        title: const Text('Add someone'),
+                        onTap: () =>
+                            _editPerson(context, controller, people, null),
+                      ),
+                    ],
                   ),
-                ],
-                if (people.isNotEmpty) const Divider(height: 1),
-                ListTile(
-                  leading: Icon(
-                    Icons.add_circle_outline,
-                    color: AppColors.gold,
-                  ),
-                  title: const Text('Add someone'),
-                  onTap: () => _editPerson(context, controller, people, null),
                 ),
-              ],
-            ),
-          ),
-          Padding(
-            padding: const EdgeInsets.fromLTRB(4, 8, 4, 0),
-            child: Text(
-              'Your list stays on this phone.',
-              style: TextStyle(fontSize: 12, color: AppColors.textMuted),
-            ),
-          ),
-          const SizedBox(height: 16),
-          const _DuaSettingsBody(),
+                Padding(
+                  padding: const EdgeInsets.fromLTRB(4, 8, 4, 0),
+                  child: Text(
+                    'Your list stays on this phone.',
+                    style: TextStyle(fontSize: 12, color: AppColors.textReadable),
+                  ),
+                ),
+                const SizedBox(height: 16),
+                const _DuaSettingsBody(),
               ],
             ),
           ),
           SafeArea(
             top: false,
             child: Padding(
-            padding: const EdgeInsets.fromLTRB(16, 0, 16, 12),
-            child: FilledButton.icon(
-              style: FilledButton.styleFrom(
-                backgroundColor: AppColors.gold,
-                foregroundColor: Colors.black,
-                minimumSize: const Size.fromHeight(52),
-              ),
-              icon: const Icon(Icons.favorite, color: Colors.black),
-              label: const Text(
-                'Make dua now',
-                style: TextStyle(
-                  color: Colors.black,
-                  fontWeight: FontWeight.w700,
-                  fontSize: 16,
+              padding: const EdgeInsets.fromLTRB(16, 0, 16, 12),
+              child: FilledButton.icon(
+                style: FilledButton.styleFrom(
+                  backgroundColor: AppColors.gold,
+                  foregroundColor: AppColors.onGold,
+                  minimumSize: const Size.fromHeight(52),
                 ),
+                icon: Icon(Icons.favorite, color: AppColors.onGold),
+                label: Text(
+                  'Make dua now',
+                  style: TextStyle(
+                    color: AppColors.onGold,
+                    fontWeight: FontWeight.w700,
+                    fontSize: 16,
+                  ),
+                ),
+                onPressed: () => _openCard(context, controller),
               ),
-              onPressed: () => _openCard(context, controller),
             ),
-          ),
           ),
         ],
       ),
@@ -176,7 +178,13 @@ String _personSubtitle(DuaPerson person) {
 
 String _duaTimeLabel(DuaTime time) {
   if (time.isClock) {
-    final clock = DateTime(2020, 1, 1, time.minuteOfDay ~/ 60, time.minuteOfDay % 60);
+    final clock = DateTime(
+      2020,
+      1,
+      1,
+      time.minuteOfDay ~/ 60,
+      time.minuteOfDay % 60,
+    );
     return '${translateSalah(salahLang, formatTime(clock))} · ${translateSalah(salahLang, 'Daily')}';
   }
   if (time.anchor == DuaAnchor.lastThird) {
@@ -284,136 +292,137 @@ class _DuaSettingsBody extends StatelessWidget {
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
-          const _SectionHeader('Reminders'),
-          Card(
-            child: Column(
-              children: [
-                SwitchListTile(
-                  title: const Text('Open full screen'),
-                  subtitle: Text(
-                    'Opens full screen on its own, like the prayer call screen.',
-                    style: _hint,
-                  ),
-                  value: settings.duaFullScreenEnabled,
-                  onChanged: (v) async {
-                    // Same permission as the prayer call screen. Without it
-                    // Android only shows a banner, so ask for it right here.
-                    if (v &&
-                        !kIsWeb &&
-                        Platform.isAndroid &&
-                        !controller.callScreenOverlayPermitted) {
+        const _SectionHeader('Reminders'),
+        Card(
+          child: Column(
+            children: [
+              SwitchListTile(
+                title: const Text('Open full screen'),
+                subtitle: Text(
+                  'Opens full screen on its own, like the prayer call screen.',
+                  style: _hint,
+                ),
+                value: settings.duaFullScreenEnabled,
+                onChanged: (v) async {
+                  // Same permission as the prayer call screen. Without it
+                  // Android only shows a banner, so ask for it right here.
+                  if (v && !kIsWeb && Platform.isAndroid) {
+                    if (!controller.fullScreenIntentPermitted) {
+                      await controller.requestFullScreenIntentPermission();
+                    } else if (!controller.callScreenOverlayPermitted) {
                       await controller.acceptOverlayGuidance();
                     }
-                    await controller.updateSettings(
-                      settings.copyWith(duaFullScreenEnabled: v),
-                    );
-                  },
+                  }
+                  await controller.updateSettings(
+                    settings.copyWith(duaFullScreenEnabled: v),
+                  );
+                },
+              ),
+              const Divider(height: 1),
+              SwitchListTile(
+                title: const Text('Enable reminders'),
+                subtitle: Text(
+                  !notificationsOn
+                      ? 'Turn on prayer reminders in Settings first.'
+                      : !settings.hasLocation
+                      ? 'Set your location first — the reminders follow the prayer times.'
+                      : 'A gentle notification. Tap it to open a quiet moment to make du\'a.',
+                  style: _hint,
                 ),
-                const Divider(height: 1),
-                SwitchListTile(
-                  title: const Text('Enable reminders'),
-                  subtitle: Text(
-                    !notificationsOn
-                        ? 'Turn on prayer reminders in Settings first.'
-                        : !settings.hasLocation
-                        ? 'Set your location first — the reminders follow the prayer times.'
-                        : 'A gentle notification. Tap it to open a quiet moment to make du\'a.',
-                    style: _hint,
-                  ),
-                  // Shown on only when the phone really lets this app notify.
-                  value:
-                      notificationsOn &&
-                      controller.notificationsPermitted &&
-                      settings.duaReminderEnabled,
-                  onChanged: notificationsOn
-                      ? (v) async {
-                          if (v && !controller.notificationsPermitted) {
-                            await controller.requestNotificationPermission();
-                            if (!controller.notificationsPermitted) return;
-                          }
-                          await controller.updateSettings(
-                            settings.copyWith(duaReminderEnabled: v),
-                          );
+                // Shown on only when the phone really lets this app notify.
+                value:
+                    notificationsOn &&
+                    controller.notificationsPermitted &&
+                    settings.duaReminderEnabled,
+                onChanged: notificationsOn
+                    ? (v) async {
+                        if (v && !controller.notificationsPermitted) {
+                          await controller.requestNotificationPermission();
+                          if (!controller.notificationsPermitted) return;
                         }
-                      : null,
-                ),
-                for (var i = 0; i < settings.duaTimes.length; i++) ...[
-                  const Divider(height: 1),
-                  ListTile(
-                    dense: true,
-                    title: Text(_duaTimeLabel(settings.duaTimes[i])),
-                    trailing: IconButton(
-                      icon: const Icon(Icons.delete_outline),
-                      tooltip: translateSalah(salahLang, 'Remove'),
-                      onPressed: () => _removeTime(controller, i),
-                    ),
-                    onTap: () => _editTime(context, controller, i),
-                  ),
-                ],
+                        await controller.updateSettings(
+                          settings.copyWith(duaReminderEnabled: v),
+                        );
+                      }
+                    : null,
+              ),
+              for (var i = 0; i < settings.duaTimes.length; i++) ...[
                 const Divider(height: 1),
                 ListTile(
-                  leading: Icon(Icons.add_circle_outline, color: AppColors.gold),
-                  title: const Text('Add reminder'),
-                  onTap: () => _addTime(context, controller),
+                  dense: true,
+                  title: Text(_duaTimeLabel(settings.duaTimes[i])),
+                  trailing: IconButton(
+                    icon: const Icon(Icons.delete_outline),
+                    tooltip: translateSalah(salahLang, 'Remove'),
+                    onPressed: () => _removeTime(controller, i),
+                  ),
+                  onTap: () => _editTime(context, controller, i),
                 ),
               ],
-            ),
+              const Divider(height: 1),
+              ListTile(
+                leading: Icon(Icons.add_circle_outline, color: AppColors.gold),
+                title: const Text('Add reminder'),
+                onTap: () => _addTime(context, controller),
+              ),
+            ],
           ),
-          const SizedBox(height: 16),
-          const _SectionHeader('Dua experience'),
-          Card(
-            child: Column(
-              children: [
-                ListTile(
-                  title: const Text('Dua duration'),
-                  subtitle: Padding(
-                    padding: const EdgeInsets.only(top: 8),
-                    child: SegmentedButton<int>(
-                      showSelectedIcon: false,
-                      style: _goldSegmentStyle,
-                      segments: const [
-                        ButtonSegment(value: 30, label: Text('30 seconds')),
-                        ButtonSegment(value: 60, label: Text('1 minute')),
-                      ],
-                      selected: {settings.duaCardSeconds},
-                      onSelectionChanged: (s) => controller.updateSettings(
-                        settings.copyWith(duaCardSeconds: s.first),
-                      ),
+        ),
+        const SizedBox(height: 16),
+        const _SectionHeader('Dua experience'),
+        Card(
+          child: Column(
+            children: [
+              ListTile(
+                title: const Text('Dua duration'),
+                subtitle: Padding(
+                  padding: const EdgeInsets.only(top: 8),
+                  child: SegmentedButton<int>(
+                    showSelectedIcon: false,
+                    style: _goldSegmentStyle,
+                    segments: const [
+                      ButtonSegment(value: 30, label: Text('30 seconds')),
+                      ButtonSegment(value: 60, label: Text('1 minute')),
+                    ],
+                    selected: {settings.duaCardSeconds},
+                    onSelectionChanged: (s) => controller.updateSettings(
+                      settings.copyWith(duaCardSeconds: s.first),
                     ),
                   ),
                 ),
-                const Divider(height: 1),
-                SwitchListTile(
-                  title: const Text('Vibration'),
-                  subtitle: Text(
-                    'A gentle pulse when your dua opens.',
-                    style: _hint,
-                  ),
-                  value: settings.duaVibrationEnabled,
-                  onChanged: (v) => controller.updateSettings(
-                    settings.copyWith(duaVibrationEnabled: v),
-                  ),
+              ),
+              const Divider(height: 1),
+              SwitchListTile(
+                title: const Text('Vibration'),
+                subtitle: Text(
+                  'A gentle pulse when your dua opens.',
+                  style: _hint,
                 ),
-                const Divider(height: 1),
-                SwitchListTile(
-                  title: const Text('Ameen button'),
-                  subtitle: Text(
-                    'Off, the du\'a stays until the time is finished.',
-                    style: _hint,
-                  ),
-                  value: settings.duaAmeenEnabled,
-                  onChanged: (v) => controller.updateSettings(
-                    settings.copyWith(duaAmeenEnabled: v),
-                  ),
+                value: settings.duaVibrationEnabled,
+                onChanged: (v) => controller.updateSettings(
+                  settings.copyWith(duaVibrationEnabled: v),
                 ),
-                if (!kIsWeb && (Platform.isAndroid || Platform.isIOS)) ...[
-                  const Divider(height: 1),
-                  const _WidgetNamesSwitch(),
-                ],
+              ),
+              const Divider(height: 1),
+              SwitchListTile(
+                title: const Text('Ameen button'),
+                subtitle: Text(
+                  'Off, the du\'a stays until the time is finished.',
+                  style: _hint,
+                ),
+                value: settings.duaAmeenEnabled,
+                onChanged: (v) => controller.updateSettings(
+                  settings.copyWith(duaAmeenEnabled: v),
+                ),
+              ),
+              if (!kIsWeb && (Platform.isAndroid || Platform.isIOS)) ...[
+                const Divider(height: 1),
+                const _WidgetNamesSwitch(),
               ],
-            ),
+            ],
           ),
-        ],
+        ),
+      ],
     );
   }
 
@@ -424,12 +433,11 @@ class _DuaSettingsBody extends StatelessWidget {
   /// when the phone itself is set to a 12-hour clock. Otherwise the fields
   /// look like 21.01 and then reject 20 as invalid.
   Future<TimeOfDay?> _pickClock(BuildContext context, TimeOfDay initial) {
-    final localeFormat = MaterialLocalizations.of(context).timeOfDayFormat(
-      alwaysUse24HourFormat: false,
-    );
+    final localeFormat = MaterialLocalizations.of(
+      context,
+    ).timeOfDayFormat(alwaysUse24HourFormat: false);
     final localeUses24 = hourFormat(of: localeFormat) != HourFormat.h;
-    final use24 =
-        localeUses24 || MediaQuery.alwaysUse24HourFormatOf(context);
+    final use24 = localeUses24 || MediaQuery.alwaysUse24HourFormatOf(context);
     return showTimePicker(
       context: context,
       initialTime: initial,
@@ -565,11 +573,11 @@ class _DuaSettingsBody extends StatelessWidget {
   }
 }
 
-TextStyle get _hint => TextStyle(fontSize: 12, color: AppColors.textMuted);
+TextStyle get _hint => TextStyle(fontSize: 12, color: AppColors.textReadable);
 
 final _goldSegmentStyle = ButtonStyle(
   foregroundColor: WidgetStateProperty.resolveWith((states) {
-    if (states.contains(WidgetState.selected)) return Colors.black;
+    if (states.contains(WidgetState.selected)) return AppColors.onGold;
     return AppColors.textSecondary;
   }),
   backgroundColor: WidgetStateProperty.resolveWith((states) {
@@ -739,7 +747,7 @@ class _HadithContent extends StatelessWidget {
         const SizedBox(height: 4),
         Text(
           entry.source,
-          style: TextStyle(fontSize: 11.5, color: AppColors.textMuted),
+          style: TextStyle(fontSize: 11.5, color: AppColors.textReadable),
         ),
       ],
     );
@@ -840,114 +848,128 @@ class _PersonDialogState extends State<_PersonDialog> {
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
-            if (!_relation.isParent) ...[
-              TextField(
-                controller: _name,
-                textCapitalization: TextCapitalization.words,
-                decoration: InputDecoration(
-                  isDense: true,
-                  labelText: translateSalah(salahLang, 'Name'),
-                  hintText: translateSalah(salahLang, _relation.label),
-                ),
-              ),
-              const SizedBox(height: 16),
-            ],
-            Text(
-              'Relationship',
-              style: TextStyle(fontSize: 12, color: AppColors.textSecondary),
-            ),
-            const SizedBox(height: 8),
-            Wrap(
-              spacing: 6,
-              runSpacing: 2,
-              children: [
-                for (final r in DuaRelation.values)
-                  ChoiceChip(
-                    visualDensity: VisualDensity.compact,
-                    materialTapTargetSize: MaterialTapTargetSize.shrinkWrap,
-                    labelPadding: const EdgeInsets.symmetric(horizontal: 4),
-                    // The theme's chipTheme.labelStyle is a flat color
-                    // applied to both selected and unselected chips alike
-                    // (Flutter's ChipThemeData has no per-state text
-                    // style), which reads fine unselected but leaves
-                    // low-contrast text on a selected (solid accent-
-                    // colored) chip in every one of the 8 color themes.
-                    // Overriding per-chip here, same pattern as the
-                    // reference screen's FilterChips, fixes that for all
-                    // of them: a color guaranteed to contrast with
-                    // [AppColors.gold] when selected.
-                    label: Text(
-                      r.label,
+                    if (!_relation.isParent) ...[
+                      TextField(
+                        controller: _name,
+                        textCapitalization: TextCapitalization.words,
+                        decoration: InputDecoration(
+                          isDense: true,
+                          labelText: translateSalah(salahLang, 'Name'),
+                          hintText: translateSalah(salahLang, _relation.label),
+                        ),
+                      ),
+                      const SizedBox(height: 16),
+                    ],
+                    Text(
+                      'Relationship',
                       style: TextStyle(
-                        fontSize: 13,
-                        color: _relation == r
-                            ? AppColors.onGold
-                            : AppColors.textSecondary,
+                        fontSize: 12,
+                        color: AppColors.textSecondary,
                       ),
                     ),
-                    selected: _relation == r,
-                    selectedColor: AppColors.gold,
-                    onSelected: (_) => setState(() {
-                      _relation = r;
-                      final implied = r.isFemale;
-                      if (implied != null) _isFemale = implied;
-                    }),
-                  ),
-              ],
-            ),
-            if (_relation.isFemale == null) ...[
-              const SizedBox(height: 12),
-              SegmentedButton<bool>(
-                showSelectedIcon: false,
-                segments: const [
-                  ButtonSegment(value: false, label: Text('Male')),
-                  ButtonSegment(value: true, label: Text('Female')),
-                ],
-                selected: {_isFemale},
-                onSelectionChanged: (s) => setState(() => _isFemale = s.first),
-              ),
-            ],
-            const SizedBox(height: 12),
-            Text(
-              'Du\'as of forgiveness are for Muslim loved ones. For anyone '
-              'else, ask Allah for guidance.',
-              style: TextStyle(fontSize: 12, color: AppColors.textMuted),
-            ),
-            const SizedBox(height: 8),
-            SegmentedButton<bool>(
-              showSelectedIcon: false,
-              style: _goldSegmentStyle,
-              segments: const [
-                ButtonSegment(value: false, label: Text('Living')),
-                ButtonSegment(value: true, label: Text('Passed away')),
-              ],
-              selected: {_deceased},
-              onSelectionChanged: (s) => setState(() => _deceased = s.first),
-            ),
-            const SizedBox(height: 12),
-            Text(
-              'Du\'a',
-              style: TextStyle(fontSize: 12, color: AppColors.textSecondary),
-            ),
-            const SizedBox(height: 6),
-            SegmentedButton<DuaDisplayMode>(
-              showSelectedIcon: false,
-              style: _goldSegmentStyle,
-              segments: [
-                for (final mode in DuaDisplayMode.values)
-                  ButtonSegment(
-                    value: mode,
-                    label: Text(
-                      mode == DuaDisplayMode.suggested
-                          ? 'Suggested'
-                          : 'Own words',
+                    const SizedBox(height: 8),
+                    Wrap(
+                      spacing: 6,
+                      runSpacing: 2,
+                      children: [
+                        for (final r in DuaRelation.values)
+                          ChoiceChip(
+                            visualDensity: VisualDensity.compact,
+                            materialTapTargetSize:
+                                MaterialTapTargetSize.shrinkWrap,
+                            labelPadding: const EdgeInsets.symmetric(
+                              horizontal: 4,
+                            ),
+                            // The theme's chipTheme.labelStyle is a flat color
+                            // applied to both selected and unselected chips alike
+                            // (Flutter's ChipThemeData has no per-state text
+                            // style), which reads fine unselected but leaves
+                            // low-contrast text on a selected (solid accent-
+                            // colored) chip in every one of the 8 color themes.
+                            // Overriding per-chip here, same pattern as the
+                            // reference screen's FilterChips, fixes that for all
+                            // of them: a color guaranteed to contrast with
+                            // [AppColors.gold] when selected.
+                            label: Text(
+                              r.label,
+                              style: TextStyle(
+                                fontSize: 13,
+                                color: _relation == r
+                                    ? AppColors.onGold
+                                    : AppColors.textSecondary,
+                              ),
+                            ),
+                            selected: _relation == r,
+                            selectedColor: AppColors.gold,
+                            onSelected: (_) => setState(() {
+                              _relation = r;
+                              final implied = r.isFemale;
+                              if (implied != null) _isFemale = implied;
+                            }),
+                          ),
+                      ],
                     ),
-                  ),
-              ],
-              selected: {_displayMode},
-              onSelectionChanged: (s) =>
-                  setState(() => _displayMode = s.first),
-            ),
+                    if (_relation.isFemale == null) ...[
+                      const SizedBox(height: 12),
+                      SegmentedButton<bool>(
+                        showSelectedIcon: false,
+                        segments: const [
+                          ButtonSegment(value: false, label: Text('Male')),
+                          ButtonSegment(value: true, label: Text('Female')),
+                        ],
+                        selected: {_isFemale},
+                        onSelectionChanged: (s) =>
+                            setState(() => _isFemale = s.first),
+                      ),
+                    ],
+                    const SizedBox(height: 12),
+                    Text(
+                      'Du\'as of forgiveness are for Muslim loved ones. For anyone '
+                      'else, ask Allah for guidance.',
+                      style: TextStyle(
+                        fontSize: 12,
+                        color: AppColors.textReadable,
+                      ),
+                    ),
+                    const SizedBox(height: 8),
+                    SegmentedButton<bool>(
+                      showSelectedIcon: false,
+                      style: _goldSegmentStyle,
+                      segments: const [
+                        ButtonSegment(value: false, label: Text('Living')),
+                        ButtonSegment(value: true, label: Text('Passed away')),
+                      ],
+                      selected: {_deceased},
+                      onSelectionChanged: (s) =>
+                          setState(() => _deceased = s.first),
+                    ),
+                    const SizedBox(height: 12),
+                    Text(
+                      'Du\'a',
+                      style: TextStyle(
+                        fontSize: 12,
+                        color: AppColors.textSecondary,
+                      ),
+                    ),
+                    const SizedBox(height: 6),
+                    SegmentedButton<DuaDisplayMode>(
+                      showSelectedIcon: false,
+                      style: _goldSegmentStyle,
+                      segments: [
+                        for (final mode in DuaDisplayMode.values)
+                          ButtonSegment(
+                            value: mode,
+                            label: Text(
+                              mode == DuaDisplayMode.suggested
+                                  ? 'Suggested'
+                                  : 'Own words',
+                            ),
+                          ),
+                      ],
+                      selected: {_displayMode},
+                      onSelectionChanged: (s) =>
+                          setState(() => _displayMode = s.first),
+                    ),
                   ],
                 ),
               ),

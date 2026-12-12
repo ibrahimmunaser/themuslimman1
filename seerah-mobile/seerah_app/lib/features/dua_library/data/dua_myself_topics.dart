@@ -90,13 +90,17 @@ final kDuaMyselfSessionTopics = kDuaMyselfTopics
     .toList(growable: false);
 
 /// Heading key, then the sourced entry. Feelings come first, then every
-/// other topic. The same entry can appear twice when a feeling and a
-/// topic share it.
+/// other topic. An entry shows once: when a feeling and a topic share it
+/// (feeling sick and Health both use the healing du'a), the feeling's
+/// heading wins and the topic is skipped.
 List<(String headingKey, String entryId)> duaMyselfEverythingItems() {
+  final seen = <String>{};
   return [
-    for (final feeling in kDuaMyselfFeelings) (feeling.$1, feeling.$2),
+    for (final feeling in kDuaMyselfFeelings)
+      if (seen.add(feeling.$2)) (feeling.$1, feeling.$2),
     for (final topic in kDuaMyselfSessionTopics)
-      if (topic.entryId != null) (topic.titleKey, topic.entryId!),
+      if (topic.entryId != null && seen.add(topic.entryId!))
+        (topic.titleKey, topic.entryId!),
   ];
 }
 

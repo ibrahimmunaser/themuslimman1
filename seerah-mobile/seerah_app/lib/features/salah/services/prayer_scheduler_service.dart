@@ -161,6 +161,34 @@ class SchedulingPolicy {
   }
 }
 
+/// Every moment a prayer reminder should leave the shade: the five prayers,
+/// the start of Duha, and the start of Qiyam. Fajr's reminder leaves when
+/// Duha begins, even when the Duha reminder itself is turned off.
+List<DateTime> shadeClearTimes(
+  PrayerTimeService service,
+  PrayerSettings settings,
+  List<PrayerDayTimes> days,
+) {
+  final times = <DateTime>[];
+  for (final day in days) {
+    times.addAll(day.times.values);
+    final duha = service.duhaFor(settings, day);
+    if (duha != null) times.add(duha.start);
+    final night = service.qiyamForNight(settings, day.date);
+    if (night != null) times.add(night.start);
+  }
+  times.sort((a, b) => a.compareTo(b));
+  return times;
+}
+
+/// The next window start after [shownAt], or null when none is known.
+DateTime? shadeVisibleUntil(List<DateTime> clearTimes, DateTime shownAt) {
+  for (final time in clearTimes) {
+    if (time.isAfter(shownAt)) return time;
+  }
+  return null;
+}
+
 /// Coordinates prayer time calculation and notification scheduling.
 ///
 /// Guarantees:
@@ -266,6 +294,11 @@ class PrayerSchedulerService {
     // notifications get disabled or the location changes. Pending snoozes
     // are user-requested and carry over — unless reminders were disabled.
     // A snoozed prayer is still a prayer reminder, so it pauses too.
+    final shownIds = notificationScheduler is LocalNotificationService
+        ? await (notificationScheduler as LocalNotificationService)
+              .shownNotificationIds()
+        : const <int>{};
+    final previouslyShown = repository.loadScheduledReminders();
     final carriedSnoozes = await _cancelPersisted(
       keepFutureSnoozes: enabled && !settings.periodMode,
     );
@@ -499,6 +532,7 @@ class PrayerSchedulerService {
     // only cross-phase ordering mattered). Sequencing ~30+ of these one at
     // a time, each paying for its own awaited native round-trips, is what
     // made a single settings tweak visibly slow to apply.
+    final clearTimes = shadeClearTimes(prayerTimeService, settings, days);
     final outcomes = await Future.wait(
       primaries.map((r) async {
         try {
@@ -511,6 +545,7 @@ class PrayerSchedulerService {
             audible: mode.audibleNotification,
             vibrate: mode.vibrates,
             playsAthan: mode.playsAthanOnly,
+            visibleUntil: shadeVisibleUntil(clearTimes, r.scheduledAt),
           );
         } catch (e) {
           // Defensive: NotificationScheduler implementations are
@@ -559,18 +594,37 @@ class PrayerSchedulerService {
               .where((r) => !failedIds.contains(r.notificationId))
               .toList();
     // Concurrent for the same reason as the primaries loop above.
-    await Future.wait(
-      followUps.map(
-        (r) => notificationScheduler.scheduleFollowUpReminder(
-          id: r.notificationId,
-          prayer: r.prayer,
-          scheduledAt: tz.TZDateTime.from(r.scheduledAt, location),
-          callStyle: settings.alertFor(r.prayer.name).usesFullScreen,
-          audible: settings.alertFor(r.prayer.name).audibleNotification,
-          vibrate: settings.alertFor(r.prayer.name).vibrates,
-        ),
-      ),
+    // Best-effort like the other optional reminders: one that cannot be
+    // scheduled is dropped from the list, and must never stop the primaries
+    // that are already set from being saved (an unsaved schedule leaves the
+    // alarms running but invisible to the app).
+    final followUpResults = await Future.wait(
+      followUps.map((r) async {
+        try {
+          await notificationScheduler.scheduleFollowUpReminder(
+            id: r.notificationId,
+            prayer: r.prayer,
+            scheduledAt: tz.TZDateTime.from(r.scheduledAt, location),
+            callStyle: settings.alertFor(r.prayer.name).usesFullScreen,
+            audible: settings.alertFor(r.prayer.name).audibleNotification,
+            vibrate: settings.alertFor(r.prayer.name).vibrates,
+            visibleUntil: shadeVisibleUntil(clearTimes, r.scheduledAt),
+          );
+          return true;
+        } catch (e) {
+          await DiagnosticsLog.recordError(
+            repository.prefs,
+            'scheduling',
+            'follow-up reminder failed for ${r.prayer.name}: $e',
+          );
+          return false;
+        }
+      }),
     );
+    final persistedFollowUps = <ScheduledReminder>[
+      for (var i = 0; i < followUps.length; i++)
+        if (followUpResults[i]) followUps[i],
+    ];
 
     // Voluntary reminders: each independent and best-effort — a failure is
     // logged and that one reminder is simply not persisted/claimed.
@@ -582,13 +636,10 @@ class PrayerSchedulerService {
             id: r.notificationId,
             prayer: r.voluntary!,
             scheduledAt: tz.TZDateTime.from(r.scheduledAt, location),
-            callStyle: settings
-                .alertFor(r.voluntary!.name)
-                .usesFullScreen,
-            audible: settings
-                .alertFor(r.voluntary!.name)
-                .audibleNotification,
+            callStyle: settings.alertFor(r.voluntary!.name).usesFullScreen,
+            audible: settings.alertFor(r.voluntary!.name).audibleNotification,
             vibrate: settings.alertFor(r.voluntary!.name).vibrates,
+            visibleUntil: shadeVisibleUntil(clearTimes, r.scheduledAt),
           );
           return true;
         } catch (e) {
@@ -681,7 +732,10 @@ class PrayerSchedulerService {
         try {
           await notificationScheduler.scheduleIndividualDuaReminder(
             id: entry.reminder.notificationId,
-            scheduledAt: tz.TZDateTime.from(entry.reminder.scheduledAt, location),
+            scheduledAt: tz.TZDateTime.from(
+              entry.reminder.scheduledAt,
+              location,
+            ),
             title: topic == null
                 ? translateSalah(salahLang, "Make du'a for yourself")
                 : t(salahLang, topic.titleKey),
@@ -719,23 +773,35 @@ class PrayerSchedulerService {
       ...persistedDua,
       ...persistedMyself,
       ...persistedIndividual,
-      ...followUps,
+      ...persistedFollowUps,
     ];
     if (persistedPrimaries.isNotEmpty) {
       final lastPrimary = persistedPrimaries.last;
       final refreshAt = lastPrimary.scheduledAt.add(refreshReminderDelay);
-      await notificationScheduler.scheduleRefreshReminder(
-        id: LocalNotificationService.refreshReminderId,
-        scheduledAt: tz.TZDateTime.from(refreshAt, location),
-      );
-      scheduled.add(
-        ScheduledReminder(
-          notificationId: LocalNotificationService.refreshReminderId,
-          prayer: lastPrimary.prayer,
-          scheduledAtMillis: refreshAt.millisecondsSinceEpoch,
-          kind: ReminderKind.refresh,
-        ),
-      );
+      try {
+        await notificationScheduler.scheduleRefreshReminder(
+          id: LocalNotificationService.refreshReminderId,
+          scheduledAt: tz.TZDateTime.from(refreshAt, location),
+        );
+        scheduled.add(
+          ScheduledReminder(
+            notificationId: LocalNotificationService.refreshReminderId,
+            prayer: lastPrimary.prayer,
+            scheduledAtMillis: refreshAt.millisecondsSinceEpoch,
+            kind: ReminderKind.refresh,
+          ),
+        );
+      } catch (e) {
+        // The safety-net reminder is optional. Losing it must not lose the
+        // schedule: on a release phone a missing sound resource made this
+        // throw, nothing was saved, and Settings said "None scheduled"
+        // while the alarms were in fact set.
+        await DiagnosticsLog.recordError(
+          repository.prefs,
+          'scheduling',
+          'refresh reminder failed: $e',
+        );
+      }
     }
 
     assert(
@@ -758,8 +824,8 @@ class PrayerSchedulerService {
     final nextDua = persistedDua.isEmpty
         ? null
         : persistedDua
-            .map((r) => r.scheduledAt)
-            .reduce((a, b) => a.isBefore(b) ? a : b);
+              .map((r) => r.scheduledAt)
+              .reduce((a, b) => a.isBefore(b) ? a : b);
     AppLog.info('Reminders rescheduled', {
       'total_scheduled': scheduled.length,
       'primary_count': persistedPrimaries.length,
@@ -795,7 +861,51 @@ class PrayerSchedulerService {
       settings.longitude!,
     );
 
+    if (notificationScheduler is LocalNotificationService) {
+      await _reshowCurrentPrayer(
+        notificationScheduler as LocalNotificationService,
+        previouslyShown,
+        shownIds,
+        clearTimes,
+      );
+    }
+
     return scheduled;
+  }
+
+  /// The reminder already on screen stays, quietly, until the next prayer
+  /// begins. One the user already cleared stays cleared.
+  Future<void> _reshowCurrentPrayer(
+    LocalNotificationService notifications,
+    List<ScheduledReminder> previous,
+    Set<int> shownIds,
+    List<DateTime> clearTimes,
+  ) async {
+    final nowMillis = now().millisecondsSinceEpoch;
+    for (final reminder in previous) {
+      if (!shownIds.contains(reminder.notificationId)) continue;
+      if (reminder.scheduledAtMillis > nowMillis) continue;
+      const kept = {
+        ReminderKind.prayer,
+        ReminderKind.followUp,
+        ReminderKind.voluntary,
+        ReminderKind.snooze,
+      };
+      if (!kept.contains(reminder.kind)) continue;
+      final until = shadeVisibleUntil(clearTimes, reminder.scheduledAt);
+      if (until == null || !until.isAfter(now())) continue;
+      try {
+        await notifications.reshowQuietReminder(
+          id: reminder.notificationId,
+          kind: reminder.kind,
+          prayer: reminder.prayer,
+          voluntary: reminder.voluntary,
+          visibleUntil: until,
+        );
+      } catch (e) {
+        debugPrint('Could not keep the current reminder up: $e');
+      }
+    }
   }
 
   /// Builds the upcoming Duha and Qiyam reminders for the opted-in prayers.
@@ -937,11 +1047,7 @@ class PrayerSchedulerService {
       if (choice.anchor.isLastThird) {
         // Start one night early: last night's final third may still be
         // ahead (e.g. it is 00:30 now and the last third begins 01:10).
-        final firstDay = DateTime(
-          current.year,
-          current.month,
-          current.day - 1,
-        );
+        final firstDay = DateTime(current.year, current.month, current.day - 1);
         for (var i = 0; i <= policy.duaDays; i++) {
           final date = DateTime(
             firstDay.year,
@@ -1030,7 +1136,11 @@ class PrayerSchedulerService {
       if (choice.anchor.isLastThird) {
         final firstDay = DateTime(current.year, current.month, current.day - 1);
         for (var i = 0; i <= policy.duaDays; i++) {
-          final date = DateTime(firstDay.year, firstDay.month, firstDay.day + i);
+          final date = DateTime(
+            firstDay.year,
+            firstDay.month,
+            firstDay.day + i,
+          );
           final night = prayerTimeService.qiyamForNight(settings, date);
           if (night != null) add(night.start);
         }
@@ -1079,8 +1189,11 @@ class PrayerSchedulerService {
       final id = LocalNotificationService.individualDuaNotificationIdFor(time);
       if (!usedIds.add(id)) return;
       final epochDay =
-          DateTime.utc(dayDate.year, dayDate.month, dayDate.day)
-              .millisecondsSinceEpoch ~/
+          DateTime.utc(
+            dayDate.year,
+            dayDate.month,
+            dayDate.day,
+          ).millisecondsSinceEpoch ~/
           Duration.millisecondsPerDay;
       out.add((
         reminder: ScheduledReminder(
@@ -1124,7 +1237,11 @@ class PrayerSchedulerService {
       if (choice.anchor.isLastThird) {
         final firstDay = DateTime(current.year, current.month, current.day - 1);
         for (var i = 0; i <= policy.duaDays; i++) {
-          final date = DateTime(firstDay.year, firstDay.month, firstDay.day + i);
+          final date = DateTime(
+            firstDay.year,
+            firstDay.month,
+            firstDay.day + i,
+          );
           final night = prayerTimeService.qiyamForNight(settings, date);
           if (night != null) add(night.start, date, slot);
         }
@@ -1138,7 +1255,8 @@ class PrayerSchedulerService {
     }
 
     out.sort(
-      (a, b) => a.reminder.scheduledAtMillis.compareTo(b.reminder.scheduledAtMillis),
+      (a, b) =>
+          a.reminder.scheduledAtMillis.compareTo(b.reminder.scheduledAtMillis),
     );
     final cap = policy.maxIndividualDuaReminders;
     if (cap != null && out.length > cap) {
@@ -1218,7 +1336,7 @@ class PrayerSchedulerService {
     final old = repository.loadScheduledReminders();
     final nowMillis = now().millisecondsSinceEpoch;
     final kept = <ScheduledReminder>[];
-    final toCancel = <int>[];
+    final toCancel = <int>{};
     for (final reminder in old) {
       if (keepFutureSnoozes &&
           reminder.kind == ReminderKind.snooze &&
@@ -1227,6 +1345,27 @@ class PrayerSchedulerService {
         continue;
       }
       toCancel.add(reminder.notificationId);
+    }
+    // The saved list is not the whole clock. A reschedule that overlapped
+    // another, or an older build, can leave an alarm the list no longer
+    // names. Those still fire: an Asr alert at 3 a.m. beside the real
+    // afternoon one. Anything pending that is not a snooze the user asked
+    // to keep is cleared here, then the fresh schedule is written.
+    var untracked = 0;
+    try {
+      final pending = await notificationScheduler.pendingIds();
+      final keepIds = {for (final snooze in kept) snooze.notificationId};
+      for (final id in pending) {
+        if (keepIds.contains(id) || !toCancel.add(id)) continue;
+        untracked++;
+      }
+    } catch (e) {
+      debugPrint('pendingIds failed while clearing old reminders: $e');
+    }
+    if (untracked > 0) {
+      debugPrint(
+        'Cleared $untracked reminder(s) that were still set but no longer on the list.',
+      );
     }
     // Cancel every id concurrently rather than one-at-a-time. Each
     // individual cancel() already awaits its own native calls internally

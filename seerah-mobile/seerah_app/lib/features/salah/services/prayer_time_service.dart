@@ -202,12 +202,11 @@ class PrayerTimeService {
     final result = <SalahPrayer, DateTime>{};
     for (final entry in reference.entries) {
       final local = tz.TZDateTime.from(entry.value, location);
-      final dayOffset =
-          DateTime(
-            local.year,
-            local.month,
-            local.day,
-          ).difference(referenceDate).inDays;
+      final dayOffset = DateTime(
+        local.year,
+        local.month,
+        local.day,
+      ).difference(referenceDate).inDays;
       result[entry.key] = tz.TZDateTime(
         location,
         targetDate.year,
@@ -304,6 +303,37 @@ class PrayerTimeService {
   static const Duration _minNight = Duration(minutes: 30);
   static const Duration _maxNight = Duration(hours: 22);
 
+  /// Sunrise on [day], or null when it cannot be trusted (polar day or a
+  /// divergent astronomical result).
+  DateTime? sunriseFor(PrayerSettings settings, PrayerDayTimes day) {
+    try {
+      final location = tz.getLocation(settings.timezone!);
+      final coordinates = adhan.Coordinates(
+        settings.latitude!,
+        settings.longitude!,
+      );
+      final params = buildCalculationParameters(settings);
+      final date = day.date;
+      final raw = adhan.PrayerTimes(
+        date: DateTime.utc(date.year, date.month, date.day),
+        coordinates: coordinates,
+        calculationParameters: params,
+      );
+      final sunrise = tz.TZDateTime.from(raw.sunrise.toUtc(), location);
+      final fajr = day.timeFor(SalahPrayer.fajr);
+      final dhuhr = day.timeFor(SalahPrayer.dhuhr);
+      final anchorUtc = DateTime.utc(date.year, date.month, date.day);
+      final sane =
+          sunrise.isAfter(fajr) &&
+          sunrise.isBefore(dhuhr) &&
+          sunrise.difference(fajr) <= const Duration(hours: 6) &&
+          sunrise.toUtc().difference(anchorUtc).abs() <= _sanityWindow;
+      return sane ? sunrise : null;
+    } catch (_) {
+      return null;
+    }
+  }
+
   /// Duha window for [day] (the five-prayer times already computed and
   /// validated for that date), or null when sunrise cannot be established
   /// reliably — e.g. polar day/night, where adhan_dart can return a
@@ -399,7 +429,10 @@ class PrayerTimeService {
   /// Duha for today plus the Qiyam window of the night whose Fajr is next
   /// after [now] (so after midnight it is still tonight's window, until
   /// Fajr, and after Fajr it rolls over to the coming night).
-  VoluntaryPrayerTimes voluntaryTimes(PrayerSettings settings, {DateTime? now}) {
+  VoluntaryPrayerTimes voluntaryTimes(
+    PrayerSettings settings, {
+    DateTime? now,
+  }) {
     final location = tz.getLocation(settings.timezone!);
     final reference = now ?? tz.TZDateTime.now(location);
     final today = DateTime(reference.year, reference.month, reference.day);
@@ -469,7 +502,8 @@ class PrayerTimeService {
         adhan.CalculationMethodParameters.algerian(),
       CalculationMethodOption.russia =>
         adhan.CalculationMethodParameters.russia(),
-      CalculationMethodOption.dubai => adhan.CalculationMethodParameters.dubai(),
+      CalculationMethodOption.dubai =>
+        adhan.CalculationMethodParameters.dubai(),
       CalculationMethodOption.france =>
         adhan.CalculationMethodParameters.france(),
       CalculationMethodOption.jordan =>
@@ -482,7 +516,8 @@ class PrayerTimeService {
         adhan.CalculationMethodParameters.morocco(),
       CalculationMethodOption.portugal =>
         adhan.CalculationMethodParameters.portugal(),
-      CalculationMethodOption.qatar => adhan.CalculationMethodParameters.qatar(),
+      CalculationMethodOption.qatar =>
+        adhan.CalculationMethodParameters.qatar(),
       CalculationMethodOption.custom => adhan.CalculationParameters(
         method: adhan.CalculationMethod.other,
         fajrAngle: settings.customFajrAngle,
@@ -490,10 +525,9 @@ class PrayerTimeService {
       ),
     };
 
-    params.madhab =
-        settings.asrMethod == AsrMethod.hanafi
-            ? adhan.Madhab.hanafi
-            : adhan.Madhab.shafi;
+    params.madhab = settings.asrMethod == AsrMethod.hanafi
+        ? adhan.Madhab.hanafi
+        : adhan.Madhab.shafi;
 
     params.highLatitudeRule = switch (settings.highLatitudeRule) {
       HighLatitudeRuleOption.middleOfTheNight =>

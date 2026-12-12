@@ -1,0 +1,25 @@
+== zh_new_15: 83 lines, 9 pages, 0 suspects
+== zh_new_16: 94 lines, 11 pages, 0 suspects
+== ur_new_15: 83 lines, 10 pages, 0 suspects
+== ur_new_16: 94 lines, 14 pages, 0 suspects
+== fa_new_16: 94 lines, 12 pages, 1 suspects
+   [bold-star] ** معراج**: سفر شبانه و معراج که در طی آن خداوند احکامی را نازل کرد و نشانه های بزرگی را به پیامبر ﷺ نشان داد.
+== tr_new_16: 94 lines, 15 pages, 0 suspects
+== ru_new_16: 94 lines, 17 pages, 0 suspects
+== hi_new_16: 94 lines, 14 pages, 0 suspects
+== bn_new_16: 94 lines, 16 pages, 0 suspects
+== sw_new_16: 93 lines, 16 pages, 0 suspects
+== es_new_16: 94 lines, 16 pages, 0 suspects
+== de_new_16: 94 lines, 18 pages, 0 suspects
+== ms_new_16: 94 lines, 17 pages, 0 suspects
+== id_new_15: 83 lines, 11 pages, 0 suspects
+== id_new_16: 94 lines, 17 pages, 0 suspects
+== id_old_15: 499 lines, 14 pages, 5 suspects
+   [heading-hash] #10 Fast food
+   [heading-hash] #1 most liked Build Your Own (large) $17.09
+   [heading-hash] #2 most liked Build Your Own (small) $12.55
+   [heading-hash] #1 most liked Build Your Own (large) $16.99
+   [heading-hash] #2 most liked Build Your Own (small) $12.99
+nodes: [('Back', [53, 144, 160, 251]), ('Jets', [154, 127, 1035, 268]), ('Clear', [908, 144, 1015, 251]), ("Jet's Pizza 4.3 out ", [210, 324, 1035, 454]), ('Jets Pizza Pack', [210, 513, 1035, 577]), ('Jetson', [210, 648, 1035, 712]), ('Jet Coffee', [210, 783, 1035, 847]), ('Jetsons', [210, 918, 1035, 982]), ('Jets Meal', [210, 1053, 1035, 1117]), ('Search For "Jets"', [210, 1188, 1035, 1252])]
+hub not found
+DONE

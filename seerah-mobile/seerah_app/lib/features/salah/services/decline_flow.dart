@@ -9,6 +9,8 @@ import 'ios_hybrid_notification_scheduler.dart';
 import 'local_notification_service.dart';
 import 'notification_budget.dart';
 import 'prayer_scheduler_service.dart';
+import 'prayer_time_service.dart';
+import 'timezone_service.dart';
 
 /// The plan for a single Decline action: which follow-up to cancel and
 /// whether/when to schedule the snooze.
@@ -243,6 +245,7 @@ Future<void> performDecline({
         userTimezone: timezone,
         windowStillOpen: plan.windowStillOpen,
         fireAt: plan.snoozeFireAt,
+        visibleUntil: _snoozeVisibleUntil(prefs, plan.snoozeFireAt!),
       ),
       ignoredIds: const {LocalNotificationService.testNotificationId},
     );
@@ -254,6 +257,20 @@ Future<void> performDecline({
       PrayerSettingsRepository.scheduledRemindersKey,
       jsonEncode([for (final r in beforeCandidate) r.toJson()]),
     );
+  }
+}
+
+/// When a snoozed reminder leaves the shade: the next prayer window.
+DateTime? _snoozeVisibleUntil(SharedPreferences prefs, DateTime fireAt) {
+  try {
+    final settings = PrayerSettingsRepository(prefs).loadSettings();
+    if (!settings.hasLocation || settings.timezone == null) return null;
+    TimezoneService.ensureInitialized();
+    final service = PrayerTimeService();
+    final days = service.calculateRange(settings, from: fireAt, days: 2);
+    return shadeVisibleUntil(shadeClearTimes(service, settings, days), fireAt);
+  } catch (_) {
+    return null;
   }
 }
 

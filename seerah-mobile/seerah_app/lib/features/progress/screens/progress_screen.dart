@@ -128,9 +128,13 @@ class _OverviewStats extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final progress = progressAsync.valueOrNull;
-    final viewed = progress?.totalViewed ?? 0;
-    final completed = progress?.totalCompleted ?? 0;
     final totalUnlocked = hasAccess ? PARTS.length : 1;
+    // Without access only the free part counts: stale progress for parts the
+    // user can no longer open (lapsed subscription, or visits recorded before
+    // the part screen stopped counting locked parts) would otherwise read
+    // "5/1".
+    final viewed = (progress?.totalViewed ?? 0).clamp(0, totalUnlocked);
+    final completed = (progress?.totalCompleted ?? 0).clamp(0, totalUnlocked);
     // Same denominator (totalUnlocked) as the "Parts Studied" bar below —
     // previously the ring always divided by 100 while the bar used
     // totalUnlocked, so a free user who viewed the free part saw "1% complete"
@@ -188,7 +192,7 @@ class _OverviewStats extends StatelessWidget {
                           Text(
                             '/ $totalUnlocked',
                             style: TextStyle(
-                              color: AppColors.textMuted,
+                              color: AppColors.textReadable,
                               fontSize: 12,
                               fontWeight: FontWeight.w500,
                             ),
@@ -218,7 +222,7 @@ class _OverviewStats extends StatelessWidget {
                         'n': (studiedPercent * 100).round(),
                       }),
                       style: TextStyle(
-                        color: AppColors.gold,
+                        color: AppColors.goldText,
                         fontSize: 17,
                         fontWeight: FontWeight.w700,
                         letterSpacing: -0.3,
@@ -227,16 +231,20 @@ class _OverviewStats extends StatelessWidget {
                     const SizedBox(height: 16),
                     Row(
                       children: [
-                        _MiniStat(
-                          value: '$completed',
-                          label: t(lang, 'quizzesLabel'),
-                          color: AppColors.success,
+                        Flexible(
+                          child: _MiniStat(
+                            value: '$completed',
+                            label: t(lang, 'quizzesLabel'),
+                            color: AppColors.success,
+                          ),
                         ),
                         const SizedBox(width: 20),
-                        _MiniStat(
-                          value: '${ERAS.length}',
-                          label: t(lang, 'eras'),
-                          color: const Color(0xFF5A90B0),
+                        Flexible(
+                          child: _MiniStat(
+                            value: '${ERAS.length}',
+                            label: t(lang, 'eras'),
+                            color: const Color(0xFF5A90B0),
+                          ),
                         ),
                       ],
                     ),
@@ -262,18 +270,21 @@ class _OverviewStats extends StatelessWidget {
               Row(
                 mainAxisAlignment: MainAxisAlignment.spaceBetween,
                 children: [
-                  Text(
-                    t(lang, 'partsStudied'),
-                    style: TextStyle(
-                      color: AppColors.textPrimary,
-                      fontSize: 14,
-                      fontWeight: FontWeight.w600,
+                  Expanded(
+                    child: Text(
+                      t(lang, 'partsStudied'),
+                      maxLines: 2,
+                      style: TextStyle(
+                        color: AppColors.textPrimary,
+                        fontSize: 14,
+                        fontWeight: FontWeight.w600,
+                      ),
                     ),
                   ),
                   Text(
                     '$viewed/$totalUnlocked',
                     style: TextStyle(
-                      color: AppColors.gold,
+                      color: AppColors.goldText,
                       fontSize: 13,
                       fontWeight: FontWeight.w700,
                     ),
@@ -288,9 +299,7 @@ class _OverviewStats extends StatelessWidget {
                       ? 0
                       : (viewed / totalUnlocked).clamp(0.0, 1.0),
                   backgroundColor: AppColors.border,
-                  valueColor: AlwaysStoppedAnimation<Color>(
-                    AppColors.gold,
-                  ),
+                  valueColor: AlwaysStoppedAnimation<Color>(AppColors.gold),
                   minHeight: 6,
                 ),
               ),
@@ -299,18 +308,21 @@ class _OverviewStats extends StatelessWidget {
                 Row(
                   mainAxisAlignment: MainAxisAlignment.spaceBetween,
                   children: [
-                    Text(
-                      t(lang, 'quizzesPassed'),
-                      style: TextStyle(
-                        color: AppColors.textPrimary,
-                        fontSize: 14,
-                        fontWeight: FontWeight.w600,
+                    Expanded(
+                      child: Text(
+                        t(lang, 'quizzesPassed'),
+                        maxLines: 2,
+                        style: TextStyle(
+                          color: AppColors.textPrimary,
+                          fontSize: 14,
+                          fontWeight: FontWeight.w600,
+                        ),
                       ),
                     ),
                     Text(
                       '$completed/$totalUnlocked',
-                      style: const TextStyle(
-                        color: AppColors.success,
+                      style: TextStyle(
+                        color: AppColors.textOn(AppColors.success),
                         fontSize: 13,
                         fontWeight: FontWeight.w700,
                       ),
@@ -358,7 +370,7 @@ class _MiniStat extends StatelessWidget {
         Text(
           value,
           style: TextStyle(
-            color: color,
+            color: AppColors.textOn(color),
             fontSize: 20,
             fontWeight: FontWeight.w800,
             height: 1,
@@ -368,7 +380,7 @@ class _MiniStat extends StatelessWidget {
         Text(
           label,
           style: TextStyle(
-            color: AppColors.textMuted,
+            color: AppColors.textReadable,
             fontSize: 11,
             fontWeight: FontWeight.w500,
           ),
@@ -413,7 +425,8 @@ class _CourseMap extends StatelessWidget {
           // The era containing the free part is always "unlocked" for display
           // purposes (not era index 0 — the free part can live in any era).
           final isUnlocked =
-              hasAccess || eraPartNumbers.contains(AppConstants.kFreePartNumber);
+              hasAccess ||
+              eraPartNumbers.contains(AppConstants.kFreePartNumber);
           final displayCount = isUnlocked ? viewedCount : 0;
           final fraction = parts.isEmpty
               ? 0.0
@@ -449,7 +462,7 @@ class _CourseMap extends StatelessWidget {
                             style: TextStyle(
                               color: isUnlocked
                                   ? AppColors.textPrimary
-                                  : AppColors.textMuted,
+                                  : AppColors.textReadable,
                               fontSize: 14,
                               fontWeight: FontWeight.w600,
                             ),
@@ -468,7 +481,9 @@ class _CourseMap extends StatelessWidget {
                               ? '$viewedCount/${parts.length}'
                               : t(lang, 'locked'),
                           style: TextStyle(
-                            color: isUnlocked ? color : AppColors.textMuted,
+                            color: isUnlocked
+                                ? AppColors.textOn(color)
+                                : AppColors.textReadable,
                             fontSize: 13,
                             fontWeight: FontWeight.w700,
                           ),
@@ -531,11 +546,7 @@ class _UpgradeCta extends StatelessWidget {
         children: [
           Row(
             children: [
-              Icon(
-                Icons.lock_open_outlined,
-                color: AppColors.gold,
-                size: 20,
-              ),
+              Icon(Icons.lock_open_outlined, color: AppColors.gold, size: 20),
               const SizedBox(width: 8),
               Expanded(
                 child: Text(
@@ -675,10 +686,7 @@ class _QuickLinkCard extends StatelessWidget {
                   subtitle,
                   maxLines: 1,
                   overflow: TextOverflow.ellipsis,
-                  style: TextStyle(
-                    color: AppColors.textMuted,
-                    fontSize: 11,
-                  ),
+                  style: TextStyle(color: AppColors.textReadable, fontSize: 11),
                 ),
               ],
             ),
@@ -734,7 +742,7 @@ class _LearningTips extends StatelessWidget {
                   child: Text(
                     '${e.key + 1}',
                     style: TextStyle(
-                      color: AppColors.gold,
+                      color: AppColors.goldText,
                       fontSize: 12,
                       fontWeight: FontWeight.w700,
                     ),

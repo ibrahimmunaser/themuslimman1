@@ -40,9 +40,7 @@ Widget _app(String lang) => ProviderScope(
       GlobalWidgetsLocalizations.delegate,
       GlobalCupertinoLocalizations.delegate,
     ],
-    home: Scaffold(
-      appBar: AppBar(actions: const [ImanHeartButton()]),
-    ),
+    home: Scaffold(appBar: AppBar(actions: const [ImanHeartButton()])),
   ),
 );
 
@@ -90,17 +88,20 @@ void main() {
       expect(_heart.today.isFull, isFalse);
     });
 
-    test('each prayer is one ninth, so five prayers are not the whole heart', () async {
-      for (final prayer in SalahPrayer.values) {
-        await _heart.setPrayer(prayer.name, true);
-      }
-      expect(_heart.today.points, 5);
-      expect(_heart.today.fill, 5 / 9);
-      expect(_heart.today.isFull, isFalse);
-      // Marking the same prayer again adds nothing.
-      await _heart.setPrayer('fajr', true);
-      expect(_heart.today.points, 5);
-    });
+    test(
+      'each prayer is one ninth, so five prayers are not the whole heart',
+      () async {
+        for (final prayer in SalahPrayer.values) {
+          await _heart.setPrayer(prayer.name, true);
+        }
+        expect(_heart.today.points, 5);
+        expect(_heart.today.fill, 5 / 9);
+        expect(_heart.today.isFull, isFalse);
+        // Marking the same prayer again adds nothing.
+        await _heart.setPrayer('fajr', true);
+        expect(_heart.today.points, 5);
+      },
+    );
 
     test('the other four parts finish the heart', () async {
       for (final prayer in SalahPrayer.values) {
@@ -297,9 +298,7 @@ void main() {
 
       // Also after the app is reopened the same day.
       final prefs = await SharedPreferences.getInstance();
-      final saved = {
-        for (final key in prefs.getKeys()) key: prefs.get(key)!,
-      };
+      final saved = {for (final key in prefs.getKeys()) key: prefs.get(key)!};
       _heart.resetForTest();
       SharedPreferences.setMockInitialValues(saved);
       _heart.clock = () => DateTime(2026, 12, 4, 22);
@@ -367,9 +366,7 @@ void main() {
           await tester.pump(const Duration(milliseconds: 300));
           expect(tester.takeException(), isNull, reason: '$lang frame $i');
         }
-        final words = find.byKey(
-          const ValueKey('iman-heart-celebration-text'),
-        );
+        final words = find.byKey(const ValueKey('iman-heart-celebration-text'));
         expect(tester.widget<Text>(words).data, t(lang, 'imanHeartFull'));
         final box = tester.getRect(words);
         expect(box.left, greaterThanOrEqualTo(0));
@@ -553,7 +550,9 @@ void main() {
           expect(_heart.today.prayerCount, 5);
 
           // Take one back.
-          await tester.tap(find.byKey(const ValueKey('iman-heart-prayer-isha')));
+          await tester.tap(
+            find.byKey(const ValueKey('iman-heart-prayer-isha')),
+          );
           await tester.runAsync(
             () => Future<void>.delayed(const Duration(milliseconds: 20)),
           );

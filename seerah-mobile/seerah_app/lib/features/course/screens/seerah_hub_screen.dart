@@ -11,7 +11,6 @@ import '../../../core/widgets/ui_kit.dart';
 import '../../../l10n/app_strings.dart';
 import '../widgets/continue_learning_card.dart';
 import '../widgets/prophet_facts_section.dart';
-import '../../tour/app_tour.dart';
 import '../widgets/seerah_welcome_intro.dart';
 
 /// First screen of the Seerah tab: free sample (when locked) plus the
@@ -43,12 +42,7 @@ class SeerahHubScreen extends ConsumerWidget {
     final showFreeSample = !hasAccess && !showWelcomeIntro;
 
     final items = [
-      (
-        Icons.menu_book_rounded,
-        t(lang, 'lessons'),
-        '/lessons',
-        AppColors.gold,
-      ),
+      (Icons.menu_book_rounded, t(lang, 'lessons'), '/lessons', AppColors.gold),
       (
         Icons.folder_rounded,
         t(lang, 'resources'),
@@ -110,7 +104,7 @@ class SeerahHubScreen extends ConsumerWidget {
                       Text(
                         t(lang, 'freeSample'),
                         style: TextStyle(
-                          color: AppColors.gold,
+                          color: AppColors.goldText,
                           fontSize: 13,
                           fontWeight: FontWeight.w700,
                         ),
@@ -183,8 +177,11 @@ class _HubTile extends StatelessWidget {
                   ),
                 ),
               ),
-              const Icon(Icons.chevron_right_rounded,
-                  color: Colors.white54, size: 24),
+              const Icon(
+                Icons.chevron_right_rounded,
+                color: Colors.white54,
+                size: 24,
+              ),
             ],
           ),
         ),
