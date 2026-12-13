@@ -36,7 +36,10 @@
 
 require 'xcodeproj'
 
-ROOT = File.expand_path('../..', __dir__)
+# ios/ — the Xcode project lives next to the extension folders, not in the
+# Flutter app root. Going up two levels looked for seerah_app/Runner.xcodeproj,
+# which does not exist, and the iOS release stopped here.
+ROOT = File.expand_path('..', __dir__)
 PROJECT_PATH = File.join(ROOT, 'Runner.xcodeproj')
 BUNDLE_PREFIX = 'com.themuslimman.seerah'
 APP_GROUP = 'group.com.themuslimman.seerah'
