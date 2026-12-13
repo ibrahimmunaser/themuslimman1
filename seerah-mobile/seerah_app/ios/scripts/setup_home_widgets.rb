@@ -114,6 +114,9 @@ else
   puts "#{NAME}: done."
 end
 
+require_relative 'order_extension_embed'
+order_extension_embed(project)
+
 project.save
 puts "\nSaved #{PROJECT_PATH}."
 puts 'Next: register the App Group on both bundle IDs and create a provisioning ' \

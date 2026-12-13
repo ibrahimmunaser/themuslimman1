@@ -264,6 +264,16 @@ workflows:
         script: find . -name "Podfile" -execdir pod install \;
         working_directory: seerah-mobile/seerah_app
 
+      - name: Order the iPhone extension copy before Flutter's scripts
+        script: |
+          set -euo pipefail
+          if [ "${ENABLE_SCREEN_TIME_EXTENSIONS:-}" = "1" ] || [ "${ENABLE_HOME_WIDGETS:-}" = "1" ]; then
+            ruby ios/scripts/order_extension_embed.rb
+          else
+            echo "No iPhone extensions in this build."
+          fi
+        working_directory: seerah-mobile/seerah_app
+
       - name: Set up code signing on Xcode project
         script: |
           cat > /Users/builder/export_options.plist << 'EOF'

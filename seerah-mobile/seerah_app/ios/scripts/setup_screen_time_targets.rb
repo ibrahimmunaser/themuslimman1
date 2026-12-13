@@ -169,6 +169,9 @@ EXTENSIONS.each do |config|
   puts "#{name}: done."
 end
 
+require_relative 'order_extension_embed'
+order_extension_embed(project)
+
 project.save
 puts "\nSaved #{PROJECT_PATH} with #{EXTENSIONS.length} Screen Time extension target(s)."
 puts 'Next: in Codemagic, fetch/regenerate provisioning profiles covering all 4 bundle IDs ' \
