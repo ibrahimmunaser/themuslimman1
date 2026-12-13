@@ -64,9 +64,10 @@ final class PlaceTranslationPlugin: NSObject, FlutterPlugin {
     switch status {
     case .unsupported:
       return text
-    case .installed:
-      return await translateInstalled(text: text, source: source, target: target) ?? text
-    case .supported:
+    case .installed, .supported:
+      // translationTask works on the iPhones this app still supports.
+      // TranslationSession(installedSource:target:) is iOS 26 only, and
+      // calling it failed the archive for every older deployment target.
       return await translateWithDownload(text: text, source: source, target: target) ?? text
     @unknown default:
       return text
@@ -80,22 +81,6 @@ final class PlaceTranslationPlugin: NSObject, FlutterPlugin {
       return Locale.Language(identifier: "zh-Hans")
     }
     return Locale.Language(identifier: code)
-  }
-
-  @available(iOS 18.0, *)
-  private static func translateInstalled(
-    text: String,
-    source: Locale.Language,
-    target: Locale.Language
-  ) async -> String? {
-    do {
-      let session = TranslationSession(installedSource: source, target: target)
-      let response = try await session.translate(text)
-      let out = response.targetText.trimmingCharacters(in: .whitespacesAndNewlines)
-      return out.isEmpty ? nil : out
-    } catch {
-      return nil
-    }
   }
 
   /// Languages Apple can translate, but that are not on the phone yet.
