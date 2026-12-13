@@ -1,5 +1,7 @@
 import 'dart:io';
 
+import 'package:flutter/foundation.dart';
+import 'package:flutter/services.dart';
 import 'package:google_mlkit_translation/google_mlkit_translation.dart';
 
 /// Translates the English tafsir text into the app language on-device
@@ -32,10 +34,14 @@ class TafsirTranslator {
   /// uncaught `NSInvalidArgumentException` ("unrecognized selector
   /// hashForFilePath") on a background thread on current iOS versions
   /// (known upstream ML Kit bug), which kills the whole app natively — it
-  /// can't be caught from Dart. Merely using the translator (even for a
-  /// short place name on the Salah home screen) triggers it, so on iOS we
-  /// skip on-device translation entirely and show the original text.
-  static final bool _mlKitSupported = !Platform.isIOS;
+  /// can't be caught from Dart. Place names on iPhone go through Apple's
+  /// Translation framework instead ([_translatePlaceOnIos]). Tafsir stays
+  /// in English there, because that path is the long ML Kit translation.
+  static final bool _mlKitSupported = !kIsWeb && !Platform.isIOS;
+
+  static const _iosPlaceChannel = MethodChannel(
+    'com.themuslimman.seerah/place_translation',
+  );
 
   final _placeCache = <String, String>{};
 
@@ -43,12 +49,18 @@ class TafsirTranslator {
   /// [lang]; falls back to the original on any failure. Results are cached
   /// in memory.
   Future<String> translatePlace(String text, String lang) async {
-    if (!_mlKitSupported) return text;
-    final target = _langs[lang];
-    if (target == null || text.trim().isEmpty) return text;
+    if (lang == 'en' || text.trim().isEmpty) return text;
     final key = '$lang|$text';
     final hit = _placeCache[key];
     if (hit != null) return hit;
+    if (!kIsWeb && Platform.isIOS) {
+      final translated = await _translatePlaceOnIos(text, lang);
+      if (translated == null) return text;
+      return _placeCache[key] = translated;
+    }
+    if (!_mlKitSupported) return text;
+    final target = _langs[lang];
+    if (target == null) return text;
     try {
       for (final code in [TranslateLanguage.english.bcpCode, target.bcpCode]) {
         if (!await _manager.isModelDownloaded(code)) {
@@ -71,6 +83,20 @@ class TafsirTranslator {
       return _placeCache[key] = out;
     } catch (_) {
       return text;
+    }
+  }
+
+  Future<String?> _translatePlaceOnIos(String text, String lang) async {
+    try {
+      final out = await _iosPlaceChannel.invokeMethod<String>('translate', {
+        'text': text,
+        'language': lang,
+      });
+      final trimmed = out?.trim() ?? '';
+      if (trimmed.isEmpty) return null;
+      return trimmed;
+    } catch (_) {
+      return null;
     }
   }
 

@@ -6,7 +6,9 @@ import '../../iman_heart/iman_heart_widgets.dart';
 import '../../../core/theme/app_colors.dart';
 import '../../../l10n/app_strings.dart';
 import '../../salah/screens/dua_reminders_screen.dart';
+import 'dua_evening_adhkar_screen.dart';
 import 'dua_for_yourself_screen.dart';
+import 'dua_morning_adhkar_screen.dart';
 import '../data/dua_entries.dart';
 import '../models/dua_library_models.dart';
 import '../providers/dua_favorites_provider.dart';
@@ -39,7 +41,7 @@ class DuaLibraryHomeScreen extends ConsumerWidget {
         actions: const [ImanHeartButton()],
       ),
       body: ListView(
-        padding: const EdgeInsets.all(16),
+        padding: const EdgeInsets.fromLTRB(16, 4, 16, 16),
         children: [
           KeyedSubtree(
             key: AppTourTargets.duaSearch,
@@ -56,6 +58,34 @@ class DuaLibraryHomeScreen extends ConsumerWidget {
                 ),
               ),
             ),
+          ),
+          const SizedBox(height: 8),
+          Row(
+            children: [
+              Expanded(
+                child: _AdhkarShortcut(
+                  key: const ValueKey('dua-morning-adhkar'),
+                  title: t(lang, 'morningAdhkar'),
+                  onTap: () => Navigator.of(context).push(
+                    MaterialPageRoute(
+                      builder: (_) => const DuaMorningAdhkarScreen(),
+                    ),
+                  ),
+                ),
+              ),
+              const SizedBox(width: 8),
+              Expanded(
+                child: _AdhkarShortcut(
+                  key: const ValueKey('dua-evening-adhkar'),
+                  title: t(lang, 'eveningAdhkar'),
+                  onTap: () => Navigator.of(context).push(
+                    MaterialPageRoute(
+                      builder: (_) => const DuaEveningAdhkarScreen(),
+                    ),
+                  ),
+                ),
+              ),
+            ],
           ),
           const SizedBox(height: 10),
           if (favoriteEntries.isNotEmpty) ...[
@@ -146,6 +176,43 @@ class DuaLibraryHomeScreen extends ConsumerWidget {
             ).push(MaterialPageRoute(builder: (_) => const TasbeehScreen())),
           ),
         ],
+      ),
+    );
+  }
+}
+
+/// A short gold outline, title only, so a daily adhkar is one tap.
+class _AdhkarShortcut extends StatelessWidget {
+  final String title;
+  final VoidCallback onTap;
+
+  const _AdhkarShortcut({super.key, required this.title, required this.onTap});
+
+  @override
+  Widget build(BuildContext context) {
+    return Material(
+      color: AppColors.card,
+      shape: RoundedRectangleBorder(
+        borderRadius: BorderRadius.circular(12),
+        side: BorderSide(color: AppColors.gold.withValues(alpha: 0.55)),
+      ),
+      child: InkWell(
+        onTap: onTap,
+        borderRadius: BorderRadius.circular(12),
+        child: Padding(
+          padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 12),
+          child: Text(
+            title,
+            textAlign: TextAlign.center,
+            maxLines: 2,
+            overflow: TextOverflow.ellipsis,
+            style: TextStyle(
+              fontSize: 14,
+              fontWeight: FontWeight.w700,
+              color: AppColors.textPrimary,
+            ),
+          ),
+        ),
       ),
     );
   }

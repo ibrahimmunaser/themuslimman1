@@ -498,7 +498,23 @@ final bismillahProtectionMorningEvening = DuaEntry(
   sourceType: DuaSourceType.authenticHadith,
   repetitions: 3,
   subcategoryIds: ['morning_adhkar', 'evening_adhkar'],
-  verifiedLanguages: {'ar', 'en', 'id'},
+  verifiedLanguages: {
+    'ar',
+    'en',
+    'es',
+    'fa',
+    'id',
+    'tr',
+    'ur',
+    'zh',
+    'hi',
+    'ru',
+    'sw',
+    'de',
+    'bn',
+    'fr',
+    'ms',
+  },
   texts: {
     'ar': const DuaLanguageText(
       translation:
@@ -515,11 +531,130 @@ final bismillahProtectionMorningEvening = DuaEntry(
           'wa la fi-s-sama\u2019i wa huwa-s-Sami\u2019u-l-\u2019Alim.',
     ),
     // HadeethEnc 6093.
+    'es': const DuaLanguageText(
+      translation:
+          'En el nombre de Al-l\u00e1h, por el que nadie en el Cielo ni en '
+          'la Tierra puede infringir da\u00f1o alguno. \u00c9l es el que todo '
+          'lo oye y \u00c9l es el que todo lo sabe.',
+      transliteration:
+          'Bismi Al-l\u00e1h al-ladi la yadurru ma\u2019a ismihi chai\u2019 fi '
+          'al-ardi wa la fi asam\u00e1 wa Huwa As-Sami\u2019 Al-\u2019Alim.',
+    ),
+    // HadeethEnc 6093.
+    'fa': const DuaLanguageText(
+      translation:
+          '\u0628\u0647 \u0646\u0627\u0645 \u0627\u0644\u0644\u0647 \u06a9\u0647 '
+          '\u0647\u0645\u0631\u0627\u0647 \u0628\u0627 \u0646\u0627\u0645 \u0627\u0648 '
+          '\u0686\u06cc\u0632\u06cc \u062f\u0631 \u0622\u0633\u0645\u0627\u0646 \u0648 '
+          '\u0632\u0645\u06cc\u0646 \u0632\u06cc\u0627\u0646 '
+          '\u0646\u0645\u06cc\u200c\u0631\u0633\u0627\u0646\u062f \u0648 \u0627\u0648\u0633\u062a '
+          '\u0634\u0646\u0648\u0627\u06cc \u062f\u0627\u0646\u0627.',
+    ),
+    // HadeethEnc 6093.
     'id': const DuaLanguageText(
       translation:
           'Dengan nama Allah yang tidak akan berbahaya sesuatu pun di '
           'bumi dan di langit bersama nama-Nya, dan Dia Maha Mendengar '
           'lagi Maha Mengetahui.',
+    ),
+    // HadeethEnc 6093.
+    'tr': const DuaLanguageText(
+      translation:
+          'Yerde de g\u00f6kte de O\u2019nun ismiyle birlikte hi\u00e7bir \u015feyin '
+          'zarar veremeyece\u011fi Allah\u2019\u0131n ad\u0131yla. O, her \u015feyi '
+          'i\u015fiten ve bilendir.',
+      transliteration:
+          'Bismill\u00e2hillezi l\u00e2 yedurru ma\u2019asmihi \u015fey\u2019\u00fcn '
+          'fil\u2019-Ardi ve\u2019l\u00e2 fi\u2019s-Sem\u00e2i ve Huve\u2019s-Sem\u00ee\u2019u\u2019l-Al\u00eem.',
+    ),
+    // HadeethEnc 6093.
+    'ur': const DuaLanguageText(
+      translation:
+          '\u0627\u0633 \u0627\u0644\u0644\u06c1 \u06a9\u06d2 \u0646\u0627\u0645 '
+          '\u06a9\u06d2 \u0633\u0627\u062a\u06be \u062c\u0633 \u06a9\u06d2 \u0646\u0627\u0645 '
+          '\u06a9\u06d2 \u0633\u0627\u062a\u06be \u0632\u0645\u06cc\u0646 '
+          '\u0648\u0622\u0633\u0645\u0627\u0646 \u0645\u06cc\u06ba \u06a9\u0648\u0626\u06cc '
+          '\u0686\u06cc\u0632 \u0646\u0642\u0635\u0627\u0646 \u0646\u06c1\u06cc\u06ba '
+          '\u067e\u06c1\u0646\u0686\u0627\u062a\u06cc \u0627\u0648\u0631 \u0648\u06c1 '
+          '\u062e\u0648\u0628 \u0633\u0646\u0646\u06d2 \u0648\u0627\u0644\u0627 \u0633\u0628 '
+          '\u06a9\u0686\u06be \u062c\u0627\u0646\u0646\u06d2 \u0648\u0627\u0644\u0627 '
+          '\u06c1\u06d2\u06d4',
+    ),
+    // HadeethEnc 6093.
+    'zh': const DuaLanguageText(
+      translation:
+          '\u5949\u5b89\u62c9\u4e4b\u540d\uff0c\u4e0e\u4ed6\u7684\u5c0a\u540d\u540c'
+          '\u5728\uff0c\u5730\u4e0a\u548c\u5929\u4e0a\u4efb\u4f55\u4e8b\u7269\u90fd\u4e0d'
+          '\u80fd\u52a0\u5bb3\uff1b\u4ed6\u662f\u5168\u542c\u7684\u3001\u5168\u77e5'
+          '\u7684\u3002',
+    ),
+    // HadeethEnc 6093.
+    'hi': const DuaLanguageText(
+      translation:
+          '\u0909\u0938 \u0905\u0932\u094d\u0932\u093e\u0939 \u0915\u0947 \u0928\u093e\u092e '
+          '\u0915\u0947 \u0938\u093e\u0925, \u091c\u093f\u0938\u0915\u0947 \u0928\u093e\u092e '
+          '\u0915\u0947 \u0938\u093e\u0925 \u095c\u092e\u0940\u0928 \u0935 \u0906\u0938\u092e\u093e\u0928 '
+          '\u092e\u0947\u0902 \u0915\u094b\u0908 \u091a\u0940\u095b \u0928\u0941\u0915\u094d\u0938\u093e\u0928 '
+          '\u0928\u0939\u0940\u0902 \u092a\u0939\u0941\u0902\u091a\u093e\u0924\u0940 \u0914\u0930 \u0935\u0939 '
+          '\u0938\u092c \u0915\u0941\u091b \u0938\u0941\u0928\u0928\u0947 \u0935\u093e\u0932\u093e \u0938\u092c '
+          '\u0915\u0941\u091b \u091c\u093e\u0928\u0928\u0947 \u0935\u093e\u0932\u093e \u0939\u0948\u0964',
+    ),
+    // HadeethEnc 6093.
+    'ru': const DuaLanguageText(
+      translation:
+          '\u0421 \u0438\u043c\u0435\u043d\u0435\u043c \u0410\u043b\u043b\u0430\u0445\u0430, '
+          '\u0441 \u0438\u043c\u0435\u043d\u0435\u043c \u041a\u043e\u0442\u043e\u0440\u043e\u0433\u043e '
+          '\u043d\u0438\u0447\u0442\u043e \u043d\u0435 \u043f\u0440\u0438\u0447\u0438\u043d\u0438\u0442 '
+          '\u0432\u0440\u0435\u0434\u0430 \u043d\u0438 \u043d\u0430 \u0437\u0435\u043c\u043b\u0435, \u043d\u0438 '
+          '\u043d\u0430 \u043d\u0435\u0431\u0435, \u0438 \u041e\u043d \u2014 '
+          '\u0421\u043b\u044b\u0448\u0430\u0449\u0438\u0439, \u0417\u043d\u0430\u044e\u0449\u0438\u0439.',
+    ),
+    // HadeethEnc 6093.
+    'sw': const DuaLanguageText(
+      translation:
+          'Kwa jina la Mwenyezi Mungu ambaye hakuna kinachoweza kudhuru '
+          'pamoja na jina lake kitu chochote ardhini wala mbinguni, naye '
+          'ni msikivu na mjuzi.',
+    ),
+    // HadeethEnc 6093.
+    'de': const DuaLanguageText(
+      translation:
+          'Mit dem Namen Allahs, Desjenigen, mit Dessen Namen weder '
+          'etwas im Himmel, noch auf der Erde einen Schaden zuf\u00fcgen '
+          'kann, und Er ist der Allh\u00f6rende, der Allwissende.',
+    ),
+    // HadeethEnc 6093.
+    'bn': const DuaLanguageText(
+      translation:
+          '\u0986\u0932\u09cd\u09b2\u09be\u09b9\u09b0 \u09a8\u09be\u09ae\u09c7 '
+          '\u09af\u09be\u0981\u09b0 \u09a8\u09be\u09ae\u09c7\u09b0 \u09ac\u09b0\u0995\u09a4\u09c7 '
+          '\u0986\u09b8\u09ae\u09be\u09a8 \u0993 \u09af\u09ae\u09c0\u09a8\u09c7\u09b0 \u0995\u09cb\u09a8\u09cb '
+          '\u09ac\u09b8\u09cd\u09a4\u09c1\u0987 \u0995\u09cd\u09b7\u09a4\u09bf \u0995\u09b0\u09a4\u09c7 '
+          '\u09aa\u09be\u09b0\u09c7 \u09a8\u09be, \u09a4\u09bf\u09a8\u09bf '
+          '\u09b8\u09b0\u09cd\u09ac\u09b6\u09cd\u09b0\u09cb\u09a4\u09be \u0993 '
+          '\u09ae\u09b9\u09be\u099c\u09cd\u09a8\u09be\u09a8\u09c0\u0964',
+    ),
+    // Tarteel Quran Institute (tarteelequraninstitute.com), citing Abu
+    // Dawud 5088 / At-Tirmidhi 3388.
+    'fr': const DuaLanguageText(
+      translation:
+          'Au nom d\u2019Allah, avec le nom duquel rien ne peut nuire sur '
+          'la terre ni dans le ciel, et Il est Celui qui entend tout, '
+          'Celui qui sait tout.',
+      transliteration:
+          'Bismillahil-ladhi la yadurru ma\u2019asmihi shay\u2019un fil-ardi '
+          'wa la fis-sama\u2019i, wa Huwas-Sami\u2019ul-\u2019Alim.',
+    ),
+    // isubqo.com "Doa Perlindungan Waktu Pagi", citing Sunan Abi Dawud /
+    // Jami at-Tirmidhi.
+    'ms': const DuaLanguageText(
+      translation:
+          'Dengan nama Allah yang tidak memberi mudarat bersama '
+          'nama-Nya oleh sesuatu pun di bumi dan di langit, dan Dia '
+          'Maha Mendengar lagi Maha Mengetahui.',
+      transliteration:
+          'Bismillahil-ladhi la yadurru ma\u2019as-mihi shay\u2019un fil-ardi '
+          'wa la fis-sama\u2019i wa Huwas-Sami\u2019ul-\u2019Alim.',
     ),
   },
 );

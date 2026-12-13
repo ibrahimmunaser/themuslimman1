@@ -70,6 +70,10 @@ class IncomingSalahScreen extends StatefulWidget {
   /// runs, the same as a real call.
   final bool preview;
 
+  /// Set when App Guard opened this call over another app. Decline returns
+  /// to that app instead of snoozing. The scene is still this prayer's.
+  final String? guardPackage;
+
   /// When set, this screen uses this alert instead of the prayer's saved
   /// symbol. Settings uses it to try one full-screen symbol on its own.
   final PrayerAlertMode? forcedMode;
@@ -82,6 +86,7 @@ class IncomingSalahScreen extends StatefulWidget {
     this.controller,
     this.voluntaryKey,
     this.preview = false,
+    this.guardPackage,
     this.forcedMode,
   });
 
@@ -327,6 +332,17 @@ class _IncomingSalahScreenState extends State<IncomingSalahScreen>
     _stopAlerting();
     restoreAppSystemUi();
     final controller = _controller;
+    final guardPackage = widget.guardPackage;
+    if (guardPackage != null && guardPackage.isNotEmpty) {
+      try {
+        await controller?.returnFromGuard(guardPackage);
+      } catch (e) {
+        debugPrint('Could not return to the guarded app: $e');
+      }
+      if (!mounted) return;
+      Navigator.of(context).pop(IncomingSalahResult.declined);
+      return;
+    }
     final messenger = ScaffoldMessenger.of(context);
     final minutes = controller?.settings.snoozeMinutes;
     var snoozed = true;

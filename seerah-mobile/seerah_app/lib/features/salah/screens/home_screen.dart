@@ -1,7 +1,6 @@
 import 'dart:async';
 import 'dart:math' as math;
 
-import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart' hide Text;
 import 'package:flutter/widgets.dart' as raw;
 import 'package:seerah_app/core/widgets/localized_text.dart';
@@ -11,7 +10,6 @@ import 'package:hijri/hijri_calendar.dart';
 import 'package:provider/provider.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
-import '../models/prayer_alert_mode.dart';
 import '../models/salah_prayer.dart';
 import '../services/location_service.dart';
 import '../state/app_controller.dart';
@@ -283,100 +281,6 @@ double _roomFor(double height) => ((height - 440) / 160).clamp(0.0, 1.0);
 double _lerp(double room, double tight, double roomy) =>
     tight + (roomy - tight) * room;
 
-/// Cycles one prayer's alert. A full-screen choice with the takeover
-/// permission off, or any sound with notifications off, explains that and
-/// opens Settings on the permission. The row keeps the choice either way.
-Future<void> _cycleAlert(
-  BuildContext context,
-  AppController controller,
-  String key,
-) async {
-  final next = controller.settings.withCycledAlert(key);
-  final mode = next.alertFor(key);
-  // Show this before saving. Saving reschedules every reminder and that
-  // wait was what held the message back.
-  _showAlertMeaning(key, mode);
-  await controller.updateSettings(next);
-  if (!context.mounted) return;
-  final needsScreen = mode.usesFullScreen && !_takeoverReady(controller);
-  final needsNotify =
-      mode != PrayerAlertMode.silent && !controller.notificationsPermitted;
-  if (!needsScreen && !needsNotify) return;
-  final open = await showDialog<bool>(
-    context: context,
-    builder: (dialogContext) => AlertDialog(
-      title: Text(
-        needsScreen ? 'Turn on full screen' : 'Turn on notifications',
-      ),
-      content: Text(
-        needsScreen
-            ? 'This prayer is set to a full-screen reminder. Turn on '
-                  'full-screen takeover in Settings, or it will only show '
-                  'as a notification.'
-            : 'This prayer is set to make a sound. Turn on notifications '
-                  'in Settings, or it will stay quiet.',
-      ),
-      actions: [
-        TextButton(
-          onPressed: () => Navigator.of(dialogContext).pop(false),
-          child: const Text('Not now'),
-        ),
-        FilledButton(
-          onPressed: () => Navigator.of(dialogContext).pop(true),
-          child: const Text('Open Settings'),
-        ),
-      ],
-    ),
-  );
-  if (!context.mounted) return;
-  if (open == true) {
-    await Navigator.of(context).push(
-      MaterialPageRoute(
-        builder: (_) => SettingsScreen(
-          anchor: needsScreen
-              ? SettingsAnchor.fullScreen
-              : SettingsAnchor.notifications,
-        ),
-      ),
-    );
-    return;
-  }
-  _showAlertMeaning(key, mode);
-}
-
-bool _takeoverReady(AppController controller) {
-  if (kIsWeb) return true;
-  if (defaultTargetPlatform == TargetPlatform.android) {
-    return !controller.shouldShowCallScreenOverlayBanner &&
-        !controller.shouldShowFullScreenIntentBanner;
-  }
-  if (controller.alarmKitAvailable) return controller.alarmKitAuthorized;
-  return true;
-}
-
-ValueNotifier<String?> alertMeaningMessage = ValueNotifier<String?>(null);
-Timer? _alertMeaningTimer;
-
-void _showAlertMeaning(String key, PrayerAlertMode mode) {
-  final name = switch (key) {
-    'duha' => 'Duha',
-    'qiyam' => 'Qiyam',
-    _ => SalahPrayer.fromName(key)?.displayName ?? key,
-  };
-  final meaning = mode.summary
-      .split(' + ')
-      .map((part) => translateSalah(salahLang, part))
-      .join(' + ');
-  final text = '${translateSalah(salahLang, name)}: $meaning';
-  alertMeaningMessage.value = text;
-  _alertMeaningTimer?.cancel();
-  _alertMeaningTimer = Timer(const Duration(seconds: 4), () {
-    if (alertMeaningMessage.value == text) {
-      alertMeaningMessage.value = null;
-    }
-  });
-}
-
 /// Date, next-prayer card, and today's list, each stretched to [width].
 class _HomeBody extends StatelessWidget {
   final double height;
@@ -600,7 +504,7 @@ class _TodayCard extends StatelessWidget {
                     now: controller.nowInUserZone(),
                     settings: controller.settings,
                     onCycleAlert: (key) =>
-                        _cycleAlert(context, controller, key),
+                        onPrayerAlertTap(context, controller, key),
                     slotHeight: slot,
                   ),
                 ),
@@ -694,7 +598,13 @@ class _NextPrayerCard extends StatelessWidget {
       fontWeight: FontWeight.w700,
       height: 1.1,
     );
-    final padV = compact ? 8.0 : _lerp(room, 8, 14);
+    final whenStyle = TextStyle(
+      color: AppColors.textPrimary,
+      fontSize: compact ? 15 : _lerp(room, 15, 17),
+      fontWeight: FontWeight.w500,
+      height: 1.2,
+    );
+    final padV = compact ? 6.0 : _lerp(room, 6, 10);
     final location = controller.settings.locationLabel;
 
     return Container(
@@ -726,23 +636,12 @@ class _NextPrayerCard extends StatelessWidget {
                         ),
                       ),
                       const SizedBox(height: 2),
-                      Wrap(
-                        crossAxisAlignment: WrapCrossAlignment.center,
-                        children: [
-                          if (isTomorrow) ...[
-                            Text('Tomorrow', style: nameStyle),
-                            Text(' · ', style: nameStyle),
-                          ],
-                          Text(next.key.displayName, style: nameStyle),
-                        ],
-                      ),
+                      Text(next.key.displayName, style: nameStyle),
                       Text(
-                        formatTime(next.value),
-                        style: TextStyle(
-                          color: AppColors.textPrimary,
-                          fontSize: 16,
-                          fontWeight: FontWeight.w500,
-                        ),
+                        isTomorrow
+                            ? 'Tomorrow at ${formatTime(next.value)}'
+                            : formatTime(next.value),
+                        style: whenStyle,
                       ),
                       if (location != null) ...[
                         const SizedBox(height: 2),
@@ -779,37 +678,25 @@ class _NextPrayerCard extends StatelessWidget {
                     letterSpacing: 1.1,
                   ),
                 ),
-                const SizedBox(height: 4),
-                // "Tomorrow · Fajr" when the upcoming time is not on
-                // today's list, so 6:16 AM is not read as today's Fajr.
-                Wrap(
-                  alignment: WrapAlignment.center,
-                  crossAxisAlignment: WrapCrossAlignment.center,
-                  children: [
-                    if (isTomorrow) ...[
-                      Text('Tomorrow', style: nameStyle),
-                      Text(' · ', style: nameStyle),
-                    ],
-                    Text(next.key.displayName, style: nameStyle),
-                  ],
-                ),
+                const SizedBox(height: 2),
+                // The prayer name is the headline. "Tomorrow at 6:29 AM"
+                // sits under it when that time is not on today's list.
+                Text(next.key.displayName, style: nameStyle),
                 const SizedBox(height: 2),
                 Text(
-                  formatTime(next.value),
-                  style: TextStyle(
-                    color: AppColors.textPrimary,
-                    fontSize: _lerp(room, 17, 20),
-                    fontWeight: FontWeight.w500,
-                  ),
+                  isTomorrow
+                      ? 'Tomorrow at ${formatTime(next.value)}'
+                      : formatTime(next.value),
+                  style: whenStyle,
                 ),
-                SizedBox(height: _lerp(room, 4, 8)),
+                SizedBox(height: _lerp(room, 2, 4)),
                 _CountdownRing(
                   controller: controller,
                   target: next.value,
-                  diameter: _lerp(room, 40, 58),
+                  diameter: _lerp(room, 36, 48),
                 ),
                 if (controller.settings.locationLabel != null) ...[
-                  SizedBox(height: _lerp(room, 4, 8)),
+                  SizedBox(height: _lerp(room, 2, 4)),
                   FittedBox(
                     fit: BoxFit.scaleDown,
                     child: PlaceText(

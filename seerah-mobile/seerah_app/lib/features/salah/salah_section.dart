@@ -372,6 +372,26 @@ class SalahBootstrap {
 
     controller.onPrayerEntered = presentForMode;
     controller.onPendingIncomingCall = presentForMode;
+    controller.onGuardScreen = (prayer, package) async {
+      if (incomingScreenOpen) return;
+      incomingScreenOpen = true;
+      try {
+        final nav = await waitForNavigator();
+        if (nav == null || !nav.mounted) return;
+        await nav.push<IncomingSalahResult>(
+          MaterialPageRoute(
+            builder: (_) => IncomingSalahScreen(
+              prayer: prayer,
+              controller: controller,
+              guardPackage: package,
+            ),
+            fullscreenDialog: true,
+          ),
+        );
+      } finally {
+        incomingScreenOpen = false;
+      }
+    };
     // Android only (see IncomingCallAlarmService): the du'a reminder's
     // native direct-launch alarm already force-foregrounded the app for
     // this personId before the user tapped anything.

@@ -6,6 +6,7 @@ import 'package:flutter_markdown_plus/flutter_markdown_plus.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:shimmer/shimmer.dart';
 import '../../../core/providers/part_provider.dart';
+import '../../iman_heart/iman_heart_service.dart';
 import '../../../core/providers/progress_provider.dart';
 import '../../../core/theme/app_colors.dart';
 import '../../../l10n/app_strings.dart';
@@ -67,6 +68,11 @@ class _ReadTabState extends ConsumerState<ReadTab> {
         : ((pos.pixels / max) * 100).clamp(0, 100).round();
     if (pct < 10) return;
     _trackSection(_activeSection);
+    // Reading the lesson through is another way to fill the heart, including
+    // the free lesson on a later day when there is no new paid part to finish.
+    if (pct >= 90) {
+      ImanHeartService.instance.addLesson(widget.partNumber);
+    }
   }
 
   void _trackSection(int section) {

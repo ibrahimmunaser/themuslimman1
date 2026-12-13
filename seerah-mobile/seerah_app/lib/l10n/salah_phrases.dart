@@ -1509,7 +1509,11 @@ String translateSalah(String lang, String text) {
   if (lang == 'en') return text;
   final i = _langs.indexOf(lang);
   if (i < 0) return text;
-  final hit = _p[text] ?? morePhrases[text] ?? extraPhrases[text];
+  final hit =
+      _settingsPhrases[text] ??
+      _p[text] ??
+      morePhrases[text] ??
+      extraPhrases[text];
   if (hit != null) {
     // A hadith citation is stored once per language, but most of those
     // rows repeat the English book name. The du'a pages write the book in
@@ -1522,6 +1526,21 @@ String translateSalah(String lang, String text) {
   if (RegExp(r'^(FAJR|DHUHR|ASR|MAGHRIB|ISHA)$').hasMatch(text)) {
     final t = text[0] + text.substring(1).toLowerCase();
     return translateSalah(lang, t).toUpperCase();
+  }
+
+  // "+2 min" beside a masjid offset.
+  final mins = RegExp(r'^([+-]?\d+) min$').firstMatch(text);
+  if (mins != null) {
+    return (_minTpl[lang] ?? '{n} min').replaceAll('{n}', mins.group(1)!);
+  }
+
+  // "Tomorrow at 6:29 AM" under the next-prayer name.
+  final tomorrowAt = RegExp(r'^Tomorrow at (.+)$').firstMatch(text);
+  if (tomorrowAt != null) {
+    return (_tomorrowAtTpl[lang] ?? 'Tomorrow at {t}').replaceAll(
+      '{t}',
+      tomorrowAt.group(1)!,
+    );
   }
 
   // "in 1h 14m" countdown.
@@ -1829,6 +1848,203 @@ const _units = {
   'ru': ['ч', 'мин', 'с'],
   'zh': ['小时', '分', '秒'],
   'sw': ['saa', 'dak', 'sek'],
+};
+
+const _settingsPhrases = {
+  'Per-prayer alerts': [
+    'تنبيهات كل صلاة',
+    'Alertes par prière',
+    'Alertas por oración',
+    'Hinweise je Gebet',
+    'Namaz başına uyarılar',
+    'ہر نماز کی تنبیہات',
+    'Pengingat per salat',
+    'Peringatan setiap solat',
+    'हर नमाज़ की चेतावनी',
+    'প্রতি নামাজের সতর্কতা',
+    'هشدار هر نماز',
+    'Оповещения по намазам',
+    '各礼拜提醒',
+    'Arifa za kila swala',
+  ],
+  'Phone permissions': [
+    'أذونات الهاتف',
+    'Autorisations du téléphone',
+    'Permisos del teléfono',
+    'Telefonberechtigungen',
+    'Telefon izinleri',
+    'فون کی اجازتیں',
+    'Izin ponsel',
+    'Kebenaran telefon',
+    'फ़ोन अनुमतियाँ',
+    'ফোনের অনুমতি',
+    'مجوزهای تلفن',
+    'Разрешения телефона',
+    '手机权限',
+    'Ruhusa za simu',
+  ],
+  'No reminder scheduled': [
+    'لا يوجد تذكير مجدول',
+    'Aucun rappel programmé',
+    'Ningún recordatorio programado',
+    'Keine Erinnerung geplant',
+    'Planlanmış hatırlatma yok',
+    'کوئی یاد دہانی شیڈول نہیں',
+    'Tidak ada pengingat terjadwal',
+    'Tiada peringatan dijadualkan',
+    'कोई रिमाइंडर निर्धारित नहीं',
+    'কোনো রিমাইন্ডার নির্ধারিত নেই',
+    'یادآوری برنامه‌ریزی نشده',
+    'Напоминание не запланировано',
+    '没有已安排的提醒',
+    'Hakuna kikumbusho kilichopangwa',
+  ],
+  'Test reminders': [
+    'جرّب التذكيرات',
+    'Essayer les rappels',
+    'Probar recordatorios',
+    'Erinnerungen testen',
+    'Hatırlatmaları dene',
+    'یاد دہانیاں آزمائیں',
+    'Coba pengingat',
+    'Cuba peringatan',
+    'रिमाइंडर आज़माएँ',
+    'রিমাইন্ডার যাচাই করুন',
+    'آزمایش یادآوری‌ها',
+    'Проверить напоминания',
+    '测试提醒',
+    'Jaribu vikumbusho',
+  ],
+  'Location details': [
+    'تفاصيل الموقع',
+    'Détails du lieu',
+    'Detalles de la ubicación',
+    'Standortdetails',
+    'Konum ayrıntıları',
+    'مقام کی تفصیل',
+    'Detail lokasi',
+    'Butiran lokasi',
+    'स्थान का विवरण',
+    'অবস্থানের বিবরণ',
+    'جزئیات مکان',
+    'Подробности места',
+    '位置详情',
+    'Maelezo ya mahali',
+  ],
+  'Current location': [
+    'الموقع الحالي',
+    'Position actuelle',
+    'Ubicación actual',
+    'Aktueller Standort',
+    'Geçerli konum',
+    'موجودہ مقام',
+    'Lokasi saat ini',
+    'Lokasi semasa',
+    'वर्तमान स्थान',
+    'বর্তমান অবস্থান',
+    'موقعیت فعلی',
+    'Текущее место',
+    '当前位置',
+    'Mahali pa sasa',
+  ],
+  'Notifications on': [
+    'الإشعارات مفعّلة',
+    'Notifications activées',
+    'Notificaciones activadas',
+    'Mitteilungen an',
+    'Bildirimler açık',
+    'اطلاعات چالو ہیں',
+    'Notifikasi aktif',
+    'Pemberitahuan dihidupkan',
+    'सूचनाएँ चालू हैं',
+    'বিজ্ঞপ্তি চালু',
+    'اعلان‌ها روشن است',
+    'Уведомления включены',
+    '通知已开启',
+    'Arifa zimewashwa',
+  ],
+  'Notifications off': [
+    'الإشعارات متوقفة',
+    'Notifications désactivées',
+    'Notificaciones desactivadas',
+    'Mitteilungen aus',
+    'Bildirimler kapalı',
+    'اطلاعات بند ہیں',
+    'Notifikasi nonaktif',
+    'Pemberitahuan dimatikan',
+    'सूचनाएँ बंद हैं',
+    'বিজ্ঞপ্তি বন্ধ',
+    'اعلان‌ها خاموش است',
+    'Уведомления выключены',
+    '通知已关闭',
+    'Arifa zimezimwa',
+  ],
+  'Notifications on · permission needed': [
+    'الإشعارات مفعّلة · يلزم إذن',
+    'Notifications activées · autorisation requise',
+    'Notificaciones activadas · falta un permiso',
+    'Mitteilungen an · Berechtigung nötig',
+    'Bildirimler açık · izin gerekli',
+    'اطلاعات چالو ہیں · اجازت درکار ہے',
+    'Notifikasi aktif · izin diperlukan',
+    'Pemberitahuan dihidupkan · kebenaran diperlukan',
+    'सूचनाएँ चालू हैं · अनुमति चाहिए',
+    'বিজ্ঞপ্তি চালু · অনুমতি দরকার',
+    'اعلان‌ها روشن است · مجوز لازم است',
+    'Уведомления включены · нужно разрешение',
+    '通知已开启 · 需要权限',
+    'Arifa zimewashwa · ruhusa inahitajika',
+  ],
+  'Preview a call screen, or try one alert.': [
+    'عاين شاشة الاتصال، أو جرّب تنبيهًا واحدًا.',
+    'Prévisualisez un écran d\'appel, ou essayez une alerte.',
+    'Previsualiza una pantalla de llamada, o prueba una alerta.',
+    'Sieh dir einen Anrufbildschirm an, oder probiere einen Hinweis.',
+    'Bir arama ekranını önizle veya bir uyarıyı dene.',
+    'کال سکرین کا پیش منظر دیکھیں، یا ایک تنبیہ آزمائیں۔',
+    'Pratinjau layar panggilan, atau coba satu pengingat.',
+    'Pratonton skrin panggilan, atau cuba satu peringatan.',
+    'कॉल स्क्रीन देखें, या एक चेतावनी आज़माएँ।',
+    'কল স্ক্রিন দেখুন, অথবা একটি সতর্কতা যাচাই করুন।',
+    'صفحه تماس را پیش‌نمایش کنید، یا یک هشدار را امتحان کنید.',
+    'Откройте экран звонка или попробуйте одно оповещение.',
+    '预览来电画面，或试听一种提醒。',
+    'Hakiki skrini ya simu, au jaribu arifa moja.',
+  ],
+};
+
+const _minTpl = {
+  'ar': '{n} د',
+  'fr': '{n} min',
+  'es': '{n} min',
+  'de': '{n} Min.',
+  'tr': '{n} dk',
+  'ur': '{n} منٹ',
+  'id': '{n} mnt',
+  'ms': '{n} min',
+  'hi': '{n} मि',
+  'bn': '{n} মি',
+  'fa': '{n} د',
+  'ru': '{n} мин',
+  'zh': '{n} 分钟',
+  'sw': 'dak {n}',
+};
+
+const _tomorrowAtTpl = {
+  'ar': 'غدًا في {t}',
+  'fr': 'Demain à {t}',
+  'es': 'Mañana a las {t}',
+  'de': 'Morgen um {t}',
+  'tr': 'Yarın {t}',
+  'ur': 'کل {t}',
+  'id': 'Besok pukul {t}',
+  'ms': 'Esok pada {t}',
+  'hi': 'कल {t}',
+  'bn': 'আগামীকাল {t}',
+  'fa': 'فردا ساعت {t}',
+  'ru': 'Завтра в {t}',
+  'zh': '明天 {t}',
+  'sw': 'Kesho saa {t}',
 };
 
 const _inTpl = {

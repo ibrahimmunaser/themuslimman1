@@ -12,7 +12,12 @@ import '../data/adhkar_prefs.dart';
 /// Arabic is the original text, so when the app itself is in Arabic there are
 /// no separate translation toggles.
 class DuaMorningAdhkarSettingsScreen extends ConsumerWidget {
-  const DuaMorningAdhkarSettingsScreen({super.key});
+  const DuaMorningAdhkarSettingsScreen({super.key, this.titleKey = 'adhkarSettings'});
+
+  /// The adhkarPrefsProvider settings are shared by the Morning and Evening
+  /// Adhkar screens, so this screen is reused for both; only the app-bar
+  /// title key differs.
+  final String titleKey;
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {
@@ -20,7 +25,7 @@ class DuaMorningAdhkarSettingsScreen extends ConsumerWidget {
     final prefs = ref.watch(adhkarPrefsProvider);
     final notifier = ref.read(adhkarPrefsProvider.notifier);
     return Scaffold(
-      appBar: AppBar(title: Text(t(lang, 'adhkarSettings'))),
+      appBar: AppBar(title: Text(t(lang, titleKey))),
       body: ListView(
         padding: const EdgeInsets.all(16),
         children: [

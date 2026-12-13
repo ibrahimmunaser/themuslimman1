@@ -33,26 +33,6 @@ class SeerahWelcomeIntro extends ConsumerWidget {
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
-        Center(
-          child: Container(
-            padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 6),
-            decoration: BoxDecoration(
-              color: AppColors.goldFaded,
-              borderRadius: BorderRadius.circular(20),
-              border: Border.all(color: AppColors.gold.withValues(alpha: 0.4)),
-            ),
-            child: Text(
-              t(lang, 'welcomeCourseHeadline'),
-              style: TextStyle(
-                color: AppColors.goldText,
-                fontSize: 12,
-                fontWeight: FontWeight.w700,
-                letterSpacing: 0.3,
-              ),
-            ),
-          ),
-        ),
-        SizedBox(height: fill ? 14 : 10),
         Text(
           t(lang, 'welcomeTagline'),
           textAlign: TextAlign.center,
@@ -64,60 +44,44 @@ class SeerahWelcomeIntro extends ConsumerWidget {
             letterSpacing: -0.5,
           ),
         ),
-        SizedBox(height: fill ? 10 : 8),
-        Text(
-          t(lang, 'welcomeSubtext'),
-          textAlign: TextAlign.center,
-          style: TextStyle(
-            color: AppColors.textSecondary,
-            fontSize: 14,
-            height: 1.55,
-          ),
-        ),
-        if (fill) const Spacer(flex: 2) else const SizedBox(height: 12),
-        _FeatureRow(
-          icon: Icons.play_circle_outline_rounded,
-          color: const Color(0xFF5A90B0),
-          label: t(lang, 'featureWatchListenRead'),
-          detail: t(lang, 'featureWatchListenReadDetail'),
-        ),
-        SizedBox(height: fill ? 10 : 8),
-        _FeatureRow(
-          icon: Icons.style_outlined,
-          color: const Color(0xFF6AAE50),
-          label: t(lang, 'featurePracticeReview'),
-          detail: t(lang, 'featurePracticeReviewDetail'),
-        ),
-        SizedBox(height: fill ? 10 : 8),
-        _FeatureRow(
-          icon: Icons.insights_outlined,
-          color: const Color(0xFFB08040),
-          label: t(lang, 'featureTrackProgress'),
-          detail: t(lang, 'featureTrackProgressDetail'),
-        ),
-        if (fill) const Spacer(flex: 3) else const SizedBox(height: 14),
+        SizedBox(height: fill ? 16 : 14),
         ElevatedButton(
           onPressed: () {
             HapticFeedback.mediumImpact();
-            context.push('/part/${AppConstants.kFreePartNumber}');
+            context.push(
+              '/part/${AppConstants.kFreePartNumber}?tab=video',
+            );
           },
           style: ElevatedButton.styleFrom(
             backgroundColor: AppColors.gold,
             foregroundColor: AppColors.onGold,
-            padding: const EdgeInsets.symmetric(vertical: 17),
+            padding: const EdgeInsets.symmetric(vertical: 12),
             shape: RoundedRectangleBorder(
               borderRadius: BorderRadius.circular(14),
             ),
             elevation: 0,
             shadowColor: Colors.transparent,
           ),
-          child: Text(
-            t(lang, 'welcomeStartFree'),
-            style: const TextStyle(
-              fontSize: 17,
-              fontWeight: FontWeight.w700,
-              letterSpacing: 0.1,
-            ),
+          child: Column(
+            children: [
+              Text(
+                t(lang, 'welcomeStartFree'),
+                style: const TextStyle(
+                  fontSize: 17,
+                  fontWeight: FontWeight.w700,
+                  letterSpacing: 0.1,
+                ),
+              ),
+              const SizedBox(height: 2),
+              Text(
+                t(lang, 'welcomeFreePart'),
+                style: TextStyle(
+                  fontSize: 13,
+                  fontWeight: FontWeight.w600,
+                  color: AppColors.onGold.withValues(alpha: 0.85),
+                ),
+              ),
+            ],
           ),
         ),
         const SizedBox(height: 10),
@@ -139,7 +103,28 @@ class SeerahWelcomeIntro extends ConsumerWidget {
             style: const TextStyle(fontSize: 14, fontWeight: FontWeight.w600),
           ),
         ),
-        const SizedBox(height: 14),
+        if (fill) const Spacer(flex: 2) else const SizedBox(height: 16),
+        _FeatureRow(
+          icon: Icons.play_circle_outline_rounded,
+          color: const Color(0xFF5A90B0),
+          label: t(lang, 'featureWatchListenRead'),
+          detail: t(lang, 'featureWatchListenReadDetail'),
+        ),
+        SizedBox(height: fill ? 10 : 8),
+        _FeatureRow(
+          icon: Icons.style_outlined,
+          color: const Color(0xFF6AAE50),
+          label: t(lang, 'featurePracticeReview'),
+          detail: t(lang, 'featurePracticeReviewDetail'),
+        ),
+        SizedBox(height: fill ? 10 : 8),
+        _FeatureRow(
+          icon: Icons.insights_outlined,
+          color: const Color(0xFFB08040),
+          label: t(lang, 'featureTrackProgress'),
+          detail: t(lang, 'featureTrackProgressDetail'),
+        ),
+        const SizedBox(height: 8),
         Center(
           child: TextButton(
             onPressed: () {
@@ -219,11 +204,6 @@ class _FeatureRow extends StatelessWidget {
                 ),
               ],
             ),
-          ),
-          Icon(
-            Icons.check_circle_rounded,
-            size: 16,
-            color: color.withValues(alpha: 0.7),
           ),
         ],
       ),

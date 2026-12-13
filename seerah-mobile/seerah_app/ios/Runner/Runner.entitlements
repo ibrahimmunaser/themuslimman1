@@ -2,35 +2,21 @@
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
 <plist version="1.0">
 <dict>
-	<!-- Time Sensitive Notifications: lets prayer reminders break through
-	     Focus modes and scheduled summaries. Required for
-	     InterruptionLevel.timeSensitive to take effect; without it iOS
-	     silently downgrades delivery to ordinary notifications.
-	     The provisioning profile / signing team must also support this
-	     capability (verify in Xcode: Runner > Signing & Capabilities).
-	     DELIBERATELY DISABLED for now: the "TheMuslimMan App Store"
-	     provisioning profile does not yet have this capability enabled on
-	     the App ID in the Apple Developer Portal, which makes every CI
-	     build fail at "Build IPA" with "could not code sign the
-	     application". To re-enable: in developer.apple.com → Certificates,
-	     Identifiers & Profiles → Identifiers → com.themuslimman.seerah,
-	     turn on "Time Sensitive Notifications", regenerate the
-	     "TheMuslimMan App Store" profile, re-fetch it in Codemagic
-	     (Code signing → iOS provisioning profiles), then uncomment below.
+	<!-- Time Sensitive Notifications: prayer reminders break through Focus
+	     and show on the lock screen at the scheduled minute. The App ID
+	     and TheMuslimMan App Store profile include this capability. -->
 	<key>com.apple.developer.usernotifications.time-sensitive</key>
 	<true/>
-	-->
-	<!-- App Guard (Screen Time shield) entitlements are DELIBERATELY NOT
-	     hardcoded here. com.apple.developer.family-controls and
-	     com.apple.security.application-groups both require a provisioning
-	     profile that supports them, and Apple won't let a profile support
-	     family-controls until the distribution entitlement is approved
-	     for THIS bundle ID (com.themuslimman.seerah) — a fresh request is
-	     needed; the standalone app's approval (if ever granted) does not
-	     carry over. Baking these keys in here before that approval breaks
-	     code signing for every ordinary release, not just this feature.
-	     Add both keys here only once that entitlement is approved and the
-	     provisioning profile is regenerated to include it. -->
+	<!-- Family Controls (Distribution) is Assigned for this bundle ID, and
+	     TheMuslimMan App Store profile includes Family Controls and the
+	     App Group. The three Screen Time extensions and the widget use
+	     their own profiles. -->
+	<key>com.apple.developer.family-controls</key>
+	<true/>
+	<key>com.apple.security.application-groups</key>
+	<array>
+		<string>group.com.themuslimman.seerah</string>
+	</array>
 	<!-- AlarmKit: deliberately NOT added here. Apple's own AlarmKit docs
 	     (WWDC25, developer.apple.com/documentation/alarmkit) describe setup
 	     as ONLY NSAlarmKitUsageDescription (see Info.plist) + calling

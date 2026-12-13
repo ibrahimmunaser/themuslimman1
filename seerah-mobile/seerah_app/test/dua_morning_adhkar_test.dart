@@ -11,7 +11,7 @@ import 'package:seerah_app/core/providers/part_provider.dart';
 import 'package:seerah_app/core/theme/app_colors.dart';
 import 'package:seerah_app/core/theme/theme_options.dart';
 import 'package:seerah_app/features/dua_library/data/morning_adhkar.dart';
-import 'package:seerah_app/features/dua_library/screens/dua_for_yourself_screen.dart';
+import 'package:seerah_app/features/dua_library/screens/dua_library_home_screen.dart';
 import 'package:seerah_app/features/dua_library/screens/dua_morning_adhkar_screen.dart';
 import 'package:seerah_app/features/dua_library/services/adhkar_audio_controller.dart';
 import 'package:seerah_app/l10n/app_strings.dart';
@@ -52,6 +52,7 @@ const _screenKeys = [
   'morningAdhkar',
   'morningAdhkarSubtitle',
   'adhkarIntro',
+  'adhkarRepeatsOnListen',
   'adhkarListen',
   'adhkarStop',
   'adhkarProgress',
@@ -584,13 +585,13 @@ void main() {
   });
 
   group('morning adhkar screen', () {
-    testWidgets('the For Yourself page has the button and it opens the list', (
+    testWidgets('the Dua home has the button and it opens the list', (
       tester,
     ) async {
       tester.view.physicalSize = const Size(412, 2400);
       tester.view.devicePixelRatio = 1;
       addTearDown(tester.view.reset);
-      await tester.pumpWidget(_app('en', const DuaForYourselfScreen()));
+      await tester.pumpWidget(_app('en', const DuaLibraryHomeScreen()));
       await tester.pump();
       final button = find.byKey(const ValueKey('dua-morning-adhkar'));
       expect(button, findsOneWidget);
@@ -752,23 +753,42 @@ void main() {
       await tester.pump(const Duration(milliseconds: 10));
     }
 
-    testWidgets('the translation sits under the Arabic, in the app language', (
-      tester,
-    ) async {
+    testWidgets(
+      'Listen and the repeat count sit under the Arabic, above the translation',
+      (tester) async {
       await openList(tester, 'id');
       final arabic = find.byKey(const ValueKey('adhkar-arabic-radhitu'));
+      final play = find.byKey(const ValueKey('adhkar-play-radhitu'));
+      final count = find.byKey(const ValueKey('adhkar-count-radhitu'));
       final translation = find.byKey(
         const ValueKey('adhkar-translation-radhitu'),
       );
       expect(arabic, findsOneWidget);
+      expect(play, findsOneWidget);
+      expect(count, findsOneWidget);
       expect(translation, findsOneWidget);
       expect(
         tester.widget<Text>(translation).data,
         _part('radhitu').translations['id'],
       );
+      final arabicBottom = tester.getBottomLeft(arabic).dy;
+      expect(tester.getTopLeft(play).dy, greaterThan(arabicBottom));
+      expect(tester.getTopLeft(count).dy, greaterThan(arabicBottom));
+      final note = find.byKey(const ValueKey('adhkar-repeat-note-radhitu'));
+      expect(note, findsOneWidget);
+      expect(tester.widget<Text>(note).data, t('id', 'adhkarRepeatsOnListen'));
+      expect(tester.getTopLeft(note).dy, greaterThan(arabicBottom));
       expect(
         tester.getTopLeft(translation).dy,
-        greaterThan(tester.getBottomLeft(arabic).dy),
+        greaterThan(tester.getBottomLeft(note).dy),
+      );
+      expect(
+        tester.getTopLeft(translation).dy,
+        greaterThan(tester.getBottomLeft(play).dy),
+      );
+      expect(
+        tester.getTopLeft(translation).dy,
+        greaterThan(tester.getBottomLeft(count).dy),
       );
       // Quran passages get theirs too.
       expect(

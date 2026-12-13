@@ -1,8 +1,19 @@
 import 'dart:async';
 import 'dart:io';
+import 'dart:typed_data';
 
 import 'package:flutter/foundation.dart';
 import 'package:flutter/services.dart';
+
+import '../models/salah_prayer.dart';
+
+/// A guard window asking the main app to show the prayer call.
+class PendingGuardCall {
+  final SalahPrayer prayer;
+  final String blockedPackage;
+
+  const PendingGuardCall({required this.prayer, required this.blockedPackage});
+}
 
 /// An installed app the user could choose to guard. Phone/default SMS are
 /// already excluded by the native side (see AppGuardPlugin, Android).
@@ -39,19 +50,50 @@ class AppGuardService {
     'com.themuslimman.seerah/app_guard',
   );
 
-  /// Temporary kill switch (2026-11-15): Google Play's "Policy and programs
-  /// → Foreground services" declaration for the FOREGROUND_SERVICE_SPECIAL_USE
-  /// subtype App Guard's foreground service uses is pending review. The
-  /// matching Android-side permission + service declaration are
-  /// commented out in AndroidManifest.xml, and the native
-  /// GuardFeature.ENABLED flag mirrors this. Flip both back to true
-  /// together once Google approves the declaration — nothing else needs to
-  /// change, since already-enabled users' saved preferences are left
-  /// untouched the whole time and the feature resumes automatically.
-  static const bool _androidAppGuardEnabled = false;
+  /// Mirrors [GuardFeature.ENABLED]. Play's special-use foreground-service
+  /// declaration is approved, so the Salah settings section is shown on
+  /// Android. Keep this false only if that service is removed again.
+  static const bool _androidAppGuardEnabled = true;
 
   bool get isSupported =>
       !kIsWeb && Platform.isAndroid && _androidAppGuardEnabled;
+
+  /// The guard service calls this when a chosen app is opened. The call
+  /// screen is shown by the main engine, not a second one.
+  void listenForGuardCall(void Function() onCall) {
+    if (!isSupported) return;
+    _channel.setMethodCallHandler((call) async {
+      if (call.method == 'onGuardCall') onCall();
+    });
+  }
+
+  Future<PendingGuardCall?> consumeGuardScreen() async {
+    if (!isSupported) return null;
+    try {
+      final raw = await _channel.invokeMapMethod<String, Object?>('consumeGuardScreen');
+      if (raw == null) return null;
+      final prayer = SalahPrayer.fromName(raw['prayer'] as String? ?? '');
+      if (prayer == null) return null;
+      return PendingGuardCall(
+        prayer: prayer,
+        blockedPackage: raw['blockedPackage'] as String? ?? '',
+      );
+    } catch (e) {
+      debugPrint('AppGuard consumeGuardScreen failed: $e');
+      return null;
+    }
+  }
+
+  /// Decline on the guard call: this app is allowed for the rest of the
+  /// window, and the person is returned to it.
+  Future<void> returnToGuardedApp(String package) async {
+    if (!isSupported || package.isEmpty) return;
+    try {
+      await _channel.invokeMethod('returnToGuardedApp', {'package': package});
+    } catch (e) {
+      debugPrint('AppGuard returnToGuardedApp failed: $e');
+    }
+  }
 
   Future<bool> hasUsageAccess() async {
     if (!isSupported) return false;
@@ -114,6 +156,27 @@ class AppGuardService {
     }
   }
 
+  static final Map<String, Uint8List?> _iconCache = {};
+
+  /// Launcher icon for [package], or null when this platform has no guard
+  /// or the package has no icon. Cached so scrolling the picker does not
+  /// ask Android again.
+  Future<Uint8List?> appIcon(String package) async {
+    if (!isSupported) return null;
+    if (_iconCache.containsKey(package)) return _iconCache[package];
+    try {
+      final raw = await _channel.invokeMethod<Uint8List>('getAppIcon', {
+        'package': package,
+      });
+      _iconCache[package] = raw;
+      return raw;
+    } catch (e) {
+      debugPrint('AppGuard getAppIcon failed: $e');
+      _iconCache[package] = null;
+      return null;
+    }
+  }
+
   Future<void> setGuardEnabled(bool enabled) async {
     if (!isSupported) return;
     try {
@@ -132,6 +195,25 @@ class AppGuardService {
     }
   }
 
+  /// Remembers several days of the five daily prayer times so the block
+  /// screen can name the prayer in progress. Duha and Qiyam are not included.
+  Future<void> setDailyPrayerTimes(List<MapEntry<SalahPrayer, DateTime>> times) async {
+    if (!isSupported || times.isEmpty) return;
+    try {
+      await _channel.invokeMethod('setDailyPrayerTimes', {
+        'times': [
+          for (final entry in times)
+            {
+              'prayer': entry.key.name,
+              'at': entry.value.millisecondsSinceEpoch,
+            },
+        ],
+      });
+    } catch (e) {
+      debugPrint('AppGuard setDailyPrayerTimes failed: $e');
+    }
+  }
+
   /// Schedules the 15-minute guard window to start at [triggerAt] (the
   /// prayer's entry time), keyed by the same deterministic [id] as the
   /// prayer's primary notification, so cancelling one id cancels both.
@@ -141,6 +223,8 @@ class AppGuardService {
     required DateTime triggerAt,
   }) async {
     if (!isSupported) return;
+    // Only the five daily prayers arm a window. Duha and Qiyam never do.
+    if (SalahPrayer.fromName(prayer) == null) return;
     try {
       await _channel.invokeMethod('scheduleGuardWindow', {
         'id': id,

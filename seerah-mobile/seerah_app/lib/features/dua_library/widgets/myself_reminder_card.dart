@@ -14,7 +14,7 @@ import '../../salah/utils/formatting.dart';
 
 /// Which du'a these reminder times open.
 enum MyselfReminderTarget {
-  /// Opens Start a Guided Dua.
+  /// Opens the guided du'a.
   guided,
 
   /// Opens one du'a from the list under it.
@@ -29,7 +29,7 @@ class MyselfReminderCard extends StatelessWidget {
   /// Shown as the first row, above [afterLeading].
   final Widget? leading;
 
-  /// Shown right after [leading], above Open full screen.
+  /// Shown right after [leading], above the reminder controls.
   final Widget? afterLeading;
 
   const MyselfReminderCard({
@@ -88,36 +88,18 @@ class MyselfReminderCard extends StatelessWidget {
           ],
           if (leading != null || afterLeading != null) const Divider(height: 1),
           SwitchListTile(
-            title: const Text('Open full screen'),
-            subtitle: Text(
-              'Opens full screen on its own, like the prayer call screen.',
-              style: TextStyle(fontSize: 12, color: AppColors.textReadable),
-            ),
-            value: _fullScreen(settings),
-            onChanged: (v) async {
-              if (v && !kIsWeb && Platform.isAndroid) {
-                if (!controller.fullScreenIntentPermitted) {
-                  await controller.requestFullScreenIntentPermission();
-                } else if (!controller.callScreenOverlayPermitted) {
-                  await controller.acceptOverlayGuidance();
-                }
-              }
-              await controller.updateSettings(_with(settings, fullScreen: v));
-            },
-          ),
-          const Divider(height: 1),
-          SwitchListTile(
             title: const Text('Enable reminders'),
-            subtitle: Text(
-              !notificationsOn
-                  ? 'Turn on prayer reminders in Settings first.'
-                  : !settings.hasLocation
-                  ? 'Set your location first — the reminders follow the prayer times.'
-                  : target == MyselfReminderTarget.guided
-                  ? 'A gentle notification. Tap it to open your du\'a.'
-                  : 'A gentle notification. Tap it to open one du\'a.',
-              style: TextStyle(fontSize: 12, color: AppColors.textReadable),
-            ),
+            subtitle: !notificationsOn
+                ? Text(
+                    'Turn on prayer reminders in Settings first.',
+                    style: TextStyle(fontSize: 12, color: AppColors.textReadable),
+                  )
+                : !settings.hasLocation
+                ? Text(
+                    'Set your location first — the reminders follow the prayer times.',
+                    style: TextStyle(fontSize: 12, color: AppColors.textReadable),
+                  )
+                : null,
             value:
                 notificationsOn &&
                 controller.notificationsPermitted &&
@@ -134,6 +116,48 @@ class MyselfReminderCard extends StatelessWidget {
                   }
                 : null,
           ),
+          if (notificationsOn &&
+              controller.notificationsPermitted &&
+              _enabled(settings)) ...[
+            const Divider(height: 1),
+            Padding(
+              padding: const EdgeInsets.fromLTRB(16, 12, 16, 14),
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.stretch,
+                children: [
+                  const Text('Reminder style'),
+                  const SizedBox(height: 10),
+                  SegmentedButton<bool>(
+                    showSelectedIcon: false,
+                    style: SegmentedButton.styleFrom(
+                      foregroundColor: AppColors.textPrimary,
+                      selectedForegroundColor: AppColors.background,
+                      selectedBackgroundColor: AppColors.gold,
+                      side: BorderSide(color: AppColors.border),
+                    ),
+                    segments: const [
+                      ButtonSegment(value: false, label: Text('Notification')),
+                      ButtonSegment(value: true, label: Text('Full screen')),
+                    ],
+                    selected: {_fullScreen(settings)},
+                    onSelectionChanged: (selection) async {
+                      final fullScreen = selection.first;
+                      if (fullScreen && !kIsWeb && Platform.isAndroid) {
+                        if (!controller.fullScreenIntentPermitted) {
+                          await controller.requestFullScreenIntentPermission();
+                        } else if (!controller.callScreenOverlayPermitted) {
+                          await controller.acceptOverlayGuidance();
+                        }
+                      }
+                      await controller.updateSettings(
+                        _with(settings, fullScreen: fullScreen),
+                      );
+                    },
+                  ),
+                ],
+              ),
+            ),
+          ],
           const Divider(height: 1),
           ListTile(
             leading: Icon(Icons.add_circle_outline, color: AppColors.gold),

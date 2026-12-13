@@ -23,6 +23,13 @@ import UIKit
       AppGuardManager.register(with: registrar)
     }
 
+    // Place names. ML Kit's translator crashes on iOS, so this uses
+    // Apple's Translation framework and leaves the original name if
+    // that language is not available.
+    if let registrar = self.registrar(forPlugin: "PlaceTranslationPlugin") {
+      PlaceTranslationPlugin.register(with: registrar)
+    }
+
     return super.application(application, didFinishLaunchingWithOptions: launchOptions)
   }
 }

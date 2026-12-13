@@ -198,6 +198,14 @@ object GuardStrings {
         return tpl.replace("{n}", digits(lang, done.toString())).replace("{t}", digits(lang, total.toString()))
     }
 
+    private val FIVE = setOf("fajr", "dhuhr", "asr", "maghrib", "isha")
+
+    /** "Fajr"…"Isha" only. Duha, Qiyam, and the old "Test" label are not a daily prayer. */
+    fun canonicalFive(raw: String?): String? {
+        val name = raw?.trim()?.lowercase(Locale.US) ?: return null
+        return if (name in FIVE) name else null
+    }
+
     /** Localized prayer name for "Fajr"/"Dhuhr"/…; null when [raw] is not a known prayer. */
     fun prayerName(lang: String, raw: String): String? {
         val row = PRAYER_NAMES[raw.lowercase(Locale.US)] ?: return null

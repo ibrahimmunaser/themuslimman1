@@ -205,22 +205,20 @@ workflows:
       cocoapods: default
       vars:
         BUNDLE_ID: com.themuslimman.seerah
-        # Set to "1" only after Apple has approved Family Controls
-        # (Distribution) for Runner + all 3 Screen Time extension bundle IDs
-        # and the provisioning profile has been regenerated to include them
-        # — see seerah-mobile/seerah_app/IOS_SCREEN_TIME_SETUP.md. Left at
-        # "0", this build is completely unaffected (App Guard stays
-        # iOS-disabled). Codemagic's schema rejects an empty string here, so
-        # this must always be a non-empty value, never "".
-        ENABLE_SCREEN_TIME_EXTENSIONS: "0"
-        # Set to "1" only after the App Group is registered on both bundle IDs
-        # and a provisioning profile for com.themuslimman.seerah.SeerahWidgets
-        # is added below — see seerah-mobile/seerah_app/IOS_HOME_WIDGETS_SETUP.md.
-        # Left at "0", the build is unchanged (widgets are Android-only).
-        ENABLE_HOME_WIDGETS: "0"
+        # Family Controls (Distribution) is Assigned, the App Group is
+        # registered, and Codemagic has a profile for the app plus each
+        # extension. "0" would leave App Guard out of the iPhone build.
+        ENABLE_SCREEN_TIME_EXTENSIONS: "1"
+        # Same App Group and a profile for com.themuslimman.seerah.SeerahWidgets.
+        # "0" would leave the home-screen widgets out of the iPhone build.
+        ENABLE_HOME_WIDGETS: "1"
       ios_signing:
         provisioning_profiles:
           - themuslimman_appstore
+          - seerah_widgets_appstore
+          - seerah_device_activity_appstore
+          - seerah_shield_config_appstore
+          - seerah_shield_action_appstore
         certificates:
           - themuslimman certificate
 
@@ -305,8 +303,7 @@ workflows:
           failure: true
       app_store_connect:
         auth: integration
+        # Testers get the build in TestFlight. Leave the App Store
+        # submission off so an approved build does not release on its own.
         submit_to_testflight: true
-        submit_to_app_store: true
-        cancel_previous_submissions: true
-        release_type: AFTER_APPROVAL
-        expire_build_submitted_for_review: true
+        submit_to_app_store: false

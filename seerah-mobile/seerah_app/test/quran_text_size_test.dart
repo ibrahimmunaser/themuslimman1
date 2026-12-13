@@ -140,6 +140,16 @@ void main() {
     expect(arabic, closeTo(1.1, 0.001));
     expect(translation, 1);
 
+    expect(find.text(tq('en', 'textSizeTitle')), findsOneWidget);
+    expect(
+      tester
+          .widget<Text>(
+            find.byKey(const ValueKey('quran-text-preview-translation')),
+          )
+          .data,
+      'In the name of Allah, the Most Gracious, the Most Merciful.',
+    );
+
     await tester.tap(find.byKey(const ValueKey('quran-translation-smaller')));
     await tester.pump();
     expect(translation, closeTo(0.9, 0.001));

@@ -17,11 +17,13 @@ import '../models/scheduled_reminder.dart';
 import '../state/app_controller.dart';
 import '../utils/app_strings.dart';
 import '../utils/athan_sound_picker.dart';
+import '../../../l10n/salah_phrases.dart';
 import '../../../core/theme/app_colors.dart';
 import '../utils/app_theme.dart';
 import '../utils/formatting.dart';
 import '../utils/system_ui.dart';
 import '../widgets/location_feedback.dart';
+import '../widgets/prayer_alert_button.dart';
 import '../widgets/place_text.dart';
 import 'app_guard_screen.dart';
 import 'incoming_salah_screen.dart';
@@ -42,8 +44,120 @@ String _alarmKitSubtitle(String alarmKitAuthStatus) {
 }
 
 /// Where to scroll when Settings is opened from a prayer-row permission
-/// prompt.
+/// prompt. The tiles live on the Phone permissions page.
 enum SettingsAnchor { notifications, fullScreen }
+
+/// The home screen shows this for a few seconds after a prayer's symbol
+/// is tapped, so the first tap names the mode and the next tap changes it.
+final ValueNotifier<String?> alertMeaningMessage = ValueNotifier<String?>(null);
+Timer? _alertMeaningTimer;
+
+String prayerAlertMeaningText(String key, PrayerAlertMode mode) {
+  final name = switch (key) {
+    'duha' => 'Duha',
+    'qiyam' => 'Qiyam',
+    _ => SalahPrayer.fromName(key)?.displayName ?? key,
+  };
+  final meaning = translateSalah(salahLang, mode.label);
+  return '${translateSalah(salahLang, name)}: $meaning';
+}
+
+void showPrayerAlertMeaning(String key, PrayerAlertMode mode) {
+  final text = prayerAlertMeaningText(key, mode);
+  alertMeaningMessage.value = text;
+  _alertMeaningTimer?.cancel();
+  _alertMeaningTimer = Timer(const Duration(seconds: 4), () {
+    if (alertMeaningMessage.value == text) {
+      alertMeaningMessage.value = null;
+    }
+  });
+}
+
+bool _takeoverReady(AppController controller) {
+  if (kIsWeb) return true;
+  if (defaultTargetPlatform == TargetPlatform.android) {
+    return !controller.shouldShowCallScreenOverlayBanner &&
+        !controller.shouldShowFullScreenIntentBanner;
+  }
+  if (controller.alarmKitAvailable) return controller.alarmKitAuthorized;
+  return true;
+}
+
+/// Cycles one prayer's alert. A full-screen choice with the takeover
+/// permission off, or any sound with notifications off, explains that and
+/// opens Settings on the permission. The row keeps the choice either way.
+Future<void> cyclePrayerAlert(
+  BuildContext context,
+  AppController controller,
+  String key,
+) async {
+  final next = controller.settings.withCycledAlert(key);
+  final mode = next.alertFor(key);
+  // Show this before saving. Saving reschedules every reminder and that
+  // wait was what held the message back.
+  showPrayerAlertMeaning(key, mode);
+  await controller.updateSettings(next);
+  if (!context.mounted) return;
+  final needsScreen = mode.usesFullScreen && !_takeoverReady(controller);
+  final needsNotify =
+      mode != PrayerAlertMode.silent && !controller.notificationsPermitted;
+  if (!needsScreen && !needsNotify) return;
+  final open = await showDialog<bool>(
+    context: context,
+    builder: (dialogContext) => AlertDialog(
+      title: Text(
+        needsScreen ? 'Turn on full screen' : 'Turn on notifications',
+      ),
+      content: Text(
+        needsScreen
+            ? 'This prayer is set to a full-screen reminder. Turn on '
+                  'full-screen takeover in Settings, or it will only show '
+                  'as a notification.'
+            : 'This prayer is set to make a sound. Turn on notifications '
+                  'in Settings, or it will stay quiet.',
+      ),
+      actions: [
+        TextButton(
+          onPressed: () => Navigator.of(dialogContext).pop(false),
+          child: const Text('Not now'),
+        ),
+        FilledButton(
+          onPressed: () => Navigator.of(dialogContext).pop(true),
+          child: const Text('Open Settings'),
+        ),
+      ],
+    ),
+  );
+  if (!context.mounted) return;
+  if (open == true) {
+    await Navigator.of(context).push(
+      MaterialPageRoute(
+        builder: (_) => SettingsScreen(
+          anchor: needsScreen
+              ? SettingsAnchor.fullScreen
+              : SettingsAnchor.notifications,
+        ),
+      ),
+    );
+    return;
+  }
+  showPrayerAlertMeaning(key, mode);
+}
+
+/// The first tap names the mode already on that row. Another tap while
+/// that note is still up moves to the next mode.
+Future<void> onPrayerAlertTap(
+  BuildContext context,
+  AppController controller,
+  String key,
+) async {
+  final mode = controller.settings.alertFor(key);
+  if (alertMeaningMessage.value == prayerAlertMeaningText(key, mode)) {
+    await cyclePrayerAlert(context, controller, key);
+    return;
+  }
+  showPrayerAlertMeaning(key, mode);
+}
 
 class SettingsScreen extends StatefulWidget {
   final SettingsAnchor? anchor;
@@ -56,9 +170,7 @@ class SettingsScreen extends StatefulWidget {
 
 class _SettingsScreenState extends State<SettingsScreen> with RouteAware {
   final ScrollController _scrollController = ScrollController();
-  final _athanPreview = AthanPlayer();
-  final _notificationsKey = GlobalKey();
-  final _fullScreenKey = GlobalKey();
+  bool _locationDetailsOpen = false;
 
   @override
   void initState() {
@@ -66,15 +178,11 @@ class _SettingsScreenState extends State<SettingsScreen> with RouteAware {
     final anchor = widget.anchor;
     if (anchor == null) return;
     WidgetsBinding.instance.addPostFrameCallback((_) {
-      final key = anchor == SettingsAnchor.notifications
-          ? _notificationsKey
-          : _fullScreenKey;
-      final target = key.currentContext;
-      if (target == null) return;
-      Scrollable.ensureVisible(
-        target,
-        duration: const Duration(milliseconds: 300),
-        alignment: 0.2,
+      if (!mounted) return;
+      Navigator.of(context).push(
+        MaterialPageRoute(
+          builder: (_) => _PhonePermissionsScreen(anchor: anchor),
+        ),
       );
     });
   }
@@ -92,7 +200,6 @@ class _SettingsScreenState extends State<SettingsScreen> with RouteAware {
   void dispose() {
     salahRouteObserver.unsubscribe(this);
     _scrollController.dispose();
-    unawaited(_athanPreview.dispose());
     super.dispose();
   }
 
@@ -128,11 +235,14 @@ class _SettingsScreenState extends State<SettingsScreen> with RouteAware {
     final alarmKitAuthorized = context.select<AppController, bool>(
       (c) => c.alarmKitAuthorized,
     );
-    final alarmKitAuthStatus = context.select<AppController, String>(
-      (c) => c.alarmKitAuthStatus,
-    );
     final exactAlarmsAvailable = context.select<AppController, bool>(
       (c) => c.exactAlarmsAvailable,
+    );
+    final overlayMissing = context.select<AppController, bool>(
+      (c) => c.shouldShowCallScreenOverlayBanner,
+    );
+    final fullScreenMissing = context.select<AppController, bool>(
+      (c) => c.shouldShowFullScreenIntentBanner,
     );
     final guardSupported = context.select<AppController, bool>(
       (c) => c.guardSupported,
@@ -171,87 +281,20 @@ class _SettingsScreenState extends State<SettingsScreen> with RouteAware {
             crossAxisAlignment: CrossAxisAlignment.stretch,
             children: [
               _SectionHeader('Location'),
-              Card(
-                child: Column(
-                  children: [
-                    ListTile(
-                      leading: const Icon(Icons.location_on_outlined),
-                      title: settings.locationLabel != null
-                          ? FittedBox(
-                              fit: BoxFit.scaleDown,
-                              alignment: AlignmentDirectional.centerStart,
-                              child: PlaceText(settings.locationLabel!),
-                            )
-                          : const Text('Not set'),
-                      subtitle: Text(settings.locationSource.displayName),
-                    ),
-                    if (settings.hasLocation)
-                      ListTile(
-                        leading: const Icon(Icons.explore_outlined),
-                        title: Text(
-                          '${settings.latitude!.toStringAsFixed(4)}, ${settings.longitude!.toStringAsFixed(4)}',
-                        ),
-                        subtitle: const Text('Latitude, longitude'),
-                      ),
-                    ListTile(
-                      leading: const Icon(Icons.public),
-                      title: Text(settings.timezone ?? 'Timezone not detected'),
-                      subtitle: const Text('Timezone'),
-                    ),
-                    const Divider(height: 1),
-                    Padding(
-                      padding: const EdgeInsets.all(8),
-                      child: LayoutBuilder(
-                        builder: (context, constraints) {
-                          final useCurrent = TextButton.icon(
-                            onPressed: () async {
-                              final status = await controller
-                                  .useCurrentLocation();
-                              if (!context.mounted) return;
-                              showLocationStatusFeedback(context, status);
-                            },
-                            icon: const Icon(Icons.my_location, size: 18),
-                            label: const Text(
-                              'Use current location',
-                              maxLines: 1,
-                              overflow: TextOverflow.ellipsis,
-                            ),
-                          );
-                          final setManually = TextButton.icon(
-                            onPressed: () => Navigator.of(context).push(
-                              MaterialPageRoute(
-                                builder: (_) => const ManualLocationScreen(),
-                              ),
-                            ),
-                            icon: const Icon(
-                              Icons.edit_location_alt_outlined,
-                              size: 18,
-                            ),
-                            label: const Text(
-                              'Set manually',
-                              maxLines: 1,
-                              overflow: TextOverflow.ellipsis,
-                            ),
-                          );
-                          // Two buttons side by side wrap "Use current
-                          // location" on a phone. Stack them instead.
-                          if (constraints.maxWidth < 520) {
-                            return Column(
-                              crossAxisAlignment: CrossAxisAlignment.stretch,
-                              children: [useCurrent, setManually],
-                            );
-                          }
-                          return Row(
-                            children: [
-                              Expanded(child: useCurrent),
-                              Expanded(child: setManually),
-                            ],
-                          );
-                        },
-                      ),
-                    ),
-                  ],
-                ),
+              _locationCard(context, controller, settings),
+              const SizedBox(height: 16),
+              _SectionHeader('Reminders'),
+              _remindersCard(
+                context,
+                controller,
+                settings,
+                nextReminder: nextReminder,
+                notificationsPermitted: notificationsPermitted,
+                overlayMissing: overlayMissing,
+                fullScreenMissing: fullScreenMissing,
+                exactAlarmsAvailable: exactAlarmsAvailable,
+                alarmKitAvailable: alarmKitAvailable,
+                alarmKitAuthorized: alarmKitAuthorized,
               ),
               const SizedBox(height: 16),
               _SectionHeader('Calculation'),
@@ -361,8 +404,19 @@ class _SettingsScreenState extends State<SettingsScreen> with RouteAware {
                     ),
                     ...SalahPrayer.values.map((prayer) {
                       final value = settings.adjustmentFor(prayer);
+                      final when = today?.times[prayer];
+                      final signed = value > 0 ? '+$value' : '$value';
                       return ListTile(
                         title: Text(prayer.displayName),
+                        subtitle: when == null
+                            ? Text('$signed min')
+                            : Row(
+                                children: [
+                                  Text('$signed min'),
+                                  const Text(' · '),
+                                  Text(formatTime(when)),
+                                ],
+                              ),
                         trailing: Row(
                           mainAxisSize: MainAxisSize.min,
                           children: [
@@ -374,17 +428,6 @@ class _SettingsScreenState extends State<SettingsScreen> with RouteAware {
                                       prayer,
                                       value - 1,
                                     ),
-                            ),
-                            SizedBox(
-                              width: 44,
-                              child: Text(
-                                value > 0 ? '+$value' : '$value',
-                                textAlign: TextAlign.center,
-                                style: const TextStyle(
-                                  fontSize: 16,
-                                  fontWeight: FontWeight.w600,
-                                ),
-                              ),
                             ),
                             IconButton(
                               icon: const Icon(Icons.add_circle_outline),
@@ -399,112 +442,6 @@ class _SettingsScreenState extends State<SettingsScreen> with RouteAware {
                         ),
                       );
                     }),
-                  ],
-                ),
-              ),
-              const SizedBox(height: 16),
-              _SectionHeader('Reminders'),
-              Card(
-                child: Column(
-                  children: [
-                    ListTile(
-                      key: _notificationsKey,
-                      leading: Icon(
-                        notificationsPermitted
-                            ? Icons.notifications_active_outlined
-                            : Icons.notifications_off_outlined,
-                        color: notificationsPermitted ? null : Colors.orange,
-                      ),
-                      title: const Text('Notifications'),
-                      subtitle: Text(
-                        notificationsPermitted
-                            ? 'On — reminders can reach you. Each prayer\'s '
-                                  'symbol chooses what kind.'
-                            : 'Off — tap to allow notifications. Until then, '
-                                  'a prayer only stays quiet.',
-                      ),
-                      trailing: const Icon(Icons.chevron_right),
-                      onTap: controller.requestNotificationPermission,
-                    ),
-                    // defaultTargetPlatform, not dart:io, so the tests can
-                    // render the Android-only rows on a Windows host.
-                    if (!kIsWeb &&
-                        defaultTargetPlatform == TargetPlatform.android)
-                      KeyedSubtree(
-                        key: _fullScreenKey,
-                        child: const _ReliableCallScreenTile(),
-                      ),
-                    const Divider(height: 1),
-                    ListTile(
-                      title: const Text('Adhan sound'),
-                      subtitle: Text(
-                        '${settings.athanSound.displayName} — used when a '
-                        'prayer is set to adhan',
-                      ),
-                      trailing: const Icon(Icons.chevron_right),
-                      onTap: () => showAthanSoundPicker(context),
-                    ),
-                    if (alarmKitAvailable) ...[
-                      const Divider(height: 1),
-                      ListTile(
-                        leading: Icon(
-                          alarmKitAuthorized
-                              ? Icons.alarm_on_outlined
-                              : Icons.alarm_off_outlined,
-                          color: alarmKitAuthorized ? null : Colors.orange,
-                        ),
-                        key: _fullScreenKey,
-                        title: const Text('Full-screen takeover'),
-                        subtitle: Text(_alarmKitSubtitle(alarmKitAuthStatus)),
-                        onTap: () async {
-                          final messenger = ScaffoldMessenger.of(context);
-                          if (controller.alarmKitAuthStatus == 'denied') {
-                            await controller.openAlarmKitSettings();
-                            return;
-                          }
-                          if (controller.alarmKitAuthorized) return;
-                          final status = await controller
-                              .requestAlarmKitPermission();
-                          messenger.showSnackBar(
-                            SnackBar(
-                              content: Text(
-                                status == 'authorized'
-                                    ? 'Prayer alarms enabled.'
-                                    : status == 'denied'
-                                    ? 'Alarm permission denied. Open Settings to enable.'
-                                    : 'Alarm permission: $status',
-                              ),
-                            ),
-                          );
-                        },
-                      ),
-                      if (alarmKitAuthStatus == 'denied') ...[
-                        const Divider(height: 1),
-                        ListTile(
-                          leading: const Icon(Icons.settings_outlined),
-                          title: const Text(
-                            'Open Settings for alarm permission',
-                          ),
-                          onTap: controller.openAlarmKitSettings,
-                        ),
-                      ],
-                    ],
-                    if (!exactAlarmsAvailable) ...[
-                      const Divider(height: 1),
-                      const ListTile(
-                        leading: Icon(
-                          Icons.schedule_outlined,
-                          color: Colors.orange,
-                        ),
-                        title: Text('Reminder timing is approximate'),
-                        subtitle: Text(
-                          'Exact alarms are unavailable on this device, so '
-                          'reminders may arrive a few minutes late. Allow '
-                          '"Alarms & reminders" in system settings for '
-                          'on-the-minute timing.',
-                        ),
-                      ),
-                    ],
                   ],
                 ),
               ),
@@ -590,20 +527,6 @@ class _SettingsScreenState extends State<SettingsScreen> with RouteAware {
                 ),
               ),
               const SizedBox(height: 16),
-              Card(
-                child: SwitchListTile(
-                  key: const ValueKey('period-mode-switch'),
-                  title: const Text('Period mode'),
-                  subtitle: const Text(
-                    'Prayer reminders pause. Qur\'an, du\'a, and Seerah stay open.',
-                  ),
-                  value: settings.periodMode,
-                  onChanged: (on) => controller.updateSettings(
-                    settings.copyWith(periodMode: on),
-                  ),
-                ),
-              ),
-              const SizedBox(height: 16),
               _SectionHeader('Today'),
               Card(
                 child: Padding(
@@ -626,67 +549,6 @@ class _SettingsScreenState extends State<SettingsScreen> with RouteAware {
                                   ],
                                 ),
                               ),
-                            ),
-                            const Divider(),
-                            Row(
-                              mainAxisAlignment: MainAxisAlignment.spaceBetween,
-                              children: [
-                                const Flexible(
-                                  child: Text(
-                                    'Next reminder',
-                                    style: TextStyle(
-                                      fontWeight: FontWeight.w600,
-                                    ),
-                                  ),
-                                ),
-                                // A gap, so a long label and value in another
-                                // language never run together
-                                // ("Pengingat berikutnyaTidak ada...").
-                                const SizedBox(width: 12),
-                                nextReminder == null
-                                    ? const Flexible(
-                                        child: Text(
-                                          'None scheduled',
-                                          textAlign: TextAlign.end,
-                                          style: TextStyle(
-                                            fontWeight: FontWeight.w600,
-                                          ),
-                                        ),
-                                      )
-                                    : Flexible(
-                                        child: FittedBox(
-                                          fit: BoxFit.scaleDown,
-                                          alignment:
-                                              AlignmentDirectional.centerEnd,
-                                          child: Row(
-                                            mainAxisSize: MainAxisSize.min,
-                                            children: [
-                                              Text(
-                                                nextReminder.prayer.displayName,
-                                                style: const TextStyle(
-                                                  fontWeight: FontWeight.w600,
-                                                ),
-                                              ),
-                                              const Text(
-                                                ' · ',
-                                                style: TextStyle(
-                                                  fontWeight: FontWeight.w600,
-                                                ),
-                                              ),
-                                              Text(
-                                                formatTime(
-                                                  nextReminder.scheduledAt
-                                                      .toLocal(),
-                                                ),
-                                                style: const TextStyle(
-                                                  fontWeight: FontWeight.w600,
-                                                ),
-                                              ),
-                                            ],
-                                          ),
-                                        ),
-                                      ),
-                              ],
                             ),
                           ],
                         ),
@@ -735,107 +597,6 @@ class _SettingsScreenState extends State<SettingsScreen> with RouteAware {
                           ),
                         );
                       },
-                    ),
-                    const Divider(height: 1),
-                    Padding(
-                      padding: const EdgeInsets.fromLTRB(16, 16, 16, 16),
-                      child: Column(
-                        crossAxisAlignment: CrossAxisAlignment.start,
-                        children: [
-                          const Text(
-                            'Preview reminder screen',
-                            style: TextStyle(
-                              fontSize: 16,
-                              fontWeight: FontWeight.w600,
-                            ),
-                          ),
-                          const SizedBox(height: 4),
-                          Text(
-                            'Hear the adhan on each prayer\'s call screen.',
-                            style: TextStyle(
-                              fontSize: 13,
-                              color: Theme.of(
-                                context,
-                              ).colorScheme.onSurfaceVariant,
-                            ),
-                          ),
-                          const SizedBox(height: 12),
-                          Wrap(
-                            spacing: 8,
-                            runSpacing: 8,
-                            children: [
-                              for (final prayer in SalahPrayer.values)
-                                _previewChip(
-                                  context,
-                                  AppTheme.forPrayer(prayer),
-                                  prayer.displayName,
-                                  () => _previewReminder(prayer),
-                                ),
-                              _previewChip(
-                                context,
-                                PrayerPalette.duha,
-                                'Duha',
-                                () => _previewVoluntary('duha'),
-                              ),
-                              _previewChip(
-                                context,
-                                PrayerPalette.qiyam,
-                                'Qiyam',
-                                () => _previewVoluntary('qiyam'),
-                              ),
-                            ],
-                          ),
-                        ],
-                      ),
-                    ),
-                    const Divider(height: 1),
-                    Padding(
-                      padding: const EdgeInsets.fromLTRB(16, 16, 16, 16),
-                      child: Column(
-                        crossAxisAlignment: CrossAxisAlignment.start,
-                        children: [
-                          Text(
-                            'Try each alert',
-                            style: TextStyle(
-                              fontSize: 16,
-                              fontWeight: FontWeight.w600,
-                              color: AppColors.textPrimary,
-                            ),
-                          ),
-                          const SizedBox(height: 4),
-                          Text(
-                            'Hear or see what that symbol does, right now.',
-                            style: TextStyle(
-                              fontSize: 13,
-                              color: Theme.of(
-                                context,
-                              ).colorScheme.onSurfaceVariant,
-                            ),
-                          ),
-                          const SizedBox(height: 12),
-                          Wrap(
-                            spacing: 8,
-                            runSpacing: 8,
-                            children: [
-                              for (final mode in PrayerAlertMode.cycle)
-                                FilledButton.tonal(
-                                  onPressed: () => _tryAlert(mode),
-                                  style: FilledButton.styleFrom(
-                                    foregroundColor: _readableOn(
-                                      Theme.of(
-                                        context,
-                                      ).colorScheme.secondaryContainer,
-                                      Theme.of(
-                                        context,
-                                      ).colorScheme.onSecondaryContainer,
-                                    ),
-                                  ),
-                                  child: Text(mode.label),
-                                ),
-                            ],
-                          ),
-                        ],
-                      ),
                     ),
                   ],
                 ),
@@ -889,72 +650,225 @@ class _SettingsScreenState extends State<SettingsScreen> with RouteAware {
     );
   }
 
-  Future<void> _tryAlert(PrayerAlertMode mode) async {
-    final controller = context.read<AppController>();
-    final prayer = controller.nextPrayer?.key ?? SalahPrayer.dhuhr;
-    if (mode.usesFullScreen) {
-      await _athanPreview.stop();
-      if (!mounted) return;
-      // Root navigator, like the real call: it covers the whole screen. On
-      // this tab's own navigator the call sat above the Settings page with
-      // the bottom tab bar and a blank strip still showing under it.
-      await Navigator.of(context, rootNavigator: true)
-          .push<IncomingSalahResult>(
-        MaterialPageRoute(
-          builder: (_) => IncomingSalahScreen(
-            prayer: prayer,
-            preview: true,
-            forcedMode: mode,
-            controller: controller,
-          ),
-          fullscreenDialog: true,
-        ),
-      );
-      return;
-    }
-    if (mode == PrayerAlertMode.athan) {
-      await _athanPreview.play(sound: controller.settings.athanSound);
-    } else {
-      await _athanPreview.stop();
-      if (mode == PrayerAlertMode.beep) await BeepPlayer.instance.play();
-    }
-    await controller.notificationService.showAlertSample(
-      audible: mode.audibleNotification,
-      title: mode.label,
-      body: AppStrings.prayerEnteredBody(prayer.displayName),
+  Widget _locationCard(
+    BuildContext context,
+    AppController controller,
+    PrayerSettings settings,
+  ) {
+    final place = _shortPlace(settings.locationLabel);
+    final known = place != null || settings.hasLocation;
+    final source = switch (settings.locationSource) {
+      LocationSource.device => 'Current location',
+      LocationSource.manualCity ||
+      LocationSource.manualCoordinates => 'Set manually',
+    };
+    final useCurrent = TextButton.icon(
+      onPressed: () async {
+        final status = await controller.useCurrentLocation();
+        if (!context.mounted) return;
+        showLocationStatusFeedback(context, status);
+      },
+      icon: const Icon(Icons.my_location, size: 18),
+      label: const Text(
+        'Use current location',
+        maxLines: 1,
+        overflow: TextOverflow.ellipsis,
+      ),
     );
-  }
-
-  Future<void> _previewReminder(SalahPrayer prayer) async {
-    final controller = context.read<AppController>();
-    await Navigator.of(context, rootNavigator: true).push<IncomingSalahResult>(
-      MaterialPageRoute(
-        builder: (_) => IncomingSalahScreen(
-          prayer: prayer,
-          preview: true,
-          // The preview is for hearing the call. It plays the adhan even
-          // when that prayer's saved reminder is a beep or silent.
-          forcedMode: PrayerAlertMode.fullScreenAthan,
-          // The root navigator sits above the provider, so hand it over.
-          controller: controller,
-        ),
-        fullscreenDialog: true,
+    final setManually = TextButton.icon(
+      onPressed: () => Navigator.of(context).push(
+        MaterialPageRoute(builder: (_) => const ManualLocationScreen()),
+      ),
+      icon: const Icon(Icons.edit_location_alt_outlined, size: 18),
+      label: const Text(
+        'Set manually',
+        maxLines: 1,
+        overflow: TextOverflow.ellipsis,
+      ),
+    );
+    return Card(
+      child: Column(
+        children: [
+          ListTile(
+            leading: const Icon(Icons.location_on_outlined),
+            title: !known
+                ? const Text('Not set')
+                : Row(
+                    children: [
+                      if (place != null) ...[
+                        Flexible(child: PlaceText(place)),
+                        const Text(' · '),
+                      ],
+                      Text(source),
+                    ],
+                  ),
+          ),
+          Padding(
+            padding: const EdgeInsets.fromLTRB(8, 0, 8, 4),
+            child: LayoutBuilder(
+              builder: (context, constraints) {
+                // Two buttons side by side wrap "Use current location"
+                // on a phone. Stack them instead.
+                if (constraints.maxWidth < 520) {
+                  return Column(
+                    crossAxisAlignment: CrossAxisAlignment.stretch,
+                    children: [useCurrent, setManually],
+                  );
+                }
+                return Row(
+                  children: [
+                    Expanded(child: useCurrent),
+                    Expanded(child: setManually),
+                  ],
+                );
+              },
+            ),
+          ),
+          if (settings.hasLocation || settings.timezone != null) ...[
+            const Divider(height: 1),
+            ListTile(
+              title: const Text('Location details'),
+              trailing: Icon(
+                _locationDetailsOpen
+                    ? Icons.expand_less
+                    : Icons.chevron_right,
+              ),
+              onTap: () => setState(
+                () => _locationDetailsOpen = !_locationDetailsOpen,
+              ),
+            ),
+            if (_locationDetailsOpen) ...[
+              if (settings.hasLocation)
+                ListTile(
+                  leading: const Icon(Icons.explore_outlined),
+                  title: Text(
+                    '${settings.latitude!.toStringAsFixed(4)}, '
+                    '${settings.longitude!.toStringAsFixed(4)}',
+                  ),
+                  subtitle: const Text('Latitude, longitude'),
+                ),
+              ListTile(
+                leading: const Icon(Icons.public),
+                title: Text(settings.timezone ?? 'Timezone not detected'),
+                subtitle: const Text('Timezone'),
+              ),
+            ],
+          ],
+        ],
       ),
     );
   }
 
-  Future<void> _previewVoluntary(String key) async {
-    final controller = context.read<AppController>();
-    await Navigator.of(context, rootNavigator: true).push<IncomingSalahResult>(
-      MaterialPageRoute(
-        builder: (_) => IncomingSalahScreen(
-          prayer: key == 'duha' ? SalahPrayer.fajr : SalahPrayer.isha,
-          voluntaryKey: key,
-          preview: true,
-          forcedMode: PrayerAlertMode.fullScreenAthan,
-          controller: controller,
-        ),
-        fullscreenDialog: true,
+  Widget _remindersCard(
+    BuildContext context,
+    AppController controller,
+    PrayerSettings settings, {
+    required ScheduledReminder? nextReminder,
+    required bool notificationsPermitted,
+    required bool overlayMissing,
+    required bool fullScreenMissing,
+    required bool exactAlarmsAvailable,
+    required bool alarmKitAvailable,
+    required bool alarmKitAuthorized,
+  }) {
+    final rows = <(String, String)>[
+      for (final prayer in SalahPrayer.values)
+        (prayer.displayName, prayer.name),
+      ('Duha', 'duha'),
+      ('Qiyam', 'qiyam'),
+    ];
+    return Card(
+      child: Column(
+        children: [
+          InkWell(
+            onTap: () => Navigator.of(context).push(
+              MaterialPageRoute(builder: (_) => const _PrayerAlertsScreen()),
+            ),
+            child: Padding(
+              padding: const EdgeInsets.fromLTRB(16, 14, 8, 12),
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  Row(
+                    children: [
+                      const Expanded(
+                        child: Text(
+                          'Per-prayer alerts',
+                          style: TextStyle(
+                            fontSize: 16,
+                            fontWeight: FontWeight.w500,
+                          ),
+                        ),
+                      ),
+                      Icon(Icons.chevron_right, color: AppColors.textMuted),
+                    ],
+                  ),
+                  const SizedBox(height: 6),
+                  for (final row in rows)
+                    _ModeLine(row.$1, settings.alertFor(row.$2).label),
+                ],
+              ),
+            ),
+          ),
+          const Divider(height: 1),
+          ListTile(
+            title: const Text('Next reminder'),
+            subtitle: _nextReminderLine(nextReminder, settings),
+          ),
+          const Divider(height: 1),
+          ListTile(
+            title: const Text('Phone permissions'),
+            subtitle: Text(
+              _phonePermissionSummary(
+                notifications: notificationsPermitted,
+                overlayMissing: overlayMissing,
+                fullScreenMissing: fullScreenMissing,
+                exactAlarmsAvailable: exactAlarmsAvailable,
+                alarmKitAvailable: alarmKitAvailable,
+                alarmKitAuthorized: alarmKitAuthorized,
+              ),
+            ),
+            trailing: const Icon(Icons.chevron_right),
+            onTap: () => Navigator.of(context).push(
+              MaterialPageRoute(
+                builder: (_) => const _PhonePermissionsScreen(),
+              ),
+            ),
+          ),
+          const Divider(height: 1),
+          SwitchListTile(
+            key: const ValueKey('period-mode-switch'),
+            title: const Text('Period mode'),
+            subtitle: const Text(
+              'Prayer reminders pause. Qur\'an, du\'a, and Seerah stay open.',
+            ),
+            value: settings.periodMode,
+            onChanged: (on) => controller.updateSettings(
+              settings.copyWith(periodMode: on),
+            ),
+          ),
+          const Divider(height: 1),
+          ListTile(
+            title: const Text('Adhan sound'),
+            subtitle: Text(
+              '${settings.athanSound.displayName} — used when a '
+              'prayer is set to adhan',
+            ),
+            trailing: const Icon(Icons.chevron_right),
+            onTap: () => showAthanSoundPicker(context),
+          ),
+          const Divider(height: 1),
+          ListTile(
+            title: const Text('Test reminders'),
+            subtitle: const Text(
+              'Preview a call screen, or try one alert.',
+            ),
+            trailing: const Icon(Icons.chevron_right),
+            onTap: () => Navigator.of(context).push(
+              MaterialPageRoute(builder: (_) => const TestRemindersScreen()),
+            ),
+          ),
+        ],
       ),
     );
   }
@@ -1022,6 +936,518 @@ class _SettingsScreenState extends State<SettingsScreen> with RouteAware {
 /// "Guard apps during prayer time" — when on, any app the user chose shows
 /// the "Allah is calling" screen (Answer/Decline) every time they open it,
 /// for the 15 minutes after a prayer enters. Android only.
+class _ModeLine extends StatelessWidget {
+  final String name;
+  final String mode;
+
+  const _ModeLine(this.name, this.mode);
+
+  @override
+  Widget build(BuildContext context) {
+    return Padding(
+      padding: const EdgeInsets.only(top: 2),
+      child: Row(
+        children: [
+          Text(name),
+          const Text(' · '),
+          Flexible(
+            child: Text(
+              mode,
+              maxLines: 2,
+              overflow: TextOverflow.ellipsis,
+            ),
+          ),
+        ],
+      ),
+    );
+  }
+}
+
+Widget _nextReminderLine(ScheduledReminder? next, PrayerSettings settings) {
+  if (next == null) return const Text('No reminder scheduled');
+  final local = next.scheduledAt.toLocal();
+  final now = DateTime.now();
+  final today = DateTime(now.year, now.month, now.day);
+  final day = DateTime(local.year, local.month, local.day);
+  final dayLabel = day == today
+      ? 'Today'
+      : day == today.add(const Duration(days: 1))
+      ? 'Tomorrow'
+      : formatDate(local);
+  return Wrap(
+    crossAxisAlignment: WrapCrossAlignment.center,
+    children: [
+      Text(dayLabel),
+      const Text(' · '),
+      Text(formatTime(local)),
+      const Text(' · '),
+      Text(settings.alertFor(next.prayer.name).label),
+    ],
+  );
+}
+
+String _phonePermissionSummary({
+  required bool notifications,
+  required bool overlayMissing,
+  required bool fullScreenMissing,
+  required bool exactAlarmsAvailable,
+  required bool alarmKitAvailable,
+  required bool alarmKitAuthorized,
+}) {
+  if (!notifications) return 'Notifications off';
+  final missing =
+      overlayMissing ||
+      fullScreenMissing ||
+      !exactAlarmsAvailable ||
+      (alarmKitAvailable && !alarmKitAuthorized);
+  if (missing) return 'Notifications on · permission needed';
+  return 'Notifications on';
+}
+
+String? _shortPlace(String? label) {
+  if (label == null || label.trim().isEmpty) return null;
+  final parts = label
+      .split(',')
+      .map((part) => part.trim())
+      .where((part) => part.isNotEmpty)
+      .toList();
+  if (parts.isEmpty) return null;
+  if (parts.length == 1) return parts.first;
+  final abbr = _usStates[parts[1].toLowerCase()];
+  if (abbr != null) return '${parts.first}, $abbr';
+  return '${parts.first}, ${parts[1]}';
+}
+
+const _usStates = {
+  'alabama': 'AL',
+  'alaska': 'AK',
+  'arizona': 'AZ',
+  'arkansas': 'AR',
+  'california': 'CA',
+  'colorado': 'CO',
+  'connecticut': 'CT',
+  'delaware': 'DE',
+  'district of columbia': 'DC',
+  'florida': 'FL',
+  'georgia': 'GA',
+  'hawaii': 'HI',
+  'idaho': 'ID',
+  'illinois': 'IL',
+  'indiana': 'IN',
+  'iowa': 'IA',
+  'kansas': 'KS',
+  'kentucky': 'KY',
+  'louisiana': 'LA',
+  'maine': 'ME',
+  'maryland': 'MD',
+  'massachusetts': 'MA',
+  'michigan': 'MI',
+  'minnesota': 'MN',
+  'mississippi': 'MS',
+  'missouri': 'MO',
+  'montana': 'MT',
+  'nebraska': 'NE',
+  'nevada': 'NV',
+  'new hampshire': 'NH',
+  'new jersey': 'NJ',
+  'new mexico': 'NM',
+  'new york': 'NY',
+  'north carolina': 'NC',
+  'north dakota': 'ND',
+  'ohio': 'OH',
+  'oklahoma': 'OK',
+  'oregon': 'OR',
+  'pennsylvania': 'PA',
+  'rhode island': 'RI',
+  'south carolina': 'SC',
+  'south dakota': 'SD',
+  'tennessee': 'TN',
+  'texas': 'TX',
+  'utah': 'UT',
+  'vermont': 'VT',
+  'virginia': 'VA',
+  'washington': 'WA',
+  'west virginia': 'WV',
+  'wisconsin': 'WI',
+  'wyoming': 'WY',
+};
+
+class _PrayerAlertsScreen extends StatelessWidget {
+  const _PrayerAlertsScreen();
+
+  @override
+  Widget build(BuildContext context) {
+    final controller = context.read<AppController>();
+    final settings = context.select<AppController, PrayerSettings>(
+      (c) => c.settings,
+    );
+    final rows = <(String, String)>[
+      for (final prayer in SalahPrayer.values) (prayer.displayName, prayer.name),
+      ('Duha', 'duha'),
+      ('Qiyam', 'qiyam'),
+    ];
+    return Scaffold(
+      appBar: AppBar(title: const Text('Per-prayer alerts')),
+      body: ListView(
+        children: [
+          for (final row in rows)
+            ListTile(
+              title: _ModeLine(row.$1, settings.alertFor(row.$2).label),
+              trailing: PrayerAlertButton(
+                mode: settings.alertFor(row.$2),
+                onTap: () => cyclePrayerAlert(context, controller, row.$2),
+              ),
+              onTap: () => cyclePrayerAlert(context, controller, row.$2),
+            ),
+        ],
+      ),
+    );
+  }
+}
+
+class _PhonePermissionsScreen extends StatefulWidget {
+  final SettingsAnchor? anchor;
+
+  const _PhonePermissionsScreen({this.anchor});
+
+  @override
+  State<_PhonePermissionsScreen> createState() =>
+      _PhonePermissionsScreenState();
+}
+
+class _PhonePermissionsScreenState extends State<_PhonePermissionsScreen> {
+  final _notificationsKey = GlobalKey();
+  final _fullScreenKey = GlobalKey();
+
+  @override
+  void initState() {
+    super.initState();
+    final anchor = widget.anchor;
+    if (anchor == null) return;
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      final key = anchor == SettingsAnchor.notifications
+          ? _notificationsKey
+          : _fullScreenKey;
+      final target = key.currentContext;
+      if (target == null) return;
+      Scrollable.ensureVisible(
+        target,
+        duration: const Duration(milliseconds: 300),
+        alignment: 0.2,
+      );
+    });
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final controller = context.read<AppController>();
+    final notificationsPermitted = context.select<AppController, bool>(
+      (c) => c.notificationsPermitted,
+    );
+    final alarmKitAvailable = context.select<AppController, bool>(
+      (c) => c.alarmKitAvailable,
+    );
+    final alarmKitAuthorized = context.select<AppController, bool>(
+      (c) => c.alarmKitAuthorized,
+    );
+    final alarmKitAuthStatus = context.select<AppController, String>(
+      (c) => c.alarmKitAuthStatus,
+    );
+    final exactAlarmsAvailable = context.select<AppController, bool>(
+      (c) => c.exactAlarmsAvailable,
+    );
+    return Scaffold(
+      appBar: AppBar(title: const Text('Phone permissions')),
+      body: ListView(
+        padding: const EdgeInsets.fromLTRB(16, 16, 16, 32),
+        children: [
+          Card(
+            child: Column(
+              children: [
+                ListTile(
+                  key: _notificationsKey,
+                  leading: Icon(
+                    notificationsPermitted
+                        ? Icons.notifications_active_outlined
+                        : Icons.notifications_off_outlined,
+                    color: notificationsPermitted ? null : Colors.orange,
+                  ),
+                  title: const Text('Notifications'),
+                  subtitle: Text(
+                    notificationsPermitted
+                        ? 'On — reminders can reach you. Each prayer\'s '
+                              'symbol chooses what kind.'
+                        : 'Off — tap to allow notifications. Until then, '
+                              'a prayer only stays quiet.',
+                  ),
+                  trailing: const Icon(Icons.chevron_right),
+                  onTap: controller.requestNotificationPermission,
+                ),
+                // defaultTargetPlatform, not dart:io, so the tests can
+                // render the Android-only rows on a Windows host.
+                if (!kIsWeb &&
+                    defaultTargetPlatform == TargetPlatform.android)
+                  KeyedSubtree(
+                    key: _fullScreenKey,
+                    child: const _ReliableCallScreenTile(),
+                  ),
+                if (alarmKitAvailable) ...[
+                  const Divider(height: 1),
+                  ListTile(
+                    leading: Icon(
+                      alarmKitAuthorized
+                          ? Icons.alarm_on_outlined
+                          : Icons.alarm_off_outlined,
+                      color: alarmKitAuthorized ? null : Colors.orange,
+                    ),
+                    key: _fullScreenKey,
+                    title: const Text('Full-screen takeover'),
+                    subtitle: Text(_alarmKitSubtitle(alarmKitAuthStatus)),
+                    onTap: () async {
+                      final messenger = ScaffoldMessenger.of(context);
+                      if (controller.alarmKitAuthStatus == 'denied') {
+                        await controller.openAlarmKitSettings();
+                        return;
+                      }
+                      if (controller.alarmKitAuthorized) return;
+                      final status = await controller
+                          .requestAlarmKitPermission();
+                      messenger.showSnackBar(
+                        SnackBar(
+                          content: Text(
+                            status == 'authorized'
+                                ? 'Prayer alarms enabled.'
+                                : status == 'denied'
+                                ? 'Alarm permission denied. Open Settings to enable.'
+                                : 'Alarm permission: $status',
+                          ),
+                        ),
+                      );
+                    },
+                  ),
+                  if (alarmKitAuthStatus == 'denied') ...[
+                    const Divider(height: 1),
+                    ListTile(
+                      leading: const Icon(Icons.settings_outlined),
+                      title: const Text('Open Settings for alarm permission'),
+                      onTap: controller.openAlarmKitSettings,
+                    ),
+                  ],
+                ],
+                if (!exactAlarmsAvailable) ...[
+                  const Divider(height: 1),
+                  const ListTile(
+                    leading: Icon(
+                      Icons.schedule_outlined,
+                      color: Colors.orange,
+                    ),
+                    title: Text('Reminder timing is approximate'),
+                    subtitle: Text(
+                      'Exact alarms are unavailable on this device, so '
+                      'reminders may arrive a few minutes late. Allow '
+                      '"Alarms & reminders" in system settings for '
+                      'on-the-minute timing.',
+                    ),
+                  ),
+                ],
+              ],
+            ),
+          ),
+        ],
+      ),
+    );
+  }
+}
+
+/// Preview a prayer's call screen, or hear what one alert mode does.
+class TestRemindersScreen extends StatefulWidget {
+  const TestRemindersScreen({super.key});
+
+  @override
+  State<TestRemindersScreen> createState() => _TestRemindersScreenState();
+}
+
+class _TestRemindersScreenState extends State<TestRemindersScreen> {
+  final _athanPreview = AthanPlayer();
+
+  @override
+  void dispose() {
+    unawaited(_athanPreview.dispose());
+    super.dispose();
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold(
+      appBar: AppBar(title: const Text('Test reminders')),
+      body: ListView(
+        padding: const EdgeInsets.fromLTRB(16, 16, 16, 32),
+        children: [
+          Card(
+            child: Padding(
+              padding: const EdgeInsets.fromLTRB(16, 16, 16, 16),
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  const Text(
+                    'Preview reminder screen',
+                    style: TextStyle(fontSize: 16, fontWeight: FontWeight.w600),
+                  ),
+                  const SizedBox(height: 4),
+                  Text(
+                    'Hear the adhan on each prayer\'s call screen.',
+                    style: TextStyle(
+                      fontSize: 13,
+                      color: Theme.of(context).colorScheme.onSurfaceVariant,
+                    ),
+                  ),
+                  const SizedBox(height: 12),
+                  Wrap(
+                    spacing: 8,
+                    runSpacing: 8,
+                    children: [
+                      for (final prayer in SalahPrayer.values)
+                        _previewChip(
+                          context,
+                          AppTheme.forPrayer(prayer),
+                          prayer.displayName,
+                          () => _previewReminder(prayer),
+                        ),
+                      _previewChip(
+                        context,
+                        PrayerPalette.duha,
+                        'Duha',
+                        () => _previewVoluntary('duha'),
+                      ),
+                      _previewChip(
+                        context,
+                        PrayerPalette.qiyam,
+                        'Qiyam',
+                        () => _previewVoluntary('qiyam'),
+                      ),
+                    ],
+                  ),
+                ],
+              ),
+            ),
+          ),
+          const SizedBox(height: 16),
+          Card(
+            child: Padding(
+              padding: const EdgeInsets.fromLTRB(16, 16, 16, 16),
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  Text(
+                    'Try each alert',
+                    style: TextStyle(
+                      fontSize: 16,
+                      fontWeight: FontWeight.w600,
+                      color: AppColors.textPrimary,
+                    ),
+                  ),
+                  const SizedBox(height: 4),
+                  Text(
+                    'Hear or see what that symbol does, right now.',
+                    style: TextStyle(
+                      fontSize: 13,
+                      color: Theme.of(context).colorScheme.onSurfaceVariant,
+                    ),
+                  ),
+                  const SizedBox(height: 12),
+                  Wrap(
+                    spacing: 8,
+                    runSpacing: 8,
+                    children: [
+                      for (final mode in PrayerAlertMode.cycle)
+                        FilledButton.tonal(
+                          onPressed: () => _tryAlert(mode),
+                          style: FilledButton.styleFrom(
+                            foregroundColor: _readableOn(
+                              Theme.of(context).colorScheme.secondaryContainer,
+                              Theme.of(
+                                context,
+                              ).colorScheme.onSecondaryContainer,
+                            ),
+                          ),
+                          child: Text(mode.label),
+                        ),
+                    ],
+                  ),
+                ],
+              ),
+            ),
+          ),
+        ],
+      ),
+    );
+  }
+
+  Future<void> _tryAlert(PrayerAlertMode mode) async {
+    final controller = context.read<AppController>();
+    final prayer = controller.nextPrayer?.key ?? SalahPrayer.dhuhr;
+    if (mode.usesFullScreen) {
+      await _athanPreview.stop();
+      if (!mounted) return;
+      await Navigator.of(context, rootNavigator: true)
+          .push<IncomingSalahResult>(
+        MaterialPageRoute(
+          builder: (_) => IncomingSalahScreen(
+            prayer: prayer,
+            preview: true,
+            forcedMode: mode,
+            controller: controller,
+          ),
+          fullscreenDialog: true,
+        ),
+      );
+      return;
+    }
+    if (mode == PrayerAlertMode.athan) {
+      await _athanPreview.play(sound: controller.settings.athanSound);
+    } else {
+      await _athanPreview.stop();
+      if (mode == PrayerAlertMode.beep) await BeepPlayer.instance.play();
+    }
+    await controller.notificationService.showAlertSample(
+      audible: mode.audibleNotification,
+      title: mode.label,
+      body: AppStrings.prayerEnteredBody(prayer.displayName),
+    );
+  }
+
+  Future<void> _previewReminder(SalahPrayer prayer) async {
+    final controller = context.read<AppController>();
+    await Navigator.of(context, rootNavigator: true).push<IncomingSalahResult>(
+      MaterialPageRoute(
+        builder: (_) => IncomingSalahScreen(
+          prayer: prayer,
+          preview: true,
+          forcedMode: PrayerAlertMode.fullScreenAthan,
+          controller: controller,
+        ),
+        fullscreenDialog: true,
+      ),
+    );
+  }
+
+  Future<void> _previewVoluntary(String key) async {
+    final controller = context.read<AppController>();
+    await Navigator.of(context, rootNavigator: true).push<IncomingSalahResult>(
+      MaterialPageRoute(
+        builder: (_) => IncomingSalahScreen(
+          prayer: key == 'duha' ? SalahPrayer.fajr : SalahPrayer.isha,
+          voluntaryKey: key,
+          preview: true,
+          forcedMode: PrayerAlertMode.fullScreenAthan,
+          controller: controller,
+        ),
+        fullscreenDialog: true,
+      ),
+    );
+  }
+}
+
 class _AppGuardSection extends StatefulWidget {
   const _AppGuardSection();
 
@@ -1102,7 +1528,7 @@ class _AppGuardSectionState extends State<_AppGuardSection>
               Padding(
                 padding: EdgeInsets.fromLTRB(16, 12, 16, 4),
                 child: Text(
-                  'For the 15 minutes after each prayer enters, apps you '
+                  'For the 10 minutes after each prayer enters, apps you '
                   'choose stay blocked with a countdown until the window '
                   'ends. Use quick picks (all except calls & messages, or '
                   'social & entertainment) so you do not have to tick every '
@@ -1179,34 +1605,6 @@ class _AppGuardSectionState extends State<_AppGuardSection>
                         .read<AppController>()
                         .requestGuardOverlayPermission();
                     await _refreshPermissions();
-                  },
-                ),
-              ],
-              if (_hasPermissions == true && enabled && guardedCount > 0) ...[
-                const Divider(height: 1),
-                ListTile(
-                  leading: const Icon(Icons.bolt_outlined),
-                  title: const Text('Test guard now'),
-                  subtitle: const Text(
-                    'Starts a 15-minute guard window in 5 seconds, without '
-                    'waiting for a real prayer time — handy for recording '
-                    'a demo.',
-                  ),
-                  onTap: () async {
-                    final messenger = ScaffoldMessenger.of(context);
-                    final ok = await controller.triggerGuardWindowForTesting();
-                    messenger.showSnackBar(
-                      SnackBar(
-                        content: Text(
-                          ok
-                              ? 'Guard window starts in 5 seconds — open a '
-                                    'guarded app now.'
-                              : 'Could not start the test window. Check '
-                                    'permissions and that guard is on with '
-                                    'apps chosen.',
-                        ),
-                      ),
-                    );
                   },
                 ),
               ],
@@ -1414,7 +1812,7 @@ class _IosAppGuardSectionState extends State<_IosAppGuardSection> {
               Padding(
                 padding: EdgeInsets.fromLTRB(16, 12, 16, 4),
                 child: Text(
-                  'For the 15 minutes after each prayer enters, the apps '
+                  'For the 10 minutes after each prayer enters, the apps '
                   'you choose will show "Allah Is Calling" with Answer and '
                   'Decline every time you open them.',
                   style: TextStyle(fontSize: 13, color: AppColors.textReadable),

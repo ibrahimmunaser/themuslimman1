@@ -22,6 +22,35 @@ void main() {
   TimezoneService.ensureInitialized();
   final service = PrayerTimeService();
 
+  test('the prayer in progress is one of the five, not Duha or Qiyam', () {
+    final s = _city(40.7128, -74.0060, 'America/New_York');
+    final date = DateTime(2026, 1, 15);
+    final day = service.calculateForDate(s, date);
+    final duha = service.duhaFor(s, day)!;
+    expect(
+      service.prayerInProgress(
+        s,
+        now: duha.start.add(const Duration(minutes: 30)),
+      ),
+      SalahPrayer.fajr,
+    );
+    expect(
+      service.prayerInProgress(
+        s,
+        now: day.timeFor(SalahPrayer.dhuhr).add(const Duration(minutes: 5)),
+      ),
+      SalahPrayer.dhuhr,
+    );
+    final qiyam = service.qiyamForNight(s, date)!;
+    expect(
+      service.prayerInProgress(
+        s,
+        now: qiyam.start.add(const Duration(minutes: 10)),
+      ),
+      SalahPrayer.isha,
+    );
+  });
+
   group('Duha', () {
     test('starts 20 min after sunrise and ends 10 min before Dhuhr', () {
       final s = _city(40.7128, -74.0060, 'America/New_York');

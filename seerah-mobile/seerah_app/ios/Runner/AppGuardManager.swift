@@ -169,7 +169,7 @@ class AppGuardManager: NSObject {
                 let minute = window["minute"] as? Int
             else { continue }
 
-            var endMinute = minute + 15
+            var endMinute = minute + 10
             var endHour = hour
             if endMinute >= 60 {
                 endMinute -= 60

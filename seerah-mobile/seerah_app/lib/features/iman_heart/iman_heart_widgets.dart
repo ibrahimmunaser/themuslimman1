@@ -4,14 +4,18 @@ import 'dart:math' as math;
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:go_router/go_router.dart';
 import 'package:provider/provider.dart' show ReadContext, WatchContext;
 
+import '../../core/constants/app_constants.dart';
 import '../../core/providers/app_theme_provider.dart';
+import '../../core/providers/auth_provider.dart';
 import '../../core/providers/part_provider.dart' show courseLangProvider;
 import '../../core/theme/app_colors.dart';
 import '../../l10n/app_strings.dart';
 import '../../l10n/salah_phrases.dart';
 import '../salah/models/salah_prayer.dart';
+import '../salah/services/quran_progress_service.dart';
 import '../salah/state/app_controller.dart';
 import 'iman_heart_service.dart';
 
@@ -677,12 +681,27 @@ class ImanHeartSheet extends ConsumerStatefulWidget {
 
 class _ImanHeartSheetState extends ConsumerState<ImanHeartSheet> {
   final _service = ImanHeartService.instance;
+  int _versesToday = 0;
+  int _verseGoal = 10;
 
   @override
   void initState() {
     super.initState();
     _service.addListener(_onHeart);
-    WidgetsBinding.instance.addPostFrameCallback((_) => _syncPrayers());
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      _syncPrayers();
+      _loadQuran();
+    });
+  }
+
+  Future<void> _loadQuran() async {
+    final goal = await QuranProgressService.instance.getDailyGoal();
+    final read = await QuranProgressService.instance.versesCountedToday();
+    if (!mounted) return;
+    setState(() {
+      _verseGoal = goal <= 0 ? 10 : goal;
+      _versesToday = read.length;
+    });
   }
 
   /// Prayers already marked as completed elsewhere count here too.
@@ -767,6 +786,16 @@ class _ImanHeartSheetState extends ConsumerState<ImanHeartSheet> {
                 ),
               ),
               const SizedBox(height: 20),
+              Text(
+                tv(lang, 'imanHeartPrayersLogged', {'n': day.prayerCount}),
+                textAlign: TextAlign.center,
+                style: TextStyle(
+                  fontSize: 14,
+                  fontWeight: FontWeight.w700,
+                  color: AppColors.textPrimary,
+                ),
+              ),
+              const SizedBox(height: 10),
               Wrap(
                 alignment: WrapAlignment.center,
                 spacing: 8,
@@ -798,22 +827,40 @@ class _ImanHeartSheetState extends ConsumerState<ImanHeartSheet> {
               _SourceRow(
                 icon: Icons.menu_book_rounded,
                 label: t(lang, 'imanHeartQuran'),
-                progress: day.verseCount / ImanHeartRules.verseGoal,
+                detail: tv(lang, 'imanHeartVerseCount', {
+                  'n': _versesToday,
+                  'goal': _verseGoal,
+                }),
+                progress: _verseGoal == 0
+                    ? 0
+                    : (_versesToday / _verseGoal).clamp(0.0, 1.0),
+                showBar: true,
               ),
               _SourceRow(
                 icon: Icons.blur_circular_rounded,
                 label: t(lang, 'imanHeartTasbeeh'),
-                progress: day.roundCount / ImanHeartRules.tasbeehRoundGoal,
+                done: day.roundCount >= ImanHeartRules.tasbeehRoundGoal,
               ),
               _SourceRow(
                 icon: Icons.auto_stories_rounded,
                 label: t(lang, 'imanHeartSeerah'),
-                progress: day.lessonCount / ImanHeartRules.lessonGoal,
+                done: day.lessonCount >= ImanHeartRules.lessonGoal,
+                onTap: day.lessonCount >= ImanHeartRules.lessonGoal
+                    ? null
+                    : () {
+                        final access = ref.read(authProvider).hasAccess;
+                        Navigator.of(context).pop();
+                        context.push(
+                          access
+                              ? '/course'
+                              : '/part/${AppConstants.kFreePartNumber}',
+                        );
+                      },
               ),
               _SourceRow(
                 icon: Icons.volunteer_activism_rounded,
                 label: t(lang, 'imanHeartDua'),
-                progress: day.duaCount / ImanHeartRules.duaPeopleGoal,
+                done: day.duaCount >= ImanHeartRules.duaPeopleGoal,
               ),
             ],
           ),
@@ -899,69 +946,102 @@ class _PrayerChip extends StatelessWidget {
   }
 }
 
-/// One other act of worship and how far along it is today, shown as a
-/// small bar with no numbers.
+/// One other act of worship. A counted goal shows its numbers and a bar.
+/// A single action shows a check once it is done.
 class _SourceRow extends StatelessWidget {
   final IconData icon;
   final String label;
+  final String? detail;
   final double progress;
+  final bool showBar;
+  final bool done;
+  final VoidCallback? onTap;
 
   const _SourceRow({
     required this.icon,
     required this.label,
-    required this.progress,
+    this.detail,
+    this.progress = 0,
+    this.showBar = false,
+    this.done = false,
+    this.onTap,
   });
 
   @override
   Widget build(BuildContext context) {
     final value = progress.clamp(0.0, 1.0);
-    final done = value >= 1;
-    return Padding(
+    final finished = done || (showBar && value >= 1);
+    final row = Padding(
       padding: const EdgeInsets.symmetric(vertical: 7),
       child: Row(
         children: [
           Icon(icon, size: 22, color: AppColors.gold),
           const SizedBox(width: 12),
           Expanded(
-            child: Text(
-              label,
-              style: TextStyle(
-                fontSize: 15,
-                height: 1.35,
-                color: AppColors.textPrimary,
-              ),
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                Text(
+                  label,
+                  style: TextStyle(
+                    fontSize: 15,
+                    height: 1.3,
+                    color: AppColors.textPrimary,
+                  ),
+                ),
+                if (showBar) ...[
+                  const SizedBox(height: 6),
+                  SizedBox(
+                    height: 6,
+                    child: DecoratedBox(
+                      decoration: BoxDecoration(
+                        color: Color.lerp(
+                          AppColors.surface,
+                          AppColors.textPrimary,
+                          0.14,
+                        ),
+                        borderRadius: BorderRadius.circular(3),
+                      ),
+                      child: FractionallySizedBox(
+                        alignment: AlignmentDirectional.centerStart,
+                        widthFactor: value == 0 ? 0.001 : value,
+                        child: DecoratedBox(
+                          decoration: BoxDecoration(
+                            color: value == 0
+                                ? Colors.transparent
+                                : AppColors.gold,
+                            borderRadius: BorderRadius.circular(3),
+                          ),
+                        ),
+                      ),
+                    ),
+                  ),
+                ],
+              ],
             ),
           ),
           const SizedBox(width: 12),
-          if (done)
+          if (showBar && detail != null)
+            Text(
+              detail!,
+              style: TextStyle(
+                fontSize: 13,
+                fontWeight: FontWeight.w600,
+                color: AppColors.textSecondary,
+              ),
+            )
+          else if (finished)
             Icon(Icons.check_circle_rounded, size: 22, color: AppColors.gold)
           else
-            SizedBox(
-              width: 52,
-              height: 6,
-              child: DecoratedBox(
-                decoration: BoxDecoration(
-                  color: Color.lerp(
-                    AppColors.surface,
-                    AppColors.textPrimary,
-                    0.14,
-                  ),
-                  borderRadius: BorderRadius.circular(3),
-                ),
-                child: FractionallySizedBox(
-                  alignment: AlignmentDirectional.centerStart,
-                  widthFactor: value,
-                  child: DecoratedBox(
-                    decoration: BoxDecoration(
-                      color: AppColors.gold,
-                      borderRadius: BorderRadius.circular(3),
-                    ),
-                  ),
-                ),
-              ),
+            Icon(
+              Icons.radio_button_unchecked_rounded,
+              size: 22,
+              color: AppColors.textMuted,
             ),
         ],
       ),
     );
+    if (onTap == null) return row;
+    return InkWell(onTap: onTap, child: row);
   }
 }

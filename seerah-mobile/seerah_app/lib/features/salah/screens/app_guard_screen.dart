@@ -1,3 +1,5 @@
+import 'dart:typed_data';
+
 import 'package:flutter/material.dart' hide Text;
 import 'package:flutter/material.dart' as m show Text;
 import 'package:seerah_app/core/widgets/localized_text.dart';
@@ -73,19 +75,34 @@ class _AppGuardScreenState extends State<AppGuardScreen> {
       appBar: AppBar(
         title: const Text('Apps to guard'),
         bottom: PreferredSize(
-          preferredSize: const Size.fromHeight(56),
-          child: Padding(
-            padding: const EdgeInsets.fromLTRB(16, 0, 16, 10),
-            child: TextField(
-              decoration: InputDecoration(
-                hintText: sl(context, 'Search apps'),
-                hintStyle: TextStyle(color: AppColors.textReadable),
-                prefixIcon: Icon(Icons.search),
-                filled: true,
-                isDense: true,
+          preferredSize: const Size.fromHeight(96),
+          child: Column(
+            children: [
+              Padding(
+                padding: const EdgeInsets.fromLTRB(16, 0, 16, 8),
+                child: Text(
+                  'Choose which apps to pause at prayer time.',
+                  textAlign: TextAlign.center,
+                  style: TextStyle(
+                    fontSize: 13,
+                    color: AppColors.textReadable,
+                  ),
+                ),
               ),
-              onChanged: (v) => setState(() => _query = v.toLowerCase()),
-            ),
+              Padding(
+                padding: const EdgeInsets.fromLTRB(16, 0, 16, 10),
+                child: TextField(
+                  decoration: InputDecoration(
+                    hintText: sl(context, 'Search apps'),
+                    hintStyle: TextStyle(color: AppColors.textReadable),
+                    prefixIcon: Icon(Icons.search),
+                    filled: true,
+                    isDense: true,
+                  ),
+                  onChanged: (v) => setState(() => _query = v.toLowerCase()),
+                ),
+              ),
+            ],
           ),
         ),
       ),
@@ -121,14 +138,24 @@ class _AppGuardScreenState extends State<AppGuardScreen> {
                         itemCount: apps.length,
                         itemBuilder: (context, index) {
                           final app = apps[index];
+                          final checked = _selected.contains(app.package);
                           return CheckboxListTile(
-                            title: m.Text(app.label),
-                            subtitle: m.Text(
-                              app.package,
-                              style: const TextStyle(fontSize: 11),
+                            contentPadding: const EdgeInsets.symmetric(
+                              horizontal: 12,
                             ),
-                            value: _selected.contains(app.package),
-                            onChanged: (v) => _toggle(app.package, v ?? false),
+                            visualDensity: VisualDensity.compact,
+                            controlAffinity: ListTileControlAffinity.trailing,
+                            secondary: _GuardAppIcon(
+                              package: app.package,
+                              letter: app.label,
+                            ),
+                            title: m.Text(
+                              app.label,
+                              maxLines: 1,
+                              overflow: TextOverflow.ellipsis,
+                            ),
+                            value: checked,
+                            onChanged: (_) => _toggle(app.package, !checked),
                           );
                         },
                       ),
@@ -162,10 +189,8 @@ class _PresetBar extends StatelessWidget {
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
           Text(
-            selectedCount == 0
-                ? 'Quick pick — or tick apps below'
-                : '$selectedCount selected — quick pick still replaces the list',
-            style: TextStyle(fontSize: 12, color: Theme.of(context).hintColor),
+            'Quick pick — or tick apps below',
+            style: TextStyle(fontSize: 12, color: AppColors.textReadable),
           ),
           const SizedBox(height: 8),
           Wrap(
@@ -173,14 +198,27 @@ class _PresetBar extends StatelessWidget {
             runSpacing: 8,
             children: [
               ActionChip(
+                avatar: const Icon(Icons.public, size: 18),
+                label: const Text('Social & entertainment'),
+                onPressed: onBlockSocial,
+              ),
+              ActionChip(
                 avatar: const Icon(Icons.block, size: 18),
                 label: const Text('All except calls & messages'),
                 onPressed: onBlockAllExceptMessaging,
               ),
-              ActionChip(
-                avatar: const Icon(Icons.public, size: 18),
-                label: const Text('Social & entertainment'),
-                onPressed: onBlockSocial,
+            ],
+          ),
+          const SizedBox(height: 8),
+          Row(
+            children: [
+              Expanded(
+                child: Text(
+                  selectedCount == 1
+                      ? '1 app selected'
+                      : '$selectedCount apps selected',
+                  style: TextStyle(fontSize: 13, color: AppColors.textPrimary),
+                ),
               ),
               ActionChip(
                 avatar: const Icon(Icons.clear_all, size: 18),
@@ -190,6 +228,71 @@ class _PresetBar extends StatelessWidget {
             ],
           ),
         ],
+      ),
+    );
+  }
+}
+
+/// Launcher icon for one installed app. The whole picker row stays
+/// tappable; this only paints the picture.
+class _GuardAppIcon extends StatefulWidget {
+  const _GuardAppIcon({required this.package, required this.letter});
+
+  final String package;
+  final String letter;
+
+  @override
+  State<_GuardAppIcon> createState() => _GuardAppIconState();
+}
+
+class _GuardAppIconState extends State<_GuardAppIcon> {
+  Uint8List? _bytes;
+
+  @override
+  void initState() {
+    super.initState();
+    _load();
+  }
+
+  Future<void> _load() async {
+    final bytes = await AppGuardService().appIcon(widget.package);
+    if (!mounted) return;
+    setState(() => _bytes = bytes);
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    const size = 36.0;
+    final bytes = _bytes;
+    if (bytes != null && bytes.isNotEmpty) {
+      return ClipRRect(
+        borderRadius: BorderRadius.circular(8),
+        child: Image.memory(
+          bytes,
+          width: size,
+          height: size,
+          gaplessPlayback: true,
+          filterQuality: FilterQuality.medium,
+        ),
+      );
+    }
+    final trimmed = widget.letter.trim();
+    final mark = trimmed.isEmpty ? '?' : trimmed[0].toUpperCase();
+    return Container(
+      width: size,
+      height: size,
+      alignment: Alignment.center,
+      decoration: BoxDecoration(
+        color: AppColors.surfaceRaised,
+        borderRadius: BorderRadius.circular(8),
+        border: Border.all(color: AppColors.border),
+      ),
+      child: m.Text(
+        mark,
+        style: TextStyle(
+          fontWeight: FontWeight.w600,
+          color: AppColors.textPrimary,
+        ),
       ),
     );
   }

@@ -12,6 +12,7 @@ import '../../core/providers/part_provider.dart';
 import '../../core/theme/app_colors.dart';
 import '../../core/utils/system_insets.dart';
 import '../../l10n/app_strings.dart';
+import '../salah/navigation.dart' show rememberShellTab;
 import '../tour/app_tour.dart';
 
 class AppShell extends ConsumerWidget {
@@ -128,18 +129,23 @@ class AppShell extends ConsumerWidget {
                         // a plan.
                         switch (i) {
                           case 0:
+                            rememberShellTab('/salah');
                             context.go('/salah');
                             break;
                           case 1:
+                            rememberShellTab('/quran');
                             context.go('/quran');
                             break;
                           case 2:
+                            rememberShellTab('/dua');
                             context.go('/dua');
                             break;
                           case 3:
+                            rememberShellTab('/course');
                             context.go('/course');
                             break;
                           case 4:
+                            rememberShellTab('/account');
                             context.go('/account');
                             break;
                         }

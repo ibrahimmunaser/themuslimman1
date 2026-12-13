@@ -14,9 +14,8 @@ import 'full_quran_screen.dart';
 import 'juz_reader_screen.dart';
 import 'surah_reader_screen.dart';
 
-/// Central Quran hub: daily goal with progress, weekly habit tracker,
-/// stats dashboard (Today / This Week / All Time), continue-reading
-/// shortcut, quick-access surah chips, and browse by surah or juz.
+/// Central Quran hub: continue reading, daily goal, weekly streak,
+/// progress on request, quick-access surah chips, and browse by surah or juz.
 class QuranHubScreen extends StatefulWidget {
   const QuranHubScreen({super.key});
 
@@ -61,6 +60,9 @@ class _QuranHubScreenState extends State<QuranHubScreen> {
   QuranStats _statsAll = const QuranStats();
   int _statsTab = 0;
   bool _browseByJuz = false;
+  bool _showStats = false;
+  bool _progressReady = false;
+  QuranPosition? _lastRead;
 
   @override
   void initState() {
@@ -104,6 +106,7 @@ class _QuranHubScreenState extends State<QuranHubScreen> {
     final all = await _progress.statsFor(QuranStatsPeriod.allTime);
     final weekly = await _progress.weeklyActivity();
     final recent = await _progress.getRecent();
+    final last = await _progress.getLastRead();
     if (!mounted) return;
     setState(() {
       _dailyGoal = goal;
@@ -113,6 +116,8 @@ class _QuranHubScreenState extends State<QuranHubScreen> {
       _readToday = today.versesRead;
       _weeklyActivity = weekly;
       _recent = recent;
+      _lastRead = last;
+      _progressReady = true;
     });
   }
 
@@ -253,14 +258,20 @@ class _QuranHubScreenState extends State<QuranHubScreen> {
               padding: const EdgeInsets.fromLTRB(16, 14, 16, 0),
               sliver: SliverList(
                 delegate: SliverChildListDelegate([
+                  _buildContinueCard(),
+                  const SizedBox(height: 14),
                   KeyedSubtree(
                     key: AppTourTargets.quranGoal,
                     child: _buildGoalCard(),
                   ),
                   const SizedBox(height: 14),
                   _buildWeeklyTracker(),
-                  const SizedBox(height: 14),
-                  _buildStatsCard(),
+                  const SizedBox(height: 4),
+                  _buildProgressToggle(),
+                  if (_showStats) ...[
+                    const SizedBox(height: 8),
+                    _buildStatsCard(),
+                  ],
                   const SizedBox(height: 14),
                   KeyedSubtree(
                     key: AppTourTargets.quranLibrary,
@@ -316,6 +327,74 @@ class _QuranHubScreenState extends State<QuranHubScreen> {
             SliverPadding(
               padding: const EdgeInsets.fromLTRB(16, 0, 16, 28),
               sliver: _browseByJuz ? _juzSliver() : _surahSliver(),
+            ),
+          ],
+        ),
+      ),
+    );
+  }
+
+  Widget _buildContinueCard() {
+    final last = _lastRead;
+    final lang = quranLang(context);
+    final ready = _progressReady;
+    final title = !ready
+        ? ''
+        : last == null
+        ? qc(context, 'startReading')
+        : qc(context, 'continueReading');
+    final subtitle = !ready || last == null
+        ? null
+        : qc(context, 'continuePlace', {
+            'name': surahNameFor(last.surah, lang, last.surahName),
+            'n': last.verse,
+          });
+    return Card(
+      margin: EdgeInsets.zero,
+      shape: RoundedRectangleBorder(
+        borderRadius: BorderRadius.circular(16),
+        side: BorderSide(color: AppColors.gold),
+      ),
+      child: ListTile(
+        onTap: !ready
+            ? null
+            : () => last == null
+                  ? _openReader(1)
+                  : _openReader(last.surah, verse: last.verse),
+        leading: CircleAvatar(
+          backgroundColor: AppColors.gold,
+          child: Icon(Icons.menu_book_rounded, color: AppColors.onGold),
+        ),
+        title: Text(
+          title,
+          style: const TextStyle(fontWeight: FontWeight.w700, fontSize: 16),
+        ),
+        subtitle: subtitle == null ? null : Text(subtitle),
+        trailing: Icon(Icons.chevron_right, color: AppColors.gold),
+      ),
+    );
+  }
+
+  Widget _buildProgressToggle() {
+    return InkWell(
+      onTap: () => setState(() => _showStats = !_showStats),
+      borderRadius: BorderRadius.circular(12),
+      child: Padding(
+        padding: const EdgeInsets.symmetric(vertical: 12),
+        child: Row(
+          children: [
+            Text(
+              qc(context, 'viewProgress'),
+              style: TextStyle(
+                color: AppColors.gold,
+                fontWeight: FontWeight.w700,
+                fontSize: 15,
+              ),
+            ),
+            const Spacer(),
+            Icon(
+              _showStats ? Icons.expand_less : Icons.expand_more,
+              color: AppColors.gold,
             ),
           ],
         ),
@@ -672,7 +751,7 @@ class _QuranHubScreenState extends State<QuranHubScreen> {
   Widget _buildQuickAccessChips() {
     return Wrap(
       spacing: 8,
-      runSpacing: 8,
+      runSpacing: 4,
       children: [
         for (final (number, name) in _quickAccess)
           ActionChip(

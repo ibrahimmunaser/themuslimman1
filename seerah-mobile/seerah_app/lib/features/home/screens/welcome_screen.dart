@@ -197,40 +197,6 @@ class _WelcomeScreenState extends ConsumerState<WelcomeScreen> {
                   child: Column(
                     crossAxisAlignment: CrossAxisAlignment.stretch,
                     children: [
-                      // ── Hero ──────────────────────────────────────────────
-                      Center(
-                        child:
-                            Container(
-                                  padding: const EdgeInsets.symmetric(
-                                    horizontal: 14,
-                                    vertical: 6,
-                                  ),
-                                  decoration: BoxDecoration(
-                                    color: AppColors.goldFaded,
-                                    borderRadius: BorderRadius.circular(20),
-                                    border: Border.all(
-                                      color: AppColors.gold.withValues(
-                                        alpha: 0.4,
-                                      ),
-                                    ),
-                                  ),
-                                  child: Text(
-                                    t(lang, 'welcomeCourseHeadline'),
-                                    style: TextStyle(
-                                      color: AppColors.goldText,
-                                      fontSize: 12,
-                                      fontWeight: FontWeight.w700,
-                                      letterSpacing: 0.3,
-                                    ),
-                                  ),
-                                )
-                                .animate()
-                                .fadeIn(duration: 500.ms)
-                                .slideY(begin: 0.2, end: 0),
-                      ),
-
-                      const SizedBox(height: 18),
-
                       Text(
                             t(lang, 'welcomeTagline'),
                             textAlign: TextAlign.center,
@@ -246,19 +212,7 @@ class _WelcomeScreenState extends ConsumerState<WelcomeScreen> {
                           .fadeIn(duration: 500.ms)
                           .slideY(begin: 0.15, end: 0),
 
-                      const SizedBox(height: 12),
-
-                      Text(
-                        t(lang, 'welcomeSubtext'),
-                        textAlign: TextAlign.center,
-                        style: TextStyle(
-                          color: AppColors.textSecondary,
-                          fontSize: 14,
-                          height: 1.55,
-                        ),
-                      ).animate(delay: 130.ms).fadeIn(duration: 500.ms),
-
-                      const SizedBox(height: 28),
+                      const SizedBox(height: 20),
 
                       // ── Feature highlights ────────────────────────────────
                       Column(
@@ -306,26 +260,41 @@ class _WelcomeScreenState extends ConsumerState<WelcomeScreen> {
                           onPressed: () {
                             HapticFeedback.mediumImpact();
                             context.push(
-                              '/part/${AppConstants.kFreePartNumber}',
+                              '/part/${AppConstants.kFreePartNumber}?tab=video',
                             );
                           },
                           style: ElevatedButton.styleFrom(
                             backgroundColor: AppColors.gold,
                             foregroundColor: AppColors.onGold,
-                            padding: const EdgeInsets.symmetric(vertical: 17),
+                            padding: const EdgeInsets.symmetric(vertical: 12),
                             shape: RoundedRectangleBorder(
                               borderRadius: BorderRadius.circular(14),
                             ),
                             elevation: 0,
                             shadowColor: Colors.transparent,
                           ),
-                          child: Text(
-                            t(lang, 'welcomeStartFree'),
-                            style: const TextStyle(
-                              fontSize: 17,
-                              fontWeight: FontWeight.w700,
-                              letterSpacing: 0.1,
-                            ),
+                          child: Column(
+                            children: [
+                              Text(
+                                t(lang, 'welcomeStartFree'),
+                                style: const TextStyle(
+                                  fontSize: 17,
+                                  fontWeight: FontWeight.w700,
+                                  letterSpacing: 0.1,
+                                ),
+                              ),
+                              const SizedBox(height: 2),
+                              Text(
+                                t(lang, 'welcomeFreePart'),
+                                style: TextStyle(
+                                  fontSize: 13,
+                                  fontWeight: FontWeight.w600,
+                                  color: AppColors.onGold.withValues(
+                                    alpha: 0.85,
+                                  ),
+                                ),
+                              ),
+                            ],
                           ),
                         )
                         .animate(delay: 240.ms)
@@ -480,11 +449,6 @@ class _FeatureRow extends StatelessWidget {
                 ),
               ],
             ),
-          ),
-          Icon(
-            Icons.check_circle_rounded,
-            size: 16,
-            color: color.withValues(alpha: 0.7),
           ),
         ],
       ),

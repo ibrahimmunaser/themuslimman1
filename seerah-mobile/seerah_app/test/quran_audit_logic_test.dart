@@ -86,8 +86,8 @@ void main() {
       expect(quranWeekdayLetters('en'), ['M', 'T', 'W', 'T', 'F', 'S', 'S']);
     });
 
-    test('there are 71 keys and none is blank in any language', () {
-      expect(keys.length, 71);
+    test('there are 74 keys and none is blank in any language', () {
+      expect(keys.length, 74);
       for (final lang in langs) {
         for (final k in keys) {
           final text = tq(lang, k);

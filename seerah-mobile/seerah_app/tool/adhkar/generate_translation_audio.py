@@ -222,7 +222,9 @@ def cmd_verify(args):
 
 
 def main():
+    global SOURCE
     p = argparse.ArgumentParser()
+    p.add_argument('--source')
     sub = p.add_subparsers(dest='cmd', required=True)
     g = sub.add_parser('gen')
     g.add_argument('--langs')
@@ -236,6 +238,8 @@ def main():
     v.add_argument('--only')
     v.add_argument('--dir')
     args = p.parse_args()
+    if args.source:
+        SOURCE = os.path.join(ROOT, args.source)
     if args.cmd == 'gen':
         cmd_gen(args)
     else:

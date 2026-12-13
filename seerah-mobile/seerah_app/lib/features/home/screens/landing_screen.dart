@@ -14,9 +14,10 @@ import '../../../core/widgets/guest_website_access_sheet.dart';
 import '../../../core/widgets/legal_web_screen.dart';
 import '../../../core/widgets/subscription_legal_text.dart';
 import '../../../core/widgets/ui_kit.dart';
-import '../../../core/utils/refund_copy.dart';
 import '../../../core/utils/system_insets.dart';
 import '../../../l10n/app_strings.dart';
+import '../../pricing/plan_price_hint.dart';
+import '../../pricing/widgets/paywall_verse.dart';
 
 // ── Plan model ────────────────────────────────────────────────────────────────
 
@@ -51,17 +52,8 @@ class _Plan {
 // Individual Monthly ($1.99/mo). Family is no longer sold going forward
 // (existing purchasers keep their access/entitlements as-is).
 //
-// Lifetime is listed first ("Keep Forever"). Monthly carries "Popular".
+// Monthly is the default offer. Lifetime is the one-time alternative.
 const _plans = [
-  _Plan(
-    id: PlanId.individualLifetime,
-    iapId: AppConstants.iapLifetimeIndividual,
-    nameKey: 'planLifetime',
-    descriptionKey: 'lifetimeAccessCaption',
-    periodKey: 'onceSuffix',
-    badgeKey: 'recommended',
-    isRecommended: true,
-  ),
   _Plan(
     id: PlanId.individualMonthly,
     iapId: AppConstants.iapMonthlyIndividual,
@@ -69,7 +61,15 @@ const _plans = [
     descriptionKey: 'cancelAnytime',
     periodKey: 'perMonth',
     badgeKey: 'mostPopular',
-    isRecommended: false,
+    isRecommended: true,
+  ),
+  _Plan(
+    id: PlanId.individualLifetime,
+    iapId: AppConstants.iapLifetimeIndividual,
+    nameKey: 'planLifetime',
+    descriptionKey: 'lifetimeAccessCaption',
+    periodKey: 'onceSuffix',
+    badgeKey: 'recommended',
   ),
 ];
 
@@ -114,18 +114,6 @@ class _LandingScreenState extends ConsumerState<LandingScreen> {
   /// showing a hardcoded US dollar amount.
   String? _price(IAPState iap, _Plan plan) {
     return iap.productForPlan(plan.iapId)?.price;
-  }
-
-  /// "Cheaper than a cup of coffee" under the monthly price — shown in
-  /// every supported language, not tied to any specific price point. The
-  /// monthly plan is flat-priced worldwide at roughly a dollar or two in
-  /// local terms, so the comparison holds regardless of store/currency;
-  /// it only needs the monthly plan's price to have actually loaded, so
-  /// it never appears floating above an empty price placeholder. See the
-  /// matching helper in pricing_screen.dart.
-  bool _showCoffeeNote(IAPState iap, _Plan plan) {
-    if (plan.id != PlanId.individualMonthly) return false;
-    return iap.productForPlan(plan.iapId) != null;
   }
 
   Future<void> _buyPlan(IAPState iap, _Plan plan) async {
@@ -382,29 +370,15 @@ class _LandingScreenState extends ConsumerState<LandingScreen> {
                       // Prophet's ﷺ life, in order.") instead of the
                       // generic "Choose your plan" label, and states the
                       // product before the price/legal text below.
-                      child: Column(
-                        crossAxisAlignment: CrossAxisAlignment.start,
-                        children: [
-                          Text(
-                            t(lang, 'planHeadline'),
-                            style: TextStyle(
-                              color: AppColors.textPrimary,
-                              fontSize: 20,
-                              fontWeight: FontWeight.w800,
-                              letterSpacing: -0.3,
-                              height: 1.2,
-                            ),
-                          ),
-                          const SizedBox(height: 4),
-                          Text(
-                            t(lang, 'planScreenSubtitle'),
-                            style: TextStyle(
-                              color: AppColors.textSecondary,
-                              fontSize: 13.5,
-                              height: 1.4,
-                            ),
-                          ),
-                        ],
+                      child: Text(
+                        t(lang, 'planHeadline'),
+                        style: TextStyle(
+                          color: AppColors.textPrimary,
+                          fontSize: 18,
+                          fontWeight: FontWeight.w800,
+                          letterSpacing: -0.3,
+                          height: 1.2,
+                        ),
                       ),
                     ),
                   ],
@@ -423,6 +397,8 @@ class _LandingScreenState extends ConsumerState<LandingScreen> {
                   child: Column(
                     crossAxisAlignment: CrossAxisAlignment.stretch,
                     children: [
+                      PaywallVerse(lang: lang),
+
                       // ── Recovery banner — legacy unlinked purchase(s) ───────
                       if (showRecovery) ...[
                         PendingPurchaseRecoveryBanner(
@@ -464,7 +440,11 @@ class _LandingScreenState extends ConsumerState<LandingScreen> {
                           plan: plan,
                           lang: lang,
                           price: _price(iap, plan),
-                          showCoffeeNote: _showCoffeeNote(iap, plan),
+                          hint: paywallPlanHint(
+                            lang: lang,
+                            lifetime: plan.id == PlanId.individualLifetime,
+                            product: iap.productForPlan(plan.iapId),
+                          ),
                           selected: _selectedPlanId == plan.id,
                           enabled: !busy && !hasAccess,
                           onTap: () =>
@@ -516,33 +496,10 @@ class _LandingScreenState extends ConsumerState<LandingScreen> {
                         ),
                       ),
 
-                      const SizedBox(height: 16),
-
-                      // ── Trust badges ───────────────────────────────────────
-                      // Kept to facts true for every plan on offer (refund,
-                      // instant access) — a blanket "One-time payment" pill
-                      // no longer belongs here now that Monthly is also sold.
-                      Wrap(
-                        alignment: WrapAlignment.center,
-                        spacing: 8,
-                        runSpacing: 8,
-                        children: [
-                          _TrustBadge(
-                            icon: Icons.shield_outlined,
-                            label: refundBadgeText(lang),
-                          ),
-                          _TrustBadge(
-                            icon: Icons.flash_on_rounded,
-                            label: t(lang, 'instantAccess'),
-                          ),
-                        ],
-                      ),
-
                       const SizedBox(height: 14),
 
-                      // Apple 3.1.2(c): condensed auto-renewal disclosure right
-                      // under the Buy buttons, in the viewport before any
-                      // scrolling — the full version further down repeats it.
+                      // Apple 3.1.2(c): the auto-renewal disclosure sits once,
+                      // directly under the purchase button.
                       SubscriptionLegalText(
                         compact: true,
                         onOpenUrl: (url) {
@@ -554,7 +511,16 @@ class _LandingScreenState extends ConsumerState<LandingScreen> {
                         },
                       ),
 
-                      const SizedBox(height: 24),
+                      const SizedBox(height: 16),
+
+                      _FreeLessonLink(
+                        lang: lang,
+                        onWatch: () => context.pushReplacement(
+                          '/part/${AppConstants.kFreePartNumber}?tab=video',
+                        ),
+                      ),
+
+                      const SizedBox(height: 20),
 
                       // ── What's included ───────────────────────────────────
                       Container(
@@ -642,131 +608,60 @@ class _LandingScreenState extends ConsumerState<LandingScreen> {
                         ),
                       ),
 
-                      const SizedBox(height: 20),
+                      const SizedBox(height: 8),
 
-                      // ── Free part preview ────────────────────────────────────
-                      _Part1PreviewSection(
-                        lang: lang,
-                        // pushReplacement (not push) — this and the free
-                        // part's "Unlock full access" CTA form a two-screen
-                        // loop; a plain push here would grow the back stack
-                        // forever if a logged-out user bounces between the two.
-                        onWatch: () => context.pushReplacement(
-                          '/part/${AppConstants.kFreePartNumber}',
+                      TextButton(
+                        onPressed: busy
+                            ? null
+                            : () async {
+                                final ready = await ref
+                                    .read(authProvider.notifier)
+                                    .ensureSession();
+                                if (!ready ||
+                                    !ref.read(authProvider).isLoggedIn ||
+                                    !mounted) {
+                                  return;
+                                }
+                                ref.read(iapProvider.notifier).restorePurchases();
+                              },
+                        style: TextButton.styleFrom(
+                          foregroundColor: AppColors.textReadable,
+                          minimumSize: const Size(48, 44),
+                        ),
+                        child: Text(
+                          t(lang, 'restorePurchases'),
+                          style: const TextStyle(fontSize: 13),
                         ),
                       ),
-
-                      const SizedBox(height: 20),
-
-                      // ── Bottom actions ────────────────────────────────────
-                      Container(
-                        padding: const EdgeInsets.fromLTRB(16, 16, 16, 12),
-                        decoration: BoxDecoration(
-                          borderRadius: BorderRadius.circular(14),
-                          border: Border.all(color: AppColors.gold, width: 1),
+                      TextButton(
+                        // go, not push. This page sits on top of the tab
+                        // shell. Pushing /login tries to add that shell a
+                        // second time and the navigator crashes.
+                        onPressed: () => context.go('/login'),
+                        style: TextButton.styleFrom(
+                          foregroundColor: AppColors.textReadable,
+                          minimumSize: const Size(48, 44),
                         ),
-                        child: Column(
-                          children: [
-                            Text(
-                              t(lang, 'noAccountRequired'),
-                              textAlign: TextAlign.center,
-                              style: TextStyle(
-                                color: AppColors.textReadable,
-                                fontSize: 12.5,
-                                height: 1.4,
+                        child: Text.rich(
+                          TextSpan(
+                            style: TextStyle(
+                              fontSize: 13,
+                              color: AppColors.textReadable,
+                            ),
+                            children: [
+                              TextSpan(
+                                text: '${t(lang, 'alreadyLearningPrompt')} ',
                               ),
-                            ),
-                            const SizedBox(height: 10),
-                            // A single, compact row reads as one cohesive "secondary
-                            // actions" group instead of two full-width links floating
-                            // one under the other with no visual relationship. Wrap
-                            // (not Row) lets the sign-in link — notably longer in
-                            // some languages — drop to its own line instead of
-                            // overflowing on narrow screens.
-                            Wrap(
-                              alignment: WrapAlignment.center,
-                              crossAxisAlignment: WrapCrossAlignment.center,
-                              children: [
-                                SizedBox(
-                                  width: double.infinity,
-                                  child: OutlinedButton.icon(
-                                    onPressed: busy
-                                        ? null
-                                        : () async {
-                                            final ready = await ref
-                                                .read(authProvider.notifier)
-                                                .ensureSession();
-                                            if (!ready ||
-                                                !ref
-                                                    .read(authProvider)
-                                                    .isLoggedIn ||
-                                                !mounted) {
-                                              return;
-                                            }
-                                            ref
-                                                .read(iapProvider.notifier)
-                                                .restorePurchases();
-                                          },
-                                    icon: Icon(
-                                      Icons.restore_rounded,
-                                      color: AppColors.gold,
-                                    ),
-                                    label: Text(t(lang, 'restorePurchases')),
-                                    style: OutlinedButton.styleFrom(
-                                      foregroundColor: AppColors.gold,
-                                      side: BorderSide(color: AppColors.gold),
-                                      minimumSize: const Size.fromHeight(48),
-                                    ),
-                                  ),
+                              TextSpan(
+                                text: t(lang, 'signIn'),
+                                style: TextStyle(
+                                  color: AppColors.goldText,
+                                  fontWeight: FontWeight.w700,
                                 ),
-                                TextButton(
-                                  // go, not push. This page sits on top of the
-                                  // tab shell. Pushing /login (a page inside that
-                                  // same shell) tries to add the shell a second
-                                  // time and the navigator crashes on the
-                                  // duplicate page key.
-                                  onPressed: () => context.go('/login'),
-                                  style: TextButton.styleFrom(
-                                    foregroundColor: AppColors.textReadable,
-                                  ),
-                                  child: Text.rich(
-                                    TextSpan(
-                                      style: TextStyle(
-                                        fontSize: 12,
-                                        color: AppColors.textReadable,
-                                      ),
-                                      children: [
-                                        TextSpan(
-                                          text:
-                                              '${t(lang, 'alreadyLearningPrompt')} ',
-                                        ),
-                                        TextSpan(
-                                          text: t(lang, 'signIn'),
-                                          style: TextStyle(
-                                            color: AppColors.goldText,
-                                            fontWeight: FontWeight.w700,
-                                          ),
-                                        ),
-                                      ],
-                                    ),
-                                    textAlign: TextAlign.center,
-                                  ),
-                                ),
-                              ],
-                            ),
-
-                            const SizedBox(height: 12),
-
-                            SubscriptionLegalText(
-                              onOpenUrl: (url) {
-                                Navigator.of(context).push(
-                                  MaterialPageRoute(
-                                    builder: (_) => LegalWebScreen(url: url),
-                                  ),
-                                );
-                              },
-                            ),
-                          ],
+                              ),
+                            ],
+                          ),
+                          textAlign: TextAlign.center,
                         ),
                       ),
 
@@ -799,10 +694,8 @@ class _PlanSelectRow extends StatelessWidget {
   /// comment (audit M-fallback-price). Renders a neutral placeholder
   /// instead of a stale hardcoded price in that window.
   final String? price;
+  final String? hint;
 
-  /// Indonesia-only (rupiah-priced offer) aside under the monthly price — see
-  /// [_LandingScreenState._showCoffeeNote].
-  final bool showCoffeeNote;
   final bool selected;
   final bool enabled;
   final VoidCallback onTap;
@@ -812,7 +705,7 @@ class _PlanSelectRow extends StatelessWidget {
     required this.plan,
     required this.lang,
     required this.price,
-    this.showCoffeeNote = false,
+    this.hint,
     required this.selected,
     required this.enabled,
     required this.onTap,
@@ -943,6 +836,19 @@ class _PlanSelectRow extends StatelessWidget {
                               fontSize: 12.5,
                             ),
                           ),
+                          if (hint != null) ...[
+                            const SizedBox(height: 2),
+                            Text(
+                              hint!,
+                              maxLines: 2,
+                              style: TextStyle(
+                                color: AppColors.gold,
+                                fontSize: 12,
+                                height: 1.25,
+                                fontWeight: FontWeight.w600,
+                              ),
+                            ),
+                          ],
                         ],
                       ),
                     ),
@@ -989,37 +895,6 @@ class _PlanSelectRow extends StatelessWidget {
                       ),
                   ],
                 ),
-                // Indonesia-only aside under the monthly price — full card
-                // width (not squeezed into the price column above), so a
-                // long line or larger text size just wraps onto another
-                // line instead of overflowing.
-                if (showCoffeeNote) ...[
-                  const SizedBox(height: 8),
-                  Padding(
-                    padding: const EdgeInsets.only(left: 32),
-                    child: Row(
-                      crossAxisAlignment: CrossAxisAlignment.start,
-                      children: [
-                        Icon(
-                          Icons.coffee_outlined,
-                          size: 14,
-                          color: AppColors.gold,
-                        ),
-                        const SizedBox(width: 6),
-                        Expanded(
-                          child: Text(
-                            t(lang, 'monthlyCoffeeComparison'),
-                            style: TextStyle(
-                              color: AppColors.textSecondary,
-                              fontSize: 12,
-                              height: 1.35,
-                            ),
-                          ),
-                        ),
-                      ],
-                    ),
-                  ),
-                ],
               ],
             ),
           ),
@@ -1029,119 +904,45 @@ class _PlanSelectRow extends StatelessWidget {
   }
 }
 
-/// Small pill badge used in a trust-signal row (refund policy, instant
-/// access, one-time payment) — visually distinct from the muted legal
-/// disclosure text that follows it, instead of both reading as one gray
-/// wall of fine print.
-class _TrustBadge extends StatelessWidget {
-  final IconData icon;
-  final String label;
-
-  const _TrustBadge({required this.icon, required this.label});
-
-  @override
-  Widget build(BuildContext context) {
-    return Container(
-      padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 6),
-      decoration: BoxDecoration(
-        color: AppColors.surface,
-        borderRadius: BorderRadius.circular(20),
-        border: Border.all(color: AppColors.gold, width: 1),
-      ),
-      child: Row(
-        mainAxisSize: MainAxisSize.min,
-        children: [
-          Icon(icon, size: 13, color: AppColors.gold),
-          const SizedBox(width: 5),
-          Flexible(
-            child: Text(
-              label,
-              style: TextStyle(
-                color: AppColors.textSecondary,
-                fontSize: 11.5,
-                fontWeight: FontWeight.w600,
-              ),
-            ),
-          ),
-        ],
-      ),
-    );
-  }
-}
-
-// ── Free part preview section ─────────────────────────────────────────────────
-
-class _Part1PreviewSection extends StatelessWidget {
+/// A quiet link under the purchase section. It is not a second buy button.
+class _FreeLessonLink extends StatelessWidget {
   final String lang;
   final VoidCallback onWatch;
 
-  const _Part1PreviewSection({required this.lang, required this.onWatch});
+  const _FreeLessonLink({required this.lang, required this.onWatch});
 
   @override
   Widget build(BuildContext context) {
-    return Material(
-      color: Colors.transparent,
-      child: InkWell(
-        onTap: () {
-          HapticFeedback.lightImpact();
-          onWatch();
-        },
-        borderRadius: BorderRadius.circular(16),
-        splashColor: AppColors.gold.withValues(alpha: 0.06),
-        child: Container(
-          padding: const EdgeInsets.all(16),
-          decoration: BoxDecoration(
-            color: AppColors.surface,
-            borderRadius: BorderRadius.circular(16),
-            border: Border.all(color: AppColors.border),
-          ),
-          child: Row(
-            children: [
-              Container(
-                width: 48,
-                height: 48,
-                decoration: BoxDecoration(
-                  color: AppColors.goldFaded,
-                  borderRadius: BorderRadius.circular(12),
-                  border: Border.all(
-                    color: AppColors.gold.withValues(alpha: 0.25),
-                  ),
-                ),
-                child: Icon(
-                  Icons.play_circle_outline_rounded,
-                  color: AppColors.gold,
-                  size: 26,
-                ),
+    return InkWell(
+      onTap: () {
+        HapticFeedback.lightImpact();
+        onWatch();
+      },
+      borderRadius: BorderRadius.circular(12),
+      child: Padding(
+        padding: const EdgeInsets.symmetric(vertical: 8),
+        child: Column(
+          children: [
+            Text(
+              t(lang, 'welcomeStartFree'),
+              textAlign: TextAlign.center,
+              style: TextStyle(
+                color: AppColors.goldText,
+                fontSize: 15,
+                fontWeight: FontWeight.w700,
               ),
-              const SizedBox(width: 14),
-              Expanded(
-                child: Column(
-                  crossAxisAlignment: CrossAxisAlignment.start,
-                  children: [
-                    Text(
-                      t(lang, 'part1AlwaysFree'),
-                      style: TextStyle(
-                        color: AppColors.textPrimary,
-                        fontWeight: FontWeight.w700,
-                        fontSize: 15,
-                      ),
-                    ),
-                    const SizedBox(height: 3),
-                    Text(
-                      t(lang, 'part1NoAccountNeeded'),
-                      style: TextStyle(
-                        color: AppColors.textSecondary,
-                        fontSize: 12.5,
-                        height: 1.4,
-                      ),
-                    ),
-                  ],
-                ),
+            ),
+            const SizedBox(height: 2),
+            Text(
+              t(lang, 'welcomeFreePart'),
+              textAlign: TextAlign.center,
+              style: TextStyle(
+                color: AppColors.textSecondary,
+                fontSize: 13,
+                height: 1.3,
               ),
-              const SizedBox(width: 8),
-              ForwardChevronIcon(color: AppColors.textReadable, size: 14),
-            ],
-          ),
+            ),
+          ],
         ),
       ),
     );

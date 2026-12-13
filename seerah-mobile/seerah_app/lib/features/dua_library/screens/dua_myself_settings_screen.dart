@@ -88,7 +88,6 @@ class _DuaMyselfSettingsScreenState
                             _ArabicSwitch(
                               value: _guidedArabic,
                               title: t(lang, 'duaMyselfIndividualArabic'),
-                              subtitle: t(lang, 'duaMyselfGuidedArabicHint'),
                               onChanged: (value) {
                                 setState(() => _guidedArabic = value);
                                 DuaMyselfStore.setIncludeArabic(value);
@@ -98,7 +97,6 @@ class _DuaMyselfSettingsScreenState
                               key: const ValueKey('dua-guided-transliteration'),
                               value: _guidedTranslit,
                               title: t(lang, 'duaMyselfShowTransliteration'),
-                              subtitle: t(lang, 'duaMyselfGuidedArabicHint'),
                               onChanged: (value) {
                                 setState(() => _guidedTranslit = value);
                                 DuaMyselfStore.setShowGuidedTransliteration(
@@ -129,10 +127,6 @@ class _DuaMyselfSettingsScreenState
                             _ArabicSwitch(
                               value: _arabic,
                               title: t(lang, 'duaMyselfIndividualArabic'),
-                              subtitle: t(
-                                lang,
-                                'duaMyselfIndividualArabicHint',
-                              ),
                               onChanged: (value) {
                                 setState(() => _arabic = value);
                                 DuaMyselfStore.setShowIndividualArabic(value);
@@ -144,10 +138,6 @@ class _DuaMyselfSettingsScreenState
                               ),
                               value: _translit,
                               title: t(lang, 'duaMyselfShowTransliteration'),
-                              subtitle: t(
-                                lang,
-                                'duaMyselfIndividualArabicHint',
-                              ),
                               onChanged: (value) {
                                 setState(() => _translit = value);
                                 DuaMyselfStore.setShowIndividualTransliteration(
@@ -184,31 +174,23 @@ class _ArabicSwitch extends StatelessWidget {
     super.key,
     required this.value,
     required this.title,
-    required this.subtitle,
     required this.onChanged,
   });
 
   final bool value;
   final String title;
-  final String subtitle;
   final ValueChanged<bool> onChanged;
 
   @override
   Widget build(BuildContext context) {
     return SwitchListTile(
       value: value,
-      activeThumbColor: AppColors.gold,
-      activeTrackColor: AppColors.gold.withValues(alpha: 0.45),
       title: Text(
         title,
         style: TextStyle(
           color: AppColors.textPrimary,
           fontWeight: FontWeight.w700,
         ),
-      ),
-      subtitle: Text(
-        subtitle,
-        style: TextStyle(color: AppColors.textSecondary, height: 1.35),
       ),
       onChanged: onChanged,
     );

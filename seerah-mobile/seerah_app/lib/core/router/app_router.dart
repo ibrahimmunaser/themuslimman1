@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart' hide Text;
+import 'package:flutter/services.dart';
 import 'package:seerah_app/core/widgets/localized_text.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
@@ -31,7 +32,11 @@ import '../../features/salah/salah_section.dart';
 import '../../features/salah/quran_section.dart';
 import '../../features/dua_library/screens/dua_library_home_screen.dart';
 import '../../features/salah/navigation.dart'
-    show rootNavigatorKey, salahNavigatorKey, quranNavigatorKey;
+    show
+        previousShellTab,
+        rootNavigatorKey,
+        salahNavigatorKey,
+        quranNavigatorKey;
 import '../data/parts_data.dart';
 
 /// Listens to auth state changes and notifies GoRouter to re-evaluate redirects.
@@ -107,7 +112,8 @@ final routerProvider = Provider<GoRouter>((ref) {
       // very first frame. The one-time marketing WelcomeScreen no longer
       // auto-shows here (it used to gate '/' on a fresh install, hiding the
       // bottom tabs behind a forced full-screen takeover); it's now only
-      // reached manually, e.g. Profile's "Welcome Tour". A signed-out/guest
+      // reached by opening /welcome directly. Account keeps one App tour.
+      // A signed-out/guest
       // user who taps the Seerah tab instead sees that same welcome content
       // inlined above the free-sample hub (see SeerahHubScreen) — still with
       // bottom tabs visible, which is the whole point of this change.
@@ -137,8 +143,8 @@ final routerProvider = Provider<GoRouter>((ref) {
       // (Apple 2.1(b) / 5.1.1(v)). Sending them to /dashboard mid-buy was
       // disposing the paywall before buy() ran. (/welcome has no equivalent
       // bounce: unlike /landing, it's never auto-shown, so a logged-in user
-      // can only land there deliberately — e.g. Profile's "Welcome Tour" —
-      // and should be allowed to see it.)
+      // can only land there by opening /welcome directly, and should be
+      // allowed to see it.)
       if (isLoggedIn && loc == '/landing' && authState.hasAccess) {
         return '/dashboard';
       }
@@ -295,56 +301,45 @@ final routerProvider = Provider<GoRouter>((ref) {
   );
 });
 
-/// Routes the phone's hardware/gesture back button into whichever of the
-/// Salah or Quran tabs' own nested [Navigator]s (`salahNavigatorKey`,
-/// `quranNavigatorKey` — see SalahSection/QuranSection) is currently a few
-/// screens deep, so back pops e.g. Settings -> Home instead of exiting the
-/// whole app.
+/// The phone's back button walks the screens the person actually opened,
+/// then leaves the app only from the first one.
 ///
-/// This can NOT be done with a plain [NavigatorPopHandler]/[PopScope] placed
-/// inside SalahSection/QuranSection themselves, even though that's the
-/// textbook pattern for a nested-Navigator-under-a-bottom-nav-bar. The
-/// reason is specific to go_router: `ShellRoute` builds its own internal
-/// Navigator for whichever GoRoute is active ("All ShellRoutes build a
-/// Navigator by default" — go_router's own docs), so there are actually
-/// *three* Navigators stacked here: go_router's root Navigator, go_router's
-/// ShellRoute-internal Navigator (wrapping `child`, i.e. SalahSection /
-/// QuranSection / etc.), and our own raw salahNavigatorKey/quranNavigatorKey
-/// Navigator nested inside that. When the system back button fires,
-/// go_router's `GoRouterDelegate.popRoute()` — not Flutter's normal
-/// Navigator.maybePop chain — decides which Navigator to call `maybePop()`
-/// on, by walking ONLY the Navigators *it* manages (root + any ShellRoute
-/// navigatorKey) and picking one only if its plain `canPop()` (just a
-/// stack-length check) is already true. Our raw nested Navigator is
-/// completely invisible to that walk, and the ShellRoute's own internal
-/// Navigator's `canPop()` is always false here (switching tabs uses `go()`,
-/// which replaces rather than pushes, so that Navigator only ever has one
-/// page) — so go_router always ends up calling `maybePop()` on the ROOT
-/// Navigator instead, whose current route is this ShellRoute's page. A
-/// PopScope registered any deeper (e.g. inside SalahSection) binds to the
-/// *wrong* ModalRoute and is simply never consulted.
-/// Placing the handler here, wrapping the ShellRoute.builder's own output,
-/// puts it on exactly the page go_router's root Navigator does consult.
-/// [NavigationNotification]s bubbling up from salahNavigatorKey/
-/// quranNavigatorKey still reach it correctly (every Navigator — including
-/// go_router's own ShellRoute-internal one — relays a merged notification
-/// from its descendants), so [NavigatorPopHandler] works fine as the
-/// mechanism; it just has to live at this outer layer, not the inner one.
+/// go_router's shell, and the Salah and Quran tabs, each keep their own
+/// navigator. A back press that only looked at the root navigator closed
+/// the whole app while those inner screens were still open. This handler
+/// sits on the shell page the root navigator consults, and pops the
+/// innermost stack that still has a previous screen.
 class _ShellBackHandler extends StatelessWidget {
   final Widget child;
   const _ShellBackHandler({required this.child});
 
   @override
   Widget build(BuildContext context) {
-    return NavigatorPopHandler(
-      onPopWithResult: (result) {
-        if (salahNavigatorKey.currentState?.canPop() ?? false) {
-          salahNavigatorKey.currentState!.maybePop(result);
+    return PopScope(
+      canPop: false,
+      onPopInvokedWithResult: (didPop, result) {
+        if (didPop) return;
+        final salah = salahNavigatorKey.currentState;
+        if (salah != null && salah.canPop()) {
+          salah.maybePop(result);
           return;
         }
-        if (quranNavigatorKey.currentState?.canPop() ?? false) {
-          quranNavigatorKey.currentState!.maybePop(result);
+        final quran = quranNavigatorKey.currentState;
+        if (quran != null && quran.canPop()) {
+          quran.maybePop(result);
+          return;
         }
+        final router = GoRouter.of(context);
+        if (router.canPop()) {
+          router.pop(result);
+          return;
+        }
+        final previousTab = previousShellTab();
+        if (previousTab != null) {
+          router.go(previousTab);
+          return;
+        }
+        SystemNavigator.pop();
       },
       child: child,
     );

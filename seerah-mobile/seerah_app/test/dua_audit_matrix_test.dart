@@ -32,7 +32,9 @@ import 'package:seerah_app/features/dua_library/screens/dua_entry_detail_screen.
 import 'package:seerah_app/features/dua_library/screens/dua_for_yourself_screen.dart';
 import 'package:seerah_app/features/dua_library/screens/dua_guided_screen.dart';
 import 'package:seerah_app/features/dua_library/screens/dua_library_home_screen.dart';
+import 'package:seerah_app/features/dua_library/data/evening_adhkar.dart';
 import 'package:seerah_app/features/dua_library/data/morning_adhkar.dart';
+import 'package:seerah_app/features/dua_library/screens/dua_evening_adhkar_screen.dart';
 import 'package:seerah_app/features/dua_library/screens/dua_morning_adhkar_screen.dart';
 import 'package:seerah_app/features/dua_library/screens/dua_morning_adhkar_settings_screen.dart';
 import 'package:seerah_app/features/dua_library/screens/dua_myself_everything_screen.dart';
@@ -118,9 +120,20 @@ Finder _key(String k) => find.byKey(ValueKey(k));
 
 /// Morning adhkar: every item's title, its Arabic, its count and a Listen
 /// button must be on the page.
-List<String> _verifyAdhkar(WidgetTester tester, String lang) => [
+List<String> _verifyAdhkar(WidgetTester tester, String lang) =>
+    _verifyAdhkarItems(tester, lang, kMorningAdhkar);
+
+/// Evening adhkar: same checks, over the Evening list.
+List<String> _verifyEveningAdhkar(WidgetTester tester, String lang) =>
+    _verifyAdhkarItems(tester, lang, kEveningAdhkar);
+
+List<String> _verifyAdhkarItems(
+  WidgetTester tester,
+  String lang,
+  List<AdhkarItem> items,
+) => [
   ..._found('adhkar intro', find.text(t(lang, 'adhkarIntro'))),
-  for (final item in kMorningAdhkar) ...[
+  for (final item in items) ...[
     ..._found('title ${item.id}', find.text(t(lang, item.titleKey))),
     for (final part in item.parts) ...[
       ..._found('arabic ${part.id}', _key('adhkar-arabic-${part.id}')),
@@ -275,6 +288,8 @@ void main() {
         ..._found('duas and dhikr', find.text(t(lang, 'duasAndDhikr'))),
         ..._found('names', find.text(t(lang, 'namesOfAllah'))),
         ..._found('tasbeeh', find.text(t(lang, 'tasbeehTitle'))),
+        ..._found('morning adhkar', find.text(t(lang, 'morningAdhkar'))),
+        ..._found('evening adhkar', find.text(t(lang, 'eveningAdhkar'))),
       ],
     ),
     DCase(
@@ -712,11 +727,7 @@ void main() {
       verify: (tt, lang) => [
         ..._found('everything', find.text(t(lang, 'duaMyselfEverything'))),
         ..._found('own words', find.text(t(lang, 'duaMyselfOwnWords'))),
-        ..._found('morning adhkar', find.text(t(lang, 'morningAdhkar'))),
-        ..._found(
-          'morning adhkar subtitle',
-          find.text(t(lang, 'morningAdhkarSubtitle')),
-        ),
+        ..._found('topics', find.text(t(lang, 'duaMyselfOrChoose'))),
         for (final topic in kDuaMyselfTopics)
           ..._found('topic ${topic.id}', find.text(t(lang, topic.titleKey))),
       ],
@@ -770,6 +781,68 @@ void main() {
       },
       verify: (tt, lang) => [
         ..._verifyAdhkar(tt, lang),
+        ..._found(
+          'playing state',
+          find.text(
+            '${t(lang, 'adhkarStop')} \u00b7 '
+            '${tv(lang, 'adhkarProgress', {'n': 1, 'total': 3})}',
+          ),
+        ),
+      ],
+    ),
+    DCase(
+      'dua_evening_adhkar',
+      (lang) => DuaEveningAdhkarScreen(player: FakeAdhkarPlayer()),
+      size: const Size(412, 40000),
+      verify: _verifyEveningAdhkar,
+    ),
+    DCase(
+      'dua_evening_adhkar_small_big_text',
+      (lang) => DuaEveningAdhkarScreen(player: FakeAdhkarPlayer()),
+      size: const Size(320, 60000),
+      textScale: 1.3,
+      verify: _verifyEveningAdhkar,
+    ),
+    DCase(
+      'dua_evening_adhkar_settings',
+      (lang) => const DuaMorningAdhkarSettingsScreen(
+        titleKey: 'eveningAdhkarSettings',
+      ),
+      size: _tall,
+      verify: (tt, lang) => [
+        ..._found('title', find.text(t(lang, 'eveningAdhkarSettings'))),
+        ..._found('play arabic', find.text(t(lang, 'adhkarOptPlayArabic'))),
+        if (lang != 'ar') ...[
+          ..._found('show own', find.text(t(lang, 'adhkarOptShowOwn'))),
+          ..._found('play own', find.text(t(lang, 'adhkarOptPlayOwn'))),
+        ],
+      ],
+    ),
+    DCase(
+      'dua_evening_adhkar_settings_small_big_text',
+      (lang) => const DuaMorningAdhkarSettingsScreen(
+        titleKey: 'eveningAdhkarSettings',
+      ),
+      size: const Size(320, 1800),
+      textScale: 1.3,
+      verify: (tt, lang) => [
+        ..._found('play arabic', find.text(t(lang, 'adhkarOptPlayArabic'))),
+        if (lang != 'ar')
+          ..._found('show own', find.text(t(lang, 'adhkarOptShowOwn'))),
+      ],
+    ),
+    DCase(
+      'dua_evening_adhkar_playing',
+      (lang) => DuaEveningAdhkarScreen(
+        player: FakeAdhkarPlayer(autoComplete: false),
+        gap: Duration.zero,
+      ),
+      size: const Size(412, 40000),
+      interact: (tt, lang) async {
+        await _tap(tt, _key('adhkar-play-radhitu'));
+      },
+      verify: (tt, lang) => [
+        ..._verifyEveningAdhkar(tt, lang),
         ..._found(
           'playing state',
           find.text(

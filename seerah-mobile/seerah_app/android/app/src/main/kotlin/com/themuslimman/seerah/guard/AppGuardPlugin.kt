@@ -5,11 +5,14 @@ import android.content.Context
 import android.content.Intent
 import android.content.pm.ApplicationInfo
 import android.content.pm.PackageManager
+import android.graphics.Bitmap
+import android.graphics.Canvas
 import android.net.Uri
 import android.os.Build
 import android.os.Process
 import android.provider.Settings
 import android.telecom.TelecomManager
+import java.io.ByteArrayOutputStream
 import androidx.annotation.NonNull
 import io.flutter.embedding.engine.plugins.FlutterPlugin
 import io.flutter.embedding.engine.plugins.activity.ActivityAware
@@ -27,19 +30,32 @@ import io.flutter.plugin.common.MethodChannel.Result
 class AppGuardPlugin : FlutterPlugin, MethodCallHandler, ActivityAware {
     companion object {
         const val CHANNEL = "com.themuslimman.seerah/app_guard"
+
+        private var channel: MethodChannel? = null
+
+        /// The main engine is already showing the prayer call. A second
+        /// engine only painted the green window.
+        fun dispatchGuardCall() {
+            try {
+                channel?.invokeMethod("onGuardCall", null)
+            } catch (e: Exception) {
+                android.util.Log.w("AppGuard", "Dart notify failed", e)
+            }
+        }
     }
 
-    private lateinit var channel: MethodChannel
     private lateinit var appContext: Context
 
     override fun onAttachedToEngine(binding: FlutterPlugin.FlutterPluginBinding) {
         appContext = binding.applicationContext
-        channel = MethodChannel(binding.binaryMessenger, CHANNEL)
-        channel.setMethodCallHandler(this)
+        val attached = MethodChannel(binding.binaryMessenger, CHANNEL)
+        channel = attached
+        attached.setMethodCallHandler(this)
     }
 
     override fun onDetachedFromEngine(binding: FlutterPlugin.FlutterPluginBinding) {
-        channel.setMethodCallHandler(null)
+        channel?.setMethodCallHandler(null)
+        channel = null
     }
 
     override fun onAttachedToActivity(binding: ActivityPluginBinding) {}
@@ -50,9 +66,6 @@ class AppGuardPlugin : FlutterPlugin, MethodCallHandler, ActivityAware {
     override fun onMethodCall(@NonNull call: MethodCall, @NonNull result: Result) {
         try {
             when (call.method) {
-                // See GuardFeature for why this can be false even on
-                // Android — temporarily, while Google's Foreground Service
-                // declaration review is pending.
                 "isAvailable" -> result.success(GuardFeature.ENABLED)
                 "hasUsageAccess" -> result.success(hasUsageAccess())
                 "requestUsageAccess" -> {
@@ -73,6 +86,42 @@ class AppGuardPlugin : FlutterPlugin, MethodCallHandler, ActivityAware {
                     result.success(null)
                 }
                 "getInstalledApps" -> result.success(installedApps())
+                "getAppIcon" -> {
+                    val pkg = call.argument<String>("package")
+                    result.success(if (pkg.isNullOrEmpty()) null else appIconPng(pkg))
+                }
+                "setDailyPrayerTimes" -> {
+                    val raw = (call.arguments as? Map<*, *>)?.get("times") as? List<*>
+                        ?: emptyList<Any>()
+                    val times = raw.mapNotNull { item ->
+                        val entry = item as? Map<*, *> ?: return@mapNotNull null
+                        val prayer = entry["prayer"] as? String ?: return@mapNotNull null
+                        val at = (entry["at"] as? Number)?.toLong() ?: return@mapNotNull null
+                        prayer to at
+                    }
+                    GuardPrefs.setDailyPrayerTimes(appContext, times)
+                    result.success(null)
+                }
+                "consumeGuardScreen" -> {
+                    val pending = GuardPrefs.consumePendingGuardScreen(appContext)
+                    result.success(
+                        pending?.let {
+                            mapOf("prayer" to it.first, "blockedPackage" to it.second)
+                        },
+                    )
+                }
+                "returnToGuardedApp" -> {
+                    val pkg = call.argument<String>("package") ?: ""
+                    if (pkg.isNotEmpty()) {
+                        AppGuardForegroundService.exemptPackageForCurrentWindow(pkg)
+                        val launch = appContext.packageManager.getLaunchIntentForPackage(pkg)
+                        if (launch != null) {
+                            launch.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
+                            appContext.startActivity(launch)
+                        }
+                    }
+                    result.success(null)
+                }
                 "setGuardEnabled" -> {
                     GuardPrefs.setEnabled(appContext, call.argument<Boolean>("enabled") ?: false)
                     result.success(null)
@@ -201,6 +250,24 @@ class AppGuardPlugin : FlutterPlugin, MethodCallHandler, ActivityAware {
             }
         } catch (_: Exception) {
             "other"
+        }
+    }
+
+    /** Small launcher icon for the picker. Null when the package has none. */
+    private fun appIconPng(packageName: String): ByteArray? {
+        return try {
+            val drawable = appContext.packageManager.getApplicationIcon(packageName)
+            val size = 144
+            val bitmap = Bitmap.createBitmap(size, size, Bitmap.Config.ARGB_8888)
+            val canvas = Canvas(bitmap)
+            drawable.setBounds(0, 0, size, size)
+            drawable.draw(canvas)
+            val out = ByteArrayOutputStream()
+            bitmap.compress(Bitmap.CompressFormat.PNG, 100, out)
+            bitmap.recycle()
+            out.toByteArray()
+        } catch (_: Exception) {
+            null
         }
     }
 }

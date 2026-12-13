@@ -90,6 +90,10 @@ class AppController extends ChangeNotifier with WidgetsBindingObserver {
   /// fires while the app is already visible.
   void Function(SalahPrayer prayer)? onPendingIncomingCall;
 
+  /// A guarded app was opened. Show the prayer call for [prayer] in the
+  /// main app. [blockedPackage] is returned to if they Decline.
+  void Function(SalahPrayer prayer, String blockedPackage)? onGuardScreen;
+
   /// Set by the app shell: called when a native direct-launch alarm
   /// (Android; see IncomingCallAlarmService) force-foregrounded the app for
   /// a du'a reminder with the full-screen takeover on, before the user
@@ -313,6 +317,9 @@ class AppController extends ChangeNotifier with WidgetsBindingObserver {
       notificationService.listenForPendingIncomingCall(() {
         unawaited(_checkPendingIncomingCall());
       });
+      appGuardService.listenForGuardCall(() {
+        unawaited(_checkPendingGuardScreen());
+      });
       _reliableCallScreenPermission = await notificationService
           .hasIncomingCallOverlayPermission();
       _fullScreenIntentPermitted = await notificationService
@@ -381,7 +388,22 @@ class AppController extends ChangeNotifier with WidgetsBindingObserver {
     // Android: a prayer may have entered (and force-launched the app — see
     // IncomingCallAlarmService) while this cold start was already underway.
     unawaited(_checkPendingIncomingCall());
+    unawaited(_checkPendingGuardScreen());
   }
+
+  Future<void> _checkPendingGuardScreen() async {
+    try {
+      final pending = await appGuardService.consumeGuardScreen();
+      if (pending == null) return;
+      onGuardScreen?.call(pending.prayer, pending.blockedPackage);
+    } catch (e) {
+      debugPrint('_checkPendingGuardScreen failed: $e');
+    }
+  }
+
+  /// Decline on a guard call returns to the app that was covered.
+  Future<void> returnFromGuard(String package) =>
+      appGuardService.returnToGuardedApp(package);
 
   /// Checks for a call recorded by the native direct-launch alarm — a
   /// prayer, or a du'a reminder with the full-screen takeover on — and, if
@@ -419,6 +441,7 @@ class AppController extends ChangeNotifier with WidgetsBindingObserver {
     // resumed — check before anything else so the call screen appears
     // immediately rather than after the recalculation work below.
     unawaited(_checkPendingIncomingCall());
+    unawaited(_checkPendingGuardScreen());
 
     // Picks up a grant/revoke of "Display over other apps" made while the
     // app was backgrounded (e.g. the user just came back from Settings),
@@ -670,6 +693,7 @@ class AppController extends ChangeNotifier with WidgetsBindingObserver {
         );
       }
       _nextReminder = schedulerService.nextScheduledReminder();
+      await _rememberGuardPrayerTimes();
     } else {
       _nextReminder = null;
     }
@@ -1431,9 +1455,8 @@ class AppController extends ChangeNotifier with WidgetsBindingObserver {
 
   /// Opens the "Display over other apps" system settings screen so the
   /// primary prayer alert can force-launch the "Allah is calling" screen
-  /// reliably. Distinct from [requestGuardOverlayPermission], which is for
-  /// the separate (currently disabled) App Guard feature's own overlay
-  /// permission grant.
+  /// reliably. Distinct from [requestGuardOverlayPermission], which is the
+  /// same system permission requested from the App Guard section.
   Future<void> requestCallScreenOverlayPermission() =>
       notificationService.requestIncomingCallOverlayPermission();
 
@@ -1458,30 +1481,20 @@ class AppController extends ChangeNotifier with WidgetsBindingObserver {
     notifyListeners();
   }
 
-  /// Reserved id for the manual "test it now" guard window below — outside
-  /// the range [LocalNotificationService.notificationIdFor] can ever
-  /// produce (always >= 0), so it can never collide with a real prayer's
-  /// scheduled window.
-  static const int _demoGuardWindowId = -1;
-
-  /// Arms a guard window starting in a few seconds, instead of waiting for
-  /// the next real prayer time — for recording the Play Console demo video
-  /// / general testing. Requires guard to already be on with apps chosen
-  /// and both permissions granted; returns false (and schedules nothing) if
-  /// not, so the caller can tell the user what's missing.
-  Future<bool> triggerGuardWindowForTesting() async {
-    if (!guardSupported || !guardEnabled || guardedPackages.isEmpty) {
-      return false;
-    }
-    if (!await appGuardService.hasAllPermissions()) {
-      return false;
-    }
-    await appGuardService.scheduleGuardWindow(
-      id: _demoGuardWindowId,
-      prayer: 'Test',
-      triggerAt: DateTime.now().add(const Duration(seconds: 5)),
+  /// Gives the block screen the five daily times, so it can name the prayer
+  /// in progress. Duha and Qiyam are left out on purpose.
+  Future<void> _rememberGuardPrayerTimes() async {
+    if (!guardSupported || !_settings.hasLocation) return;
+    final now = nowInUserZone();
+    final days = prayerTimeService.calculateRange(
+      _settings,
+      from: now.subtract(const Duration(days: 1)),
+      days: 3,
     );
-    return true;
+    final times = <MapEntry<SalahPrayer, DateTime>>[
+      for (final day in days) ...day.orderedEntries,
+    ];
+    await appGuardService.setDailyPrayerTimes(times);
   }
 
   // ---------------------------------------------------------- iOS app guard

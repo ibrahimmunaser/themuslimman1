@@ -140,6 +140,17 @@ void main() {
       },
     );
 
+    test('"In the name of Allah, nothing can cause harm" is verified in '
+        'all 15 languages, for both morning and evening adhkar', () {
+      final entry = duaEntryById('morning_evening_bismillah_protection')!;
+      final allCodes = kCourseLangOptions.map((o) => o.code).toSet();
+      expect(entry.verifiedLanguages, allCodes);
+      expect(
+        entry.subcategoryIds,
+        containsAll(['morning_adhkar', 'evening_adhkar']),
+      );
+    });
+
     test('morning_adhkar and evening_adhkar subcategories both have '
         'seeded content', () {
       expect(duaEntriesForSubcategory('morning_adhkar'), isNotEmpty);

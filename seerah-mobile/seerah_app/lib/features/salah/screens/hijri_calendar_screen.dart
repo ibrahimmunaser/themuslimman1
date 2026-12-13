@@ -102,7 +102,7 @@ class _HijriCalendarScreenState extends State<HijriCalendarScreen> {
       );
     }
     return MonthExportPage(
-      title: t(lang, 'monthHolyNights'),
+      title: t(lang, 'hijriCalendarTitle'),
       subtitle: '',
       rtl: rtl,
       footer: footer,
@@ -137,7 +137,7 @@ class _HijriCalendarScreenState extends State<HijriCalendarScreen> {
         padding: const EdgeInsets.fromLTRB(16, 0, 16, 28),
         children: [
           Text(
-            t(lang, _times ? 'monthGlance' : 'monthHolyNights'),
+            t(lang, _times ? 'monthGlance' : 'hijriCalendarTitle'),
             textAlign: TextAlign.center,
             style: TextStyle(
               color: AppColors.textPrimary,
@@ -366,6 +366,14 @@ List<HijriOccurrence> _occurrences(AppController controller) {
   ]..sort((a, b) => a.when.compareTo(b.when));
 }
 
+String _hijriAdjustLabel(String lang, int days) {
+  final key = days.abs() == 1 ? 'hijriAdjustDay' : 'hijriAdjustDays';
+  final text = tv(lang, key, {'n': days.abs()});
+  if (days > 0) return '+$text';
+  if (days < 0) return '-$text';
+  return text;
+}
+
 String _holidaySubtitle(String lang, HijriOccurrence item) {
   final occasion = item.occasion;
   final date = dateText(lang, item.when);
@@ -387,7 +395,10 @@ class _Holidays extends StatelessWidget {
     final now = controller.nowInUserZone();
     final today = DateTime(now.year, now.month, now.day);
     final occasions = _occurrences(controller);
-    final next = occasions.first;
+    final next = occasions.firstWhere(
+      (item) => item.occasion.countsDown,
+      orElse: () => occasions.first,
+    );
     final days = next.when.difference(today).inDays;
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
@@ -421,7 +432,7 @@ class _Holidays extends StatelessWidget {
           ),
         ),
         const SizedBox(height: 8),
-        for (final item in occasions)
+        for (final item in occasions) ...[
           ListTile(
             contentPadding: EdgeInsets.zero,
             title: Text(
@@ -436,6 +447,22 @@ class _Holidays extends StatelessWidget {
               style: TextStyle(color: AppColors.textSecondary),
             ),
           ),
+          if (item.occasion.nameKey == 'hijriLastTen')
+            ListTile(
+              contentPadding: EdgeInsets.zero,
+              title: Text(
+                t(lang, 'hijriSeekQadr'),
+                style: TextStyle(
+                  color: AppColors.textPrimary,
+                  fontWeight: FontWeight.w700,
+                ),
+              ),
+              subtitle: Text(
+                t(lang, 'hijriSeekQadrHint'),
+                style: TextStyle(color: AppColors.textSecondary),
+              ),
+            ),
+        ],
         const SizedBox(height: 8),
         Card(
           color: AppColors.card,
@@ -466,7 +493,7 @@ class _Holidays extends StatelessWidget {
                         ),
                 ),
                 Text(
-                  adjust > 0 ? '+$adjust' : '$adjust',
+                  _hijriAdjustLabel(lang, adjust),
                   textDirection: TextDirection.ltr,
                   style: TextStyle(
                     color: AppColors.textPrimary,

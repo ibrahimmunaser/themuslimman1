@@ -28,3 +28,21 @@ final GlobalKey<NavigatorState> rootNavigatorKey = GlobalKey<NavigatorState>();
 /// `routeObserver`) for the same reason as [salahNavigatorKey].
 final RouteObserver<ModalRoute<void>> salahRouteObserver =
     RouteObserver<ModalRoute<void>>();
+
+/// Tabs are opened with go(), which replaces the current page instead of
+/// stacking it. This list is the trail of tabs the person actually opened,
+/// so the phone's back button can return to the previous tab before it
+/// leaves the app.
+final List<String> shellTabHistory = <String>['/salah'];
+
+void rememberShellTab(String path) {
+  if (shellTabHistory.isNotEmpty && shellTabHistory.last == path) return;
+  shellTabHistory.add(path);
+}
+
+/// Removes the current tab and returns the one underneath, if any.
+String? previousShellTab() {
+  if (shellTabHistory.length < 2) return null;
+  shellTabHistory.removeLast();
+  return shellTabHistory.last;
+}

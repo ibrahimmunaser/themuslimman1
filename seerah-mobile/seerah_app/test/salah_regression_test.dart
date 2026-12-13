@@ -64,10 +64,10 @@ void main() {
       for (final theme in allThemes) {
         final problems = await _contrastProblems(
           tester,
-          const SettingsScreen(),
+          const TestRemindersScreen(),
           controller: FakeSalahController(makkahSettings),
           theme: theme,
-          size: const Size(412, 4200),
+          size: const Size(412, 1400),
         );
         final bad = problems
             .where((p) => prayers.any((n) => p.contains('"$n"')))
@@ -153,10 +153,10 @@ void main() {
       for (final theme in allThemes) {
         final settings = await _contrastProblems(
           tester,
-          const SettingsScreen(),
+          const TestRemindersScreen(),
           controller: FakeSalahController(makkahSettings),
           theme: theme,
-          size: const Size(412, 4200),
+          size: const Size(412, 1400),
         );
         expect(
           settings.where((p) => labels.any((n) => p.contains('"$n"'))),
@@ -194,10 +194,12 @@ void main() {
     );
     tester.takeException();
     final label = tester.getRect(find.text('Pengingat berikutnya'));
-    final value = tester.getRect(find.text('Tidak ada yang dijadwalkan'));
+    final value = tester.getRect(find.text('Tidak ada pengingat terjadwal'));
+    // Title and detail stack, so a long translation cannot run into the
+    // value on the same line.
     expect(
-      value.left - label.right,
-      greaterThanOrEqualTo(8),
+      value.top,
+      greaterThanOrEqualTo(label.bottom - 2),
       reason: 'label $label, value $value',
     );
   });

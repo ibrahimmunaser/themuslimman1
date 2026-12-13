@@ -34,10 +34,17 @@ const _amiriBundledFamily = 'Amiri Quran Gold';
 const _amiriAsset = 'assets/fonts/AmiriQuranGold.ttf';
 
 /// White vowel marks are already in the bundled face, matching the
-/// default theme's white letters.
+/// default theme's white letters. The family is still rebuilt for white,
+/// because the recitation marks need a brighter blue on a dark page.
 const _bundledVowelColor = 0xFFFFFFFF;
 
-final _amiriFamilies = <int, String>{_bundledVowelColor: _amiriBundledFamily};
+/// Palette entry 3 in the bundled face: a navy blue that disappears
+/// against a black page. Light letters get a brighter blue; dark letters
+/// (a light page) keep the navy, which stays readable there.
+const _brightRecitationBlue = 0xFF6EBEFF;
+const _deepRecitationBlue = 0xFF336699;
+
+final _amiriFamilies = <int, String>{};
 ByteData? _amiriSource;
 
 /// Family whose vowel marks match [color]. Falls back to the bundled face
@@ -48,7 +55,8 @@ String amiriQuranFamily(Color? color) {
 }
 
 /// Loads an Amiri Quran face whose vowel marks are [color], the same color
-/// as the letters. White is already bundled, so that call does no work.
+/// as the letters, and whose blue recitation marks are bright enough for
+/// that page.
 Future<void> ensureAmiriVowelColor(Color color) async {
   final key = color.toARGB32();
   if (_amiriFamilies.containsKey(key)) return;
@@ -60,8 +68,9 @@ Future<void> ensureAmiriVowelColor(Color color) async {
   _amiriFamilies[key] = family;
 }
 
-/// Palette entry 0 is the vowel marks, stored blue, green, red, alpha.
-void _paintVowelMarks(Uint8List bytes, int argb) {
+/// Palette entry 0 is the vowel marks. Entry 3 is the blue recitation
+/// marks. Both are stored blue, green, red, alpha.
+void _paintVowelMarks(Uint8List bytes, int letterArgb) {
   final data = ByteData.sublistView(bytes);
   final numTables = data.getUint16(4);
   var cpal = -1;
@@ -79,7 +88,20 @@ void _paintVowelMarks(Uint8List bytes, int argb) {
     }
   }
   if (cpal < 0) return;
-  final at = cpal + data.getUint32(cpal + 8);
+  final records = cpal + data.getUint32(cpal + 8);
+  _writePalette(data, records, letterArgb);
+  final r = (letterArgb >> 16) & 0xFF;
+  final g = (letterArgb >> 8) & 0xFF;
+  final b = letterArgb & 0xFF;
+  final lightLetters = 0.2126 * r + 0.7152 * g + 0.0722 * b >= 140;
+  _writePalette(
+    data,
+    records + 12,
+    lightLetters ? _brightRecitationBlue : _deepRecitationBlue,
+  );
+}
+
+void _writePalette(ByteData data, int at, int argb) {
   data.setUint8(at, argb & 0xFF);
   data.setUint8(at + 1, (argb >> 8) & 0xFF);
   data.setUint8(at + 2, (argb >> 16) & 0xFF);
@@ -339,7 +361,9 @@ class _Preview extends StatelessWidget {
         border: Border.all(color: AppColors.gold.withValues(alpha: 0.45)),
       ),
       child: Padding(
-        padding: const EdgeInsets.fromLTRB(14, 14, 14, 16),
+        // Extra room above the line so vowel marks are not cut off when
+        // Arabic is at its largest size.
+        padding: const EdgeInsets.fromLTRB(14, 20, 14, 16),
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.stretch,
           children: [
@@ -352,7 +376,7 @@ class _Preview extends StatelessWidget {
                 font,
                 TextStyle(
                   fontSize: 24 * arabicScale,
-                  height: 1.8,
+                  height: 2.1,
                   color: AppColors.textPrimary,
                   fontWeight: FontWeight.w500,
                 ),
@@ -423,6 +447,7 @@ class _SizeRow extends StatelessWidget {
             IconButton(
               key: smallerKey,
               tooltip: label,
+              visualDensity: VisualDensity.compact,
               onPressed: scale <= quranTextScaleMin
                   ? null
                   : () => onNudge(-0.1),
@@ -431,20 +456,32 @@ class _SizeRow extends StatelessWidget {
             IconButton(
               key: largerKey,
               tooltip: label,
+              visualDensity: VisualDensity.compact,
               onPressed: scale >= quranTextScaleMax ? null : () => onNudge(0.1),
               icon: const Icon(Icons.text_increase_rounded),
             ),
           ],
         ),
-        Slider(
-          key: sliderKey,
-          value: scale,
-          min: quranTextScaleMin,
-          max: quranTextScaleMax,
-          divisions: 8,
-          label: percent,
-          onChanged: onSlide,
-          onChangeEnd: (_) => onSlideEnd(),
+        SliderTheme(
+          data: SliderTheme.of(context).copyWith(
+            activeTrackColor: AppColors.gold,
+            inactiveTrackColor: AppColors.gold.withValues(alpha: 0.38),
+            thumbColor: AppColors.gold,
+            overlayColor: AppColors.gold.withValues(alpha: 0.15),
+            trackHeight: 4,
+            tickMarkShape: SliderTickMarkShape.noTickMark,
+            padding: const EdgeInsets.only(top: 0, bottom: 4),
+          ),
+          child: Slider(
+            key: sliderKey,
+            value: scale,
+            min: quranTextScaleMin,
+            max: quranTextScaleMax,
+            divisions: 8,
+            label: percent,
+            onChanged: onSlide,
+            onChangeEnd: (_) => onSlideEnd(),
+          ),
         ),
       ],
     );

@@ -6,7 +6,6 @@ import '../../../core/theme/app_colors.dart';
 import '../../../l10n/app_strings.dart';
 import '../data/dua_entries.dart';
 import '../data/dua_myself_topics.dart';
-import 'dua_morning_adhkar_screen.dart';
 import 'dua_myself_session_screen.dart';
 import 'dua_myself_settings_screen.dart';
 
@@ -54,7 +53,6 @@ class DuaForYourselfScreen extends ConsumerWidget {
             key: const ValueKey('dua-myself-everything'),
             title: t(lang, 'duaMyselfEverything'),
             subtitle: t(lang, 'duaMyselfEverythingBody'),
-            badge: t(lang, 'duaMyselfEverythingBadge'),
             featured: true,
             onTap: () => openDuaForYourselfEverything(context, lang),
           ),
@@ -65,36 +63,23 @@ class DuaForYourselfScreen extends ConsumerWidget {
             subtitle: t(lang, 'duaMyselfOwnWordsBody'),
             onTap: () => openDuaForYourselfOwnWords(context),
           ),
-          const SizedBox(height: 10),
-          _TopicCard(
-            key: const ValueKey('dua-morning-adhkar'),
-            title: t(lang, 'morningAdhkar'),
-            subtitle: t(lang, 'morningAdhkarSubtitle'),
-            onTap: () => Navigator.of(context).push(
-              MaterialPageRoute(builder: (_) => const DuaMorningAdhkarScreen()),
-            ),
-          ),
           const SizedBox(height: 18),
           Padding(
-            padding: const EdgeInsets.fromLTRB(4, 0, 4, 10),
+            padding: const EdgeInsets.fromLTRB(4, 0, 4, 8),
             child: Text(
               t(lang, 'duaMyselfOrChoose'),
               style: TextStyle(
-                color: AppColors.textSecondary,
-                fontSize: 14,
-                fontWeight: FontWeight.w600,
+                color: AppColors.textPrimary,
+                fontSize: 16,
+                fontWeight: FontWeight.w700,
               ),
             ),
           ),
-          for (final topic in kDuaMyselfTopics) ...[
-            _TopicCard(
-              key: ValueKey('dua-myself-topic-${topic.id}'),
-              title: t(lang, topic.titleKey),
-              compact: true,
-              onTap: () => _openTopic(context, topic, lang),
-            ),
-            const SizedBox(height: 8),
-          ],
+          _TopicList(
+            topics: kDuaMyselfTopics,
+            lang: lang,
+            onOpen: (topic) => _openTopic(context, topic, lang),
+          ),
         ],
       ),
     );
@@ -104,9 +89,7 @@ class DuaForYourselfScreen extends ConsumerWidget {
 class _TopicCard extends StatelessWidget {
   final String title;
   final String? subtitle;
-  final String? badge;
   final bool featured;
-  final bool compact;
   final VoidCallback onTap;
 
   const _TopicCard({
@@ -114,9 +97,7 @@ class _TopicCard extends StatelessWidget {
     required this.title,
     required this.onTap,
     this.subtitle,
-    this.badge,
     this.featured = false,
-    this.compact = false,
   });
 
   @override
@@ -135,42 +116,17 @@ class _TopicCard extends StatelessWidget {
         borderRadius: BorderRadius.circular(14),
         onTap: onTap,
         child: Padding(
-          padding: EdgeInsets.symmetric(
-            horizontal: 16,
-            vertical: compact ? 10 : 14,
-          ),
+          padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 14),
           child: Row(
             children: [
               Expanded(
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
-                    if (badge != null) ...[
-                      Container(
-                        padding: const EdgeInsets.symmetric(
-                          horizontal: 8,
-                          vertical: 3,
-                        ),
-                        decoration: BoxDecoration(
-                          color: AppColors.gold,
-                          borderRadius: BorderRadius.circular(20),
-                        ),
-                        child: Text(
-                          badge!,
-                          style: TextStyle(
-                            fontSize: 11,
-                            fontWeight: FontWeight.w800,
-                            letterSpacing: 0.2,
-                            color: AppColors.onGold,
-                          ),
-                        ),
-                      ),
-                      const SizedBox(height: 8),
-                    ],
                     Text(
                       title,
                       style: TextStyle(
-                        fontSize: featured ? 18 : (compact ? 15 : 16),
+                        fontSize: featured ? 18 : 16,
                         fontWeight: FontWeight.w700,
                         color: AppColors.textPrimary,
                       ),
@@ -193,6 +149,64 @@ class _TopicCard extends StatelessWidget {
             ],
           ),
         ),
+      ),
+    );
+  }
+}
+
+/// One bordered list. Each topic stays one tap, with a divider instead of
+/// its own card.
+class _TopicList extends StatelessWidget {
+  final List<DuaMyselfTopic> topics;
+  final String lang;
+  final ValueChanged<DuaMyselfTopic> onOpen;
+
+  const _TopicList({
+    required this.topics,
+    required this.lang,
+    required this.onOpen,
+  });
+
+  @override
+  Widget build(BuildContext context) {
+    return Card(
+      margin: EdgeInsets.zero,
+      shape: RoundedRectangleBorder(
+        borderRadius: BorderRadius.circular(14),
+        side: BorderSide(color: AppColors.gold.withValues(alpha: 0.45)),
+      ),
+      clipBehavior: Clip.antiAlias,
+      child: Column(
+        children: [
+          for (var i = 0; i < topics.length; i++) ...[
+            if (i > 0) Divider(height: 1, color: AppColors.border),
+            InkWell(
+              key: ValueKey('dua-myself-topic-${topics[i].id}'),
+              onTap: () => onOpen(topics[i]),
+              child: Padding(
+                padding: const EdgeInsets.symmetric(
+                  horizontal: 16,
+                  vertical: 14,
+                ),
+                child: Row(
+                  children: [
+                    Expanded(
+                      child: Text(
+                        t(lang, topics[i].titleKey),
+                        style: TextStyle(
+                          fontSize: 16,
+                          fontWeight: FontWeight.w600,
+                          color: AppColors.textPrimary,
+                        ),
+                      ),
+                    ),
+                    Icon(Icons.chevron_right_rounded, color: AppColors.gold),
+                  ],
+                ),
+              ),
+            ),
+          ],
+        ],
       ),
     );
   }

@@ -10,10 +10,14 @@ import '../../core/providers/part_provider.dart';
 import '../../l10n/salah_phrases.dart';
 import 'package:flutter/services.dart';
 
+import 'package:vibration/vibration.dart';
+
+import 'models/prayer_alert_mode.dart';
 import 'models/prayer_settings.dart';
 import 'models/salah_prayer.dart';
 import 'repositories/prayer_settings_repository.dart';
 import 'services/athan_player.dart';
+import 'utils/app_strings.dart';
 import 'utils/app_theme.dart';
 import 'widgets/prayer_call_scene.dart';
 
@@ -125,13 +129,12 @@ class GuardShieldScreen extends StatefulWidget {
 
 class _GuardShieldScreenState extends State<GuardShieldScreen> {
   SalahPrayer? _prayer;
-
-  /// Shown under "Allah Is Calling" — a real prayer name, or a neutral
-  /// "Prayer" label when the native side passed a non-prayer string (e.g.
-  /// the "Test" demo window).
-  String _prayerLabel = 'Prayer';
-  String _blockedAppLabel = 'This app';
   bool _loading = true;
+  bool _dismissReady = false;
+  bool _pauseActive = false;
+  int _pauseDone = 0;
+  bool _alertingStopped = false;
+  bool _actionChosen = false;
 
   final _athan = AthanPlayer();
 
@@ -189,18 +192,65 @@ class _GuardShieldScreenState extends State<GuardShieldScreen> {
     if (!mounted) return;
     final raw = (data?['prayer'] as String?)?.trim() ?? '';
     final parsed = SalahPrayer.fromName(raw);
+    final firstPaint = _loading;
     setState(() {
       _prayer = parsed;
-      // Never show "Test" (or any other non-prayer tag) as the big prayer
-      // name — fall back to a calm generic label for demo / unknown windows.
-      _prayerLabel = parsed?.displayName ?? 'Prayer';
-      _blockedAppLabel =
-          (data?['blockedAppLabel'] as String?) ??
-          (data?['blockedPackage'] as String?) ??
-          'This app';
       _loading = false;
     });
-    unawaited(_maybeRingAthan());
+    if (firstPaint && parsed != null) {
+      unawaited(_runDismissPause(parsed));
+    }
+  }
+
+  /// Same five-second hold as the in-app prayer call, then the adhan or
+  /// vibration that prayer is set to. Duha and Qiyam never reach this screen.
+  Future<void> _runDismissPause(SalahPrayer prayer) async {
+    final mode = await _alertMode(prayer);
+    if (!mounted || _alertingStopped) return;
+    final pulse = mode?.vibrates ?? false;
+    if (mode?.playsAthan ?? false) {
+      unawaited(_maybeRingAthan());
+    }
+    setState(() => _pauseActive = true);
+    const steps = 5;
+    for (var i = 1; i <= steps; i++) {
+      if (!mounted || _alertingStopped) return;
+      if (pulse) unawaited(_shortPulse());
+      await Future.delayed(const Duration(seconds: 1));
+      if (!mounted || _alertingStopped) return;
+      final last = i == steps;
+      setState(() {
+        _pauseDone = i;
+        if (last) {
+          _dismissReady = true;
+          _pauseActive = false;
+        }
+      });
+    }
+  }
+
+  Future<void> _shortPulse() async {
+    try {
+      if (await Vibration.hasVibrator()) {
+        if (!mounted || _alertingStopped) return;
+        Vibration.vibrate(duration: 1000);
+      }
+    } catch (_) {}
+  }
+
+  Future<PrayerAlertMode?> _alertMode(SalahPrayer prayer) async {
+    try {
+      final prefs = await SharedPreferences.getInstance();
+      await prefs.reload();
+      final raw = prefs.getString(PrayerSettingsRepository.settingsKey);
+      if (raw == null) return null;
+      final json = jsonDecode(raw) as Map<String, dynamic>;
+      final alerts = json['prayerAlerts'];
+      if (alerts is! Map) return null;
+      return PrayerAlertMode.fromName(alerts[prayer.name] as String?);
+    } catch (_) {
+      return null;
+    }
   }
 
   /// Plays the Athan once per guard window, mirroring the in-app incoming
@@ -229,14 +279,16 @@ class _GuardShieldScreenState extends State<GuardShieldScreen> {
   }
 
   Future<void> _maybeRingAthan() async {
-    if (!mounted) return;
-    final (enabled, sound) = await _athanPrefs();
-    if (enabled) {
-      await _athan.play(sound: sound);
-    }
+    if (!mounted || _alertingStopped) return;
+    final (_, sound) = await _athanPrefs();
+    if (!mounted || _alertingStopped) return;
+    await _athan.play(sound: sound);
   }
 
   Future<void> _answer() async {
+    if (_actionChosen || !_dismissReady) return;
+    _actionChosen = true;
+    _alertingStopped = true;
     HapticFeedback.selectionClick();
     unawaited(_athan.stop());
     try {
@@ -245,6 +297,9 @@ class _GuardShieldScreenState extends State<GuardShieldScreen> {
   }
 
   Future<void> _decline() async {
+    if (_actionChosen || !_dismissReady) return;
+    _actionChosen = true;
+    _alertingStopped = true;
     HapticFeedback.selectionClick();
     unawaited(_athan.stop());
     try {
@@ -258,50 +313,35 @@ class _GuardShieldScreenState extends State<GuardShieldScreen> {
     super.dispose();
   }
 
-  /// Palette for the known prayer, or the brand deep-green look when the
-  /// window isn't tied to a specific salah (demo / unknown).
-  PrayerPalette get _theme {
-    final prayer = _prayer;
-    if (prayer != null) return AppTheme.forPrayer(prayer);
-    return const PrayerPalette(
-      primary: AppTheme.emerald,
-      deep: AppTheme.deepGreen,
-      accent: AppTheme.gold,
-      softAccent: AppTheme.softGold,
-      gradientTop: AppTheme.nightBlue,
-      gradientMid: AppTheme.deepGreen,
-      gradientBottom: AppTheme.emerald,
-      onAccent: AppTheme.deepGreen,
-      listTint: AppTheme.emerald,
-    );
-  }
-
   @override
   Widget build(BuildContext context) {
-    final theme = _theme;
-    // Exactly the same scene as the in-app call screen (PrayerCallScene) —
-    // only the supporting line differs, to say which app is being held
-    // closed. Even while config is still loading the full scene is painted
-    // so the user never sits on a blank/spinner-only screen; Answer/Decline
-    // are inert until we know which app we're covering.
+    final prayer = _prayer;
+    if (_loading || prayer == null) {
+      return const PopScope(
+        canPop: false,
+        child: Scaffold(backgroundColor: Color(0xFF0A0A0A)),
+      );
+    }
+    final theme = AppTheme.forPrayer(prayer);
     return PopScope(
       canPop: false,
       child: Scaffold(
         backgroundColor: theme.gradientBottom,
         body: PrayerCallScene(
-          prayerLabel: _prayerLabel,
-          supportingLine: _loading
-              ? 'Preparing your reminder…'
-              : '$_blockedAppLabel will stay closed until you '
-                    'answer or decline.',
+          prayerLabel: prayer.displayName,
+          supportingLine: AppStrings.incomingSupportingLine(prayer),
           palette: theme,
-          dawn: _prayer == SalahPrayer.fajr,
-          night: _prayer == SalahPrayer.isha,
-          dusk: _prayer == SalahPrayer.maghrib,
-          afternoon: _prayer == SalahPrayer.asr,
-          noon: _prayer == SalahPrayer.dhuhr,
-          onAnswer: _loading ? () {} : _answer,
-          onDecline: _loading ? () {} : _decline,
+          ringing: !_alertingStopped,
+          declineEnabled: _dismissReady,
+          showDismissPause: _pauseActive,
+          dismissPauseDone: _pauseDone,
+          dawn: prayer == SalahPrayer.fajr,
+          noon: prayer == SalahPrayer.dhuhr,
+          afternoon: prayer == SalahPrayer.asr,
+          dusk: prayer == SalahPrayer.maghrib,
+          night: prayer == SalahPrayer.isha,
+          onAnswer: _answer,
+          onDecline: _decline,
         ),
       ),
     );

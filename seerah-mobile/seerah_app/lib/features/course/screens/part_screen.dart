@@ -342,7 +342,16 @@ class _PartScreenState extends ConsumerState<PartScreen> {
                           children: [
                             Row(
                               children: [
-                                if (!isFreeSample) ...[
+                                if (isFreeSample)
+                                  Flexible(
+                                    child: _Pill(
+                                      label: tv(currentLang, 'partFreeLesson', {
+                                        'n': partNumber,
+                                      }),
+                                      color: AppColors.gold,
+                                    ),
+                                  )
+                                else ...[
                                   Flexible(
                                     child: _Pill(
                                       label: tv(currentLang, 'partN', {
@@ -352,14 +361,14 @@ class _PartScreenState extends ConsumerState<PartScreen> {
                                     ),
                                   ),
                                   const SizedBox(width: 8),
-                                ],
-                                Flexible(
-                                  child: _Pill(
-                                    label: _eraName(part.era, currentLang),
-                                    color: AppColors.gold,
-                                    faint: true,
+                                  Flexible(
+                                    child: _Pill(
+                                      label: _eraName(part.era, currentLang),
+                                      color: AppColors.gold,
+                                      faint: true,
+                                    ),
                                   ),
-                                ),
+                                ],
                               ],
                             ),
                             const SizedBox(height: 8),
@@ -403,6 +412,7 @@ class _PartScreenState extends ConsumerState<PartScreen> {
                       icon: Icons.play_circle_fill_rounded,
                       color: const Color(0xFF5A90B0),
                       title: t(currentLang, 'watch'),
+                      highlighted: isFreeSample,
                       available: assetAvailable((a) => a.videoUrl != null),
                       onTap: () => _open(
                         context,
@@ -605,6 +615,7 @@ class _MenuTileData {
   final Color color;
   final String title;
   final bool available;
+  final bool highlighted;
   final VoidCallback onTap;
 
   const _MenuTileData({
@@ -612,6 +623,7 @@ class _MenuTileData {
     required this.color,
     required this.title,
     required this.available,
+    this.highlighted = false,
     required this.onTap,
   });
 }
@@ -639,7 +651,9 @@ class _MenuTile extends StatelessWidget {
       duration: const Duration(milliseconds: 200),
       opacity: data.available ? 1 : 0.45,
       child: Material(
-        color: AppColors.card,
+        color: data.highlighted
+            ? AppColors.gold.withValues(alpha: 0.16)
+            : AppColors.card,
         borderRadius: BorderRadius.circular(16),
         child: InkWell(
           onTap: data.available ? data.onTap : null,
@@ -647,7 +661,12 @@ class _MenuTile extends StatelessWidget {
           child: Container(
             decoration: BoxDecoration(
               borderRadius: BorderRadius.circular(16),
-              border: Border.all(color: AppColors.gold.withValues(alpha: 0.32)),
+              border: Border.all(
+                color: data.highlighted
+                    ? AppColors.gold
+                    : AppColors.gold.withValues(alpha: 0.32),
+                width: data.highlighted ? 1.6 : 1,
+              ),
             ),
             child: Column(
               mainAxisAlignment: MainAxisAlignment.center,
@@ -870,16 +889,15 @@ class _PartNavBar extends StatelessWidget {
         children: [
           if (isFreeSample)
             Expanded(
-              child: ElevatedButton(
+              child: OutlinedButton(
                 onPressed: () => context.pushReplacement(paywall),
-                style: ElevatedButton.styleFrom(
-                  backgroundColor: AppColors.gold,
-                  foregroundColor: AppColors.onGold,
+                style: OutlinedButton.styleFrom(
+                  foregroundColor: AppColors.gold,
+                  side: BorderSide(color: AppColors.gold),
                   padding: const EdgeInsets.symmetric(vertical: 12),
                   shape: RoundedRectangleBorder(
                     borderRadius: BorderRadius.circular(12),
                   ),
-                  elevation: 0,
                 ),
                 child: Row(
                   mainAxisAlignment: MainAxisAlignment.center,
@@ -890,15 +908,14 @@ class _PartNavBar extends StatelessWidget {
                         t(lang, 'getTheFullCourse'),
                         maxLines: 1,
                         overflow: TextOverflow.ellipsis,
-                        style: TextStyle(
+                        style: const TextStyle(
                           fontWeight: FontWeight.w700,
                           fontSize: 15,
-                          color: AppColors.onGold,
                         ),
                       ),
                     ),
                     const SizedBox(width: 6),
-                    ForwardChevronIcon(size: 14, color: AppColors.onGold),
+                    ForwardChevronIcon(size: 14, color: AppColors.gold),
                   ],
                 ),
               ),

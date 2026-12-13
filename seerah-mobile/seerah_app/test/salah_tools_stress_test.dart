@@ -47,6 +47,10 @@ final _keys = [
   'hijriMiraj',
   'hijriBaraah',
   'hijriQadr',
+  'hijriSeekQadr',
+  'hijriSeekQadrHint',
+  'hijriAdjustDay',
+  'hijriAdjustDays',
   'hijriEidEve',
   for (var m = 1; m <= 12; m++) 'hijriMonth$m',
   'mosquesNearby',
@@ -552,7 +556,7 @@ void main() {
           await _settle(tester);
           expect(tester.takeException(), isNull, reason: 'holidays $reason');
           expect(
-            find.text(t(lang, 'monthHolyNights')),
+            find.text(t(lang, 'hijriCalendarTitle')),
             findsOneWidget,
             reason: reason,
           );

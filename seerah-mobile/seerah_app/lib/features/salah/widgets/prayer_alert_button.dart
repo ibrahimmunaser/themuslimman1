@@ -5,8 +5,9 @@ import '../../../core/theme/app_colors.dart';
 import '../../../l10n/salah_phrases.dart';
 import '../models/prayer_alert_mode.dart';
 
-/// The symbol at the end of a prayer row. Each tap moves to the next
-/// alert mode. The icon is the current mode, not a menu.
+/// The symbol at the end of a prayer row. The icon is the current mode.
+/// The home screen names that mode on the first tap and moves to the next
+/// mode on another tap while the note is still showing.
 class PrayerAlertButton extends StatelessWidget {
   final PrayerAlertMode mode;
   final VoidCallback onTap;

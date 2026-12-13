@@ -89,13 +89,11 @@
 		<!-- AlarmKit (iOS 26+): required to schedule prominent prayer alarms. -->
 		<key>NSAlarmKitUsageDescription</key>
 		<string>The Muslim Man uses alarms to notify you when it is time for prayer.</string>
-		<!-- App Guard stays hidden until Family Controls is actually signed
-		     into this build. Flip to true only once
-		     ENABLE_SCREEN_TIME_EXTENSIONS=1 and the Screen Time entitlement
-		     is granted for this bundle ID — see IOS_PROPOSED_FIXES_FOR_APPROVAL.md
-		     ported from the standalone app. -->
+		<!-- App Guard is signed into this build. Family Controls
+		     (Distribution) is Assigned, and the iOS release workflow
+		     adds the Screen Time extensions. -->
 		<key>ScreenTimeGuardEnabled</key>
-		<false/>
+		<true/>
 		<!-- Home-screen widgets open the app with seerahwidget://<kind>
 		     (e.g. seerahwidget://prayer). The home_widget plugin hands that
 		     to Dart, which opens the right screen. Flutter's own deep-link

@@ -267,6 +267,18 @@ class PrayerTimeService {
     return null;
   }
 
+  /// The daily prayer in progress at [now]: the latest of Fajr, Dhuhr, Asr,
+  /// Maghrib, and Isha whose time has already entered. Duha and Qiyam are
+  /// never returned, even while their windows are open.
+  SalahPrayer? prayerInProgress(PrayerSettings settings, {DateTime? now}) {
+    final location = tz.getLocation(settings.timezone!);
+    final instant = now ?? tz.TZDateTime.now(location);
+    return previousPrayer(
+      settings,
+      before: instant.add(const Duration(milliseconds: 1)),
+    )?.key;
+  }
+
   /// The prayer that most recently began before [before].
   MapEntry<SalahPrayer, DateTime>? previousPrayer(
     PrayerSettings settings, {

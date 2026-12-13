@@ -2098,5 +2098,425 @@
     "text": "معبودی جز خدای یگانه نیست، او را شریکی نیست؛ فرمانروایی و ستایش از آنِ اوست و او بر هر چیز تواناست.",
     "voice": "t8atLZaWuCcW6gENDwwa",
     "model": "eleven_v3"
+  },
+  "en/bika_amsayna": {
+    "file": "assets/audio/adhkar/en/bika_amsayna.mp3",
+    "text": "O Allah, by You we reach the evening, and by You we reach the morning; by You we live and by You we die, and to You is the final destination.",
+    "voice": "t8atLZaWuCcW6gENDwwa",
+    "model": "eleven_multilingual_v2"
+  },
+  "en/amsayna_mulk": {
+    "file": "assets/audio/adhkar/en/amsayna_mulk.mp3",
+    "text": "We have reached the evening, and the dominion belongs to Allah. All praise is for Allah. There is no god but Allah alone, with no partner; His is the dominion and His is the praise, and He has power over all things. My Lord, I ask You for the good of this night and the good of what follows it, and I seek refuge in You from the evil of this night and the evil of what follows it. My Lord, I seek refuge in You from laziness and the misery of old age; my Lord, I seek refuge in You from punishment in the Fire and punishment in the grave.",
+    "voice": "t8atLZaWuCcW6gENDwwa",
+    "model": "eleven_multilingual_v2"
+  },
+  "en/kalimat_tammat": {
+    "file": "assets/audio/adhkar/en/kalimat_tammat.mp3",
+    "text": "I seek refuge in the perfect words of Allah from the evil of what He has created.",
+    "voice": "t8atLZaWuCcW6gENDwwa",
+    "model": "eleven_multilingual_v2"
+  },
+  "en/amsaytu_uthni": {
+    "file": "assets/audio/adhkar/en/amsaytu_uthni.mp3",
+    "text": "I have reached the evening praising You with gratitude, and I bear witness that there is no god but Allah.",
+    "voice": "t8atLZaWuCcW6gENDwwa",
+    "model": "eleven_multilingual_v2"
+  },
+  "fr/bika_amsayna": {
+    "file": "assets/audio/adhkar/fr/bika_amsayna.mp3",
+    "text": "Ô Allah, c’est par Toi que nous atteignons le soir et par Toi que nous atteignons le matin ; par Toi nous vivons et par Toi nous mourons, et vers Toi est la destination finale.",
+    "voice": "t8atLZaWuCcW6gENDwwa",
+    "model": "eleven_multilingual_v2"
+  },
+  "fr/amsayna_mulk": {
+    "file": "assets/audio/adhkar/fr/amsayna_mulk.mp3",
+    "text": "Nous voici au soir, et la royauté appartient à Allah. Louange à Allah. Il n’y a de divinité qu’Allah, l’Unique, sans associé ; à Lui la royauté, à Lui la louange, et Il est capable de toute chose. Seigneur, je Te demande le bien de cette nuit et le bien de ce qui la suit, et je cherche refuge auprès de Toi contre le mal de cette nuit et le mal de ce qui la suit. Seigneur, je cherche refuge auprès de Toi contre la paresse et la misère de la vieillesse ; Seigneur, je cherche refuge auprès de Toi contre le châtiment du Feu et le châtiment de la tombe.",
+    "voice": "t8atLZaWuCcW6gENDwwa",
+    "model": "eleven_multilingual_v2"
+  },
+  "fr/kalimat_tammat": {
+    "file": "assets/audio/adhkar/fr/kalimat_tammat.mp3",
+    "text": "Je cherche refuge dans les paroles parfaites d’Allah contre le mal de ce qu’Il a créé.",
+    "voice": "t8atLZaWuCcW6gENDwwa",
+    "model": "eleven_multilingual_v2"
+  },
+  "fr/amsaytu_uthni": {
+    "file": "assets/audio/adhkar/fr/amsaytu_uthni.mp3",
+    "text": "Je suis au soir à Te louer par ma gratitude, et je témoigne qu’il n’y a de divinité qu’Allah.",
+    "voice": "t8atLZaWuCcW6gENDwwa",
+    "model": "eleven_multilingual_v2"
+  },
+  "id/bika_amsayna": {
+    "file": "assets/audio/adhkar/id/bika_amsayna.mp3",
+    "text": "Ya Allah, dengan-Mu kami memasuki petang, dan dengan-Mu kami memasuki pagi; dengan-Mu kami hidup dan dengan-Mu kami mati, dan kepada-Mu kami kembali.",
+    "voice": "t8atLZaWuCcW6gENDwwa",
+    "model": "eleven_multilingual_v2"
+  },
+  "id/amsayna_mulk": {
+    "file": "assets/audio/adhkar/id/amsayna_mulk.mp3",
+    "text": "Kami memasuki petang dan kerajaan hanya milik Allah. Segala puji bagi Allah. Tiada tuhan selain Allah semata, tiada sekutu bagi-Nya; milik-Nya kerajaan dan milik-Nya segala puji, dan Dia Mahakuasa atas segala sesuatu. Wahai Tuhanku, aku memohon kepada-Mu kebaikan malam ini dan kebaikan sesudahnya, dan aku berlindung kepada-Mu dari keburukan malam ini dan keburukan sesudahnya. Wahai Tuhanku, aku berlindung kepada-Mu dari kemalasan dan buruknya usia tua; wahai Tuhanku, aku berlindung kepada-Mu dari azab di neraka dan azab di kubur.",
+    "voice": "t8atLZaWuCcW6gENDwwa",
+    "model": "eleven_multilingual_v2"
+  },
+  "id/kalimat_tammat": {
+    "file": "assets/audio/adhkar/id/kalimat_tammat.mp3",
+    "text": "Aku berlindung dengan kalimat-kalimat Allah yang sempurna dari keburukan apa yang Dia ciptakan.",
+    "voice": "t8atLZaWuCcW6gENDwwa",
+    "model": "eleven_multilingual_v2"
+  },
+  "id/amsaytu_uthni": {
+    "file": "assets/audio/adhkar/id/amsaytu_uthni.mp3",
+    "text": "Aku memasuki petang dengan memuji-Mu, dan aku bersaksi bahwa tiada tuhan selain Allah.",
+    "voice": "t8atLZaWuCcW6gENDwwa",
+    "model": "eleven_multilingual_v2"
+  },
+  "ms/bika_amsayna": {
+    "file": "assets/audio/adhkar/ms/bika_amsayna.mp3",
+    "text": "Ya Allah, dengan-Mu kami berpetang dan dengan-Mu kami berpagi; dengan-Mu kami hidup dan dengan-Mu kami mati, dan kepada-Mu kami kembali.",
+    "voice": "t8atLZaWuCcW6gENDwwa",
+    "model": "eleven_multilingual_v2"
+  },
+  "ms/amsayna_mulk": {
+    "file": "assets/audio/adhkar/ms/amsayna_mulk.mp3",
+    "text": "Kami memasuki petang dan kerajaan hanya milik Allah. Segala puji bagi Allah. Tiada tuhan selain Allah semata-mata, tiada sekutu bagi-Nya; milik-Nya kerajaan dan milik-Nya segala pujian, dan Dia Maha Berkuasa atas segala sesuatu. Wahai Tuhanku, aku memohon kepada-Mu kebaikan malam ini dan kebaikan sesudahnya, dan aku berlindung dengan-Mu daripada keburukan malam ini dan keburukan sesudahnya. Wahai Tuhanku, aku berlindung dengan-Mu daripada sifat malas dan buruknya usia tua; wahai Tuhanku, aku berlindung dengan-Mu daripada azab di dalam neraka dan azab di dalam kubur.",
+    "voice": "t8atLZaWuCcW6gENDwwa",
+    "model": "eleven_multilingual_v2"
+  },
+  "ms/kalimat_tammat": {
+    "file": "assets/audio/adhkar/ms/kalimat_tammat.mp3",
+    "text": "Aku berlindung dengan kalimah-kalimah Allah yang sempurna daripada keburukan apa yang Dia ciptakan.",
+    "voice": "t8atLZaWuCcW6gENDwwa",
+    "model": "eleven_multilingual_v2"
+  },
+  "ms/amsaytu_uthni": {
+    "file": "assets/audio/adhkar/ms/amsaytu_uthni.mp3",
+    "text": "Aku berpetang dengan memuji-Mu, dan aku bersaksi bahawa tiada tuhan selain Allah.",
+    "voice": "t8atLZaWuCcW6gENDwwa",
+    "model": "eleven_multilingual_v2"
+  },
+  "zh/bika_amsayna": {
+    "file": "assets/audio/adhkar/zh/bika_amsayna.mp3",
+    "text": "真主啊，因着你，我们迎来傍晚；因着你，我们迎来早晨；因着你，我们生存；因着你，我们死亡；最终的归宿也归于你。",
+    "voice": "t8atLZaWuCcW6gENDwwa",
+    "model": "eleven_multilingual_v2"
+  },
+  "zh/amsayna_mulk": {
+    "file": "assets/audio/adhkar/zh/amsayna_mulk.mp3",
+    "text": "我们迎来了夜晚，主权归于真主，一切赞颂归于真主。除真主外，再无应受崇拜的，他是独一的，没有伙伴；主权属于他，赞颂也属于他，他对万事全能。我的主啊，我向你祈求今夜的美好和今夜之后的美好，我求你庇护我免遭今夜的邪恶和今夜之后的邪恶。我的主啊，我求你庇护我免遭懒惰和年老的痛苦；我的主啊，我求你庇护我免遭火狱的刑罚和坟墓的刑罚。",
+    "voice": "t8atLZaWuCcW6gENDwwa",
+    "model": "eleven_multilingual_v2"
+  },
+  "zh/kalimat_tammat": {
+    "file": "assets/audio/adhkar/zh/kalimat_tammat.mp3",
+    "text": "我以真主完美的言辞求庇护，以免遭他所创造之物的邪恶。",
+    "voice": "t8atLZaWuCcW6gENDwwa",
+    "model": "eleven_multilingual_v2"
+  },
+  "zh/amsaytu_uthni": {
+    "file": "assets/audio/adhkar/zh/amsaytu_uthni.mp3",
+    "text": "我迎来夜晚，赞颂你，并作证除真主外再无应受崇拜的。",
+    "voice": "t8atLZaWuCcW6gENDwwa",
+    "model": "eleven_multilingual_v2"
+  },
+  "ru/bika_amsayna": {
+    "file": "assets/audio/adhkar/ru/bika_amsayna.mp3",
+    "text": "О Аллах, с Тобой мы встречаем вечер и с Тобой встречаем утро, с Тобой мы живём и с Тобой умираем, и к Тебе — конечный исход.",
+    "voice": "t8atLZaWuCcW6gENDwwa",
+    "model": "eleven_multilingual_v2"
+  },
+  "ru/amsayna_mulk": {
+    "file": "assets/audio/adhkar/ru/amsayna_mulk.mp3",
+    "text": "Мы встретили вечер, и власть принадлежит Аллаху. Хвала Аллаху. Нет божества, кроме одного лишь Аллаха, у которого нет сотоварища; Ему принадлежат власть и хвала, и Он способен на всё. Господи, я прошу у Тебя блага этой ночи и блага того, что за ней, и прибегаю к Тебе от зла этой ночи и зла того, что за ней. Господи, я прибегаю к Тебе от лени и бедствий старости; Господи, я прибегаю к Тебе от мучений в Огне и мучений в могиле.",
+    "voice": "t8atLZaWuCcW6gENDwwa",
+    "model": "eleven_multilingual_v2"
+  },
+  "ru/kalimat_tammat": {
+    "file": "assets/audio/adhkar/ru/kalimat_tammat.mp3",
+    "text": "Я прибегаю к совершенным словам Аллаха от зла того, что Он сотворил.",
+    "voice": "t8atLZaWuCcW6gENDwwa",
+    "model": "eleven_multilingual_v2"
+  },
+  "ru/amsaytu_uthni": {
+    "file": "assets/audio/adhkar/ru/amsaytu_uthni.mp3",
+    "text": "Я встретил вечер, восхваляя Тебя, и свидетельствую, что нет божества, кроме Аллаха.",
+    "voice": "t8atLZaWuCcW6gENDwwa",
+    "model": "eleven_multilingual_v2"
+  },
+  "sw/bika_amsayna": {
+    "file": "assets/audio/adhkar/sw/bika_amsayna.mp3",
+    "text": "Ee Allah, kwa Wewe tumefika jioni, na kwa Wewe tunafika asubuhi; kwa Wewe tunaishi na kwa Wewe tunakufa, na kwako Wewe ni marejeo ya mwisho.",
+    "voice": "t8atLZaWuCcW6gENDwwa",
+    "model": "eleven_v3"
+  },
+  "sw/amsayna_mulk": {
+    "file": "assets/audio/adhkar/sw/amsayna_mulk.mp3",
+    "text": "Tumefika jioni na ufalme ni wa Allah. Sifa zote njema ni za Allah. Hakuna mungu apasaye kuabudiwa ila Allah peke yake, hana mshirika; ufalme ni wake na sifa njema ni zake, naye ni Muweza wa kila kitu. Mola wangu, ninakuomba kheri ya usiku huu na kheri ya baada yake, na ninajilinda kwako kutokana na shari ya usiku huu na shari ya baada yake. Mola wangu, ninajilinda kwako kutokana na uvivu na ubaya wa uzee; Mola wangu, ninajilinda kwako kutokana na adhabu ya Moto na adhabu ya kaburi.",
+    "voice": "t8atLZaWuCcW6gENDwwa",
+    "model": "eleven_v3"
+  },
+  "sw/kalimat_tammat": {
+    "file": "assets/audio/adhkar/sw/kalimat_tammat.mp3",
+    "text": "Najilinda kwa maneno kamili ya Allah kutokana na shari ya alivyoviumba.",
+    "voice": "t8atLZaWuCcW6gENDwwa",
+    "model": "eleven_v3"
+  },
+  "sw/amsaytu_uthni": {
+    "file": "assets/audio/adhkar/sw/amsaytu_uthni.mp3",
+    "text": "Nimefika jioni nikikusifu kwa shukrani, na ninashuhudia kwamba hapana mungu ila Allah.",
+    "voice": "t8atLZaWuCcW6gENDwwa",
+    "model": "eleven_v3"
+  },
+  "es/bika_amsayna": {
+    "file": "assets/audio/adhkar/es/bika_amsayna.mp3",
+    "text": "Oh Allah, contigo hemos anochecido y contigo amanecemos; contigo vivimos y contigo morimos, y hacia Ti es el destino final.",
+    "voice": "t8atLZaWuCcW6gENDwwa",
+    "model": "eleven_multilingual_v2"
+  },
+  "es/amsayna_mulk": {
+    "file": "assets/audio/adhkar/es/amsayna_mulk.mp3",
+    "text": "Hemos anochecido y la soberanía pertenece a Allah. Alabado sea Allah. No hay más dios que Allah, único y sin asociado; suyos son el dominio y la alabanza, y Él tiene poder sobre todas las cosas. Señor mío, Te pido el bien de esta noche y el bien de lo que le sigue, y busco refugio en Ti del mal de esta noche y del mal de lo que le sigue. Señor mío, busco refugio en Ti de la pereza y de la miseria de la vejez; Señor mío, busco refugio en Ti del castigo del Fuego y del castigo de la tumba.",
+    "voice": "t8atLZaWuCcW6gENDwwa",
+    "model": "eleven_multilingual_v2"
+  },
+  "es/kalimat_tammat": {
+    "file": "assets/audio/adhkar/es/kalimat_tammat.mp3",
+    "text": "Busco refugio en las palabras perfectas de Allah del mal de lo que Él ha creado.",
+    "voice": "t8atLZaWuCcW6gENDwwa",
+    "model": "eleven_multilingual_v2"
+  },
+  "es/amsaytu_uthni": {
+    "file": "assets/audio/adhkar/es/amsaytu_uthni.mp3",
+    "text": "He anochecido alabándote, y atestiguo que no hay más dios que Allah.",
+    "voice": "t8atLZaWuCcW6gENDwwa",
+    "model": "eleven_multilingual_v2"
+  },
+  "de/bika_amsayna": {
+    "file": "assets/audio/adhkar/de/bika_amsayna.mp3",
+    "text": "O Allah, durch Dich erleben wir den Abend und durch Dich erleben wir den Morgen; durch Dich leben wir und durch Dich sterben wir, und zu Dir ist das endgültige Ziel.",
+    "voice": "t8atLZaWuCcW6gENDwwa",
+    "model": "eleven_multilingual_v2"
+  },
+  "de/amsayna_mulk": {
+    "file": "assets/audio/adhkar/de/amsayna_mulk.mp3",
+    "text": "Wir haben den Abend erreicht, und die Herrschaft gehört Allah. Alles Lob gebührt Allah. Es gibt keinen Gott außer Allah, dem Einen, ohne Teilhaber; Sein ist die Herrschaft und Sein ist das Lob, und Er hat Macht über alle Dinge. Mein Herr, ich bitte Dich um das Gute dieser Nacht und das Gute dessen, was danach kommt, und ich suche Zuflucht bei Dir vor dem Bösen dieser Nacht und dem Bösen dessen, was danach kommt. Mein Herr, ich suche Zuflucht bei Dir vor Faulheit und der Not des Alters; mein Herr, ich suche Zuflucht bei Dir vor der Strafe im Feuer und der Strafe im Grab.",
+    "voice": "t8atLZaWuCcW6gENDwwa",
+    "model": "eleven_multilingual_v2"
+  },
+  "de/kalimat_tammat": {
+    "file": "assets/audio/adhkar/de/kalimat_tammat.mp3",
+    "text": "Ich suche Zuflucht in den vollkommenen Worten Allahs vor dem Übel dessen, was Er erschaffen hat.",
+    "voice": "t8atLZaWuCcW6gENDwwa",
+    "model": "eleven_multilingual_v2"
+  },
+  "de/amsaytu_uthni": {
+    "file": "assets/audio/adhkar/de/amsaytu_uthni.mp3",
+    "text": "Ich habe den Abend erreicht und lobpreise Dich, und ich bezeuge, dass es keinen Gott außer Allah gibt.",
+    "voice": "t8atLZaWuCcW6gENDwwa",
+    "model": "eleven_multilingual_v2"
+  },
+  "tr/bika_amsayna": {
+    "file": "assets/audio/adhkar/tr/bika_amsayna.mp3",
+    "text": "Allah’ım, Seninle akşama erdik, Seninle sabaha ereriz; Seninle yaşar, Seninle ölürüz ve dönüş sanadır.",
+    "voice": "t8atLZaWuCcW6gENDwwa",
+    "model": "eleven_multilingual_v2"
+  },
+  "tr/amsayna_mulk": {
+    "file": "assets/audio/adhkar/tr/amsayna_mulk.mp3",
+    "text": "Akşama erdik ve mülk Allah’ındır. Hamd Allah’a mahsustur. Tek olan Allah’tan başka ilah yoktur, O’nun ortağı yoktur; mülk O’nundur, hamd O’nundur ve O her şeye kadirdir. Rabbim, senden bu gecenin hayrını ve ondan sonrasının hayrını dilerim; bu gecenin şerrinden ve ondan sonrasının şerrinden sana sığınırım. Rabbim, tembellikten ve yaşlılığın kötülüğünden sana sığınırım; Rabbim, ateşteki azaptan ve kabirdeki azaptan sana sığınırım.",
+    "voice": "t8atLZaWuCcW6gENDwwa",
+    "model": "eleven_multilingual_v2"
+  },
+  "tr/kalimat_tammat": {
+    "file": "assets/audio/adhkar/tr/kalimat_tammat.mp3",
+    "text": "Allah’ın tam ve kusursuz kelimelerine, yarattığı şeylerin şerrinden sığınırım.",
+    "voice": "t8atLZaWuCcW6gENDwwa",
+    "model": "eleven_multilingual_v2"
+  },
+  "tr/amsaytu_uthni": {
+    "file": "assets/audio/adhkar/tr/amsaytu_uthni.mp3",
+    "text": "Sana hamd ederek akşama erdim ve Allah’tan başka ilah olmadığına şahitlik ederim.",
+    "voice": "t8atLZaWuCcW6gENDwwa",
+    "model": "eleven_multilingual_v2"
+  },
+  "hi/bika_amsayna": {
+    "file": "assets/audio/adhkar/hi/bika_amsayna.mp3",
+    "text": "ऐ अल्लाह, तेरे ही सहारे हमने शाम की और तेरे ही सहारे हम सुबह करते हैं; तेरे ही सहारे हम जीते हैं और तेरे ही सहारे हम मरते हैं, और तेरी ही ओर अंतिम ठिकाना है।",
+    "voice": "t8atLZaWuCcW6gENDwwa",
+    "model": "eleven_multilingual_v2"
+  },
+  "hi/amsayna_mulk": {
+    "file": "assets/audio/adhkar/hi/amsayna_mulk.mp3",
+    "text": "हमने शाम की और बादशाहत अल्लाह की है। सारी प्रशंसा अल्लाह के लिए है। अल्लाह के सिवा कोई पूज्य नहीं, वह अकेला है, उसका कोई साझीदार नहीं; बादशाहत उसी की है और प्रशंसा उसी की है और वह हर चीज़ पर सामर्थ्य रखता है। ऐ मेरे रब, मैं तुझसे इस रात की भलाई और इसके बाद की भलाई माँगता हूँ, और इस रात की बुराई और इसके बाद की बुराई से तेरी शरण चाहता हूँ। ऐ मेरे रब, मैं सुस्ती और बुढ़ापे की बुरी हालत से तेरी शरण चाहता हूँ; ऐ मेरे रब, मैं नरक की आग के अज़ाब और क़ब्र के अज़ाब से तेरी शरण चाहता हूँ।",
+    "voice": "t8atLZaWuCcW6gENDwwa",
+    "model": "eleven_multilingual_v2"
+  },
+  "hi/kalimat_tammat": {
+    "file": "assets/audio/adhkar/hi/kalimat_tammat.mp3",
+    "text": "मैं अल्लाह के पूर्ण वचनों की शरण लेता हूँ, उसकी पैदा की हुई हर चीज़ की बुराई से।",
+    "voice": "t8atLZaWuCcW6gENDwwa",
+    "model": "eleven_multilingual_v2"
+  },
+  "hi/amsaytu_uthni": {
+    "file": "assets/audio/adhkar/hi/amsaytu_uthni.mp3",
+    "text": "मैंने तेरी प्रशंसा करते हुए शाम की, और मैं गवाही देता हूँ कि अल्लाह के सिवा कोई पूज्य नहीं।",
+    "voice": "t8atLZaWuCcW6gENDwwa",
+    "model": "eleven_multilingual_v2"
+  },
+  "ur/bika_amsayna": {
+    "file": "assets/audio/adhkar/ur/bika_amsayna.mp3",
+    "text": "اے اللہ! تیرے ہی سہارے ہم نے شام کی اور تیرے ہی سہارے ہم صبح کرتے ہیں؛ تیرے ہی سہارے ہم جیتے ہیں اور تیرے ہی سہارے ہم مرتے ہیں، اور تیری ہی طرف آخری ٹھکانا ہے۔",
+    "voice": "t8atLZaWuCcW6gENDwwa",
+    "model": "eleven_v3"
+  },
+  "ur/amsayna_mulk": {
+    "file": "assets/audio/adhkar/ur/amsayna_mulk.mp3",
+    "text": "ہم نے شام کی اور بادشاہی اللہ کی ہے۔ تمام تعریف اللہ کے لیے ہے۔ اللہ کے سوا کوئی معبود نہیں، وہ اکیلا ہے، اس کا کوئی شریک نہیں؛ بادشاہی اسی کی ہے اور تعریف اسی کی ہے اور وہ ہر چیز پر قادر ہے۔ اے میرے رب! میں تجھ سے اس رات کی بھلائی اور اس کے بعد کی بھلائی مانگتا ہوں، اور اس رات کی برائی اور اس کے بعد کی برائی سے تیری پناہ چاہتا ہوں۔ اے میرے رب! میں سستی اور بڑھاپے کی بری حالت سے تیری پناہ چاہتا ہوں؛ اے میرے رب! میں جہنم کے عذاب اور قبر کے عذاب سے تیری پناہ چاہتا ہوں۔",
+    "voice": "t8atLZaWuCcW6gENDwwa",
+    "model": "eleven_v3"
+  },
+  "ur/kalimat_tammat": {
+    "file": "assets/audio/adhkar/ur/kalimat_tammat.mp3",
+    "text": "میں اللہ کے کامل کلمات کی پناہ لیتا ہوں، اس کی پیدا کی ہوئی ہر چیز کے شر سے۔",
+    "voice": "t8atLZaWuCcW6gENDwwa",
+    "model": "eleven_v3"
+  },
+  "ur/amsaytu_uthni": {
+    "file": "assets/audio/adhkar/ur/amsaytu_uthni.mp3",
+    "text": "میں نے تیری تعریف کرتے ہوئے شام کی، اور میں گواہی دیتا ہوں کہ اللہ کے سوا کوئی معبود نہیں۔",
+    "voice": "t8atLZaWuCcW6gENDwwa",
+    "model": "eleven_v3"
+  },
+  "bn/bika_amsayna": {
+    "file": "assets/audio/adhkar/bn/bika_amsayna.mp3",
+    "text": "হে আল্লাহ, আপনার সাহায্যেই আমরা সন্ধ্যা করেছি এবং আপনার সাহায্যেই সকাল করি; আপনার সাহায্যেই আমরা বাঁচি, আপনার সাহায্যেই মরি, আর আপনার কাছেই শেষ প্রত্যাবর্তন।",
+    "voice": "t8atLZaWuCcW6gENDwwa",
+    "model": "eleven_v3"
+  },
+  "bn/amsayna_mulk": {
+    "file": "assets/audio/adhkar/bn/amsayna_mulk.mp3",
+    "text": "আমরা সন্ধ্যায় উপনীত হয়েছি এবং রাজত্ব আল্লাহর। সমস্ত প্রশংসা আল্লাহর জন্য। আল্লাহ ছাড়া কোনো উপাস্য নেই, তিনি একক, তাঁর কোনো শরিক নেই; রাজত্ব তাঁরই, প্রশংসা তাঁরই এবং তিনি সবকিছুর ওপর ক্ষমতাবান। হে আমার রব, আমি আপনার কাছে এই রাতের কল্যাণ এবং এর পরের কল্যাণ প্রার্থনা করি, আর এই রাতের অকল্যাণ এবং এর পরের অকল্যাণ থেকে আপনার আশ্রয় চাই। হে আমার রব, আমি অলসতা ও বার্ধক্যের কষ্ট থেকে আপনার আশ্রয় চাই; হে আমার রব, আমি জাহান্নামের আজাব ও কবরের আজাব থেকে আপনার আশ্রয় চাই।",
+    "voice": "t8atLZaWuCcW6gENDwwa",
+    "model": "eleven_v3"
+  },
+  "bn/kalimat_tammat": {
+    "file": "assets/audio/adhkar/bn/kalimat_tammat.mp3",
+    "text": "আমি আল্লাহর পরিপূর্ণ বাণীসমূহের আশ্রয় গ্রহণ করছি, তাঁর সৃষ্ট সকল বস্তুর অনিষ্ট থেকে।",
+    "voice": "t8atLZaWuCcW6gENDwwa",
+    "model": "eleven_v3"
+  },
+  "bn/amsaytu_uthni": {
+    "file": "assets/audio/adhkar/bn/amsaytu_uthni.mp3",
+    "text": "আমি আপনার প্রশংসা করতে করতে সন্ধ্যায় উপনীত হয়েছি, আর আমি সাক্ষ্য দিচ্ছি যে আল্লাহ ছাড়া কোনো উপাস্য নেই।",
+    "voice": "t8atLZaWuCcW6gENDwwa",
+    "model": "eleven_v3"
+  },
+  "fa/bika_amsayna": {
+    "file": "assets/audio/adhkar/fa/bika_amsayna.mp3",
+    "text": "خدایا، به یاری تو شام کردیم و به یاری تو صبح می‌کنیم؛ به یاری تو زنده‌ایم و به یاری تو می‌میریم و بازگشت نهایی به سوی توست.",
+    "voice": "t8atLZaWuCcW6gENDwwa",
+    "model": "eleven_v3"
+  },
+  "fa/amsayna_mulk": {
+    "file": "assets/audio/adhkar/fa/amsayna_mulk.mp3",
+    "text": "شام کردیم و فرمانروایی از آنِ خداست. ستایش از آنِ خداست. معبودی جز خدای یگانه نیست، او را شریکی نیست؛ فرمانروایی و ستایش از آنِ اوست و او بر هر چیز تواناست. پروردگارا، از تو خیر این شب و خیر آنچه پس از آن است را می‌خواهم و از شرّ این شب و شرّ آنچه پس از آن است به تو پناه می‌برم. پروردگارا، از تنبلی و سختیِ پیری به تو پناه می‌برم؛ پروردگارا، از عذاب آتش و عذاب قبر به تو پناه می‌برم.",
+    "voice": "t8atLZaWuCcW6gENDwwa",
+    "model": "eleven_v3"
+  },
+  "fa/kalimat_tammat": {
+    "file": "assets/audio/adhkar/fa/kalimat_tammat.mp3",
+    "text": "به کلمات کامل خداوند پناه می‌برم از شرّ آنچه آفریده است.",
+    "voice": "t8atLZaWuCcW6gENDwwa",
+    "model": "eleven_v3"
+  },
+  "fa/amsaytu_uthni": {
+    "file": "assets/audio/adhkar/fa/amsaytu_uthni.mp3",
+    "text": "در حالی که تو را می‌ستایم شام کردم و گواهی می‌دهم که معبودی جز خدا نیست.",
+    "voice": "t8atLZaWuCcW6gENDwwa",
+    "model": "eleven_v3"
+  },
+  "en/baqarah_last_two": {
+    "file": "assets/audio/adhkar/en/baqarah_last_two.mp3",
+    "text": "The Messenger has believed in what was revealed to him from his Lord, and [so have] the believers. All of them have believed in Allah and His angels and His books and His messengers, [saying], \"We make no distinction between any of His messengers.\" And they say, \"We hear and we obey. [We seek] Your forgiveness, our Lord, and to You is the [final] destination.\" Allah does not charge a soul except [with that within] its capacity. It will have [the consequence of] what [good] it has gained, and it will bear [the consequence of] what [evil] it has earned. \"Our Lord, do not impose blame upon us if we have forgotten or erred. Our Lord, and lay not upon us a burden like that which You laid upon those before us. Our Lord, and burden us not with that which we have no ability to bear. And pardon us; and forgive us; and have mercy upon us. You are our protector, so give us victory over the disbelieving people.\"",
+    "voice": "t8atLZaWuCcW6gENDwwa",
+    "model": "eleven_multilingual_v2"
+  },
+  "fr/baqarah_last_two": {
+    "file": "assets/audio/adhkar/fr/baqarah_last_two.mp3",
+    "text": "Le Messager a cru en ce qu'on a fait descendre vers lui venant de son Seigneur, et aussi les croyants: tous ont cru en Allah, en Ses anges, à Ses livres et en Ses messagers; (en disant): Nous ne faisons aucune distinction entre Ses messagers. Et ils ont dit: Nous avons entendu et obéi. Seigneur, nous implorons Ton pardon. C'est à Toi que sera le retour. Allah n'impose à aucune âme une charge supérieure à sa capacité. Elle sera récompensée du bien qu'elle aura fait, punie du mal qu'elle aura fait. Seigneur, ne nous châtie pas s'il nous arrive d'oublier ou de commettre une erreur. Seigneur! Ne nous charge pas d'un fardeau lourd comme Tu as chargé ceux qui vécurent avant nous. Seigneur! Ne nous impose pas ce que nous ne pouvons supporter, efface nos fautes, pardonne-nous et fais nous miséricorde. Tu es Notre Maître, accorde-nous donc la victoire sur les peuples infidèles.",
+    "voice": "t8atLZaWuCcW6gENDwwa",
+    "model": "eleven_multilingual_v2"
+  },
+  "id/baqarah_last_two": {
+    "file": "assets/audio/adhkar/id/baqarah_last_two.mp3",
+    "text": "Rasul telah beriman kepada Al Quran yang diturunkan kepadanya dari Tuhannya, demikian pula orang-orang yang beriman. Semuanya beriman kepada Allah, malaikat-malaikat-Nya, kitab-kitab-Nya dan rasul-rasul-Nya. (Mereka mengatakan): \"Kami tidak membeda-bedakan antara seseorangpun (dengan yang lain) dari rasul-rasul-Nya\", dan mereka mengatakan: \"Kami dengar dan kami taat\". (Mereka berdoa): \"Ampunilah kami ya Tuhan kami dan kepada Engkaulah tempat kembali\". Allah tidak membebani seseorang melainkan sesuai dengan kesanggupannya. Ia mendapat pahala (dari kebajikan) yang diusahakannya dan ia mendapat siksa (dari kejahatan) yang dikerjakannya. (Mereka berdoa): \"Ya Tuhan kami, janganlah Engkau hukum kami jika kami lupa atau kami tersalah. Ya Tuhan kami, janganlah Engkau bebankan kepada kami beban yang berat sebagaimana Engkau bebankan kepada orang-orang sebelum kami. Ya Tuhan kami, janganlah Engkau pikulkan kepada kami apa yang tak sanggup kami memikulnya. Beri maaflah kami; ampunilah kami; dan rahmatilah kami. Engkaulah Penolong kami, maka tolonglah kami terhadap kaum yang kafir\".",
+    "voice": "t8atLZaWuCcW6gENDwwa",
+    "model": "eleven_multilingual_v2"
+  },
+  "ms/baqarah_last_two": {
+    "file": "assets/audio/adhkar/ms/baqarah_last_two.mp3",
+    "text": "Rasulullah telah beriman kepada apa yang diturunkan kepadanya dari Tuhannya, dan juga orang-orang yang beriman; semuanya beriman kepada Allah, dan Malaikat-malaikatNya, dan Kitab-kitabNya, dan Rasul-rasulNya. (Mereka berkata): \"Kami tidak membezakan antara seorang dengan yang lain Rasul-rasulnya\". Mereka berkata lagi: Kami dengar dan kami taat (kami pohonkan) keampunanMu wahai Tuhan kami, dan kepadaMu jualah tempat kembali\". Allah tidak memberati seseorang melainkan apa yang terdaya olehnya. Ia mendapat pahala kebaikan yang diusahakannya, dan ia juga menanggung dosa kejahatan yang diusahakannya. (Mereka berdoa dengan berkata): \"Wahai Tuhan kami! Janganlah Engkau mengirakan kami salah jika kami lupa atau kami tersalah. Wahai Tuhan kami ! Janganlah Engkau bebankan kepada kami bebanan yang berat sebagaimana yang telah Engkau bebankan kepada orang-orang yang terdahulu daripada kami. Wahai Tuhan kami! Janganlah Engkau pikulkan kepada kami apa yang kami tidak terdaya memikulnya. Dan maafkanlah kesalahan kami, serta ampunkanlah dosa kami, dan berilah rahmat kepada kami. Engkaulah Penolong kami; oleh itu, tolonglah kami untuk mencapai kemenangan terhadap kaum-kaum yang kafir\".",
+    "voice": "t8atLZaWuCcW6gENDwwa",
+    "model": "eleven_multilingual_v2"
+  },
+  "zh/baqarah_last_two": {
+    "file": "assets/audio/adhkar/zh/baqarah_last_two.mp3",
+    "text": "使者确信主所降示他的经典，信士们也确信那部经典，他们人人都确信真主和他的众天神，一切经典和众使者。（他们说）：我们对於他的任何使者，都不加以歧视。他们说：我们听从了，我们恳求你赦宥；我们的主啊！你是最後的归宿。 真主只依各人的能力而加以责成。各人要享受自己所行善功的奖赏，要遭遇自己所作罪恶的惩罚。我们的主啊！求你不要惩罚我们，如果我们遗忘或错误。求你不要使我们荷负重担，犹如你使古人荷负它一样。我们的主啊！求你不要 使我们担负我们所不能胜任的。求你恕饶我们，求你赦宥我们，求你怜悯我们。你是我们的保佑者，求你援助我们，以对抗不信道的民众。",
+    "voice": "t8atLZaWuCcW6gENDwwa",
+    "model": "eleven_multilingual_v2"
+  },
+  "ru/baqarah_last_two": {
+    "file": "assets/audio/adhkar/ru/baqarah_last_two.mp3",
+    "text": "Посланник и верующие уверовали в то, что ниспослано ему от Господа. Все они уверовали в Аллаха, Его ангелов, Его Писания и Его посланников. Они говорят: Мы не делаем различий между Его посланниками. Они говорят: Слушаем и повинуемся! Твоего прощения мы просим, Господь наш, и к Тебе предстоит прибытие. Аллах не возлагает на человека сверх его возможностей. Ему достанется то, что он приобрел, и против него будет то, что он приобрел. Господь наш! Не наказывай нас, если мы позабыли или ошиблись. Господь наш! Не возлагай на нас бремя, которое Ты возложил на наших предшественников. Господь наш! Не обременяй нас тем, что нам не под силу. Будь снисходителен к нам! Прости нас и помилуй! Ты - наш Покровитель. Помоги же нам одержать верх над неверующими людьми.",
+    "voice": "t8atLZaWuCcW6gENDwwa",
+    "model": "eleven_multilingual_v2"
+  },
+  "sw/baqarah_last_two": {
+    "file": "assets/audio/adhkar/sw/baqarah_last_two.mp3",
+    "text": "Mtume ameamini yaliyo teremshwa kwake kutoka kwa Mola Mlezi wake, na Waumini vile vile. Wote wamemuamini Mwenyezi Mungu, na Malaika wake, na Vitabu vyake na Mitume wake. Hatutafautishi baina ya yeyote katika Mitume wake, na (Waumini) husema: Tumesikia na tumet'ii. Tunakutaka maghfira Mola Mlezi wetu! Na marejeo ni kwako. Mwenyezi Mungu haikalifishi nafsi yoyote ila kwa kadiri ya iwezavyho. Faida ya iliyo yachuma ni yake, na khasara ya iliyo yachuma ni juu yake pia. (Ombeni:) Mola wetu Mlezi! Usituchukulie tukisahau au tukikosea. Mola wetu Mlezi! Usitubebeshe mzigo kama ulio wabebesha wale walio kuwa kabla yetu. Mola wetu Mlezi Usitutwike tusiyo yaweza, na utusamehe, na utughufirie, na uturehemu. Wewe ndiye Mlinzi wetu. Basi tupe ushindi tuwashinde kaumu ya makafiri.",
+    "voice": "t8atLZaWuCcW6gENDwwa",
+    "model": "eleven_v3"
+  },
+  "es/baqarah_last_two": {
+    "file": "assets/audio/adhkar/es/baqarah_last_two.mp3",
+    "text": "El Enviado cree en cuanto le ha sido revelado por su Señor, y lo mismo los creyentes. Todos ellos creen en Alá, en Sus ángeles. en Sus Escrituras y en Sus enviados. No hacemos distinción ente ninguno de Sus enviados. Han dicho: Oímos y obedecemos. ¡Tu perdón, Señor! ¡Eres Tú el fin de todo! Alá no pide nada a nadie más allá de sus posibilidades. Lo que uno haya hecho redundará en su propio bien o en su propio mal. ¡Señor! ¡No castigues nuestros olvidos o nuestras faltas! ¡Señor! ¡No nos impongas una carga como la que impusiste a quienes nos precedieron! ¡Señor! ¡No nos impongas más allá de nuestras fuerzas! ¡Y absuélvenos, perdónanos, apiádate d nosotros! ¡Tú eres nuestro Protector! ¡Auxílianos contra el pueblo infiel!",
+    "voice": "t8atLZaWuCcW6gENDwwa",
+    "model": "eleven_multilingual_v2"
+  },
+  "de/baqarah_last_two": {
+    "file": "assets/audio/adhkar/de/baqarah_last_two.mp3",
+    "text": "Der Gesandte (Allahs) glaubt an das, was zu ihm von seinem Herrn (als Offenbarung) herabgesandt worden ist, und ebenso die Gläubigen; alle glauben an Allah, Seine Engel, Seine Bücher und Seine Gesandten - Wir machen keinen Unterschied bei jemandem von Seinen Gesandten. Und sie sagen: \"Wir hören und gehorchen. (Gewähre uns) Deine Vergebung, unser Herr! Und zu Dir ist der Ausgang.\" Allah erlegt keiner Seele mehr auf, als sie zu leisten vermag. Ihr kommt (nur) zu, was sie verdient hat, und angelastet wird ihr (nur), was sie verdient hat. \"Unser Herr, belange uns nicht, wenn wir (etwas) vergessen oder einen Fehler begehen. Unser Herr, lege uns keine Bürde auf, wie Du sie denjenigen vor uns auferlegt hast. Unser Herr, bürde uns nichts auf, wozu wir keine Kraft haben. Verzeihe uns, vergib uns und erbarme Dich unser! Du bist unser Schutzherr. So verhilf uns zum Sieg über das ungläubige Volk!",
+    "voice": "t8atLZaWuCcW6gENDwwa",
+    "model": "eleven_multilingual_v2"
+  },
+  "tr/baqarah_last_two": {
+    "file": "assets/audio/adhkar/tr/baqarah_last_two.mp3",
+    "text": "Peygamber ve inananlar, ona Rabb'inden indirilene inandı. Hepsi Allah'a, meleklerine, kitaplarına, peygamberlerine inandı. \"Peygamberleri arasından hiçbirini ayırdetmeyiz, işittik, itaat ettik, Rabbimiz! Affını dileriz, dönüş Sanadır\" dediler. Allah kişiye ancak gücünün yeteceği kadar yükler; kazandığı iyilik lehine, ettiği kötülük de aleyhinedir. Rabbimiz! Eğer unutacak veya yanılacak olursak bizi sorumlu tutma. Rabbimiz bizden öncekilere yüklediğin gibi, bize de ağır yük yükleme. Rabbimiz! Bize gücümüzün yetmeyeceği şeyi taşıtma, bizi affet, bizi bağışla, bize acı. Sen Mevlamızsın, kafirlere karşı bize yardım et.",
+    "voice": "t8atLZaWuCcW6gENDwwa",
+    "model": "eleven_multilingual_v2"
+  },
+  "hi/baqarah_last_two": {
+    "file": "assets/audio/adhkar/hi/baqarah_last_two.mp3",
+    "text": "हमारे पैग़म्बर (मोहम्मद) जो कुछ उनपर उनके परवरदिगार की तरफ से नाज़िल किया गया है उस पर ईमान लाए और उनके (साथ) मोमिनीन भी (सबके) सब ख़ुदा और उसके फ़रिश्तों और उसकी किताबों और उसके रसूलों पर ईमान लाए (और कहते हैं कि) हम ख़ुदा के पैग़म्बरों में से किसी में तफ़रक़ा नहीं करते और कहने लगे ऐ हमारे परवरदिगार हमने (तेरा इरशाद) सुना और मान लिया परवरदिगार हमें तेरी ही मग़फ़िरत की (ख्वाहिश है) और तेरी ही तरफ़ लौट कर जाना है ख़ुदा किसी को उसकी ताक़त से ज्यादा तकलीफ़ नहीं देता उसने अच्छा काम किया तो अपने नफ़े के लिए और बुरा काम किया तो (उसका वबाल) उसी पर पडेग़ा ऐ हमारे परवरदिगार अगर हम भूल जाऐं या ग़लती करें तो हमारी गिरफ्त न कर ऐ हमारे परवरदिगार हम पर वैसा बोझ न डाल जैसा हमसे अगले लोगों पर बोझा डाला था, और ऐ हमारे परवरदिगार इतना बोझ जिसके उठाने की हमें ताक़त न हो हमसे न उठवा और हमारे कुसूरों से दरगुज़र कर और हमारे गुनाहों को बख्श दे और हम पर रहम फ़रमा तू ही हमारा मालिक है तू ही काफ़िरों के मुक़ाबले में हमारी मदद कर",
+    "voice": "t8atLZaWuCcW6gENDwwa",
+    "model": "eleven_multilingual_v2"
+  },
+  "ur/baqarah_last_two": {
+    "file": "assets/audio/adhkar/ur/baqarah_last_two.mp3",
+    "text": "رسول (خدا) اس کتاب پر جو ان کے پروردگار کی طرف سے ان پر نازل ہوئی ایمان رکھتے ہیں اور مومن بھی۔ سب خدا پر اور اس کے فرشتوں پر اور اس کی کتابوں پر اور اس کے پیغمبروں پر ایمان رکھتے ہیں (اورکہتے ہیں کہ) ہم اس کے پیغمبروں سے کسی میں کچھ فرق نہیں کرتے اور وہ (خدا سے) عرض کرتے ہیں کہ ہم نے (تیرا حکم) سنا اور قبول کیا۔ اے پروردگار ہم تیری بخشش مانگتے ہیں اور تیری ہی طرف لوٹ کر جانا ہے خدا کسی شخص کو اس کی طاقت سے زیادہ تکلیف نہیں دیتا۔ اچھے کام کرے گا تو اس کو ان کا فائدہ ملے گا برے کرے گا تو اسے ان کا نقصان پہنچے گا۔ اے پروردگار اگر ہم سے بھول یا چوک ہوگئی ہو تو ہم سے مؤاخذہ نہ کیجیو۔ اے پروردگار ہم پر ایسا بوجھ نہ ڈالیو جیسا تو نے ہم سے پہلے لوگوں پر ڈالا تھا۔ اے پروردگار جتنا بوجھ اٹھانے کی ہم میں طاقت نہیں اتنا ہمارے سر پر نہ رکھیو۔ اور (اے پروردگار) ہمارے گناہوں سے درگزر کر اور ہمیں بخش دے۔ اور ہم پر رحم فرما۔ تو ہی ہمارا مالک ہے اور ہم کو کافروں پر غالب فرما",
+    "voice": "t8atLZaWuCcW6gENDwwa",
+    "model": "eleven_v3"
+  },
+  "bn/baqarah_last_two": {
+    "file": "assets/audio/adhkar/bn/baqarah_last_two.mp3",
+    "text": "রসূল বিশ্বাস রাখেন ঐ সমস্ত বিষয় সম্পর্কে যা তাঁর পালনকর্তার পক্ষ থেকে তাঁর কাছে অবতীর্ণ হয়েছে এবং মুসলমানরাও সবাই বিশ্বাস রাখে আল্লাহর প্রতি, তাঁর ফেরেশতাদের প্রতি, তাঁর গ্রন্থসমুহের প্রতি এবং তাঁর পয়গম্বরগণের প্রতি। তারা বলে আমরা তাঁর পয়গম্বরদের মধ্যে কোন তারতম্য করিনা। তারা বলে, আমরা শুনেছি এবং কবুল করেছি। আমরা তোমার ক্ষমা চাই, হে আমাদের পালনকর্তা। তোমারই দিকে প্রত্যাবর্তন করতে হবে। আল্লাহ কাউকে তার সাধ্যাতীত কোন কাজের ভার দেন না, সে তাই পায় যা সে উপার্জন করে এবং তাই তার উপর বর্তায় যা সে করে। হে আমাদের পালনকর্তা, যদি আমরা ভুলে যাই কিংবা ভুল করি, তবে আমাদেরকে অপরাধী করো না। হে আমাদের পালনকর্তা! এবং আমাদের উপর এমন দায়িত্ব অর্পণ করো না, যেমন আমাদের পূর্ববর্তীদের উপর অর্পণ করেছ, হে আমাদের প্রভূ! এবং আমাদের দ্বারা ঐ বোঝা বহন করিও না, যা বহন করার শক্তি আমাদের নাই। আমাদের পাপ মোচন কর। আমাদেরকে ক্ষমা কর এবং আমাদের প্রতি দয়া কর। তুমিই আমাদের প্রভু। সুতরাং কাফের সম্প্রদায়ের বিরুদ্ধে আমাদের কে সাহায্যে কর।",
+    "voice": "t8atLZaWuCcW6gENDwwa",
+    "model": "eleven_v3"
+  },
+  "fa/baqarah_last_two": {
+    "file": "assets/audio/adhkar/fa/baqarah_last_two.mp3",
+    "text": "پیامبر، به آنچه از سوی پروردگارش بر او نازل شده، ایمان آورده است. (و او، به تمام سخنان خود، کاملاً مؤمن می‌باشد.) و همه مؤمنان (نیز)، به خدا و فرشتگان او و کتابها و فرستادگانش، ایمان آورده‌اند؛ (و می‌گویند:) ما در میان هیچ یک از پیامبران او، فرق نمی‌گذاریم (و به همه ایمان داریم). و (مؤمنان) گفتند: ما شنیدیم و اطاعت کردیم. پروردگارا! (انتظارِ) آمرزش تو را (داریم)؛ و بازگشت (ما) به سوی توست. خداوند هیچ کس را، جز به اندازه تواناییش، تکلیف نمی‌کند. (انسان،) هر کار (نیکی) را انجام دهد، برای خود انجام داده؛ و هر کار (بدی) کند، به زیان خود کرده است. (مؤمنان می‌گویند:) پروردگارا! اگر ما فراموش یا خطا کردیم، ما را مؤاخذه مکن! پروردگارا! تکلیف سنگینی بر ما قرار مده، آن چنان که (به خاطر گناه و طغیان،) بر کسانی که پیش از ما بودند، قرار دادی! پروردگارا! آنچه طاقت تحمل آن را نداریم، بر ما مقرّر مدار! و آثار گناه را از ما بشوی! ما را ببخش و در رحمت خود قرار ده! تو مولا و سرپرست مایی، پس ما را بر جمعیّت کافران، پیروز گردان!",
+    "voice": "t8atLZaWuCcW6gENDwwa",
+    "model": "eleven_v3"
   }
 }

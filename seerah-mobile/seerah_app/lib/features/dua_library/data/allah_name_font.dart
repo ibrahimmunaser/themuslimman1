@@ -13,28 +13,43 @@ import '../../../core/theme/theme_options.dart';
 /// pink dots and the gold theme keeps gold ones.
 final allahNameFontProvider = FutureProvider<String>((ref) async {
   final id = ref.watch(appThemeProvider);
-  return _familyFor(themeById(id).accent);
+  final theme = themeById(id);
+  return _familyFor(theme.accent, theme.background);
 });
 
 const _asset = 'assets/fonts/AmiriQuranGold.ttf';
 final _loaded = <int, String>{};
 ByteData? _source;
 
-Future<String> _familyFor(Color accent) async {
-  final key = accent.toARGB32();
+/// Same blues as the Quran face: bright on a dark page, navy on a light one.
+const _brightRecitationBlue = 0xFF6EBEFF;
+const _deepRecitationBlue = 0xFF336699;
+
+Future<String> _familyFor(Color accent, Color background) async {
+  final key = Object.hash(accent.toARGB32(), background.toARGB32());
   final cached = _loaded[key];
   if (cached != null) return cached;
   _source ??= await rootBundle.load(_asset);
   final bytes = Uint8List.fromList(_source!.buffer.asUint8List());
-  _paintLetterDots(bytes, key);
+  final bg = background.toARGB32();
+  final r = (bg >> 16) & 0xFF;
+  final g = (bg >> 8) & 0xFF;
+  final b = bg & 0xFF;
+  final darkPage = 0.2126 * r + 0.7152 * g + 0.0722 * b < 140;
+  _paintLetterDots(
+    bytes,
+    accent.toARGB32(),
+    darkPage ? _brightRecitationBlue : _deepRecitationBlue,
+  );
   final family = 'Amiri Names $key';
   await loadFontFromList(bytes, fontFamily: family);
   _loaded[key] = family;
   return family;
 }
 
-/// Palette entry 0 is the letter dots. It is stored blue, green, red, alpha.
-void _paintLetterDots(Uint8List bytes, int argb) {
+/// Palette entry 0 is the letter dots. Entry 3 is the blue recitation
+/// marks. Both are stored blue, green, red, alpha.
+void _paintLetterDots(Uint8List bytes, int dotArgb, int markArgb) {
   final data = ByteData.sublistView(bytes);
   final numTables = data.getUint16(4);
   var cpal = -1;
@@ -52,7 +67,12 @@ void _paintLetterDots(Uint8List bytes, int argb) {
     }
   }
   if (cpal < 0) return;
-  final at = cpal + data.getUint32(cpal + 8);
+  final records = cpal + data.getUint32(cpal + 8);
+  _write(data, records, dotArgb);
+  _write(data, records + 12, markArgb);
+}
+
+void _write(ByteData data, int at, int argb) {
   data.setUint8(at, argb & 0xFF);
   data.setUint8(at + 1, (argb >> 8) & 0xFF);
   data.setUint8(at + 2, (argb >> 16) & 0xFF);

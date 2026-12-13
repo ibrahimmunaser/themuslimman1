@@ -70,12 +70,13 @@ class AppGuardForegroundService : Service() {
     }
 
     override fun onStartCommand(intent: Intent?, flags: Int, startId: Int): Int {
-        val prayer = intent?.getStringExtra(EXTRA_PRAYER) ?: "Prayer"
+        val prayer = GuardStrings.canonicalFive(intent?.getStringExtra(EXTRA_PRAYER))
+            ?: GuardPrefs.prayerInProgress(this)
         val endAt = intent?.getLongExtra(EXTRA_END_AT, 0L) ?: 0L
         val windowId = intent?.getIntExtra(EXTRA_WINDOW_ID, -1) ?: -1
         val remaining = endAt - System.currentTimeMillis()
 
-        if (!GuardPrefs.isEnabled(this) || remaining <= 0) {
+        if (prayer == null || !GuardPrefs.isEnabled(this) || remaining <= 0) {
             GuardPrefs.removePendingWindow(this, windowId)
             stopSelf()
             return START_NOT_STICKY

@@ -35,6 +35,14 @@ _RowTone _toneFor(SalahPrayer prayer) {
 
 const _voluntaryTone = _RowTone(Color(0xFFD4A017), Color(0xFFE6C56A));
 
+/// True when [time] falls on a calendar day after [day].
+bool _isLaterDay(DateTime? time, DateTime day) {
+  if (time == null) return false;
+  return time.year != day.year ||
+      time.month != day.month ||
+      time.day != day.day;
+}
+
 /// Today's five prayer times, highlighting the upcoming one.
 ///
 /// Each row uses that prayer's own palette so Fajr–Isha read as distinct
@@ -113,6 +121,7 @@ class PrayerTimesList extends StatelessWidget {
           _VoluntaryRow(
             icon: Icons.bedtime_rounded,
             name: 'Qiyam',
+            startsTomorrow: _isLaterDay(v.qiyamStart, day.date),
             start: v.qiyamStart,
             end: v.qiyamEnd,
             isNow: v.isQiyamNow(nowValue),
@@ -239,6 +248,10 @@ class _PrayerRow extends StatelessWidget {
 class _VoluntaryRow extends StatelessWidget {
   final IconData icon;
   final String name;
+
+  /// The window opens on the day after the list's date, so a morning
+  /// clock time is not read as something that already happened.
+  final bool startsTomorrow;
   final DateTime? start;
   final DateTime? end;
   final bool isNow;
@@ -250,6 +263,7 @@ class _VoluntaryRow extends StatelessWidget {
   const _VoluntaryRow({
     required this.icon,
     required this.name,
+    this.startsTomorrow = false,
     required this.start,
     required this.end,
     required this.isNow,
@@ -291,13 +305,38 @@ class _VoluntaryRow extends StatelessWidget {
         children: [
           Icon(icon, size: cozy ? 18 : 16, color: tone.icon),
           const SizedBox(width: 12),
-          Text(
-            name,
-            style: TextStyle(
-              fontSize: cozy ? 16 : 14,
-              fontWeight: FontWeight.w500,
-              color: AppColors.textPrimary,
-            ),
+          Row(
+            mainAxisSize: MainAxisSize.min,
+            children: [
+              Text(
+                name,
+                maxLines: 1,
+                style: TextStyle(
+                  fontSize: cozy ? 16 : 14,
+                  fontWeight: FontWeight.w500,
+                  color: AppColors.textPrimary,
+                ),
+              ),
+              if (startsTomorrow) ...[
+                Text(
+                  ' · ',
+                  style: TextStyle(
+                    fontSize: cozy ? 16 : 14,
+                    fontWeight: FontWeight.w500,
+                    color: AppColors.textPrimary,
+                  ),
+                ),
+                Text(
+                  'Tomorrow',
+                  maxLines: 1,
+                  style: TextStyle(
+                    fontSize: cozy ? 16 : 14,
+                    fontWeight: FontWeight.w700,
+                    color: AppColors.gold,
+                  ),
+                ),
+              ],
+            ],
           ),
           const SizedBox(width: 8),
           Expanded(

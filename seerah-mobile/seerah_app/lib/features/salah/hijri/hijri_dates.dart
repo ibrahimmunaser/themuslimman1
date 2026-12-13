@@ -31,21 +31,28 @@ class HijriOccasion {
   /// of the day before [day] and the calendar shows that evening.
   final bool evening;
 
+  /// False when the date is only a traditional observance, so it stays in
+  /// the list but is not the "Next" countdown.
+  final bool countsDown;
+
   const HijriOccasion(
     this.month,
     this.day,
     this.nameKey, {
     this.evening = false,
+    this.countsDown = true,
   });
 }
 
-/// Established dates only. The last ten nights are shown as a stretch,
-/// because which night is Laylat al-Qadr is not known.
+/// Established dates only. Laylat al-Qadr is not given its own night,
+/// because which of the last ten it is is not known. The 27th is listed
+/// as the 27th night. Al-Isra' wal-Mi'raj stays on the list as a
+/// traditional observance and is left out of the countdown.
 const kHijriOccasions = <HijriOccasion>[
   HijriOccasion(1, 1, 'hijriNewYear'),
   HijriOccasion(1, 10, 'hijriAshura'),
   HijriOccasion(7, 1, 'hijriThreeHolyMonths'),
-  HijriOccasion(7, 27, 'hijriMiraj', evening: true),
+  HijriOccasion(7, 27, 'hijriMiraj', evening: true, countsDown: false),
   HijriOccasion(8, 15, 'hijriBaraah', evening: true),
   HijriOccasion(9, 1, 'hijriRamadan'),
   HijriOccasion(9, 21, 'hijriLastTen', evening: true),

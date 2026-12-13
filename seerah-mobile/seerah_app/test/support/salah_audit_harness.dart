@@ -53,8 +53,8 @@ class FakeSalahController extends ChangeNotifier implements AppController {
     this.hasNextReminder = false,
   });
 
-  /// Shows "Next reminder: Fajr · time" in Settings instead of "None
-  /// scheduled".
+  /// Shows a scheduled next reminder in Settings instead of
+  /// "No reminder scheduled".
   final bool hasNextReminder;
 
   PrayerSettings _settings;

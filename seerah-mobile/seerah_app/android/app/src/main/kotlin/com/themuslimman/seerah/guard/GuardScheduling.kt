@@ -12,7 +12,7 @@ import android.content.Intent
  */
 object GuardScheduling {
     /** How long after a prayer enters guarded apps stay covered. */
-    const val WINDOW_DURATION_MS = 15 * 60 * 1000L
+    const val WINDOW_DURATION_MS = 10 * 60 * 1000L
 
     fun pendingIntentFor(context: Context, id: Int): PendingIntent {
         val intent = Intent(context, GuardWindowAlarmReceiver::class.java)
@@ -29,9 +29,11 @@ object GuardScheduling {
         // temporarily disabled (the alarm would just fire into a no-op
         // receiver, wasting the exact-alarm budget for nothing).
         if (!GuardFeature.ENABLED) return
+        // Duha and Qiyam never open the guard screen.
+        val canonical = GuardStrings.canonicalFive(prayer) ?: return
         val intent = Intent(context, GuardWindowAlarmReceiver::class.java).apply {
             putExtra(AppGuardForegroundService.EXTRA_WINDOW_ID, id)
-            putExtra(AppGuardForegroundService.EXTRA_PRAYER, prayer)
+            putExtra(AppGuardForegroundService.EXTRA_PRAYER, canonical)
         }
         val pendingIntent = PendingIntent.getBroadcast(
             context,
@@ -54,7 +56,7 @@ object GuardScheduling {
         }
         GuardPrefs.upsertPendingWindow(
             context,
-            GuardPrefs.PendingWindow(id, triggerAtMillis, prayer),
+            GuardPrefs.PendingWindow(id, triggerAtMillis, canonical),
         )
     }
 

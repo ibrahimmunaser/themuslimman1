@@ -40,7 +40,8 @@ const _sameOk = {
   'Istikhara', 'Laylat al-Qadr', 'Talbiyah', 'Protection',
   // The same word in the languages named: "1 minute" and "Vibration" in French
   // and German, "Edit" in Malay. Book citations are checked separately.
-  '1 minute', 'Vibration', 'Edit', 'Sahih Muslim 2733', 'Sahih Muslim 1631',
+  '1 minute', 'Vibration', 'Edit', 'Notification',
+  'Sahih Muslim 2733', 'Sahih Muslim 1631',
 };
 
 Future<ProviderContainer> _container() async {

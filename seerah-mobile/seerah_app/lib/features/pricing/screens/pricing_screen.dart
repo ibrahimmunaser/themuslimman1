@@ -21,6 +21,8 @@ import '../../../core/widgets/ui_kit.dart'
         PendingPurchaseRecoveryBanner;
 import '../../../l10n/app_strings.dart';
 import '../../home/screens/landing_screen.dart' show PlanId;
+import '../plan_price_hint.dart';
+import '../widgets/paywall_verse.dart';
 
 // ── Plan model (mirrors landing_screen) ──────────────────────────────────────
 
@@ -48,17 +50,8 @@ class _Plan {
 // Individual Monthly ($1.99/mo). Family is no longer sold going forward
 // (existing purchasers keep their access/entitlements as-is).
 //
-// Lifetime is listed first ("Keep Forever"). Monthly carries "Popular".
+// Monthly is the default offer. Lifetime is the one-time alternative.
 const _plans = [
-  _Plan(
-    id: PlanId.individualLifetime,
-    iapId: AppConstants.iapLifetimeIndividual,
-    nameKey: 'planLifetime',
-    descriptionKey: 'lifetimeAccessCaption',
-    periodKey: 'onceSuffix',
-    badgeKey: 'recommended',
-    isRecommended: true,
-  ),
   _Plan(
     id: PlanId.individualMonthly,
     iapId: AppConstants.iapMonthlyIndividual,
@@ -66,7 +59,15 @@ const _plans = [
     descriptionKey: 'cancelAnytime',
     periodKey: 'perMonth',
     badgeKey: 'mostPopular',
-    isRecommended: false,
+    isRecommended: true,
+  ),
+  _Plan(
+    id: PlanId.individualLifetime,
+    iapId: AppConstants.iapLifetimeIndividual,
+    nameKey: 'planLifetime',
+    descriptionKey: 'lifetimeAccessCaption',
+    periodKey: 'onceSuffix',
+    badgeKey: 'recommended',
   ),
 ];
 
@@ -118,17 +119,6 @@ class _PricingScreenState extends ConsumerState<PricingScreen> {
   /// Play already price this product for the user's country.
   String? _price(IAPState iap, _Plan plan) {
     return iap.productForPlan(plan.iapId)?.price;
-  }
-
-  /// "Cheaper than a cup of coffee" under the monthly price — shown in
-  /// every supported language, not tied to any specific price point. The
-  /// monthly plan is flat-priced worldwide at roughly a dollar or two in
-  /// local terms, so the comparison holds regardless of store/currency;
-  /// it only needs the monthly plan's price to have actually loaded, so
-  /// it never appears floating above an empty price placeholder.
-  bool _showCoffeeNote(IAPState iap, _Plan plan) {
-    if (plan.id != PlanId.individualMonthly) return false;
-    return iap.productForPlan(plan.iapId) != null;
   }
 
   Future<void> _buyPlan(IAPState iap, _Plan plan) async {
@@ -357,24 +347,15 @@ class _PricingScreenState extends ConsumerState<PricingScreen> {
             textAlign: TextAlign.center,
             style: TextStyle(
               color: AppColors.textPrimary,
-              fontSize: 20,
+              fontSize: 18,
               fontWeight: FontWeight.w800,
               letterSpacing: -0.3,
               height: 1.2,
             ),
           ),
-          const SizedBox(height: 6),
-          Text(
-            t(lang, 'planScreenSubtitle'),
-            textAlign: TextAlign.center,
-            style: TextStyle(
-              color: AppColors.textSecondary,
-              fontSize: 13.5,
-              height: 1.4,
-            ),
-          ),
 
-          const SizedBox(height: 16),
+          const SizedBox(height: 14),
+          PaywallVerse(lang: lang),
 
           // ── Access banner ────────────────────────────────────────
           if (hasAccess) ...[
@@ -428,7 +409,11 @@ class _PricingScreenState extends ConsumerState<PricingScreen> {
             return _PlanSelectRow(
               plan: plan,
               price: _price(iap, plan),
-              showCoffeeNote: _showCoffeeNote(iap, plan),
+              hint: paywallPlanHint(
+                lang: lang,
+                lifetime: plan.id == PlanId.individualLifetime,
+                product: iap.productForPlan(plan.iapId),
+              ),
               selected: _selectedPlanId == plan.id,
               enabled: !hasAccess && !busy,
               onTap: () => setState(() => _selectedPlanId = plan.id),
@@ -478,32 +463,10 @@ class _PricingScreenState extends ConsumerState<PricingScreen> {
             ),
           ),
 
-          const SizedBox(height: 16),
-
-          // ── Trust badges ──────────────────────────────────────────
-          // Distinct pills instead of one plain gray line that used to
-          // blend straight into the legal disclaimer text right below it.
-          Wrap(
-            alignment: WrapAlignment.center,
-            spacing: 8,
-            runSpacing: 8,
-            children: [
-              _TrustBadge(
-                icon: Icons.shield_outlined,
-                label: refundBadgeText(lang),
-              ),
-              _TrustBadge(
-                icon: Icons.flash_on_rounded,
-                label: t(lang, 'instantAccess'),
-              ),
-            ],
-          ),
-
           const SizedBox(height: 14),
 
-          // Apple 3.1.2(c): condensed auto-renewal disclosure right under
-          // the Buy buttons, in the viewport before any scrolling — the
-          // full version further down the page repeats it.
+          // Apple 3.1.2(c): the auto-renewal disclosure sits once, directly
+          // under the purchase button.
           SubscriptionLegalText(
             compact: true,
             onOpenUrl: (url) {
@@ -611,7 +574,9 @@ class _PricingScreenState extends ConsumerState<PricingScreen> {
             // push (not go) preserves whatever back-stack the user arrived
             // with — matches the identical "preview the free part" card on
             // landing_screen.dart and part_screen.dart's continue CTA.
-            onTap: () => context.push('/part/${AppConstants.kFreePartNumber}'),
+            onTap: () => context.push(
+              '/part/${AppConstants.kFreePartNumber}?tab=video',
+            ),
             borderRadius: BorderRadius.circular(12),
             child: Container(
               padding: const EdgeInsets.all(16),
@@ -683,14 +648,9 @@ class _PricingScreenState extends ConsumerState<PricingScreen> {
             storePrice,
           ).map((item) => _FaqTile(question: item.q, answer: item.a)),
 
-          const SizedBox(height: 16),
+          const SizedBox(height: 8),
 
-          // ── Guarantee + disclaimer ───────────────────────────────
-          _GuaranteeRow(lang: lang),
-
-          const SizedBox(height: 16),
-
-          OutlinedButton.icon(
+          TextButton(
             onPressed: busy
                 ? null
                 : () async {
@@ -706,26 +666,17 @@ class _PricingScreenState extends ConsumerState<PricingScreen> {
                     }
                     await ref.read(iapProvider.notifier).restorePurchases();
                   },
-            icon: Icon(Icons.restore_rounded, color: AppColors.gold),
-            label: Text(t(lang, 'restorePurchases')),
-            style: OutlinedButton.styleFrom(
-              foregroundColor: AppColors.gold,
-              side: BorderSide(color: AppColors.gold),
-              minimumSize: const Size.fromHeight(48),
+            style: TextButton.styleFrom(
+              foregroundColor: AppColors.textReadable,
+              minimumSize: const Size(48, 44),
+            ),
+            child: Text(
+              t(lang, 'restorePurchases'),
+              style: const TextStyle(fontSize: 13),
             ),
           ),
 
-          const SizedBox(height: 16),
-
-          SubscriptionLegalText(
-            onOpenUrl: (url) {
-              Navigator.of(context).push(
-                MaterialPageRoute(builder: (_) => LegalWebScreen(url: url)),
-              );
-            },
-          ),
-
-          const SizedBox(height: 24),
+          const SizedBox(height: 8),
         ],
       ),
     );
@@ -742,10 +693,8 @@ class _PlanSelectRow extends StatelessWidget {
   /// Null while the real store price is still loading — see [_price] doc
   /// comment (audit M-fallback-price).
   final String? price;
+  final String? hint;
 
-  /// "Cheaper than a cup of coffee" aside under the monthly price — see
-  /// [_PricingScreenState._showCoffeeNote].
-  final bool showCoffeeNote;
   final bool selected;
   final bool enabled;
   final VoidCallback onTap;
@@ -755,7 +704,7 @@ class _PlanSelectRow extends StatelessWidget {
   const _PlanSelectRow({
     required this.plan,
     required this.price,
-    this.showCoffeeNote = false,
+    this.hint,
     required this.selected,
     required this.enabled,
     required this.onTap,
@@ -869,6 +818,19 @@ class _PlanSelectRow extends StatelessWidget {
                               fontSize: 12.5,
                             ),
                           ),
+                          if (hint != null) ...[
+                            const SizedBox(height: 2),
+                            Text(
+                              hint!,
+                              maxLines: 2,
+                              style: TextStyle(
+                                color: AppColors.gold,
+                                fontSize: 12,
+                                height: 1.25,
+                                fontWeight: FontWeight.w600,
+                              ),
+                            ),
+                          ],
                         ],
                       ),
                     ),
@@ -911,37 +873,6 @@ class _PlanSelectRow extends StatelessWidget {
                       ),
                   ],
                 ),
-                // Indonesia-only aside under the monthly price — full card
-                // width (not squeezed into the price column above), so a
-                // long line or larger text size just wraps onto another
-                // line instead of overflowing.
-                if (showCoffeeNote) ...[
-                  const SizedBox(height: 8),
-                  Padding(
-                    padding: const EdgeInsets.only(left: 32),
-                    child: Row(
-                      crossAxisAlignment: CrossAxisAlignment.start,
-                      children: [
-                        Icon(
-                          Icons.coffee_outlined,
-                          size: 14,
-                          color: AppColors.gold,
-                        ),
-                        const SizedBox(width: 6),
-                        Expanded(
-                          child: Text(
-                            t(lang, 'monthlyCoffeeComparison'),
-                            style: TextStyle(
-                              color: AppColors.textSecondary,
-                              fontSize: 12,
-                              height: 1.35,
-                            ),
-                          ),
-                        ),
-                      ],
-                    ),
-                  ),
-                ],
               ],
             ),
           ),
@@ -1061,76 +992,6 @@ class _RetryBanner extends StatelessWidget {
               color: AppColors.textReadable,
               fontSize: 11.5,
               height: 1.4,
-            ),
-          ),
-        ],
-      ),
-    );
-  }
-}
-
-class _GuaranteeRow extends StatelessWidget {
-  final String lang;
-  const _GuaranteeRow({required this.lang});
-
-  @override
-  Widget build(BuildContext context) {
-    return Row(
-      mainAxisAlignment: MainAxisAlignment.center,
-      children: [
-        Icon(Icons.shield_outlined, color: AppColors.gold, size: 18),
-        const SizedBox(width: 6),
-        // Flexible + ellipsis: refundBadgeText() varies in length by platform
-        // ("Refundable via Google Play" is notably longer than "7-day refund
-        // guarantee"), and at larger Dynamic Type / accessibility text scales
-        // an unconstrained Text here could overflow the row with no way to
-        // shrink, producing the classic yellow/black overflow stripes.
-        Flexible(
-          child: Text(
-            refundBadgeText(lang),
-            textAlign: TextAlign.center,
-            maxLines: 1,
-            overflow: TextOverflow.ellipsis,
-            style: TextStyle(color: AppColors.textSecondary, fontSize: 13),
-          ),
-        ),
-      ],
-    );
-  }
-}
-
-/// Small pill badge used in the trust-signal row (refund policy, instant
-/// access, one-time payment) — visually distinct from the muted legal
-/// disclosure text right after it, instead of both reading as one gray
-/// wall of fine print. Mirrors landing_screen.dart's identical widget.
-class _TrustBadge extends StatelessWidget {
-  final IconData icon;
-  final String label;
-
-  const _TrustBadge({required this.icon, required this.label});
-
-  @override
-  Widget build(BuildContext context) {
-    return Container(
-      padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 6),
-      decoration: BoxDecoration(
-        color: AppColors.surface,
-        borderRadius: BorderRadius.circular(20),
-        border: Border.all(color: AppColors.gold, width: 1),
-      ),
-      child: Row(
-        mainAxisSize: MainAxisSize.min,
-        children: [
-          Icon(icon, size: 13, color: AppColors.gold),
-          const SizedBox(width: 5),
-          Flexible(
-            child: Text(
-              label,
-              style: TextStyle(
-                color: AppColors.textSecondary,
-                fontSize: 11.5,
-                fontWeight: FontWeight.w600,
-              ),
             ),
           ),
         ],

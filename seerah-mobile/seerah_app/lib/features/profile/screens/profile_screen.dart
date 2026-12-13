@@ -11,11 +11,13 @@ import 'package:package_info_plus/package_info_plus.dart';
 import 'package:url_launcher/url_launcher.dart';
 import 'package:webview_flutter/webview_flutter.dart';
 import '../../../core/constants/app_constants.dart';
+import '../../../core/models/profile_model.dart';
 import '../../../core/error_reporter.dart';
 import '../../../core/network/cookie_helper.dart' as cookies;
 import '../../../core/providers/auth_provider.dart';
 import '../../../core/providers/iap_provider.dart';
 import '../../../core/providers/profiles_provider.dart';
+import '../../../core/providers/progress_provider.dart';
 import '../../../core/theme/app_colors.dart';
 import '../../tour/app_tour.dart';
 import '../../../core/utils/system_insets.dart';
@@ -42,7 +44,14 @@ class ProfileScreen extends ConsumerWidget {
     final user = auth.user;
     final profilesState = ref.watch(profilesProvider).valueOrNull;
     final activeProfile = profilesState?.activeProfile;
+    final progress = ref.watch(progressProvider).valueOrNull;
     final lang = ref.watch(courseLangProvider);
+    final guestHasData = auth.isAnonymous &&
+        _guestHasDeletableData(
+          hasAccess: auth.hasAccess,
+          progress: progress,
+          profiles: profilesState,
+        );
 
     return Scaffold(
       appBar: AppBar(title: Text(t(lang, titleKey))),
@@ -55,15 +64,25 @@ class ProfileScreen extends ConsumerWidget {
             40 + bottomSystemInset(context),
           ),
           children: [
-            const SizedBox(height: 28),
+            SizedBox(height: auth.isAnonymous ? 12 : 28),
 
             // ── Avatar & identity ──────────────────────────────────────────
-            _AvatarSection(
-              user: user,
-              hasAccess: auth.hasAccess,
-              isAnonymous: auth.isAnonymous,
-              lang: lang,
-            ).animate().fadeIn(duration: 450.ms).slideY(begin: -0.08, end: 0),
+            // A guest can already own the course, so sign-in status and
+            // course access stay separate: a compact header for the account
+            // state, and the plan chip for what they can open.
+            if (auth.isAnonymous)
+              _GuestHeader(
+                hasAccess: auth.hasAccess,
+                lang: lang,
+                onSignIn: () => context.push('/login'),
+                onCreateAccount: () => context.push('/signup'),
+              ).animate().fadeIn(duration: 450.ms)
+            else
+              _AvatarSection(
+                user: user,
+                hasAccess: auth.hasAccess,
+                lang: lang,
+              ).animate().fadeIn(duration: 450.ms).slideY(begin: -0.08, end: 0),
 
             const SizedBox(height: 16),
 
@@ -101,13 +120,6 @@ class ProfileScreen extends ConsumerWidget {
             ).animate(delay: 10.ms).fadeIn(duration: 350.ms),
 
             const SizedBox(height: 20),
-
-            // ── Guest upgrade nudge — fully optional, never required ───────
-            if (auth.isAnonymous)
-              _GuestUpgradeCard(
-                onTap: () => context.push('/signup'),
-                lang: lang,
-              ).animate(delay: 20.ms).fadeIn(duration: 350.ms),
 
             // ── Verify email nudge — real accounts only ─────────────────────
             // Audit H6 fix: this comment previously claimed mobile never
@@ -189,6 +201,12 @@ class ProfileScreen extends ConsumerWidget {
                   color: AppColors.gold,
                   onTap: () => _openBilling(context, auth, lang),
                 ),
+                _SettingsDatum(
+                  icon: Icons.restore_rounded,
+                  label: t(lang, 'restorePurchases'),
+                  color: AppColors.gold,
+                  onTap: () => _restorePurchases(ref),
+                ),
                 // Gifting was only offered for the lifetime plan, which is no
                 // longer sold — removed from the menu rather than linking to a
                 // dead-end flow.
@@ -201,28 +219,6 @@ class ProfileScreen extends ConsumerWidget {
             _GroupLabel(t(lang, 'support')),
             _SettingsGroup(
               items: [
-                // Manual replay of the one-time marketing intro — it no longer
-                // auto-shows on launch (see app_router.dart), so this is now
-                // its only standalone full-screen entry point.
-                _SettingsDatum(
-                  icon: Icons.restore_rounded,
-                  label: t(lang, 'restorePurchases'),
-                  color: AppColors.gold,
-                  onTap: () {
-                    ref.read(authProvider.notifier).ensureSession().then((
-                      ready,
-                    ) {
-                      if (!ready || !ref.read(authProvider).isLoggedIn) return;
-                      ref.read(iapProvider.notifier).restorePurchases();
-                    });
-                  },
-                ),
-                _SettingsDatum(
-                  icon: Icons.auto_awesome_outlined,
-                  label: t(lang, 'welcomeTour'),
-                  color: AppColors.gold,
-                  onTap: () => context.push('/welcome'),
-                ),
                 _SettingsDatum(
                   icon: Icons.help_outline_rounded,
                   label: t(lang, 'helpAndFaq'),
@@ -325,24 +321,34 @@ class ProfileScreen extends ConsumerWidget {
               ),
             ).animate(delay: 220.ms).fadeIn(duration: 350.ms),
 
-            const SizedBox(height: 12),
-
-            // ── Delete account ─────────────────────────────────────────────
-            Center(
-              child: TextButton(
-                onPressed: () => _confirmDelete(context, ref, auth.isAnonymous),
-                style: TextButton.styleFrom(
-                  foregroundColor: AppColors.textMuted,
-                ),
-                child: Text(
-                  t(lang, 'deleteAccount'),
-                  style: const TextStyle(
-                    fontSize: 13,
-                    decoration: TextDecoration.underline,
+            // A guest with no progress and no purchase has nothing for this
+            // action to clear. Signed-in accounts always can delete.
+            if (!auth.isAnonymous || guestHasData) ...[
+              const SizedBox(height: 12),
+              Center(
+                child: TextButton(
+                  onPressed: () => _confirmDelete(
+                    context,
+                    ref,
+                    isAnonymous: auth.isAnonymous,
+                    hasAccess: auth.hasAccess,
+                  ),
+                  style: TextButton.styleFrom(
+                    foregroundColor: AppColors.textMuted,
+                  ),
+                  child: Text(
+                    t(
+                      lang,
+                      auth.isAnonymous ? 'deleteGuestData' : 'deleteAccount',
+                    ),
+                    style: const TextStyle(
+                      fontSize: 13,
+                      decoration: TextDecoration.underline,
+                    ),
                   ),
                 ),
-              ),
-            ).animate(delay: 250.ms).fadeIn(duration: 350.ms),
+              ).animate(delay: 250.ms).fadeIn(duration: 350.ms),
+            ],
 
             const SizedBox(height: 24),
             const Center(child: LiveVersionLabel()),
@@ -485,25 +491,45 @@ class ProfileScreen extends ConsumerWidget {
     }
   }
 
+  void _restorePurchases(WidgetRef ref) {
+    ref.read(authProvider.notifier).ensureSession().then((ready) {
+      if (!ready || !ref.read(authProvider).isLoggedIn) return;
+      ref.read(iapProvider.notifier).restorePurchases();
+    });
+  }
+
   Future<void> _confirmDelete(
     BuildContext context,
-    WidgetRef ref,
-    bool isAnonymous,
-  ) async {
+    WidgetRef ref, {
+    required bool isAnonymous,
+    required bool hasAccess,
+  }) async {
     String? password;
     final lang = ref.read(courseLangProvider);
+    final titleKey = isAnonymous
+        ? 'deleteGuestDataQuestion'
+        : 'deleteAccountQuestion';
+    final actionKey = isAnonymous ? 'deleteGuestData' : 'deleteAccount';
+    final warning = isAnonymous
+        ? t(
+            lang,
+            hasAccess
+                ? 'deleteGuestDataPurchaseWarning'
+                : 'deleteGuestDataWarning',
+          )
+        : t(lang, 'deleteAccountWarning');
     final confirmed = await showDialog<bool>(
       context: context,
       builder: (ctx) => StatefulBuilder(
         builder: (ctx, setDialogState) => AlertDialog(
           backgroundColor: AppColors.surface,
-          title: Text(t(lang, 'deleteAccountQuestion')),
+          title: Text(t(lang, titleKey)),
           content: Column(
             mainAxisSize: MainAxisSize.min,
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
               Text(
-                t(lang, 'deleteAccountWarning') +
+                warning +
                     // Apple provides no server-side subscription cancellation API
                     // (only the account/subscriber owns that, via Settings) — so
                     // unlike Stripe/Google Play, deleting here can't touch an
@@ -511,7 +537,9 @@ class ProfileScreen extends ConsumerWidget {
                     // subscriber who deletes their account would keep being
                     // billed by Apple indefinitely with no record left anywhere
                     // in the app to even show them what's still charging them.
-                    (Platform.isIOS ? t(lang, 'appStoreCancelNote') : ''),
+                    (Platform.isIOS && hasAccess
+                        ? t(lang, 'appStoreCancelNote')
+                        : ''),
               ),
               if (!isAnonymous) ...[
                 const SizedBox(height: 16),
@@ -533,7 +561,7 @@ class ProfileScreen extends ConsumerWidget {
             TextButton(
               onPressed: () => Navigator.pop(ctx, true),
               child: Text(
-                t(lang, 'deleteAccount'),
+                t(lang, actionKey),
                 style: const TextStyle(color: AppColors.error),
               ),
             ),
@@ -562,17 +590,14 @@ class ProfileScreen extends ConsumerWidget {
 class _AvatarSection extends StatelessWidget {
   final dynamic user;
   final bool hasAccess;
-  final bool isAnonymous;
   final String lang;
   const _AvatarSection({
     required this.user,
     required this.hasAccess,
-    this.isAnonymous = false,
     required this.lang,
   });
 
   String _initials() {
-    if (isAnonymous) return 'G';
     final name = user?.name as String?;
     final email = user?.email as String?;
     if (name != null && name.isNotEmpty) {
@@ -636,17 +661,7 @@ class _AvatarSection extends StatelessWidget {
 
           const SizedBox(height: 16),
 
-          if (isAnonymous)
-            Text(
-              t(lang, 'guest'),
-              style: TextStyle(
-                color: AppColors.textPrimary,
-                fontSize: 20,
-                fontWeight: FontWeight.w700,
-                letterSpacing: -0.4,
-              ),
-            )
-          else if (user?.name != null)
+          if (user?.name != null)
             Text(
               user!.name!,
               maxLines: 1,
@@ -661,9 +676,7 @@ class _AvatarSection extends StatelessWidget {
 
           const SizedBox(height: 4),
           Text(
-            isAnonymous
-                ? t(lang, 'noAccountYet')
-                : (user?.email ?? t(lang, 'student')),
+            user?.email ?? t(lang, 'student'),
             maxLines: 1,
             overflow: TextOverflow.ellipsis,
             style: TextStyle(color: AppColors.textSecondary, fontSize: 14),
@@ -863,64 +876,186 @@ class _CurrentPlanCard extends StatelessWidget {
   }
 }
 
-// ── Guest upgrade nudge ──────────────────────────────────────────────────────────
+/// True when deleting the guest session would remove a purchase, course
+/// progress, or an extra learner profile. A fresh guest has none of those,
+/// so the delete action stays hidden.
+bool _guestHasDeletableData({
+  required bool hasAccess,
+  required ProgressState? progress,
+  required ProfilesState? profiles,
+}) {
+  if (hasAccess) return true;
+  if (progress != null &&
+      (progress.viewedParts.isNotEmpty ||
+          progress.completedParts.isNotEmpty ||
+          progress.quizScores.isNotEmpty ||
+          progress.videoWatchPercents.isNotEmpty ||
+          progress.lastPartNumber != null)) {
+    return true;
+  }
+  if (profiles == null) return false;
+  if (profiles.hasMultipleProfiles) return true;
+  return profiles.profiles.any((p) => p.partsStudied > 0);
+}
 
-/// Entirely optional prompt shown to guest/anonymous accounts. Never blocks
-/// access — Apple Guideline 5.1.1(v) requires registration to remain
-/// optional and available "at any time", not forced.
-class _GuestUpgradeCard extends StatelessWidget {
-  final VoidCallback onTap;
+// ── Guest header ────────────────────────────────────────────────────────────────
+
+/// Compact sign-in path for a guest. Course access is the plan chip (and,
+/// when they have paid, one sentence about that purchase). Creating an
+/// account stays optional — Apple Guideline 5.1.1(v).
+class _GuestHeader extends StatelessWidget {
+  final bool hasAccess;
   final String lang;
-  const _GuestUpgradeCard({required this.onTap, required this.lang});
+  final VoidCallback onSignIn;
+  final VoidCallback onCreateAccount;
+
+  const _GuestHeader({
+    required this.hasAccess,
+    required this.lang,
+    required this.onSignIn,
+    required this.onCreateAccount,
+  });
 
   @override
   Widget build(BuildContext context) {
-    return Material(
-      color: Colors.transparent,
-      borderRadius: BorderRadius.circular(14),
-      child: InkWell(
-        onTap: onTap,
-        borderRadius: BorderRadius.circular(14),
-        child: Container(
-          padding: const EdgeInsets.all(16),
-          decoration: BoxDecoration(
-            color: AppColors.goldFaded,
-            borderRadius: BorderRadius.circular(14),
-            border: Border.all(color: AppColors.gold.withValues(alpha: 0.3)),
-          ),
-          child: Row(
-            children: [
-              Icon(Icons.sync_rounded, color: AppColors.gold, size: 22),
-              const SizedBox(width: 14),
-              Expanded(
-                child: Column(
-                  crossAxisAlignment: CrossAxisAlignment.start,
-                  children: [
-                    Text(
-                      t(lang, 'createAccountOptional'),
-                      style: TextStyle(
-                        color: AppColors.textPrimary,
-                        fontSize: 14,
-                        fontWeight: FontWeight.w700,
-                      ),
+    final chipColor = hasAccess ? AppColors.success : AppColors.gold;
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.stretch,
+      children: [
+        Row(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            Expanded(
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  Text(
+                    t(lang, 'guest'),
+                    style: TextStyle(
+                      color: AppColors.textPrimary,
+                      fontSize: 20,
+                      fontWeight: FontWeight.w700,
+                      letterSpacing: -0.4,
                     ),
-                    const SizedBox(height: 2),
-                    Text(
-                      t(lang, 'createAccountOptionalBody'),
-                      style: TextStyle(
-                        color: AppColors.textSecondary,
-                        fontSize: 12,
-                        height: 1.4,
+                  ),
+                  const SizedBox(height: 2),
+                  Text(
+                    t(lang, 'guestNotSignedIn'),
+                    style: TextStyle(
+                      color: AppColors.textSecondary,
+                      fontSize: 14,
+                    ),
+                  ),
+                ],
+              ),
+            ),
+            const SizedBox(width: 12),
+            Flexible(
+              child: Container(
+                padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 5),
+                decoration: BoxDecoration(
+                  color: chipColor.withValues(alpha: hasAccess ? 0.1 : 0.14),
+                  borderRadius: BorderRadius.circular(20),
+                  border: Border.all(color: chipColor.withValues(alpha: 0.4)),
+                ),
+                child: Row(
+                  mainAxisSize: MainAxisSize.min,
+                  children: [
+                    Icon(
+                      hasAccess ? Icons.verified_rounded : Icons.star_rounded,
+                      color: chipColor,
+                      size: 13,
+                    ),
+                    const SizedBox(width: 5),
+                    Flexible(
+                      child: Text(
+                        t(lang, hasAccess ? 'fullAccess' : 'freePlan'),
+                        maxLines: 1,
+                        overflow: TextOverflow.ellipsis,
+                        style: TextStyle(
+                          color: chipColor,
+                          fontSize: 12,
+                          fontWeight: FontWeight.w600,
+                        ),
                       ),
                     ),
                   ],
                 ),
               ),
-              ForwardChevronIcon(color: AppColors.gold, size: 14),
-            ],
-          ),
+            ),
+          ],
         ),
-      ),
+        if (hasAccess) ...[
+          const SizedBox(height: 10),
+          Text(
+            t(lang, 'guestPurchaseOnDevice'),
+            style: TextStyle(
+              color: AppColors.textSecondary,
+              fontSize: 13,
+              height: 1.35,
+            ),
+          ),
+        ],
+        const SizedBox(height: 14),
+        Row(
+          children: [
+            Expanded(
+              child: OutlinedButton(
+                onPressed: onSignIn,
+                style: OutlinedButton.styleFrom(
+                  foregroundColor: AppColors.gold,
+                  side: BorderSide(color: AppColors.gold),
+                  padding: const EdgeInsets.symmetric(
+                    vertical: 12,
+                    horizontal: 8,
+                  ),
+                  shape: RoundedRectangleBorder(
+                    borderRadius: BorderRadius.circular(12),
+                  ),
+                ),
+                child: Text(
+                  t(lang, 'signIn'),
+                  textAlign: TextAlign.center,
+                  maxLines: 2,
+                  overflow: TextOverflow.ellipsis,
+                  style: const TextStyle(
+                    fontWeight: FontWeight.w700,
+                    fontSize: 14,
+                  ),
+                ),
+              ),
+            ),
+            const SizedBox(width: 10),
+            Expanded(
+              child: ElevatedButton(
+                onPressed: onCreateAccount,
+                style: ElevatedButton.styleFrom(
+                  backgroundColor: AppColors.gold,
+                  foregroundColor: AppColors.onGold,
+                  elevation: 0,
+                  padding: const EdgeInsets.symmetric(
+                    vertical: 12,
+                    horizontal: 8,
+                  ),
+                  shape: RoundedRectangleBorder(
+                    borderRadius: BorderRadius.circular(12),
+                  ),
+                ),
+                child: Text(
+                  t(lang, 'createAnAccount'),
+                  textAlign: TextAlign.center,
+                  maxLines: 2,
+                  overflow: TextOverflow.ellipsis,
+                  style: const TextStyle(
+                    fontWeight: FontWeight.w700,
+                    fontSize: 14,
+                  ),
+                ),
+              ),
+            ),
+          ],
+        ),
+      ],
     );
   }
 }
