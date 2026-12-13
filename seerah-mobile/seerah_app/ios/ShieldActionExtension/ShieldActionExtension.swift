@@ -50,10 +50,13 @@ class ShieldActionExtension: ShieldActionDelegate {
         case .primaryButtonPressed:
             completionHandler(.close)
         case .secondaryButtonPressed:
+            // .specific carries the chosen categories plus an "except"
+            // set of apps. A one-value pattern binds that whole pair, so
+            // the categories have to be taken out on their own.
             var remaining = store.shield.applicationCategories
-            if case .specific(var tokens) = remaining {
+            if case .specific(var tokens, except: let exceptions) = remaining {
                 tokens.remove(category)
-                remaining = tokens.isEmpty ? .none : .specific(tokens)
+                remaining = tokens.isEmpty ? .none : .specific(tokens, except: exceptions)
             }
             store.shield.applicationCategories = remaining
             completionHandler(.close)
