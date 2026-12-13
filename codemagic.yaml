@@ -297,7 +297,10 @@ workflows:
 
       - name: Build IPA
         script: |
+          # App Store Connect rejects a build number it has already seen (113 was
+          # taken). Codemagic's own build counter only ever goes up.
           flutter build ipa --release \
+            --build-number="$PROJECT_BUILD_NUMBER" \
             --export-options-plist=/Users/builder/export_options.plist
         working_directory: seerah-mobile/seerah_app
 
