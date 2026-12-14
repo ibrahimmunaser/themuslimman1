@@ -1,8 +1,11 @@
 package com.themuslimman.seerah.widgets
 
+import android.app.ActivityOptions
 import android.app.AlarmManager
 import android.app.PendingIntent
 import android.appwidget.AppWidgetManager
+import android.content.BroadcastReceiver
+import android.content.ComponentName
 import android.content.Context
 import android.content.Intent
 import android.content.SharedPreferences
@@ -18,6 +21,7 @@ import com.themuslimman.seerah.R
 import es.antonborri.home_widget.HomeWidgetLaunchIntent
 import es.antonborri.home_widget.HomeWidgetProvider
 import org.json.JSONArray
+import org.json.JSONObject
 
 /**
  * Draws the seven home-screen widgets.
@@ -137,13 +141,55 @@ object SeerahWidgetRenderer {
         views.setInt(R.id.hw_title, "setMaxLines", if (bigArabic) 3 else 2)
         views.setInt(R.id.hw_sub, "setMaxLines", if (kind == "dua") 3 else 2)
 
-        val open = HomeWidgetLaunchIntent.getActivity(
-            context,
-            MainActivity::class.java,
-            Uri.parse("$URL_SCHEME://$kind"),
+        // Counting needs the dhikr list the app shares. Until the app has
+        // been opened once after an update there is none, so open the app.
+        val canCount = kind == "tasbeeh" && prefs.getString("hw_tasbeeh_state", null) != null
+        views.setOnClickPendingIntent(
+            R.id.hw_root,
+            if (canCount) countTasbeeh(context) else openApp(context, kind),
         )
-        views.setOnClickPendingIntent(R.id.hw_root, open)
         return views
+    }
+
+    /**
+     * Opens the app on the screen for [kind]. The `homeWidget` query is what
+     * the iPhone plugin looks for; Android reads the link as it is. Each kind
+     * gets its own request code so one widget's click cannot replace another's.
+     */
+    private fun openApp(context: Context, kind: String): PendingIntent {
+        val intent = Intent(context, MainActivity::class.java).apply {
+            action = HomeWidgetLaunchIntent.HOME_WIDGET_LAUNCH_ACTION
+            data = Uri.parse("$URL_SCHEME://$kind?homeWidget=1")
+        }
+        var flags = PendingIntent.FLAG_UPDATE_CURRENT
+        if (Build.VERSION.SDK_INT >= 23) {
+            flags = flags or PendingIntent.FLAG_IMMUTABLE
+        }
+        val code = kind.hashCode()
+        if (Build.VERSION.SDK_INT < 34) {
+            return PendingIntent.getActivity(context, code, intent, flags)
+        }
+        val options = ActivityOptions.makeBasic()
+        if (Build.VERSION.SDK_INT >= 35) {
+            options.setPendingIntentCreatorBackgroundActivityStartMode(
+                ActivityOptions.MODE_BACKGROUND_ACTIVITY_START_ALLOWED,
+            )
+        } else {
+            options.pendingIntentBackgroundActivityStartMode =
+                ActivityOptions.MODE_BACKGROUND_ACTIVITY_START_ALLOWED
+        }
+        return PendingIntent.getActivity(context, code, intent, flags, options.toBundle())
+    }
+
+    /** A tap on the tasbeeh widget counts, instead of opening the app. */
+    private fun countTasbeeh(context: Context): PendingIntent {
+        val intent = Intent(context, TasbeehTapReceiver::class.java)
+            .setAction(TasbeehTapReceiver.ACTION)
+        var flags = PendingIntent.FLAG_UPDATE_CURRENT
+        if (Build.VERSION.SDK_INT >= 23) {
+            flags = flags or PendingIntent.FLAG_IMMUTABLE
+        }
+        return PendingIntent.getBroadcast(context, 7202, intent, flags)
     }
 
     private class NextPrayer(val name: String, val at: Long, val timeLabel: String)
@@ -210,3 +256,101 @@ class LovedWidgetProvider : BaseWidgetProvider("loved")
 class NameWidgetProvider : BaseWidgetProvider("name")
 class SeerahWidgetProvider : BaseWidgetProvider("seerah")
 class TasbeehWidgetProvider : BaseWidgetProvider("tasbeeh")
+
+/**
+ * Counts one dhikr when the tasbeeh widget is tapped, then redraws it.
+ * Reaching the goal moves to the next dhikr, matching the in-app counter.
+ * The new count is written where both the widget and the Flutter app read it.
+ */
+class TasbeehTapReceiver : BroadcastReceiver() {
+    override fun onReceive(context: Context, intent: Intent?) {
+        if (intent?.action != ACTION) return
+        val widgetPrefs = context.getSharedPreferences(WIDGET_PREFS, Context.MODE_PRIVATE)
+        val raw = widgetPrefs.getString(STATE_KEY, null) ?: return
+        val json = try {
+            JSONObject(raw)
+        } catch (_: Exception) {
+            return
+        }
+        val order = json.optJSONArray("order") ?: return
+        if (order.length() == 0) return
+        val ids = List(order.length()) { order.getString(it) }
+        var id = json.optString("dhikrId", ids.first())
+        if (id !in ids) id = ids.first()
+        val started = id
+        val counts = intMap(json.optJSONObject("counts"))
+        val goals = intMap(json.optJSONObject("goals"))
+        val rounds = intMap(json.optJSONObject("rounds"))
+        val goal = goals[started] ?: 33
+        val count = (counts[started] ?: 0) + 1
+        counts[started] = count
+        if (goal > 0 && count >= goal) {
+            rounds[started] = (rounds[started] ?: 0) + 1
+            val at = ids.indexOf(started).let { if (it < 0) 0 else it }
+            id = ids[(at + 1) % ids.size]
+        }
+        json.put("rev", json.optInt("rev", 0) + 1)
+        json.put("dhikrId", id)
+        json.put("counts", jsonInts(counts))
+        json.put("rounds", jsonInts(rounds))
+        val shown = counts[id] ?: 0
+        val shownGoal = goals[id] ?: 33
+        val arabic = json.optJSONObject("arabic")?.optString(id, "") ?: ""
+        val foot = json.optJSONObject("foot")?.optString(id, "") ?: ""
+        val sub = if (shownGoal > 0) "$shown / $shownGoal" else "$shown"
+        widgetPrefs.edit()
+            .putString(STATE_KEY, json.toString())
+            .putString("hw_tasbeeh_title", arabic)
+            .putString("hw_tasbeeh_sub", sub)
+            .putString("hw_tasbeeh_foot", foot)
+            .apply()
+        context.getSharedPreferences(FLUTTER_PREFS, Context.MODE_PRIVATE).edit()
+            .putString(
+                "flutter.tasbeeh_counter_v1",
+                JSONObject()
+                    .put("rev", json.optInt("rev"))
+                    .put("dhikrId", id)
+                    .put("counts", jsonInts(counts))
+                    .put("goals", json.optJSONObject("goals") ?: JSONObject())
+                    .put("rounds", jsonInts(rounds))
+                    .toString(),
+            )
+            .apply()
+        val manager = AppWidgetManager.getInstance(context)
+        val idsOnScreen = manager.getAppWidgetIds(
+            ComponentName(context, TasbeehWidgetProvider::class.java),
+        )
+        SeerahWidgetRenderer.update(
+            context,
+            manager,
+            idsOnScreen,
+            widgetPrefs,
+            "tasbeeh",
+            TasbeehWidgetProvider::class.java,
+        )
+    }
+
+    private fun jsonInts(map: Map<String, Int>): JSONObject {
+        val obj = JSONObject()
+        for ((key, value) in map) obj.put(key, value)
+        return obj
+    }
+
+    private fun intMap(raw: JSONObject?): MutableMap<String, Int> {
+        val out = mutableMapOf<String, Int>()
+        if (raw == null) return out
+        val keys = raw.keys()
+        while (keys.hasNext()) {
+            val key = keys.next()
+            out[key] = raw.optInt(key, 0)
+        }
+        return out
+    }
+
+    companion object {
+        const val ACTION = "com.themuslimman.seerah.TASBEEH_TAP"
+        private const val WIDGET_PREFS = "HomeWidgetPreferences"
+        private const val FLUTTER_PREFS = "FlutterSharedPreferences"
+        private const val STATE_KEY = "hw_tasbeeh_state"
+    }
+}

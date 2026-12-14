@@ -1,6 +1,9 @@
 import 'dart:convert';
+import 'dart:io' show Platform;
 
+import 'package:flutter/foundation.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:home_widget/home_widget.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 import '../../iman_heart/iman_heart_service.dart';
@@ -19,6 +22,10 @@ enum TasbeehTap { counted, completed }
 class TasbeehState {
   final bool loaded;
   final String dhikrId;
+
+  /// Goes up on every change, including a tap on the home-screen widget.
+  /// The higher one wins when the app and the widget both have a copy.
+  final int rev;
   final Map<String, int> counts;
 
   /// Chosen goal per dhikr. 0 means count with no limit.
@@ -28,6 +35,7 @@ class TasbeehState {
   const TasbeehState({
     this.loaded = false,
     required this.dhikrId,
+    this.rev = 0,
     this.counts = const {},
     this.goals = const {},
     this.rounds = const {},
@@ -50,18 +58,21 @@ class TasbeehState {
   TasbeehState copyWith({
     bool? loaded,
     String? dhikrId,
+    int? rev,
     Map<String, int>? counts,
     Map<String, int>? goals,
     Map<String, int>? rounds,
   }) => TasbeehState(
     loaded: loaded ?? this.loaded,
     dhikrId: dhikrId ?? this.dhikrId,
+    rev: rev ?? this.rev,
     counts: counts ?? this.counts,
     goals: goals ?? this.goals,
     rounds: rounds ?? this.rounds,
   );
 
   Map<String, dynamic> toJson() => {
+    'rev': rev,
     'dhikrId': dhikrId,
     'counts': counts,
     'goals': goals,
@@ -79,6 +90,7 @@ class TasbeehState {
 
   factory TasbeehState.fromJson(Map<String, dynamic> json) => TasbeehState(
     loaded: true,
+    rev: json['rev'] is num ? (json['rev'] as num).toInt() : 0,
     dhikrId: tasbeehDhikrById(json['dhikrId'] as String?).id,
     counts: _ints(json['counts']),
     goals: _ints(json['goals']),
@@ -88,8 +100,15 @@ class TasbeehState {
 
 class TasbeehNotifier extends StateNotifier<TasbeehState> {
   TasbeehNotifier() : super(TasbeehState(dhikrId: kTasbeehDhikr.first.id)) {
-    _load();
+    _ready = _load();
   }
+
+  /// Finishes when the saved count has been read, so a newer count from the
+  /// widget is never overwritten by loading an older saved one afterward.
+  late final Future<void> _ready;
+
+  /// The app registers this so a count also refreshes the home-screen widget.
+  static void Function()? afterSave;
 
   Future<void> _load() async {
     var next = state.copyWith(loaded: true);
@@ -102,12 +121,54 @@ class TasbeehNotifier extends StateNotifier<TasbeehState> {
     } catch (_) {
       // Unreadable saved data starts a fresh count.
     }
-    if (mounted) state = next;
+    if (!mounted) return;
+    state = next;
+    await _takeWidgetCount();
+  }
+
+  /// Takes a newer count written by a tap on the widget itself.
+  Future<void> reloadFromWidget() async {
+    await _ready;
+    await _takeWidgetCount();
+  }
+
+  Future<void> _takeWidgetCount() async {
+    if (kIsWeb || !(Platform.isAndroid || Platform.isIOS)) return;
+    try {
+      if (Platform.isIOS) {
+        await HomeWidget.setAppGroupId('group.com.themuslimman.seerah');
+      }
+      final raw = await HomeWidget.getWidgetData<String>('hw_tasbeeh_state');
+      if (raw == null || raw.isEmpty || !mounted) return;
+      final incoming = TasbeehState.fromJson(
+        jsonDecode(raw) as Map<String, dynamic>,
+      );
+      if (incoming.rev <= state.rev) return;
+      _countNewRounds(state, incoming);
+      state = incoming.copyWith(loaded: true);
+      final prefs = await SharedPreferences.getInstance();
+      await prefs.setString(_kTasbeehKey, jsonEncode(state.toJson()));
+    } catch (_) {
+      // The widget store is only there on a phone.
+    }
+  }
+
+  void _countNewRounds(TasbeehState before, TasbeehState after) {
+    final ids = {...before.rounds.keys, ...after.rounds.keys};
+    for (final id in ids) {
+      // The iman heart counts a round only when the goal is 33 or more.
+      if (after.goalFor(id) < ImanHeartRules.tasbeehRoundSize) continue;
+      final extra = after.roundsFor(id) - before.roundsFor(id);
+      for (var i = 0; i < extra; i++) {
+        ImanHeartService.instance.addTasbeehRound();
+      }
+    }
   }
 
   void _set(TasbeehState next) {
-    state = next;
-    _save(next);
+    final bumped = next.copyWith(rev: state.rev + 1, loaded: true);
+    state = bumped;
+    _save(bumped);
   }
 
   Future<void> _save(TasbeehState value) async {
@@ -117,9 +178,10 @@ class TasbeehNotifier extends StateNotifier<TasbeehState> {
     } catch (_) {
       // The count stays in memory for this visit.
     }
+    afterSave?.call();
   }
 
-  /// Counts one. A tap after the goal is reached begins the next round.
+  /// Counts one. Reaching the goal moves on to the next dhikr.
   TasbeehTap tap() {
     final id = state.dhikrId;
     final goal = state.goal;
@@ -127,6 +189,7 @@ class TasbeehNotifier extends StateNotifier<TasbeehState> {
     final completed = goal > 0 && next >= goal;
     _set(
       state.copyWith(
+        dhikrId: completed ? nextTasbeehId(id) : id,
         counts: {...state.counts, id: next},
         rounds: completed
             ? {...state.rounds, id: state.completedRounds + 1}

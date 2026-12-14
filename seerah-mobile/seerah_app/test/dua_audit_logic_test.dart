@@ -336,24 +336,29 @@ void main() {
       expect(n.tap(), TasbeehTap.counted);
       expect(n.tap(), TasbeehTap.counted);
       expect(n.tap(), TasbeehTap.completed);
+      // Finishing moves on to the next dhikr, fresh at zero.
       final s = c.read(tasbeehProvider);
-      expect(s.count, 3);
-      expect(s.completedRounds, 1);
-      expect(s.isComplete, isTrue);
+      expect(s.dhikrId, nextTasbeehId(kTasbeehDhikr.first.id));
+      expect(s.count, 0);
+      expect(s.roundsFor(kTasbeehDhikr.first.id), 1);
     });
 
-    test('a tap after the goal starts the next round at 1', () async {
+    test('coming back to a finished dhikr starts a new round at 1', () async {
       final c = await _container();
       final n = c.read(tasbeehProvider.notifier);
+      final first = kTasbeehDhikr.first.id;
       n.setGoal(2);
       n.tap();
       n.tap();
+      expect(c.read(tasbeehProvider).dhikrId, isNot(first));
+      n.select(first);
+      expect(c.read(tasbeehProvider).isComplete, isTrue);
       n.tap();
       final s = c.read(tasbeehProvider);
       expect(s.count, 1);
-      expect(s.completedRounds, 1);
+      expect(s.roundsFor(first), 1);
       n.tap();
-      expect(c.read(tasbeehProvider).completedRounds, 2);
+      expect(c.read(tasbeehProvider).roundsFor(first), 2);
     });
 
     test('undo takes back one, never below zero', () async {
@@ -371,10 +376,13 @@ void main() {
     test('undo of a finished round gives the round back', () async {
       final c = await _container();
       final n = c.read(tasbeehProvider.notifier);
+      final first = kTasbeehDhikr.first.id;
       n.setGoal(2);
       n.tap();
       n.tap();
-      expect(c.read(tasbeehProvider).completedRounds, 1);
+      expect(c.read(tasbeehProvider).roundsFor(first), 1);
+      // The counter moved on, so go back to the finished one to undo.
+      n.select(first);
       n.undo();
       final s = c.read(tasbeehProvider);
       expect(s.count, 1);
@@ -384,9 +392,11 @@ void main() {
     test('reset zeroes count and rounds but keeps the goal', () async {
       final c = await _container();
       final n = c.read(tasbeehProvider.notifier);
+      final first = kTasbeehDhikr.first.id;
       n.setGoal(2);
       n.tap();
       n.tap();
+      n.select(first);
       n.reset();
       final s = c.read(tasbeehProvider);
       expect(s.count, 0);
@@ -512,10 +522,12 @@ void main() {
     test('goal 1 completes on every tap', () async {
       final c = await _container();
       final n = c.read(tasbeehProvider.notifier);
+      final first = kTasbeehDhikr.first.id;
       n.setGoal(1);
       expect(n.tap(), TasbeehTap.completed);
+      n.select(first);
       expect(n.tap(), TasbeehTap.completed);
-      expect(c.read(tasbeehProvider).completedRounds, 2);
+      expect(c.read(tasbeehProvider).roundsFor(first), 2);
     });
   });
 

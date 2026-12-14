@@ -131,7 +131,6 @@ class HomeWidgetLinks {
           seconds: settings.duaCardSeconds,
           startIndex: HomeWidgetService.lovedIndexToday(people.length),
           vibrationEnabled: settings.duaVibrationEnabled,
-          ameenEnabled: settings.duaAmeenEnabled,
         ),
       ),
     );

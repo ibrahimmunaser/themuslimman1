@@ -31,6 +31,7 @@ import 'core/sentry_filter.dart';
 import 'core/theme/app_colors.dart';
 import 'core/theme/app_theme.dart';
 import 'core/widgets/animated_splash.dart';
+import 'features/dua_library/providers/tasbeeh_provider.dart';
 import 'features/home_widgets/home_widget_links.dart';
 import 'features/home_widgets/home_widget_service.dart';
 import 'features/iman_heart/iman_heart_celebration.dart';
@@ -308,30 +309,32 @@ class _SeerahAppState extends ConsumerState<SeerahApp>
     // reschedule.
     final bootStart = DateTime.now();
     unawaited(
-      loadSalahLangFromPrefs().then((_) {
-        return SalahBootstrap.ensure().then((controller) {
-          // How long the Salah controller (prayer times + reminder
-          // scheduling) took to come up. On slow phones this is the window
-          // in which Quran screens had no controller (SEERAH-MOBILE-8).
-          AppLog.info('Salah controller ready', {
-            'boot_ms': DateTime.now().difference(bootStart).inMilliseconds,
-          });
-          // Hand the controller to the screens at the calm beat of the
-          // opening animation: the first Salah build is a heavy one, and
-          // landing mid-motion made the animation stutter. Scheduling and
-          // prayer calls are already live at this point.
-          return AppSplash.quiet.then((_) {
-            if (mounted) setState(() => _salahController = controller);
-          });
-        });
-      }).catchError((Object e, StackTrace st) {
-        AppLog.error('Salah controller failed to start', {
-          'error_type': e.runtimeType.toString(),
-          'error': e.toString(),
-          'boot_ms': DateTime.now().difference(bootStart).inMilliseconds,
-        });
-        ErrorReporter.report(e, st, source: 'salah_bootstrap');
-      }),
+      loadSalahLangFromPrefs()
+          .then((_) {
+            return SalahBootstrap.ensure().then((controller) {
+              // How long the Salah controller (prayer times + reminder
+              // scheduling) took to come up. On slow phones this is the window
+              // in which Quran screens had no controller (SEERAH-MOBILE-8).
+              AppLog.info('Salah controller ready', {
+                'boot_ms': DateTime.now().difference(bootStart).inMilliseconds,
+              });
+              // Hand the controller to the screens at the calm beat of the
+              // opening animation: the first Salah build is a heavy one, and
+              // landing mid-motion made the animation stutter. Scheduling and
+              // prayer calls are already live at this point.
+              return AppSplash.quiet.then((_) {
+                if (mounted) setState(() => _salahController = controller);
+              });
+            });
+          })
+          .catchError((Object e, StackTrace st) {
+            AppLog.error('Salah controller failed to start', {
+              'error_type': e.runtimeType.toString(),
+              'error': e.toString(),
+              'boot_ms': DateTime.now().difference(bootStart).inMilliseconds,
+            });
+            ErrorReporter.report(e, st, source: 'salah_bootstrap');
+          }),
     );
   }
 
@@ -347,17 +350,22 @@ class _SeerahAppState extends ConsumerState<SeerahApp>
         progress: ref.read(progressProvider).valueOrNull,
       ),
     );
+    TasbeehNotifier.afterSave = () {
+      HomeWidgetService.requestSync(delay: const Duration(milliseconds: 250));
+    };
     // Wait for the opening animation so the first frames stay smooth.
     unawaited(
       AppSplash.settled.then(
         (_) => HomeWidgetService.requestSync(delay: const Duration(seconds: 2)),
       ),
     );
-    HomeWidget.initiallyLaunchedFromHomeWidget().then((uri) {
-      if (uri != null && mounted) {
-        unawaited(HomeWidgetLinks.open(uri, ref.read(routerProvider), ref));
-      }
-    }).catchError((Object _) {});
+    HomeWidget.initiallyLaunchedFromHomeWidget()
+        .then((uri) {
+          if (uri != null && mounted) {
+            unawaited(HomeWidgetLinks.open(uri, ref.read(routerProvider), ref));
+          }
+        })
+        .catchError((Object _) {});
     _widgetClicks = HomeWidget.widgetClicked.listen((uri) {
       if (mounted) {
         unawaited(HomeWidgetLinks.open(uri, ref.read(routerProvider), ref));
@@ -376,7 +384,11 @@ class _SeerahAppState extends ConsumerState<SeerahApp>
   void didChangeAppLifecycleState(AppLifecycleState state) {
     if (state == AppLifecycleState.resumed) {
       ref.read(authProvider.notifier).refreshAccessOnResume();
-      HomeWidgetService.requestSync();
+      unawaited(
+        ref.read(tasbeehProvider.notifier).reloadFromWidget().then((_) {
+          HomeWidgetService.requestSync(delay: Duration.zero);
+        }),
+      );
     } else if (state == AppLifecycleState.paused ||
         state == AppLifecycleState.hidden) {
       // Leaving the app: what the widgets show should match what was just

@@ -302,6 +302,21 @@ class HomeWidgetService {
     } catch (_) {
       // Unreadable saved data shows the first dhikr at zero.
     }
+    // A tap on the widget itself may be newer than what the app saved. The
+    // higher revision wins, so a refresh never undoes a count made there.
+    try {
+      final widgetRaw = await HomeWidget.getWidgetData<String>(
+        'hw_tasbeeh_state',
+      );
+      if (widgetRaw != null && widgetRaw.isNotEmpty) {
+        final fromWidget = TasbeehState.fromJson(
+          jsonDecode(widgetRaw) as Map<String, dynamic>,
+        );
+        if (fromWidget.rev > state.rev) state = fromWidget;
+      }
+    } catch (_) {
+      // No widget copy yet: the app's own count is used.
+    }
     final dhikr = tasbeehDhikrById(state.dhikrId);
     final goal = state.goal;
     out['hw_tasbeeh_label'] = hw(lang, 'tasbeeh');
@@ -310,5 +325,24 @@ class HomeWidgetService {
         ? '${state.count} / $goal'
         : '${state.count}';
     out['hw_tasbeeh_foot'] = _clip(dhikr.displayTitle(lang), 60);
+    // The phone's widget code counts from this copy, so a tap on the
+    // widget itself can move the number without opening the app.
+    out['hw_tasbeeh_state'] = jsonEncode({
+      'rev': state.rev,
+      'dhikrId': state.dhikrId,
+      'order': [for (final entry in kTasbeehDhikr) entry.id],
+      'counts': state.counts,
+      'goals': {
+        for (final entry in kTasbeehDhikr) entry.id: state.goalFor(entry.id),
+      },
+      'rounds': state.rounds,
+      'arabic': {
+        for (final entry in kTasbeehDhikr) entry.id: _clip(entry.arabic, 80),
+      },
+      'foot': {
+        for (final entry in kTasbeehDhikr)
+          entry.id: _clip(entry.displayTitle(lang), 60),
+      },
+    });
   }
 }

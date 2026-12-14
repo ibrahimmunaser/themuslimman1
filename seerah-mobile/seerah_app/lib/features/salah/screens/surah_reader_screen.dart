@@ -74,7 +74,6 @@ class _SurahReaderScreenState extends State<SurahReaderScreen> {
   late int _surahNumber;
 
   Future<SurahContent>? _future;
-  bool _swipeMode = false;
   PageController? _pageController;
   int _currentPage = 0;
 
@@ -85,6 +84,10 @@ class _SurahReaderScreenState extends State<SurahReaderScreen> {
 
   /// Meaning beside the Arabic, instead of stacked under it.
   bool _sideBySide = false;
+
+  /// Verse-by-verse cards with Next and Previous. This is the way a surah
+  /// opens unless the reader has chosen the scrolling list.
+  bool _swipeMode = true;
 
   /// Once opened, tafsir stays open on every verse until it is closed.
   bool _tafsirOpen = false;
@@ -97,6 +100,7 @@ class _SurahReaderScreenState extends State<SurahReaderScreen> {
   String _readingLang = 'en';
 
   static const _layoutKey = 'quran_verse_layout_side_by_side';
+  static const _swipeKey = 'quran_reader_verse_by_verse';
 
   /// True while verses are being played back-to-back (either "Play Surah"
   /// or a chain started from a single verse tap continuing automatically).
@@ -148,9 +152,9 @@ class _SurahReaderScreenState extends State<SurahReaderScreen> {
   void initState() {
     super.initState();
     _surahNumber = widget.surahNumber;
-    _swipeMode =
-        widget.glanceVerseByVerse ||
-        (!widget.glance && widget.initialVerse > 1);
+    if (widget.glance) {
+      _swipeMode = widget.glanceVerseByVerse;
+    }
     _currentPage = (widget.initialVerse - 1).clamp(0, 9999);
     final ready = widget.initialContent;
     _setFuture(
@@ -167,6 +171,7 @@ class _SurahReaderScreenState extends State<SurahReaderScreen> {
     } else {
       _loadState();
       _loadLayout();
+      _loadSwipeMode();
     }
     _player.onPlayerComplete.listen((_) {
       if (!mounted) return;
@@ -183,18 +188,21 @@ class _SurahReaderScreenState extends State<SurahReaderScreen> {
   void _setFuture(Future<SurahContent> future) {
     _future = future;
     _loadedContent = null;
-    future.then((content) {
-      if (!mounted) return;
-      setState(() => _loadedContent = content);
-      if (_swipeMode && content.verses.isNotEmpty) {
-        final index = _currentPage.clamp(0, content.verses.length - 1);
-        unawaited(_onVerseSeen(content, content.verses[index]));
-      }
-    }, onError: (Object _) {
-      // A failed load is shown by the FutureBuilder's error view with a Retry
-      // button. Without a handler here the same error also surfaced as an
-      // unhandled async error (and a crash report) on every offline open.
-    });
+    future.then(
+      (content) {
+        if (!mounted) return;
+        setState(() => _loadedContent = content);
+        if (_swipeMode && content.verses.isNotEmpty) {
+          final index = _currentPage.clamp(0, content.verses.length - 1);
+          unawaited(_onVerseSeen(content, content.verses[index]));
+        }
+      },
+      onError: (Object _) {
+        // A failed load is shown by the FutureBuilder's error view with a Retry
+        // button. Without a handler here the same error also surfaced as an
+        // unhandled async error (and a crash report) on every offline open.
+      },
+    );
   }
 
   Future<void> _loadBismillah() async {
@@ -297,6 +305,20 @@ class _SurahReaderScreenState extends State<SurahReaderScreen> {
     final side = prefs.getBool(_layoutKey) ?? false;
     if (!mounted || widget.glance) return;
     setState(() => _sideBySide = side);
+  }
+
+  Future<void> _loadSwipeMode() async {
+    final prefs = await SharedPreferences.getInstance();
+    final swipe = prefs.getBool(_swipeKey) ?? true;
+    if (!mounted || widget.glance) return;
+    setState(() => _swipeMode = swipe);
+  }
+
+  Future<void> _toggleSwipeMode() async {
+    final next = !_swipeMode;
+    setState(() => _swipeMode = next);
+    final prefs = await SharedPreferences.getInstance();
+    await prefs.setBool(_swipeKey, next);
   }
 
   Future<void> _toggleLayout() async {
@@ -634,7 +656,9 @@ class _SurahReaderScreenState extends State<SurahReaderScreen> {
                   tooltip: _swipeMode
                       ? qc(context, 'scrollMode')
                       : qc(context, 'verseMode'),
-                  onPressed: () => setState(() => _swipeMode = !_swipeMode),
+                  onPressed: widget.glance
+                      ? null
+                      : () => unawaited(_toggleSwipeMode()),
                 ),
               ]),
             ),
@@ -1175,9 +1199,7 @@ class _SurahReaderScreenState extends State<SurahReaderScreen> {
                     textAlign: TextAlign.start,
                     style: TextStyle(
                       fontSize: 11,
-                      color: counted
-                          ? AppColors.gold
-                          : AppColors.textReadable,
+                      color: counted ? AppColors.gold : AppColors.textReadable,
                       fontWeight: FontWeight.w600,
                     ),
                   ),

@@ -419,7 +419,7 @@ void main() {
     });
   });
 
-  group('surah banner gradient (all 17 themes)', () {
+  group('surah banner gradient (every theme)', () {
     double ratio(Color a, Color b) {
       final hi = a.computeLuminance() > b.computeLuminance() ? a : b;
       final lo = identical(hi, a) ? b : a;
@@ -429,7 +429,7 @@ void main() {
     tearDown(() => AppColors.applyTheme(kAppThemeOptions.first));
 
     test('banner text reaches 4.5:1 along the middle of the gradient', () {
-      expect(kAppThemeOptions.length, 17);
+      expect(kAppThemeOptions.length, 21);
       for (final theme in kAppThemeOptions) {
         AppColors.applyTheme(theme);
         final gradient = AppColors.bannerGradient;

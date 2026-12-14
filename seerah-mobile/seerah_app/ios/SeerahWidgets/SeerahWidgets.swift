@@ -1,3 +1,4 @@
+import AppIntents
 import SwiftUI
 import WidgetKit
 
@@ -193,10 +194,14 @@ struct SeerahProvider: TimelineProvider {
 // MARK: - Views
 
 private extension View {
+    /// Home-screen widgets get the app's theme color. Lock Screen widgets keep
+    /// the system's own look, so they get no colored panel.
     @ViewBuilder
-    func seerahBackground(_ color: Color) -> some View {
+    func seerahBackground(_ color: Color, lockScreen: Bool = false) -> some View {
         if #available(iOS 17.0, *) {
-            self.containerBackground(color, for: .widget)
+            self.containerBackground(lockScreen ? Color.clear : color, for: .widget)
+        } else if lockScreen {
+            self
         } else {
             self.background(color)
         }
@@ -222,6 +227,62 @@ struct SeerahWidgetView: View {
     }
 
     var body: some View {
+        linked(content)
+            .environment(\.layoutDirection, entry.rtl ? .rightToLeft : .leftToRight)
+            .seerahBackground(entry.bg, lockScreen: onLockScreen)
+    }
+
+    private var onLockScreen: Bool {
+        family == .accessoryInline
+            || family == .accessoryCircular
+            || family == .accessoryRectangular
+    }
+
+    @ViewBuilder
+    private var content: some View {
+        if family == .accessoryInline {
+            Text(entry.title.isEmpty ? entry.label : entry.title)
+                .lineLimit(1)
+        } else if family == .accessoryCircular {
+            VStack(spacing: 1) {
+                Text(entry.label)
+                    .font(.system(size: 9, weight: .semibold))
+                    .foregroundColor(entry.accent)
+                    .lineLimit(1)
+                    .minimumScaleFactor(0.6)
+                Text(entry.title.isEmpty ? entry.sub : entry.title)
+                    .font(.system(size: 11, weight: .bold))
+                    .foregroundColor(entry.text)
+                    .multilineTextAlignment(.center)
+                    .lineLimit(3)
+                    .minimumScaleFactor(0.5)
+            }
+            .frame(maxWidth: .infinity, maxHeight: .infinity)
+        } else if family == .accessoryRectangular {
+            VStack(alignment: .leading, spacing: 2) {
+                Text(entry.label)
+                    .font(.system(size: 11, weight: .semibold))
+                    .foregroundColor(entry.accent)
+                    .lineLimit(1)
+                Text(entry.title)
+                    .font(.system(size: 14, weight: .bold))
+                    .foregroundColor(entry.text)
+                    .lineLimit(2)
+                    .minimumScaleFactor(0.7)
+                if !entry.sub.isEmpty {
+                    Text(entry.sub)
+                        .font(.system(size: 12))
+                        .foregroundColor(entry.muted)
+                        .lineLimit(1)
+                }
+            }
+            .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .leading)
+        } else {
+            homeScreen
+        }
+    }
+
+    private var homeScreen: some View {
         VStack(alignment: centered ? .center : .leading, spacing: 4) {
             Text(entry.label)
                 .font(.system(size: 12, weight: .semibold))
@@ -270,9 +331,112 @@ struct SeerahWidgetView: View {
             maxHeight: .infinity,
             alignment: centered ? .center : .leading
         )
-        .environment(\.layoutDirection, entry.rtl ? .rightToLeft : .leftToRight)
-        .widgetURL(URL(string: "\(urlScheme)://\(entry.kind)"))
-        .seerahBackground(entry.bg)
+    }
+
+    /// Tasbeeh counts in place. Every other widget opens its page.
+    /// The `homeWidget` query is required: without it iOS drops the tap.
+    @ViewBuilder
+    private func linked<V: View>(_ view: V) -> some View {
+        // Counting needs the dhikr list the app shares. Until the app has been
+        // opened once after an update there is none, so the tap opens the app.
+        let canCount = UserDefaults(suiteName: appGroup)?.string(forKey: "hw_tasbeeh_state") != nil
+        if entry.kind == "tasbeeh" && canCount {
+            if #available(iOS 17.0, *) {
+                Button(intent: TasbeehTapIntent()) {
+                    view.frame(maxWidth: .infinity, maxHeight: .infinity)
+                }
+                .buttonStyle(.plain)
+            } else {
+                view.widgetURL(SeerahLinks.open("tasbeeh"))
+            }
+        } else {
+            view.widgetURL(SeerahLinks.open(entry.kind))
+        }
+    }
+}
+
+private enum SeerahLinks {
+    static func open(_ kind: String) -> URL? {
+        URL(string: "\(urlScheme)://\(kind)?homeWidget=1")
+    }
+}
+
+/// Counts one dhikr from a widget tap and, at the goal, moves to the next.
+private enum TasbeehCounter {
+    static func tap() {
+        let defaults = UserDefaults(suiteName: appGroup)
+        guard let raw = defaults?.string(forKey: "hw_tasbeeh_state"),
+              let data = raw.data(using: .utf8),
+              let parsed = try? JSONSerialization.jsonObject(with: data) as? [String: Any]
+        else { return }
+        var json = parsed
+        let order = (json["order"] as? [Any] ?? []).compactMap { $0 as? String }
+        guard !order.isEmpty else { return }
+        var id = json["dhikrId"] as? String ?? order[0]
+        if !order.contains(id) { id = order[0] }
+        let started = id
+        var counts = intMap(json["counts"])
+        let goals = intMap(json["goals"])
+        var rounds = intMap(json["rounds"])
+        let goal = goals[started] ?? 33
+        let count = (counts[started] ?? 0) + 1
+        counts[started] = count
+        if goal > 0 && count >= goal {
+            rounds[started] = (rounds[started] ?? 0) + 1
+            let at = order.firstIndex(of: started) ?? 0
+            id = order[(at + 1) % order.count]
+        }
+        let rev = (json["rev"] as? NSNumber)?.intValue ?? 0
+        json["rev"] = rev + 1
+        json["dhikrId"] = id
+        json["counts"] = counts
+        json["rounds"] = rounds
+        guard let out = try? JSONSerialization.data(withJSONObject: json),
+              let text = String(data: out, encoding: .utf8)
+        else { return }
+        defaults?.set(text, forKey: "hw_tasbeeh_state")
+        let arabic = stringMap(json["arabic"])[id] ?? ""
+        let foot = stringMap(json["foot"])[id] ?? ""
+        let shown = counts[id] ?? 0
+        let shownGoal = goals[id] ?? 33
+        defaults?.set(arabic, forKey: "hw_tasbeeh_title")
+        defaults?.set(shownGoal > 0 ? "\(shown) / \(shownGoal)" : "\(shown)", forKey: "hw_tasbeeh_sub")
+        defaults?.set(foot, forKey: "hw_tasbeeh_foot")
+        WidgetCenter.shared.reloadTimelines(ofKind: "SeerahTasbeehWidget")
+    }
+
+    private static func stringMap(_ raw: Any?) -> [String: String] {
+        guard let map = raw as? [String: Any] else { return [:] }
+        var out: [String: String] = [:]
+        for (key, value) in map {
+            if let text = value as? String {
+                out[key] = text
+            }
+        }
+        return out
+    }
+
+    private static func intMap(_ raw: Any?) -> [String: Int] {
+        guard let map = raw as? [String: Any] else { return [:] }
+        var out: [String: Int] = [:]
+        for (key, value) in map {
+            if let number = value as? NSNumber {
+                out[key] = number.intValue
+            }
+        }
+        return out
+    }
+}
+
+@available(iOS 17.0, *)
+private struct TasbeehTapIntent: AppIntent {
+    static let title: LocalizedStringResource = "Count tasbeeh"
+    static let isDiscoverable: Bool = false
+    static let openAppWhenRun: Bool = false
+
+    func perform() async throws -> some IntentResult {
+        TasbeehCounter.tap()
+        return .result()
     }
 }
 
@@ -289,7 +453,13 @@ private func seerahConfig(
     }
     .configurationDisplayName(name)
     .description(description)
-    .supportedFamilies([.systemSmall, .systemMedium])
+    .supportedFamilies([
+        .systemSmall,
+        .systemMedium,
+        .accessoryInline,
+        .accessoryCircular,
+        .accessoryRectangular,
+    ])
 }
 
 // The `kind` strings must match the iOS names in home_widget_service.dart.
@@ -359,7 +529,7 @@ struct SeerahTasbeehWidget: Widget {
         seerahConfig(
             kind: "SeerahTasbeehWidget", dataKind: "tasbeeh",
             name: "Quick tasbeeh",
-            description: "Your chosen dhikr and your saved count."
+            description: "Tap to count. It moves to the next dhikr when you finish. Also on the Lock Screen."
         )
     }
 }

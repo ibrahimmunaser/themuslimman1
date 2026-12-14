@@ -219,7 +219,7 @@ void main() {
     await tester.pump(const Duration(seconds: 40));
     await tester.pump(const Duration(seconds: 2));
   });
-  testWidgets('holding the heart in the guided walk triples the glide', (
+  testWidgets('holding the heart in the guided walk speeds up the glide', (
     tester,
   ) async {
     tester.view.physicalSize = const Size(900, 900);
@@ -260,7 +260,7 @@ void main() {
     }
     final fast = scroll().position.pixels - b;
     await gesture.up();
-    expect(fast, closeTo(normal * 3, normal * 0.3));
+    expect(fast, greaterThan(normal * 4));
     await tester.pump(const Duration(seconds: 1));
   });
 }

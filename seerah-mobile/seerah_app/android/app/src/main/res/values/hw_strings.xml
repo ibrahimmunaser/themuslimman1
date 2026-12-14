@@ -13,5 +13,5 @@
     <string name="hw_name_seerah">Daily Seerah</string>
     <string name="hw_desc_seerah">Your next Seerah lesson and progress.</string>
     <string name="hw_name_tasbeeh">Tasbeeh</string>
-    <string name="hw_desc_tasbeeh">Your chosen dhikr and saved count.</string>
+    <string name="hw_desc_tasbeeh">Tap to count. It moves to the next dhikr when you finish. Also on the lock screen where the phone allows it.</string>
 </resources>

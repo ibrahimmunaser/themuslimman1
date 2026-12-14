@@ -166,6 +166,38 @@ const kAppThemeOptions = <AppThemeOption>[
     accent: Color(0xFF9E3B52),
     mainText: Color(0xFF3A221C),
   ),
+  AppThemeOption(
+    id: 'nightInk',
+    labelKey: 'themeNightInk',
+    background: Color(0xFF070B12),
+    cardNav: Color(0xFF141A28),
+    accent: Color(0xFFE4C56A),
+    mainText: Color(0xFFF7F4EA),
+  ),
+  AppThemeOption(
+    id: 'deepForest',
+    labelKey: 'themeDeepForest',
+    background: Color(0xFF07110C),
+    cardNav: Color(0xFF122018),
+    accent: Color(0xFFD7C48A),
+    mainText: Color(0xFFF3F6F0),
+  ),
+  AppThemeOption(
+    id: 'charcoalAmber',
+    labelKey: 'themeCharcoalAmber',
+    background: Color(0xFF12100C),
+    cardNav: Color(0xFF262017),
+    accent: Color(0xFFE6A85C),
+    mainText: Color(0xFFFFF5EA),
+  ),
+  AppThemeOption(
+    id: 'duskIndigo',
+    labelKey: 'themeDuskIndigo',
+    background: Color(0xFF0D0A16),
+    cardNav: Color(0xFF1C1730),
+    accent: Color(0xFFC4B0F0),
+    mainText: Color(0xFFF7F4FF),
+  ),
 ];
 
 AppThemeOption themeById(String id) => kAppThemeOptions.firstWhere(

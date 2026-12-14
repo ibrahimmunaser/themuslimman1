@@ -27,7 +27,6 @@ void _openDuaCard(BuildContext context, AppController controller) {
         people: controller.duaPeople,
         seconds: settings.duaCardSeconds,
         vibrationEnabled: settings.duaVibrationEnabled,
-        ameenEnabled: settings.duaAmeenEnabled,
       ),
     ),
   );
@@ -97,7 +96,10 @@ class DuaRemindersScreen extends StatelessWidget {
                   padding: const EdgeInsets.fromLTRB(4, 8, 4, 0),
                   child: Text(
                     'Your list stays on this phone.',
-                    style: TextStyle(fontSize: 12, color: AppColors.textReadable),
+                    style: TextStyle(
+                      fontSize: 12,
+                      color: AppColors.textReadable,
+                    ),
                   ),
                 ),
                 const SizedBox(height: 16),
@@ -404,15 +406,11 @@ class _DuaSettingsBody extends StatelessWidget {
                 ),
               ),
               const Divider(height: 1),
-              SwitchListTile(
-                title: const Text('Ameen button'),
+              ListTile(
+                title: const Text('The heart'),
                 subtitle: Text(
-                  'Off, the du\'a stays until the time is finished.',
+                  'Tap it to fill the heart and move on. Hold it to go faster.',
                   style: _hint,
-                ),
-                value: settings.duaAmeenEnabled,
-                onChanged: (v) => controller.updateSettings(
-                  settings.copyWith(duaAmeenEnabled: v),
                 ),
               ),
               if (!kIsWeb && (Platform.isAndroid || Platform.isIOS)) ...[

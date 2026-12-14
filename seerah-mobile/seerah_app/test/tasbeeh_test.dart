@@ -135,33 +135,34 @@ void main() {
   });
 
   group('tasbeeh counting', () {
-    test('counts, completes, starts a new round, undoes, and resets', () {
+    test('counts, completes, moves to the next dhikr, undoes, and resets', () {
       final notifier = TasbeehNotifier();
+      final first = kTasbeehDhikr[0].id;
+      final second = kTasbeehDhikr[1].id;
       notifier.setGoal(3);
       expect(notifier.tap(), TasbeehTap.counted);
       expect(notifier.tap(), TasbeehTap.counted);
       expect(notifier.tap(), TasbeehTap.completed);
-      expect(notifier.state.count, 3);
-      expect(notifier.state.isComplete, isTrue);
-      expect(notifier.state.completedRounds, 1);
+      expect(notifier.state.countFor(first), 3);
+      expect(notifier.state.roundsFor(first), 1);
+      expect(notifier.state.dhikrId, second);
+      expect(notifier.state.count, 0);
 
-      // The next tap begins round two.
       expect(notifier.tap(), TasbeehTap.counted);
+      expect(notifier.state.dhikrId, second);
       expect(notifier.state.count, 1);
-      expect(notifier.state.completedRounds, 1);
 
       notifier.undo();
       expect(notifier.state.count, 0);
       notifier.undo();
       expect(notifier.state.count, 0);
 
-      notifier.tap();
-      notifier.tap();
-      notifier.tap();
-      expect(notifier.state.completedRounds, 2);
+      notifier.select(first);
+      expect(notifier.state.isComplete, isTrue);
       notifier.undo();
+      expect(notifier.state.dhikrId, first);
       expect(notifier.state.count, 2);
-      expect(notifier.state.completedRounds, 1);
+      expect(notifier.state.completedRounds, 0);
 
       notifier.reset();
       expect(notifier.state.count, 0);
@@ -316,9 +317,15 @@ void main() {
             await tester.pump(const Duration(milliseconds: 40));
           }
           await _settle(tester);
-          expect(find.text(tasbeehNumber(lang, 33)), findsOneWidget);
-          expect(find.text(t(lang, 'tasbeehCompleted')), findsOneWidget);
-          expect(find.text(t(lang, 'tasbeehNextRound')), findsOneWidget);
+          // Finishing the round moves to the next dhikr, back at zero.
+          expect(
+            tester
+                .widget<Text>(find.byKey(const ValueKey('tasbeeh-count')))
+                .data,
+            tasbeehNumber(lang, 0),
+          );
+          expect(find.text(kTasbeehDhikr[1].arabic), findsOneWidget);
+          expect(find.text(t(lang, 'tapToCount')), findsOneWidget);
 
           // The longest dhikr still fits.
           await tester.tap(find.byKey(const ValueKey('tasbeeh-dhikr-card')));

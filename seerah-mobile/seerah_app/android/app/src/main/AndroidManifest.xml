@@ -158,6 +158,13 @@
                 android:name="android.appwidget.provider"
                 android:resource="@xml/hw_tasbeeh_info"/>
         </receiver>
+        <receiver
+            android:name=".widgets.TasbeehTapReceiver"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="com.themuslimman.seerah.TASBEEH_TAP"/>
+            </intent-filter>
+        </receiver>
         <activity
             android:name=".MainActivity"
             android:exported="true"

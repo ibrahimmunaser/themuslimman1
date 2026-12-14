@@ -39,8 +39,8 @@ String duaRelationLabel(String lang, DuaPerson person) {
 /// Answer/Decline. It holds the screen quietly for [seconds] per person (30
 /// or 60, the user's choice) with that person's name and a du'a, then
 /// automatically rotates to the next person — doing this for every person in
-/// [people] before closing itself. When the Ameen button is on, the user
-/// can move on early. When it is off, the card stays until the time ends.
+/// [people] before closing itself. A tap on the heart fills it and moves on.
+/// Holding the heart runs the du'a faster. The reader can always leave.
 ///
 /// The du'a text auto-scrolls at a steady, teleprompter-like pace — no
 /// finger needed — timed to reach the last line right as [seconds] runs
@@ -102,8 +102,11 @@ class DuaCardScreen extends ConsumerStatefulWidget {
   /// Du'a settings toggle (default on).
   final bool vibrationEnabled;
 
-  /// When on, the Ameen button ends this person's turn early. When off,
-  /// the card stays until the time is finished and the back gesture waits.
+  /// Whether the heart answers a touch. True for every real du'a: a tap fills
+  /// it and moves on, holding it goes faster, and the reader can always
+  /// leave. Only the app tour's preview card turns this off, so a tap there
+  /// cannot close the tour. The saved "Ameen button" setting no longer
+  /// changes this.
   final bool ameenEnabled;
 
   /// Everyone to make du'a for, in list order. Empty shows a single general
@@ -357,11 +360,13 @@ class _DuaCardScreenState extends ConsumerState<DuaCardScreen>
         pages == null &&
         (person?.displayMode ?? DuaDisplayMode.suggested) ==
             DuaDisplayMode.ownWords;
-    final duas = pages ?? (self != null
-        ? [self]
-        : ownWords
-        ? const <DuaText>[]
-        : duaTextsFor(person, dayIndex: dayIndex, seconds: widget.seconds));
+    final duas =
+        pages ??
+        (self != null
+            ? [self]
+            : ownWords
+            ? const <DuaText>[]
+            : duaTextsFor(person, dayIndex: dayIndex, seconds: widget.seconds));
     final subtitle = person == null ? null : _subtitleFor(person, lang);
     final showsMultiple = pages == null && _order.length > 1;
 
@@ -398,7 +403,7 @@ class _DuaCardScreenState extends ConsumerState<DuaCardScreen>
               ),
             ),
           )
-        : (selfMode || widget.ameenEnabled)
+        : widget.ameenEnabled
         ? DuaHeartHint(
             palette: palette,
             lang: lang,
@@ -409,7 +414,9 @@ class _DuaCardScreenState extends ConsumerState<DuaCardScreen>
         ? closingLine
         : SizedBox(height: 28, child: closingLine);
     return PopScope(
-      canPop: selfCard || widget.ameenEnabled,
+      // Back always works on a real du'a. In the tour the tour's own
+      // PopScope sits above this one and keeps it from closing.
+      canPop: true,
       child: AnnotatedRegion<SystemUiOverlayStyle>(
         // Status bar icons that show up against the theme's page colour.
         value: palette.isDark
@@ -880,7 +887,10 @@ class _SuggestedDuas extends StatelessWidget {
                   style: TextStyle(
                     fontSize: 11.5,
                     height: 1.3,
-                    color: AppColors.readableOn(palette.background, palette.muted),
+                    color: AppColors.readableOn(
+                      palette.background,
+                      palette.muted,
+                    ),
                   ),
                 ),
             ],

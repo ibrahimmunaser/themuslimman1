@@ -237,7 +237,6 @@ class SalahBootstrap {
               seconds: controller.settings.duaCardSeconds,
               startIndex: startIndex,
               vibrationEnabled: controller.settings.duaVibrationEnabled,
-              ameenEnabled: controller.settings.duaAmeenEnabled,
             ),
             fullscreenDialog: true,
           ),

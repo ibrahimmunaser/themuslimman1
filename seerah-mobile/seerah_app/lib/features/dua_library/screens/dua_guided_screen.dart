@@ -124,11 +124,7 @@ class _DuaGuidedScreenState extends ConsumerState<DuaGuidedScreen>
       _finishIfHeartFull();
       return;
     }
-    final step =
-        _pixelsPerSecond *
-        (_boost ? kDuaHoldSpeed : 1) *
-        dt.inMicroseconds /
-        1e6;
+    final step = _pixelsPerSecond * (_boost ? 8 : 1) * dt.inMicroseconds / 1e6;
     _scroll.jumpTo(
       (position.pixels + step).clamp(0.0, position.maxScrollExtent),
     );
@@ -157,16 +153,43 @@ class _DuaGuidedScreenState extends ConsumerState<DuaGuidedScreen>
     _finishIfHeartFull();
   }
 
-  /// A tap on the heart is the Ameen. At the very end it closes the walk
-  /// now instead of waiting out the pause.
+  /// A tap fills the heart one du'a further and skips that du'a. On the last
+  /// one, or when the words already fit on the screen, it finishes the walk.
+  /// A short du'a used to ignore the tap, which left no way to move on.
   void _tapHeart() {
-    if (_celebrating || !_atEnd || !_scroll.hasClients) return;
-    final position = _scroll.position;
-    if (position.maxScrollExtent <= 0) return;
-    if (position.pixels < position.maxScrollExtent - 4) return;
+    if (_celebrating || _finishing) return;
+    // Everything fits on the screen, so there is nothing to scroll to.
+    final fits = _scroll.hasClients && _scroll.position.maxScrollExtent <= 0;
+    if (widget.pages.length <= 1 || _atEnd || fits) {
+      _completeNow();
+      return;
+    }
+    final next = _index + 1;
+    final target = _keys[next].currentContext;
+    if (target == null) {
+      _completeNow();
+      return;
+    }
+    Scrollable.ensureVisible(
+      target,
+      alignment: 0.02,
+      duration: const Duration(milliseconds: 320),
+      curve: Curves.easeOut,
+    );
+  }
+
+  void _completeNow() {
+    if (_celebrating || _finishing) return;
     _finishing = true;
+    _running = false;
     _ticker.stop();
-    setState(() => _celebrating = true);
+    if (_scroll.hasClients && _scroll.position.maxScrollExtent > 0) {
+      _scroll.jumpTo(_scroll.position.maxScrollExtent);
+    }
+    setState(() {
+      if (widget.pages.isNotEmpty) _index = widget.pages.length - 1;
+      _celebrating = true;
+    });
   }
 
   /// Closes the walk once the last du'a is reached, so the heart is full,

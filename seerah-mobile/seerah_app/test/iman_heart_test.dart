@@ -5,6 +5,7 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:seerah_app/core/providers/part_provider.dart';
 import 'package:seerah_app/core/theme/app_colors.dart';
 import 'package:seerah_app/core/theme/theme_options.dart';
+import 'package:seerah_app/features/dua_library/data/tasbeeh_dhikr.dart';
 import 'package:seerah_app/features/dua_library/providers/tasbeeh_provider.dart';
 import 'package:seerah_app/features/iman_heart/iman_heart_celebration.dart';
 import 'package:seerah_app/features/iman_heart/iman_heart_service.dart';
@@ -231,6 +232,8 @@ void main() {
       }
       await flush();
       expect(_heart.today.tasbeehRounds, 1);
+      // The counter moved on; go back to the finished dhikr to undo it.
+      notifier.select(kTasbeehDhikr.first.id);
       notifier.undo();
       await flush();
       expect(_heart.today.tasbeehRounds, 0);

@@ -149,6 +149,13 @@ DuaEntry tasbeehDhikrById(String? id) {
   return kTasbeehDhikr.first;
 }
 
+/// The dhikr after [id], wrapping around to the first.
+String nextTasbeehId(String id) {
+  final index = kTasbeehDhikr.indexWhere((entry) => entry.id == id);
+  final next = index < 0 ? 0 : (index + 1) % kTasbeehDhikr.length;
+  return kTasbeehDhikr[next].id;
+}
+
 /// The reading line under the Arabic, written in the app language's own
 /// script, or null when the language reads Arabic itself.
 String? tasbeehReadingLine(DuaEntry entry, String lang) =>
