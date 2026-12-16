@@ -270,9 +270,10 @@ class _QuranTextSettingsState extends State<QuranTextSettings> {
                   child: Text(
                     qc(context, 'textSizeTitle'),
                     textAlign: TextAlign.center,
-                    style: const TextStyle(
+                    style: TextStyle(
                       fontSize: 18,
                       fontWeight: FontWeight.w700,
+                      color: AppColors.textPrimary,
                     ),
                   ),
                 ),
@@ -313,7 +314,11 @@ class _QuranTextSettingsState extends State<QuranTextSettings> {
             const Divider(height: 28),
             Text(
               qc(context, 'fontTitle'),
-              style: const TextStyle(fontSize: 16, fontWeight: FontWeight.w700),
+              style: TextStyle(
+                fontSize: 16,
+                fontWeight: FontWeight.w700,
+                color: AppColors.textPrimary,
+              ),
             ),
             RadioGroup<QuranFontOption>(
               groupValue: _font,
@@ -437,9 +442,10 @@ class _SizeRow extends StatelessWidget {
             Expanded(
               child: Text(
                 label,
-                style: const TextStyle(
+                style: TextStyle(
                   fontSize: 16,
                   fontWeight: FontWeight.w600,
+                  color: AppColors.textPrimary,
                 ),
               ),
             ),

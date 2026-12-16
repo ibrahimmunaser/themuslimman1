@@ -1,7 +1,22 @@
 class UserModel {
   final String? email;
   final String? name;
+
+  /// The Seerah course: lifetime or an active (monthly/yearly) subscription.
+  /// This alone does NOT mean Premium — see [hasPremium].
   final bool hasAccess;
+
+  /// The Premium bundle: an active monthly or yearly subscription. Covers
+  /// App Guard, the paid reminders, the tasbeeh widget, and Seerah.
+  /// [isLifetimePremium] also grants the whole bundle, permanently, without
+  /// this being true.
+  final bool hasPremium;
+
+  /// A permanent, pre-existing Lifetime purchase (retired from new
+  /// checkout — see AppConstants.iapLifetimeIndividual). Grandfathered into
+  /// the full Premium bundle forever, with no recurring charge.
+  final bool isLifetimePremium;
+
   final bool isFamily;
   final String role;
 
@@ -50,10 +65,16 @@ class UserModel {
   /// (lifetime plans, or Apple/Google IAP where this isn't tracked here).
   final bool? planCancelAtPeriodEnd;
 
+  /// True with Premium through either path: an active subscription, or a
+  /// grandfathered Lifetime purchase.
+  bool get isPremium => hasPremium || isLifetimePremium;
+
   const UserModel({
     this.email,
     this.name,
     this.hasAccess = false,
+    this.hasPremium = false,
+    this.isLifetimePremium = false,
     this.isFamily = false,
     this.role = 'student',
     this.isAnonymous = false,
@@ -70,6 +91,8 @@ class UserModel {
     String? email,
     String? name,
     bool? hasAccess,
+    bool? hasPremium,
+    bool? isLifetimePremium,
     bool? isFamily,
     String? role,
     bool? isAnonymous,
@@ -87,6 +110,8 @@ class UserModel {
       email: email ?? this.email,
       name: name ?? this.name,
       hasAccess: hasAccess ?? this.hasAccess,
+      hasPremium: hasPremium ?? this.hasPremium,
+      isLifetimePremium: isLifetimePremium ?? this.isLifetimePremium,
       isFamily: isFamily ?? this.isFamily,
       role: role ?? this.role,
       isAnonymous: isAnonymous ?? this.isAnonymous,
@@ -129,6 +154,8 @@ class UserModel {
       email: json['email'] as String?,
       name: json['name'] as String?,
       hasAccess: json['hasPurchase'] as bool? ?? false,
+      hasPremium: json['hasPremium'] as bool? ?? false,
+      isLifetimePremium: json['hasLifetime'] as bool? ?? false,
       isFamily: json['isFamily'] as bool? ?? false,
       role: json['role'] as String? ?? 'student',
       isAnonymous: json['isAnonymous'] as bool? ?? false,

@@ -75,7 +75,11 @@ object SeerahWidgetRenderer {
     ): RemoteViews {
         val views = RemoteViews(
             context.packageName,
-            if (kind == "name") R.layout.hw_widget_center else R.layout.hw_widget,
+            when (kind) {
+                "name" -> R.layout.hw_widget_center
+                "tasbeeh" -> R.layout.hw_widget_tasbeeh
+                else -> R.layout.hw_widget
+            },
         )
         val accent = color(prefs, "hw_accent", FALLBACK_ACCENT)
         val text = color(prefs, "hw_text", FALLBACK_TEXT)
@@ -127,23 +131,29 @@ object SeerahWidgetRenderer {
         views.setViewVisibility(R.id.hw_title, if (title.isEmpty()) View.GONE else View.VISIBLE)
 
         // Arabic lines are larger and may take more room than the rest.
-        val bigArabic = kind == "name" || kind == "tasbeeh" || kind == "dua"
-        views.setTextViewTextSize(
-            R.id.hw_title,
-            TypedValue.COMPLEX_UNIT_SP,
-            when (kind) {
-                "name" -> 34f
-                "tasbeeh", "dua" -> 21f
-                "prayer" -> 24f
-                else -> 24f
-            },
-        )
-        views.setInt(R.id.hw_title, "setMaxLines", if (bigArabic) 3 else 2)
+        // Tasbeeh sizes itself in the layout so a long dhikr shrinks to fit
+        // instead of being cut off. Setting a text size here would turn that off.
+        if (kind != "tasbeeh") {
+            val bigArabic = kind == "name" || kind == "dua"
+            views.setTextViewTextSize(
+                R.id.hw_title,
+                TypedValue.COMPLEX_UNIT_SP,
+                when (kind) {
+                    "name" -> 34f
+                    "dua" -> 21f
+                    else -> 24f
+                },
+            )
+            views.setInt(R.id.hw_title, "setMaxLines", if (bigArabic) 3 else 2)
+        }
         views.setInt(R.id.hw_sub, "setMaxLines", if (kind == "dua") 3 else 2)
 
         // Counting needs the dhikr list the app shares. Until the app has
         // been opened once after an update there is none, so open the app.
-        val canCount = kind == "tasbeeh" && prefs.getString("hw_tasbeeh_state", null) != null
+        // Counting from the widget is Premium: without it, a tap opens the app.
+        val canCount = kind == "tasbeeh" &&
+            prefs.getString("hw_premium", null) == "1" &&
+            prefs.getString("hw_tasbeeh_state", null) != null
         views.setOnClickPendingIntent(
             R.id.hw_root,
             if (canCount) countTasbeeh(context) else openApp(context, kind),
@@ -265,7 +275,14 @@ class TasbeehWidgetProvider : BaseWidgetProvider("tasbeeh")
 class TasbeehTapReceiver : BroadcastReceiver() {
     override fun onReceive(context: Context, intent: Intent?) {
         if (intent?.action != ACTION) return
+        // One press can be delivered more than once while the widget redraws
+        // under the finger. A second delivery that close is the same tap.
+        val now = SystemClock.elapsedRealtime()
+        if (now - lastTapElapsed < TAP_GAP_MS) return
+        lastTapElapsed = now
         val widgetPrefs = context.getSharedPreferences(WIDGET_PREFS, Context.MODE_PRIVATE)
+        // A tap queued from before Premium ended must not count.
+        if (widgetPrefs.getString("hw_premium", null) != "1") return
         val raw = widgetPrefs.getString(STATE_KEY, null) ?: return
         val json = try {
             JSONObject(raw)
@@ -277,19 +294,33 @@ class TasbeehTapReceiver : BroadcastReceiver() {
         val ids = List(order.length()) { order.getString(it) }
         var id = json.optString("dhikrId", ids.first())
         if (id !in ids) id = ids.first()
-        val started = id
         val counts = intMap(json.optJSONObject("counts"))
         val goals = intMap(json.optJSONObject("goals"))
         val rounds = intMap(json.optJSONObject("rounds"))
+        // Already finished: don't count 34, 35, 36 past a goal of 33.
+        // Move on, and count this tap on the next dhikr instead.
+        val already = goals[id] ?: 33
+        if (already > 0 && (counts[id] ?: 0) >= already) {
+            if ((counts[id] ?: 0) > already) counts[id] = already
+            id = ids[(ids.indexOf(id) + 1) % ids.size]
+        }
+        val started = id
         val goal = goals[started] ?: 33
-        val count = (counts[started] ?: 0) + 1
+        var count = (counts[started] ?: 0) + 1
+        if (goal > 0 && count > goal) count = goal
         counts[started] = count
         if (goal > 0 && count >= goal) {
             rounds[started] = (rounds[started] ?: 0) + 1
             val at = ids.indexOf(started).let { if (it < 0) 0 else it }
             id = ids[(at + 1) % ids.size]
+            val nextGoal = goals[id] ?: 33
+            if (nextGoal > 0 && (counts[id] ?: 0) >= nextGoal) counts[id] = 0
         }
-        json.put("rev", json.optInt("rev", 0) + 1)
+        // A clock time, not a small counter. The app's own copy uses the same
+        // clock, so a tap here is never older than a count the app saved earlier
+        // and a later sync cannot snap the widget back to that older place.
+        val rev = maxOf(System.currentTimeMillis(), json.optLong("rev", 0L) + 1L)
+        json.put("rev", rev)
         json.put("dhikrId", id)
         json.put("counts", jsonInts(counts))
         json.put("rounds", jsonInts(rounds))
@@ -308,7 +339,7 @@ class TasbeehTapReceiver : BroadcastReceiver() {
             .putString(
                 "flutter.tasbeeh_counter_v1",
                 JSONObject()
-                    .put("rev", json.optInt("rev"))
+                    .put("rev", rev)
                     .put("dhikrId", id)
                     .put("counts", jsonInts(counts))
                     .put("goals", json.optJSONObject("goals") ?: JSONObject())
@@ -349,6 +380,8 @@ class TasbeehTapReceiver : BroadcastReceiver() {
 
     companion object {
         const val ACTION = "com.themuslimman.seerah.TASBEEH_TAP"
+        private const val TAP_GAP_MS = 120L
+        private var lastTapElapsed = 0L
         private const val WIDGET_PREFS = "HomeWidgetPreferences"
         private const val FLUTTER_PREFS = "FlutterSharedPreferences"
         private const val STATE_KEY = "hw_tasbeeh_state"

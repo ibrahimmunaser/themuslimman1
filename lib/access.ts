@@ -154,7 +154,7 @@ export async function hasActiveCourseAccess(
 export async function getUserAccessInfo(userId: string, sessionHasPaid?: boolean) {
   const now = new Date();
 
-  const [user, purchase, subscription, mobilePurchase] = await Promise.all([
+  const [user, purchase, subscription, mobileLifetimeRow, mobileSubscriptionRow] = await Promise.all([
     sessionHasPaid
       ? Promise.resolve({ hasPaid: true })
       : prisma.user.findUnique({ where: { id: userId }, select: { hasPaid: true } }),
@@ -177,24 +177,34 @@ export async function getUserAccessInfo(userId: string, sessionHasPaid?: boolean
         lastPaymentFailedAt: true,
       },
     }),
+    // Look these up separately. One findFirst ordered by verifiedAt hid an
+    // active monthly row whenever a lifetime row was verified more recently,
+    // so a person with both lost the subscription.
+    prisma.mobilePurchase.findFirst({
+      where: { userId, status: "active", purchaseType: "lifetime" },
+      orderBy: { verifiedAt: "desc" },
+      select: { id: true, platform: true, productId: true, purchaseType: true, currentPeriodEnd: true },
+    }),
     prisma.mobilePurchase.findFirst({
       where: {
         userId,
         status: "active",
-        OR: [
-          { purchaseType: "lifetime" },
-          { purchaseType: "subscription", currentPeriodEnd: { gte: now } },
-        ],
+        purchaseType: "subscription",
+        currentPeriodEnd: { gte: now },
       },
-      // Prefer the most recently verified mobile entitlement when multiple
-      // active rows exist (e.g. lifetime + leftover sub) so purchasePlatform
-      // routing is deterministic.
       orderBy: { verifiedAt: "desc" },
       select: { id: true, platform: true, productId: true, purchaseType: true, currentPeriodEnd: true },
     }),
   ]);
 
-  const hasLifetime = !!(user?.hasPaid || purchase || mobilePurchase?.purchaseType === "lifetime");
+  const mobileLifetime = mobileLifetimeRow;
+  const mobileSubscription = mobileSubscriptionRow;
+  // Callers that only ask "is there any mobile entitlement" (checkout
+  // blocking) still see one row. The subscription wins so a later read of
+  // currentPeriodEnd is the one that can expire.
+  const mobilePurchase = mobileSubscription ?? mobileLifetime;
+
+  const hasLifetime = !!(user?.hasPaid || purchase || mobileLifetime);
 
   // Determine if the Stripe subscription grants access, per the access matrix above.
   // past_due intentionally uses gracePeriodEndsAt (policy: 7-day window) instead of
@@ -212,22 +222,19 @@ export async function getUserAccessInfo(userId: string, sessionHasPaid?: boolean
     return false;
   })();
 
-  const hasActiveSubscription =
-    hasActiveStripeSubscription || mobilePurchase?.purchaseType === "subscription";
+  const hasActiveSubscription = hasActiveStripeSubscription || !!mobileSubscription;
 
-  // Prefer Stripe when it is actively granting access so "Manage Subscription"
-  // routes to the Stripe portal rather than Play/App Store (dual-platform users
-  // who bought on web then also have a leftover mobile row). Use mobile only
-  // when mobile is the sole grant.
-  const stripeGrantsAccess = !!purchase || hasActiveStripeSubscription;
-  const mobileGrantsAccess = !!mobilePurchase;
+  // An active subscription is what "Manage Subscription" has to open, so it
+  // wins over a lifetime purchase on another platform. A Play subscriber who
+  // also owns lifetime Seerah must land in Play, not a Stripe receipt page.
   const purchasePlatform: "stripe" | "google" | "apple" | null = (() => {
     if (!(hasLifetime || hasActiveSubscription)) return null;
-    if (stripeGrantsAccess) return "stripe";
-    if (mobileGrantsAccess) {
-      const p = mobilePurchase!.platform;
-      if (p === "google" || p === "apple") return p;
-    }
+    if (hasActiveStripeSubscription) return "stripe";
+    const subPlatform = mobileSubscription?.platform;
+    if (subPlatform === "google" || subPlatform === "apple") return subPlatform;
+    if (purchase) return "stripe";
+    const lifePlatform = mobileLifetime?.platform;
+    if (lifePlatform === "google" || lifePlatform === "apple") return lifePlatform;
     // Legacy hasPaid with no traceable purchase row.
     return "stripe";
   })();

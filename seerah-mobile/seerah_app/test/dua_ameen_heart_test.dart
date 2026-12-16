@@ -263,4 +263,47 @@ void main() {
     expect(fast, greaterThan(normal * 4));
     await tester.pump(const Duration(seconds: 1));
   });
+
+  testWidgets('loved ones with more than one person can be skipped', (
+    tester,
+  ) async {
+    tester.view.physicalSize = const Size(900, 1600);
+    tester.view.devicePixelRatio = 1;
+    addTearDown(tester.view.reset);
+    const people = [
+      DuaPerson(
+        id: 'a',
+        name: 'Amina',
+        relation: DuaRelation.sister,
+        isFemale: true,
+        deceased: false,
+      ),
+      DuaPerson(
+        id: 'b',
+        name: 'Yusuf',
+        relation: DuaRelation.brother,
+        isFemale: false,
+        deceased: false,
+      ),
+    ];
+    await tester.pumpWidget(
+      const ProviderScope(
+        child: MaterialApp(
+          home: DuaCardScreen(
+            people: people,
+            seconds: 30,
+            vibrationEnabled: false,
+            countsForHeart: false,
+          ),
+        ),
+      ),
+    );
+    await tester.pump();
+    expect(find.text('Amina'), findsOneWidget);
+    expect(find.byKey(const ValueKey('dua-loved-skip')), findsOneWidget);
+    await tester.tap(find.byKey(const ValueKey('dua-loved-skip')));
+    await tester.pump();
+    expect(find.text('Yusuf'), findsOneWidget);
+    expect(find.text('Amina'), findsNothing);
+  });
 }

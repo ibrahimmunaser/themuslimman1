@@ -468,12 +468,20 @@ class PrayerTimeService {
       }
     }
 
+    // The window that ends at today's Fajr, shown before Fajr on Today.
+    final beforeFajr = qiyamForNight(
+      settings,
+      DateTime(today.year, today.month, today.day - 1),
+    );
+
     return VoluntaryPrayerTimes(
       duhaStart: duha?.start,
       duhaEnd: duha?.end,
       qiyamStart: qiyam?.start,
       islamicMidnight: qiyam?.midnight,
       qiyamEnd: qiyam?.end,
+      qiyamBeforeFajrStart: beforeFajr?.start,
+      qiyamBeforeFajrEnd: beforeFajr?.end,
     );
   }
 

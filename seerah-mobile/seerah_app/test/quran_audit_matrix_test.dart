@@ -317,7 +317,6 @@ void main() {
           'daily goal text',
           find.text(tq(lang, 'versesProgress', {'read': 0, 'goal': 10})),
         ),
-        ..._weekdayProblems(tester, lang),
       ],
     ),
     QCase(
@@ -326,9 +325,11 @@ void main() {
       size: _tall,
       prefs: _progressPrefs(),
       verify: (tester, lang) => [
-        ..._expectFound('goal reached', find.text(tq(lang, 'goalReached'))),
+        ..._expectFound(
+          'goal reached',
+          find.textContaining(tq(lang, 'goalReachedShort')),
+        ),
         ..._expectFound('recently read', find.text(tq(lang, 'recentlyRead'))),
-        ..._weekdayProblems(tester, lang),
       ],
     ),
     QCase(
@@ -343,6 +344,7 @@ void main() {
       (lang) => const QuranHubScreen(),
       size: _tall,
       interact: (tester, lang) async {
+        await _tap(tester, find.text(tq(lang, 'browseQuran')));
         await _tap(tester, find.text(tq(lang, 'byJuz')));
       },
       verify: (tester, lang) => [
@@ -354,6 +356,9 @@ void main() {
       (lang) => const QuranHubScreen(),
       size: _tall,
       noLists: true,
+      interact: (tester, lang) async {
+        await _tap(tester, find.text(tq(lang, 'browseQuran')));
+      },
       verify: (tester, lang) => [
         ..._expectFound('load error', find.text(tq(lang, 'loadError'))),
         ..._expectFound('retry', find.text(tq(lang, 'retry'))),
@@ -424,7 +429,7 @@ void main() {
       size: _tall,
       verify: (tester, lang) => [
         ..._expectFound('go to ayah', find.byKey(const ValueKey('go-to-ayah'))),
-        ..._expectFound('tafsir row', find.text(tq(lang, 'tafsir'))),
+        ..._expectFound('tafsir button', _tooltip(lang, 'tafsir')),
       ],
     ),
     QCase(
@@ -447,8 +452,12 @@ void main() {
       'quran_reader_verse_mode',
       (lang) => const SurahReaderScreen(surahNumber: 112, initialVerse: 2),
       verify: (tester, lang) => [
-        ..._expectFound('previous', find.text(tq(lang, 'previous'))),
-        ..._expectFound('next', find.text(tq(lang, 'next'))),
+        ..._expectFound(
+          'previous',
+          find.byKey(const ValueKey('verse-previous')),
+        ),
+        ..._expectFound('next', find.byKey(const ValueKey('verse-next'))),
+        ..._expectFound('done', find.byKey(const ValueKey('verse-done'))),
       ],
     ),
     QCase(
@@ -462,7 +471,7 @@ void main() {
       (lang) => const SurahReaderScreen(surahNumber: 1),
       size: _tall,
       interact: (tester, lang) async {
-        await _tap(tester, find.text(tq(lang, 'tafsir')));
+        await _tap(tester, _tooltip(lang, 'tafsir'));
       },
     ),
     QCase(

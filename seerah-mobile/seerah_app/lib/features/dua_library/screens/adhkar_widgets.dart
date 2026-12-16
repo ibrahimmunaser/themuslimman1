@@ -112,8 +112,9 @@ class AdhkarItemCard extends StatelessWidget {
 }
 
 /// One part's Arabic (or Quran passage), then the repeat count and
-/// Listen/Stop control, then the translation.
+/// Listen/Stop control on one line, then the translation.
 class AdhkarPartView extends ConsumerWidget {
+  static const _controlHeight = 40.0;
   final AdhkarPart part;
   final String lang;
   final AdhkarAudioController audio;
@@ -141,64 +142,30 @@ class AdhkarPartView extends ConsumerWidget {
         Row(
           crossAxisAlignment: CrossAxisAlignment.center,
           children: [
-            Expanded(
-              child: Wrap(
-                spacing: 8,
-                runSpacing: 4,
-                crossAxisAlignment: WrapCrossAlignment.center,
-                children: [
-                  Container(
-                    padding: const EdgeInsets.symmetric(
-                      horizontal: 12,
-                      vertical: 6,
-                    ),
-                    decoration: BoxDecoration(
-                      borderRadius: BorderRadius.circular(20),
-                      border: Border.all(
-                        color: AppColors.gold.withValues(alpha: 0.6),
-                      ),
-                    ),
-                    child: Text(
-                      tv(lang, 'duaRepeatTimes', {'n': part.count}),
-                      key: ValueKey('adhkar-count-${part.id}'),
-                      style: TextStyle(
-                        fontSize: 13,
-                        fontWeight: FontWeight.w700,
-                        color: AppColors.textPrimary,
-                      ),
-                    ),
-                  ),
-                  Text(
-                    t(lang, 'adhkarRepeatsOnListen'),
-                    key: ValueKey('adhkar-repeat-note-${part.id}'),
-                    style: TextStyle(
-                      fontSize: 13,
-                      height: 1.3,
-                      color: AppColors.textReadable,
-                    ),
-                  ),
-                ],
+            Flexible(
+              child: Align(
+                alignment: AlignmentDirectional.centerStart,
+                child: _repeatMark(),
               ),
             ),
             const SizedBox(width: 8),
-            FilledButton.icon(
-              key: ValueKey('adhkar-play-${part.id}'),
-              style: FilledButton.styleFrom(
-                backgroundColor: AppColors.gold,
-                foregroundColor: AppColors.onGold,
-              ),
-              onPressed: () => playing ? audio.stop() : onPlay(part),
-              icon: Icon(
-                playing ? Icons.stop_rounded : Icons.play_arrow_rounded,
-              ),
-              label: Text(
-                playing
-                    ? '${t(lang, 'adhkarStop')} \u00b7 '
-                          '${tv(lang, 'adhkarProgress', {'n': audio.played, 'total': audio.total})}'
-                    : t(lang, 'adhkarListen'),
+            Flexible(
+              child: Align(
+                alignment: AlignmentDirectional.centerEnd,
+                child: _listenButton(playing),
               ),
             ),
           ],
+        ),
+        const SizedBox(height: 6),
+        Text(
+          t(lang, 'adhkarRepeatsOnListen'),
+          key: ValueKey('adhkar-repeat-note-${part.id}'),
+          style: TextStyle(
+            fontSize: 13,
+            height: 1.3,
+            color: AppColors.textReadable,
+          ),
         ),
         if (prefs.showTranslation && translation != null) ...[
           const SizedBox(height: 12),
@@ -216,6 +183,59 @@ class AdhkarPartView extends ConsumerWidget {
           ),
         ],
       ],
+    );
+  }
+
+  /// Outlined, and not a button: the count is information, Listen plays it.
+  Widget _repeatMark() {
+    return Container(
+      key: ValueKey('adhkar-count-box-${part.id}'),
+      height: _controlHeight,
+      alignment: Alignment.center,
+      padding: const EdgeInsets.symmetric(horizontal: 14),
+      decoration: BoxDecoration(
+        borderRadius: BorderRadius.circular(20),
+        border: Border.all(color: AppColors.gold.withValues(alpha: 0.7)),
+      ),
+      child: Text(
+        tv(lang, 'duaRepeatTimes', {'n': part.count}),
+        key: ValueKey('adhkar-count-${part.id}'),
+        maxLines: 1,
+        overflow: TextOverflow.ellipsis,
+        style: TextStyle(
+          fontSize: 13,
+          fontWeight: FontWeight.w700,
+          color: AppColors.textPrimary,
+        ),
+      ),
+    );
+  }
+
+  Widget _listenButton(bool playing) {
+    return FilledButton.icon(
+      key: ValueKey('adhkar-play-${part.id}'),
+      style: FilledButton.styleFrom(
+        backgroundColor: AppColors.gold,
+        foregroundColor: AppColors.onGold,
+        minimumSize: const Size(0, _controlHeight),
+        fixedSize: const Size.fromHeight(_controlHeight),
+        tapTargetSize: MaterialTapTargetSize.shrinkWrap,
+        padding: const EdgeInsets.symmetric(horizontal: 14),
+        visualDensity: VisualDensity.compact,
+      ),
+      onPressed: () => playing ? audio.stop() : onPlay(part),
+      icon: Icon(
+        playing ? Icons.stop_rounded : Icons.play_arrow_rounded,
+        size: 20,
+      ),
+      label: Text(
+        playing
+            ? '${t(lang, 'adhkarStop')} \u00b7 '
+                  '${tv(lang, 'adhkarProgress', {'n': audio.played, 'total': audio.total})}'
+            : t(lang, 'adhkarListen'),
+        maxLines: 1,
+        overflow: TextOverflow.ellipsis,
+      ),
     );
   }
 

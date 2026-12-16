@@ -37,6 +37,10 @@ const _keys = [
 /// English" is the wrong check for them.
 const _sharedSpelling = {'tasbeehTitle'};
 
+/// Indonesian keeps the English word on the button that clears the count.
+bool _mayMatchEnglish(String key, String lang) =>
+    _sharedSpelling.contains(key) || (key == 'tasbeehReset' && lang == 'id');
+
 double _contrast(Color a, Color b) {
   final la = a.computeLuminance();
   final lb = b.computeLuminance();
@@ -80,7 +84,7 @@ void main() {
           final shown = t(lang, key);
           expect(shown.trim(), isNotEmpty, reason: '$key in $lang');
           expect(shown, isNot(key), reason: '$key in $lang');
-          if (lang != 'en' && !_sharedSpelling.contains(key)) {
+          if (lang != 'en' && !_mayMatchEnglish(key, lang)) {
             expect(shown, isNot(t('en', key)), reason: '$key in $lang');
           }
         }

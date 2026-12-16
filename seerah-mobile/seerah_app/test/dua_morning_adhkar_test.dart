@@ -774,10 +774,16 @@ void main() {
       final arabicBottom = tester.getBottomLeft(arabic).dy;
       expect(tester.getTopLeft(play).dy, greaterThan(arabicBottom));
       expect(tester.getTopLeft(count).dy, greaterThan(arabicBottom));
+      final chip = find.byKey(const ValueKey('adhkar-count-box-radhitu'));
+      final playRect = tester.getRect(play);
+      final chipRect = tester.getRect(chip);
+      expect(playRect.top, chipRect.top);
+      expect(playRect.height, chipRect.height);
       final note = find.byKey(const ValueKey('adhkar-repeat-note-radhitu'));
       expect(note, findsOneWidget);
       expect(tester.widget<Text>(note).data, t('id', 'adhkarRepeatsOnListen'));
-      expect(tester.getTopLeft(note).dy, greaterThan(arabicBottom));
+      expect(tester.getTopLeft(note).dy, greaterThan(playRect.bottom));
+      expect(tester.getTopLeft(note).dy, greaterThan(chipRect.bottom));
       expect(
         tester.getTopLeft(translation).dy,
         greaterThan(tester.getBottomLeft(note).dy),
@@ -790,10 +796,55 @@ void main() {
         tester.getTopLeft(translation).dy,
         greaterThan(tester.getBottomLeft(count).dy),
       );
-      // Quran passages get theirs too.
+      // Ayat al-Kursi is a long translation, and it stays under the same row.
+      final kursiPlay = find.byKey(const ValueKey('adhkar-play-kursi'));
+      final kursiNote = find.byKey(const ValueKey('adhkar-repeat-note-kursi'));
+      final kursiTranslation = find.byKey(
+        const ValueKey('adhkar-translation-kursi'),
+      );
+      expect(kursiTranslation, findsOneWidget);
       expect(
-        find.byKey(const ValueKey('adhkar-translation-kursi')),
-        findsOneWidget,
+        tester.getTopLeft(kursiTranslation).dy,
+        greaterThan(tester.getBottomLeft(kursiNote).dy),
+      );
+      expect(
+        tester.getTopLeft(kursiNote).dy,
+        greaterThan(tester.getBottomLeft(kursiPlay).dy),
+      );
+    });
+
+    testWidgets('a narrow screen with large text keeps the row intact', (
+      tester,
+    ) async {
+      SharedPreferences.setMockInitialValues({});
+      tester.view.physicalSize = const Size(320, 40000);
+      tester.view.devicePixelRatio = 1;
+      tester.platformDispatcher.textScaleFactorTestValue = 1.3;
+      addTearDown(tester.view.reset);
+      addTearDown(tester.platformDispatcher.clearTextScaleFactorTestValue);
+      await tester.pumpWidget(
+        _app(
+          'de',
+          DuaMorningAdhkarScreen(player: FakeAdhkarPlayer(), gap: Duration.zero),
+        ),
+      );
+      await tester.pump();
+      await tester.pump(const Duration(milliseconds: 10));
+      expect(tester.takeException(), isNull);
+      final play = tester.getRect(find.byKey(const ValueKey('adhkar-play-kursi')));
+      final chip = tester.getRect(
+        find.byKey(const ValueKey('adhkar-count-box-kursi')),
+      );
+      expect(play.top, chip.top);
+      expect(play.height, chip.height);
+      expect(play.left, greaterThan(chip.right));
+      final note = tester.getRect(
+        find.byKey(const ValueKey('adhkar-repeat-note-kursi')),
+      );
+      expect(note.top, greaterThan(play.bottom));
+      expect(
+        tester.getTopLeft(find.byKey(const ValueKey('adhkar-translation-kursi'))).dy,
+        greaterThan(note.bottom),
       );
     });
 

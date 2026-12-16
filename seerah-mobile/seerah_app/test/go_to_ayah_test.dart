@@ -121,6 +121,42 @@ void main() {
     }
   });
 
+  testWidgets('a jumped-to ayah stays verse-by-verse when the list was last used', (
+    tester,
+  ) async {
+    SharedPreferences.setMockInitialValues({
+      'quran_reader_verse_by_verse': false,
+    });
+    tester.view.physicalSize = const Size(400, 640);
+    tester.view.devicePixelRatio = 1;
+    addTearDown(tester.view.reset);
+    await tester.pumpWidget(
+      ProviderScope(
+        overrides: [
+          courseLangProvider.overrideWith(
+            (ref) => CourseLangNotifier.fixed('en'),
+          ),
+        ],
+        child: MaterialApp(
+          home: SurahReaderScreen(
+            surahNumber: 14,
+            initialVerse: 7,
+            initialContent: _surah(
+              number: 14,
+              name: 'Ibrahim',
+              count: 52,
+              revelation: 'Meccan',
+            ),
+            verseByVerse: true,
+          ),
+        ),
+      ),
+    );
+    await tester.pump();
+    await tester.pump(const Duration(milliseconds: 50));
+    expect(find.byKey(const ValueKey('verse-next')), findsOneWidget);
+  });
+
   testWidgets('first, middle, and last ayah of Al-Baqarah, then a bad number', (
     tester,
   ) async {
@@ -182,6 +218,48 @@ void main() {
     await tester.pump();
     await tester.pump(const Duration(milliseconds: 50));
     expect(find.byKey(const ValueKey('ayah-highlight-4')), findsOneWidget);
+    expect(tester.takeException(), isNull);
+  });
+
+  testWidgets('verse-by-verse shows the ayah, translation, and juz line', (
+    tester,
+  ) async {
+    await _open(tester, 'en', _ikhlas());
+    expect(find.byKey(const ValueKey('verse-juz-progress')), findsOneWidget);
+    expect(find.byKey(const ValueKey('verse-done')), findsOneWidget);
+    expect(find.byKey(const ValueKey('verse-next')), findsOneWidget);
+    expect(find.byKey(const ValueKey('verse-heart')), findsOneWidget);
+    expect(
+      find.text(tq('en', 'ayahOfCount', {'n': 1, 'total': 4})),
+      findsOneWidget,
+    );
+    expect(find.text('Verse 1'), findsOneWidget);
+    expect(find.text('Ayah 1'), findsOneWidget);
+    expect(find.text('+30'), findsOneWidget);
+    expect(find.byIcon(Icons.visibility_off_outlined), findsNothing);
+    expect(find.byIcon(Icons.visibility_outlined), findsNothing);
+
+    await tester.tap(find.byKey(const ValueKey('verse-next')));
+    await tester.pump();
+    expect(
+      find.text(tq('en', 'ayahOfCount', {'n': 2, 'total': 4})),
+      findsOneWidget,
+    );
+    expect(tester.takeException(), isNull);
+  });
+
+  testWidgets('a verse note is saved and shown again', (tester) async {
+    await _open(tester, 'en', _ikhlas());
+    await tester.tap(find.byKey(const ValueKey('verse-note')));
+    await tester.pumpAndSettle();
+    await tester.enterText(find.byType(TextField), 'Review this ayah');
+    await tester.tap(find.text(tq('en', 'save')));
+    await tester.pumpAndSettle();
+    expect(tester.takeException(), isNull);
+
+    await tester.tap(find.byKey(const ValueKey('verse-note')));
+    await tester.pumpAndSettle();
+    expect(find.text('Review this ayah'), findsOneWidget);
     expect(tester.takeException(), isNull);
   });
 

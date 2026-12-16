@@ -145,17 +145,6 @@ class _DuaMorningAdhkarScreenState
         builder: (context, _) => ListView(
           padding: const EdgeInsets.fromLTRB(16, 12, 16, 32),
           children: [
-            Padding(
-              padding: const EdgeInsets.fromLTRB(4, 0, 4, 14),
-              child: Text(
-                t(lang, 'adhkarIntro'),
-                style: TextStyle(
-                  fontSize: 14,
-                  height: 1.4,
-                  color: AppColors.textReadable,
-                ),
-              ),
-            ),
             for (var i = 0; i < kMorningAdhkar.length; i++)
               AdhkarItemCard(
                 key: ValueKey('adhkar-item-${kMorningAdhkar[i].id}'),

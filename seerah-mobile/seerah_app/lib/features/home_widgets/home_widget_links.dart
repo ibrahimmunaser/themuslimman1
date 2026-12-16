@@ -85,15 +85,13 @@ class HomeWidgetLinks {
     for (var i = 0; i < 20 && quranNavigatorKey.currentState == null; i++) {
       await Future<void>.delayed(const Duration(milliseconds: 150));
     }
-    final nav = quranNavigatorKey.currentState;
-    if (nav == null) return;
-    unawaited(
-      nav.push(
-        MaterialPageRoute<void>(
-          builder: (_) => SurahReaderScreen(
-            surahNumber: last.surah,
-            initialVerse: last.verse,
-          ),
+    if (quranNavigatorKey.currentState == null) return;
+    // Cover the tab bar, the same way a tap inside the app does.
+    _push(
+      MaterialPageRoute<void>(
+        builder: (_) => SurahReaderScreen(
+          surahNumber: last.surah,
+          initialVerse: last.verse,
         ),
       ),
     );

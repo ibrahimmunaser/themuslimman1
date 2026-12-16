@@ -5,6 +5,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 
 import '../../../core/constants/app_constants.dart';
+import '../../../core/premium/premium_strings.dart';
 import '../../../core/providers/auth_provider.dart';
 import '../../../core/providers/iap_provider.dart';
 import '../../../core/providers/part_provider.dart';
@@ -23,6 +24,7 @@ import '../../pricing/widgets/paywall_verse.dart';
 
 enum PlanId {
   individualMonthly,
+  individualYearly,
   familyMonthly,
   individualLifetime,
   familyLifetime,
@@ -48,11 +50,13 @@ class _Plan {
   });
 }
 
-// Public offer — Individual Lifetime (one-time, country-priced) and
-// Individual Monthly ($1.99/mo). Family is no longer sold going forward
-// (existing purchasers keep their access/entitlements as-is).
+// Public offer — Individual Monthly and Individual Yearly, both
+// country-priced by the store. Lifetime is retired from new checkout
+// (existing buyers keep it, grandfathered into the full bundle — see
+// lib/access.ts) and Family is no longer sold going forward (existing
+// purchasers keep their access/entitlements as-is).
 //
-// Monthly is the default offer. Lifetime is the one-time alternative.
+// Monthly is the default offer. Yearly is the better-value alternative.
 const _plans = [
   _Plan(
     id: PlanId.individualMonthly,
@@ -60,16 +64,15 @@ const _plans = [
     nameKey: 'planMonthly',
     descriptionKey: 'cancelAnytime',
     periodKey: 'perMonth',
-    badgeKey: 'mostPopular',
     isRecommended: true,
   ),
   _Plan(
-    id: PlanId.individualLifetime,
-    iapId: AppConstants.iapLifetimeIndividual,
-    nameKey: 'planLifetime',
-    descriptionKey: 'lifetimeAccessCaption',
-    periodKey: 'onceSuffix',
-    badgeKey: 'recommended',
+    id: PlanId.individualYearly,
+    iapId: AppConstants.iapYearlyIndividual,
+    nameKey: 'planYearly',
+    descriptionKey: 'cancelAnytime',
+    periodKey: 'perYear',
+    badgeKey: 'bestValue',
   ),
 ];
 
@@ -443,6 +446,7 @@ class _LandingScreenState extends ConsumerState<LandingScreen> {
                           hint: paywallPlanHint(
                             lang: lang,
                             lifetime: plan.id == PlanId.individualLifetime,
+                            yearly: plan.id == PlanId.individualYearly,
                             product: iap.productForPlan(plan.iapId),
                           ),
                           selected: _selectedPlanId == plan.id,
@@ -452,6 +456,13 @@ class _LandingScreenState extends ConsumerState<LandingScreen> {
                           bottomMargin: i < _plans.length - 1 ? 8 : 0,
                         );
                       }),
+
+                      const SizedBox(height: 16),
+
+                      // The bundle sits with the prices. The purchase button
+                      // stays under it, and the store disclosure stays
+                      // directly under that button.
+                      _LandingBundleCard(lang: lang),
 
                       const SizedBox(height: 14),
 
@@ -482,8 +493,8 @@ class _LandingScreenState extends ConsumerState<LandingScreen> {
                                   ),
                                 )
                               : Text(
-                                  _selectedPlanId == PlanId.individualLifetime
-                                      ? t(lang, 'getLifetimeAccessCta')
+                                  _selectedPlanId == PlanId.individualYearly
+                                      ? t(lang, 'subscribeYearlyCta')
                                       : t(lang, 'subscribeMonthlyCta'),
                                   textAlign: TextAlign.center,
                                   maxLines: 2,
@@ -517,94 +528,6 @@ class _LandingScreenState extends ConsumerState<LandingScreen> {
                         lang: lang,
                         onWatch: () => context.pushReplacement(
                           '/part/${AppConstants.kFreePartNumber}?tab=video',
-                        ),
-                      ),
-
-                      const SizedBox(height: 20),
-
-                      // ── What's included ───────────────────────────────────
-                      Container(
-                        padding: const EdgeInsets.all(18),
-                        decoration: BoxDecoration(
-                          color: AppColors.card,
-                          borderRadius: BorderRadius.circular(16),
-                          border: Border.all(color: AppColors.gold, width: 1),
-                        ),
-                        child: Column(
-                          crossAxisAlignment: CrossAxisAlignment.start,
-                          children: [
-                            Row(
-                              children: [
-                                Icon(
-                                  Icons.auto_awesome_rounded,
-                                  color: AppColors.gold,
-                                  size: 17,
-                                ),
-                                const SizedBox(width: 8),
-                                Flexible(
-                                  child: Text(
-                                    t(lang, 'whatsIncluded'),
-                                    style: TextStyle(
-                                      color: AppColors.textPrimary,
-                                      fontSize: 16,
-                                      fontWeight: FontWeight.w700,
-                                    ),
-                                  ),
-                                ),
-                              ],
-                            ),
-                            const SizedBox(height: 16),
-                            ...[
-                              (
-                                Icons.play_circle_outline_rounded,
-                                t(lang, 'includedVideos'),
-                              ),
-                              (
-                                Icons.article_outlined,
-                                t(lang, 'includedNotes'),
-                              ),
-                              (Icons.quiz_outlined, t(lang, 'includedQuizzes')),
-                              (
-                                Icons.insights_rounded,
-                                t(lang, 'includedProgress'),
-                              ),
-                              // "Cancel anytime" deliberately left out of this
-                              // shared list — it only applies to the Monthly
-                              // plan (shown on its own row above) and doesn't
-                              // apply to a one-time Lifetime purchase.
-                            ].map(
-                              (item) => Padding(
-                                padding: const EdgeInsets.only(bottom: 12),
-                                child: Row(
-                                  children: [
-                                    Container(
-                                      width: 28,
-                                      height: 28,
-                                      decoration: BoxDecoration(
-                                        color: AppColors.goldFaded,
-                                        shape: BoxShape.circle,
-                                      ),
-                                      child: Icon(
-                                        item.$1,
-                                        color: AppColors.gold,
-                                        size: 14,
-                                      ),
-                                    ),
-                                    const SizedBox(width: 12),
-                                    Expanded(
-                                      child: Text(
-                                        item.$2,
-                                        style: TextStyle(
-                                          color: AppColors.textSecondary,
-                                          fontSize: 13.5,
-                                        ),
-                                      ),
-                                    ),
-                                  ],
-                                ),
-                              ),
-                            ),
-                          ],
                         ),
                       ),
 
@@ -686,6 +609,84 @@ class _LandingScreenState extends ConsumerState<LandingScreen> {
 // starts the purchase. This lets both plans, and the purchase button, sit
 // together on screen at normal text sizes instead of one giant card per
 // plan pushing everything else below the fold.
+/// Course plus the Premium bundle, shown beside the prices.
+class _LandingBundleCard extends StatelessWidget {
+  const _LandingBundleCard({required this.lang});
+
+  final String lang;
+
+  @override
+  Widget build(BuildContext context) {
+    final items = [
+      (Icons.play_circle_outline_rounded, t(lang, 'includedVideos')),
+      (Icons.article_outlined, t(lang, 'includedNotes')),
+      (Icons.quiz_outlined, t(lang, 'includedQuizzes')),
+      (Icons.insights_rounded, t(lang, 'includedProgress')),
+      (Icons.shield_outlined, premiumT(lang, 'appGuard')),
+      (Icons.notifications_active_outlined, premiumT(lang, 'inclReminders')),
+      (Icons.favorite_border, premiumT(lang, 'lovedOnes')),
+      (Icons.touch_app_outlined, premiumT(lang, 'tasbeehWidget')),
+    ];
+    return Container(
+      padding: const EdgeInsets.all(18),
+      decoration: BoxDecoration(
+        color: AppColors.card,
+        borderRadius: BorderRadius.circular(16),
+        border: Border.all(color: AppColors.gold, width: 1),
+      ),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          Row(
+            children: [
+              Icon(Icons.auto_awesome_rounded, color: AppColors.gold, size: 17),
+              const SizedBox(width: 8),
+              Flexible(
+                child: Text(
+                  t(lang, 'whatsIncluded'),
+                  style: TextStyle(
+                    color: AppColors.textPrimary,
+                    fontSize: 16,
+                    fontWeight: FontWeight.w700,
+                  ),
+                ),
+              ),
+            ],
+          ),
+          const SizedBox(height: 16),
+          for (final item in items)
+            Padding(
+              padding: const EdgeInsets.only(bottom: 12),
+              child: Row(
+                children: [
+                  Container(
+                    width: 28,
+                    height: 28,
+                    decoration: BoxDecoration(
+                      color: AppColors.goldFaded,
+                      shape: BoxShape.circle,
+                    ),
+                    child: Icon(item.$1, color: AppColors.gold, size: 14),
+                  ),
+                  const SizedBox(width: 12),
+                  Expanded(
+                    child: Text(
+                      item.$2,
+                      style: TextStyle(
+                        color: AppColors.textSecondary,
+                        fontSize: 13.5,
+                      ),
+                    ),
+                  ),
+                ],
+              ),
+            ),
+        ],
+      ),
+    );
+  }
+}
+
 class _PlanSelectRow extends StatelessWidget {
   final _Plan plan;
   final String lang;

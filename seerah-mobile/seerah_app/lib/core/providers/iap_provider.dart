@@ -1007,6 +1007,8 @@ class IAPNotifier extends StateNotifier<IAPState> {
             .read(authProvider.notifier)
             .applyAccessUpdate(
               hasAccess: hasAccess,
+              hasPremium: data['hasPremium'] as bool?,
+              isLifetimePremium: data['hasLifetime'] as bool?,
               isFamily: data['isFamily'] as bool?,
               // This verify call only ever runs for a purchase made through
               // THIS device's native store, so the platform is known

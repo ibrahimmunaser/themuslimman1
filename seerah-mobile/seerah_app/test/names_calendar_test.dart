@@ -86,7 +86,8 @@ void main() {
   test('name meanings follow the selected language', () {
     expect(kAllahNameMeaningsId, hasLength(99));
     expect(allahNameMeaning('id', kAllahNames.first), 'Yang Maha Pengasih');
-    expect(allahNameMeaning('en', kAllahNames.first), 'The Most Merciful');
+    expect(allahNameMeaning('en', kAllahNames.first), 'The Most Gracious');
+    expect(allahNameMeaning('en', kAllahNames[1]), 'The Most Merciful');
     expect(allahNameMeaning('fr', kAllahNames.first), 'Le Tout-Miséricordieux');
     expect(allahNameMeaning('fr', kAllahNames[1]), 'Le Très-Miséricordieux');
     expect(allahNameMeaning('de', kAllahNames.first), 'der Erbarmer');
@@ -115,14 +116,14 @@ void main() {
       expect(list, hasLength(99), reason: code);
       expect(list.every((s) => s.trim().isNotEmpty), isTrue, reason: code);
       expect(allahNameMeaning(code, kAllahNames.first), list.first);
-      expect(list.first, isNot('The Most Merciful'), reason: code);
+      expect(list.first, isNot(kAllahNames.first.meaning), reason: code);
     }
     expect(kAllahNameMeaningsSwHi.keys.toSet(), {'sw', 'hi'});
     for (final code in kAllahNameMeanings.keys) {
       final list = kAllahNameMeanings[code]!;
       expect(list, hasLength(99), reason: code);
       expect(list.every((s) => s.trim().isNotEmpty), isTrue, reason: code);
-      expect(list.first, isNot('The Most Merciful'), reason: code);
+      expect(list.first, isNot(kAllahNames.first.meaning), reason: code);
     }
   });
 

@@ -247,14 +247,12 @@ class _TasbeehScreenState extends ConsumerState<TasbeehScreen>
                   ),
                   const SizedBox(width: 8),
                   Expanded(
-                    flex: 2,
                     child: _PillButton(
                       key: const ValueKey('tasbeeh-goal'),
                       icon: Icons.flag_rounded,
                       label: state.goal == 0
                           ? t(lang, 'tasbeehNoLimit')
                           : _withNumber(lang, 'tasbeehGoal', state.goal),
-                      filled: true,
                       onPressed: () => _chooseGoal(lang, entry),
                     ),
                   ),
@@ -405,7 +403,8 @@ class _DhikrCard extends StatelessWidget {
   }
 }
 
-/// The ring, the count, the beads, and the line under them.
+/// The ring and the beads are one tap target. The hint sits directly
+/// under the ring so the place to tap is obvious.
 class _Counter extends StatelessWidget {
   final TasbeehState state;
   final String lang;
@@ -520,14 +519,7 @@ class _Counter extends StatelessWidget {
                     ),
                   ),
                 ),
-                const SizedBox(height: 6),
-                TasbeehBeads(
-                  count: count,
-                  goal: goal,
-                  slide: slide,
-                  colors: colors,
-                  height: beadsHeight,
-                ),
+                const SizedBox(height: 8),
                 Padding(
                   padding: const EdgeInsets.symmetric(horizontal: 24),
                   child: AnimatedSwitcher(
@@ -563,6 +555,14 @@ class _Counter extends StatelessWidget {
                       ],
                     ),
                   ),
+                ),
+                const SizedBox(height: 4),
+                TasbeehBeads(
+                  count: count,
+                  goal: goal,
+                  slide: slide,
+                  colors: colors,
+                  height: beadsHeight,
                 ),
               ],
             ),

@@ -3,7 +3,7 @@ import { nanoid } from "nanoid";
 import { Prisma } from "@prisma/client";
 import { getCurrentUser } from "@/lib/auth";
 import { prisma } from "@/lib/db";
-import { hasActiveCourseAccess, ensureFamilyProfilesForUser } from "@/lib/access";
+import { hasActiveCourseAccess, getUserAccessInfo, ensureFamilyProfilesForUser } from "@/lib/access";
 import { checkRateLimit, getIP } from "@/lib/rate-limit";
 import { verifyAppleJwsChainAndDecode } from "@/lib/apple-jws";
 import { fetchAndroidSubscriptionV2, fetchAndroidProduct, acknowledgeAndroidPurchase } from "@/lib/google-play";
@@ -66,11 +66,20 @@ const PRODUCT_META: Record<
   // Google Play / App Store product IDs (must match Play Console exactly)
   seerah_monthly_individual:  { planType: "individual", purchaseType: "subscription" },
   seerah_monthly_family:      { planType: "family",     purchaseType: "subscription" },
+  // New checkout offer, replacing Lifetime. Same "subscription" purchaseType
+  // as Monthly — both just need an active, non-expired MobilePurchase row;
+  // nothing downstream needs to tell a monthly period apart from a yearly
+  // one once it's active.
+  seerah_yearly_individual:   { planType: "individual", purchaseType: "subscription" },
+  // Retired from new checkout, but kept here (and in the live Play
+  // Console / App Store Connect product catalogue) forever — an existing
+  // buyer must still be able to restore this on a reinstall or new phone.
   seerah_lifetime_individual: { planType: "individual", purchaseType: "lifetime"     },
   seerah_lifetime_family:     { planType: "family",     purchaseType: "lifetime"     },
   // Alternate IDs if recreated in Play Console later
   individual_monthly:  { planType: "individual", purchaseType: "subscription" },
   family_monthly:      { planType: "family",     purchaseType: "subscription" },
+  individual_yearly:   { planType: "individual", purchaseType: "subscription" },
   individual_lifetime: { planType: "individual", purchaseType: "lifetime"     },
   family_lifetime:     { planType: "family",     purchaseType: "lifetime"     },
   // Legacy reverse-DNS IDs — kept as a defensive fallback in case App Store
@@ -857,7 +866,12 @@ export async function POST(req: NextRequest) {
       );
     }
 
-    const hasAccess = await hasActiveCourseAccess(user.id, userUpdate.hasPaid ?? user.hasPaid);
+    // getUserAccessInfo (not the plain hasActiveCourseAccess check) so this
+    // response can tell the app hasPremium/hasLifetime right away — the app
+    // gates App Guard, the reminders and the tasbeeh widget on hasPremium,
+    // not just hasAccess (which a legacy Lifetime buyer also has, without
+    // being Premium).
+    const access = await getUserAccessInfo(user.id, userUpdate.hasPaid ?? user.hasPaid);
 
     // Do NOT auto-set emailVerified — payment is not inbox proof.
     // Access is granted via hasAccess; part-access and mobile UI gate on
@@ -867,7 +881,9 @@ export async function POST(req: NextRequest) {
 
     return NextResponse.json({
       success: true,
-      hasAccess,
+      hasAccess: access.hasAccess,
+      hasPremium: access.hasActiveSubscription,
+      hasLifetime: access.hasLifetime,
       isFamily: planType === "family",
       planType,
       emailVerified,

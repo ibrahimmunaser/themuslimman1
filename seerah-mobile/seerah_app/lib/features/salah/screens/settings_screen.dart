@@ -6,6 +6,7 @@ import 'package:flutter/material.dart' hide Text;
 import 'package:seerah_app/core/widgets/localized_text.dart';
 import 'package:provider/provider.dart';
 
+import '../../../core/premium/premium_gate.dart';
 import '../navigation.dart';
 import '../services/athan_player.dart';
 import '../services/beep_player.dart';
@@ -91,7 +92,19 @@ Future<void> cyclePrayerAlert(
   AppController controller,
   String key,
 ) async {
-  final next = controller.settings.withCycledAlert(key);
+  var next = controller.settings.withCycledAlert(key);
+  // Duha and Qiyam reminders are Premium. Someone without it can still see
+  // the times, and can turn a reminder they already have off.
+  if ((key == 'duha' || key == 'qiyam') &&
+      next.alertFor(key) != PrayerAlertMode.silent &&
+      !hasPremium(context)) {
+    if (controller.settings.alertFor(key) == PrayerAlertMode.silent) {
+      await ensurePremium(context, PremiumFeature.duhaQiyam);
+      return;
+    }
+    next = controller.settings.withAlert(key, PrayerAlertMode.silent);
+  }
+  if (!context.mounted) return;
   final mode = next.alertFor(key);
   // Show this before saving. Saving reschedules every reminder and that
   // wait was what held the message back.
@@ -1537,7 +1550,11 @@ class _AppGuardSectionState extends State<_AppGuardSection>
                 ),
               ),
               SwitchListTile(
-                title: const Text('Guard apps'),
+                title: const Wrap(
+                  crossAxisAlignment: WrapCrossAlignment.center,
+                  spacing: 8,
+                  children: [Text('Guard apps'), PremiumTag()],
+                ),
                 subtitle: Text(
                   guardedCount == 0
                       ? 'No apps chosen yet'
@@ -1546,6 +1563,12 @@ class _AppGuardSectionState extends State<_AppGuardSection>
                 value: enabled,
                 onChanged: (v) async {
                   final messenger = ScaffoldMessenger.of(context);
+                  if (v &&
+                      !controller.guardGrandfathered &&
+                      !await ensurePremium(context, PremiumFeature.appGuard)) {
+                    return;
+                  }
+                  if (!context.mounted) return;
                   if (v && _hasPermissions != true) {
                     await _refreshPermissions();
                   }
@@ -1571,9 +1594,15 @@ class _AppGuardSectionState extends State<_AppGuardSection>
                   'Quick picks: all except calls & messages, or social',
                 ),
                 trailing: const Icon(Icons.chevron_right),
-                onTap: () => Navigator.of(context).push(
-                  MaterialPageRoute(builder: (_) => const AppGuardScreen()),
-                ),
+                onTap: () async {
+                  if (!await ensurePremium(context, PremiumFeature.appGuard)) {
+                    return;
+                  }
+                  if (!context.mounted) return;
+                  await Navigator.of(context).push(
+                    MaterialPageRoute(builder: (_) => const AppGuardScreen()),
+                  );
+                },
               ),
               if (_hasPermissions != true) ...[
                 const Divider(height: 1),
@@ -1819,7 +1848,11 @@ class _IosAppGuardSectionState extends State<_IosAppGuardSection> {
                 ),
               ),
               SwitchListTile(
-                title: const Text('Guard apps'),
+                title: const Wrap(
+                  crossAxisAlignment: WrapCrossAlignment.center,
+                  spacing: 8,
+                  children: [Text('Guard apps'), PremiumTag()],
+                ),
                 subtitle: Text(
                   !authorized
                       ? 'Screen Time access needed'
@@ -1830,6 +1863,12 @@ class _IosAppGuardSectionState extends State<_IosAppGuardSection> {
                 value: enabled,
                 onChanged: (v) async {
                   final messenger = ScaffoldMessenger.of(context);
+                  if (v &&
+                      !controller.guardGrandfathered &&
+                      !await ensurePremium(context, PremiumFeature.appGuard)) {
+                    return;
+                  }
+                  if (!context.mounted) return;
                   if (v && !authorized) {
                     final status = await controller
                         .requestIosGuardAuthorization();
@@ -1858,6 +1897,9 @@ class _IosAppGuardSectionState extends State<_IosAppGuardSection> {
                 ),
                 trailing: const Icon(Icons.chevron_right),
                 onTap: () async {
+                  if (!await ensurePremium(context, PremiumFeature.appGuard)) {
+                    return;
+                  }
                   if (!authorized) {
                     final status = await controller
                         .requestIosGuardAuthorization();

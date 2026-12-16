@@ -10,7 +10,7 @@ void main() {
     final line = duaMyselfNamesSupplication('en');
     expect(
       line.startsWith(
-        'O Allah, You are the Most Merciful, You are the Most Compassionate, ',
+        'O Allah, You are the Most Gracious, You are the Most Merciful, ',
       ),
       isTrue,
     );

@@ -4,8 +4,9 @@ import '../../core/theme/app_theme.dart' as host_theme;
 import 'navigation.dart';
 import 'screens/quran_hub_screen.dart';
 
-/// Quran reader as its own shell tab. Nested [Navigator] keeps surah/juz
-/// pushes inside this tab so the shared Home/Seerah/Quran/Salah bar stays put.
+/// Quran as its own shell tab. The nested [Navigator] keeps Browse, Gems,
+/// and the other Quran pages in this tab so the tab bar stays. The verse
+/// reader covers that bar instead.
 ///
 /// The phone's back button is wired to [quranNavigatorKey] one level
 /// higher, in app_router.dart (`_ShellBackHandler`) — see the comment

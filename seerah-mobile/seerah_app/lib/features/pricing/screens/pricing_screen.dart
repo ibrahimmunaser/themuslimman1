@@ -14,6 +14,7 @@ import '../../../core/widgets/subscription_legal_text.dart';
 import '../../../core/utils/refund_copy.dart';
 import '../../../core/utils/system_insets.dart';
 import '../../../core/providers/part_provider.dart';
+import '../../../core/premium/premium_strings.dart';
 import '../../../core/widgets/ui_kit.dart'
     show
         VerifyingPurchaseBanner,
@@ -46,11 +47,11 @@ class _Plan {
   });
 }
 
-// Public offer — Individual Lifetime (one-time, country-priced) and
-// Individual Monthly ($1.99/mo). Family is no longer sold going forward
-// (existing purchasers keep their access/entitlements as-is).
-//
-// Monthly is the default offer. Lifetime is the one-time alternative.
+// Public offer — Individual Monthly and Individual Yearly, both priced by
+// the store for the person's country and both unlocking the same bundle.
+// Lifetime and Family are no longer sold; people who already bought either
+// keep their access as it is (Lifetime buyers are grandfathered into the
+// full bundle too — see lib/access.ts).
 const _plans = [
   _Plan(
     id: PlanId.individualMonthly,
@@ -58,16 +59,15 @@ const _plans = [
     nameKey: 'planMonthly',
     descriptionKey: 'cancelAnytime',
     periodKey: 'perMonth',
-    badgeKey: 'mostPopular',
     isRecommended: true,
   ),
   _Plan(
-    id: PlanId.individualLifetime,
-    iapId: AppConstants.iapLifetimeIndividual,
-    nameKey: 'planLifetime',
-    descriptionKey: 'lifetimeAccessCaption',
-    periodKey: 'onceSuffix',
-    badgeKey: 'recommended',
+    id: PlanId.individualYearly,
+    iapId: AppConstants.iapYearlyIndividual,
+    nameKey: 'planYearly',
+    descriptionKey: 'cancelAnytime',
+    periodKey: 'perYear',
+    badgeKey: 'bestValue',
   ),
 ];
 
@@ -307,7 +307,7 @@ class _PricingScreenState extends ConsumerState<PricingScreen> {
     final hasAccess = auth.hasAccess;
     final lang = ref.watch(courseLangProvider);
     final storePrice = iap
-        .productForPlan(AppConstants.iapLifetimeIndividual)
+        .productForPlan(AppConstants.iapMonthlyIndividual)
         ?.price;
 
     final busy =
@@ -412,6 +412,7 @@ class _PricingScreenState extends ConsumerState<PricingScreen> {
               hint: paywallPlanHint(
                 lang: lang,
                 lifetime: plan.id == PlanId.individualLifetime,
+                yearly: plan.id == PlanId.individualYearly,
                 product: iap.productForPlan(plan.iapId),
               ),
               selected: _selectedPlanId == plan.id,
@@ -421,6 +422,13 @@ class _PricingScreenState extends ConsumerState<PricingScreen> {
               lang: lang,
             );
           }),
+
+          const SizedBox(height: 16),
+
+          // The bundle sits with the prices, so the plan is chosen with
+          // the list in view. The purchase button stays under it, and the
+          // store disclosure stays directly under that button.
+          _PremiumBundleCard(lang: lang),
 
           const SizedBox(height: 14),
 
@@ -449,8 +457,8 @@ class _PricingScreenState extends ConsumerState<PricingScreen> {
                       ),
                     )
                   : Text(
-                      _selectedPlanId == PlanId.individualLifetime
-                          ? t(lang, 'getLifetimeAccessCta')
+                      _selectedPlanId == PlanId.individualYearly
+                          ? t(lang, 'subscribeYearlyCta')
                           : t(lang, 'subscribeMonthlyCta'),
                       textAlign: TextAlign.center,
                       maxLines: 2,
@@ -474,91 +482,6 @@ class _PricingScreenState extends ConsumerState<PricingScreen> {
                 MaterialPageRoute(builder: (_) => LegalWebScreen(url: url)),
               );
             },
-          ),
-
-          const SizedBox(height: 24),
-
-          // ── What's included ──────────────────────────────────────
-          // Audit M2: this used to be followed by a separate "Lifetime
-          // access" header + comparison card repeating the exact same
-          // "pay once / keep forever / no subscription" facts already on
-          // the plan tile above — pure redundancy that padded out the page
-          // without adding information. Removed; this card alone now
-          // covers "what do I get".
-          Container(
-            padding: const EdgeInsets.all(18),
-            decoration: BoxDecoration(
-              color: AppColors.card,
-              borderRadius: BorderRadius.circular(16),
-              border: Border.all(color: AppColors.gold, width: 1),
-            ),
-            child: Column(
-              crossAxisAlignment: CrossAxisAlignment.start,
-              children: [
-                Row(
-                  children: [
-                    Icon(
-                      Icons.auto_awesome_rounded,
-                      color: AppColors.gold,
-                      size: 17,
-                    ),
-                    const SizedBox(width: 8),
-                    Flexible(
-                      child: Text(
-                        t(lang, 'whatsIncluded'),
-                        style: TextStyle(
-                          color: AppColors.textPrimary,
-                          fontSize: 16,
-                          fontWeight: FontWeight.w700,
-                        ),
-                      ),
-                    ),
-                  ],
-                ),
-                const SizedBox(height: 16),
-                ...[
-                  (
-                    Icons.play_circle_outline_rounded,
-                    t(lang, 'included100Videos'),
-                  ),
-                  (Icons.article_outlined, t(lang, 'includedReadingNotes')),
-                  (Icons.quiz_outlined, t(lang, 'includedQuizzesFlashcards')),
-                  (Icons.insights_rounded, t(lang, 'includedProgress8Eras')),
-                  (Icons.map_outlined, t(lang, 'includedSlidesMindmaps')),
-                  (
-                    Icons.all_inclusive_rounded,
-                    t(lang, 'includedLifetimeOption'),
-                  ),
-                ].map(
-                  (item) => Padding(
-                    padding: const EdgeInsets.only(bottom: 12),
-                    child: Row(
-                      children: [
-                        Container(
-                          width: 28,
-                          height: 28,
-                          decoration: BoxDecoration(
-                            color: AppColors.goldFaded,
-                            shape: BoxShape.circle,
-                          ),
-                          child: Icon(item.$1, color: AppColors.gold, size: 14),
-                        ),
-                        const SizedBox(width: 12),
-                        Expanded(
-                          child: Text(
-                            item.$2,
-                            style: TextStyle(
-                              color: AppColors.textSecondary,
-                              fontSize: 13.5,
-                            ),
-                          ),
-                        ),
-                      ],
-                    ),
-                  ),
-                ),
-              ],
-            ),
           ),
 
           const SizedBox(height: 24),
@@ -677,6 +600,85 @@ class _PricingScreenState extends ConsumerState<PricingScreen> {
           ),
 
           const SizedBox(height: 8),
+        ],
+      ),
+    );
+  }
+}
+
+/// Everything one Premium plan includes, shown beside the prices.
+class _PremiumBundleCard extends StatelessWidget {
+  const _PremiumBundleCard({required this.lang});
+
+  final String lang;
+
+  @override
+  Widget build(BuildContext context) {
+    final items = [
+      (Icons.play_circle_outline_rounded, t(lang, 'included100Videos')),
+      (Icons.article_outlined, t(lang, 'includedReadingNotes')),
+      (Icons.quiz_outlined, t(lang, 'includedQuizzesFlashcards')),
+      (Icons.insights_rounded, t(lang, 'includedProgress8Eras')),
+      (Icons.map_outlined, t(lang, 'includedSlidesMindmaps')),
+      (Icons.shield_outlined, premiumT(lang, 'appGuard')),
+      (Icons.notifications_active_outlined, premiumT(lang, 'inclReminders')),
+      (Icons.favorite_border, premiumT(lang, 'lovedOnes')),
+      (Icons.touch_app_outlined, premiumT(lang, 'tasbeehWidget')),
+    ];
+    return Container(
+      padding: const EdgeInsets.all(18),
+      decoration: BoxDecoration(
+        color: AppColors.card,
+        borderRadius: BorderRadius.circular(16),
+        border: Border.all(color: AppColors.gold, width: 1),
+      ),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          Row(
+            children: [
+              Icon(Icons.auto_awesome_rounded, color: AppColors.gold, size: 17),
+              const SizedBox(width: 8),
+              Flexible(
+                child: Text(
+                  t(lang, 'whatsIncluded'),
+                  style: TextStyle(
+                    color: AppColors.textPrimary,
+                    fontSize: 16,
+                    fontWeight: FontWeight.w700,
+                  ),
+                ),
+              ),
+            ],
+          ),
+          const SizedBox(height: 16),
+          for (final item in items)
+            Padding(
+              padding: const EdgeInsets.only(bottom: 12),
+              child: Row(
+                children: [
+                  Container(
+                    width: 28,
+                    height: 28,
+                    decoration: BoxDecoration(
+                      color: AppColors.goldFaded,
+                      shape: BoxShape.circle,
+                    ),
+                    child: Icon(item.$1, color: AppColors.gold, size: 14),
+                  ),
+                  const SizedBox(width: 12),
+                  Expanded(
+                    child: Text(
+                      item.$2,
+                      style: TextStyle(
+                        color: AppColors.textSecondary,
+                        fontSize: 13.5,
+                      ),
+                    ),
+                  ),
+                ],
+              ),
+            ),
         ],
       ),
     );

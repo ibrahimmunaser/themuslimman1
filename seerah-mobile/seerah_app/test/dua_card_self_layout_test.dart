@@ -159,7 +159,7 @@ void main() {
     expect(above, greaterThan(24));
     expect(below, greaterThan(24));
     expect(below / above, inInclusiveRange(0.5, 1.8));
-    expect(find.text('Tap to continue · Hold to speed up'), findsOneWidget);
+    expect(find.text('Tap Ameen to continue.'), findsOneWidget);
   });
 
   testWidgets('a du\'a with no narration does not keep that gap', (

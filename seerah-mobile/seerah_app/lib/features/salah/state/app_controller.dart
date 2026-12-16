@@ -5,6 +5,7 @@ import 'package:device_info_plus/device_info_plus.dart';
 import 'package:seerah_app/core/app_log.dart';
 import 'package:seerah_app/core/app_splash.dart';
 import 'package:seerah_app/core/constants/app_constants.dart';
+import 'package:seerah_app/core/premium/premium_access.dart';
 import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:timezone/timezone.dart' as tz;
@@ -361,16 +362,21 @@ class AppController extends ChangeNotifier with WidgetsBindingObserver {
       await recalculateAndReschedule();
     }
 
+    // Must run before the first read of `guardEnabled` below: grandfathers
+    // this install into App Guard if it was already switched on for free,
+    // before Premium gating existed.
+    await repository.ensureGuardGrandfatherMigration();
+
     // Re-mirror the persisted guard selection to the native side on every
     // launch — cheap, and guards against the native-only prefs file ever
     // drifting from what Settings shows (e.g. after a backup restore that
     // only restored the Dart-side SharedPreferences file).
     if (appGuardService.isSupported) {
-      unawaited(appGuardService.setGuardEnabled(repository.guardEnabled));
+      unawaited(appGuardService.setGuardEnabled(guardEnabled));
       unawaited(appGuardService.setGuardedPackages(repository.guardedPackages));
     }
     if (iosAppGuardService.isPlatformIOS) {
-      unawaited(iosAppGuardService.setGuardEnabled(repository.guardEnabled));
+      unawaited(iosAppGuardService.setGuardEnabled(guardEnabled));
     }
 
     // Cold-start from a notification tap. Skip if the plugin already
@@ -1347,7 +1353,40 @@ class AppController extends ChangeNotifier with WidgetsBindingObserver {
   /// Whether App Guard is supported on this platform at all (Android only).
   bool get guardSupported => appGuardService.isSupported;
 
-  bool get guardEnabled => repository.guardEnabled;
+  /// App Guard is Premium: on only when it was switched on and this phone
+  /// has Premium, OR this install was grandfathered in because it already
+  /// had App Guard switched on for free before App Guard became a Premium
+  /// feature (see [PrayerSettingsRepository.ensureGuardGrandfatherMigration],
+  /// run once from [_init]). The choice itself is kept either way, so it
+  /// comes back the moment Premium is (re)gained.
+  bool get guardEnabled =>
+      repository.guardEnabled && (hasPremium || repository.guardGrandfathered);
+
+  /// True while this phone has Premium (see premium_access.dart).
+  bool get hasPremium => premiumFromPrefs(repository.prefs);
+
+  /// True if this install was grandfathered into App Guard for free (see
+  /// [PrayerSettingsRepository.guardGrandfathered]) — used by Settings so a
+  /// grandfathered, non-Premium user can still turn the switch back on
+  /// after turning it off, without hitting the Premium sheet.
+  bool get guardGrandfathered => repository.guardGrandfathered;
+
+  /// Premium was gained or lost. Puts the guard and every reminder back in
+  /// line with it. Start-up does the same work, so nothing is needed before
+  /// the controller has finished starting.
+  Future<void> premiumChanged() async {
+    if (!_initialized) return;
+    final on =
+        repository.guardEnabled && (hasPremium || repository.guardGrandfathered);
+    if (appGuardService.isSupported) {
+      await appGuardService.setGuardEnabled(on);
+    }
+    if (iosAppGuardService.isPlatformIOS) {
+      await iosAppGuardService.setGuardEnabled(on);
+    }
+    await recalculateAndReschedule();
+    notifyListeners();
+  }
 
   List<String> get guardedPackages => repository.guardedPackages;
 

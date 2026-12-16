@@ -215,19 +215,24 @@ class _StarBadge extends StatelessWidget {
     return SizedBox.square(
       dimension: size,
       child: CustomPaint(
-        painter: _BadgePainter(AppColors.gold),
+        painter: _BadgePainter(
+          Color.alphaBlend(
+            AppColors.gold.withValues(alpha: 0.28),
+            AppColors.card,
+          ),
+        ),
         child: Center(
           child: FittedBox(
             fit: BoxFit.scaleDown,
             child: Padding(
-              padding: const EdgeInsets.all(8),
+              padding: const EdgeInsets.all(6),
               child: Text(
                 label,
                 textScaler: TextScaler.noScaling,
                 style: TextStyle(
-                  fontSize: 12,
-                  fontWeight: FontWeight.w800,
-                  color: AppColors.onGold,
+                  fontSize: 11,
+                  fontWeight: FontWeight.w700,
+                  color: AppColors.textPrimary,
                 ),
               ),
             ),
@@ -294,7 +299,7 @@ class _AllahNamesScreenState extends ConsumerState<AllahNamesScreen> {
         slivers: [
           SliverToBoxAdapter(
             child: Padding(
-              padding: const EdgeInsets.fromLTRB(16, 4, 16, 12),
+              padding: const EdgeInsets.fromLTRB(16, 4, 16, 8),
               child: _Banner(lang: lang, fontFamily: _nameFontFor(ref)),
             ),
           ),
@@ -369,7 +374,7 @@ class _Banner extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Container(
-      padding: const EdgeInsets.fromLTRB(14, 12, 16, 12),
+      padding: const EdgeInsets.fromLTRB(12, 8, 14, 8),
       decoration: BoxDecoration(
         gradient: LinearGradient(
           begin: AlignmentDirectional.topStart,
@@ -379,37 +384,39 @@ class _Banner extends StatelessWidget {
             Color.lerp(AppColors.card, AppColors.gold, 0.38)!,
           ],
         ),
-        borderRadius: BorderRadius.circular(22),
+        borderRadius: BorderRadius.circular(16),
         border: Border.all(color: AppColors.gold.withValues(alpha: 0.55)),
       ),
       child: Row(
         children: [
           _Ornament(
-            size: 92,
+            size: 52,
             child: Transform.translate(
               // The letters sit low in the font box, so a plain center
               // leaves the name under the middle of the circle.
-              offset: const Offset(0, -11),
+              offset: const Offset(0, -6),
               child: Text(
                 'الله',
                 textDirection: TextDirection.rtl,
                 textScaler: TextScaler.noScaling,
                 style: TextStyle(
                   fontFamily: fontFamily,
-                  fontSize: 26,
+                  fontSize: 16,
                   height: 1,
                   color: AppColors.textPrimary,
                 ),
               ),
             ),
           ),
-          const SizedBox(width: 12),
+          const SizedBox(width: 10),
           Expanded(
             child: Text(
               t(lang, 'namesOfAllahSubtitle'),
+              maxLines: 2,
+              overflow: TextOverflow.ellipsis,
               style: TextStyle(
-                fontSize: 16,
-                height: 1.4,
+                fontSize: 14.5,
+                height: 1.25,
                 fontWeight: FontWeight.w600,
                 color: AppColors.textPrimary,
               ),
@@ -471,7 +478,10 @@ class _NameTile extends StatelessWidget {
               PositionedDirectional(
                 top: 8,
                 start: 8,
-                child: _StarBadge(label: _nameNumber(lang, name.number)),
+                child: _StarBadge(
+                  label: _nameNumber(lang, name.number),
+                  size: 28,
+                ),
               ),
               Padding(
                 padding: const EdgeInsets.fromLTRB(10, 12, 10, 10),
@@ -518,7 +528,8 @@ class _NameTile extends StatelessWidget {
                         style: TextStyle(
                           fontSize: 13,
                           height: 1.3,
-                          color: AppColors.textSecondary,
+                          fontWeight: FontWeight.w600,
+                          color: AppColors.textReadable,
                         ),
                       ),
                     ),
@@ -658,11 +669,9 @@ class _NamePage extends StatelessWidget {
     final surah = int.tryParse(parts.first);
     final verse = parts.length > 1 ? int.tryParse(parts[1]) : null;
     if (surah == null || verse == null) return;
-    Navigator.of(context).push(
-      MaterialPageRoute(
-        builder: (_) =>
-            SurahReaderScreen(surahNumber: surah, initialVerse: verse),
-      ),
+    openSurahReader(
+      context,
+      SurahReaderScreen(surahNumber: surah, initialVerse: verse),
     );
   }
 

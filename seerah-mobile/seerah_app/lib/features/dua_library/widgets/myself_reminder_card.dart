@@ -5,6 +5,7 @@ import 'package:flutter/material.dart' hide Text;
 import 'package:provider/provider.dart';
 import 'package:seerah_app/core/widgets/localized_text.dart';
 
+import '../../../core/premium/premium_gate.dart';
 import '../../../core/theme/app_colors.dart';
 import '../../../l10n/salah_phrases.dart';
 import '../../salah/models/dua.dart';
@@ -106,6 +107,13 @@ class MyselfReminderCard extends StatelessWidget {
                 _enabled(settings),
             onChanged: notificationsOn
                 ? (v) async {
+                    if (v &&
+                        !await ensurePremium(
+                          context,
+                          PremiumFeature.duaMyselfReminders,
+                        )) {
+                      return;
+                    }
                     if (v && !controller.notificationsPermitted) {
                       await controller.requestNotificationPermission();
                       if (!controller.notificationsPermitted) return;
@@ -162,7 +170,16 @@ class MyselfReminderCard extends StatelessWidget {
           ListTile(
             leading: Icon(Icons.add_circle_outline, color: AppColors.gold),
             title: const Text('Add reminder'),
-            onTap: () => _add(context, controller),
+            onTap: () async {
+              if (!await ensurePremium(
+                context,
+                PremiumFeature.duaMyselfReminders,
+              )) {
+                return;
+              }
+              if (!context.mounted) return;
+              await _add(context, controller);
+            },
           ),
           for (var i = 0; i < _times(settings).length; i++) ...[
             const Divider(height: 1),

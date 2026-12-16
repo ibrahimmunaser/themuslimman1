@@ -82,9 +82,9 @@ class CourseLangNotifier extends StateNotifier<String> {
     await prefs.setString(_courseLangKey, lang);
   }
 
-  /// For the handful of languages with no real tafsir edition (currently
-  /// German, Malay, Swahili — see TafsirService._nativeEditions), kick off
-  /// the on-device translation models' download now, in the background,
+  /// For a language that still has to translate an English tafsir (German,
+  /// Malay, and Swahili for every work, and others for a work they do not
+  /// publish), kick off the on-device translation models' download now,
   /// rather than leaving it to happen the first time the user actually taps
   /// "Tafsir" on a verse. Fire-and-forget: never blocks the language
   /// switch, and failures just mean translation falls back to downloading

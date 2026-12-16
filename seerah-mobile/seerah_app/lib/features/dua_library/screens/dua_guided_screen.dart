@@ -153,29 +153,11 @@ class _DuaGuidedScreenState extends ConsumerState<DuaGuidedScreen>
     _finishIfHeartFull();
   }
 
-  /// A tap fills the heart one du'a further and skips that du'a. On the last
-  /// one, or when the words already fit on the screen, it finishes the walk.
-  /// A short du'a used to ignore the tap, which left no way to move on.
+  /// A tap fills the whole heart and finishes the walk, from any du'a.
+  /// Holding the heart is separate: that only speeds the glide.
   void _tapHeart() {
     if (_celebrating || _finishing) return;
-    // Everything fits on the screen, so there is nothing to scroll to.
-    final fits = _scroll.hasClients && _scroll.position.maxScrollExtent <= 0;
-    if (widget.pages.length <= 1 || _atEnd || fits) {
-      _completeNow();
-      return;
-    }
-    final next = _index + 1;
-    final target = _keys[next].currentContext;
-    if (target == null) {
-      _completeNow();
-      return;
-    }
-    Scrollable.ensureVisible(
-      target,
-      alignment: 0.02,
-      duration: const Duration(milliseconds: 320),
-      curve: Curves.easeOut,
-    );
+    _completeNow();
   }
 
   void _completeNow() {
@@ -188,7 +170,12 @@ class _DuaGuidedScreenState extends ConsumerState<DuaGuidedScreen>
     }
     setState(() {
       if (widget.pages.isNotEmpty) _index = widget.pages.length - 1;
-      _celebrating = true;
+    });
+    // The heart glides to full, then the full-heart moment plays.
+    Future<void>.delayed(const Duration(milliseconds: 1000), () {
+      if (!mounted) return;
+      _ticker.stop();
+      setState(() => _celebrating = true);
     });
   }
 
@@ -615,7 +602,7 @@ class _DuaOwnWordsScreenState extends ConsumerState<DuaOwnWordsScreen>
                         DuaHeartHint(
                           palette: palette,
                           lang: lang,
-                          textKey: 'duaHeartTapHoldHint',
+                          textKey: 'duaHeartTapAmeenHint',
                         ),
                         const SizedBox(height: 8),
                         // It steps aside for the words of the full-heart moment.

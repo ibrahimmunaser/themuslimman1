@@ -8,10 +8,12 @@ import 'package:home_widget/home_widget.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 import '../../core/data/parts_data.dart';
+import '../../core/premium/premium_access.dart';
 import '../../core/providers/progress_provider.dart' show ProgressState;
 import '../../core/theme/app_colors.dart';
 import '../../l10n/quran_strings.dart';
 import '../../l10n/salah_phrases.dart';
+import '../dua_library/models/dua_library_models.dart';
 import '../dua_library/data/allah_name_readings.dart';
 import '../dua_library/data/allah_names.dart';
 import '../dua_library/data/dua_citation.dart';
@@ -92,6 +94,20 @@ class HomeWidgetService {
   static int _dayOfYear(DateTime d) =>
       d.difference(DateTime(d.year, 1, 1)).inDays;
 
+  /// The line under the Arabic. A short translation is shown whole. A long
+  /// one, such as the Ibrahim salawat, uses the entry's own short title so
+  /// the widget does not stop in the middle of a sentence.
+  static String _tasbeehMeaning(DuaEntry entry, String lang) {
+    final line = entry
+        .displayTitle(lang)
+        .trim()
+        .replaceAll(RegExp(r'\s+'), ' ');
+    if (line.length <= 100) return line;
+    final short = entry.title.trim();
+    if (short.isNotEmpty) return short;
+    return _clip(line, 100);
+  }
+
   static String _clip(String text, int max) {
     final t = text.trim().replaceAll(RegExp(r'\s+'), ' ');
     if (t.length <= max) return t;
@@ -124,6 +140,10 @@ class HomeWidgetService {
       _name(lang, data);
       _seerah(lang, progress, data);
       await _tasbeeh(lang, data);
+      // Counting from the tasbeeh widget is Premium. Without it the widget
+      // opens the app instead.
+      data['hw_premium'] =
+          premiumFromPrefs(await SharedPreferences.getInstance()) ? '1' : '0';
 
       for (final entry in data.entries) {
         await HomeWidget.saveWidgetData<String>(entry.key, entry.value);
@@ -317,14 +337,34 @@ class HomeWidgetService {
     } catch (_) {
       // No widget copy yet: the app's own count is used.
     }
+    final repaired = repairTasbeeh(state);
+    if (repaired.dhikrId != state.dhikrId ||
+        repaired.counts.length != state.counts.length ||
+        repaired.counts.entries.any(
+          (entry) => state.counts[entry.key] != entry.value,
+        )) {
+      final now = DateTime.now().millisecondsSinceEpoch;
+      state = repaired.copyWith(
+        rev: now > state.rev ? now : state.rev + 1,
+        loaded: true,
+      );
+      try {
+        final prefs = await SharedPreferences.getInstance();
+        await prefs.setString('tasbeeh_counter_v1', jsonEncode(state.toJson()));
+      } catch (_) {
+        // The widget still shows the repaired count for this refresh.
+      }
+    } else {
+      state = repaired;
+    }
     final dhikr = tasbeehDhikrById(state.dhikrId);
     final goal = state.goal;
     out['hw_tasbeeh_label'] = hw(lang, 'tasbeeh');
-    out['hw_tasbeeh_title'] = _clip(dhikr.arabic, 60);
+    out['hw_tasbeeh_title'] = dhikr.arabic.trim();
     out['hw_tasbeeh_sub'] = goal > 0
         ? '${state.count} / $goal'
         : '${state.count}';
-    out['hw_tasbeeh_foot'] = _clip(dhikr.displayTitle(lang), 60);
+    out['hw_tasbeeh_foot'] = _tasbeehMeaning(dhikr, lang);
     // The phone's widget code counts from this copy, so a tap on the
     // widget itself can move the number without opening the app.
     out['hw_tasbeeh_state'] = jsonEncode({
@@ -337,11 +377,11 @@ class HomeWidgetService {
       },
       'rounds': state.rounds,
       'arabic': {
-        for (final entry in kTasbeehDhikr) entry.id: _clip(entry.arabic, 80),
+        for (final entry in kTasbeehDhikr) entry.id: entry.arabic.trim(),
       },
       'foot': {
         for (final entry in kTasbeehDhikr)
-          entry.id: _clip(entry.displayTitle(lang), 60),
+          entry.id: _tasbeehMeaning(entry, lang),
       },
     });
   }

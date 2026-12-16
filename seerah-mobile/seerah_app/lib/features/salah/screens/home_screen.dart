@@ -15,6 +15,8 @@ import '../services/location_service.dart';
 import '../state/app_controller.dart';
 import '../utils/app_strings.dart';
 import '../../../core/constants/app_constants.dart';
+import '../../../core/premium/premium_gate.dart';
+import '../../../core/premium/premium_strings.dart';
 import '../../../core/theme/app_colors.dart';
 import '../../tour/app_tour.dart';
 import '../../../l10n/course_numbers.dart';
@@ -345,7 +347,60 @@ class _HomeBody extends StatelessWidget {
                   )
           else
             _LocationNeededCard(controller: controller),
+          // The App Guard door. Only where the room allows, so the prayer
+          // times are never squeezed to make space for it.
+          if (controller.guardSupported &&
+              (compact || room >= 1) &&
+              !hasPremium(context)) ...[
+            SizedBox(height: gap),
+            const _GuardNudge(),
+          ],
         ],
+      ),
+    );
+  }
+}
+
+/// One slim row under the prayer times for people without Premium.
+class _GuardNudge extends StatelessWidget {
+  const _GuardNudge();
+
+  @override
+  Widget build(BuildContext context) {
+    return Material(
+      color: AppColors.gold.withValues(alpha: 0.10),
+      borderRadius: BorderRadius.circular(12),
+      child: InkWell(
+        key: const ValueKey('salah-guard-nudge'),
+        borderRadius: BorderRadius.circular(12),
+        onTap: () => ensurePremium(context, PremiumFeature.appGuard),
+        child: Padding(
+          padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 10),
+          child: Row(
+            children: [
+              Icon(Icons.shield_outlined, color: AppColors.gold, size: 20),
+              const SizedBox(width: 10),
+              Expanded(
+                child: raw.Text(
+                  premiumT(salahLang, 'appGuard'),
+                  maxLines: 2,
+                  overflow: TextOverflow.ellipsis,
+                  style: TextStyle(
+                    color: AppColors.textPrimary,
+                    fontSize: 13.5,
+                    fontWeight: FontWeight.w600,
+                  ),
+                ),
+              ),
+              const SizedBox(width: 8),
+              Icon(
+                Icons.chevron_right_rounded,
+                color: AppColors.textReadable,
+                size: 20,
+              ),
+            ],
+          ),
+        ),
       ),
     );
   }
@@ -679,8 +734,9 @@ class _NextPrayerCard extends StatelessWidget {
                   ),
                 ),
                 const SizedBox(height: 2),
-                // The prayer name is the headline. "Tomorrow at 6:29 AM"
-                // sits under it when that time is not on today's list.
+                // One of the five daily prayers. Duha and Qiyam stay in
+                // the schedule below. "Tomorrow at 6:29 AM" sits under
+                // the name when that time is not on today's list.
                 Text(next.key.displayName, style: nameStyle),
                 const SizedBox(height: 2),
                 Text(

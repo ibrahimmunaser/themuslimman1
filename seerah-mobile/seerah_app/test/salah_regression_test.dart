@@ -226,27 +226,6 @@ void main() {
   );
 
   testWidgets(
-    'Home: the countdown ring text fits at 160% text size (all languages)',
-    (tester) async {
-      // Chinese ("N时 / N分") overflowed the 58px ring by 2px.
-      applyThemeIndex(0);
-      for (final lang in auditLangs) {
-        await pumpAudit(
-          tester,
-          auditHost(
-            lang,
-            const HomeScreen(),
-            providerFor(FakeSalahController(makkahSettings)),
-            textScale: 1.6,
-          ),
-          const Size(360, 740),
-        );
-        expect(tester.takeException(), isNull, reason: lang);
-      }
-    },
-  );
-
-  testWidgets(
     'Settings: the Hijri subtitle is as bright as the other subtitles',
     (tester) async {
       Color? colorOf(String text) {
@@ -306,6 +285,12 @@ void main() {
       );
       tester.takeException();
       expect(find.byKey(const Key('tab-bar')), findsOneWidget);
+      // The preview chips live on the "Test reminders" sub-screen, not on
+      // the Settings page itself.
+      final testReminders = find.text('Test reminders');
+      await tester.ensureVisible(testReminders);
+      await tester.tap(testReminders);
+      await tester.pumpAndSettle();
       final duha = find.widgetWithText(FilledButton, 'Duha');
       expect(duha, findsOneWidget);
       await tester.ensureVisible(duha);

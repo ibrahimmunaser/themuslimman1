@@ -35,22 +35,13 @@ _RowTone _toneFor(SalahPrayer prayer) {
 
 const _voluntaryTone = _RowTone(Color(0xFFD4A017), Color(0xFFE6C56A));
 
-/// True when [time] falls on a calendar day after [day].
-bool _isLaterDay(DateTime? time, DateTime day) {
-  if (time == null) return false;
-  return time.year != day.year ||
-      time.month != day.month ||
-      time.day != day.day;
-}
-
 /// Today's five prayer times, highlighting the upcoming one.
 ///
 /// Each row uses that prayer's own palette so Fajr–Isha read as distinct
 /// atmospheres; the next prayer gets a stronger tint and border. When
-/// [voluntaryTimes] is provided, Duha and Qiyam are woven into the same
-/// list at their natural chronological spot (Duha right after Fajr, Qiyam
-/// right after Isha) rather than living in a section of their own — they
-/// still read as lighter/voluntary rows, just inline with the five.
+/// [voluntaryTimes] is provided, Duha sits right after Fajr and today's
+/// Qiyam sits immediately before Fajr. Neither appears on the Next
+/// Prayer card.
 class PrayerTimesList extends StatelessWidget {
   final PrayerDayTimes day;
   final SalahPrayer? highlighted;
@@ -86,6 +77,27 @@ class PrayerTimesList extends StatelessWidget {
 
     for (final entry in day.orderedEntries) {
       final prayer = entry.key;
+      if (prayer == SalahPrayer.fajr && v != null && nowValue != null) {
+        final start = v.qiyamBeforeFajrStart;
+        final end = v.qiyamBeforeFajrEnd;
+        rows.add(
+          _VoluntaryRow(
+            icon: Icons.bedtime_rounded,
+            name: 'Qiyam',
+            start: start,
+            end: end,
+            isNow:
+                start != null &&
+                end != null &&
+                !nowValue.isBefore(start) &&
+                nowValue.isBefore(end),
+            paddingV: voluntaryPaddingV,
+            slotHeight: slotHeight,
+            alert: settings?.alertFor('qiyam'),
+            onCycle: onCycleAlert == null ? null : () => onCycleAlert!('qiyam'),
+          ),
+        );
+      }
       rows.add(
         _PrayerRow(
           prayer: prayer,
@@ -116,22 +128,6 @@ class PrayerTimesList extends StatelessWidget {
         );
       }
 
-      if (prayer == SalahPrayer.isha && v != null && nowValue != null) {
-        rows.add(
-          _VoluntaryRow(
-            icon: Icons.bedtime_rounded,
-            name: 'Qiyam',
-            startsTomorrow: _isLaterDay(v.qiyamStart, day.date),
-            start: v.qiyamStart,
-            end: v.qiyamEnd,
-            isNow: v.isQiyamNow(nowValue),
-            paddingV: voluntaryPaddingV,
-            slotHeight: slotHeight,
-            alert: settings?.alertFor('qiyam'),
-            onCycle: onCycleAlert == null ? null : () => onCycleAlert!('qiyam'),
-          ),
-        );
-      }
     }
 
     return Column(children: rows);
@@ -179,44 +175,38 @@ class _PrayerRow extends StatelessWidget {
       ),
       child: Row(
         children: [
+          _RowIcon(_iconFor(prayer), tone.icon, cozy: cozy),
+          const SizedBox(width: 12),
           Expanded(
-            child: Row(
-              children: [
-                Icon(_iconFor(prayer), size: cozy ? 20 : 16, color: tone.icon),
-                const SizedBox(width: 12),
-                Flexible(
-                  child: Text(
-                    prayer.displayName,
-                    overflow: TextOverflow.ellipsis,
-                    style: TextStyle(
-                      fontSize: cozy ? 16 : 14,
-                      fontWeight: isNext ? FontWeight.w700 : FontWeight.w500,
-                      color: AppColors.textPrimary,
-                    ),
-                  ),
-                ),
-              ],
+            flex: 4,
+            child: _NameBlock(
+              name: prayer.displayName,
+              cozy: cozy,
+              strong: isNext,
             ),
           ),
           const SizedBox(width: 8),
-          Text(
-            formatTime(time),
-            maxLines: 1,
-            style: TextStyle(
-              fontSize: cozy ? 16 : 14,
-              fontWeight: isNext ? FontWeight.w700 : FontWeight.w500,
-              color: AppColors.textPrimary,
-              fontFeatures: const [FontFeature.tabularFigures()],
+          Expanded(
+            flex: 5,
+            child: _TimeSlot(
+              child: Text(
+                formatTime(time),
+                maxLines: 1,
+                style: TextStyle(
+                  fontSize: cozy ? 16 : 14,
+                  fontWeight: isNext ? FontWeight.w700 : FontWeight.w500,
+                  color: AppColors.textPrimary,
+                  fontFeatures: const [FontFeature.tabularFigures()],
+                ),
+              ),
             ),
           ),
-          if (alert != null && onCycle != null) ...[
-            const SizedBox(width: 8),
-            PrayerAlertButton(
-              mode: alert!,
-              onTap: onCycle!,
-              minExtent: slotted ? (slotHeight! - 4).clamp(28.0, 36.0) : 36,
-            ),
-          ],
+          _AlertSlot(
+            alert: alert,
+            onCycle: onCycle,
+            slotted: slotted,
+            slotHeight: slotHeight,
+          ),
         ],
       ),
     );
@@ -249,9 +239,6 @@ class _VoluntaryRow extends StatelessWidget {
   final IconData icon;
   final String name;
 
-  /// The window opens on the day after the list's date, so a morning
-  /// clock time is not read as something that already happened.
-  final bool startsTomorrow;
   final DateTime? start;
   final DateTime? end;
   final bool isNow;
@@ -263,7 +250,6 @@ class _VoluntaryRow extends StatelessWidget {
   const _VoluntaryRow({
     required this.icon,
     required this.name,
-    this.startsTomorrow = false,
     required this.start,
     required this.end,
     required this.isNow,
@@ -303,82 +289,166 @@ class _VoluntaryRow extends StatelessWidget {
       ),
       child: Row(
         children: [
-          Icon(icon, size: cozy ? 18 : 16, color: tone.icon),
+          _RowIcon(icon, tone.icon, cozy: cozy),
           const SizedBox(width: 12),
-          Row(
-            mainAxisSize: MainAxisSize.min,
-            children: [
-              Text(
-                name,
-                maxLines: 1,
-                style: TextStyle(
-                  fontSize: cozy ? 16 : 14,
-                  fontWeight: FontWeight.w500,
-                  color: AppColors.textPrimary,
-                ),
-              ),
-              if (startsTomorrow) ...[
-                Text(
-                  ' · ',
-                  style: TextStyle(
-                    fontSize: cozy ? 16 : 14,
-                    fontWeight: FontWeight.w500,
-                    color: AppColors.textPrimary,
-                  ),
-                ),
-                Text(
-                  'Tomorrow',
-                  maxLines: 1,
-                  style: TextStyle(
-                    fontSize: cozy ? 16 : 14,
-                    fontWeight: FontWeight.w700,
-                    color: AppColors.gold,
-                  ),
-                ),
-              ],
-            ],
+          Expanded(
+            flex: 4,
+            child: _NameBlock(name: name, cozy: cozy),
           ),
           const SizedBox(width: 8),
           Expanded(
-            child: Align(
-              alignment: AlignmentDirectional.centerEnd,
-              child: FittedBox(
-                fit: BoxFit.scaleDown,
-                alignment: AlignmentDirectional.centerEnd,
-                child: available
-                    ? Row(
-                        // Follow the page direction. In Arabic the earlier
-                        // time is on the right and the later time on the left.
-                        mainAxisSize: MainAxisSize.min,
-                        children: [
-                          Text(formatTime(start!), style: timeStyle),
-                          Text(' – ', style: timeStyle),
-                          Text(formatTime(end!), style: timeStyle),
-                        ],
-                      )
-                    : Text(
-                        'Not available today',
-                        maxLines: 1,
-                        style: TextStyle(
-                          fontSize: 12,
-                          color: AppColors.textMuted,
-                        ),
+            flex: 5,
+            child: _TimeSlot(
+              child: available
+                  ? Row(
+                      // Follow the page direction. In Arabic the earlier
+                      // time is on the right and the later time on the left.
+                      mainAxisSize: MainAxisSize.min,
+                      children: [
+                        Text(formatTime(start!), style: timeStyle),
+                        Text(' – ', style: timeStyle),
+                        Text(formatTime(end!), style: timeStyle),
+                      ],
+                    )
+                  : Text(
+                      'Not available today',
+                      maxLines: 1,
+                      style: TextStyle(
+                        fontSize: 12,
+                        color: AppColors.textMuted,
                       ),
-              ),
+                    ),
             ),
           ),
-          if (alert != null && onCycle != null) ...[
-            const SizedBox(width: 8),
-            PrayerAlertButton(
-              mode: alert!,
-              onTap: onCycle!,
-              minExtent: slotted ? (slotHeight! - 4).clamp(28.0, 36.0) : 36,
-            ),
-          ],
+          _AlertSlot(
+            alert: alert,
+            onCycle: onCycle,
+            slotted: slotted,
+            slotHeight: slotHeight,
+          ),
         ],
       ),
     );
     if (!slotted) return row;
     return SizedBox(height: slotHeight, child: row);
+  }
+}
+
+/// Leading mark. Same box on every row so the names start together.
+class _RowIcon extends StatelessWidget {
+  final IconData icon;
+  final Color color;
+  final bool cozy;
+
+  const _RowIcon(this.icon, this.color, {required this.cozy});
+
+  @override
+  Widget build(BuildContext context) {
+    final size = cozy ? 20.0 : 16.0;
+    return SizedBox(
+      width: size,
+      height: size,
+      child: Icon(icon, size: size, color: color),
+    );
+  }
+}
+
+/// Prayer name, with an optional second line (Qiyam's "Tomorrow").
+class _NameBlock extends StatelessWidget {
+  final String name;
+  final bool cozy;
+  final bool strong;
+
+  const _NameBlock({
+    required this.name,
+    required this.cozy,
+    this.strong = false,
+  });
+
+  @override
+  Widget build(BuildContext context) {
+    return LayoutBuilder(
+      builder: (context, constraints) {
+        final block = Column(
+          mainAxisAlignment: MainAxisAlignment.center,
+          crossAxisAlignment: CrossAxisAlignment.start,
+          mainAxisSize: MainAxisSize.min,
+          children: [
+            Text(
+              name,
+              maxLines: 1,
+              overflow: TextOverflow.ellipsis,
+              style: TextStyle(
+                fontSize: cozy ? 16 : 14,
+                height: 1.1,
+                fontWeight: strong ? FontWeight.w700 : FontWeight.w500,
+                color: AppColors.textPrimary,
+              ),
+            ),
+          ],
+        );
+        // A long name ellipsizes at the column width instead of shrinking
+        // the letters past the point where the clock still fits.
+        if (!constraints.maxWidth.isFinite) return block;
+        return FittedBox(
+          fit: BoxFit.scaleDown,
+          alignment: AlignmentDirectional.centerStart,
+          child: ConstrainedBox(
+            constraints: BoxConstraints(maxWidth: constraints.maxWidth),
+            child: block,
+          ),
+        );
+      },
+    );
+  }
+}
+
+/// Right edge of the clock. A long window scales down inside the column
+/// instead of pushing the reminder icon left.
+class _TimeSlot extends StatelessWidget {
+  final Widget child;
+
+  const _TimeSlot({required this.child});
+
+  @override
+  Widget build(BuildContext context) {
+    return Align(
+      alignment: AlignmentDirectional.centerEnd,
+      child: FittedBox(
+        fit: BoxFit.scaleDown,
+        alignment: AlignmentDirectional.centerEnd,
+        child: child,
+      ),
+    );
+  }
+}
+
+/// Same width on every row, whether the symbol is a phone or a bell.
+class _AlertSlot extends StatelessWidget {
+  final PrayerAlertMode? alert;
+  final VoidCallback? onCycle;
+  final bool slotted;
+  final double? slotHeight;
+
+  const _AlertSlot({
+    required this.alert,
+    required this.onCycle,
+    required this.slotted,
+    required this.slotHeight,
+  });
+
+  @override
+  Widget build(BuildContext context) {
+    if (alert == null || onCycle == null) return const SizedBox.shrink();
+    final extent = slotted ? (slotHeight! - 4).clamp(28.0, 36.0) : 36.0;
+    return SizedBox(
+      width: extent,
+      height: extent,
+      child: PrayerAlertButton(
+        mode: alert!,
+        onTap: onCycle!,
+        minExtent: extent,
+      ),
+    );
   }
 }

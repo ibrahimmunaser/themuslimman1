@@ -176,6 +176,9 @@ class AuthNotifier extends StateNotifier<AuthState> {
           email: prefs.getString(AppConstants.keyUserEmail),
           name: prefs.getString(AppConstants.keyUserName),
           hasAccess: prefs.getBool(AppConstants.keyHasAccess) ?? false,
+          hasPremium: prefs.getBool(AppConstants.keyHasPremium) ?? false,
+          isLifetimePremium:
+              prefs.getBool(AppConstants.keyIsLifetimePremium) ?? false,
           isFamily: prefs.getBool(AppConstants.keyIsFamily) ?? false,
           role: prefs.getString(AppConstants.keyUserRole) ?? 'student',
           isAnonymous: prefs.getBool(AppConstants.keyIsAnonymous) ?? false,
@@ -217,6 +220,8 @@ class AuthNotifier extends StateNotifier<AuthState> {
   /// already been verified and granted server-side in the *first* call.
   void applyAccessUpdate({
     required bool hasAccess,
+    bool? hasPremium,
+    bool? isLifetimePremium,
     bool? isFamily,
     String? purchasePlatform,
     bool? emailVerified,
@@ -226,6 +231,8 @@ class AuthNotifier extends StateNotifier<AuthState> {
     final hadAccess = user.hasAccess;
     final updated = user.copyWith(
       hasAccess: hasAccess,
+      hasPremium: hasPremium ?? user.hasPremium,
+      isLifetimePremium: isLifetimePremium ?? user.isLifetimePremium,
       isFamily: isFamily ?? user.isFamily,
       purchasePlatform: purchasePlatform ?? user.purchasePlatform,
       clearPurchasePlatform: !hasAccess,
@@ -289,6 +296,8 @@ class AuthNotifier extends StateNotifier<AuthState> {
       final response = await ApiClient.instance.dio.get('/api/access/check');
       if (!_isCurrentOp(startGen)) return;
       final hasAccess = response.data['hasAccess'] as bool? ?? false;
+      final hasPremium = response.data['hasPremium'] as bool? ?? false;
+      final isLifetimePremium = response.data['hasLifetime'] as bool? ?? false;
       final isFamily =
           response.data['isFamily'] as bool? ??
           (response.data['planType'] as String?) == 'family';
@@ -297,6 +306,8 @@ class AuthNotifier extends StateNotifier<AuthState> {
       final user = state.user
           ?.copyWith(
             hasAccess: hasAccess,
+            hasPremium: hasPremium,
+            isLifetimePremium: isLifetimePremium,
             isFamily: isFamily,
             emailVerified: response.data['emailVerified'] as bool?,
             purchasePlatform: purchasePlatform,
@@ -363,6 +374,8 @@ class AuthNotifier extends StateNotifier<AuthState> {
         final data = response.data as Map<String, dynamic>;
         if (data['success'] == true) {
           bool hasAccess = data['hasPurchase'] as bool? ?? false;
+          bool hasPremium = false;
+          bool isLifetimePremium = false;
           bool isFamily = data['isFamily'] as bool? ?? false;
           String? purchasePlatform;
           Map<String, dynamic>? planJson;
@@ -371,6 +384,8 @@ class AuthNotifier extends StateNotifier<AuthState> {
               '/api/access/check',
             );
             hasAccess = accessRes.data['hasAccess'] as bool? ?? hasAccess;
+            hasPremium = accessRes.data['hasPremium'] as bool? ?? false;
+            isLifetimePremium = accessRes.data['hasLifetime'] as bool? ?? false;
             isFamily =
                 accessRes.data['isFamily'] as bool? ??
                 ((accessRes.data['planType'] as String?) == 'family') ||
@@ -389,6 +404,8 @@ class AuthNotifier extends StateNotifier<AuthState> {
             // applied to _ensureSessionImpl() below for the guest-restore path.
             name: data['fullName'] as String?,
             hasAccess: hasAccess,
+            hasPremium: hasPremium,
+            isLifetimePremium: isLifetimePremium,
             isFamily: isFamily,
             role: data['role'] as String? ?? 'student',
             emailVerified: data['emailVerified'] as bool? ?? false,
@@ -527,6 +544,8 @@ class AuthNotifier extends StateNotifier<AuthState> {
           email: data['email'] as String?,
           name: data['fullName'] as String?,
           hasAccess: data['hasAccess'] as bool? ?? false,
+          hasPremium: data['hasPremium'] as bool? ?? false,
+          isLifetimePremium: data['hasLifetime'] as bool? ?? false,
           isFamily: (data['planType'] as String?) == 'family',
           role: data['role'] as String? ?? 'student',
           isAnonymous: data['isAnonymous'] as bool? ?? true,
@@ -607,6 +626,8 @@ class AuthNotifier extends StateNotifier<AuthState> {
           // Re-check access/family from the server so a family purchase made as
           // a guest is reflected after the upgrade (same user id, purchase stays).
           bool hasAccess = current.hasAccess;
+          bool hasPremium = current.hasPremium;
+          bool isLifetimePremium = current.isLifetimePremium;
           bool isFamily = current.isFamily;
           String? purchasePlatform = current.purchasePlatform;
           Map<String, dynamic>? planJson;
@@ -615,6 +636,9 @@ class AuthNotifier extends StateNotifier<AuthState> {
               '/api/access/check',
             );
             hasAccess = accessRes.data['hasAccess'] as bool? ?? hasAccess;
+            hasPremium = accessRes.data['hasPremium'] as bool? ?? hasPremium;
+            isLifetimePremium =
+                accessRes.data['hasLifetime'] as bool? ?? isLifetimePremium;
             isFamily =
                 accessRes.data['isFamily'] as bool? ??
                 ((accessRes.data['planType'] as String?) == 'family') ||
@@ -630,6 +654,8 @@ class AuthNotifier extends StateNotifier<AuthState> {
                 name: name.trim(),
                 isAnonymous: false,
                 hasAccess: hasAccess,
+                hasPremium: hasPremium,
+                isLifetimePremium: isLifetimePremium,
                 isFamily: isFamily,
                 purchasePlatform: purchasePlatform,
                 clearPurchasePlatform: purchasePlatform == null,
@@ -797,6 +823,11 @@ class AuthNotifier extends StateNotifier<AuthState> {
       await prefs.setString(AppConstants.keyUserName, user.name!);
     }
     await prefs.setBool(AppConstants.keyHasAccess, user.hasAccess);
+    await prefs.setBool(AppConstants.keyHasPremium, user.hasPremium);
+    await prefs.setBool(
+      AppConstants.keyIsLifetimePremium,
+      user.isLifetimePremium,
+    );
     await prefs.setBool(AppConstants.keyIsFamily, user.isFamily);
     await prefs.setString(AppConstants.keyUserRole, user.role);
     await prefs.setBool(AppConstants.keyIsAnonymous, user.isAnonymous);

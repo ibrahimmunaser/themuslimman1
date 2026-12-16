@@ -269,6 +269,9 @@ struct SeerahWidgetView: View {
                     .foregroundColor(entry.text)
                     .lineLimit(2)
                     .minimumScaleFactor(0.7)
+                    .multilineTextAlignment(.leading)
+                    .frame(maxWidth: .infinity, alignment: .leading)
+                    .environment(\.layoutDirection, entry.kind == "tasbeeh" ? .rightToLeft : (entry.rtl ? .rightToLeft : .leftToRight))
                 if !entry.sub.isEmpty {
                     Text(entry.sub)
                         .font(.system(size: 12))
@@ -290,12 +293,21 @@ struct SeerahWidgetView: View {
                 .lineLimit(1)
 
             if !entry.title.isEmpty {
-                Text(entry.title)
+                let title = Text(entry.title)
                     .font(.system(size: titleSize, weight: .bold))
                     .foregroundColor(entry.text)
-                    .lineLimit(arabicTitle ? 3 : 2)
-                    .minimumScaleFactor(0.7)
-                    .multilineTextAlignment(centered ? .center : .leading)
+                    .lineLimit(entry.kind == "tasbeeh" ? 8 : (arabicTitle ? 3 : 2))
+                    .minimumScaleFactor(entry.kind == "tasbeeh" ? 0.4 : 0.7)
+                if entry.kind == "tasbeeh" {
+                    // Arabic reads from the right, even when the rest of the
+                    // widget follows a left-to-right app language.
+                    title
+                        .multilineTextAlignment(.leading)
+                        .frame(maxWidth: .infinity, alignment: .leading)
+                        .environment(\.layoutDirection, .rightToLeft)
+                } else {
+                    title.multilineTextAlignment(centered ? .center : .leading)
+                }
             }
 
             if let target = entry.countdownTo {
@@ -322,7 +334,8 @@ struct SeerahWidgetView: View {
                 Text(entry.foot)
                     .font(.system(size: 12))
                     .foregroundColor(entry.muted)
-                    .lineLimit(1)
+                    .lineLimit(entry.kind == "tasbeeh" ? 2 : 1)
+                    .minimumScaleFactor(entry.kind == "tasbeeh" ? 0.8 : 1)
                     .multilineTextAlignment(centered ? .center : .leading)
             }
         }
@@ -339,7 +352,10 @@ struct SeerahWidgetView: View {
     private func linked<V: View>(_ view: V) -> some View {
         // Counting needs the dhikr list the app shares. Until the app has been
         // opened once after an update there is none, so the tap opens the app.
-        let canCount = UserDefaults(suiteName: appGroup)?.string(forKey: "hw_tasbeeh_state") != nil
+        // Counting from the widget is Premium: without it, a tap opens the app.
+        let shared = UserDefaults(suiteName: appGroup)
+        let canCount = shared?.string(forKey: "hw_tasbeeh_state") != nil
+            && shared?.string(forKey: "hw_premium") == "1"
         if entry.kind == "tasbeeh" && canCount {
             if #available(iOS 17.0, *) {
                 Button(intent: TasbeehTapIntent()) {
@@ -363,8 +379,15 @@ private enum SeerahLinks {
 
 /// Counts one dhikr from a widget tap and, at the goal, moves to the next.
 private enum TasbeehCounter {
+    private static var lastTap = Date.distantPast
+
     static func tap() {
+        let now = Date()
+        if now.timeIntervalSince(lastTap) < 0.12 { return }
+        lastTap = now
         let defaults = UserDefaults(suiteName: appGroup)
+        // A tap queued from before Premium ended must not count.
+        guard defaults?.string(forKey: "hw_premium") == "1" else { return }
         guard let raw = defaults?.string(forKey: "hw_tasbeeh_state"),
               let data = raw.data(using: .utf8),
               let parsed = try? JSONSerialization.jsonObject(with: data) as? [String: Any]
@@ -374,20 +397,30 @@ private enum TasbeehCounter {
         guard !order.isEmpty else { return }
         var id = json["dhikrId"] as? String ?? order[0]
         if !order.contains(id) { id = order[0] }
-        let started = id
         var counts = intMap(json["counts"])
         let goals = intMap(json["goals"])
         var rounds = intMap(json["rounds"])
+        let already = goals[id] ?? 33
+        if already > 0 && (counts[id] ?? 0) >= already {
+            if (counts[id] ?? 0) > already { counts[id] = already }
+            let at = order.firstIndex(of: id) ?? 0
+            id = order[(at + 1) % order.count]
+        }
+        let started = id
         let goal = goals[started] ?? 33
-        let count = (counts[started] ?? 0) + 1
+        var count = (counts[started] ?? 0) + 1
+        if goal > 0 && count > goal { count = goal }
         counts[started] = count
         if goal > 0 && count >= goal {
             rounds[started] = (rounds[started] ?? 0) + 1
             let at = order.firstIndex(of: started) ?? 0
             id = order[(at + 1) % order.count]
+            let nextGoal = goals[id] ?? 33
+            if nextGoal > 0 && (counts[id] ?? 0) >= nextGoal { counts[id] = 0 }
         }
-        let rev = (json["rev"] as? NSNumber)?.intValue ?? 0
-        json["rev"] = rev + 1
+        let clock = Int64(Date().timeIntervalSince1970 * 1000)
+        let current = (json["rev"] as? NSNumber)?.int64Value ?? 0
+        json["rev"] = max(clock, current + 1)
         json["dhikrId"] = id
         json["counts"] = counts
         json["rounds"] = rounds

@@ -11,8 +11,19 @@ import { PLANS } from "@/lib/stripe-config";
  * Covers Stripe purchases, Stripe subscriptions, Apple IAP, and Google Play IAP.
  *
  * Returns:
- *   { hasAccess, isFamily, planType, emailVerified, isAnonymous, purchasePlatform,
+ *   { hasAccess, hasPremium, hasLifetime, isFamily, planType, emailVerified,
+ *     isAnonymous, purchasePlatform,
  *     plan: { interval, amountCents, currency, renewsAt, cancelAtPeriodEnd } }
+ *
+ * hasAccess is the Seerah course (lifetime or an active subscription).
+ * hasPremium is an active Monthly or Yearly subscription: the course plus
+ * the paid app features (App Guard, the reminders, the tasbeeh widget).
+ * hasLifetime is permanent course access and stays true after a
+ * subscription expires — AND, per the grandfather policy, it also grants
+ * the full Premium bundle forever for anyone who bought Lifetime before it
+ * was retired from new checkout (the client ORs hasPremium || hasLifetime
+ * for feature gating — see premium_access.dart). When both are active,
+ * plan describes the subscription, so its renewal date stays visible.
  *   401 — not authenticated
  */
 export async function GET() {
@@ -42,14 +53,42 @@ export async function GET() {
   // back to directing the user to their store's own subscription page for
   // the exact figure, per Guideline 3.1.1.
   let plan: {
-    interval: "lifetime" | "monthly" | null;
+    interval: "lifetime" | "yearly" | "monthly" | null;
     amountCents: number | null;
     currency: string | null;
     renewsAt: string | null;
     cancelAtPeriodEnd: boolean | null;
   } = { interval: null, amountCents: null, currency: null, renewsAt: null, cancelAtPeriodEnd: null };
 
-  if (access.hasLifetime) {
+  if (access.hasActiveSubscription) {
+    if (access.hasActiveStripeSubscription && access.subscription) {
+      const fallbackCents = planType === "family" ? PLANS.familyMonthly.price : PLANS.monthly.price;
+      const amountCents = await getSubscriptionDisplayAmountCents(access.subscription.stripePriceId, fallbackCents);
+      plan = {
+        interval: "monthly",
+        amountCents,
+        currency: "usd",
+        renewsAt: access.subscription.currentPeriodEnd.toISOString(),
+        cancelAtPeriodEnd: access.subscription.cancelAtPeriodEnd,
+      };
+    } else if (access.mobilePurchase?.purchaseType === "subscription") {
+      // Google Play / App Store never report the exact charged price here
+      // (see comment above) — only the product ID, which is enough to tell
+      // a Yearly subscriber's renewal apart from a Monthly one.
+      const isYearly = access.mobilePurchase.productId?.includes("yearly") ?? false;
+      plan = {
+        interval: isYearly ? "yearly" : "monthly",
+        amountCents: null,
+        currency: null,
+        renewsAt: access.mobilePurchase.currentPeriodEnd?.toISOString() ?? null,
+        cancelAtPeriodEnd: null,
+      };
+    }
+  } else if (access.hasLifetime) {
+    // Grandfathered: every existing Lifetime buyer (Stripe or mobile IAP)
+    // gets the full Premium bundle permanently, with zero recurring charge
+    // — Lifetime itself is retired from new checkout (see
+    // AppConstants.iapPublicPlanIds), but past buyers keep this forever.
     if (access.lifetimePurchase) {
       plan = {
         interval: "lifetime",
@@ -62,31 +101,13 @@ export async function GET() {
       // Mobile lifetime IAP, or a legacy hasPaid grant with no Purchase row.
       plan = { interval: "lifetime", amountCents: null, currency: null, renewsAt: null, cancelAtPeriodEnd: null };
     }
-  } else if (access.hasActiveSubscription) {
-    if (access.hasActiveStripeSubscription && access.subscription) {
-      const fallbackCents = planType === "family" ? PLANS.familyMonthly.price : PLANS.monthly.price;
-      const amountCents = await getSubscriptionDisplayAmountCents(access.subscription.stripePriceId, fallbackCents);
-      plan = {
-        interval: "monthly",
-        amountCents,
-        currency: "usd",
-        renewsAt: access.subscription.currentPeriodEnd.toISOString(),
-        cancelAtPeriodEnd: access.subscription.cancelAtPeriodEnd,
-      };
-    } else if (access.mobilePurchase) {
-      plan = {
-        interval: "monthly",
-        amountCents: null,
-        currency: null,
-        renewsAt: access.mobilePurchase.currentPeriodEnd?.toISOString() ?? null,
-        cancelAtPeriodEnd: null,
-      };
-    }
   }
 
   return NextResponse.json(
     {
       hasAccess: access.hasAccess,
+      hasPremium: access.hasActiveSubscription,
+      hasLifetime: access.hasLifetime,
       isFamily: planType === "family",
       planType,
       // Audit M-resend-verify: the mobile app polls this endpoint far more

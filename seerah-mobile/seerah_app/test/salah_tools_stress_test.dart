@@ -619,7 +619,7 @@ void main() {
       await _settle(tester);
       await tester.tap(plusButton);
       await _settle(tester);
-      expect(find.text('+2'), findsOneWidget);
+      expect(find.text('+2 days'), findsOneWidget);
       // At the limit the button is off.
       final plus = tester.widget<IconButton>(
         find.byKey(const ValueKey('hijri-adjust-plus')),

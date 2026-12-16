@@ -109,7 +109,7 @@ List<(String headingKey, String entryId)> duaMyselfEverythingItems() {
 /// Arabic uses the names themselves. The long Arabic explanations are
 /// not this sentence. Other languages use the short meaning already in
 /// the app.
-/// "You are The Most Merciful" reads better as "You are the Most Merciful".
+/// "You are The Most Gracious" reads better as "You are the Most Gracious".
 String _lowerFirst(String text) {
   if (text.isEmpty) return text;
   final first = text.substring(0, 1);
@@ -121,7 +121,7 @@ String _lowerFirst(String text) {
 /// The comma sits in the words before the next name.
 ///
 /// [includeArabicNames] puts the Arabic name itself ahead of the meaning,
-/// e.g. "Ar-Rahman, the Most Merciful". It has no effect in Arabic, where
+/// e.g. "Ar-Rahman, the Most Gracious". It has no effect in Arabic, where
 /// the name already is the Arabic name.
 List<(String before, String name, String after)> duaMyselfNamePieces(
   String lang, {

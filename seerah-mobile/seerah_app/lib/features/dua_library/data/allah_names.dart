@@ -40,8 +40,10 @@ class AllahName {
 }
 
 const kAllahNames = <AllahName>[
-  AllahName(1, 'الرحمن', 'Ar-Rahman', 'The Most Merciful', '59:22'),
-  AllahName(2, 'الرحيم', 'Ar-Rahim', 'The Most Compassionate', '59:22'),
+  // These two glosses match the Quran preview's Bismillah:
+  // "the Most Gracious, the Most Merciful."
+  AllahName(1, 'الرحمن', 'Ar-Rahman', 'The Most Gracious', '59:22'),
+  AllahName(2, 'الرحيم', 'Ar-Rahim', 'The Most Merciful', '59:22'),
   AllahName(3, 'الملك', 'Al-Malik', 'The King', '59:23'),
   AllahName(4, 'القدوس', 'Al-Quddus', 'The Holy', '59:23'),
   AllahName(5, 'السلام', 'As-Salam', 'The Source of Peace', '59:23'),

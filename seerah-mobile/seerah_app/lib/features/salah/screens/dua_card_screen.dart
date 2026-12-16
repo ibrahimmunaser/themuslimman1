@@ -281,6 +281,21 @@ class _DuaCardScreenState extends ConsumerState<DuaCardScreen>
     );
   }
 
+  /// Leaves this person and shows the next one. On the last person, leaves
+  /// the screen. It does not count as a finished du'a.
+  void _skip() {
+    if (!mounted) return;
+    _closeTimer?.cancel();
+    _progress.stop();
+    _holding = false;
+    _tapping = false;
+    if (_isLastPerson) {
+      Navigator.of(context).pop();
+    } else {
+      _advance();
+    }
+  }
+
   void _advance() {
     if (!mounted) return;
     setState(() {
@@ -407,7 +422,7 @@ class _DuaCardScreenState extends ConsumerState<DuaCardScreen>
         ? DuaHeartHint(
             palette: palette,
             lang: lang,
-            textKey: 'duaHeartTapHoldHint',
+            textKey: 'duaHeartTapAmeenHint',
           )
         : const SizedBox.shrink();
     final closing = selfMode
@@ -440,6 +455,25 @@ class _DuaCardScreenState extends ConsumerState<DuaCardScreen>
                   textZones: _textZones,
                 ),
               ),
+              if (showsMultiple)
+                Positioned(
+                  left: 0,
+                  top: 0,
+                  child: SafeArea(
+                    child: TextButton(
+                      key: const ValueKey('dua-loved-skip'),
+                      onPressed: _skip,
+                      child: Text(
+                        translateSalah(lang, 'Skip'),
+                        style: TextStyle(
+                          color: palette.accent,
+                          fontSize: 16,
+                          fontWeight: FontWeight.w600,
+                        ),
+                      ),
+                    ),
+                  ),
+                ),
               SafeArea(
                 child: Padding(
                   padding: const EdgeInsets.fromLTRB(24, 0, 24, 20),
@@ -830,7 +864,7 @@ class _SuggestedDuas extends StatelessWidget {
                   textAlign: TextAlign.center,
                   style: TextStyle(
                     fontSize: 30,
-                    height: compact ? 1.5 : 1.9,
+                    height: compact ? 1.5 : 1.75,
                     color: palette.bright,
                   ),
                 ),

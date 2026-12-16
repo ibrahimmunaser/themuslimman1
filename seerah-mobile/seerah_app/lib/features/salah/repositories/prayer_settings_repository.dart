@@ -35,6 +35,13 @@ class PrayerSettingsRepository {
   static const _guardEnabledKey = 'app_guard_enabled_v1';
   static const _guardedPackagesKey = 'app_guard_packages_v1';
 
+  /// Set once, the first time the app runs after App Guard became a
+  /// Premium feature, for anyone who already had it switched on for free
+  /// in the live app at that moment (see [ensureGuardGrandfatherMigration]).
+  /// Once true, it stays true forever for this install, regardless of
+  /// Premium status — they keep App Guard.
+  static const _guardGrandfatheredKey = 'app_guard_grandfathered_v1';
+
   /// One-time UX flags.
   static const fullScreenGuidanceFlag = 'fsi_guidance_shown_v1';
   static const batteryGuidanceFlag = 'oem_battery_guidance_shown_v1';
@@ -322,6 +329,23 @@ class PrayerSettingsRepository {
 
   Future<void> saveGuardEnabled(bool enabled) async {
     await _prefs.setBool(_guardEnabledKey, enabled);
+  }
+
+  /// True once this install has been grandfathered into App Guard (it was
+  /// already switched on, for free, before App Guard became a Premium
+  /// feature). Checked alongside Premium in [AppController.guardEnabled] so
+  /// nobody who already relied on it loses it outright.
+  bool get guardGrandfathered => _prefs.getBool(_guardGrandfatheredKey) ?? false;
+
+  /// Runs once per install. If App Guard was already switched on (the only
+  /// way that's possible is from before this feature required Premium —
+  /// there is no other code path that could have turned it on without
+  /// Premium), permanently grandfather this install so it keeps working
+  /// without a subscription. Safe to call on every start-up: it is a no-op
+  /// once the grandfather key exists, whatever value it holds.
+  Future<void> ensureGuardGrandfatherMigration() async {
+    if (_prefs.containsKey(_guardGrandfatheredKey)) return;
+    await _prefs.setBool(_guardGrandfatheredKey, guardEnabled);
   }
 
   List<String> get guardedPackages {

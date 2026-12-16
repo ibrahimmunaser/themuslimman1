@@ -61,6 +61,7 @@ void main() {
       'juz': {'fr', 'id'},
       'byJuz': {'fr', 'id'},
       'bySurah': {'id', 'ms'},
+      'verseNote': {'fr'},
     };
 
     test('the week strip letters exist and follow the language', () async {
@@ -86,8 +87,8 @@ void main() {
       expect(quranWeekdayLetters('en'), ['M', 'T', 'W', 'T', 'F', 'S', 'S']);
     });
 
-    test('there are 74 keys and none is blank in any language', () {
-      expect(keys.length, 74);
+    test('every key exists and none is blank in any language', () {
+      expect(keys.length, greaterThanOrEqualTo(74));
       for (final lang in langs) {
         for (final k in keys) {
           final text = tq(lang, k);

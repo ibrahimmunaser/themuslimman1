@@ -24,12 +24,19 @@ class VoluntaryPrayerTimes {
   final DateTime? islamicMidnight;
   final DateTime? qiyamEnd;
 
+  /// The Qiyam window that closed at today's Fajr. The Today list shows
+  /// this before Fajr. [qiyamStart] stays the upcoming window.
+  final DateTime? qiyamBeforeFajrStart;
+  final DateTime? qiyamBeforeFajrEnd;
+
   const VoluntaryPrayerTimes({
     this.duhaStart,
     this.duhaEnd,
     this.qiyamStart,
     this.islamicMidnight,
     this.qiyamEnd,
+    this.qiyamBeforeFajrStart,
+    this.qiyamBeforeFajrEnd,
   });
 
   bool get hasDuha => duhaStart != null && duhaEnd != null;

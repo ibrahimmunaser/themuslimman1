@@ -151,6 +151,8 @@ void main() {
       expect(v.isQiyamNow(twoAm), isTrue);
       expect(v.qiyamEnd!.isAfter(twoAm), isTrue);
       expect(v.qiyamStart!.isBefore(twoAm), isTrue);
+      // Before Fajr, today's window is the one still open.
+      expect(v.qiyamBeforeFajrEnd, v.qiyamEnd);
     });
 
     test('after Fajr rolls over to the coming night', () {
@@ -163,6 +165,13 @@ void main() {
       expect(v.isQiyamNow(noon), isFalse);
       expect(v.qiyamStart!.isAfter(noon), isTrue);
       expect(v.qiyamStart!.day, 17); // last third falls after midnight
+      // Today's list uses the window that already closed at today's Fajr.
+      expect(v.qiyamBeforeFajrEnd!.day, 16);
+      expect(v.qiyamBeforeFajrEnd!.isBefore(noon), isTrue);
+      expect(
+        v.qiyamBeforeFajrStart!.isBefore(v.qiyamBeforeFajrEnd!),
+        isTrue,
+      );
     });
 
     test('extreme latitude never throws or returns an unordered window', () {

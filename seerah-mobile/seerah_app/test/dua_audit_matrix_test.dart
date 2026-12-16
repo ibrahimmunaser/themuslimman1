@@ -132,7 +132,6 @@ List<String> _verifyAdhkarItems(
   String lang,
   List<AdhkarItem> items,
 ) => [
-  ..._found('adhkar intro', find.text(t(lang, 'adhkarIntro'))),
   for (final item in items) ...[
     ..._found('title ${item.id}', find.text(t(lang, item.titleKey))),
     for (final part in item.parts) ...[

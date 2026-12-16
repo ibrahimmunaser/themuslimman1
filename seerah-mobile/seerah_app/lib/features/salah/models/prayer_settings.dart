@@ -461,6 +461,13 @@ class PrayerSettings {
     );
   }
 
+  /// One prayer's alert set to [mode].
+  PrayerSettings withAlert(String key, PrayerAlertMode mode) {
+    final next = Map<String, PrayerAlertMode>.from(prayerAlerts);
+    next[key] = mode;
+    return copyWith(prayerAlerts: next);
+  }
+
   PrayerSettings withCycledAlert(String key) {
     final next = Map<String, PrayerAlertMode>.from(prayerAlerts);
     next[key] = alertFor(key).next;

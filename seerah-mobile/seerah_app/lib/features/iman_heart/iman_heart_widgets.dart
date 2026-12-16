@@ -971,77 +971,98 @@ class _SourceRow extends StatelessWidget {
   Widget build(BuildContext context) {
     final value = progress.clamp(0.0, 1.0);
     final finished = done || (showBar && value >= 1);
-    final row = Padding(
-      padding: const EdgeInsets.symmetric(vertical: 7),
-      child: Row(
-        children: [
-          Icon(icon, size: 22, color: AppColors.gold),
-          const SizedBox(width: 12),
-          Expanded(
-            child: Column(
-              crossAxisAlignment: CrossAxisAlignment.start,
-              children: [
-                Text(
-                  label,
-                  style: TextStyle(
-                    fontSize: 15,
-                    height: 1.3,
-                    color: AppColors.textPrimary,
-                  ),
-                ),
-                if (showBar) ...[
-                  const SizedBox(height: 6),
-                  SizedBox(
-                    height: 6,
-                    child: DecoratedBox(
-                      decoration: BoxDecoration(
-                        color: Color.lerp(
-                          AppColors.surface,
-                          AppColors.textPrimary,
-                          0.14,
-                        ),
-                        borderRadius: BorderRadius.circular(3),
+    return LayoutBuilder(
+      builder: (context, constraints) {
+        // The count is not a flex sibling of the label. A flex factor would
+        // reserve half the row even for a short "1 / 5", and the bar would
+        // stop halfway across. Cap the count so a long translation ellipsizes
+        // instead of overflowing, and let the label keep whatever is left.
+        final maxDetail = constraints.maxWidth.isFinite
+            ? constraints.maxWidth * 0.48
+            : 180.0;
+        final row = Padding(
+          padding: const EdgeInsets.symmetric(vertical: 7),
+          child: Row(
+            children: [
+              Icon(icon, size: 22, color: AppColors.gold),
+              const SizedBox(width: 12),
+              Expanded(
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Text(
+                      label,
+                      style: TextStyle(
+                        fontSize: 15,
+                        height: 1.3,
+                        color: AppColors.textPrimary,
                       ),
-                      child: FractionallySizedBox(
-                        alignment: AlignmentDirectional.centerStart,
-                        widthFactor: value == 0 ? 0.001 : value,
+                    ),
+                    if (showBar) ...[
+                      const SizedBox(height: 6),
+                      SizedBox(
+                        height: 6,
                         child: DecoratedBox(
                           decoration: BoxDecoration(
-                            color: value == 0
-                                ? Colors.transparent
-                                : AppColors.gold,
+                            color: Color.lerp(
+                              AppColors.surface,
+                              AppColors.textPrimary,
+                              0.14,
+                            ),
                             borderRadius: BorderRadius.circular(3),
+                          ),
+                          child: FractionallySizedBox(
+                            alignment: AlignmentDirectional.centerStart,
+                            widthFactor: value == 0 ? 0.001 : value,
+                            child: DecoratedBox(
+                              decoration: BoxDecoration(
+                                color: value == 0
+                                    ? Colors.transparent
+                                    : AppColors.gold,
+                                borderRadius: BorderRadius.circular(3),
+                              ),
+                            ),
                           ),
                         ),
                       ),
+                    ],
+                  ],
+                ),
+              ),
+              const SizedBox(width: 12),
+              if (showBar && detail != null)
+                ConstrainedBox(
+                  constraints: BoxConstraints(maxWidth: maxDetail),
+                  child: Text(
+                    detail!,
+                    textAlign: TextAlign.end,
+                    maxLines: 1,
+                    overflow: TextOverflow.ellipsis,
+                    style: TextStyle(
+                      fontSize: 13,
+                      fontWeight: FontWeight.w600,
+                      color: AppColors.textSecondary,
                     ),
                   ),
-                ],
-              ],
-            ),
+                )
+              else if (finished)
+                Icon(
+                  Icons.check_circle_rounded,
+                  size: 22,
+                  color: AppColors.gold,
+                )
+              else
+                Icon(
+                  Icons.radio_button_unchecked_rounded,
+                  size: 22,
+                  color: AppColors.textMuted,
+                ),
+            ],
           ),
-          const SizedBox(width: 12),
-          if (showBar && detail != null)
-            Text(
-              detail!,
-              style: TextStyle(
-                fontSize: 13,
-                fontWeight: FontWeight.w600,
-                color: AppColors.textSecondary,
-              ),
-            )
-          else if (finished)
-            Icon(Icons.check_circle_rounded, size: 22, color: AppColors.gold)
-          else
-            Icon(
-              Icons.radio_button_unchecked_rounded,
-              size: 22,
-              color: AppColors.textMuted,
-            ),
-        ],
-      ),
+        );
+        if (onTap == null) return row;
+        return InkWell(onTap: onTap, child: row);
+      },
     );
-    if (onTap == null) return row;
-    return InkWell(onTap: onTap, child: row);
   }
 }

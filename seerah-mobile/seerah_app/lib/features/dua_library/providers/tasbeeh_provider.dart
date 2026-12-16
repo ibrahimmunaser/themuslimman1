@@ -98,6 +98,34 @@ class TasbeehState {
   );
 }
 
+/// A count past its goal is a finished round, not a number to keep showing.
+/// Moves on to the next dhikr that still has room. If every one is finished,
+/// the next one starts again at zero.
+TasbeehState repairTasbeeh(TasbeehState state) {
+  final order = [for (final entry in kTasbeehDhikr) entry.id];
+  if (order.isEmpty) return state;
+  final counts = Map<String, int>.from(state.counts);
+  final rounds = Map<String, int>.from(state.rounds);
+  var id = order.contains(state.dhikrId) ? state.dhikrId : order.first;
+  final origin = id;
+  for (var hop = 0; hop < order.length; hop++) {
+    final goal = state.goalFor(id);
+    var count = counts[id] ?? 0;
+    if (goal > 0 && count > goal) {
+      counts[id] = goal;
+      count = goal;
+      if ((rounds[id] ?? 0) < 1) rounds[id] = 1;
+    }
+    if (goal <= 0 || count < goal) {
+      return state.copyWith(dhikrId: id, counts: counts, rounds: rounds);
+    }
+    id = nextTasbeehId(id);
+  }
+  final fresh = nextTasbeehId(origin);
+  counts[fresh] = 0;
+  return state.copyWith(dhikrId: fresh, counts: counts, rounds: rounds);
+}
+
 class TasbeehNotifier extends StateNotifier<TasbeehState> {
   TasbeehNotifier() : super(TasbeehState(dhikrId: kTasbeehDhikr.first.id)) {
     _ready = _load();
@@ -122,7 +150,7 @@ class TasbeehNotifier extends StateNotifier<TasbeehState> {
       // Unreadable saved data starts a fresh count.
     }
     if (!mounted) return;
-    state = next;
+    state = repairTasbeeh(next);
     await _takeWidgetCount();
   }
 
@@ -144,8 +172,9 @@ class TasbeehNotifier extends StateNotifier<TasbeehState> {
         jsonDecode(raw) as Map<String, dynamic>,
       );
       if (incoming.rev <= state.rev) return;
-      _countNewRounds(state, incoming);
-      state = incoming.copyWith(loaded: true);
+      final repaired = repairTasbeeh(incoming);
+      _countNewRounds(state, repaired);
+      state = repaired.copyWith(loaded: true);
       final prefs = await SharedPreferences.getInstance();
       await prefs.setString(_kTasbeehKey, jsonEncode(state.toJson()));
     } catch (_) {
@@ -166,7 +195,11 @@ class TasbeehNotifier extends StateNotifier<TasbeehState> {
   }
 
   void _set(TasbeehState next) {
-    final bumped = next.copyWith(rev: state.rev + 1, loaded: true);
+    // The same clock the widget uses, so the two copies can be ordered.
+    // A change in the same millisecond still moves the number forward.
+    final now = DateTime.now().millisecondsSinceEpoch;
+    final rev = now > state.rev ? now : state.rev + 1;
+    final bumped = next.copyWith(rev: rev, loaded: true);
     state = bumped;
     _save(bumped);
   }

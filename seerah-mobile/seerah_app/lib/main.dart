@@ -14,7 +14,9 @@ import 'package:home_widget/home_widget.dart';
 import 'package:in_app_purchase_storekit/in_app_purchase_storekit.dart';
 import 'package:provider/provider.dart' as provider_pkg;
 import 'package:sentry_flutter/sentry_flutter.dart';
+import 'package:shared_preferences/shared_preferences.dart';
 import 'core/app_log.dart';
+import 'core/constants/app_constants.dart';
 import 'core/crash_guard.dart';
 import 'core/error_reporter.dart';
 import 'core/network/api_client.dart';
@@ -397,6 +399,16 @@ class _SeerahAppState extends ConsumerState<SeerahApp>
     }
   }
 
+  /// Premium came or went. The sign-in code saves the same answer a moment
+  /// later, but the scheduler and the widgets read it from the phone's
+  /// storage, so it is written here first.
+  Future<void> _premiumChanged(bool hasAccess) async {
+    final prefs = await SharedPreferences.getInstance();
+    await prefs.setBool(AppConstants.keyHasAccess, hasAccess);
+    HomeWidgetService.requestSync(delay: Duration.zero);
+    await _salahController?.premiumChanged();
+  }
+
   final _scaffoldMessengerKey = GlobalKey<ScaffoldMessengerState>();
 
   /// Keeps the routed content (the whole Navigator + every mounted screen)
@@ -454,6 +466,13 @@ class _SeerahAppState extends ConsumerState<SeerahApp>
     ref.listen(courseLangProvider, (_, _) => HomeWidgetService.requestSync());
     ref.listen(appThemeProvider, (_, _) => HomeWidgetService.requestSync());
     ref.listen(progressProvider, (_, _) => HomeWidgetService.requestSync());
+
+    // Premium came or went (a purchase, a restore, a sign-out). The guard,
+    // the reminders and the tasbeeh widget follow it.
+    ref.listen<bool>(authProvider.select((s) => s.hasAccess), (prev, next) {
+      if (prev == next) return;
+      unawaited(_premiumChanged(next));
+    });
 
     return MaterialApp.router(
       title: 'The Muslim Man',

@@ -12,6 +12,16 @@ class AppConstants {
   static const String keyUserEmail = 'user_email';
   static const String keyUserName = 'user_name';
   static const String keyHasAccess = 'has_access';
+
+  /// Persists [UserModel.hasPremium] — an active monthly/yearly
+  /// subscription. Read by the Salah scheduler and the home-screen widgets
+  /// (no Riverpod container there) via premium_access.dart.
+  static const String keyHasPremium = 'has_premium';
+
+  /// Persists [UserModel.isLifetimePremium] — a grandfathered Lifetime
+  /// purchase, which also grants the whole Premium bundle (see
+  /// premium_access.dart's `premiumFromPrefs`).
+  static const String keyIsLifetimePremium = 'is_lifetime_premium';
   static const String keyIsFamily = 'is_family';
   static const String keyUserRole = 'user_role';
   static const String keyIsAnonymous = 'is_anonymous';
@@ -77,6 +87,8 @@ class AppConstants {
     keyUserEmail,
     keyUserName,
     keyHasAccess,
+    keyHasPremium,
+    keyIsLifetimePremium,
     keyIsFamily,
     keyUserRole,
     keyIsAnonymous,
@@ -99,6 +111,14 @@ class AppConstants {
   // These must match exactly what is registered in App Store Connect and Google Play Console.
   static const String iapMonthlyIndividual = 'seerah_monthly_individual';
   static const String iapMonthlyFamily = 'seerah_monthly_family';
+
+  /// Replaces Lifetime for new checkout. Same Premium bundle as Monthly, at
+  /// a yearly price.
+  static const String iapYearlyIndividual = 'seerah_yearly_individual';
+
+  /// Retired from new checkout (see [iapPublicPlanIds]) but kept here, and
+  /// in [iapProductIds], so an existing owner can still restore it after a
+  /// reinstall or a new phone. Never remove these IDs.
   static const String iapLifetimeIndividual = 'seerah_lifetime_individual';
   static const String iapLifetimeFamily = 'seerah_lifetime_family';
 
@@ -118,12 +138,14 @@ class AppConstants {
   static const String iapLifetimeFamilyLegacy =
       'com.themuslimman.seerah.lifetime.family';
 
-  /// Public plans offered in the paywall UI (Individual Monthly + Lifetime).
-  /// Family SKUs stay queryable for restore / existing accounts but are not
-  /// sold as a public purchase option.
+  /// Public plans offered in the paywall UI: Individual Monthly and Yearly.
+  /// Lifetime is retired from new checkout (existing owners keep it — see
+  /// [iapLifetimeIndividual]'s doc comment). Family SKUs stay queryable for
+  /// restore / existing accounts but are not sold as a public purchase
+  /// option.
   static const List<String> iapPublicPlanIds = [
     iapMonthlyIndividual,
-    iapLifetimeIndividual,
+    iapYearlyIndividual,
   ];
 
   /// Number of distinct plans on the public paywall (used for "X of Y plans
@@ -136,15 +158,18 @@ class AppConstants {
   static const Map<String, List<String>> iapProductIdCandidates = {
     iapMonthlyIndividual: [iapMonthlyIndividual, iapMonthlyIndividualLegacy],
     iapMonthlyFamily: [iapMonthlyFamily, iapMonthlyFamilyLegacy],
+    iapYearlyIndividual: [iapYearlyIndividual],
     iapLifetimeIndividual: [iapLifetimeIndividual, iapLifetimeIndividualLegacy],
     iapLifetimeFamily: [iapLifetimeFamily, iapLifetimeFamilyLegacy],
   };
 
   // Full set queried from the store — includes legacy fallbacks and family
-  // SKUs so existing family purchases can still restore.
+  // SKUs, plus retired Lifetime, so an existing purchase of any of these can
+  // still be found and restored.
   static const Set<String> iapProductIds = {
     iapMonthlyIndividual,
     iapMonthlyFamily,
+    iapYearlyIndividual,
     iapLifetimeIndividual,
     iapLifetimeFamily,
     iapMonthlyIndividualLegacy,

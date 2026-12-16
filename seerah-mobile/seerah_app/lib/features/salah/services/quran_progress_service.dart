@@ -73,17 +73,27 @@ class QuranProgressService {
   /// Verses, hasanat, seconds and sessions from days older than the sixty
   /// kept in [_keyDaily].
   static const _keyArchive = 'quran_archived_totals';
+
+  /// Highest verse count of any one day, including days dropped from
+  /// [_keyDaily]. The sixty-day window alone would forget an older best day.
+  static const _keyBestDay = 'quran_best_day_verses';
+
+  /// Reading days that were pruned but still continue the streak into the
+  /// oldest day kept in [_keyDaily].
+  static const _keyStreakCarry = 'quran_streak_carry';
   static const _keyReadToday = 'quran_read_today';
   static const _keySelectedFull = 'quran_selected_full';
   static const _keySelectedScroll = 'quran_selected_scroll';
   static const _keySelectionMigrated = 'quran_selection_migrated';
   static const _keyPages = 'quran_pages';
   static const _keySurahsDone = 'quran_surahs_done';
+  static const _keyVersesEver = 'quran_verses_ever';
   static const _keyLastRead = 'quran_last_read';
   static const _keyFullQuran = 'quran_full_position';
   static const _keyBookmarks = 'quran_bookmarks';
   static const _keyFavorites = 'quran_favorites';
   static const _keyRecent = 'quran_recent';
+  static const _keyNotes = 'quran_verse_notes';
 
   SharedPreferences? _prefs;
 
@@ -142,13 +152,39 @@ class QuranProgressService {
     // Prune to the most recent 60 days to keep the blob small. A day that
     // falls off is folded into one running total first, so "All" keeps
     // counting it. (Pages and finished surahs have their own sets.)
+    // The best day and the streak also remember what fell off, or a long
+    // run would shrink to 60 the moment the oldest day is deleted.
     final keys = records.keys.toList()..sort();
     final dropped = <Map<String, dynamic>>[];
-    while (keys.length > 60) {
-      final old = records.remove(keys.removeAt(0));
-      if (old is Map<String, dynamic>) dropped.add(old);
-    }
     final prefs = await _p;
+    var best = prefs.getInt(_keyBestDay) ?? 0;
+    var carry = prefs.getInt(_keyStreakCarry) ?? 0;
+    while (keys.length > 60) {
+      final droppedKey = keys.removeAt(0);
+      final old = records.remove(droppedKey);
+      final verses = old is Map<String, dynamic>
+          ? (old['v'] as int? ?? 0)
+          : 0;
+      if (old is Map<String, dynamic>) dropped.add(old);
+      if (verses > best) best = verses;
+      final nextKey = keys.isEmpty ? null : keys.first;
+      final nextVerses = nextKey == null
+          ? 0
+          : ((records[nextKey] as Map<String, dynamic>?)?['v'] as int? ?? 0);
+      final continues =
+          nextKey != null &&
+          _nextDateKey(droppedKey) == nextKey &&
+          verses > 0 &&
+          nextVerses > 0;
+      carry = continues ? carry + 1 : 0;
+    }
+    for (final value in records.values) {
+      if (value is! Map<String, dynamic>) continue;
+      final verses = value['v'] as int? ?? 0;
+      if (verses > best) best = verses;
+    }
+    await prefs.setInt(_keyBestDay, best);
+    await prefs.setInt(_keyStreakCarry, carry);
     if (dropped.isNotEmpty) {
       final raw = prefs.getString(_keyArchive);
       final total = raw == null
@@ -156,13 +192,39 @@ class QuranProgressService {
           : jsonDecode(raw) as Map<String, dynamic>;
       for (final day in dropped) {
         for (final field in const ['v', 'h', 's', 'n']) {
-          total[field] = (total[field] as int? ?? 0) + (day[field] as int? ?? 0);
+          total[field] =
+              (total[field] as int? ?? 0) + (day[field] as int? ?? 0);
         }
       }
       await prefs.setString(_keyArchive, jsonEncode(total));
     }
     await prefs.setString(_keyDaily, jsonEncode(records));
   }
+
+  /// The calendar day after [key], or null when [key] is not `yyyy-mm-dd`.
+  String? _nextDateKey(String key) {
+    final parts = key.split('-');
+    if (parts.length != 3) return null;
+    final year = int.tryParse(parts[0]);
+    final month = int.tryParse(parts[1]);
+    final day = int.tryParse(parts[2]);
+    if (year == null || month == null || day == null) return null;
+    return _dateKey(DateTime(year, month, day + 1));
+  }
+
+  /// Most verses read on any single day, including days older than the
+  /// sixty that are still stored one by one.
+  Future<int> bestDayVerses() async {
+    var best = (await _p).getInt(_keyBestDay) ?? 0;
+    for (final day in await readingDays()) {
+      if (day.verses > best) best = day.verses;
+    }
+    return best;
+  }
+
+  /// Reading days pruned from the daily log that still attach to its
+  /// oldest kept day. Zero when that day does not continue the run.
+  Future<int> streakCarry() async => (await _p).getInt(_keyStreakCarry) ?? 0;
 
   Future<Map<String, dynamic>> _recordFor(
     Map<String, dynamic> records,
@@ -224,6 +286,10 @@ class QuranProgressService {
     if (readToday.contains(key)) return false;
     readToday.add(key);
     await _saveReadToday(readToday);
+    final ever = ((await _p).getStringList(_keyVersesEver) ?? []).toSet();
+    if (ever.add(key)) {
+      await (await _p).setStringList(_keyVersesEver, ever.toList());
+    }
 
     final records = await _dailyRecords();
     final today = await _recordFor(records, _todayKey);
@@ -342,6 +408,48 @@ class QuranProgressService {
       records[_todayKey] = today;
       await _saveDailyRecords(records);
     });
+  }
+
+  /// Every verse counted toward a daily goal.
+  ///
+  /// Verses marked on the scroll or full-mushaf pages are copied in once,
+  /// so a challenge for one ayah still sees reading from before this list
+  /// existed. Clearing a mark later does not remove it from here.
+  Future<Set<String>> versesEverRead() async {
+    final prefs = await _p;
+    final stored = (prefs.getStringList(_keyVersesEver) ?? []).toSet();
+    final before = stored.length;
+    stored.addAll(await _readToday());
+    stored.addAll(await _loadSelection(QuranSelectionSurface.scroll));
+    stored.addAll(await _loadSelection(QuranSelectionSurface.full));
+    if (stored.length != before) {
+      await prefs.setStringList(_keyVersesEver, stored.toList());
+    }
+    return stored;
+  }
+
+  Future<Set<int>> finishedSurahs() async {
+    return {
+      for (final raw in (await _p).getStringList(_keySurahsDone) ?? [])
+        if (int.tryParse(raw) != null) int.parse(raw),
+    };
+  }
+
+  /// One row per day that has a saved record. [date] is `yyyy-mm-dd`.
+  Future<List<({String date, int verses, int seconds, int pages, int surahs})>>
+  readingDays() async {
+    final records = await _dailyRecords();
+    return [
+      for (final entry in records.entries)
+        if (entry.value is Map<String, dynamic>)
+          (
+            date: entry.key,
+            verses: (entry.value['v'] as int? ?? 0),
+            seconds: (entry.value['s'] as int? ?? 0),
+            pages: (entry.value['p'] as int? ?? 0),
+            surahs: (entry.value['f'] as int? ?? 0),
+          ),
+    ];
   }
 
   /// Marks a surah finished (user reached its last verse).
@@ -528,5 +636,27 @@ class QuranProgressService {
       }
       await _savePositionList(_keyRecent, list);
     });
+  }
+
+  // --------------------------------------------------------------- Notes
+
+  Future<Map<String, String>> getVerseNotes() async {
+    final raw = (await _p).getString(_keyNotes);
+    if (raw == null) return {};
+    final decoded = jsonDecode(raw) as Map<String, dynamic>;
+    return decoded.map((key, value) => MapEntry(key, '$value'));
+  }
+
+  /// Empty [note] removes the note for this verse.
+  Future<void> setVerseNote(int surah, int verse, String note) async {
+    final notes = await getVerseNotes();
+    final key = '$surah:$verse';
+    final trimmed = note.trim();
+    if (trimmed.isEmpty) {
+      notes.remove(key);
+    } else {
+      notes[key] = trimmed;
+    }
+    await (await _p).setString(_keyNotes, jsonEncode(notes));
   }
 }

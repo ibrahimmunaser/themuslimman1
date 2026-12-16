@@ -59,6 +59,8 @@ export async function POST(request: NextRequest) {
         success: true,
         isAnonymous,
         hasAccess: access.hasAccess,
+        hasPremium: access.hasActiveSubscription,
+        hasLifetime: access.hasLifetime,
         role: existing.role,
         planType: existing.planType,
         // See /api/access/check's matching field doc — same "route Manage
@@ -158,6 +160,8 @@ export async function POST(request: NextRequest) {
       success: true,
       isAnonymous: true,
       hasAccess: false,
+      hasPremium: false,
+      hasLifetime: false,
       role: "student",
       planType: "individual",
     });

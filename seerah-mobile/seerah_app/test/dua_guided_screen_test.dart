@@ -5,6 +5,7 @@ import 'package:seerah_app/features/dua_library/screens/dua_guided_screen.dart';
 import 'package:seerah_app/features/iman_heart/iman_heart_celebration.dart';
 import 'package:seerah_app/features/iman_heart/iman_heart_widgets.dart';
 import 'package:seerah_app/features/salah/models/dua.dart';
+import 'package:seerah_app/features/salah/widgets/dua_ameen_heart.dart';
 
 List<DuaGuidedPage> _pages(int count) => [
   for (var i = 0; i < count; i++)
@@ -107,6 +108,19 @@ void main() {
     expect(_level(tester), greaterThan(1 / 15));
     expect(find.byType(DuaGuidedScreen), findsOneWidget);
     expect(tester.takeException(), isNull);
+  });
+
+  testWidgets('a tap fills the whole heart', (tester) async {
+    await _open(tester, 8);
+    expect(_level(tester), closeTo(1 / 8, 0.05));
+    await tester.tap(find.byType(DuaAmeenHeart));
+    await tester.pump();
+    await tester.pump(const Duration(milliseconds: 900));
+    expect(_level(tester), closeTo(1, 0.05));
+    expect(find.byType(HeartFullCelebration), findsNothing);
+    await tester.pump(const Duration(milliseconds: 200));
+    await tester.pump();
+    expect(find.byType(HeartFullCelebration), findsOneWidget);
   });
 
   testWidgets('the walk closes once the heart is full', (tester) async {

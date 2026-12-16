@@ -6,6 +6,7 @@ import 'package:provider/provider.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:seerah_app/core/widgets/localized_text.dart';
 
+import '../../../core/premium/premium_gate.dart';
 import '../../../core/theme/app_colors.dart';
 import '../../../l10n/salah_phrases.dart';
 import '../../home_widgets/home_widget_service.dart'
@@ -141,6 +142,13 @@ class DuaRemindersScreen extends StatelessWidget {
     List<DuaPerson> people,
     int? index,
   ) async {
+    // One person is free. More loved ones are Premium.
+    if (index == null &&
+        people.isNotEmpty &&
+        !await ensurePremium(context, PremiumFeature.lovedOnes)) {
+      return;
+    }
+    if (!context.mounted) return;
     final result = await showDialog<DuaPerson>(
       context: context,
       builder: (_) =>
@@ -306,6 +314,13 @@ class _DuaSettingsBody extends StatelessWidget {
                 ),
                 value: settings.duaFullScreenEnabled,
                 onChanged: (v) async {
+                  if (v &&
+                      !await ensurePremium(
+                        context,
+                        PremiumFeature.lovedReminders,
+                      )) {
+                    return;
+                  }
                   // Same permission as the prayer call screen. Without it
                   // Android only shows a banner, so ask for it right here.
                   if (v && !kIsWeb && Platform.isAndroid) {
@@ -338,6 +353,13 @@ class _DuaSettingsBody extends StatelessWidget {
                     settings.duaReminderEnabled,
                 onChanged: notificationsOn
                     ? (v) async {
+                        if (v &&
+                            !await ensurePremium(
+                              context,
+                              PremiumFeature.lovedReminders,
+                            )) {
+                          return;
+                        }
                         if (v && !controller.notificationsPermitted) {
                           await controller.requestNotificationPermission();
                           if (!controller.notificationsPermitted) return;
@@ -365,7 +387,16 @@ class _DuaSettingsBody extends StatelessWidget {
               ListTile(
                 leading: Icon(Icons.add_circle_outline, color: AppColors.gold),
                 title: const Text('Add reminder'),
-                onTap: () => _addTime(context, controller),
+                onTap: () async {
+                  if (!await ensurePremium(
+                    context,
+                    PremiumFeature.lovedReminders,
+                  )) {
+                    return;
+                  }
+                  if (!context.mounted) return;
+                  await _addTime(context, controller);
+                },
               ),
             ],
           ),
@@ -401,9 +432,18 @@ class _DuaSettingsBody extends StatelessWidget {
                   style: _hint,
                 ),
                 value: settings.duaVibrationEnabled,
-                onChanged: (v) => controller.updateSettings(
-                  settings.copyWith(duaVibrationEnabled: v),
-                ),
+                onChanged: (v) async {
+                  if (v &&
+                      !await ensurePremium(
+                        context,
+                        PremiumFeature.lovedReminders,
+                      )) {
+                    return;
+                  }
+                  await controller.updateSettings(
+                    settings.copyWith(duaVibrationEnabled: v),
+                  );
+                },
               ),
               const Divider(height: 1),
               ListTile(
@@ -825,6 +865,27 @@ class _PersonDialogState extends State<_PersonDialog> {
     );
   }
 
+  /// The suggested wording asks forgiveness when the person has passed
+  /// away, and for a named living relation. "Someone else" who is living
+  /// is offered guidance and well-being instead.
+  bool get _suggestedAsksForgiveness =>
+      _displayMode == DuaDisplayMode.suggested &&
+      (_deceased || _relation != DuaRelation.other);
+
+  Widget _formNote(String text) {
+    return Padding(
+      padding: const EdgeInsets.only(top: 8),
+      child: Text(
+        translateSalah(salahLang, text),
+        style: TextStyle(
+          fontSize: 12,
+          height: 1.35,
+          color: AppColors.textReadable,
+        ),
+      ),
+    );
+  }
+
   @override
   Widget build(BuildContext context) {
     return Dialog(
@@ -868,7 +929,7 @@ class _PersonDialogState extends State<_PersonDialog> {
                     const SizedBox(height: 8),
                     Wrap(
                       spacing: 6,
-                      runSpacing: 2,
+                      runSpacing: 8,
                       children: [
                         for (final r in DuaRelation.values)
                           ChoiceChip(
@@ -910,7 +971,9 @@ class _PersonDialogState extends State<_PersonDialog> {
                     if (_relation.isFemale == null) ...[
                       const SizedBox(height: 12),
                       SegmentedButton<bool>(
+                        expandedInsets: EdgeInsets.zero,
                         showSelectedIcon: false,
+                        style: _goldSegmentStyle,
                         segments: const [
                           ButtonSegment(value: false, label: Text('Male')),
                           ButtonSegment(value: true, label: Text('Female')),
@@ -921,16 +984,8 @@ class _PersonDialogState extends State<_PersonDialog> {
                       ),
                     ],
                     const SizedBox(height: 12),
-                    Text(
-                      'Du\'as of forgiveness are for Muslim loved ones. For anyone '
-                      'else, ask Allah for guidance.',
-                      style: TextStyle(
-                        fontSize: 12,
-                        color: AppColors.textReadable,
-                      ),
-                    ),
-                    const SizedBox(height: 8),
                     SegmentedButton<bool>(
+                      expandedInsets: EdgeInsets.zero,
                       showSelectedIcon: false,
                       style: _goldSegmentStyle,
                       segments: const [
@@ -941,6 +996,10 @@ class _PersonDialogState extends State<_PersonDialog> {
                       onSelectionChanged: (s) =>
                           setState(() => _deceased = s.first),
                     ),
+                    if (!_deceased)
+                      _formNote(
+                        'You can ask Allah to guide a living non-Muslim loved one.',
+                      ),
                     const SizedBox(height: 12),
                     Text(
                       'Du\'a',
@@ -951,6 +1010,7 @@ class _PersonDialogState extends State<_PersonDialog> {
                     ),
                     const SizedBox(height: 6),
                     SegmentedButton<DuaDisplayMode>(
+                      expandedInsets: EdgeInsets.zero,
                       showSelectedIcon: false,
                       style: _goldSegmentStyle,
                       segments: [
@@ -968,6 +1028,10 @@ class _PersonDialogState extends State<_PersonDialog> {
                       onSelectionChanged: (s) =>
                           setState(() => _displayMode = s.first),
                     ),
+                    if (_suggestedAsksForgiveness)
+                      _formNote(
+                        'Du\'as of forgiveness are for Muslim loved ones.',
+                      ),
                   ],
                 ),
               ),

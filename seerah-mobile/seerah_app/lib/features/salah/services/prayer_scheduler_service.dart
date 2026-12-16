@@ -4,6 +4,7 @@ import 'package:flutter/foundation.dart';
 import 'package:timezone/timezone.dart' as tz;
 
 import 'package:seerah_app/core/app_log.dart';
+import 'package:seerah_app/core/premium/premium_access.dart';
 import 'package:seerah_app/l10n/app_strings.dart';
 import 'package:seerah_app/l10n/salah_phrases.dart';
 
@@ -232,6 +233,10 @@ class PrayerSchedulerService {
   final PrayerSettingsRepository repository;
   final SchedulingPolicy policy;
 
+  /// Duha, Qiyam and du'a reminders are Premium. Read when each schedule is
+  /// built, so a change in Premium takes effect on the next reschedule.
+  bool get _hasPremium => premiumFromPrefs(repository.prefs);
+
   /// iOS App Guard (Screen Time) bridge — kept in sync with today's prayer
   /// times on every reschedule. Null/no-op on Android and in tests that
   /// don't care about it.
@@ -347,7 +352,8 @@ class PrayerSchedulerService {
     // guarding is both supported and enabled (checked natively — see
     // IosAppGuardService/AppGuardManager.swift).
     if (iosAppGuardService != null && repository.guardEnabled) {
-      if (settings.periodMode) {
+      if (settings.periodMode ||
+          (!_hasPremium && !repository.guardGrandfathered)) {
         unawaited(iosAppGuardService!.cancelAllGuardWindows());
       } else {
         final nextByPrayer = <SalahPrayer, DateTime>{};
@@ -923,6 +929,8 @@ class PrayerSchedulerService {
     required tz.Location location,
     required Set<int> usedIds,
   }) {
+    // Duha and Qiyam reminders are Premium.
+    if (!_hasPremium) return <ScheduledReminder>[];
     final horizon = current.add(Duration(days: policy.voluntaryDays));
     final out = <ScheduledReminder>[];
 
@@ -982,7 +990,9 @@ class PrayerSchedulerService {
     required tz.Location location,
     required Set<int> usedIds,
   }) {
-    if (!settings.duaReminderEnabled || settings.duaTimes.isEmpty) {
+    if (!_hasPremium ||
+        !settings.duaReminderEnabled ||
+        settings.duaTimes.isEmpty) {
       return const [];
     }
     final people = repository.loadDuaPeople();
@@ -1087,7 +1097,9 @@ class PrayerSchedulerService {
     required tz.Location location,
     required Set<int> usedIds,
   }) {
-    if (!settings.myselfReminderEnabled || settings.myselfTimes.isEmpty) {
+    if (!_hasPremium ||
+        !settings.myselfReminderEnabled ||
+        settings.myselfTimes.isEmpty) {
       return const [];
     }
     final horizon = current.add(Duration(days: policy.duaDays));
@@ -1175,7 +1187,8 @@ class PrayerSchedulerService {
       for (final topic in kDuaMyselfSessionTopics)
         if (topic.entryId != null) topic,
     ];
-    if (!settings.individualDuaReminderEnabled ||
+    if (!_hasPremium ||
+        !settings.individualDuaReminderEnabled ||
         settings.individualDuaTimes.isEmpty ||
         topics.isEmpty) {
       return const [];

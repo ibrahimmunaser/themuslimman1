@@ -2,13 +2,21 @@ import 'package:in_app_purchase/in_app_purchase.dart';
 
 import '../../l10n/app_strings.dart';
 
-/// Short line under a paywall plan. Monthly is a fixed comparison.
-/// Lifetime divides the store's one-time price by the 100 lessons.
+/// Short line under a paywall plan. Monthly is a fixed comparison. Lifetime
+/// divides the store's one-time price by the 100 lessons. Yearly shows its
+/// effective per-month cost, so it's easy to compare against the Monthly
+/// row sitting right above it.
 String? paywallPlanHint({
   required String lang,
   required bool lifetime,
+  bool yearly = false,
   ProductDetails? product,
 }) {
+  if (yearly) {
+    final perMonth = splitPrice(product, 12);
+    if (perMonth == null) return null;
+    return tv(lang, 'yearlyPerMonthEquivalent', {'price': perMonth});
+  }
   if (!lifetime) return t(lang, 'cheaperThanCoffee');
   final each = perLessonPrice(product);
   if (each == null) return null;
@@ -18,9 +26,14 @@ String? paywallPlanHint({
 /// The one-time price split across 100 lessons, written in the same
 /// currency shape as the store's own price string. US amounts under a
 /// dollar are cents, so $19.99 reads as 20¢.
-String? perLessonPrice(ProductDetails? product) {
-  if (product == null || product.rawPrice <= 0) return null;
-  final each = product.rawPrice / 100;
+String? perLessonPrice(ProductDetails? product) => splitPrice(product, 100);
+
+/// `product`'s price divided evenly by `n`, written in the same currency
+/// shape as the store's own price string (used for both the per-lesson
+/// Lifetime hint and the per-month Yearly hint).
+String? splitPrice(ProductDetails? product, int n) {
+  if (product == null || product.rawPrice <= 0 || n <= 0) return null;
+  final each = product.rawPrice / n;
   final formatted = product.price.trim();
   final token = RegExp(r'\d[\d.,\s]*\d|\d').firstMatch(formatted);
   if (token == null) return null;
