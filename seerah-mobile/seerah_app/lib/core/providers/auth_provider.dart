@@ -8,6 +8,7 @@ import '../constants/app_constants.dart';
 import '../models/user_model.dart';
 import '../network/api_client.dart';
 import '../network/cookie_helper.dart' as cookies;
+import '../../features/salah/services/quran_progress_service.dart';
 import '../../l10n/app_strings.dart';
 import 'part_provider.dart';
 import 'profiles_provider.dart';
@@ -442,6 +443,9 @@ class AuthNotifier extends StateNotifier<AuthState> {
             // from these non-autoDispose providers until something else
             // happened to force a refresh.
             _invalidatePartScopedProviders();
+            // Upload any Quran scores that accumulated while the user was
+            // offline or reading as a guest (fire-and-forget).
+            unawaited(QuranProgressService.instance.syncScoreToServer());
             return null;
           }
           // Audit C2 fix: gen was bumped while this login's Set-Cookie was in

@@ -1,9 +1,11 @@
-import 'dart:async';
+﻿import 'dart:async';
 import 'dart:convert';
 
+import 'package:dio/dio.dart';
 import 'package:flutter/foundation.dart' show visibleForTesting;
 import 'package:shared_preferences/shared_preferences.dart';
 
+import '../../../core/network/api_client.dart';
 import '../../iman_heart/iman_heart_service.dart';
 
 /// Statistics period for the hub dashboard.
@@ -407,8 +409,42 @@ class QuranProgressService {
       today['n'] = (today['n'] as int) + 1;
       records[_todayKey] = today;
       await _saveDailyRecords(records);
+      // Fire-and-forget: upload totals when a session exists.
+      unawaited(_trySyncScoreToServer());
     });
   }
+
+  /// Uploads the current today + all-time Quran totals to the server.
+  /// Called after a reading session ends when the user has a cookie session.
+  /// Errors are swallowed — the phone is the source of truth locally.
+  Future<void> _trySyncScoreToServer() async {
+    try {
+      final todayStats = await statsFor(QuranStatsPeriod.today);
+      final allStats = await statsFor(QuranStatsPeriod.allTime);
+      await ApiClient.instance.dio.post<dynamic>(
+        '/api/quran/score',
+        data: {
+          'todayDate': _todayKey,
+          'todayVerses': todayStats.versesRead,
+          'todayHasanat': todayStats.hasanat,
+          'todaySeconds': todayStats.secondsReading,
+          'allVerses': allStats.versesRead,
+          'allHasanat': allStats.hasanat,
+          'allSeconds': allStats.secondsReading,
+        },
+        options: Options(
+          // Don't let a stale auth redirect cause an exception.
+          validateStatus: (status) => status != null && status < 500,
+        ),
+      );
+    } catch (_) {
+      // Network offline or no session — scores are safe on-device.
+    }
+  }
+
+  /// Explicitly uploads the current score (e.g. on sign-in so a user who
+  /// read offline gets their data synced immediately).
+  Future<void> syncScoreToServer() => _trySyncScoreToServer();
 
   /// Every verse counted toward a daily goal.
   ///

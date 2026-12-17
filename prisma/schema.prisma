@@ -877,6 +877,15 @@ model User {
   email                                           String                 @unique
   passwordHash                                    String?
   role                                            String
+  /// Short unique code used for friend requests (e.g. "SEERAH-X7K2"). Created on demand.
+  friendCode                                      String?                @unique
+  /// Public leaderboard handle. Stored lowercase ([a-z0-9_], 3-20 chars) so
+  /// uniqueness is case-insensitive. Null until the user picks one.
+  username                                        String?                @unique
+  /// Optional public name shown next to the username on the leaderboards.
+  /// Not unique, and separate from fullName so the account's real name is
+  /// never exposed publicly.
+  displayName                                     String?
   emailVerified                                   Boolean                @default(false)
   verificationToken                               String?                @unique
   passwordResetToken                              String?                @unique
@@ -916,16 +925,20 @@ model User {
   emailOutreachLogs                               EmailOutreachLog[]
   GiftPurchase_GiftPurchase_claimedByUserIdToUser GiftPurchase[]         @relation("GiftPurchase_claimedByUserIdToUser")
   GiftPurchase_GiftPurchase_purchaserUserIdToUser GiftPurchase[]         @relation("GiftPurchase_purchaserUserIdToUser")
+  friendshipsInitiated                            Friendship[]           @relation("FriendshipRequester")
+  friendshipsReceived                             Friendship[]           @relation("FriendshipAddressee")
   learnerProfiles                                 LearnerProfile[]
   mobilePurchases                                 MobilePurchase[]
   partProgress                                    PartProgress[]
   purchases                                       Purchase[]
+  quranScore                                      QuranScore?
   sessions                                        Session[]
   studentProfile                                  StudentProfile?
   studySessions                                   StudySession[]
   subscriptions                                   Subscription[]
 
   @@index([email])
+  @@index([friendCode])
   @@index([isAnonymous])
   @@index([passwordResetToken])
   @@index([role])
@@ -939,4 +952,44 @@ model RateLimitBucket {
   key     String   @id
   count   Int
   resetAt DateTime
+}
+
+/// A directed friend request between two users.
+/// `requesterId` sends their code; `addresseeId` is the code's owner.
+/// status: "PENDING" | "ACCEPTED" | "DECLINED"
+model Friendship {
+  id          String   @id @default(cuid())
+  requesterId String
+  addresseeId String
+  /// "PENDING" | "ACCEPTED" | "DECLINED"
+  status      String   @default("PENDING")
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+  requester   User     @relation("FriendshipRequester", fields: [requesterId], references: [id], onDelete: Cascade)
+  addressee   User     @relation("FriendshipAddressee", fields: [addresseeId], references: [id], onDelete: Cascade)
+
+  @@unique([requesterId, addresseeId])
+  @@index([addresseeId])
+  @@index([requesterId])
+  @@index([status])
+}
+
+/// One row per user; phone sends absolute totals so a retry cannot double a score.
+/// The server keeps the higher same-day total and ignores a same-day drop.
+model QuranScore {
+  id           String   @id @default(cuid())
+  userId       String   @unique
+  /// Phone-local date string in "yyyy-MM-dd" format for the current reading day.
+  todayDate    String?
+  todayVerses  Int      @default(0)
+  todayHasanat Int      @default(0)
+  todaySeconds Int      @default(0)
+  allVerses    Int      @default(0)
+  allHasanat   Int      @default(0)
+  allSeconds   Int      @default(0)
+  updatedAt    DateTime @updatedAt
+  user         User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([allHasanat])
+  @@index([todayDate, todayHasanat])
 }
