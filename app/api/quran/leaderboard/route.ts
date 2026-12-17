@@ -31,9 +31,9 @@ function publicName(u: {
  * `username` (unique, null only for a friend who has not picked one). Users
  * without a username are omitted from "global" but always appear in their own
  * "friends" list as "You". A friend with neither a display name nor a
- * username falls back to their account name.
- * Everyone also requires a real account (email + password), not a device-only
- * guest, so a username can be recovered after a reinstall.
+ * username falls back to their account name. A username is enough to appear
+ * on Everyone. An email account is not required to view the boards or to be
+ * listed.
  * Every response also carries `myUsername`, `myDisplayName` (null until the
  * caller sets them) and `isGuest` (true while the account has no email).
  */
@@ -66,7 +66,7 @@ export async function GET(request: NextRequest) {
   const myUsername = me?.username ?? null;
   const myDisplayName = me?.displayName ?? null;
   const isGuest = user.isAnonymous === true;
-  const callerIsNamed = myUsername !== null && !isGuest;
+  const callerIsNamed = myUsername !== null;
 
   if (scope === "friends") {
     // Collect accepted friend user IDs
@@ -130,7 +130,7 @@ export async function GET(request: NextRequest) {
       where: {
         allHasanat: { gt: 0 },
         // Only real accounts that picked a username appear on Everyone
-        user: { username: { not: null }, isAnonymous: false },
+        user: { username: { not: null } },
       },
       orderBy: [{ allHasanat: "desc" }, { allVerses: "desc" }],
       take: TOP_N,
@@ -180,7 +180,7 @@ export async function GET(request: NextRequest) {
     where: {
       todayDate: refDate,
       todayHasanat: { gt: 0 },
-      user: { username: { not: null }, isAnonymous: false },
+      user: { username: { not: null } },
     },
     orderBy: [{ todayHasanat: "desc" }, { todayVerses: "desc" }],
     take: TOP_N,

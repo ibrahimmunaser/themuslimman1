@@ -118,17 +118,6 @@ describe("POST /api/friends – create pending request", () => {
     );
   });
 
-  it("refuses a device-only guest with account_required, before any lookup", async () => {
-    vi.mocked(getCurrentUser).mockResolvedValue({ ...CALLER, id: "guest-3", isAnonymous: true } as never);
-
-    const res = await postFriends(makeReq({ code: "SR-ABCDEF" }));
-    const body = await res.json();
-
-    expect(res.status).toBe(403);
-    expect(body.code).toBe("account_required");
-    expect(prisma.friendship.create).not.toHaveBeenCalled();
-  });
-
   it("returns 404 when the code does not exist", async () => {
     vi.mocked(getCurrentUser).mockResolvedValue(CALLER as never);
     vi.mocked(prisma.user.findUnique).mockResolvedValue(null);
@@ -326,7 +315,7 @@ describe("GET /api/quran/leaderboard?scope=global – Guest omission", () => {
     expect(res.status).toBe(200);
     expect(prisma.quranScore.findMany).toHaveBeenCalledWith(
       expect.objectContaining({
-        where: expect.objectContaining({ user: { username: { not: null }, isAnonymous: false } }),
+        where: expect.objectContaining({ user: { username: { not: null } } }),
       }),
     );
     // Someone without a username never gets an Everyone row, not even their
@@ -335,7 +324,7 @@ describe("GET /api/quran/leaderboard?scope=global – Guest omission", () => {
     expect(body.myUsername).toBeNull();
   });
 
-  it("keeps a guest with a username off Everyone until they have an email account", async () => {
+  it("includes a guest who already picked a username, with no email account", async () => {
     vi.mocked(getCurrentUser).mockResolvedValue({ ...CALLER, id: "guest-2", isAnonymous: true } as never);
     callerHasUsername("claimed_early");
     vi.mocked(prisma.quranScore.findUnique).mockResolvedValue({ ...guestScore, userId: "guest-2" } as never);
@@ -344,8 +333,7 @@ describe("GET /api/quran/leaderboard?scope=global – Guest omission", () => {
     const res = await getLeaderboard(makeReq(undefined, { scope: "global", period: "all" }));
     const body = await res.json();
 
-    // Their own "You" row is not appended, and the client is told to ask for an account.
-    expect(body.rows.find((r: { isYou: boolean }) => r.isYou)).toBeUndefined();
+    expect(body.rows.find((r: { isYou: boolean }) => r.isYou)).toBeDefined();
     expect(body.isGuest).toBe(true);
     expect(body.myUsername).toBe("claimed_early");
   });
@@ -362,7 +350,7 @@ describe("GET /api/quran/leaderboard?scope=global – Guest omission", () => {
       expect.objectContaining({
         where: expect.objectContaining({
           todayDate: "2026-12-16",
-          user: { username: { not: null }, isAnonymous: false },
+          user: { username: { not: null } },
         }),
       }),
     );

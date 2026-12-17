@@ -124,19 +124,11 @@ export async function GET(_request: NextRequest) {
  * Body: { code: string }
  *
  * Creates a pending friend request to the user who owns that code.
- * Needs a real account (403 account_required for a device-only guest), so
- * friends can be recovered after a reinstall.
  */
 export async function POST(request: NextRequest) {
   const user = await getCurrentUser();
   if (!user) {
     return NextResponse.json({ error: "Unauthorized" }, { status: 401 });
-  }
-  if (user.isAnonymous) {
-    return NextResponse.json(
-      { error: "Create an account to add friends", code: "account_required" },
-      { status: 403 },
-    );
   }
 
   // The code space is small enough to enumerate, and a hit reveals a name.

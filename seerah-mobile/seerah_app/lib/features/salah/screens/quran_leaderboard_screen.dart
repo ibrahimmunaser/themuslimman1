@@ -77,8 +77,6 @@ class _QuranLeaderboardScreenState
   // server response says (offline: no banner, nothing to set it against).
   String? _myUsername;
   String? _myDisplayName;
-  // True while the account is a device-only guest (no email/password yet).
-  bool _isGuest = false;
   bool _usernameKnown = false;
 
   bool _loadingFriends = false;
@@ -91,6 +89,17 @@ class _QuranLeaderboardScreenState
     _tabCtrl = TabController(length: 2, vsync: this);
     _tabCtrl.addListener(_onTabChanged);
     _loadLocal();
+    _prepare();
+  }
+
+  /// A silent guest account is enough. No email or password is asked for.
+  /// The phone's reading is uploaded before the lists load, so an existing
+  /// total can show up once a username is chosen.
+  Future<void> _prepare() async {
+    await ref.read(authProvider.notifier).ensureSession();
+    if (!mounted) return;
+    await QuranProgressService.instance.syncScoreToServer();
+    if (!mounted) return;
     _loadFriends();
     _loadEveryone();
   }
@@ -230,16 +239,14 @@ class _QuranLeaderboardScreenState
     }
   }
 
-  /// Joining means a username on a real (email) account, so it can be
-  /// recovered after a reinstall or a new phone.
-  bool get _needsProfile =>
-      _usernameKnown && (_myUsername == null || _isGuest);
+  /// Appearing on Everyone needs a username only. An email is not required
+  /// to look at the boards or to be listed.
+  bool get _needsProfile => _usernameKnown && _myUsername == null;
 
   void _rememberUsername(Map<String, dynamic> data) {
     if (!data.containsKey('myUsername')) return;
     _myUsername = data['myUsername'] as String?;
     _myDisplayName = data['myDisplayName'] as String?;
-    _isGuest = data['isGuest'] == true;
     _usernameKnown = true;
   }
 
@@ -324,7 +331,7 @@ class _QuranLeaderboardScreenState
   }
 
   Future<void> _openAddFriend(BuildContext ctx) async {
-    // Friends are recovered through the account, so a guest joins first.
+    // A username is enough to add a friend. No email is asked for here.
     if (_needsProfile) {
       await _openUsername(ctx);
       if (!ctx.mounted || _needsProfile) return;
@@ -349,7 +356,6 @@ class _QuranLeaderboardScreenState
       builder: (_) => QuranProfileDialog(
         initialUsername: _myUsername,
         initialDisplayName: _myDisplayName,
-        needsAccount: _isGuest,
       ),
     );
     if (saved == null) return;
@@ -357,7 +363,6 @@ class _QuranLeaderboardScreenState
       setState(() {
         _myUsername = saved.username;
         _myDisplayName = saved.displayName;
-        if (saved.createdAccount) _isGuest = false;
         _usernameKnown = true;
         _friendsRows = null;
         _everyoneRows = null;
