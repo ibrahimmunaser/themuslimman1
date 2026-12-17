@@ -339,12 +339,28 @@ class _WelcomeScreenState extends ConsumerState<WelcomeScreen> {
                           minimumSize: const Size(48, 44),
                           padding: const EdgeInsets.symmetric(horizontal: 8),
                         ),
-                        child: Text(
-                          t(lang, 'welcomeAlreadyAccess'),
-                          style: TextStyle(
-                            fontSize: 13,
-                            color: AppColors.textReadable,
+                        child: Text.rich(
+                          TextSpan(
+                            children: [
+                              TextSpan(
+                                text: t(lang, 'welcomeAlreadyAccessLead'),
+                                style: TextStyle(
+                                  fontSize: 13,
+                                  color: AppColors.textReadable,
+                                ),
+                              ),
+                              const TextSpan(text: ' '),
+                              TextSpan(
+                                text: t(lang, 'signInLower'),
+                                style: TextStyle(
+                                  fontSize: 13,
+                                  color: AppColors.gold,
+                                  fontWeight: FontWeight.w600,
+                                ),
+                              ),
+                            ],
                           ),
+                          textAlign: TextAlign.center,
                         ),
                       ),
                     ).animate(delay: 280.ms).fadeIn(duration: 400.ms),

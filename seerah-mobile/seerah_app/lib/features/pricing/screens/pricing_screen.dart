@@ -59,6 +59,7 @@ const _plans = [
     nameKey: 'planMonthly',
     descriptionKey: 'cancelAnytime',
     periodKey: 'perMonth',
+    badgeKey: 'popular',
     isRecommended: true,
   ),
   _Plan(
